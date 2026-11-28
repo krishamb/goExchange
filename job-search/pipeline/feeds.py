@@ -174,6 +174,9 @@ for s in SRC:
         u = apply_link(r)
         if u and FORBID.search(urllib.parse.urlsplit(u).hostname or ""): u = ""   # never list or fetch links onto forbidden hosts
         ats, pub, live = ats_check(u) if u else ("", None, True)
+        if ats not in ("ashby", "lever", "greenhouse"):   # no employer ATS link on the feed page: try the company's known board
+            a2, u2, p2 = g.board_lookup(co, t)
+            if a2 and u2: ats, u, pub = a2, u2, p2
         if not live: W("closed on the employer ATS"); continue
         if pub and pub < CUT: W("employer publish date older than window"); continue
         route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday", "oracle", "jobvite") else "apply_myself"

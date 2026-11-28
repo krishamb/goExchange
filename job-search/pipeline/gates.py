@@ -46,6 +46,7 @@ def _never():
     return re.compile(ast.literal_eval(m.group(1)), re.I)
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca", re.I)   # applicant 2026-11-25
+UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
 
 ROWS = os.path.join(HERE, "rows.json")
 def queued():
@@ -101,6 +102,7 @@ def allow(company, title, url="", extra=()):
     k1, k2 = norm(company), key(company)
     blob = " ".join([company or "", title or "", url or ""])
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
+    if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
     u0 = (url or "").split("?")[0].rstrip("/").lower()
     if u0 and any(u0 in ((x.get("url") or "").split("?")[0].rstrip("/").lower(), (x.get("apply_url") or "").split("?")[0].rstrip("/").lower().removesuffix("/application"))
                   for x in list(queued()) + list(extra)):
@@ -119,6 +121,30 @@ def allow(company, title, url="", extra=()):
     if len(set(p["roles"])) + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"
     if level(title) in used and level(title) != "other": return False, f"level bucket '{level(title)}' already used at this company"
     return True, f"ok ({len(p['roles'])} prior)"
+
+def board_lookup(co, ti, B=None):
+    """(ats, url, published_ts) of title ti on company co's own Ashby / Lever / Greenhouse board when boards.json knows that
+    board; (ats, "", None) when the board is known but the title is not on it; ("", "", None) when no board is known."""
+    import datetime, time, urllib.request
+    B = B or json.load(open(os.path.join(HERE, "boards.json")))
+    for a in ("ashby", "lever", "greenhouse"):
+        idx = {norm(x): x for x in B.get(a, [])}
+        slug = idx.get(norm(co)) or idx.get(key(co))
+        if not slug: continue
+        u = {"ashby": f"https://api.ashbyhq.com/posting-api/job-board/{slug}", "lever": f"https://api.lever.co/v0/postings/{slug}?mode=json",
+             "greenhouse": f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"}[a]
+        time.sleep(1)
+        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+        except Exception: return a, "", None
+        for j in (d.get("jobs", []) if isinstance(d, dict) else d):
+            jt = j.get("title") or j.get("text") or ""
+            if same_role(jt, ti) or jt.strip().lower() == (ti or "").strip().lower():
+                ts = j.get("publishedAt") or j.get("createdAt") or j.get("first_published") or j.get("updated_at")
+                try: pub = (ts / 1000) if isinstance(ts, (int, float)) else datetime.datetime.fromisoformat(str(ts).replace("Z", "+00:00")).timestamp()
+                except Exception: pub = None
+                return a, j.get("jobUrl") or j.get("hostedUrl") or j.get("absolute_url") or "", pub
+        return a, "", None
+    return "", "", None
 
 if __name__ == "__main__":
     import sys
