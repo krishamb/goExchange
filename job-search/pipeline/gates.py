@@ -16,7 +16,11 @@ NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-1
 
 _SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com)\b")
 def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
-def key(s): return norm(_SUFFIX.sub(" ", (s or "").lower())) or norm(s)
+ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
+         "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google"}   # company-name variants of one employer
+def key(s):
+    k = norm(_SUFFIX.sub(" ", (s or "").lower())) or norm(s)
+    return ALIAS.get(k, ALIAS.get(norm(s), k))
 
 def _load_ledger():
     d = json.load(open(os.path.join(JS, "applied_gmail.json")))["companies"]
