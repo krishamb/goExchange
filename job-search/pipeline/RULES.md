@@ -39,7 +39,8 @@ here, in the repository, and are committed after each change. Personal data neve
 
 ## Source rules
 - Stop at the first 401 / 403 / 406 / 429 / 503 and pause that host 24 h; never retry past a refusal.
-- LinkedIn: public guest pages only, never signed in; about 8 requests a day at hourly spacing work, then 429.
+- LinkedIn: public guest pages only, never signed in. On 2026-11-29 the 3rd request at hourly spacing got 429, so at
+  most 2 requests per 24 h, at least 2 h apart (li.py enforces both).
   Spend them on search pages (one Boolean leadership query per request) and resolve candidates on employer sites.
 - Greenhouse boards API: harvest every other hour at most. Never read the seatgeek board.
 - Jobvite: one board at a time with 3-4 s gaps.

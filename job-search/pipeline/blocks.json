@@ -15,9 +15,9 @@
   "host": "slrconsulting.wd103 / roswellpark.wd5 (after the first full sweep)"
  },
  "www.linkedin.com": {
-  "until": 1795920000,
-  "code": "carried",
-  "at": "429 at 2026-11-28T02:40Z (guest pages)"
+  "until": 1796013963.0145223,
+  "code": 429,
+  "at": "2026-11-29T04:46:03Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -28,9 +28,16 @@
   "at_ts": 1795907845.7689753
  },
  "li_last": {
-  "t": 1795923904.1322632
+  "t": 1795927562.6185293
  },
  "li_rot": {
-  "i": 2
+  "i": 3
+ },
+ "li_hist": {
+  "t": [
+   1795920104.97,
+   1795923904.0,
+   1795927584.225145
+  ]
  }
 }

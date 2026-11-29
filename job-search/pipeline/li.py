@@ -1,6 +1,7 @@
 """li.py <tag> -> one public LinkedIn job search per run (rebuilt 2026-11-28).
 
-LinkedIn answers about 8 guest requests a day at hourly spacing, then 429, so every run spends exactly ONE request on a
+LinkedIn refused the 3rd hourly guest request on 2026-11-29 (429), so runs are limited to 2 requests per 24 h, at
+least 2 h apart (li_hist / li_last in blocks.json), and every run spends exactly ONE request on a
 public search page (never signed in, never a job page): the next query in QUERIES (rotation index 'li_rot' in
 blocks.json), past 24 hours. Cards (company, title, location, listed date) pass harvest.py's title / location rules and
 gates.allow; each survivor is then resolved on the employer's own board when the company's Greenhouse / Ashby / Lever
@@ -30,7 +31,9 @@ def save_block(key, val):
 FROM = os.environ.get("LI_FROM")   # parse a saved search page (no request, no pause / rotation change)
 if not FROM and time.time() < float(BLOCKS.get(HOST, {}).get("until", 0)):
     raise SystemExit(f"li: {HOST} paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[HOST]['until'])))}")
-if not FROM and time.time() - float(BLOCKS.get("li_last", {}).get("t", 0)) < 50 * 60: raise SystemExit("li: less than 50 minutes since the last LinkedIn request")
+HIST = [t for t in BLOCKS.get("li_hist", {}).get("t", []) if time.time() - t < 86400]   # 2026-11-29: the 3rd hourly request got 429
+if not FROM and time.time() - float(BLOCKS.get("li_last", {}).get("t", 0)) < 120 * 60: raise SystemExit("li: less than 2 hours since the last LinkedIn request")
+if not FROM and len(HIST) >= 2: raise SystemExit("li: already 2 LinkedIn requests in the last 24 h")
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
@@ -45,7 +48,7 @@ if wt: q["f_WT"] = wt
 url = "https://www.linkedin.com/jobs/search/?" + urllib.parse.urlencode(q)
 if FROM: page = open(FROM).read()
 else:
-  save_block("li_last", {"t": time.time()}); save_block("li_rot", {"i": rot + 1})
+  save_block("li_last", {"t": time.time()}); save_block("li_rot", {"i": rot + 1}); save_block("li_hist", {"t": HIST + [time.time()]})
   try:
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
         if urllib.parse.urlsplit(r.geturl()).path.startswith(("/authwall", "/login", "/checkpoint")): raise urllib.error.HTTPError(url, 999, "auth wall", None, None)
