@@ -19,7 +19,10 @@ VC = ["jobs.generalcatalyst.com", "jobs.khoslaventures.com", "jobs.accel.com", "
 CRYPTO = ["jobs.solana.com", "jobs.variant.fund", "jobs.multicoin.capital", "jobs.electriccapital.com", "jobs.dragonfly.xyz", "jobs.coinfund.io",
           "jobs.polychain.capital", "jobs.framework.ventures", "jobs.avax.network", "jobs.blockchaincapital.com", "jobs.dcg.co", "jobs.castleisland.vc",
           "jobs.placeholder.vc", "jobs.delphiventures.io", "jobs.nascent.xyz"]
-BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + CRYPTO)).split(",") if b]
+VC_ADDED = ["jobs.sapphireventures.com", "jobs.lererhippeau.com", "jobs.madrona.com", "jobs.primary.vc", "jobs.nyca.com", "jobs.techstars.com",
+            "jobs.drivecapital.com", "jobs.greycroft.com", "jobs.dcvc.com", "jobs.revolution.com", "jobs.fifthwall.com", "jobs.rre.com", "jobs.upfront.com",
+            "jobs.nextview.vc", "jobs.basisset.com", "jobs.alleycorp.com"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
+BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + VC_ADDED + CRYPTO)).split(",") if b]
 QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead").split(",")   # single words (multi-word queries act as exact phrases)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 BLK = os.path.join(HERE, "blocks.json")
@@ -75,7 +78,7 @@ for b in BOARDS:
                 if mm and mm.group(1).lower() not in known[a] and mm.group(1).lower() not in ("v1", "embed", "jobs"): newb[a].add(mm.group(1))
             ts = float(j.get("createdAt") or 0)
             if ts < CUT: W("older than window"); continue
-            if ts < OLD_GETRO and not os.environ.get("HARVEST_ALL"): W("screened by the old pipeline"); continue
+            if ts < OLD_GETRO and b not in VC_ADDED and not os.environ.get("HARVEST_ALL"): W("screened by the old pipeline"); continue
             co = (j.get("organization") or {}).get("name") or ""; t = j.get("title") or ""
             if not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t): W("title"); continue
             if ns["STAFF"].search(co): W("staffing"); continue
@@ -101,7 +104,8 @@ for a, v in added.items():
 json.dump(ba, open(BA, "w"), indent=1)
 try: B = json.load(open(os.path.join(HERE, "boards.json")))   # merge-on-write: boards may have been added by hand while this ran
 except Exception: pass
-for a, v in added.items(): B[a] = sorted(set(B.get(a, [])) | set(v))
+for a, v in added.items():   # append new tokens; keep the existing order (no re-sort, so diffs stay small)
+    have = {x.lower() for x in B.get(a, [])}; B.setdefault(a, []).extend(x for x in sorted(v) if x.lower() not in have)
 json.dump(B, open(os.path.join(HERE, "boards.json"), "w"), indent=0)
 keep.sort(key=lambda r: r["created"], reverse=True)
 json.dump(keep, open(os.path.join(OUTD, f"getro_{tag}.json"), "w"), indent=0)
