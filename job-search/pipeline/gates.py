@@ -155,14 +155,14 @@ def board_lookup(co, ti, B=None, guess=False):
     guess=True (feed rows): when no board is known, try the company name itself as the board slug on each ATS (one request
     each, 1 s apart; a 404 means no such board, any other refusal stops the guessing). A guessed board counts only when the
     same title is on it (a different employer can own the slug); it is then added to boards.json for the hourly sweeps."""
-    import time, urllib.error, urllib.request
+    import time, urllib.error, urllib.parse, urllib.request
     B = B or json.load(open(os.path.join(HERE, "boards.json")))
     for a in ("ashby", "lever", "greenhouse"):
         idx = {norm(x): x for x in B.get(a, [])}
         slug = idx.get(norm(co)) or idx.get(key(co))
         if not slug: continue
         time.sleep(1)
-        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(slug), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(urllib.parse.quote(urllib.parse.unquote(slug))), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
         except Exception: return a, "", None
         u, pub = _board_match(d, ti)
         return a, u, pub
@@ -172,7 +172,7 @@ def board_lookup(co, ti, B=None, guess=False):
     for a in ("ashby", "lever", "greenhouse"):
         for slug in cands:
             time.sleep(1)
-            try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(slug), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+            try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(urllib.parse.quote(urllib.parse.unquote(slug))), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
             except urllib.error.HTTPError as e:
                 if e.code == 404: continue
                 return "", "", None

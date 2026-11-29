@@ -78,7 +78,7 @@ def pts(s):
     except Exception: return None
 
 def ashby(slug):
-    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(slug)}?includeCompensation=true")
+    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(urllib.parse.unquote(slug))}?includeCompensation=true")
     out = []
     for j in (d or {}).get("jobs", []) or []:
         locs = [j.get("location") or ""] + [x.get("location") or "" for x in j.get("secondaryLocations") or []]
@@ -87,7 +87,7 @@ def ashby(slug):
                         emp=j.get("employmentType") or "", pay=(j.get("compensation") or {}).get("compensationTierSummary") or "", jd=txt(j.get("descriptionHtml"))[:6000]))
     return out
 def lever(slug):
-    d = get(f"https://api.lever.co/v0/postings/{urllib.parse.quote(slug)}?mode=json")
+    d = get(f"https://api.lever.co/v0/postings/{urllib.parse.quote(urllib.parse.unquote(slug))}?mode=json")
     out = []
     for j in d or []:
         c = j.get("categories") or {}; sr = j.get("salaryRange") or {}
@@ -97,7 +97,7 @@ def lever(slug):
                         emp=c.get("commitment") or "", pay=pay, jd=txt(j.get("descriptionPlain") or j.get("description"))[:6000]))
     return out
 def greenhouse(slug):
-    d = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(slug)}/jobs?content=true", 60)
+    d = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(slug))}/jobs?content=true", 60)
     out = []
     for j in (d or {}).get("jobs", []) or []:
         jd = txt(j.get("content"))
@@ -113,6 +113,7 @@ B = json.load(open(os.path.join(HERE, "boards.json")))
 try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
 except Exception: ADDED = {}
 if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}
+if os.environ.get("HARVEST_ONLY"): _only = {x.strip().lower() for x in os.environ["HARVEST_ONLY"].split(",")}; B = {a: [x for x in v if x.lower() in _only] for a, v in B.items()}   # one-off re-sweep of named boards
 FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": 4}
 jobs, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
