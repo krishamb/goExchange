@@ -349,7 +349,22 @@
 "engine",
 "censys",
 "impiricus",
-"bluefishai"
+"bluefishai",
+"assetwatch",
+"pacvue",
+"gatherai",
+"tebra",
+"accela",
+"theknotworldwide",
+"gofundme",
+"jazzx-ai",
+"pathstream",
+"greenhouse",
+"perfectserve",
+"yurtsai",
+"federato",
+"digitalassetcorp",
+"bvnk"
 ],
 "ashby": [
 "0g",
@@ -1251,7 +1266,22 @@
 "bayesianhealth",
 "vastai",
 "fluency",
-"aegis-ai"
+"aegis-ai",
+"one-pass-solutions",
+"getsquire",
+"ohr",
+"aios",
+"virtahealth",
+"intus",
+"kit",
+"panoptyc",
+"atlan",
+"uipath",
+"simondata",
+"allspice",
+"c1",
+"atomic",
+"haast"
 ],
 "lever": [
 "1inch",
@@ -1371,6 +1401,8 @@
 "arcadia",
 "wpromote",
 "Flex",
-"xsolla"
+"xsolla",
+"zocks",
+"plus-2"
 ]
 }
