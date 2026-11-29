@@ -93,13 +93,14 @@
    "company": "Invitation Homes",
    "title": "VP, Data Science",
    "li": "https://www.linkedin.com/jobs/view/4462104061",
-   "next": "find the ATS; Dallas unless remote US"
+   "next": "Workday invitationhomes.wd503 / INVH (added to wd_tenants.json) after the pause; Dallas unless remote US"
   },
   {
    "company": "Evinova",
    "title": "Software Engineering Director - eCOA - Evinova",
    "li": "https://www.linkedin.com/jobs/view/4425840169",
-   "next": "find the ATS (AstraZeneca group); Gaithersburg unless remote US"
+   "next": "find the ATS (AstraZeneca group); Gaithersburg unless remote US",
+   "resolved": "2026-11-29 dropped: AstraZeneca careers posting dated 2026-11-19 (outside 7 days); hybrid 3 days/week in Gaithersburg / Durham / Boston"
   },
   {
    "company": "North",
