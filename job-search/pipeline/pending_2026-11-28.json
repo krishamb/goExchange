@@ -51,7 +51,7 @@
   "greenhouse_boards_api": "2026-11-28T04:19:36Z (then harvest every other hour)",
   "himalayas_search_api": "retry 2026-11-28 daytime (429 twice on 2026-11-27)",
   "bamboohr_recruitee": "~2026-11-28T10:35Z",
-  "ventureloop": "origin down (HTTP 521 at 20:2xZ and 21:1xZ on 2026-11-28); retry 2026-11-29, then build a VentureLoop lane"
+  "ventureloop": "origin down (HTTP 521 at 20:2xZ and 21:1xZ on 2026-11-28 and at 15:4xZ on 2026-11-29); retry daily, then build a VentureLoop lane"
  },
  "never_read": [
   "seatgeek Greenhouse board",
