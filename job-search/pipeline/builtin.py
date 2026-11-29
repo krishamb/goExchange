@@ -96,7 +96,7 @@ for c in cards.values():
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue
-    if re.search(r"\bwe('re| are) an? (digital |creative |software |development |dev |product |technology )?(agency|consultancy)\b|\bour clients?'? (e-?commerce )?(businesses|projects|engagements)\b|\bclient engagements?\b|staff augmentation", txt(jp.get("description")), re.I):
+    if re.search(r"\bwe('re| are) an? (digital |creative |software |development |dev |product |technology )?(agency|consultancy)\b|\bour client(s|'s|’s|s'|s’)? (e-?commerce )?(businesses|projects|engagements)\b|\bclient engagements?\b|staff augmentation", txt(jp.get("description")), re.I):
         W("agency / consulting delivery"); continue
     if (jp.get("datePosted") or "9999") < "2026-11-28" and not os.environ.get("HARVEST_ALL"): W("screened by the old pipeline"); continue   # the old Built In lane ran hourly until 03:43Z Nov 28
     ok, gw = g.allow(org.get("name") or co, jp.get("title") or t, c["url"], extra=rows)
