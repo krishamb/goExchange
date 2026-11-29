@@ -107,7 +107,7 @@ def greenhouse(slug):
     return out
 
 FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.g. HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
-if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000:
+if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
 B = json.load(open(os.path.join(HERE, "boards.json")))
 try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
@@ -120,7 +120,7 @@ def W(k): why[k] = why.get(k, 0) + 1
 for a in ([] if FROM else ATS):
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
         for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
-    if a == "greenhouse": save_block("gh_last", {"t": time.time()})
+    if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
 if FROM: jobs = json.load(open(FROM))
 else: json.dump(jobs, open(os.path.join(OUTD, f"{tag}_raw.json"), "w"))
 # 2026-11-28: the old scratchpad pipeline (lost in the reset) had already screened every Ashby / Lever posting published

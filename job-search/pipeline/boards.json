@@ -343,7 +343,13 @@
 "youcom",
 "yugabyte",
 "zetaglobal",
-"zocdoc"
+"zocdoc",
+"sureify",
+"unitedmasterstranslation",
+"engine",
+"censys",
+"impiricus",
+"bluefishai"
 ],
 "ashby": [
 "0g",
@@ -1240,7 +1246,12 @@
 "super.com",
 "hopper",
 "tempo-xyz",
-"anagram"
+"anagram",
+"quora",
+"bayesianhealth",
+"vastai",
+"fluency",
+"aegis-ai"
 ],
 "lever": [
 "1inch",
@@ -1358,6 +1369,8 @@
 "gohighlevel",
 "entrata",
 "arcadia",
-"wpromote"
+"wpromote",
+"Flex",
+"xsolla"
 ]
 }
