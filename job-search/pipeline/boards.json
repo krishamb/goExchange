@@ -541,7 +541,8 @@
 "osano",
 "oshihealth",
 "precisionmedicinegroup",
-"workatbackbase"
+"workatbackbase",
+"postscript"
 ],
 "ashby": [
 "0g",
@@ -1565,7 +1566,10 @@
 "Red6",
 "aplazo",
 "candidhealth",
-"clearco"
+"clearco",
+"posthog",
+"Mastra",
+"uncountable"
 ],
 "lever": [
 "1inch",
@@ -1726,6 +1730,8 @@
 "civitech",
 "getcircuit",
 "landmarkbio",
-"medi.ci"
+"medi.ci",
+"distru",
+"curai"
 ]
 }

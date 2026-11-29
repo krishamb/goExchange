@@ -78,6 +78,9 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
   without a known employer board go to the Apply Myself file (the applicant applies with their own YC account).
 - `li.py <tag>`: ONE public LinkedIn search per check-in (8 rotating Boolean queries, past 24 h; the tool enforces
   2-requests-per-24-h limit, 2 h apart, and the pause). Rows routed "resolve" need the employer's own posting found by hand first.
+- `hn_boards.py [story_id]`: board discovery from the latest HN "Ask HN: Who is hiring?" thread (2 Algolia requests,
+  then one ATS lookup per new board, 1 s apart; US-remote / Bay Area posts only). Adds boards only, no rows; run when a
+  new monthly thread appears (first weekday of the month) and once or twice later in the month as posts accumulate.
 - `gates.py "Company|Title"`: the company / role gates; `rows.py`: the file rows.
 - Job-alert emails (Indeed, LinkedIn, Built In ...): read in Gmail, resolve each role on the employer's own site.
 
