@@ -21,7 +21,8 @@ CRYPTO = ["jobs.solana.com", "jobs.variant.fund", "jobs.multicoin.capital", "job
           "jobs.placeholder.vc", "jobs.delphiventures.io", "jobs.nascent.xyz"]
 VC_ADDED = ["jobs.sapphireventures.com", "jobs.lererhippeau.com", "jobs.madrona.com", "jobs.primary.vc", "jobs.nyca.com", "jobs.techstars.com",
             "jobs.drivecapital.com", "jobs.greycroft.com", "jobs.dcvc.com", "jobs.revolution.com", "jobs.fifthwall.com", "jobs.rre.com", "jobs.upfront.com",
-            "jobs.nextview.vc", "jobs.basisset.com", "jobs.alleycorp.com"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
+            "jobs.nextview.vc", "jobs.basisset.com", "jobs.alleycorp.com", "jobs.summitpartners.com", "jobs.scalevp.com", "jobs.foundry.vc",
+            "jobs.g2vp.com", "jobs.fprimecapital.com", "jobs.stripes.co"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
 BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + VC_ADDED + CRYPTO)).split(",") if b]
 QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead").split(",")   # single words (multi-word queries act as exact phrases)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
@@ -91,6 +92,13 @@ for b in BOARDS:
             if mx and (j.get("compensationCurrency") or "USD") == "USD" and mx / 100 < 180000 and (j.get("compensationPeriod") or "year") in ("year", "period_not_defined"): W("pay below floor"); continue
             okg, gw = g.allow(co, t, u, extra=keep)
             if not okg: W("gate: " + gw.split("(")[0].strip()); continue
+            slug = next((mm.group(1) for rx, _ in TOKRX for mm in [rx.search(u)] if mm), "")   # Getro sometimes names the wrong company
+            if slug and g.norm(urllib.parse.unquote(slug)) not in (g.norm(co), g.key(co)):   # (e.g. Gusto jobs listed under "Trellis Health"):
+                okg, gw = g.allow(urllib.parse.unquote(slug), t, u, extra=keep)          # gate the employer the posting URL names too
+                if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
+            if re.search(r"salesforce\.com/company/careers", u) and g.key(co) != "salesforce":   # Salesforce-owned companies post on salesforce.com
+                okg, gw = g.allow("Salesforce", t, u, extra=keep)
+                if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
             keep.append({"board": b, "company": co, "title": t, "url": u, "created": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(ts)), "locs": locs, "work_mode": wm,
                          "pay": f"{(j.get('compensationAmountMinCents') or 0)/100:.0f}-{(mx or 0)/100:.0f} {j.get('compensationCurrency') or ''}".strip() if mx else "", "why_loc": lw})
         time.sleep(1.5)

@@ -411,7 +411,9 @@
   "note": "Published 2026-11-28 23:35Z; Remote (United States); $220K-$260K; hands-on ML leadership reporting to the CTO at an education AI nonprofit (models, evaluation, open source).",
   "id": "9243c9077500",
   "added": "2026-11-29T09:36:57Z",
-  "sent": []
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ]
  },
  {
   "route": "one_click",
@@ -423,7 +425,9 @@
   "note": "Published 2026-11-24 09:40Z; Remote (United States); $180K-$230K; agent features for educators (memory, code execution, tool use).",
   "id": "63ad91e0ba5d",
   "added": "2026-11-29T09:36:57Z",
-  "sent": []
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -434,7 +438,9 @@
   "note": "Posted 2026-11-29 on Jobicy; fully remote, US permanent residents; from $200K (base + bonus); Node / TypeScript / Elixir / Rails backend. Not on TeamSnap's public Lever list yet (jobs.lever.co/teamsnap): use Jobicy's Apply button, or apply on Lever once it appears.",
   "id": "14f2095218c9",
   "added": "2026-11-29T09:36:57Z",
-  "sent": [],
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ],
   "apply_url": ""
  },
  {
@@ -447,6 +453,64 @@
   "note": "Published 2026-11-24 22:06Z; 100% remote (US listed; team works mostly on East Coast time); $186K salary + $50K equity + profit sharing; leads the Apps squad building agentic creator apps.",
   "id": "63e8d4fe5dd3",
   "added": "2026-11-29T11:35:33Z",
-  "sent": []
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Dropzone AI",
+  "title": "Principal Software Engineer - Core",
+  "url": "https://job-boards.greenhouse.io/dropzoneai/jobs/4518977009",
+  "note": "Published 2026-11-25 (Greenhouse); 100% remote, US; $180K-$200K; core engineering for an AI security-operations product. If the form asks the attestation question you already have pending at Dropzone AI, answer it here.",
+  "id": "d21347bdd952",
+  "added": "2026-11-29T12:58:42Z",
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "trakstar",
+  "company": "Zeitview",
+  "title": "Principal Systems and Data Architect",
+  "url": "https://zeitview.hire.trakstar.com/jobs/fk0zarx/",
+  "note": "Posted 2026-11-25; San Francisco, hybrid; $175K-$205K base + bonus + stock options.",
+  "id": "19506dd96d1d",
+  "added": "2026-11-29T12:58:42Z",
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Spotnana Technology",
+  "title": "Senior Manager, Software Engineering",
+  "url": "https://www.spotnana.com/careers/careers-listing/careers-listing-detail?gem_jid=am9icG9zdDqaY0IGDbjTFFhUTExUbk7f",
+  "note": "Listed 2026-11-25 on Madrona's portfolio job board (employer date not shown); Palo Alto (also New York / Seattle), on-site; $192K-$260K.",
+  "id": "244c66b0b176",
+  "added": "2026-11-29T12:58:42Z",
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Invoca",
+  "title": "Manager, Software Engineering - Agentic Assurance Platform",
+  "url": "https://www.invoca.com/company/careers",
+  "note": "Listed 2026-11-26 on Upfront's portfolio job board (employer date not shown); San Francisco (also Chicago / Austin / Denver), on-site; pay not stated. Open the careers page and search the title (postings open in a pop-up).",
+  "id": "a7fcaa3dbc66",
+  "added": "2026-11-29T12:58:42Z",
+  "sent": [
+   "2026-11-29T12:59:02Z"
+  ],
+  "apply_url": ""
  }
 ]

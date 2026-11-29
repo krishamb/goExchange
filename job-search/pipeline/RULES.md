@@ -60,7 +60,14 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
 - `builtin.py <tag>`: Built In remote / Bay Area listings, every check-in.
 - `feeds.py <tag>`: RemoteOK, We Work Remotely, Working Nomads every check-in; Remotive at most every 6 h and Jobicy
   every 3 h (the tool enforces both).
-- `getro.py <tag> [hours]`: VC / crypto Getro boards, every few hours.
+- `getro.py <tag> [hours]`: VC / crypto Getro boards, every few hours. VC_ADDED (22 boards found 2026-11-29: Sapphire,
+  DCVC, Techstars, Revolution, Basis Set, Stripes ...) skip the old-pipeline cutoff; new employer ATS tokens are appended
+  to boards.json / boards_added.json. A posting whose URL names another employer (Getro mislabels some) is gated on that
+  employer too. Probe new VC boards with one public /jobs page each (Getro pages carry __NEXT_DATA__ initialState.jobs);
+  never a16z / Consider boards.
+- `harvest.py` extras: HARVEST_ONLY=<slug,slug> sweeps named boards (exempt from the Greenhouse clock, leaves gh_last
+  alone); slugs stored URL-encoded (Edison%20Scientific) are decoded before quoting. feeds.py tries the company name as
+  the Ashby / Lever / Greenhouse slug when no board is known (gates.board_lookup guess=True; kept only on a title match).
 - `oracle.py <tag> [days]`: Oracle Recruiting Cloud tenants in orc_tenants.json (keyword searches, newest first),
   every few hours; add tenants found on other boards (host + CX site number) to orc_tenants.json.
 - `workday.py <tag> [days]`: Workday career sites in wd_tenants.json (84 recovered from git history; skip flags for
@@ -70,7 +77,7 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
 - `yc.py <tag> [days]`: public ycombinator.com/jobs pages (SF, remote, all; never signed in), a few times a day; rows
   without a known employer board go to the Apply Myself file (the applicant applies with their own YC account).
 - `li.py <tag>`: ONE public LinkedIn search per check-in (8 rotating Boolean queries, past 24 h; the tool enforces
-  the 50-minute spacing and the pause). Rows routed "resolve" need the employer's own posting found by hand first.
+  2-requests-per-24-h limit, 2 h apart, and the pause). Rows routed "resolve" need the employer's own posting found by hand first.
 - `gates.py "Company|Title"`: the company / role gates; `rows.py`: the file rows.
 - Job-alert emails (Indeed, LinkedIn, Built In ...): read in Gmail, resolve each role on the employer's own site.
 
