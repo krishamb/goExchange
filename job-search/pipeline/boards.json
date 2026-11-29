@@ -570,7 +570,9 @@
 "mattermost",
 "manifest",
 "superset",
-"ojin"
+"ojin",
+"beyondtrust",
+"wikimedia"
 ],
 "ashby": [
 "0g",
@@ -1646,7 +1648,17 @@
 "gc-ai",
 "krakentech",
 "menlo",
-"luxor"
+"luxor",
+"origamics",
+"neuralwatt",
+"workhero",
+"comity",
+"chariotclaims",
+"inferra",
+"stand",
+"rerun",
+"odin",
+"colonist"
 ],
 "lever": [
 "1inch",
@@ -1822,6 +1834,7 @@
 "outreach",
 "pyka",
 "ro",
-"twingate"
+"twingate",
+"source"
 ]
 }
