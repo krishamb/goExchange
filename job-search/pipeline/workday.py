@@ -8,7 +8,7 @@ each survivor's details (GET .../wday/cxs/<tenant>/<site><externalPath>) then gi
 date governs), the locations, the remote type and the description (remote wording, pay). Remote US or SF Bay Area
 only; stated pay maximum >= $180K. Rows are bot_hold rows for the Workday bot (rows.py format) in
 <scratchpad>/harvest/wd_<tag>.json. Leadership phrases run first, so the 3-role cap keeps the senior-most roles.
-Sequential, 1.3 s apart. The 'myworkdayjobs.com' key in blocks.json pauses every tenant; the first 401 / 403 / 406 /
+Sequential, 2 s apart (WD_GAP). The 'myworkdayjobs.com' key in blocks.json pauses every tenant; the first 401 / 403 / 406 /
 429 / 503 from any tenant pauses them all for 24 h (Workday tenants share one edge). WD_DAYS overrides the window
 (WD_DAYS=1 for same-day re-sweeps)."""
 import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
@@ -39,7 +39,7 @@ STOP = False
 def req(u, body=None):
     global STOP
     if STOP: return None
-    time.sleep(1.3)
+    time.sleep(float(os.environ.get("WD_GAP") or 2.0))   # 2 s apart (1.3 s drew a 429 on 2026-11-28 together with ad-hoc requests)
     try:
         r = urllib.request.Request(u, data=json.dumps(body).encode() if body is not None else None, headers=UA, method="POST" if body is not None else "GET")
         with urllib.request.urlopen(r, timeout=40) as f: return json.loads(f.read())
