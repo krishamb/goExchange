@@ -29,19 +29,22 @@
    "company": "SLR Consulting",
    "title": "Chief Technology Leader \u2013 Americas",
    "tenant": "slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
-   "note": "Remote USA, Built In 2026-11-28; CTO-level digital-products leadership (IoT, cloud, data platforms); not consulting delivery. Workday bot."
+   "note": "Remote USA, Built In 2026-11-28; CTO-level digital-products leadership (IoT, cloud, data platforms); not consulting delivery. Workday bot.",
+   "resolved": "2026-11-29 routed bot_hold: Workday start 2026-11-27, Remote USA"
   },
   {
    "company": "Roswell Park Comprehensive Cancer Center",
    "title": "Chief Data & Artificial Intelligence Officer and Vice President",
    "tenant": "roswellpark.wd5.myworkdayjobs.com/ExternalCareers",
-   "note": "LinkedIn remote filter; apply only if the Workday posting is remote US."
+   "note": "LinkedIn remote filter; apply only if the Workday posting is remote US.",
+   "resolved": "2026-11-29 dropped: Workday start 2026-11-18 (outside 7 days), on-site Roswell / Buffalo"
   },
   {
    "company": "NVIDIA",
    "title": "Senior Machine Learning Engineer, User Simulation and Advanced Synthetic Data Generation",
    "tenant": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-   "note": "Himalayas 2026-11-29, remote US, pay up to $442K (title truncated in the feed; match on Workday). Check the Workday publish date (7 days) and remote US, then route bot_hold (NVIDIA: no cap)."
+   "note": "Himalayas 2026-11-29, remote US, pay up to $442K (title truncated in the feed; match on Workday). Check the Workday publish date (7 days) and remote US, then route bot_hold (NVIDIA: no cap).",
+   "resolved": "2026-11-29 routed bot_hold: Workday start 2026-11-25, Santa Clara / US remote"
   }
  ],
  "blocked_until": {
@@ -75,7 +78,8 @@
    "company": "Credit Acceptance",
    "title": "Director of Software Engineering, Platform Services",
    "li": "https://www.linkedin.com/jobs/view/4486993360",
-   "next": "Workday creditacceptance.wd5 / Credit_Acceptance after the Workday pause; financial institution (remote or Bay Area only)"
+   "next": "Workday creditacceptance.wd5 / Credit_Acceptance after the Workday pause; financial institution (remote or Bay Area only)",
+   "resolved": "2026-11-29 dropped: Workday start 2026-10-26 (LinkedIn showed a repost); Bay Area hybrid"
   },
   {
    "company": "Sony Pictures Entertainment",
@@ -87,13 +91,15 @@
    "company": "M&T Bank",
    "title": "Head of Payments Technology",
    "li": "https://www.linkedin.com/jobs/view/4463144240",
-   "next": "Workday mtb tenant after the pause; financial institution: remote US only"
+   "next": "Workday mtb tenant after the pause; financial institution: remote US only",
+   "resolved": "2026-11-29 dropped: Workday start 2026-09-04; Buffalo hybrid (financial institution: remote or Bay Area only)"
   },
   {
    "company": "Invitation Homes",
    "title": "VP, Data Science",
    "li": "https://www.linkedin.com/jobs/view/4462104061",
-   "next": "Workday invitationhomes.wd503 / INVH (added to wd_tenants.json) after the pause; Dallas unless remote US"
+   "next": "Workday invitationhomes.wd503 / INVH (added to wd_tenants.json) after the pause; Dallas unless remote US",
+   "resolved": "2026-11-29 dropped: Workday start 2026-11-06; Dallas HQ"
   },
   {
    "company": "Evinova",
@@ -130,7 +136,8 @@
    "company": "Marvell Technology",
    "title": "Senior Director - Platform Engineering",
    "li": "https://www.linkedin.com/jobs/view/4477740247",
-   "next": "Workday marvell tenant after the pause; check it is software platform engineering (not chip platform)"
+   "next": "Workday marvell tenant after the pause; check it is software platform engineering (not chip platform)",
+   "resolved": "2026-11-29 dropped: posted 10 days ago (outside 7 days)"
   },
   {
    "company": "Afresh",

@@ -27,6 +27,14 @@ def load():
 def save(r): json.dump(r, open(ROWS, "w"), indent=1, ensure_ascii=True)
 def rid(x): return hashlib.sha1(((x.get("url") or "") + "|" + (x.get("company") or "") + "|" + (x.get("title") or "")).lower().encode()).hexdigest()[:12]
 
+import re
+_RANK = [r"\b(chief|cto|ceo|cio|cdo|caio)\b|chief technology", r"\b(svp|evp|vp|vice president)\b", r"\bhead of\b|\bhead,", r"\bsenior director\b|\bsr\.? director\b",
+         r"\bdirector\b", r"\bdistinguished\b|\bfellow\b", r"\bprincipal\b|\barchitect\b", r"\bstaff\b", r"\bmanager\b|\blead\b", r"\bsenior\b|\bsr\b"]
+def rank(title):
+    """Seniority order for the files (leadership first): 0 = chief / CTO ... 9 = senior IC, 10 = other."""
+    t = (title or "").lower()
+    return next((i for i, rx in enumerate(_RANK) if re.search(rx, t)), len(_RANK))
+
 def applied(x):
     import gates as g
     return any(g.same_role(x.get("title"), r) for r in g.prior(x.get("company"))["roles"])
@@ -69,6 +77,7 @@ def main():
         cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         stamp = time.strftime("%Y-%m-%d_%H%MZ", time.gmtime()); paths = []
+        pick.sort(key=lambda x: (rank(x.get("title")), (x.get("company") or "").lower()))   # leadership first
         oc = [x for x in pick if x["route"] == "one_click"]; am = [x for x in pick if x["route"] == "apply_myself"]; bh = [x for x in pick if x["route"] == "bot_hold"]
         what = "New roles since the last file" if mode == "new" else f"Open roles from the last {days:g} days"
         if oc:
