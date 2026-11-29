@@ -143,5 +143,16 @@
    "li": "https://www.linkedin.com/jobs/view/4495366212",
    "next": "no Greenhouse / Lever / Ashby board: find the ATS"
   }
- ]
+ ],
+ "ninepm_2026-11-28": {
+  "sent_at": "2026-11-29T05:15Z",
+  "one_click": 2,
+  "apply_myself": 6,
+  "waiting_for_bot": 16,
+  "tally_pt_2026-11-28": "0 applications (bots blocked: private files missing; no Gmail confirmations of the applicant's own applications)",
+  "rejections_2026-11-28": [
+   "Workiva (Engineering Manager - GRC)",
+   "Pfizer (Director, Applied AI (Horizon Scanning))"
+  ]
+ }
 }
