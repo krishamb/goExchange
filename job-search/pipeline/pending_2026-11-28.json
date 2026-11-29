@@ -58,7 +58,65 @@
   "JPMorganChase Full Stack AI Cloud Lead Software Engineer (req 210807129): Built In says remote, but the requisition's work location is the Columbus OH office with no remote statement; financial institution -> remote or Bay Area only",
   "BioMarin Head of AI and Data Solutions Delivery: applies via Jobvite (not Workday); employer posting dated 2026-11-16 (outside the 7-day window)",
   "KBI Biopharma Senior Quality Systems Software Architect: Workday start date 2026-10-22 (outside the window)",
-  "Extreme Networks Innovation Lead - Office of the CTO | AI: Workday start date 2026-11-09 (outside the window), hybrid Pacific NW"
+  "Extreme Networks Innovation Lead - Office of the CTO | AI: Workday start date 2026-11-09 (outside the window), hybrid Pacific NW",
+  "LinkedIn l1129a: CLEAR Director of Engineering, Members (Greenhouse first published 2026-10-15, New York)",
+  "LinkedIn l1129a: consulting / defense / research / hardware / ops rows (Woolpert, Clearsulting, Michael Baker, Bounteous, MORSE, Amazon Science, J&J, BW Converting, Eaton, BNY production support, Milliman, The Bancorp AI strategy, JPMorgan Columbus)"
  ],
- "rows": "Rows for the applicant's files (one-click, Apply Myself, bot holds) live in rows.json; use rows.py (add / status / build new|all / mark-sent)."
+ "rows": "Rows for the applicant's files (one-click, Apply Myself, bot holds) live in rows.json; use rows.py (add / status / build new|all / mark-sent).",
+ "linkedin_resolve_2026-11-29": [
+  {
+   "company": "Credit Acceptance",
+   "title": "Director of Software Engineering, Platform Services",
+   "li": "https://www.linkedin.com/jobs/view/4486993360",
+   "next": "Workday creditacceptance.wd5 / Credit_Acceptance after the Workday pause; financial institution (remote or Bay Area only)"
+  },
+  {
+   "company": "Sony Pictures Entertainment",
+   "title": "Executive Director, Enterprise Agent Platform",
+   "li": "https://www.linkedin.com/jobs/view/4480192999",
+   "next": "find the Workday tenant; Culver City unless remote US"
+  },
+  {
+   "company": "M&T Bank",
+   "title": "Head of Payments Technology",
+   "li": "https://www.linkedin.com/jobs/view/4463144240",
+   "next": "Workday mtb tenant after the pause; financial institution: remote US only"
+  },
+  {
+   "company": "Invitation Homes",
+   "title": "VP, Data Science",
+   "li": "https://www.linkedin.com/jobs/view/4462104061",
+   "next": "find the ATS; Dallas unless remote US"
+  },
+  {
+   "company": "Evinova",
+   "title": "Software Engineering Director - eCOA - Evinova",
+   "li": "https://www.linkedin.com/jobs/view/4425840169",
+   "next": "find the ATS (AstraZeneca group); Gaithersburg unless remote US"
+  },
+  {
+   "company": "North",
+   "title": "Director of Applied AI Engineering",
+   "li": "https://www.linkedin.com/jobs/view/4480152825",
+   "next": "find the employer site (north.com/careers 404); LinkedIn says remote US"
+  },
+  {
+   "company": "Venture Global LNG",
+   "title": "Director, AI Engineering",
+   "li": "https://www.linkedin.com/jobs/view/4451938269",
+   "next": "find the ATS (Greenhouse board empty); Arlington VA unless remote US"
+  },
+  {
+   "company": "DLA Piper",
+   "title": "Director, Engineering",
+   "li": "https://www.linkedin.com/jobs/view/4453334879",
+   "next": "find the ATS; Raleigh unless remote US"
+  },
+  {
+   "company": "Cravath, Swaine & Moore LLP",
+   "title": "Senior Manager of Applied AI Engineering",
+   "li": "https://www.linkedin.com/jobs/view/4488436722",
+   "next": "find the ATS; New York only if remote US"
+  }
+ ]
 }

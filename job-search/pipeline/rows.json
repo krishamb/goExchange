@@ -363,5 +363,17 @@
   "sent": [
    "2026-11-28T16:35:31Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "OmVrti.ai",
+  "title": "Head of Engineering & AI at OmVrti.ai",
+  "url": "https://www.linkedin.com/jobs/view/4495381849",
+  "note": "LinkedIn 2026-11-28, Palo Alto (Bay Area); early-stage AI startup with no public careers page, so apply through the LinkedIn listing (skip it if LinkedIn shows over 100 applicants).",
+  "id": "f8cb354a474b",
+  "added": "2026-11-29T02:44:30Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
