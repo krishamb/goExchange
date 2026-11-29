@@ -126,28 +126,60 @@ def allow(company, title, url="", extra=()):
     if level(title) in used and level(title) != "other": return False, f"level bucket '{level(title)}' already used at this company"
     return True, f"ok ({len(p['roles'])} prior)"
 
-def board_lookup(co, ti, B=None):
+_BOARD_API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "https://api.lever.co/v0/postings/{}?mode=json",
+              "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs"}
+def _board_match(d, ti):
+    import datetime
+    for j in (d.get("jobs", []) if isinstance(d, dict) else d):
+        jt = j.get("title") or j.get("text") or ""
+        if same_role(jt, ti) or jt.strip().lower() == (ti or "").strip().lower():
+            ts = j.get("publishedAt") or j.get("createdAt") or j.get("first_published") or j.get("updated_at")
+            try: pub = (ts / 1000) if isinstance(ts, (int, float)) else datetime.datetime.fromisoformat(str(ts).replace("Z", "+00:00")).timestamp()
+            except Exception: pub = None
+            return j.get("jobUrl") or j.get("hostedUrl") or j.get("absolute_url") or "", pub
+    return "", None
+def add_board(a, slug):
+    """Add a board found outside boards.json (merge-on-write) and mark it in boards_added.json (no old-pipeline cutoff)."""
+    import time
+    p, pa = os.path.join(HERE, "boards.json"), os.path.join(HERE, "boards_added.json")
+    B = json.load(open(p))
+    if norm(slug) not in {norm(x) for x in B.get(a, [])}:
+        B.setdefault(a, []).append(slug); json.dump(B, open(p, "w"), indent=0)
+    try: ba = json.load(open(pa))
+    except Exception: ba = {}
+    ba.setdefault(a, {}).setdefault(slug, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())); json.dump(ba, open(pa, "w"), indent=1)
+
+def board_lookup(co, ti, B=None, guess=False):
     """(ats, url, published_ts) of title ti on company co's own Ashby / Lever / Greenhouse board when boards.json knows that
-    board; (ats, "", None) when the board is known but the title is not on it; ("", "", None) when no board is known."""
-    import datetime, time, urllib.request
+    board; (ats, "", None) when the board is known but the title is not on it; ("", "", None) when no board is known.
+    guess=True (feed rows): when no board is known, try the company name itself as the board slug on each ATS (one request
+    each, 1 s apart; a 404 means no such board, any other refusal stops the guessing). A guessed board counts only when the
+    same title is on it (a different employer can own the slug); it is then added to boards.json for the hourly sweeps."""
+    import time, urllib.error, urllib.request
     B = B or json.load(open(os.path.join(HERE, "boards.json")))
     for a in ("ashby", "lever", "greenhouse"):
         idx = {norm(x): x for x in B.get(a, [])}
         slug = idx.get(norm(co)) or idx.get(key(co))
         if not slug: continue
-        u = {"ashby": f"https://api.ashbyhq.com/posting-api/job-board/{slug}", "lever": f"https://api.lever.co/v0/postings/{slug}?mode=json",
-             "greenhouse": f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"}[a]
         time.sleep(1)
-        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+        try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(slug), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
         except Exception: return a, "", None
-        for j in (d.get("jobs", []) if isinstance(d, dict) else d):
-            jt = j.get("title") or j.get("text") or ""
-            if same_role(jt, ti) or jt.strip().lower() == (ti or "").strip().lower():
-                ts = j.get("publishedAt") or j.get("createdAt") or j.get("first_published") or j.get("updated_at")
-                try: pub = (ts / 1000) if isinstance(ts, (int, float)) else datetime.datetime.fromisoformat(str(ts).replace("Z", "+00:00")).timestamp()
-                except Exception: pub = None
-                return a, j.get("jobUrl") or j.get("hostedUrl") or j.get("absolute_url") or "", pub
-        return a, "", None
+        u, pub = _board_match(d, ti)
+        return a, u, pub
+    if not guess: return "", "", None
+    full = re.findall(r"[a-z0-9]+", (co or "").lower()); core = re.findall(r"[a-z0-9]+", _SUFFIX.sub(" ", (co or "").lower())) or full
+    cands = list(dict.fromkeys(s for s in ("".join(full), "".join(core), "-".join(full), "-".join(core)) if len(s) >= 4))
+    for a in ("ashby", "lever", "greenhouse"):
+        for slug in cands:
+            time.sleep(1)
+            try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(slug), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+            except urllib.error.HTTPError as e:
+                if e.code == 404: continue
+                return "", "", None
+            except Exception: return "", "", None
+            u, pub = _board_match(d, ti)
+            if u:
+                add_board(a, slug); return a, u, pub
     return "", "", None
 
 if __name__ == "__main__":
