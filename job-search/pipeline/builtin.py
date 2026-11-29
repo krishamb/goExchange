@@ -88,6 +88,8 @@ for c in cards.values():
     remote = (jp.get("jobLocationType") or "") == "TELECOMMUTE"
     sal = jp.get("baseSalary") or {}; val = (sal.get("value") or {}) if isinstance(sal, dict) else {}
     pmax = val.get("maxValue") if isinstance(val, dict) else None
+    if pmax and str(val.get("unitText") or "YEAR").upper() in ("HOUR", "DAY", "WEEK", "MONTH"): W("hourly / contract pay"); continue
+    if pmax and float(pmax) < 1000: W("hourly / contract pay"); continue   # a bare 30-90 range is an hourly rate
     if pmax and str(val.get("unitText") or "YEAR").upper() == "YEAR" and float(pmax) < 180000: W("pay below floor"); continue
     s = " / ".join(l for l in locs if l)
     if not remote and not ns["BAY"].search(s): W("location: on-site / hybrid outside the Bay Area"); continue
