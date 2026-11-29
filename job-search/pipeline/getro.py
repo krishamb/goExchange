@@ -99,6 +99,8 @@ except Exception: ba = {}
 for a, v in added.items():
     for s_ in v: ba.setdefault(a, {}).setdefault(s_, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
 json.dump(ba, open(BA, "w"), indent=1)
+try: B = json.load(open(os.path.join(HERE, "boards.json")))   # merge-on-write: boards may have been added by hand while this ran
+except Exception: pass
 for a, v in added.items(): B[a] = sorted(set(B.get(a, [])) | set(v))
 json.dump(B, open(os.path.join(HERE, "boards.json"), "w"), indent=0)
 keep.sort(key=lambda r: r["created"], reverse=True)

@@ -400,5 +400,41 @@
    "2026-11-29T05:14:51Z"
   ],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Playlab",
+  "title": "Head of Machine Learning",
+  "url": "https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088",
+  "apply_url": "https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088/application",
+  "note": "Published 2026-11-28 23:35Z; Remote (United States); $220K-$260K; hands-on ML leadership reporting to the CTO at an education AI nonprofit (models, evaluation, open source).",
+  "id": "9243c9077500",
+  "added": "2026-11-29T09:36:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Playlab",
+  "title": "Staff Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/Playlab/1f97053e-2a60-44b4-a946-d2d2a9bcd4af",
+  "apply_url": "https://jobs.ashbyhq.com/Playlab/1f97053e-2a60-44b4-a946-d2d2a9bcd4af/application",
+  "note": "Published 2026-11-24 09:40Z; Remote (United States); $180K-$230K; agent features for educators (memory, code execution, tool use).",
+  "id": "63ad91e0ba5d",
+  "added": "2026-11-29T09:36:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "lever",
+  "company": "TeamSnap",
+  "title": "Staff Backend Engineer",
+  "url": "https://jobicy.com/jobs/151779-staff-backend-engineer-2",
+  "note": "Posted 2026-11-29 on Jobicy; fully remote, US permanent residents; from $200K (base + bonus); Node / TypeScript / Elixir / Rails backend. Not on TeamSnap's public Lever list yet (jobs.lever.co/teamsnap): use Jobicy's Apply button, or apply on Lever once it appears.",
+  "id": "14f2095218c9",
+  "added": "2026-11-29T09:36:57Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
