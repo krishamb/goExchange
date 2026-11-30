@@ -124,5 +124,11 @@
   "code": 503,
   "at": "2026-11-30T21:04:00Z",
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "www.rippling.com": {
+  "until": 1796168550.1516445,
+  "code": 403,
+  "at": "2026-11-30T23:42:30Z",
+  "note": "careers/open-roles refused a one-off lookup (Rippling Fintech AI lead)"
  }
 }

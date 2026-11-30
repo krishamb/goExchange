@@ -282,12 +282,14 @@
   {
    "company": "Innovaccer",
    "title": "Principal Software Engineer (Artificial Intelligence)",
-   "next": "find the employer posting (Lever 404); LinkedIn: San Francisco"
+   "next": "find the employer posting (Lever 404); LinkedIn: San Francisco",
+   "resolved": "2026-11-30 23:50Z: routed apply_myself with the LinkedIn job link (employer posting not reachable from here)"
   },
   {
    "company": "Rippling",
    "title": "Staff Software Engineer - Fintech AI",
-   "next": "Rippling's own ATS (ats.rippling.com/rippling/jobs); LinkedIn: San Francisco"
+   "next": "Rippling's own ATS (ats.rippling.com/rippling/jobs); LinkedIn: San Francisco",
+   "resolved": "2026-11-30 23:50Z: routed apply_myself with the LinkedIn job link (employer posting not reachable from here)"
   },
   {
    "company": "Omnissa",

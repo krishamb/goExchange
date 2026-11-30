@@ -5121,5 +5121,53 @@
   "id": "05609c27f8f8",
   "added": "2026-11-30T22:46:55Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Mercury Insurance",
+  "title": "Staff Software Engineer",
+  "url": "https://builtin.com/job/staff-software-engineer/12616315",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (builtin); remote, USA; $101K-$204K (CA scale; typical CA hire $122K-$191K). Auto / home insurer (financial institution; role is remote). Technical leadership across several agile teams; 7+ years. Apply through Built In's Apply button or Mercury's careers site. Source: Built In sweep b1130y.",
+  "id": "3739e83d7b2d",
+  "added": "2026-11-30T23:41:52Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Rippling",
+  "title": "Staff Software Engineer - Fintech AI",
+  "url": "https://www.linkedin.com/jobs/view/4436910253/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (linkedin); San Francisco, CA (LinkedIn); pay not shown on LinkedIn. LinkedIn lead from this morning. rippling.com refused an automated lookup (403), so open the LinkedIn page and use its Apply button (it goes to Rippling's careers site). Source: LinkedIn leads resolved 23:50Z.",
+  "id": "5a9163a8ba5e",
+  "added": "2026-11-30T23:43:04Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Innovaccer",
+  "title": "Principal Software Engineer (Artificial Intelligence)",
+  "url": "https://www.linkedin.com/jobs/view/4496220395/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (linkedin); San Francisco, CA (LinkedIn); pay not shown on LinkedIn. LinkedIn lead from this morning; Innovaccer has no Ashby / Lever / Greenhouse / SmartRecruiters board, so open the LinkedIn page and use its Apply button. Source: LinkedIn leads resolved 23:50Z.",
+  "id": "b345202a1422",
+  "added": "2026-11-30T23:43:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "PetDesk",
+  "title": "Director of Engineering, New Products",
+  "url": "https://jobs.lever.co/petdesk/e308da7c-3ecb-417d-baf1-e816d2efc7da",
+  "apply_url": "https://jobs.lever.co/petdesk/e308da7c-3ecb-417d-baf1-e816d2efc7da/apply",
+  "note": "Posted 2026-11-02 (lever); remote, United States; $180K-$200K. Owns the system design of a new business line at a veterinary-software company; leads a three-person contractor team at first (the role itself is full-time), hands-on, AI-driven automation. Source: web-search boards sweep h1130yn.",
+  "id": "1f98e91596a3",
+  "added": "2026-11-30T23:43:57Z",
+  "sent": []
  }
 ]
