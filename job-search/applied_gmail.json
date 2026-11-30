@@ -2975,7 +2975,9 @@
    "roles": [
     "VP, Engineering, Network Observability"
    ],
-   "via": "gmail confirmation (Lever)"
+   "via": "gmail confirmation (Lever)",
+   "rejected": true,
+   "status": "rejected 2026-11-30 (VP, Engineering, Network Observability): BlueCat via Lever: moving forward with other candidates"
   },
   "bluecrossblueshieldoftennessee": {
    "name": "BlueCross BlueShield of Tennessee",
