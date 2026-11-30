@@ -91,7 +91,11 @@ for b in BOARDS:
             ok, lw = loc_ok(locs, wm == "remote", {"remote": "Remote", "hybrid": "Hybrid", "onsite": "OnSite"}.get(wm, ""))
             if not ok: W("location: " + lw); continue
             mx = j.get("compensationAmountMaxCents")
-            if mx and (j.get("compensationCurrency") or "USD") == "USD" and mx / 100 < 180000 and (j.get("compensationPeriod") or "year") in ("year", "period_not_defined"): W("pay below floor"); continue
+            FX = {"USD": 1, "CAD": 0.73, "EUR": 1.08, "GBP": 1.27, "INR": 0.012, "AUD": 0.66, "SGD": 0.74, "CHF": 1.12, "PLN": 0.25, "BRL": 0.18, "MXN": 0.055}   # rough USD rates
+            cur = (j.get("compensationCurrency") or "USD").upper()
+            if mx and (j.get("compensationPeriod") or "year") in ("year", "period_not_defined") and mx / 100 * FX.get(cur, 1) < 180000:
+                W("pay below floor" + ("" if cur == "USD" else f" ({cur})")); continue   # non-USD pay is converted before the floor check
+            if mx and cur not in FX: W(f"pay in {cur} (unknown rate)"); continue
             okg, gw = g.allow(co, t, u, extra=keep)
             if not okg: W("gate: " + gw.split("(")[0].strip()); continue
             slug = next((mm.group(1) for rx, _ in TOKRX for mm in [rx.search(u)] if mm), "")   # Getro sometimes names the wrong company
