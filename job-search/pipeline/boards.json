@@ -575,7 +575,10 @@
 "wikimedia",
 "connecteam",
 "kardfinancialinc",
-"netskope"
+"netskope",
+"veniceai",
+"prolific",
+"phaidra"
 ],
 "ashby": [
 "0g",
@@ -1661,7 +1664,9 @@
 "stand",
 "rerun",
 "odin",
-"colonist"
+"colonist",
+"canals",
+"connectly"
 ],
 "lever": [
 "1inch",
@@ -1838,6 +1843,7 @@
 "pyka",
 "ro",
 "twingate",
-"source"
+"source",
+"ethena"
 ]
 }

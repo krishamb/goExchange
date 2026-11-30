@@ -168,5 +168,15 @@
    "Workiva (Engineering Manager - GRC)",
    "Pfizer (Director, Applied AI (Horizon Scanning))"
   ]
+ },
+ "radar_1130": {
+  "source": "applicant's 'On My Radar' list of 22 remote AI companies (2026-11-29 ~8:33 PM PST)",
+  "kept": 16,
+  "hugging_face": "not screened: apply.workable.com 429; retry after the 24 h pause (2 slots open: prior application in the senior bucket)",
+  "borderline_dropped": [
+   "Deepgram Director, GTM Engineering (Customer Success / RevOps org, $200K-$275K, US remote)",
+   "Prolific Director of AI Research (research; SF / NY / London hub commuting, $275K-$400K)",
+   "Coder Software Engineering Manager, Agentic Engineering (US Eastern time zone required, $171K-$269K)"
+  ]
  }
 }
