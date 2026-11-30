@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1796018998.3715742
+  "t": 1796026528.7850585
  },
  "remotive.com_last": {
   "at_ts": 1796007852.673146
@@ -53,5 +53,15 @@
   "code": 429,
   "at": "2026-11-30T04:52:55Z",
   "note": "429 to the radar-list agent (Hugging Face board)"
+ },
+ "www.trossenrobotics.com": {
+  "until": 1796113067.8812106,
+  "code": 403,
+  "at": "2026-11-30T08:17:47Z"
+ },
+ "jobs.sap.com": {
+  "until": 1796113093.4421086,
+  "code": 403,
+  "at": "2026-11-30T08:18:13Z"
  }
 }

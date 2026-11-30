@@ -987,5 +987,17 @@
   "sent": [
    "2026-11-30T04:53:26Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Labcorp",
+  "title": "Senior Director - Software Engineering",
+  "url": "https://builtin.com/job/senior-director-software-engineering/12599156",
+  "apply_url": "https://labcorp.wd1.myworkdayjobs.com/en-US/External?q=Senior%20Director%20Software%20Engineering",
+  "note": "Posted 2026-11-30 (Built In); remote US (hybrid only within 35 miles of Burlington / Durham, NC); $180K-$220K. Leads multiple engineering teams: enterprise platforms, cloud-native modernization, AI-enabled products. Workday (bot): the link opens Labcorp's Workday search for the title. One earlier Labcorp application (2026-10-08, role not recorded).",
+  "id": "9ff4dd2d5c7a",
+  "added": "2026-11-30T08:16:48Z",
+  "sent": []
  }
 ]

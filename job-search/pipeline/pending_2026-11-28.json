@@ -186,16 +186,6 @@
    "next": "Workday after the pause (Mon 6:16 PM PT); LinkedIn: Atlanta, remote-labeled"
   },
   {
-   "company": "Lantheus",
-   "title": "Director, Head of IT - Data, Analytics, Information Management",
-   "next": "find the employer posting (LinkedIn: United States, remote)"
-  },
-  {
-   "company": "The D. E. Shaw Group",
-   "title": "Head of Engineering & AI, Healthcare RCM Platform",
-   "next": "financial firm: remote or Bay Area only; LinkedIn: New York, remote-labeled; verify on deshaw.com"
-  },
-  {
    "company": "Regeneron",
    "title": "VP Enterprise Data & Information Management",
    "next": "employer posting (Workday?); LinkedIn: Tarrytown NY, remote-labeled"
@@ -211,14 +201,9 @@
    "next": "employer posting; LinkedIn: Princeton NJ, remote-labeled"
   },
   {
-   "company": "SAP",
-   "title": "Expert Development Architect - Data & AI Platforms",
-   "next": "jobs.sap.com is script-rendered: find the posting (Palo Alto); LinkedIn 2026-11-29"
-  },
-  {
    "company": "Trossen Robotics",
    "title": "Head of Cloud Engineering",
-   "next": "no Ashby / Lever / Greenhouse board: find the ATS; LinkedIn: Downers Grove IL, remote-labeled"
+   "next": "no 'Head of Cloud Engineering' found by web search (closest: Cloud Infrastructure Engineer, Platform Engineer (Cloud), Downers Grove / Lisle IL); trossenrobotics.com refused 403 at 2026-11-30T08:2xZ (paused 24 h): retry the careers page after the pause"
   },
   {
    "company": "ETS",
@@ -234,11 +219,6 @@
    "company": "LPL Financial",
    "title": "Principal AI Architect",
    "next": "Workday lpl tenant after the pause; financial institution: remote or Bay Area only"
-  },
-  {
-   "company": "The Andersons, Inc.",
-   "title": "Enterprise Architect, Digital & AI",
-   "next": "employer posting; LinkedIn: Maumee OH, remote-labeled"
   }
  ],
  "linkedin_dropped_2026-11-30": [
@@ -248,7 +228,11 @@
   "ACI Worldwide Sr Dir Product (product)",
   "The Judge Group (staffing)",
   "JPMorganChase Agentic AI Director of Software Engineering (not among JPMC's newest Oracle postings; Columbus OH; financial institution rule)",
-  "Runpod Software Engineer (Full-Stack) - Mid to Senior Level (harvest; mid-level)"
+  "Runpod Software Engineer (Full-Stack) - Mid to Senior Level (harvest; mid-level)",
+  "Lantheus Director, Head of IT - Data, Analytics, Information Management (employer posting dated 2026-09-04 per Built In; LinkedIn repost)",
+  "D. E. Shaw Head of Engineering & AI, Healthcare RCM Platform (deshaw.com lists New York only; financial firm: remote or Bay Area only)",
+  "SAP Expert Development Architect - Data & AI Platforms (listed on aggregators since ~2026-09-28; jobs.sap.com refused 403, paused 24 h; LinkedIn repost)",
+  "The Andersons Enterprise Architect, Digital & AI (aggregators: Maumee OH in person, $120K-$145K)"
  ],
  "ninepm_2026-11-29": {
   "tally_submitted": 0,
@@ -263,5 +247,12 @@
   "workday": "paused (429 at 2026-11-30T02:16Z)",
   "workable": "paused (429, radar agent)",
   "himalayas": "paused (403)"
- }
+ },
+ "workday_resolve_after_pause": [
+  {
+   "company": "Labcorp",
+   "title": "Senior Director - Software Engineering",
+   "next": "row added 2026-11-30 (bot_hold, Built In 12599156); resolve the exact posting on labcorp.wd1 External after the Workday pause and set its url"
+  }
+ ]
 }
