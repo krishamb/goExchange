@@ -120,3 +120,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - `rows_ingest.py <agent-json> <label>` routes research-agent findings into rows.json (re-gated, cap-aware).
 - boards-api.greenhouse.io answered 429 at 2026-11-30T20:51:59Z (an agent's 47th probe while 10 agents ran at once):
   paused 24 h. Keep parallel agents off the Greenhouse API while the hourly harvest is running.
+- Relaxed title re-screen (added 22:55Z): the title filter drops finance / risk / compliance / accounting / payroll /
+  governance / people / quality words, which also hides real engineering roles named after a team or product
+  ("Senior Software Engineer, Finance", "Technical Lead - Norm Compliance"). After each Ashby / Lever harvest, re-screen its
+  saved postings with no new requests: `HARVEST_RELAX=1 HARVEST_ALL=1 HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
+  python3 harvest.py <tag>r 30 ashby,lever`, review every row it keeps by hand, route the real engineering roles with
+  rows_ingest.py and record the misfits as dropped rows (rows.py add with a "dropped" reason) so they do not come back.
+- `rows.py check` now skips any ATS API host paused in blocks.json (the 9 PM check would otherwise touch the paused
+  Greenhouse API).
+- Lever confirmations from the applicant's Click Run reach this Gmail (Neuron7.ai, 21:37Z): record each one in
+  applied_gmail.json; that is the confirmed count toward the day's goal.

@@ -78,6 +78,10 @@ def main():
         days = float(sys.argv[2]) if len(sys.argv) > 2 else 7
         cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
         boards, stop, n_chk, closed = {}, set(), 0, []
+        try: BLK = json.load(open(os.path.join(HERE, "blocks.json")))   # honor host pauses (2026-11-30: boards-api.greenhouse.io paused after a 429)
+        except Exception: BLK = {}
+        for a, h in (("ashby", "api.ashbyhq.com"), ("lever", "api.lever.co"), ("greenhouse", "boards-api.greenhouse.io")):
+            if time.time() < float(BLK.get(h, {}).get("until", 0)): stop.add(a); print(f"  {a}: {h} paused (blocks.json), not checked")
         def get(u):
             time.sleep(1)
             return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())

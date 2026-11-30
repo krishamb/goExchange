@@ -4938,7 +4938,9 @@
   "note": "Posted 2026-11-12 (ashby); Remote, Remote (US); $225K \u2013 $260K. Clubhouse (Alpha product studio, a16z-backed); 100% remote, open across the US; growth backend, ranking and notifications. 18 days old: outside the 7-day brief, inside the 30-day Ashby/Lever window. Source: a16z portfolio sweep 2026-11-30 (30-day Ashby / Lever window).",
   "id": "312f0b33ccfc",
   "added": "2026-11-30T21:33:39Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T22:47:26Z"
+  ]
  },
  {
   "route": "one_click",
@@ -4950,7 +4952,9 @@
   "note": "Posted 2026-11-18 (ashby); Remote, Remote; United States; $240K \u2013 $280K \u2022 Offers Equity. AI mortgage loan-origination fintech (a16z-backed); leads product engineering teams; remote-first with Bay Area and NY hubs. 12 days old: outside the 7-day brief, inside the 30-day Ashby/Lever window. Source: a16z portfolio sweep 2026-11-30 (30-day Ashby / Lever window).",
   "id": "ce12925755c6",
   "added": "2026-11-30T21:33:39Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T22:47:26Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -4987,5 +4991,135 @@
   "added": "2026-11-30T21:38:01Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Litify",
+  "title": "Director of Engineering (Law Firm Software)",
+  "url": "https://job-boards.greenhouse.io/litify/jobs/8430317",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (greenhouse); remote, Anywhere, USA; $190K-$210K. Legal-tech platform (AI-native, Bessemer-backed); leads US and offshore engineering teams. Also on Built In (builtin.com/job/director-engineering-law-firm-software/12613930). Source: Built In sweep b1130x.",
+  "id": "80958ca944df",
+  "added": "2026-11-30T22:41:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "EXANTE",
+  "title": "Chief Technology Officer",
+  "url": "https://builtin.com/job/chief-technology-officer/12613895",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (builtin); remote, listing names Cyprus, Serbia, Armenia, Kazakhstan and USA; pay not stated. Wealth-tech / brokerage platform (financial institution; role is remote). Reports to the co-founder with Board access. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to the employer). Source: Built In sweep b1130x.",
+  "id": "5346dd8aec02",
+  "added": "2026-11-30T22:41:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Intapp",
+  "title": "Sr Manager, Engineering",
+  "url": "https://builtin.com/job/sr-manager-engineering/12614900",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (builtin); remote, USA; pay not stated. Cloud software for professional and financial services firms (Palo Alto HQ); senior engineering manager, 12+ years. One earlier Intapp application (role not recorded). Apply through Built In's Apply button or Intapp's careers site. Source: Built In sweep b1130x.",
+  "id": "42c3841aa489",
+  "added": "2026-11-30T22:41:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Norm Ai",
+  "title": "Staff Software Engineer \u2013 Norm Compliance",
+  "url": "https://jobs.ashbyhq.com/norm/eb8104a0-64f7-498c-9ff8-35f28ec24097",
+  "apply_url": "https://jobs.ashbyhq.com/norm/eb8104a0-64f7-498c-9ff8-35f28ec24097/application",
+  "note": "Posted 2026-11-16 (ashby); remote, US; $215K-$240K. AI-native compliance platform for asset managers (team fully remote in the US, up to 8 engineers); Python / TypeScript, applied-AI evaluation. 'Compliance' is the product name, so the title filter had skipped it. Source: web search for Ashby / Lever boards 22:45Z.",
+  "id": "663845516d1f",
+  "added": "2026-11-30T22:43:33Z",
+  "sent": [
+   "2026-11-30T22:47:26Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Norm Ai",
+  "title": "Technical Lead \u2013 Norm Compliance",
+  "url": "https://jobs.ashbyhq.com/norm/4953365e-f911-4652-94d8-997a843410f8",
+  "apply_url": "https://jobs.ashbyhq.com/norm/4953365e-f911-4652-94d8-997a843410f8/application",
+  "note": "Posted 2026-11-16 (ashby); remote, US; $220K-$290K. Sets the technical direction of Norm's AI compliance platform for asset managers (team fully remote in the US; reports to the GM of Norm Compliance). 'Compliance' is the product name, so the title filter had skipped it. Source: relaxed title re-screen of the 30-day Ashby sweep 22:55Z.",
+  "id": "61e39507cff5",
+  "added": "2026-11-30T22:45:38Z",
+  "sent": [
+   "2026-11-30T22:47:26Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Curri",
+  "title": "Senior Software Engineer, Finance",
+  "url": "https://jobs.ashbyhq.com/curri/5a27dfa8-ec99-4592-9e91-489d19ee0e53",
+  "apply_url": "https://jobs.ashbyhq.com/curri/5a27dfa8-ec99-4592-9e91-489d19ee0e53/application",
+  "note": "Posted 2026-11-13 (ashby); remote, United States; $185K-$215K. Finance engineering at a construction-supply delivery marketplace (Ventura, CA HQ; remote-friendly). Curri's Engineering Manager role is already on an earlier page; one earlier Curri application (2026-10-08). Source: relaxed title re-screen of the 30-day Ashby sweep 22:55Z.",
+  "id": "7b7c1db6934c",
+  "added": "2026-11-30T22:45:38Z",
+  "sent": [
+   "2026-11-30T22:47:26Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "trustly",
+  "title": "Data Governance Lead",
+  "url": "https://jobs.ashbyhq.com/trustly/4a32aed3-8f01-4f1a-8c57-c947d967a632",
+  "apply_url": "",
+  "note": "relaxed title re-screen 2026-11-30 22:55Z",
+  "dropped": "review 2026-11-30: data-governance role, not engineering",
+  "id": "338c2ecf4b23",
+  "added": "2026-11-30T22:46:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "aurora-operations-inc",
+  "title": "Director, People Technology",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/8183241c-42df-4b30-a76a-5beed1c0e9c9",
+  "apply_url": "",
+  "note": "relaxed title re-screen 2026-11-30 22:55Z",
+  "dropped": "review 2026-11-30: internal HR / people-systems (IT) role",
+  "id": "37818af51a75",
+  "added": "2026-11-30T22:46:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "socure",
+  "title": "Head of Data Science, Compliance Products",
+  "url": "https://jobs.ashbyhq.com/socure/ab418664-d561-4939-b490-f54886b4dc04",
+  "apply_url": "",
+  "note": "relaxed title re-screen 2026-11-30 22:55Z",
+  "dropped": "review 2026-11-30: data science role (excluded); hub-based hybrid",
+  "id": "964704e7ce66",
+  "added": "2026-11-30T22:46:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "fluidstack",
+  "title": "Technical Accounting & Financial Reporting, Senior Manager",
+  "url": "https://jobs.ashbyhq.com/fluidstack/8c475952-8a8d-44d0-8816-177262a29b0f",
+  "apply_url": "",
+  "note": "relaxed title re-screen 2026-11-30 22:55Z",
+  "dropped": "review 2026-11-30: accounting role, not engineering",
+  "id": "05609c27f8f8",
+  "added": "2026-11-30T22:46:55Z",
+  "sent": []
  }
 ]
