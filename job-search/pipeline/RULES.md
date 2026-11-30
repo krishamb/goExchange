@@ -74,7 +74,8 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
   every few hours; add tenants found on other boards (host + CX site number) to orc_tenants.json.
 - `workday.py <tag> [days]`: Workday career sites in wd_tenants.json (84 recovered from git history; skip flags for
   never-apply / consulting / law / staffing tenants), US business hours; WD_DAYS=1 for same-day re-sweeps. The
-  `myworkdayjobs.com` key in blocks.json pauses every tenant; the first refusal pauses them all 24 h.
+  `myworkdayjobs.com` key in blocks.json pauses every tenant; the first refusal pauses them all 24 h. At most TWO
+  passes per day (one 7-day pass + one WD_DAYS=1 re-check), 2 s apart: the 4th pass in ~10 h drew a 429 (2026-11-30 02:1xZ).
 - `sr.py <tag> [days]`: SmartRecruiters companies in sr_companies.json (no bot: rows go to the Apply Myself file), every few hours.
 - `yc.py <tag> [days]`: public ycombinator.com/jobs pages (SF, remote, all; never signed in), a few times a day; rows
   without a known employer board go to the Apply Myself file (the applicant applies with their own YC account).
