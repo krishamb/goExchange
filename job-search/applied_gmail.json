@@ -6103,7 +6103,9 @@
    "roles": [
     "Staff Software Engineer, Traffic",
     "Engineering Manager, Advertiser Experience"
-   ]
+   ],
+   "rejected": true,
+   "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward"
   },
   "doordashusa": {
    "name": "DoorDash USA",
@@ -16849,7 +16851,8 @@
    "count": 1,
    "roles": [
     "Principal Software Engineer, AI"
-   ]
+   ],
+   "status": "role closed 2026-11-30 (Principal Software Engineer, AI): Salesloft closed the role before review (shift in hiring priorities); not a decision on the applicant"
   },
   "sambanova": {
    "name": "SambaNova",

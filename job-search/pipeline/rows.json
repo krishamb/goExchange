@@ -999,5 +999,17 @@
   "id": "9ff4dd2d5c7a",
   "added": "2026-11-30T08:16:48Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ClickHouse",
+  "title": "Senior Software Engineer - Cloud Infrastructure",
+  "url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da",
+  "apply_url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da/application",
+  "note": "Posted 2026-11-30 (Ashby); remote, United States (also Canada); $150K-$230K + equity. Cloud Platform Infrastructure team: multi-cloud (AWS / GCP / Azure) platform for ClickHouse Cloud; helps lead the new US side of the team.",
+  "id": "1ba5117f865a",
+  "added": "2026-11-30T14:31:47Z",
+  "sent": []
  }
 ]

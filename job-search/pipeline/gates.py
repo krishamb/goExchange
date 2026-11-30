@@ -85,10 +85,11 @@ def same_role(a, b):
     return bool(wa and wb) and (wa == wb or len(wa & wb) / max(1, len(wa | wb)) >= 0.8)
 
 def prior(company):
-    hits = []
-    for f in (norm, key):
-        hits += LEDGER.get(f(company), [])
-    roles = [r for v in hits for r in (v.get("roles") or [])]
+    hits, seen = [], set()
+    for f in (norm, key):   # one ledger entry is indexed under several name variants: count it once
+        for v in LEDGER.get(f(company), []):
+            if id(v) not in seen: seen.add(id(v)); hits.append(v)
+    roles = list(dict.fromkeys(r for v in hits for r in (v.get("roles") or [])))
     return {"entries": len(hits), "roles": roles, "count": max([v.get("count") or 0 for v in hits] or [0])}
 
 _SLUGRX = re.compile(r"(?:jobs\.ashbyhq\.com|jobs\.lever\.co|(?:job-)?boards\.greenhouse\.io)/([A-Za-z0-9%._-]+)", re.I)
