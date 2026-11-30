@@ -25,6 +25,9 @@ VC_ADDED = ["jobs.sapphireventures.com", "jobs.lererhippeau.com", "jobs.madrona.
             "jobs.g2vp.com", "jobs.fprimecapital.com", "jobs.stripes.co", "jobs.oakhcft.com", "jobs.capitalfactory.com", "jobs.jumpcrypto.com",
             "jobs.nfx.com", "jobs.underscore.vc", "jobs.glasswing.vc", "jobs.ironspring.com", "jobs.lightbank.com", "jobs.trinityventures.com",
             "jobs.uncorkcapital.com", "jobs.signalfire.com"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
+try: VC_EXTRA = json.load(open(os.path.join(HERE, "getro_boards_extra.json")))   # 76 boards found by the VC-board agent 2026-11-30
+except Exception: VC_EXTRA = []
+VC_ADDED = VC_ADDED + [b for b in VC_EXTRA if b not in VC_ADDED]   # exempt from the old-pipeline cutoff, like VC_ADDED
 BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + VC_ADDED + CRYPTO)).split(",") if b]
 QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead").split(",")   # single words (multi-word queries act as exact phrases)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
