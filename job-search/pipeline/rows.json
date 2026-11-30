@@ -1083,5 +1083,29 @@
   "id": "77838cb7d32e",
   "added": "2026-11-30T18:32:55Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Lucky 21",
+  "title": "Senior Laravel and AWS Engineer",
+  "url": "https://builtin.com/job/senior-laravel-and-aws-engineer/12608610",
+  "note": "Posted 2026-11-30 (Built In); fully remote (US); pay not stated. Apparel marketplace agency (Amazon / Walmart): one senior engineer takes over its in-house Laravel / PHP ERP (~600K lines) and AWS stack from the departing builder. Apply through Built In (your own sign-in); no separate employer job board found.",
+  "id": "b15ace8fd31a",
+  "added": "2026-11-30T19:34:03Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Standard Bots",
+  "title": "Staff Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/StandardBots/ac00a37d-d8ce-41f7-b062-debe8dff496d",
+  "dropped": "2026-11-30: Bay Area customer site for 9-12 months, then the SDK / API team with NYC onboarding and NYC trips every 1-2 months (NYC-based); recorded so the hourly sweep stops re-listing it",
+  "id": "fe8bf92241ad",
+  "added": "2026-11-30T19:34:03Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
