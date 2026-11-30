@@ -998,7 +998,9 @@
   "note": "Posted 2026-11-30 (Built In); remote US (hybrid only within 35 miles of Burlington / Durham, NC); $180K-$220K. Leads multiple engineering teams: enterprise platforms, cloud-native modernization, AI-enabled products. Workday (bot): the link opens Labcorp's Workday search for the title. One earlier Labcorp application (2026-10-08, role not recorded).",
   "id": "9ff4dd2d5c7a",
   "added": "2026-11-30T08:16:48Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
  },
  {
   "route": "one_click",
@@ -1010,7 +1012,9 @@
   "note": "Posted 2026-11-30 (Ashby); remote, United States (also Canada); $150K-$230K + equity. Cloud Platform Infrastructure team: multi-cloud (AWS / GCP / Azure) platform for ClickHouse Cloud; helps lead the new US side of the team.",
   "id": "1ba5117f865a",
   "added": "2026-11-30T14:31:47Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
  },
  {
   "route": "one_click",
@@ -1022,7 +1026,9 @@
   "note": "Posted 2026-11-30 (Ashby); hybrid, San Francisco (or New York); $250K-$378K. Open-banking payments company (Pay by Bank); senior staff IC on the machine learning platform.",
   "id": "104fc0d51f8c",
   "added": "2026-11-30T16:29:26Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
  },
  {
   "route": "one_click",
@@ -1034,6 +1040,36 @@
   "note": "Posted 2026-11-30 (Ashby); hybrid, San Francisco Bay Area (or Austin); $165K-$250K + equity. AI sales-dialing platform; product platform team.",
   "id": "8071a998a0b7",
   "added": "2026-11-30T16:29:26Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Salient",
+  "title": "Head of Engineering",
+  "url": "https://jobs.ashbyhq.com/salient/5a4ebb2f-4438-4d40-b63a-1be174612b39",
+  "apply_url": "https://jobs.ashbyhq.com/salient/5a4ebb2f-4438-4d40-b63a-1be174612b39/application",
+  "note": "Posted 2026-11-24 (Ashby); on-site, SF headquarters; $350K-$450K + equity. AI agents for loan servicing, collections, compliance and disputes (banks and lenders; >20% of US auto lending); leads engineering across five products. Featured in the a16z jobs newsletter 2026-11-30.",
+  "id": "4e2a579c1617",
+  "added": "2026-11-30T17:29:44Z",
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP",
+  "title": "IT Architecture Senior Specialist (multiple positions available)",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164355868-it-architecture-senior-specialist-multiple-positions-available-",
+  "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164355868-it-architecture-senior-specialist-multiple-positions-available-?oga=true",
+  "note": "Posted 2026-11-30 (SmartRecruiters, SAP America); fully remote (US); base $140.6K-$239K, total $159.8K-$271.6K. Solution-train IT architect (SAFe). The format ('multiple positions available', original posting date) looks like a green-card labor-certification ad.",
+  "id": "f74716200040",
+  "added": "2026-11-30T17:37:20Z",
+  "sent": [
+   "2026-11-30T17:37:55Z"
+  ]
  }
 ]
