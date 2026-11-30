@@ -122,7 +122,8 @@ def allow(company, title, url="", extra=()):
     if any(same_role(title, x.get("title")) for x in q): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
-    if len(set(p["roles"])) + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"
+    n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed
+    if n_applied + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"
     if level(title) in used and level(title) != "other": return False, f"level bucket '{level(title)}' already used at this company"
     return True, f"ok ({len(p['roles'])} prior)"
 

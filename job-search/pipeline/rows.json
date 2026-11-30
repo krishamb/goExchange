@@ -370,7 +370,8 @@
   "sent": [
    "2026-11-28T16:35:31Z",
    "2026-11-29T05:14:51Z"
-  ]
+  ],
+  "dropped": "2026-11-30: company cap - the Gmail ledger already counts 3 CVS Health applications (titles not all parsed)"
  },
  {
   "route": "bot_hold",

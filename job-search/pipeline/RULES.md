@@ -20,7 +20,9 @@ here, in the repository, and are committed after each change. Personal data neve
 
 ## Screening
 - Pay: the stated maximum must be at least $180K; unstated pay is fine.
-- At most 3 roles per company, each in a different level bucket; never the same role twice.
+- At most 3 roles per company, each in a different level bucket; never the same role twice. Applied roles are counted as
+  the larger of the distinct titles and the confirmation count in applied_gmail.json (many confirmations carry no title;
+  gates.allow uses both since 2026-11-30), plus every row already queued or listed.
 - Posting window: 7 days (LinkedIn / Indeed 24 h; applicant-named company lists: any open role). Use the employer
   ATS publish date; a LinkedIn or aggregator repost does not reset it.
 - Location: remote US, or SF Bay Area on-site / hybrid. No on-site / hybrid elsewhere, no NYC unless the applicant
