@@ -299,5 +299,21 @@
    "title": "ARM Server Platform I/O & Interconnect Software Architect",
    "next": "Workday after the pause; platform software (check it is not firmware / hardware); LinkedIn: Santa Clara"
   }
- ]
+ ],
+ "radar_agents_2026-11-30": {
+  "lists": "A 10 rows, B 7, C 13, D 11 (TinyFish DevOps and OpenArt GTM front-end dropped), E 2 (Heron Power x2 dropped: Scotts Valley is outside the Bay Area)",
+  "not_checked": [
+   "Hugging Face (Workable)",
+   "Genesys (genesys.com 403; Workday?)",
+   "Omilia, CloudTalk, Lucidya, Wati (Workable)",
+   "Agile Robots (Workable)",
+   "Terabase, Leap, CapeZero, SparkMeter, Station A, CVector (Workable)"
+  ],
+  "notes": [
+   "builtin.com refused WebFetch (403) for agent D; our own builtin.py requests keep working, so builtin.com is not paused for the sweep",
+   "boards-api.greenhouse.io 429 at 20:51:59Z (Greenhouse agent): paused 24 h; the next Greenhouse harvest after 2026-12-01T20:52Z",
+   "Coder Software Engineering Manager (Agentic Engineering) requires the US Eastern time zone: still dropped",
+   "Optional post-sales architect roles left out: Parloa SAP Integration Architect, Glia Solutions Architect, Netomi Senior Customer Architect"
+  ]
+ }
 }

@@ -82,5 +82,47 @@
   "code": 403,
   "at": "2026-11-30T20:55:23Z",
   "note": "403 to the radar list B agent"
+ },
+ "www.enverus.com": {
+  "until": 1796159040.4995193,
+  "code": 403,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "climatebase.org": {
+  "until": 1796159040.4995193,
+  "code": 403,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "jobs.polymer.co": {
+  "until": 1796159040.4995193,
+  "code": 403,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "battgenie.life": {
+  "until": 1796159040.4995193,
+  "code": 403,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "www.shyftpower.com": {
+  "until": 1796159040.4995193,
+  "code": 401,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "trueup.io": {
+  "until": 1796159040.4995193,
+  "code": 403,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+ },
+ "jobs.dover.com": {
+  "until": 1796159040.4995193,
+  "code": 503,
+  "at": "2026-11-30T21:04:00Z",
+  "note": "refused a radar agent 2026-11-30 ~21:00Z"
  }
 }

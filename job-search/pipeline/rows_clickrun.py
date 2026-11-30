@@ -1,0 +1,30 @@
+"""rows_clickrun.py [days=7] -> the applicant's Click Run page (Ashby / Lever) from rows.json (added 2026-11-30).
+
+Writes the live one_click rows (not dropped, not in the Gmail ledger, added in the last <days> days) as a click-run
+queue (batches/ashby_all.json format), then runs ../make_click_run.py on it: the page's START button hands the whole
+queue to the applicant's Tampermonkey filler (ashby_fill.user.js), which fills and submits each role in the
+applicant's own Chrome, paced, pausing on any CAPTCHA for the applicant. Nothing is submitted from the cloud.
+Contact details are NOT put in the page (no me.json here): the filler uses what the applicant saved in its Setup panel.
+Output: <scratchpad>/ASHBY_AUTO_<stamp>_WIN.html"""
+import calendar, json, os, re, subprocess, sys, time
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import rows as R
+days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
+cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+q = []
+for x in R.load():
+    if x["route"] != "one_click" or x.get("dropped") or x["added"] < cut or R.applied(x): continue
+    m = re.search(r"Posted (\d{4}-\d{2}-\d{2})", x.get("note") or "")
+    ts = calendar.timegm(time.strptime(m.group(1), "%Y-%m-%d")) if m else calendar.timegm(time.strptime(x["added"], "%Y-%m-%dT%H:%M:%SZ"))
+    loc = re.search(r"\); ([^;]+);", x.get("note") or "")
+    q.append({"ats": x.get("ats") or "ashby", "company": x["company"], "title": x["title"], "url": x["url"], "loc": (loc.group(1) if loc else "")[:60],
+              "posted_ts": ts, "priority": len(R._RANK) - R.rank(x["title"]), "tag": x["id"],
+              "level_rule": "relaxed (RULES.md: Senior / Staff / Principal IC and leadership all qualify)"})
+stamp = time.strftime("%Y-%m-%d_%H%MZ", time.gmtime())
+qp = os.path.join(R.SC, f"clickrun_queue_{stamp}.json"); json.dump(q, open(qp, "w"), indent=1)
+out = f"ASHBY_AUTO_{stamp}_WIN.html"
+env = dict(os.environ, ASHBY_QUEUE=qp, JOBS_DIR=R.SC, CLICK_RUN_OUT=out, MULTIROLE="1")
+env.pop("AKF_EMAIL", None); env.pop("AKF_PHONE", None); env.pop("AKF_ZIP", None)
+r = subprocess.run([sys.executable, os.path.join(HERE, "..", "make_click_run.py")], env=env, capture_output=True, text=True)
+print(r.stdout.strip(), r.stderr.strip()[-2000:])
+print(os.path.join(R.SC, out), f"({len(q)} queued)")
