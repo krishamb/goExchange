@@ -667,5 +667,17 @@
   "sent": [
    "2026-11-29T16:47:45Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Perry Street Software",
+  "title": "Senior Ruby Developer (EU/LatAm/NA)",
+  "url": "https://builtin.com/job/senior-ruby-developer-eu-latam-na/12598316",
+  "note": "Posted 2026-11-30 on Built In; remote (USA listed; North America, LatAm or EU time zones); full-time, 40 h/week; pay not stated; Ruby / Rails / Sinatra API work. No Greenhouse / Ashby / Lever board found: use Built In's Apply button (it goes to the employer).",
+  "id": "2cd0c69440d4",
+  "added": "2026-11-30T02:10:29Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
