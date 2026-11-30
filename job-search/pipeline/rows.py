@@ -29,7 +29,7 @@ def rid(x): return hashlib.sha1(((x.get("url") or "") + "|" + (x.get("company") 
 
 import re
 _RANK = [r"\b(chief|cto|ceo|cio|cdo|caio)\b|chief technology", r"\b(svp|evp|vp|vice president)\b", r"\bhead of\b|\bhead,", r"\bsenior director\b|\bsr\.? director\b",
-         r"\bdirector\b", r"\bdistinguished\b|\bfellow\b", r"\bprincipal\b|\barchitect\b", r"\bstaff\b", r"\bmanager\b|\blead\b", r"\bsenior\b|\bsr\b"]
+         r"\bdirector\b", r"\bmanager\b", r"\bdistinguished\b|\bfellow\b", r"\bprincipal\b|\barchitect\b", r"\bstaff\b", r"\blead\b", r"\bsenior\b|\bsr\b"]   # leadership (incl. managers) before ICs
 def rank(title):
     """Seniority order for the files (leadership first): 0 = chief / CTO ... 9 = senior IC, 10 = other."""
     t = (title or "").lower()
