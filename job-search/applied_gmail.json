@@ -5685,7 +5685,7 @@
     "Senior Software Development Engineer - Workforce Integrations",
     "Field CTO"
    ],
-   "status": "rejected 2026-11-24 (Field CTO): Ashby email: moving forward with other candidates"
+   "status": "rejected 2026-11-24 (Field CTO): Ashby email: moving forward with other candidates; 2026-11-30: executive recruiter requested an introductory call for the Field CTO role (interviewing)"
   },
   "dell": {
    "name": "Dell",
@@ -20750,7 +20750,9 @@
    "roles": [
     "Manager, Software Engineer (AI)",
     "Staff Software Engineer"
-   ]
+   ],
+   "rejected": true,
+   "status": "rejected 2026-11-30 (Manager, Software Engineer (AI)): Vestwell email: moving forward with other candidates"
   },
   "via": {
    "name": "Via",

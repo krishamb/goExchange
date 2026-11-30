@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "companies": [
   {
    "company": "PayJoy",
@@ -281,7 +281,7 @@
     "Kyndryl Inc."
    ],
    "since": "2026-11-13",
-   "evidence": "Workday update Nov 13 (7:47 AM PT): after a recent discussion and a hiring-team review, selected to interview for Technical Leader in OSS (R-70718, applied Nov 1); scheduling to follow. Nov 13 1:21 PM PT: invited to a 30-min virtual interview with a VP (window Thu Nov 19, 3-4 PM ET); applicant replied that 3:30-4:00 PM ET works; Nov 16 (6:40 AM PT): CONFIRMED - Thu Nov 19, 3:30-4:00 PM ET, virtual video interview (Microsoft Teams) with the hiring manager (VP, Partner); camera on; the coordinator asks the applicant to reply / accept the invitation to confirm; Nov 20 (9:30 AM PT): after the Nov 19 interview the applicant offered times for further interviews (Mon Nov 23 9 AM PT, Tue Nov 24 11:30 AM or 12 PM PT, Wed Nov 25 12 PM PT) and forwarded the thread to another Kyndryl contact. Nov 23 (7:49 AM PT): next round scheduled - 30-min video panel (three interviewers from Application Consulting and Infrastructure / Cloud Architecture) on Tue Nov 24, 1:30-2:00 PM ET (10:30-11:00 AM PT), Technical Leader in OSS (R-70718)."
+   "evidence": "Workday update Nov 13 (7:47 AM PT): after a recent discussion and a hiring-team review, selected to interview for Technical Leader in OSS (R-70718, applied Nov 1); scheduling to follow. Nov 13 1:21 PM PT: invited to a 30-min virtual interview with a VP (window Thu Nov 19, 3-4 PM ET); applicant replied that 3:30-4:00 PM ET works; Nov 16 (6:40 AM PT): CONFIRMED - Thu Nov 19, 3:30-4:00 PM ET, virtual video interview (Microsoft Teams) with the hiring manager (VP, Partner); camera on; the coordinator asks the applicant to reply / accept the invitation to confirm; Nov 20 (9:30 AM PT): after the Nov 19 interview the applicant offered times for further interviews (Mon Nov 23 9 AM PT, Tue Nov 24 11:30 AM or 12 PM PT, Wed Nov 25 12 PM PT) and forwarded the thread to another Kyndryl contact. Nov 23 (7:49 AM PT): next round scheduled - 30-min video panel (three interviewers from Application Consulting and Infrastructure / Cloud Architecture) on Tue Nov 24, 1:30-2:00 PM ET (10:30-11:00 AM PT), Technical Leader in OSS (R-70718).; interviewed Nov 24 (panel, Technical Leader in OSS); Nov 30: the applicant asked for an update and the recruiter is checking with the hiring manager (Kyndryl applications closed Nov 27 - Dec 9)"
   },
   {
    "company": "Zeta Global",
@@ -318,6 +318,12 @@
    ],
    "since": "2026-11-23",
    "evidence": "Nov 23 (10:02 AM PT): phone-interview invitation and confirmation for Director of AI Transformation & Digital Patient Experience - 30-min recruiter phone screen on Wed Dec 3, 11:30 AM-12:00 PM PT (they call the number on the resume; the email asks for a reply confirming receipt)."
+  },
+  {
+   "company": "Delinea",
+   "aliases": [],
+   "since": "2026-11-30",
+   "evidence": "Nov 30 (10:02 AM PT): Delinea's executive recruiter asked for availability for an introductory phone call about the Field CTO role (Ashby availability link); this follows an Ashby email of Nov 24 that had said moving forward with other candidates"
   }
  ]
 }
