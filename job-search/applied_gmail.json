@@ -2714,7 +2714,8 @@
    "roles": [
     "Staff Software Development Engineer"
    ],
-   "count": 1
+   "count": 1,
+   "status": "closed 2026-11-30 (Staff Software Development Engineer): BeyondTrust via Greenhouse: position filled (not a turn-down of the applicant)"
   },
   "bigcommerce": {
    "name": "BigCommerce",
@@ -7676,7 +7677,7 @@
     "Senior Software Engineer, Backend"
    ],
    "count": 2,
-   "status": "rejected 2026-11-04 (Director, Financial Systems & Transformation): email: decided to not move forward"
+   "status": "rejected 2026-11-04 (Director, Financial Systems & Transformation): email: decided to not move forward; closed 2026-11-30 (Senior Staff Software Engineer, Partner Integrations): role closed, not moving forward (Flex email)"
   },
   "flexera": {
    "name": "Flexera",
@@ -27539,7 +27540,9 @@
    "count": 1,
    "roles": [
     "Sr. Director, Technical Support"
-   ]
+   ],
+   "rejected": true,
+   "status": "rejected 2026-11-30 (Sr. Director, Technical Support): Corelight via Greenhouse: profile not selected to move forward"
   },
   "deangelisdiamond": {
    "name": "DeAngelis Diamond",
