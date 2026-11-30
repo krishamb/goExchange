@@ -72,6 +72,36 @@ def main():
         for rt in ("one_click", "apply_myself", "bot_hold"):
             live = [x for x in R if x["route"] == rt and not x.get("dropped")]
             print(f"{rt}: {sum(1 for x in live if not x['sent'])} unsent / {len(live)} total ({sum(1 for x in R if x['route'] == rt and x.get('dropped'))} dropped)")
+    elif cmd == "check":
+        # Mark rows whose posting has closed on the employer's Ashby / Lever / Greenhouse board (Workday and others: not checked).
+        import re, urllib.error, urllib.request
+        days = float(sys.argv[2]) if len(sys.argv) > 2 else 7
+        cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+        boards, stop, n_chk, closed = {}, set(), 0, []
+        def get(u):
+            time.sleep(1)
+            return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+        for x in R:
+            if x.get("dropped") or x["added"] < cut: continue
+            u = x.get("url") or ""
+            m_a = re.search(r"jobs\.ashbyhq\.com/([^/?#]+)/([0-9a-f-]{36})", u); m_l = re.search(r"jobs\.lever\.co/([^/?#]+)/([0-9a-f-]{36})", u)
+            m_g = re.search(r"(?:job-)?boards\.greenhouse\.io/([^/?#]+)/jobs/(\d+)", u)
+            ats = "ashby" if m_a else "lever" if m_l else "greenhouse" if m_g else ""
+            if not ats or ats in stop: continue
+            try:
+                if m_a:
+                    slug = m_a.group(1)
+                    if slug not in boards: boards[slug] = {j.get("id") for j in get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}").get("jobs", [])}
+                    live = m_a.group(2) in boards[slug]
+                elif m_l: get(f"https://api.lever.co/v0/postings/{m_l.group(1)}/{m_l.group(2)}"); live = True
+                else: get(f"https://boards-api.greenhouse.io/v1/boards/{m_g.group(1)}/jobs/{m_g.group(2)}"); live = True
+            except urllib.error.HTTPError as e:
+                if e.code == 404: live = False
+                else: stop.add(ats); print(f"  {ats}: HTTP {e.code}, not checked further"); continue
+            except Exception: continue
+            n_chk += 1
+            if not live: x["dropped"] = f"closed on the employer {ats} board (checked {NOW})"; closed.append(f"{x['company']} | {x['title']}")
+        save(R); print(f"check: {n_chk} postings checked, {len(closed)} closed"); [print("  closed:", c) for c in closed]
     elif cmd == "build":
         mode = sys.argv[2] if len(sys.argv) > 2 else "new"; days = float(sys.argv[3]) if len(sys.argv) > 3 else 7
         cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
@@ -80,6 +110,14 @@ def main():
         pick.sort(key=lambda x: (rank(x.get("title")), (x.get("company") or "").lower()))   # leadership first
         oc = [x for x in pick if x["route"] == "one_click"]; am = [x for x in pick if x["route"] == "apply_myself"]; bh = [x for x in pick if x["route"] == "bot_hold"]
         what = "New roles since the last file" if mode == "new" else f"Open roles from the last {days:g} days"
+        if os.environ.get("ROWS_ONE", "1") == "1":   # applicant 2026-11-29 ~8:33 PM PST: "Please put everything in one" -> ONE file
+            p = os.path.join(SC, f"ALL_ROLES_{stamp}.html")
+            open(p, "w").write(page(f"All open roles, {stamp[:10]}", what + ". One list: one-click roles first (Ashby / Lever: open the application and submit), then roles to apply"
+                                    " to on the employer's site, then the Greenhouse / Workday roles the bots will submit once your private files are back (apply"
+                                    " yourself now if you prefer). Leadership roles first within each section.",
+                                    [("One-click (Ashby / Lever)", oc, "Open the application"), ("Apply on the employer's site", am, "Open the posting"),
+                                     ("Bot lanes: Greenhouse / Workday (apply yourself now, or wait for the bots)", bh, "Open the posting")])); paths.append(p)
+            oc = am = bh = []
         if oc:
             p = os.path.join(SC, f"ONE_CLICK_{stamp}.html")
             open(p, "w").write(page(f"One-click roles, {stamp[:10]}", what + " (Ashby / Lever: open the application and submit).", [("One-click", oc, "Open the application")])); paths.append(p)
@@ -88,7 +126,7 @@ def main():
             open(p, "w").write(page(f"Apply Myself, {stamp[:10]}", what + ". Roles waiting for a bot are listed last; the bots resume once the private files are back.",
                                     [("Apply myself", am, "Open the posting"), ("Waiting for a bot (or apply yourself)", bh, "Open the posting")])); paths.append(p)
         json.dump({"at": NOW, "mode": mode, "ids": [x["id"] for x in pick], "paths": paths}, open(LAST, "w"))
-        print(f"build {mode}: one_click {len(oc)} | apply_myself {len(am)} | bot_hold {len(bh)}")
+        print(f"build {mode}: rows {len(pick)} (one_click {sum(1 for x in pick if x['route'] == 'one_click')} | apply_myself {sum(1 for x in pick if x['route'] == 'apply_myself')} | bot_hold {sum(1 for x in pick if x['route'] == 'bot_hold')})")
         for p in paths: print(p)
     elif cmd == "mark-sent":
         b = json.load(open(LAST)); ids = set(b["ids"]); n = 0

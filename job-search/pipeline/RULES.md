@@ -56,6 +56,14 @@ here, in the repository, and are committed after each change. Personal data neve
 - Salary answer, when asked: "$220,000 - $350,000 (negotiable, depending on scope)".
 - Before every commit: no email addresses and no phone numbers in the diff.
 
+## Files (applicant 2026-11-29 ~8:33 PM PST: "Please put everything in one")
+- Send ONE combined file (rows.py build ... writes ALL_ROLES_<stamp>.html): one-click (Ashby / Lever) first, then roles to apply on
+  the employer's site, then the Greenhouse / Workday bot-lane roles (listed so the applicant can apply now while the bots
+  wait for the private files). Leadership first in each section. Run `rows.py check` first (drops postings closed on
+  Ashby / Lever / Greenhouse). The 9 PM file is `rows.py build all 7`; between 9 PM files, `build new` at 5+ new rows.
+- The applicant did not apply anywhere from Thanksgiving (2026-11-26) through 2026-11-29 and asked us to apply directly as
+  much as possible: the bots are ready (job-search/tools) but need the private files back (see Private files).
+
 ## Sweep tools (pipeline/, rebuilt 2026-11-28)
 Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py add`.
 - `harvest.py <tag> [days] [ats]`: Ashby / Lever every check-in; Greenhouse every other hour (`gh_last` in blocks.json).
