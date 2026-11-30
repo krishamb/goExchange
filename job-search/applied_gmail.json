@@ -3012,12 +3012,13 @@
    "dates": [
     "2026-10-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Sr Platform Engineer, ML Infrastructure",
-    "Director of Engineering, See & Scout"
+    "Director of Engineering, See & Scout",
+    "Sr Robotics Software Manager, Perception"
    ],
-   "status": "rejected 2026-10-20 (Director of Engineering, See & Scout); rejected 2026-11-06 (Sr Platform Engineer, ML Infrastructure): Greenhouse email: not moving forward (decline)"
+   "status": "rejected 2026-10-20 (Director of Engineering, See & Scout); rejected 2026-11-06 (Sr Platform Engineer, ML Infrastructure): Greenhouse email: not moving forward (decline); rejected 2026-11-30 (Sr Robotics Software Manager, Perception): Greenhouse email: not moving forward"
   },
   "blueshieldofcalifornia": {
    "name": "Blue Shield of California",
@@ -27878,6 +27879,18 @@
    "roles": [
     "VP of Engineering"
    ]
+  },
+  "mindrobotics": {
+   "name": "Mind Robotics",
+   "dates": [
+    "2026-11-30"
+   ],
+   "count": 1,
+   "roles": [
+    "Tech Lead, Robotics Runtime & Middleware"
+   ],
+   "via": "Ashby email 2026-11-30 (position closed)",
+   "status": "closed 2026-11-30 (Tech Lead, Robotics Runtime & Middleware): Ashby email: position closed (not a turn-down)"
   }
  }
 }
