@@ -178,5 +178,90 @@
    "Prolific Director of AI Research (research; SF / NY / London hub commuting, $275K-$400K)",
    "Coder Software Engineering Manager, Agentic Engineering (US Eastern time zone required, $171K-$269K)"
   ]
+ },
+ "linkedin_resolve_2026-11-30": [
+  {
+   "company": "Cargill",
+   "title": "Director, AI Platform",
+   "next": "Workday after the pause (Mon 6:16 PM PT); LinkedIn: Atlanta, remote-labeled"
+  },
+  {
+   "company": "Lantheus",
+   "title": "Director, Head of IT - Data, Analytics, Information Management",
+   "next": "find the employer posting (LinkedIn: United States, remote)"
+  },
+  {
+   "company": "The D. E. Shaw Group",
+   "title": "Head of Engineering & AI, Healthcare RCM Platform",
+   "next": "financial firm: remote or Bay Area only; LinkedIn: New York, remote-labeled; verify on deshaw.com"
+  },
+  {
+   "company": "Regeneron",
+   "title": "VP Enterprise Data & Information Management",
+   "next": "employer posting (Workday?); LinkedIn: Tarrytown NY, remote-labeled"
+  },
+  {
+   "company": "Johnson & Johnson Innovative Medicine",
+   "title": "Director, Physical AI for Autonomous Discovery",
+   "next": "Workday after the pause; LinkedIn: Spring House PA, remote-labeled"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Director, Commercial AI Orchestration Architect",
+   "next": "employer posting; LinkedIn: Princeton NJ, remote-labeled"
+  },
+  {
+   "company": "SAP",
+   "title": "Expert Development Architect - Data & AI Platforms",
+   "next": "jobs.sap.com is script-rendered: find the posting (Palo Alto); LinkedIn 2026-11-29"
+  },
+  {
+   "company": "Trossen Robotics",
+   "title": "Head of Cloud Engineering",
+   "next": "no Ashby / Lever / Greenhouse board: find the ATS; LinkedIn: Downers Grove IL, remote-labeled"
+  },
+  {
+   "company": "ETS",
+   "title": "Chief Technology Officer - Khan TED Institute",
+   "next": "employer posting; LinkedIn: New York, remote-labeled (NYC hybrid = drop)"
+  },
+  {
+   "company": "7-Eleven",
+   "title": "Senior Manager - AI",
+   "next": "employer posting (Workday?); LinkedIn: Irving TX, remote-labeled"
+  },
+  {
+   "company": "LPL Financial",
+   "title": "Principal AI Architect",
+   "next": "Workday lpl tenant after the pause; financial institution: remote or Bay Area only"
+  },
+  {
+   "company": "The Andersons, Inc.",
+   "title": "Enterprise Architect, Digital & AI",
+   "next": "employer posting; LinkedIn: Maumee OH, remote-labeled"
+  }
+ ],
+ "linkedin_dropped_2026-11-30": [
+  "Fannie Mae Senior Director - Internal Audit (audit, not engineering)",
+  "Archer ML Scientist - VP (research)",
+  "Chery America AI Lab via a Chinese consulting firm (recruiter)",
+  "ACI Worldwide Sr Dir Product (product)",
+  "The Judge Group (staffing)",
+  "JPMorganChase Agentic AI Director of Software Engineering (not among JPMC's newest Oracle postings; Columbus OH; financial institution rule)",
+  "Runpod Software Engineer (Full-Stack) - Mid to Senior Level (harvest; mid-level)"
+ ],
+ "ninepm_2026-11-29": {
+  "tally_submitted": 0,
+  "note": "applicant confirmed no applications Thanksgiving through 2026-11-29; bots blocked on the private files",
+  "files_sent": [
+   "04:58 AM one-click (3) + apply myself (5)",
+   "08:47 AM apply myself (11 Workday)",
+   "08:40 PM ALL_ROLES (40)",
+   "08:53 PM ALL_ROLES (56, radar list included) = tonight's file"
+  ],
+  "linkedin": "1 search (query 3, US remote AI leadership): 60 cards, 18 kept -> 6 dropped, 12 to resolve (most on Workday, paused to 2026-12-01T02:16Z)",
+  "workday": "paused (429 at 2026-11-30T02:16Z)",
+  "workable": "paused (429, radar agent)",
+  "himalayas": "paused (403)"
  }
 }
