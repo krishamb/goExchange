@@ -1107,5 +1107,53 @@
   "added": "2026-11-30T19:34:03Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Beacon AI",
+  "title": "Staff Software Engineer, Cloud Infrastructure",
+  "url": "https://jobs.ashbyhq.com/beaconai/c81f550c-4825-40f6-92a8-5b578637df6a",
+  "apply_url": "https://jobs.ashbyhq.com/beaconai/c81f550c-4825-40f6-92a8-5b578637df6a/application",
+  "note": "Posted 2026-11-30 (Ashby); hybrid, San Carlos (3+ days on site); $215K-$235K + equity (L6). AI platform for aviation (airlines, DoD contracts); U.S. persons only (export control), no clearance stated.",
+  "id": "7ecc73d2f46a",
+  "added": "2026-11-30T20:47:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Beacon AI",
+  "title": "Senior Software Engineer, Cloud Infrastructure",
+  "url": "https://jobs.ashbyhq.com/beaconai/b3ff338b-f264-4624-a414-27730e0dc04b",
+  "apply_url": "https://jobs.ashbyhq.com/beaconai/b3ff338b-f264-4624-a414-27730e0dc04b/application",
+  "note": "Posted 2026-11-30 (Ashby); hybrid, San Carlos (3+ days on site); $173K-$215K + equity (L4-L5). Same team as the Staff role; U.S. persons only (export control).",
+  "id": "ed0dfb845bd9",
+  "added": "2026-11-30T20:47:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Xona Space Systems",
+  "title": "Sr. Data Engineer",
+  "url": "https://jobs.ashbyhq.com/xona-space/7787cec5-d82e-4b61-bf15-53859582e411",
+  "apply_url": "https://jobs.ashbyhq.com/xona-space/7787cec5-d82e-4b61-bf15-53859582e411/application",
+  "note": "Posted 2026-11-30 (Ashby); on-site, Burlingame; $140K-$200K + equity. LEO satellite navigation (PNT) company; U.S. persons only (export control).",
+  "id": "c4298f06fee9",
+  "added": "2026-11-30T20:47:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Clearlink",
+  "title": "Senior Software Engineer, Wordpress",
+  "url": "https://builtin.com/job/senior-software-engineer-wordpress/12609067",
+  "note": "Posted 2026-11-30 (Built In); remote (US, outside Utah); pay not stated. Owns high-traffic WordPress properties: PHP / WordPress plus TypeScript, React, Node.js, Go, Postgres / MySQL; day-to-day engineering leadership. Apply through Built In (your sign-in); no separate employer board found.",
+  "id": "5c7ac6756efe",
+  "added": "2026-11-30T20:47:34Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
