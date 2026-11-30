@@ -232,7 +232,13 @@
   "Lantheus Director, Head of IT - Data, Analytics, Information Management (employer posting dated 2026-09-04 per Built In; LinkedIn repost)",
   "D. E. Shaw Head of Engineering & AI, Healthcare RCM Platform (deshaw.com lists New York only; financial firm: remote or Bay Area only)",
   "SAP Expert Development Architect - Data & AI Platforms (listed on aggregators since ~2026-09-28; jobs.sap.com refused 403, paused 24 h; LinkedIn repost)",
-  "The Andersons Enterprise Architect, Digital & AI (aggregators: Maumee OH in person, $120K-$145K)"
+  "The Andersons Enterprise Architect, Digital & AI (aggregators: Maumee OH in person, $120K-$145K)",
+  "High Country Search Group (staffing)",
+  "Fonzi AI Staff Software Engineer (hiring marketplace for unnamed clients)",
+  "MeeBoss / Prestige Workforce Solutions (staffing)",
+  "Peregrine Staff Software Engineer, Platform (Greenhouse first published 2026-11-19: outside 7 days)",
+  "Archer Staff Software Engineer, Full Stack (Greenhouse 2026-07-24)",
+  "DigitalOcean Staff Engineer, Inference Optimizations (Greenhouse 2026-07-23)"
  ],
  "ninepm_2026-11-29": {
   "tally_submitted": 0,
@@ -266,5 +272,32 @@
   "Standard Bots Staff Forward Deployed Engineer (Ashby 2026-11-30, $215K-$275K; on-site at a Bay Area customer 5 days a week for 9-12 months, then the SDK / API team with NYC onboarding and NYC trips every 1-2 months: NYC-based)",
   "EQL Tech Staff Software Engineer (Built In 2026-11-30; EQL Tech is a recruiter placing for Planoly; staffing excluded; no Planoly board found)",
   "Delinea / Kyndryl: interviewing (no new rows); Vestwell rejected 2026-11-30"
+ ],
+ "linkedin_resolve_2026-11-30b": [
+  {
+   "company": "Rapid7",
+   "title": "Principal AI Engineer - Agent Memory & Context Engineering",
+   "next": "find the employer posting (no Ashby / Lever / Greenhouse board; likely Workday after the pause); LinkedIn: San Francisco"
+  },
+  {
+   "company": "Innovaccer",
+   "title": "Principal Software Engineer (Artificial Intelligence)",
+   "next": "find the employer posting (Lever 404); LinkedIn: San Francisco"
+  },
+  {
+   "company": "Rippling",
+   "title": "Staff Software Engineer - Fintech AI",
+   "next": "Rippling's own ATS (ats.rippling.com/rippling/jobs); LinkedIn: San Francisco"
+  },
+  {
+   "company": "Omnissa",
+   "title": "Staff Software Engineer",
+   "next": "Workday after the pause; LinkedIn: Mountain View"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "ARM Server Platform I/O & Interconnect Software Architect",
+   "next": "Workday after the pause; platform software (check it is not firmware / hardware); LinkedIn: Santa Clara"
+  }
  ]
 }

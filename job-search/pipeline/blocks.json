@@ -70,5 +70,17 @@
   "code": 429,
   "at": "2026-11-30T20:51:59Z",
   "note": "429 to the Greenhouse board-discovery agent (47th probe) at 20:51:59Z; this API host paused 24 h"
+ },
+ "www.genesys.com": {
+  "until": 1796158320,
+  "code": 403,
+  "at": "2026-11-30T20:52:00Z",
+  "note": "403 to the radar list B agent"
+ },
+ "omilia.com": {
+  "until": 1796158523,
+  "code": 403,
+  "at": "2026-11-30T20:55:23Z",
+  "note": "403 to the radar list B agent"
  }
 }

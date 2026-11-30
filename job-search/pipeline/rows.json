@@ -1349,5 +1349,101 @@
   "id": "b58cff59cc99",
   "added": "2026-11-30T20:59:09Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Giga",
+  "title": "Staff Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/GigaML/16876587-6ea6-4312-bf38-f62de6941626",
+  "apply_url": "https://jobs.ashbyhq.com/GigaML/16876587-6ea6-4312-bf38-f62de6941626/application",
+  "note": "Posted 2025-10-11 (ashby); onsite, San Francisco; $290K \u2013 $400K. Staff IC on agent infrastructure: system architecture, technical strategy, cross-team projects (Python/TS, AWS, K8s). Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "2ae77bfeb0b0",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Giga",
+  "title": "Senior Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/GigaML/0356bbca-0bc4-4463-8ca6-ea2db04c0d83",
+  "apply_url": "https://jobs.ashbyhq.com/GigaML/0356bbca-0bc4-4463-8ca6-ea2db04c0d83/application",
+  "note": "Posted 2025-10-14 (ashby); onsite, San Francisco; $200K \u2013 $350K. Senior backend on AI customer-support agents: ClickHouse analytics rewrite, hallucination detection, browser-use agent. Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "42159b0374d0",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sierra",
+  "title": "Engineering Manager, Agent",
+  "url": "https://jobs.ashbyhq.com/Sierra/2dee25a0-a0c1-425e-b67a-9d49fc821369",
+  "apply_url": "https://jobs.ashbyhq.com/Sierra/2dee25a0-a0c1-425e-b67a-9d49fc821369/application",
+  "note": "Posted 2026-08-11 (ashby); onsite, New York, NY / San Francisco, CA; $280K \u2013 $410K. Agent Engineering EM: IC for first 3-6 months, then builds and leads a team shipping production AI agents for enterprises. Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "44e89bde8413",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sierra",
+  "title": "Healthcare Integrations Architect",
+  "url": "https://jobs.ashbyhq.com/Sierra/97ca0c70-f371-4167-9908-2adca3464b8d",
+  "apply_url": "https://jobs.ashbyhq.com/Sierra/97ca0c70-f371-4167-9908-2adca3464b8d/application",
+  "note": "Posted 2026-09-11 (ashby); onsite, San Francisco, CA / New York, NY; $150K \u2013 $290K. Agent Engineering (healthcare): designs EHR integrations and data flows for healthcare AI agents through go-live; customer-facing. Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "7073a99a7244",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Bland",
+  "title": "Senior Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/bland/a3a383e0-9c15-4777-a95b-536cb8c1174c",
+  "apply_url": "https://jobs.ashbyhq.com/bland/a3a383e0-9c15-4777-a95b-536cb8c1174c/application",
+  "note": "Posted 2026-03-25 (ashby); onsite, San Francisco; $120K \u2013 $200K. Infra for AI phone agents: Kubernetes distributed systems, real-time voice, ML inference serving, SIP telephony; workplace not stated (SF-based). Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "bc1d87390550",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Neuron7.ai",
+  "title": "Vice President of Engineering",
+  "url": "https://jobs.lever.co/neuron7/4f73e60c-fab8-4055-acec-3d2d68da615a",
+  "apply_url": "https://jobs.lever.co/neuron7/4f73e60c-fab8-4055-acec-3d2d68da615a/apply",
+  "note": "Posted 2026-08-11 (lever); remote, US-Remote (Lever location: Bay Area); pay not stated. Leads and scales the global engineering org (US + Bengaluru) for an AI/GenAI service-resolution SaaS platform. Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "d91a6fda539c",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Neuron7.ai",
+  "title": "Solution Architect \u2013 AI / GenAI (Salesforce / ServiceNow)",
+  "url": "https://jobs.lever.co/neuron7/e5916841-0cde-40e1-95b2-ac4ad8786e25",
+  "apply_url": "https://jobs.lever.co/neuron7/e5916841-0cde-40e1-95b2-ac4ad8786e25/apply",
+  "note": "Posted 2026-05-25 (lever); remote, Bay Area / US remote (also open in India); pay not stated. Engineering dept: designs RAG/LLM solutions integrated into Salesforce/ServiceNow field-service workflows; India/US remote. Source: applicant's On My Radar list No.312 (AI customer-service companies).",
+  "id": "32310e8c796c",
+  "added": "2026-11-30T20:59:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Rubrik",
+  "title": "Staff AI Engineer, Enterprise Agentic Systems",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (greenhouse); onsite, Palo Alto, CA; pay not stated. Data security and AI company; enterprise agentic systems team. LinkedIn lead, resolved on Rubrik's Greenhouse board. Source: LinkedIn search 2026-11-30 (Bay Area senior IC query).",
+  "id": "019cd85e7d49",
+  "added": "2026-11-30T20:59:57Z",
+  "sent": []
  }
 ]
