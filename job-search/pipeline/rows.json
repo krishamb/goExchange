@@ -4927,5 +4927,29 @@
   "sent": [
    "2026-11-30T21:21:27Z"
   ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Clubhouse",
+  "title": "\ud83d\ude80 Senior Backend Engineer, Growth",
+  "url": "https://jobs.ashbyhq.com/clubhouse/c6ed61ff-5adf-47e4-b06b-37d86097a52b",
+  "apply_url": "https://jobs.ashbyhq.com/clubhouse/c6ed61ff-5adf-47e4-b06b-37d86097a52b/application",
+  "note": "Posted 2026-11-12 (ashby); Remote, Remote (US); $225K \u2013 $260K. Clubhouse (Alpha product studio, a16z-backed); 100% remote, open across the US; growth backend, ranking and notifications. 18 days old: outside the 7-day brief, inside the 30-day Ashby/Lever window. Source: a16z portfolio sweep 2026-11-30 (30-day Ashby / Lever window).",
+  "id": "312f0b33ccfc",
+  "added": "2026-11-30T21:33:39Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Vesta",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/vesta/82f995aa-103a-486a-b7a0-a9335b036455",
+  "apply_url": "https://jobs.ashbyhq.com/vesta/82f995aa-103a-486a-b7a0-a9335b036455/application",
+  "note": "Posted 2026-11-18 (ashby); Remote, Remote; United States; $240K \u2013 $280K \u2022 Offers Equity. AI mortgage loan-origination fintech (a16z-backed); leads product engineering teams; remote-first with Bay Area and NY hubs. 12 days old: outside the 7-day brief, inside the 30-day Ashby/Lever window. Source: a16z portfolio sweep 2026-11-30 (30-day Ashby / Lever window).",
+  "id": "ce12925755c6",
+  "added": "2026-11-30T21:33:39Z",
+  "sent": []
  }
 ]
