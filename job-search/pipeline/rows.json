@@ -1757,5 +1757,89 @@
   "id": "31a6cfe2eaf6",
   "added": "2026-11-30T21:02:42Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Mudflap",
+  "title": "Sr/Staff Machine Learning Engineer, Pricing",
+  "url": "https://jobs.ashbyhq.com/mudflap/ac5820f2-147b-4e6e-b621-c8a7adac312d",
+  "apply_url": "https://jobs.ashbyhq.com/mudflap/ac5820f2-147b-4e6e-b621-c8a7adac312d/application",
+  "note": "Posted 2026-11-30 (ashby); hybrid, Palo Alto, CA; $240K \u2013 $300K + equity. Trucking fintech; owns the ML modeling and technical strategy for pricing; hybrid in Palo Alto. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "49e7555d4f28",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Shield AI",
+  "title": "Staff ML Engineer, Edge Inference",
+  "url": "https://jobs.ashbyhq.com/shield/29ed9ace-4af7-43bb-8eb9-db657395706d",
+  "apply_url": "https://jobs.ashbyhq.com/shield/29ed9ace-4af7-43bb-8eb9-db657395706d/application",
+  "note": "Posted 2026-11-30 (ashby); onsite, San Mateo, CA; $240K \u2013 $360K. Defense autonomy (Hivemind) model-rollout team; edge inference on NVIDIA Jetson; no clearance stated; 1 prior Shield AI application. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "344ed0b42d6d",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Shield AI",
+  "title": "Senior Engineer, AI Engineering (R5450)",
+  "url": "https://jobs.ashbyhq.com/shield/57573966-97d3-4831-ad54-d77b29628f4d",
+  "apply_url": "https://jobs.ashbyhq.com/shield/57573966-97d3-4831-ad54-d77b29628f4d/application",
+  "note": "Posted 2026-11-25 (ashby); remote, Remote (US); $163.2K \u2013 $244.8K. Enterprise Ops IC building internal AI-enabled solutions; remote; no clearance stated. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "ea416be513a1",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ditto",
+  "title": "Senior Engineering Manager, Fabric",
+  "url": "https://jobs.ashbyhq.com/ditto/e2fe7dd9-a56c-4f63-9b5b-26d4badb4dbb",
+  "apply_url": "https://jobs.ashbyhq.com/ditto/e2fe7dd9-a56c-4f63-9b5b-26d4badb4dbb/application",
+  "note": "Posted 2026-11-25 (ashby); remote, Remote (US: Atlanta, Washington DC, San Francisco, ..); $220K \u2013 $269K. Edge peer-to-peer data sync platform ($145M raised); remote-first, Atlanta office optional. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "84e8b63d4ee3",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Foley",
+  "title": "Principal Software Architect",
+  "url": "https://jobs.ashbyhq.com/foley/d9dadc95-12d3-41d6-9643-a2090846ed5d",
+  "apply_url": "https://jobs.ashbyhq.com/foley/d9dadc95-12d3-41d6-9643-a2090846ed5d/application",
+  "note": "Posted 2026-11-25 (ashby); remote, Remote (US; California among eligible states); $150K \u2013 $190K + bonus. Hands-on principal architect leading AI-forward product builds (writes code, guides AI coding agents). Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "27ffa87a0e2a",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Overflow",
+  "title": "Engineering Manager, Digital Payments",
+  "url": "https://jobs.ashbyhq.com/overflow/cc7bcc83-3533-442f-8bf1-bf1559191bb6",
+  "apply_url": "https://jobs.ashbyhq.com/overflow/cc7bcc83-3533-442f-8bf1-bf1559191bb6/application",
+  "note": "Posted 2026-11-30 (ashby); remote, Remote (US); Not stated. Series C giving/payments fintech for churches and nonprofits; flexible remote; offices in Los Gatos, CA and Birmingham, AL. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "d243dc96c55c",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sphere",
+  "title": "Senior Full Stack Engineer",
+  "url": "https://jobs.ashbyhq.com/sphere/93256235-de6e-45c0-9e58-d9fbdab3be8c",
+  "apply_url": "https://jobs.ashbyhq.com/sphere/93256235-de6e-45c0-9e58-d9fbdab3be8c/application",
+  "note": "Posted 2026-11-30 (ashby); onsite, San Francisco, CA (HQ); $200K \u2013 $280K + equity. AI trade/indirect-tax compliance startup; SF HQ five days in office. Source: Ashby new-board sweep 2026-11-30 (7-day window).",
+  "id": "fb8ec0416937",
+  "added": "2026-11-30T21:11:07Z",
+  "sent": []
  }
 ]
