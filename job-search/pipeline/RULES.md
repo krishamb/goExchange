@@ -103,3 +103,20 @@ reading), so harvest.py only surfaces newer postings (HARVEST_ALL=1 disables the
 ## Private files (outside the repo; must be re-provided after a container reset)
 `JOBS_DIR` (the bots default to `<scratchpad>/f`): profile.json, the resume PDFs (main, executive, architect),
 the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday sign-in) and the private rejected list.
+
+## 2026-11-30 additions (applicant goal that day: 250 applications)
+- Posting window for Ashby / Lever widened to 30 days (still-open roles) — applicant, 2026-11-30 ~1:20 PM PT ("30 days").
+  Run `HARVEST_ALL=1 python3 harvest.py <tag> 30 ashby,lever` (HARVEST_ALL drops the old-pipeline cutoff; the gates still
+  drop roles already applied to). Greenhouse / Workday / others keep the 7-day window unless the applicant widens them too.
+- Ashby / Lever go out as the applicant's **Click Run page**: `rows_clickrun.py [days]` writes
+  `<scratchpad>/ASHBY_AUTO_<stamp>_WIN.html`. Its START button hands the queue to the applicant's Tampermonkey filler
+  (job-search/ashby_fill/ashby_fill.user.js, see job-search/WINDOWS_SETUP.md), which fills and submits each form in the
+  applicant's own Chrome (their reCAPTCHA / IP), paced, pausing on any CAPTCHA. No contact details go into the page.
+  A supplemental page for roles added later: `CLICKRUN_EXCLUDE=<earlier clickrun_queue_*.json,...> python3 rows_clickrun.py`.
+  The plain one-click link list does not fill anything; always send the Click Run page for Ashby / Lever.
+- Because a Click Run submits automatically, review the titles of every wide-window batch before building it: drop devrel,
+  IT / business systems, product, data science, hardware / embedded / robotics, recruiting / sourcing, SEO / marketing,
+  US-East-Coast-only remote, and listings for unnamed clients (e.g. SignalFire "VC Backed Startups").
+- `rows_ingest.py <agent-json> <label>` routes research-agent findings into rows.json (re-gated, cap-aware).
+- boards-api.greenhouse.io answered 429 at 2026-11-30T20:51:59Z (an agent's 47th probe while 10 agents ran at once):
+  paused 24 h. Keep parallel agents off the Greenhouse API while the hourly harvest is running.

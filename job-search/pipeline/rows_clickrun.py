@@ -12,7 +12,11 @@ import rows as R
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
 q = []
+_ex = set()   # CLICKRUN_EXCLUDE=<queue.json,...>: leave out rows already on an earlier Click Run page (a supplemental page)
+for f in (os.environ.get("CLICKRUN_EXCLUDE") or "").split(","):
+    if f: _ex |= {r.get("tag") for r in json.load(open(f))}
 for x in R.load():
+    if x["id"] in _ex: continue
     if x["route"] != "one_click" or x.get("dropped") or x["added"] < cut or R.applied(x): continue
     m = re.search(r"Posted (\d{4}-\d{2}-\d{2})", x.get("note") or "")
     ts = calendar.timegm(time.strptime(m.group(1), "%Y-%m-%d")) if m else calendar.timegm(time.strptime(x["added"], "%Y-%m-%dT%H:%M:%SZ"))
