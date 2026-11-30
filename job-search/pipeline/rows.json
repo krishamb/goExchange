@@ -4965,7 +4965,9 @@
   "note": "Posted 2026-11-30 (Built In); remote / hybrid (US; Illinois office); $174K-$262K. Legal data intelligence platform (RelativityOne, AI-powered). Apply through Built In or Relativity's careers site.",
   "id": "2737f685b4c4",
   "added": "2026-11-30T21:38:01Z",
-  "sent": [],
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ],
   "apply_url": ""
  },
  {
@@ -5002,7 +5004,9 @@
   "note": "Posted 2026-11-30 (greenhouse); remote, Anywhere, USA; $190K-$210K. Legal-tech platform (AI-native, Bessemer-backed); leads US and offshore engineering teams. Also on Built In (builtin.com/job/director-engineering-law-firm-software/12613930). Source: Built In sweep b1130x.",
   "id": "80958ca944df",
   "added": "2026-11-30T22:41:12Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5014,7 +5018,9 @@
   "note": "Posted 2026-11-30 (builtin); remote, listing names Cyprus, Serbia, Armenia, Kazakhstan and USA; pay not stated. Wealth-tech / brokerage platform (financial institution; role is remote). Reports to the co-founder with Board access. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to the employer). Source: Built In sweep b1130x.",
   "id": "5346dd8aec02",
   "added": "2026-11-30T22:41:12Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5026,7 +5032,9 @@
   "note": "Posted 2026-11-30 (builtin); remote, USA; pay not stated. Cloud software for professional and financial services firms (Palo Alto HQ); senior engineering manager, 12+ years. One earlier Intapp application (role not recorded). Apply through Built In's Apply button or Intapp's careers site. Source: Built In sweep b1130x.",
   "id": "42c3841aa489",
   "added": "2026-11-30T22:41:12Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5132,7 +5140,9 @@
   "note": "Posted 2026-11-30 (builtin); remote, USA; $101K-$204K (CA scale; typical CA hire $122K-$191K). Auto / home insurer (financial institution; role is remote). Technical leadership across several agile teams; 7+ years. Apply through Built In's Apply button or Mercury's careers site. Source: Built In sweep b1130y.",
   "id": "3739e83d7b2d",
   "added": "2026-11-30T23:41:52Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5144,7 +5154,9 @@
   "note": "Posted 2026-11-30 (linkedin); San Francisco, CA (LinkedIn); pay not shown on LinkedIn. LinkedIn lead from this morning. rippling.com refused an automated lookup (403), so open the LinkedIn page and use its Apply button (it goes to Rippling's careers site). Source: LinkedIn leads resolved 23:50Z.",
   "id": "5a9163a8ba5e",
   "added": "2026-11-30T23:43:04Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5156,7 +5168,9 @@
   "note": "Posted 2026-11-30 (linkedin); San Francisco, CA (LinkedIn); pay not shown on LinkedIn. LinkedIn lead from this morning; Innovaccer has no Ashby / Lever / Greenhouse / SmartRecruiters board, so open the LinkedIn page and use its Apply button. Source: LinkedIn leads resolved 23:50Z.",
   "id": "b345202a1422",
   "added": "2026-11-30T23:43:04Z",
-  "sent": []
+  "sent": [
+   "2026-11-30T23:47:59Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5168,6 +5182,19 @@
   "note": "Posted 2026-11-02 (lever); remote, United States; $180K-$200K. Owns the system design of a new business line at a veterinary-software company; leads a three-person contractor team at first (the role itself is full-time), hands-on, AI-driven automation. Source: web-search boards sweep h1130yn.",
   "id": "1f98e91596a3",
   "added": "2026-11-30T23:43:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP IT Business Systeme",
+  "title": "IT Architecture Senior Specialist (multiple positions available)",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164355868-it-architecture-senior-specialist-multiple-positions-available-",
+  "apply_url": "",
+  "note": "SmartRecruiters sweep s1130i",
+  "dropped": "review 2026-11-30 23:48Z: internal IT architecture role (IT / business systems are excluded)",
+  "id": "76d7473bb764",
+  "added": "2026-11-30T23:47:44Z",
   "sent": []
  }
 ]
