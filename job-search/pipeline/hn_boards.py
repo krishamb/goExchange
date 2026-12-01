@@ -53,9 +53,15 @@ print(f"posts with a US-remote or Bay Area location: {len(posts)} ({sum(1 for p 
 API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "https://api.lever.co/v0/postings/{}?mode=json&limit=5",
        "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}"}
 STOP = False
+try: BLK = json.load(open(os.path.join(HERE, "blocks.json")))   # 2026-12-01: hosts paused in blocks.json are not fetched; re-run after the pause ends
+except Exception: BLK = {}
+PAUSED = {a for a, h in (("ashby", "api.ashbyhq.com"), ("lever", "api.lever.co"), ("greenhouse", "boards-api.greenhouse.io"))
+          if time.time() < float(BLK.get(h, {}).get("until", 0))}
+if PAUSED: print(f"paused (blocks.json), not looked up this run: {sorted(PAUSED)}")
 def check(a, slug, co=None):
     """True when the board exists with jobs (Greenhouse: exists and, for a guess, carries the company's name)."""
     global STOP
+    if a in PAUSED: return False
     time.sleep(1)
     try: d = get_json(API[a].format(urllib.parse.quote(urllib.parse.unquote(slug))), 30)
     except urllib.error.HTTPError as e:
