@@ -8793,7 +8793,9 @@
    "count": 2,
    "roles": [
     "Principal Data Architect (Research)"
-   ]
+   ],
+   "status": "rejected 2026-12-01 (Principal Data Architect (Research)): Grady Health via Workday: moving forward with other candidates",
+   "rejected": true
   },
   "grafana": {
    "company": "Grafana Labs",

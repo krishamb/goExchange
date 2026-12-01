@@ -5465,7 +5465,9 @@
   "note": "Posted 2026-12-01 (builtin); remote, USA; $126K-$190K. Legal data intelligence platform (RelativityOne). Relativity's Staff Software Engineer role is already on your list (different level). Apply through Built In or Relativity's careers site. Source: Built In b1201j.",
   "id": "f87228c0f427",
   "added": "2026-12-01T09:58:45Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T14:11:15Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5477,7 +5479,9 @@
   "note": "Posted 2026-12-01 (ashby); Palo Alto (SF Bay Area); pay not stated. AI-native autonomous contract-manufacturing plants. Backend / data role: builds the event-driven services behind quotes, orders, inventory, purchasing and invoicing (versioned contracts, shared event log, warehouse pipelines), not a packaged-ERP configuration job. Source: Ashby sweep h1201k.",
   "id": "ecf2b4b32c99",
   "added": "2026-12-01T11:05:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T14:11:15Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5489,6 +5493,36 @@
   "note": "Posted 2026-12-01 (builtin); remote, USA; $187.5K-$442K. CUDA math libraries (direct sparse solvers). NVIDIA's own site is Workday (paused here until tomorrow evening): use Built In's Apply button. Source: Built In b1201l.",
   "id": "79133be3e451",
   "added": "2026-12-01T12:03:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T14:11:15Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Second Front Systems",
+  "title": "VP of Engineering",
+  "url": "https://jobs.ashbyhq.com/Second-Front-Systems/9226400a-1362-48a9-a18c-102a63276e00",
+  "apply_url": "https://jobs.ashbyhq.com/Second-Front-Systems/9226400a-1362-48a9-a18c-102a63276e00/application",
+  "note": "Posted 2026-12-01 (ashby); remote, Remote (US); $255K-$300K + equity + bonus. DevSecOps platform (Game Warden) for DoD / intelligence-community software at FedRAMP High and classified levels; partners with the CTO. U.S. citizenship required; an active Secret clearance is PREFERRED (not required). Source: sweeps 14:03Z.",
+  "id": "00af8332da90",
+  "added": "2026-12-01T14:10:53Z",
+  "sent": [
+   "2026-12-01T14:11:15Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Verra Mobility",
+  "title": "VP, International Software Delivery",
+  "url": "https://builtin.com/job/vp-international-software-delivery/12651007",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA (remote); pay not stated. Smart-mobility tech (automated enforcement, tolling): owns the international Automated Enforcement and Tolls portfolios end to end (technology, delivery, support, P&L) across APAC and Europe; reports to the SVP Software Engineering. Use Built In's Apply button. Source: sweeps 14:03Z.",
+  "id": "bd04c2f79fd3",
+  "added": "2026-12-01T14:10:53Z",
+  "sent": [
+   "2026-12-01T14:11:15Z"
+  ]
  }
 ]
