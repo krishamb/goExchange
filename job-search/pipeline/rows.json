@@ -5233,5 +5233,30 @@
   "id": "ce7c75356533",
   "added": "2026-12-01T00:49:30Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Finni Health",
+  "title": "Senior Full-Stack Software Developer",
+  "url": "https://jobs.ashbyhq.com/finni-health/4074934b-1008-4fb0-9c99-e9cf9ca32e3c",
+  "apply_url": "https://jobs.ashbyhq.com/finni-health/4074934b-1008-4fb0-9c99-e9cf9ca32e3c/application",
+  "note": "Posted 2026-11-30 (ashby); remote, US Remote; $140K-$210K. Practice-management platform for autism-therapy providers; senior full-stack engineer. Found via Built In; Finni's own Ashby board. Source: Built In b1201b (Ashby board).",
+  "id": "ef5f0b6e08ad",
+  "added": "2026-12-01T01:46:38Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "odaseva",
+  "title": "Senior Technical Architect",
+  "url": "https://jobs.lever.co/odaseva/5b5b3e9e-503c-44c8-8ee6-467cea1178f6",
+  "apply_url": "",
+  "note": "hourly sweep 2026-12-01 01:46Z",
+  "dropped": "review 2026-12-01: customer-facing pre-sales / post-sales services architect (Global Expert Services; deal expansion)",
+  "id": "daf649c64eb2",
+  "added": "2026-12-01T01:46:38Z",
+  "sent": []
  }
 ]
