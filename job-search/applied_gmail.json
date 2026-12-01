@@ -14200,7 +14200,12 @@
    "dates": [
     "2026-10-10"
    ],
-   "count": 1
+   "count": 1,
+   "roles": [
+    "Staff Fullstack Engineer"
+   ],
+   "status": "rejected 2026-12-01 (Staff Fullstack Engineer): Ordergroove email 8:01 AM PT: not moving forward",
+   "rejected": true
   },
   "orioninnovation": {
    "name": "Orion Innovation",
