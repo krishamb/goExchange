@@ -1327,7 +1327,7 @@
     "Staff+ Software Engineer, Platform Connectivity"
    ],
    "via": "applicant's own application (Greenhouse confirmation email)",
-   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only)"
+   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only)"
   },
   "anttech": {
    "name": "Ant-Tech",
@@ -27902,6 +27902,28 @@
     "Solution Architect \u2013 AI / GenAI (Salesforce / ServiceNow)"
    ],
    "via": "gmail confirmation (Lever) 2026-11-30 21:37Z; applicant's Click Run page 2103Z"
+  },
+  "lithosai": {
+   "name": "Lithos AI",
+   "dates": [
+    "2026-11-30"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Compute and Capacity - Lithos Ai"
+   ],
+   "via": "gmail confirmation (Lever, Unusual Ventures portfolio board) 2026-11-30 23:42Z; applicant's Click Run page 2124Z"
+  },
+  "unusual": {
+   "name": "unusual (Unusual Ventures portfolio board)",
+   "dates": [
+    "2026-11-30"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Compute and Capacity - Lithos Ai"
+   ],
+   "via": "gmail confirmation (Lever) 2026-11-30 23:42Z; applicant's Click Run page 2124Z (role at portfolio company Lithos AI)"
   }
  }
 }
