@@ -126,6 +126,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   saved postings with no new requests: `HARVEST_RELAX=1 HARVEST_ALL=1 HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
   python3 harvest.py <tag>r 30 ashby,lever`, review every row it keeps by hand, route the real engineering roles with
   rows_ingest.py and record the misfits as dropped rows (rows.py add with a "dropped" reason) so they do not come back.
+- getro.py now reads ~170 boards (59 VC + 22 + 76 extra + crypto) and takes about an hour; it saves only at the end, so
+  launch it with `timeout 5400` (a 3000 s limit would kill it before it writes getro_<tag>.json).
+- `ROWS_NO_ONECLICK=1 python3 rows.py build new` writes the combined file without Ashby / Lever rows (those go on
+  Click Run pages via rows_clickrun.py).
 - `rows.py check` now skips any ATS API host paused in blocks.json (the 9 PM check would otherwise touch the paused
   Greenhouse API).
 - Lever confirmations from the applicant's Click Run reach this Gmail (Neuron7.ai, 21:37Z): record each one in
