@@ -13,7 +13,10 @@ days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
 q = []
 _ex = set()   # CLICKRUN_EXCLUDE=<queue.json,...>: leave out rows already on an earlier Click Run page (a supplemental page)
-for f in (os.environ.get("CLICKRUN_EXCLUDE") or "").split(","):
+import glob
+_exv = os.environ.get("CLICKRUN_EXCLUDE")   # default (2026-12-01): every earlier Click Run queue in the scratchpad; "none" turns it off
+_exf = sorted(glob.glob(os.path.join(R.SC, "clickrun_queue_*.json"))) if _exv is None else ([] if _exv == "none" else _exv.split(","))
+for f in _exf:
     if f: _ex |= {r.get("tag") for r in json.load(open(f))}
 for x in R.load():
     if x["id"] in _ex: continue

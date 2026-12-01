@@ -112,7 +112,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   `<scratchpad>/ASHBY_AUTO_<stamp>_WIN.html`. Its START button hands the queue to the applicant's Tampermonkey filler
   (job-search/ashby_fill/ashby_fill.user.js, see job-search/WINDOWS_SETUP.md), which fills and submits each form in the
   applicant's own Chrome (their reCAPTCHA / IP), paced, pausing on any CAPTCHA. No contact details go into the page.
-  A supplemental page for roles added later: `CLICKRUN_EXCLUDE=<earlier clickrun_queue_*.json,...> python3 rows_clickrun.py`.
+  Since 2026-12-01 every page leaves out the roles on all earlier Click Run queues in the scratchpad by default
+  (`CLICKRUN_EXCLUDE=<files>` names them explicitly; `CLICKRUN_EXCLUDE=none` turns the exclusion off).
   The plain one-click link list does not fill anything; always send the Click Run page for Ashby / Lever.
 - Because a Click Run submits automatically, review the titles of every wide-window batch before building it: drop devrel,
   IT / business systems, product, data science, hardware / embedded / robotics, recruiting / sourcing, SEO / marketing,
