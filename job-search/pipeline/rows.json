@@ -5466,5 +5466,17 @@
   "id": "f87228c0f427",
   "added": "2026-12-01T09:58:45Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Foundational Industries",
+  "title": "Senior / Staff Software Engineer, Business Systems",
+  "url": "https://jobs.ashbyhq.com/Foundational%20Industries/a408589c-b510-4d9f-9ab6-bf8fbcf797c8",
+  "apply_url": "https://jobs.ashbyhq.com/Foundational%20Industries/a408589c-b510-4d9f-9ab6-bf8fbcf797c8/application",
+  "note": "Posted 2026-12-01 (ashby); Palo Alto (SF Bay Area); pay not stated. AI-native autonomous contract-manufacturing plants. Backend / data role: builds the event-driven services behind quotes, orders, inventory, purchasing and invoicing (versioned contracts, shared event log, warehouse pipelines), not a packaged-ERP configuration job. Source: Ashby sweep h1201k.",
+  "id": "ecf2b4b32c99",
+  "added": "2026-12-01T11:05:25Z",
+  "sent": []
  }
 ]
