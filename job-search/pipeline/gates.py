@@ -15,11 +15,15 @@ QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
 _SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com)\b")
-def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+def norm(s):
+    import urllib.parse   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
+    return re.sub(r"[^a-z0-9]", "", urllib.parse.unquote(s or "").lower())
 ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google"}   # company-name variants of one employer
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
+    import urllib.parse
+    s = urllib.parse.unquote(s or "")
     k = norm(_COUNTRY.sub("", _SUFFIX.sub(" ", (s or "").lower()).strip())) or norm(s)
     return ALIAS.get(k, ALIAS.get(norm(s), k))
 
@@ -123,6 +127,7 @@ def allow(company, title, url="", extra=()):
     q = [x for x in q if not any(same_role(x.get("title"), r) for r in p["roles"])]   # a listed role the applicant has since applied to counts once
     if any(same_role(title, x.get("title")) for x in q): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
+    q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
     n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed
     if n_applied + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"

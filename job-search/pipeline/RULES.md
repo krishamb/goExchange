@@ -107,6 +107,11 @@ reading), so harvest.py only surfaces newer postings (HARVEST_ALL=1 disables the
 the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday sign-in) and the private rejected list.
 
 ## 2026-11-30 additions (applicant goal that day: 250 applications)
+- gates.allow (2026-12-01): a dropped row that was never sent still blocks that exact role (URL / same title) but no longer
+  counts toward the 3-role cap or a level bucket (misfits recorded as dropped had been using up companies' slots). Company
+  names / slugs are URL-decoded before matching ("Grindr%20LLC"), and a trailing "USA" is folded ("DoorDash USA").
+- Robotics line used in reviews: platform / cloud / ML-infrastructure software at robotics or AV companies is fine; autonomy,
+  perception, calibration, controls and sensor / camera work are robotics or hardware (excluded).
 - Applicant-named company lists (e.g. the 2026-12-01 "AI agent companies" list, "review and apply to everyone"): any open
   role at those companies that passes the title / location / gate rules, whatever its posting date (`HARVEST_ONLY=<slugs>` with a
   long window); boards not yet listed are looked up first.
