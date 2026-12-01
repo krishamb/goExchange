@@ -5694,5 +5694,44 @@
   "id": "669db1fecee5",
   "added": "2026-12-01T19:17:30Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Poshmark",
+  "title": "Staff, Applied AI Scientist",
+  "url": "https://jobs.ashbyhq.com/poshmark/cf124dba-3990-4b1b-bdd3-f7db31b1a011",
+  "note": "harvest h1201u",
+  "dropped": "scientist role (excluded); harvest title filter now drops 'scientist'",
+  "id": "6384c1a6fabf",
+  "added": "2026-12-01T20:17:26Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Western Digital",
+  "title": "Principal DDR Interface/PHY Engineer",
+  "url": "https://jobs.smartrecruiters.com/WesternDigital/744000164608580-principal-ddr-interface-phy-engineer",
+  "note": "sr s1201u",
+  "dropped": "hardware (DDR / PHY interface engineering); harvest title filter now drops PHY / DDR / SerDes",
+  "id": "c4d0d0a33c33",
+  "added": "2026-12-01T20:23:21Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "EVB",
+  "title": "Senior Forward Deployed Engineer, U.S. Government",
+  "url": "https://jobs.smartrecruiters.com/EVB/744000164577150-senior-forward-deployed-engineer-u-s-government",
+  "note": "sr s1201u",
+  "dropped": "Washington DC area on-site 3-4 days a week (the 'remote-first' wording was benefits boilerplate); listed as Contract; sr.py now ignores remote wording when an on-site schedule is stated",
+  "id": "5c3d4a2398e0",
+  "added": "2026-12-01T20:23:21Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]

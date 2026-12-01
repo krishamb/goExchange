@@ -45,6 +45,7 @@ def get(u):
     except Exception: return None
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
 REMOTE = re.compile(r"\b(fully remote|100% remote|remote[- ]first|this (role|position) is (fully )?remote|remote (within|in) the (us|united states)|work from anywhere in the (us|united states))\b", re.I)
+ONSITE = re.compile(r"on-?site requirement|\b\d(\s*-\s*\d)?\s*x\s*(per|a)\s*week|\b\d(\s*-\s*\d)?\s*days\s*(per|a)\s*week\s*(in|on-?site|in[- ]office|in the office|at (our|the) office)", re.I)   # 2026-12-01: "remote-first" boilerplate must not override a stated on-site schedule (EVB)
 
 COS = [c for c in json.load(open(os.path.join(HERE, "sr_companies.json"))) if not c.get("skip")]
 keep, why, names = [], {}, {}
@@ -74,7 +75,7 @@ for c in COS:
             sec = ((dd.get("jobAd") or {}).get("sections") or {})
             body = txt(" ".join((sec.get(k) or {}).get("text") or "" for k in ("companyDescription", "jobDescription", "qualifications", "additionalInformation")))
             us = (loc.get("country") or "").lower() in ("us", "usa", "united states")
-            remote = bool(loc.get("remote")) or bool(REMOTE.search(body))
+            remote = bool(loc.get("remote")) or (bool(REMOTE.search(body)) and not ONSITE.search(body))
             if ns["BAY"].search(locs) and us: place = "SF Bay Area"
             elif remote and us: place = "remote (US)"
             else: W("location: " + ("non-US" if not us else "on-site / hybrid outside the Bay Area")); continue

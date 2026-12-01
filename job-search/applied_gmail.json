@@ -3375,8 +3375,11 @@
    ],
    "count": 2,
    "roles": [
-    "Principal Cloud Engineer - AI Platform"
-   ]
+    "Principal Cloud Engineer - AI Platform",
+    "Senior Manager, Software Engineering"
+   ],
+   "status": "rejected 2026-12-01 (Senior Manager, Software Engineering): Buildertrend via Workday 11:13 AM PT: moving forward with other candidates",
+   "rejected": true
   },
   "buildkite": {
    "name": "Buildkite",
@@ -26113,7 +26116,9 @@
    "count": 1,
    "roles": [
     "Principal Platform Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-01 (Principal Platform Engineer): CivicPlus via Greenhouse 11:31 AM PT: not moving forward",
+   "rejected": true
   },
   "rocketlawyer": {
    "name": "Rocket Lawyer",
