@@ -259,6 +259,11 @@
    "company": "Labcorp",
    "title": "Senior Director - Software Engineering",
    "next": "row added 2026-11-30 (bot_hold, Built In 12599156); resolve the exact posting on labcorp.wd1 External after the Workday pause and set its url"
+  },
+  {
+   "company": "AECOM",
+   "title": "Staff Software Engineer",
+   "next": "row added 2026-12-01 (bot_hold, Built In 12685033); resolve the exact posting on AECOM's Workday after the pause and set its url"
   }
  ],
  "dropped_2026-11-30": [

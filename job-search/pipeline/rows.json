@@ -5594,5 +5594,69 @@
   "sent": [
    "2026-12-01T17:17:46Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "AECOM",
+  "title": "Staff Software Engineer",
+  "url": "https://builtin.com/job/staff-software-engineer/12685033",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (workday); remote, USA (based near any US AECOM office); $175K-$220K. Senior IC on AECOM's internal enterprise applications and shared technology (full-stack, cloud, APIs, CI/CD, observability) with production AI work (RAG, enterprise search, document intelligence, agent workflows); not a client-delivery role. Workday (bot): resolve the exact posting on AECOM's Workday after the pause ends (02:46Z Dec 2); until then Built In's Apply button goes to the employer. Source: Built In sweep b1201s.",
+  "id": "c05cba8ad1da",
+  "added": "2026-12-01T18:16:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Allen Control Systems",
+  "title": "Senior Aerospace Engineer",
+  "url": "https://jobs.ashbyhq.com/allen-control-systems/fd575eb6-256d-4157-974d-fc1faae6e4ce",
+  "note": "harvest h1201s",
+  "dropped": "aerospace / hardware engineering on a weapon system (excluded: hardware)",
+  "id": "3397eda6518b",
+  "added": "2026-12-01T18:16:49Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Tennr",
+  "title": "Principal, Health Systems",
+  "url": "https://jobs.ashbyhq.com/tennr/3d7a5bf5-e1b0-4efd-a98a-7946b0fd5aab",
+  "note": "harvest h1201s",
+  "dropped": "enterprise sales role (owns the sales process, commission)",
+  "id": "9577800dba40",
+  "added": "2026-12-01T18:16:49Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "GC AI",
+  "title": "Head of GC AI Academy",
+  "url": "https://jobs.ashbyhq.com/gc-ai/875e6bc0-3875-43e2-be72-5e4e37c1ba2d",
+  "note": "harvest h1201s",
+  "dropped": "legal-AI education lead on the customer team (not engineering)",
+  "id": "0a6166bfc598",
+  "added": "2026-12-01T18:16:49Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Rippling",
+  "title": "Growth Lead, AI Search",
+  "url": "https://ats.rippling.com/rippling/jobs/2c88fa0c-3e65-4631-b398-b280b86eed7d",
+  "note": "getro g1201e",
+  "dropped": "growth / marketing role (not engineering); SF on-site",
+  "id": "2fd62d4a7964",
+  "added": "2026-12-01T18:16:49Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
