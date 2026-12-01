@@ -6217,5 +6217,88 @@
   "added": "2026-12-01T21:04:27Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "RegScale",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/RegScale/e5f696c5-39c4-4bb5-8a5a-c5dcbee068cf",
+  "apply_url": "https://jobs.ashbyhq.com/RegScale/e5f696c5-39c4-4bb5-8a5a-c5dcbee068cf/application",
+  "note": "Posted 2026-12-01 (ashby); remote, USA; pay not stated. Continuous-controls-monitoring (security / compliance automation) platform; owns a system several teams depend on. Source: Built In sweep b1201v.",
+  "id": "d6a1317babd2",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [
+   "2026-12-01T21:19:47Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "RegScale",
+  "title": "Engineering Manager, Platform",
+  "url": "https://jobs.ashbyhq.com/RegScale/b3a3e6a1-e6cf-4935-bba9-dd81d372ed03",
+  "apply_url": "https://jobs.ashbyhq.com/RegScale/b3a3e6a1-e6cf-4935-bba9-dd81d372ed03/application",
+  "note": "Posted 2026-12-01 (ashby); remote, USA; pay not stated. Leads the platform teams: core services and APIs plus the AI platform the feature teams use. Source: Built In sweep b1201v.",
+  "id": "45cb716adde2",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [
+   "2026-12-01T21:19:47Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "RegScale",
+  "title": "Senior Software Engineer, Integrations",
+  "url": "https://jobs.ashbyhq.com/RegScale/112e4be1-dbf6-4873-9a23-49dbaa117718",
+  "apply_url": "https://jobs.ashbyhq.com/RegScale/112e4be1-dbf6-4873-9a23-49dbaa117718/application",
+  "note": "Posted 2026-12-01 (ashby); remote, USA; pay not stated. Designs the integrations with customers' security, engineering and business tools. Source: Built In sweep b1201v.",
+  "id": "38d764505847",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [
+   "2026-12-01T21:19:47Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Relativity",
+  "title": "Senior Director, Engineering - AI & Extensibility",
+  "url": "https://builtin.com/job/senior-director-engineering-ai-extensibility/12710160",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); hybrid / remote, USA (Illinois / DC offices listed); $219K-$329K. Legal data-intelligence AI platform (RelativityOne). Not on its Greenhouse board; use Built In's Apply button or Relativity's careers site. A Relativity Staff SWE row went out Nov 30. Source: Built In sweep b1201v.",
+  "id": "71cedead031c",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [
+   "2026-12-01T21:19:47Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "EBizCharge",
+  "title": "Senior Software Engineer (Sage Intacct)",
+  "url": "https://builtin.com/job/senior-software-engineer-sage-intacct/12707612",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA (HQ Irvine, CA); pay not stated. Payments-integration company; builds the Sage Intacct native integration. No ATS board found; use Built In's Apply button. Source: Built In sweep b1201v.",
+  "id": "a735135520f0",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [
+   "2026-12-01T21:19:47Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Form Health",
+  "title": "Engineering Manager, Care Delivery",
+  "url": "https://job-boards.greenhouse.io/formhealth/jobs/5436936008",
+  "note": "Built In sweep b1201v",
+  "dropped": "employer posting dates from 2026-09-29 (Built In repost); older than the 7-day window",
+  "id": "c5341f0c91fe",
+  "added": "2026-12-01T21:19:28Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
