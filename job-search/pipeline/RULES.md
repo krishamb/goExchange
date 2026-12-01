@@ -107,8 +107,13 @@ reading), so harvest.py only surfaces newer postings (HARVEST_ALL=1 disables the
 the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday sign-in) and the private rejected list.
 
 ## 2026-11-30 additions (applicant goal that day: 250 applications)
-- Posting window for Ashby / Lever widened to 30 days (still-open roles) — applicant, 2026-11-30 ~1:20 PM PT ("30 days").
-  Run `HARVEST_ALL=1 python3 harvest.py <tag> 30 ashby,lever` (HARVEST_ALL drops the old-pipeline cutoff; the gates still
+- Applicant-named company lists (e.g. the 2026-12-01 "AI agent companies" list, "review and apply to everyone"): any open
+  role at those companies that passes the title / location / gate rules, whatever its posting date (`HARVEST_ONLY=<slugs>` with a
+  long window); boards not yet listed are looked up first.
+- Posting window for Ashby / Lever widened to 30 days (still-open roles) — applicant, 2026-11-30 ~1:20 PM PT ("30 days");
+  then to **60 days** — applicant, 2026-12-01 ~2:35 PM PT ("yes 60"). Hourly: `HARVEST_ALL=1 python3 harvest.py <tag> 60 ashby,lever`
+  and the relaxed re-screen with 60 as well. (The 30-day form below is the older command.)
+  Was: `HARVEST_ALL=1 python3 harvest.py <tag> 30 ashby,lever` (HARVEST_ALL drops the old-pipeline cutoff; the gates still
   drop roles already applied to). Greenhouse / Workday / others keep the 7-day window unless the applicant widens them too.
 - Ashby / Lever go out as the applicant's **Click Run page**: `rows_clickrun.py [days]` writes
   `<scratchpad>/ASHBY_AUTO_<stamp>_WIN.html`. Its START button hands the queue to the applicant's Tampermonkey filler
@@ -127,7 +132,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   governance / people / quality words, which also hides real engineering roles named after a team or product
   ("Senior Software Engineer, Finance", "Technical Lead - Norm Compliance"). After each Ashby / Lever harvest, re-screen its
   saved postings with no new requests: `HARVEST_RELAX=1 HARVEST_ALL=1 HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
-  python3 harvest.py <tag>r 30 ashby,lever`, review every row it keeps by hand, route the real engineering roles with
+  python3 harvest.py <tag>r 60 ashby,lever`, review every row it keeps by hand, route the real engineering roles with
   rows_ingest.py and record the misfits as dropped rows (rows.py add with a "dropped" reason) so they do not come back.
 - getro.py now reads ~170 boards (59 VC + 22 + 76 extra + crypto) and takes about an hour; it saves only at the end, so
   launch it with `timeout 5400` (a 3000 s limit would kill it before it writes getro_<tag>.json).
