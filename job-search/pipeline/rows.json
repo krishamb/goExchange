@@ -5524,5 +5524,41 @@
   "sent": [
    "2026-12-01T14:11:15Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Planet",
+  "title": "Staff Software Engineer, Cloud Systems",
+  "url": "https://boards.greenhouse.io/planetlabs/jobs/8337787",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); remote, United States / North America (remote); $180.7K-$257.2K. Planet Labs (satellite imagery and data platform): cloud systems. Found on a VC job board (Getro). Source: VC boards g1201d.",
+  "id": "96ec37ed9ec7",
+  "added": "2026-12-01T15:20:47Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Venice",
+  "title": "Inference Platform Lead",
+  "url": "https://boards.greenhouse.io/veniceai/jobs/4526865009",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); remote, Remote; pay not stated. Venice.ai (private, open-model AI platform): leads the inference platform. Found on a VC job board (Getro). Source: VC boards g1201d.",
+  "id": "9f7971331096",
+  "added": "2026-12-01T15:20:47Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Tempo",
+  "title": "Senior AI/ML Engineer",
+  "url": "https://jobs.ashbyhq.com/tempo-io/6080aa14-dca7-40c3-9b3e-95bbb9d1e857",
+  "apply_url": "https://jobs.ashbyhq.com/tempo-io/6080aa14-dca7-40c3-9b3e-95bbb9d1e857/application",
+  "note": "Posted 2026-11-07 (ashby); remote, Canada / United States; pay not stated. Tempo Software (time, resource and portfolio management for Jira; 30,000 customers): senior AI/ML engineer. Board found via a VC job board. Source: VC boards g1201d.",
+  "id": "e92f036e0d89",
+  "added": "2026-12-01T15:20:47Z",
+  "sent": []
  }
 ]
