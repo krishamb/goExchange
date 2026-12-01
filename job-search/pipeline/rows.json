@@ -5658,5 +5658,41 @@
   "added": "2026-12-01T18:16:49Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Vitally",
+  "title": "Senior Product Engineer",
+  "url": "https://jobs.ashbyhq.com/vitally/8407ad72-8570-498b-92c6-811e6b48c950",
+  "apply_url": "https://jobs.ashbyhq.com/vitally/8407ad72-8570-498b-92c6-811e6b48c950/application",
+  "note": "Posted 2026-12-01 (ashby); remote, United States; band starts at $215K. Customer-success platform rebuilding for AI; the posting body describes a Staff-level product engineer working with the C-suite (TypeScript, React, Node, PostgreSQL). Source: harvest h1201t / h1201w.",
+  "id": "7df7ef452af4",
+  "added": "2026-12-01T19:17:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "PermitFlow",
+  "title": "Principal Software Engineer, Platform",
+  "url": "https://jobs.ashbyhq.com/permitflow/ff27be84-25db-4d65-a421-ff9b0cd339a4",
+  "apply_url": "https://jobs.ashbyhq.com/permitflow/ff27be84-25db-4d65-a421-ff9b0cd339a4/application",
+  "note": "Posted 2026-11-04 (ashby); remote, Remote (US) or New York City; $250K-$300K + equity + bonus. Applied-AI permitting platform (Series B); owns the architecture and platform so it works for AI agents as well as people. One earlier PermitFlow application (Engineering Manager, Oct 7). Source: harvest h1201t / h1201w.",
+  "id": "7463c33dfb8b",
+  "added": "2026-12-01T19:17:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Flox",
+  "title": "Senior Software Engineer, Packaging",
+  "url": "https://jobs.ashbyhq.com/flox/7d38cdf7-cc13-43e1-b276-972e954fc3aa",
+  "apply_url": "https://jobs.ashbyhq.com/flox/7d38cdf7-cc13-43e1-b276-972e954fc3aa/application",
+  "note": "Posted 2026-11-17 (ashby); remote, Remote; $180K-$250K. Nix-based developer environments; Python backend for a distributed package-build pipeline (asks for OS / language package-manager experience). Board found by web search. Source: harvest h1201t / h1201w.",
+  "id": "669db1fecee5",
+  "added": "2026-12-01T19:17:30Z",
+  "sent": []
  }
 ]
