@@ -5196,5 +5196,42 @@
   "id": "76d7473bb764",
   "added": "2026-11-30T23:47:44Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "ngrok",
+  "title": "Product Engineer III/Senior, Gateway",
+  "url": "https://builtin.com/job/product-engineer-iii-senior-gateway/12617033",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (builtin); remote, USA; $165.6K-$247.5K. Developer-infrastructure company (API / AI traffic gateway); senior product (full-stack) engineer on the Gateway team. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to ngrok's site). Source: Built In b1201a / feeds f1201a.",
+  "id": "6a05159064d3",
+  "added": "2026-12-01T00:49:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "himalayas",
+  "company": "ComplexCare Solutions",
+  "title": "Senior Software Data Engineer",
+  "url": "https://himalayas.app/companies/complexcare-solutions/jobs/senior-software-data-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (himalayas); remote, US; up to $194K. Found on Himalayas (no employer job board found). Apply from the Himalayas page. Source: Built In b1201a / feeds f1201a.",
+  "id": "69f3ec328d83",
+  "added": "2026-12-01T00:49:00Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "quo",
+  "title": "Director, Technical Support (Tier 3)",
+  "url": "https://jobs.ashbyhq.com/quo/c6343e67-f8fa-4cbc-bdb6-9299e22cac5b",
+  "apply_url": "",
+  "note": "Getro-discovered board sweep 2026-12-01 00:50Z",
+  "dropped": "review 2026-12-01: technical / customer support leadership (excluded)",
+  "id": "ce7c75356533",
+  "added": "2026-12-01T00:49:30Z",
+  "sent": []
  }
 ]
