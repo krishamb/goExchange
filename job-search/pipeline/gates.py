@@ -18,8 +18,9 @@ _SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|tech
 def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google"}   # company-name variants of one employer
+_COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
-    k = norm(_SUFFIX.sub(" ", (s or "").lower())) or norm(s)
+    k = norm(_COUNTRY.sub("", _SUFFIX.sub(" ", (s or "").lower()).strip())) or norm(s)
     return ALIAS.get(k, ALIAS.get(norm(s), k))
 
 def _load_ledger():

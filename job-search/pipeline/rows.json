@@ -5605,7 +5605,9 @@
   "note": "Posted 2026-12-01 (workday); remote, USA (based near any US AECOM office); $175K-$220K. Senior IC on AECOM's internal enterprise applications and shared technology (full-stack, cloud, APIs, CI/CD, observability) with production AI work (RAG, enterprise search, document intelligence, agent workflows); not a client-delivery role. Workday (bot): resolve the exact posting on AECOM's Workday after the pause ends (02:46Z Dec 2); until then Built In's Apply button goes to the employer. Source: Built In sweep b1201s.",
   "id": "c05cba8ad1da",
   "added": "2026-12-01T18:16:49Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5669,7 +5671,9 @@
   "note": "Posted 2026-12-01 (ashby); remote, United States; band starts at $215K. Customer-success platform rebuilding for AI; the posting body describes a Staff-level product engineer working with the C-suite (TypeScript, React, Node, PostgreSQL). Source: harvest h1201t / h1201w.",
   "id": "7df7ef452af4",
   "added": "2026-12-01T19:17:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5681,7 +5685,9 @@
   "note": "Posted 2026-11-04 (ashby); remote, Remote (US) or New York City; $250K-$300K + equity + bonus. Applied-AI permitting platform (Series B); owns the architecture and platform so it works for AI agents as well as people. One earlier PermitFlow application (Engineering Manager, Oct 7). Source: harvest h1201t / h1201w.",
   "id": "7463c33dfb8b",
   "added": "2026-12-01T19:17:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5693,7 +5699,9 @@
   "note": "Posted 2026-11-17 (ashby); remote, Remote; $180K-$250K. Nix-based developer environments; Python backend for a distributed package-build pipeline (asks for OS / language package-manager experience). Board found by web search. Source: harvest h1201t / h1201w.",
   "id": "669db1fecee5",
   "added": "2026-12-01T19:17:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5731,6 +5739,482 @@
   "dropped": "Washington DC area on-site 3-4 days a week (the 'remote-first' wording was benefits boilerplate); listed as Contract; sr.py now ignores remote wording when an on-site schedule is stated",
   "id": "5c3d4a2398e0",
   "added": "2026-12-01T20:23:21Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NMI",
+  "title": "Senior Staff Software Engineer",
+  "url": "https://job-boards.greenhouse.io/nmi/jobs/5493436008",
+  "apply_url": "",
+  "note": "Posted 2026-11-25 (greenhouse); remote, US; pay not stated. Payments platform; technical leadership across the partner activation and administration teams. Source: Greenhouse sweep h1201gh.",
+  "id": "e747a940a50a",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "AlphaSense",
+  "title": "Head of People AI & Automation",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8965497002",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (greenhouse); remote, United States; pay not stated. Hands-on IC, forward-deployed AI builder: designs and ships AI / agent workflows for the People team (recruiting, onboarding, employee knowledge). Market-intelligence AI company. Source: Greenhouse sweep h1201gh.",
+  "id": "886c09c41c1e",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Built Technologies",
+  "title": "Senior Innovation Engineer, Marketplace",
+  "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4759588005",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (greenhouse); remote, Remote (or Nashville, TN on-site); $140,000-$180,000. AI platform for construction and real-estate finance (lenders' draw management); senior IC building new marketplace products and platform pieces. Source: Greenhouse sweep h1201gh.",
+  "id": "25ccd056a311",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [
+   "2026-12-01T20:59:50Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Dropbox",
+  "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+  "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+  "note": "Greenhouse sweep h1201gh",
+  "dropped": "IT / Atlassian administration (excluded: IT)",
+  "id": "7767783d427f",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Robots and Pencils",
+  "title": "Staff AI/HPC Platform Engineer",
+  "url": "https://job-boards.greenhouse.io/robotsandpencils/jobs/5489598008",
+  "note": "Greenhouse sweep h1201gh",
+  "dropped": "consulting delivery (applied-AI services firm building for clients)",
+  "id": "a3ee7335b8f4",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "New Relic",
+  "title": "Technical Success Manager II",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5493662008",
+  "note": "Greenhouse sweep h1201gh",
+  "dropped": "customer success (excluded)",
+  "id": "e193719a95eb",
+  "added": "2026-12-01T20:58:56Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Plaud",
+  "title": "Head of Platform Engineering",
+  "url": "https://jobs.ashbyhq.com/Plaud/844a97ac-bdc2-4696-9f17-e76ec9055ace",
+  "apply_url": "https://jobs.ashbyhq.com/Plaud/844a97ac-bdc2-4696-9f17-e76ec9055ace/application",
+  "note": "Posted 2026-11-09 (ashby); on-site / hybrid, Palo Alto / San Francisco; pay not stated. AI note-taker company (~$100M ARR). Leads the US + Asia platform org: SSO / SCIM, public API / CLI / MCP, billing and payments, storage and sync, search. Found via LinkedIn; board swept today. Source: LinkedIn l1201a (21:00Z).",
+  "id": "be7eee87f365",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Plaud",
+  "title": "Staff Engineer, Engineering-wide",
+  "url": "https://jobs.ashbyhq.com/Plaud/e5efdb4c-e30b-4e40-9dbc-dbd8629656f2",
+  "apply_url": "https://jobs.ashbyhq.com/Plaud/e5efdb4c-e30b-4e40-9dbc-dbd8629656f2/application",
+  "note": "Posted 2026-11-09 (ashby); on-site / hybrid, San Francisco / Palo Alto; pay not stated. Staff IC across the engineering org. Source: LinkedIn l1201a (21:00Z).",
+  "id": "ab34c97d6000",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "GridCARE",
+  "title": "Head of Software Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4488426550/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); Redwood City, CA (LinkedIn); pay not stated. Grid-capacity AI startup; this role is not on its Ashby board, so use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "736a2ce09d17",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Fuse Energy",
+  "title": "VP of Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4464059041/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); San Francisco, CA (LinkedIn); pay not stated. No Ashby / Lever / Greenhouse board found; use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "24a45aee60f8",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "MarginEdge",
+  "title": "Director of Engineering, Operator Tools",
+  "url": "https://www.linkedin.com/jobs/view/4494161325/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Arlington, VA); pay not stated. Restaurant back-office SaaS. No Ashby / Lever / Greenhouse board found; use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "7fe4298a69b3",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Oncourse Home Solutions",
+  "title": "Senior Director - Platform Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496550483/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Naperville, IL); pay not stated. No Ashby / Lever / Greenhouse board found; use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "6305d3edab00",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Econolite",
+  "title": "Vice President, Software Development",
+  "url": "https://www.linkedin.com/jobs/view/4497038417/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Colorado Springs, CO); pay not stated. Traffic-management systems company. No Ashby / Lever / Greenhouse board found; use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "bc9530d54c25",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Ghost AI",
+  "title": "Chief Technology Officer",
+  "url": "https://www.linkedin.com/jobs/view/4494566836/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (linkedin); remote, US (LinkedIn lists New York City area); pay not stated. Not on its Ashby board; use LinkedIn's Apply button and confirm it is remote (not NYC on-site). Source: LinkedIn l1201a (21:00Z).",
+  "id": "84142f47797a",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Rain",
+  "title": "Engineering Manager - Banking",
+  "url": "https://www.linkedin.com/jobs/view/4496774477/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, United States (LinkedIn); pay not stated. Card / stablecoin payments fintech. Not on its Ashby board (whose roles are NYC); confirm remote on the posting. Source: LinkedIn l1201a (21:00Z).",
+  "id": "4753a66b65c4",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Second Front",
+  "title": "VP of Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496779228/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Washington, DC); pay not stated. Defense software platform: skip it if the posting requires an active clearance. No ATS board found; use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "c26b65a5b5f1",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Ramsey Solutions",
+  "title": "Director of Software Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496539766/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Nashville, TN); pay not stated. LinkedIn lists it as remote, but Ramsey usually works on-site in Franklin, TN: confirm remote before applying. Source: LinkedIn l1201a (21:00Z).",
+  "id": "37a10422c405",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Aegon",
+  "title": "Director, Software Engineering - Life Insurance",
+  "url": "https://www.linkedin.com/jobs/view/4493476880/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, United States (LinkedIn); pay not stated. Financial institution: apply only if the posting itself says remote. Employer uses Workday (paused here until tonight), so use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "d3b38f363860",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Transamerica",
+  "title": "Senior Director, Software Engineering - AI Assisted Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496645890/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Philadelphia, PA); pay not stated. Financial institution: apply only if the posting itself says remote. Employer uses Workday (paused here until tonight), so use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "ae3b2b247772",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Truist",
+  "title": "Director, Software Engineering, Deposits",
+  "url": "https://www.linkedin.com/jobs/view/4496515785/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Charlotte, NC); pay not stated. Financial institution: apply only if the posting itself says remote. Employer uses Workday (paused here until tonight), so use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "7cdd245570e4",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Global Payments",
+  "title": "Director, AI Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496514857/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (linkedin); remote, US (LinkedIn lists Cincinnati, OH); pay not stated. Financial institution: apply only if the posting itself says remote. Use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "75497ce9a96c",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Citi",
+  "title": "Public Cloud Services \u2013 Engineering Manager - SVP",
+  "url": "https://www.linkedin.com/jobs/view/4496623930/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Irving, TX); pay not stated. Financial institution: apply only if the posting itself says remote. Use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "285e080ea8ff",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "JPMorganChase",
+  "title": "Sr Director of Software Engineering- Corporate Storage",
+  "url": "https://www.linkedin.com/jobs/view/4489421002/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Plano, TX); pay not stated. Financial institution: apply only if the posting itself says remote. Use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "d6d282575016",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Barclays",
+  "title": "Head of US Securities Settlements Technology",
+  "url": "https://www.linkedin.com/jobs/view/4494827006/",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (linkedin); remote, US (LinkedIn lists Whippany, NJ); pay not stated. Financial institution: apply only if the posting itself says remote. Use LinkedIn's Apply button. Source: LinkedIn l1201a (21:00Z).",
+  "id": "292876d96f60",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [
+   "2026-12-01T21:04:48Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Storm2",
+  "title": "Head of Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4490357366/",
+  "note": "LinkedIn l1201a",
+  "dropped": "recruiting agency (staffing)",
+  "id": "a8d3e7f90eff",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Huxley",
+  "title": "Head of Core C++ Low Latency Dev / CTO - Prop Trading - NYC",
+  "url": "https://www.linkedin.com/jobs/view/4496758396/",
+  "note": "LinkedIn l1201a",
+  "dropped": "recruiting agency (staffing); NYC",
+  "id": "68b2b56abdab",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Albert Bow",
+  "title": "Head of Software Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4494869722/",
+  "note": "LinkedIn l1201a",
+  "dropped": "recruiting agency (staffing)",
+  "id": "65877d371e7d",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Axial Search",
+  "title": "VP, AI Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496610973/",
+  "note": "LinkedIn l1201a",
+  "dropped": "recruiting agency (staffing)",
+  "id": "8b071656bec5",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Harnham",
+  "title": "Head of Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496765505/",
+  "note": "LinkedIn l1201a",
+  "dropped": "recruiting agency (staffing)",
+  "id": "fb48dbc2cb4e",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Calance",
+  "title": "VP, Cloud Infrastructure & Platform Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496609684/",
+  "note": "LinkedIn l1201a",
+  "dropped": "IT staffing / consulting firm",
+  "id": "4b37b9304cdc",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Fionics",
+  "title": "Head of Platform Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4496269239/",
+  "note": "LinkedIn l1201a",
+  "dropped": "employer could not be verified (possible recruiter)",
+  "id": "a6dde46081ee",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Autonomize AI",
+  "title": "VP of Engineering(Austin based)",
+  "url": "https://www.linkedin.com/jobs/view/4496238744/",
+  "note": "LinkedIn l1201a",
+  "dropped": "Austin-based role",
+  "id": "2065230d76bb",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Lloyds Banking Group",
+  "title": "Director, Head of Engineering/Technology Infrastructure",
+  "url": "https://www.linkedin.com/jobs/view/4496789362/",
+  "note": "LinkedIn l1201a",
+  "dropped": "bank role listed in New York City",
+  "id": "9b549db3f2ad",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Goldman Sachs",
+  "title": "The Core Engineering, Shared Services, Data Engineering, Vice President, Dallas",
+  "url": "https://www.linkedin.com/jobs/view/4496247154/",
+  "note": "LinkedIn l1201a",
+  "dropped": "bank role based in Dallas (title)",
+  "id": "14920baa4a0e",
+  "added": "2026-12-01T21:04:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Plaud",
+  "title": "Head of AI & Intelligence Product - San Francisco | Palo Alto",
+  "url": "https://jobs.ashbyhq.com/Plaud/f8aaeb21-6813-4776-8bb8-14b6f188359e",
+  "note": "harvest h1201pl",
+  "dropped": "product-management lead (leads the AI product managers)",
+  "id": "b5db67c109bb",
+  "added": "2026-12-01T21:04:27Z",
   "sent": [],
   "apply_url": ""
  }
