@@ -45,7 +45,8 @@ here, in the repository, and are committed after each change. Personal data neve
 - LinkedIn: public guest pages only, never signed in. On 2026-11-29 the 3rd request at hourly spacing got 429, so at
   most 2 requests per 24 h, at least 2 h apart (li.py enforces both).
   Spend them on search pages (one Boolean leadership query per request) and resolve candidates on employer sites.
-- Greenhouse boards API: harvest every other hour at most. Never read the seatgeek board.
+- Greenhouse boards API: harvest every other hour at most. Never read the seatgeek board (gates.NEVER_READ_BOARDS: harvest.py
+  skips it and add_board refuses it; a Getro import had re-added it on 2026-11-29, removed 2026-12-01).
 - Jobvite: one board at a time with 3-4 s gaps.
 - Never fetch the a16z (Consider) board, indeed.com or theladders.com; job-alert emails are read in Gmail only and
   their tracking links are never followed.
