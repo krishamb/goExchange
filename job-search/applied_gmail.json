@@ -1327,7 +1327,7 @@
     "Staff+ Software Engineer, Platform Connectivity"
    ],
    "via": "applicant's own application (Greenhouse confirmation email)",
-   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only)"
+   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only); rejected 2026-12-01 (Tech Lead Manager, Growth Data Science): Greenhouse email 8:30 AM PT: not moving forward (this role only)"
   },
   "anttech": {
    "name": "Ant-Tech",
@@ -2205,11 +2205,12 @@
    "dates": [
     "2026-09-29"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Director, Engineering"
+    "Senior Director, Engineering",
+    "Staff Software Engineer"
    ],
-   "status": "role closed 2026-10-27 (Senior Director, Engineering): closed before any interview; not a rejection of the applicant"
+   "status": "role closed 2026-10-27 (Senior Director, Engineering): closed before any interview; not a rejection of the applicant; closed 2026-12-01 (Staff Software Engineer): Axios email: role closed (not a turn-down)"
   },
   "axon": {
    "name": "Axon",
@@ -27948,6 +27949,15 @@
     "OSS Telemetry Engineering Lead"
    ],
    "via": "gmail confirmation (Lever) 2026-12-01 01:17Z (Nov 30 5:17 PM PT); applicant's Click Run page 2124Z"
+  },
+  "tiaa": {
+   "name": "TIAA",
+   "dates": [],
+   "count": 1,
+   "roles": [
+    "VP, Engineering & Delivery Manager"
+   ],
+   "status": "update 2026-12-01 (VP, Engineering & Delivery Manager, R261000148): Workday email: still under active consideration, no action needed"
   }
  }
 }

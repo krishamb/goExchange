@@ -5535,7 +5535,9 @@
   "note": "Posting date not shown (greenhouse); remote, United States / North America (remote); $180.7K-$257.2K. Planet Labs (satellite imagery and data platform): cloud systems. Found on a VC job board (Getro). Source: VC boards g1201d.",
   "id": "96ec37ed9ec7",
   "added": "2026-12-01T15:20:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T17:17:46Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -5547,7 +5549,9 @@
   "note": "Posting date not shown (greenhouse); remote, Remote; pay not stated. Venice.ai (private, open-model AI platform): leads the inference platform. Found on a VC job board (Getro). Source: VC boards g1201d.",
   "id": "9f7971331096",
   "added": "2026-12-01T15:20:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T17:17:46Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5559,7 +5563,9 @@
   "note": "Posted 2026-11-07 (ashby); remote, Canada / United States; pay not stated. Tempo Software (time, resource and portfolio management for Jira; 30,000 customers): senior AI/ML engineer. Board found via a VC job board. Source: VC boards g1201d.",
   "id": "e92f036e0d89",
   "added": "2026-12-01T15:20:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T17:17:46Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5571,6 +5577,22 @@
   "note": "Posted 2026-12-01 (weworkremotely); remote, US; pay not stated. Life-sciences commercialization services company. Found on We Work Remotely; apply from that page. Check that the role is in-house data architecture (not client-delivery consulting) before applying. Source: feeds f1201q.",
   "id": "5496362f639d",
   "added": "2026-12-01T16:10:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T17:17:46Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Clear Street",
+  "title": "Senior / Staff Software Engineer, Low Latency",
+  "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8359328",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (greenhouse); remote, Anywhere (US); $200K-$350K. Cloud-native prime brokerage / clearing (financial institution; role is remote): low-latency trading systems. Found via Built In; Clear Street's own Greenhouse posting. Source: Built In b1201r (Greenhouse).",
+  "id": "635c1f2acb16",
+  "added": "2026-12-01T17:17:23Z",
+  "sent": [
+   "2026-12-01T17:17:46Z"
+  ]
  }
 ]
