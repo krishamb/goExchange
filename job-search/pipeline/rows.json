@@ -6300,5 +6300,18 @@
   "added": "2026-12-01T21:19:28Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Aave Labs",
+  "title": "Staff Quant Strategist Engineer",
+  "url": "https://builtin.com/job/staff-quant-strategist-engineer/12712538",
+  "note": "Built In sweep b1201w",
+  "dropped": "quantitative modeling of DeFi economics ('not a pure engineering role'); analyst / research work (excluded)",
+  "id": "bea97a126aa4",
+  "added": "2026-12-01T22:20:19Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
