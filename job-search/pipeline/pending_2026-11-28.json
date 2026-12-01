@@ -277,7 +277,8 @@
   {
    "company": "Rapid7",
    "title": "Principal AI Engineer - Agent Memory & Context Engineering",
-   "next": "find the employer posting (no Ashby / Lever / Greenhouse board; likely Workday after the pause); LinkedIn: San Francisco"
+   "next": "find the employer posting (no Ashby / Lever / Greenhouse board; likely Workday after the pause); LinkedIn: San Francisco",
+   "resolved": "2026-12-01 02:50Z: exact posting not found on Rapid7's site (similar roles list Austin / Boston / Belfast); routed apply_myself with the LinkedIn link and a location caution"
   },
   {
    "company": "Innovaccer",
@@ -294,12 +295,14 @@
   {
    "company": "Omnissa",
    "title": "Staff Software Engineer",
-   "next": "Workday after the pause; LinkedIn: Mountain View"
+   "next": "Workday after the pause; LinkedIn: Mountain View",
+   "resolved": "2026-12-01 02:50Z: Omnissa careers page (Mountain View hybrid, R-101699) routed apply_myself"
   },
   {
    "company": "Qualcomm",
    "title": "ARM Server Platform I/O & Interconnect Software Architect",
-   "next": "Workday after the pause; platform software (check it is not firmware / hardware); LinkedIn: Santa Clara"
+   "next": "Workday after the pause; platform software (check it is not firmware / hardware); LinkedIn: Santa Clara",
+   "resolved": "2026-12-01 02:50Z: dropped: PCIe / CXL / interrupt architecture is server-SoC platform firmware / hardware work (excluded)"
   }
  ],
  "radar_agents_2026-11-30": {
@@ -317,5 +320,10 @@
    "Coder Software Engineering Manager (Agentic Engineering) requires the US Eastern time zone: still dropped",
    "Optional post-sales architect roles left out: Parloa SAP Integration Architect, Glia Solutions Architect, Netomi Senior Customer Architect"
   ]
+ },
+ "workday_pause_2026-12-01": {
+  "at": "2026-12-01T02:46Z",
+  "until": "2026-12-02T02:46:04Z",
+  "note": "429 from nvidia.wd5 on the first tenant of the first pass ~30 min after the previous 24 h pause ended; every Workday lead (Labcorp, LPL, Cargill, Regeneron, J&J, BMS, ETS, 7-Eleven) waits until the new pause ends. Next pass: put NVIDIA last (or skip it) and keep WD_GAP=2."
  }
 }

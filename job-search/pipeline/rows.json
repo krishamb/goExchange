@@ -5207,7 +5207,9 @@
   "note": "Posted 2026-11-30 (builtin); remote, USA; $165.6K-$247.5K. Developer-infrastructure company (API / AI traffic gateway); senior product (full-stack) engineer on the Gateway team. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to ngrok's site). Source: Built In b1201a / feeds f1201a.",
   "id": "6a05159064d3",
   "added": "2026-12-01T00:49:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5219,7 +5221,9 @@
   "note": "Posted 2026-12-01 (himalayas); remote, US; up to $194K. Found on Himalayas (no employer job board found). Apply from the Himalayas page. Source: Built In b1201a / feeds f1201a.",
   "id": "69f3ec328d83",
   "added": "2026-12-01T00:49:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
  },
  {
   "route": "one_click",
@@ -5258,5 +5262,73 @@
   "id": "daf649c64eb2",
   "added": "2026-12-01T01:46:38Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site",
+  "company": "Omnissa",
+  "title": "Staff Software Engineer",
+  "url": "https://www.omnissa.com/careers/jobs/usa-staff-software-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (employer site); hybrid, Mountain View, CA (or Atlanta, GA); Built In lists $225K-$310K. LinkedIn lead (job 4428098209). Omnissa's own page: Workspace ONE Intelligence platform architecture, requisition R-101699; no visa sponsorship. Apply on Omnissa's careers site. Source: LinkedIn leads resolved 02:50Z.",
+  "id": "b1678e76a6c3",
+  "added": "2026-12-01T02:46:36Z",
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Rapid7",
+  "title": "Principal AI Engineer - Agent Memory & Context Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4495997461/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (linkedin); San Francisco, CA per LinkedIn; pay not shown. LinkedIn lead. Rapid7's own similar Principal AI Engineer postings list Austin / Boston / Belfast, so check the location on the posting before applying; use LinkedIn's Apply button (it goes to careers.rapid7.com). Source: LinkedIn leads resolved 02:50Z.",
+  "id": "f324c0bf0c4f",
+  "added": "2026-12-01T02:46:36Z",
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Vetcove",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Vetcove/b631d839-da76-4d02-962b-54f8f3555d6a",
+  "apply_url": "https://jobs.ashbyhq.com/Vetcove/b631d839-da76-4d02-962b-54f8f3555d6a/application",
+  "note": "Posted 2026-12-01 (ashby); remote, Remote (US); $115K-$180K (Built In). Veterinary procurement / e-commerce / practice-management platform (YC); fully remote. Found via Built In; Vetcove's own Ashby board. Source: Built In b1201c.",
+  "id": "9cc29eae7391",
+  "added": "2026-12-01T02:47:04Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Hulcan",
+  "title": "Senior Ruby Engineer",
+  "url": "https://builtin.com/job/senior-ruby-engineer/12621824",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA or UK (Built In lists New York, London, Sheffield, Manchester); pay not stated. E-commerce backend (Ruby): product, stock, orders, fulfillment and payments sync with third parties. Use Built In's Apply button. Source: Built In b1201c.",
+  "id": "2342293038d4",
+  "added": "2026-12-01T02:47:04Z",
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "OneSource Virtual",
+  "title": "Sr. Software Developer",
+  "url": "https://builtin.com/job/sr-software-developer/12621140",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA; pay not stated. Builds OSV's payroll / tax / AP software for Workday customers (C# / .NET). Use Built In's Apply button. Source: Built In b1201c.",
+  "id": "54b8391c5f90",
+  "added": "2026-12-01T02:47:04Z",
+  "sent": [
+   "2026-12-01T02:47:34Z"
+  ]
  }
 ]
