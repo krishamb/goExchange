@@ -5336,5 +5336,29 @@
   "sent": [
    "2026-12-01T02:47:34Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Digital Harbor Foundation",
+  "title": "Chief Technology Officer",
+  "url": "https://builtin.com/job/chief-technology-officer/12624028",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA (Maryland-based nonprofit); $150K-$365K. Tech-for-equity nonprofit: the CTO sets the technology vision, builds solutions with its projects and leads process improvement (works with the CIO). Use Built In's Apply button. Source: Built In b1201e.",
+  "id": "4385f27cf006",
+  "added": "2026-12-01T04:50:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Akamai Technologies",
+  "title": "Senior II Software Engineer - Linux Kernel Development",
+  "url": "https://builtin.com/job/senior-ii-software-engineer-linux-kernel-development/12623544",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (builtin); remote, USA (or Cambridge, MA); $146.4K-$263.6K. Linux kernel / infrastructure for Akamai Cloud Platform (distributed systems team). Use Built In's Apply button (Akamai's site is Workday). Source: Built In b1201e.",
+  "id": "9dfd7bd66777",
+  "added": "2026-12-01T04:50:19Z",
+  "sent": []
  }
 ]
