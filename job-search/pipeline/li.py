@@ -35,7 +35,7 @@ HIST = [t for t in BLOCKS.get("li_hist", {}).get("t", []) if time.time() - t < 8
 if not FROM and time.time() - float(BLOCKS.get("li_last", {}).get("t", 0)) < 120 * 60: raise SystemExit("li: less than 2 hours since the last LinkedIn request")
 if not FROM and len(HIST) >= 2: raise SystemExit("li: already 2 LinkedIn requests in the last 24 h")
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def loc_ok("):src.index("STAFF = re.compile(")], ns)
 loc_ok = ns["loc_ok"]

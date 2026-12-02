@@ -27,7 +27,7 @@ def save_block(key, val):
     except Exception: cur = {}
     cur[key] = val; BLOCKS[key] = val; json.dump(cur, open(BLK, "w"), indent=1)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def pay_max("):src.index("def txt(")], ns)
 pay_max = ns["pay_max"]

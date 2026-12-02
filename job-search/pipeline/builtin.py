@@ -29,7 +29,7 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
 try: seen = set(json.load(open(SEEN)))
 except Exception: seen = set()
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
 def get(u):

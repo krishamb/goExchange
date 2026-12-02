@@ -31,7 +31,7 @@ def save_block(key, val):
 if NOW < float(BLOCKS.get(FAMILY, {}).get("until", 0)):
     raise SystemExit(f"workday: all tenants paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[FAMILY]['until'])))}")
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def pay_max("):src.index("def txt(")], ns)
 pay_max = ns["pay_max"]
