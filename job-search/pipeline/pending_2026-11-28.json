@@ -333,9 +333,9 @@
  },
  "ai_agent_list_2026-12-01": {
   "asked": "applicant 2026-12-01 ~2:40 PM PT: 'Please review and apply to everyone' (34 AI-agent companies)",
-  "sent": "Broccoli AI Staff + Senior SWE (Click Run 22:44Z)",
+  "sent": "Broccoli AI Staff + Senior SWE (Click Run 22:44Z); Lyzr AI Staff + Senior Core Engineer queued 07:41Z Dec 2 (postings now say Remote US)",
   "already_covered": "Harvey, Decagon, Replit, Fieldguide, Deepgram, Armadin at the 3-role cap; Sierra, LiveKit, EliseAI, HappyRobot, Brain Co. already queued; LangChain rejected before",
-  "location_out": "Blitzy, 7AI (Boston area); Glow, Wonderful, Noma, Vega (Israel); Parloa (Berlin); Ema leveled roles (India); Basis (NYC); Emergent, UnifyApps (India); Model ML (London); Future Secure AI (Austin); Lyzr (NJ / unclear)",
+  "location_out": "Blitzy, 7AI (Boston area); Glow, Wonderful, Noma, Vega (Israel); Parloa (Berlin); Ema leveled roles (India); Basis (NYC); Emergent, UnifyApps (India); Model ML (London); Future Secure AI (Austin)",
   "unleveled_only_offer": "Sierra 26, Brain Co. 7, Cognition 6, Factory 5, ElevenLabs 1 FDE, HappyRobot 2, Ema 2 (SF / remote, unleveled titles); waiting for the applicant to say 'include unleveled'",
   "notes": "the Ashby board 'vega' is a London investing firm, not Vega (cyber defense); not added"
  },
