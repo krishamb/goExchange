@@ -23256,12 +23256,15 @@
   "verramobility": {
    "name": "Verra Mobility",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, Software Development"
-   ]
+    "Manager, Software Development",
+    "VP, International Software Delivery"
+   ],
+   "via": "applied 2026-12-02 (VP, International Software Delivery): Greenhouse confirmation 2:03 AM PT"
   },
   "ellevationeducation": {
    "name": "Ellevation Education",
@@ -27985,6 +27988,17 @@
     "Chief Technology Officer"
    ],
    "via": "gmail confirmation (UKG / UltiPro) 2026-12-02 07:48Z (Dec 1 11:48 PM PT); apply_myself row"
+  },
+  "spotnana": {
+   "name": "Spotnana",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Manager, Software Engineering"
+   ],
+   "via": "gmail confirmation (Gem) 2026-12-02 10:19Z (2:19 AM PT); apply_myself row sent 05:05Z Dec 2"
   }
  }
 }
