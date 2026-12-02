@@ -9577,7 +9577,9 @@
   "note": "Posted 2026-12-02 (rippling); remote (US / North America); pay not stated. Getro VC board Source: Getro VC boards 2026-12-02.",
   "id": "8f2a5624f360",
   "added": "2026-12-02T15:11:12Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -9615,7 +9617,9 @@
   "note": "Posted 2026-11-19 (ashby); OnSite, San Francisco; $360K \u2013 $460K \u2022 $800K \u2013 $1.2M Equity. Ashby / Lever 60-day sweep Source: Ashby / Lever 60-day sweep 2026-12-02.",
   "id": "e1aa40859f64",
   "added": "2026-12-02T15:53:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
  },
  {
   "route": "one_click",
@@ -9627,7 +9631,9 @@
   "note": "Posted 2026-10-06 (ashby); Remote, United States; $150K \u2013 $250K \u2022 0.005% \u2013 0.055% \u2022 Offers benefits. Ashby / Lever 60-day sweep Source: Ashby / Lever 60-day sweep 2026-12-02.",
   "id": "a823f574c7ab",
   "added": "2026-12-02T15:53:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
  },
  {
   "route": "one_click",
@@ -9667,5 +9673,61 @@
   "id": "a1ee5f32ea1b",
   "added": "2026-12-02T18:00:21Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Nooks",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/nooks/e9a8bcaa-a0fb-40c4-a515-49e5488ea547",
+  "apply_url": "https://jobs.ashbyhq.com/nooks/e9a8bcaa-a0fb-40c4-a515-49e5488ea547/application",
+  "note": "Posted 2026-12-02 (ashby); Hybrid, San Francisco; $275K \u2013 $325K. Ashby / Lever 60-day sweep Source: hourly sweeps 2026-12-02 18:55Z.",
+  "id": "cceac6c7efcb",
+  "added": "2026-12-02T18:59:19Z",
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "CertifyOS",
+  "title": "Senior Applied AI Engineer, Voice Agents",
+  "url": "https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1",
+  "apply_url": "https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1/application",
+  "note": "Posted 2026-12-01 (ashby); Remote, Remote US; pay not stated. Ashby / Lever 60-day sweep Source: hourly sweeps 2026-12-02 18:55Z.",
+  "id": "037a2b1aa3ce",
+  "added": "2026-12-02T18:59:19Z",
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "DataGrail",
+  "title": "Senior Software Engineer",
+  "url": "https://job-boards.greenhouse.io/datagrail/jobs/8220120003",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); Remote, Remote - United States; pay not stated. Greenhouse 7-day sweep Source: hourly sweeps 2026-12-02 18:55Z.",
+  "id": "5bab0267a446",
+  "added": "2026-12-02T18:59:19Z",
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "PUMA Group",
+  "title": "Senior Software Engineer - Core Commerce Platform",
+  "url": "https://builtin.com/job/senior-software-engineer-core-commerce-platform/12747615",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (employer site); Remote, remote (USA among the listed countries); pay not stated. Built In; Apply on Built In opens the employer's own page Source: hourly sweeps 2026-12-02 18:55Z.",
+  "id": "98e49aea8c8e",
+  "added": "2026-12-02T18:59:19Z",
+  "sent": [
+   "2026-12-02T18:59:34Z"
+  ]
  }
 ]
