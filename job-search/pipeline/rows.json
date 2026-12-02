@@ -10149,5 +10149,29 @@
   "sent": [
    "2026-12-02T21:02:19Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Doximity",
+  "title": "Senior Software Engineer",
+  "url": "https://job-boards.greenhouse.io/doximity/jobs/8396204",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); San Francisco, CA or Remote (U.S.); $165,000 to $227,000,. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z.",
+  "id": "b4f9cfa0a03b",
+  "added": "2026-12-02T21:03:24Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Redwood Software",
+  "title": "Principal Architect",
+  "url": "https://job-boards.greenhouse.io/redwoodsoftware/jobs/4511877009",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); United States (Remote); pay not stated. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z.",
+  "id": "492e154dd239",
+  "added": "2026-12-02T21:03:24Z",
+  "sent": []
  }
 ]
