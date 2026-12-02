@@ -52,6 +52,12 @@ here, in the repository, and are committed after each change. Personal data neve
 - Never fetch the a16z (Consider) board, indeed.com or theladders.com; job-alert emails are read in Gmail only and
   their tracking links are never followed.
 - Never sign in to Built In, YC Work at a Startup, LinkedIn or any job board.
+- Applicant 2026-12-02 ~2:05 AM PST: "Apply to all CTO, head of Eng, VP, Director level roles in built in, wellfound,
+  ventureloops" and sign in with the applicant's Gmail address. Built In: every active leadership listing, any age
+  (builtin.py with BI_DAYS=0 BI_LEAD=1; all other rules apply); Built In's Apply goes to the employer's own page, so no
+  sign-in is needed. VentureLoop: its server is down (Cloudflare 521 on 2026-11-29 and 2026-12-02); re-check hourly.
+  Wellfound: search and apply both need the signed-in account and no password is held here (never ask for one in chat),
+  so Wellfound runs only in the applicant's own signed-in Chrome (an in-browser filler, offered 2026-12-02).
 
 ## Safety
 - Gmail is read-only. Never solve CAPTCHAs or human checks, never enter SSN / DOB / ID numbers, never take
