@@ -8761,5 +8761,19 @@
   "id": "1f0d73e8ffb5",
   "added": "2026-12-02T07:41:39Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Liberty Mutual",
+  "title": "Director I, Data Science, Enterprise Data & Data Science",
+  "url": "https://jobicy.com/jobs/148333-director-i-data-science-enterprise-data-data-science",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "feed_page": "https://jobicy.com/jobs/148333-director-i-data-science-enterprise-data-data-science",
+  "dropped": "2026-12-02 review: data science (excluded; harvest.py now drops data science titles)",
+  "id": "c8dadc40a8ca",
+  "added": "2026-12-02T08:39:30Z",
+  "sent": []
  }
 ]

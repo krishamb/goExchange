@@ -32,7 +32,8 @@ here, in the repository, and are committed after each change. Personal data neve
   full-stack, FDE) and architects.
 - Excluded roles: sales, pre-sales, field, customer success, product management, design, security-only, SRE / DevOps,
   QA, front-end, mobile, hardware / firmware / manufacturing, research / scientist (applied, research or data scientist;
-  harvest.py drops any title with "scientist" since 2026-12-01).
+  harvest.py drops any title with "scientist" since 2026-12-01, and "data science" titles since 2026-12-02 unless the
+  title is a data science platform / infrastructure / tooling role).
 - Excluded titles: unleveled ("Software Engineer"), founding, MTS, co-founder.
 - Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), consulting
   delivery, contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
