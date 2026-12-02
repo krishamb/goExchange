@@ -9540,5 +9540,31 @@
   "id": "30cad898b66f",
   "added": "2026-12-02T13:53:28Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "BeyondTrust",
+  "title": "Sr Software Engineer",
+  "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8417222",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); Remote United Kingdom",
+  "dropped": "2026-12-02 review: location: remote in the United Kingdom (USOK pattern fixed)",
+  "id": "ad5bdb251c3a",
+  "added": "2026-12-02T14:52:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Hexaware Technologies",
+  "title": "Big Data Lead",
+  "url": "https://builtin.com/job/big-data-lead/12742169",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Built In); remote",
+  "dropped": "2026-12-02 review: IT services / consulting delivery (Hexaware added to the staffing list)",
+  "id": "aba7a065c0e5",
+  "added": "2026-12-02T14:52:26Z",
+  "sent": []
  }
 ]

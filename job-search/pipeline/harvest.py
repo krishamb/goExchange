@@ -50,7 +50,7 @@ if os.environ.get("HARVEST_RELAX"):   # 2026-11-30: re-screen pass (use with HAR
 FRONTIER = re.compile(r"^(openai|xai|x\.ai|spacex ?si|anthropic|meta|thinking machines|thinkingmachines|ssi|safe superintelligence|mistral|cohere|deepmind|google deepmind)$", re.I)
 FIN = re.compile(r"financ|payment|billing|fintech|revenue|treasury|accounting|commerce|monetiz|trading|risk", re.I)
 NONUS = re.compile(r"\b(malaysia|kuala lumpur|china|beijing|shanghai|shenzhen|hong kong|taiwan|taipei|thailand|bangkok|new zealand|nz|wellington|auckland|pakistan|bangladesh|egypt|cairo|morocco|saudi|qatar|costa rica|uruguay|guatemala|canada|toronto|vancouver|montreal|mexico|brazil|argentina|colombia|chile|peru|uk|united kingdom|london|england|ireland|dublin|europe|emea|apac|germany|berlin|munich|france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|poland|warsaw|india|bengaluru|bangalore|hyderabad|pune|singapore|australia|sydney|japan|tokyo|korea|israel|tel aviv|switzerland|zurich|sweden|stockholm|denmark|norway|finland|italy|romania|ukraine|philippines|vietnam|indonesia|uae|dubai|south africa|nigeria|kenya|turkey|czech|hungary|austria|belgium|greece|estonia|latvia|lithuania|serbia|croatia)\b", re.I)
-USOK = re.compile(r"united states|\busa?\b|us remote|remote.{0,4}(us|usa|united)|\bamericas\b|north america|anywhere", re.I)
+USOK = re.compile(r"united states|\busa?\b|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere", re.I)
 BAY = re.compile(r"san francisco|bay area|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
 US_CITY = re.compile(r", ?(al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\b|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
 
@@ -68,7 +68,7 @@ def loc_ok(locs, remote, wp):
     if US_CITY.search(s): return True, "remote (US city listed)"
     return False, "remote outside the US"
 
-STAFF = re.compile(r"sourcedirect|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech", re.I)
+STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech", re.I)
 def pay_max(s):
     v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
     v = [x for x in v if x >= 1000]
