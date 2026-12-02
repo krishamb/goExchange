@@ -3481,7 +3481,9 @@
    "roles": [
     "Engineering Manager",
     "AI Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (Engineering Manager): Cadence Solutions via Greenhouse 12:54 PM PT: not moving forward",
+   "rejected": true
   },
   "cais": {
    "name": "CAIS",
@@ -24942,7 +24944,9 @@
    "count": 1,
    "roles": [
     "Data & AI Director"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (Data & AI Director): Valtech via Greenhouse 12:40 PM PT: moving forward with other candidates",
+   "rejected": true
   },
   "ninjaone": {
    "name": "NinjaOne",
