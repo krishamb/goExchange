@@ -9641,5 +9641,31 @@
   "id": "4190d96f833b",
   "added": "2026-12-02T15:53:32Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Fluidstack",
+  "title": "Off-Grid Solar Engineer, Technical Lead",
+  "url": "https://jobs.ashbyhq.com/fluidstack/f7e51de8-bcab-4b8a-9b95-92c2ef5fa8ed",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/f7e51de8-bcab-4b8a-9b95-92c2ef5fa8ed/application",
+  "note": "Posted 2026-12-02 (ashby); Austin / New York / San Francisco; $263K \u2013 $330K",
+  "dropped": "2026-12-02 review: off-grid solar / power engineering (excluded: hardware / electrical); harvest.py now drops 'solar'",
+  "id": "7d487a3809c0",
+  "added": "2026-12-02T18:00:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP IT Business Systeme",
+  "title": "Principal Product Experience Creator, AI-Native Products",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164855743-principal-product-experience-creator-ai-native-products-",
+  "apply_url": "",
+  "note": "Posted 2026-12-02; SF Bay Area (Palo Alto, California, United States); pay not stated; SmartRecruiters.",
+  "dropped": "2026-12-02 review: product experience / content role (excluded: product / design); harvest.py now drops 'product experience'",
+  "id": "a1ee5f32ea1b",
+  "added": "2026-12-02T18:00:21Z",
+  "sent": []
  }
 ]
