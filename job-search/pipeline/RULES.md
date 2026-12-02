@@ -27,6 +27,8 @@ here, in the repository, and are committed after each change. Personal data neve
   ATS publish date; a LinkedIn or aggregator repost does not reset it.
 - Location: remote US, or SF Bay Area on-site / hybrid. No on-site / hybrid elsewhere, no NYC unless the applicant
   allows it again. Financial institutions: remote or Bay Area only.
+  No US-East-Coast-only remote: harvest.py drops "Remote - USA" roles whose listed states / cities (3 or more) are all
+  eastern (2026-12-02, Chainalysis); "Remote United Kingdom" no longer reads as US (USOK needs "united states").
 - Titles: leadership first (CTO, VP / SVP Engineering, VP / Head of AI, Head of Engineering, Director / Sr Director
   of Engineering), then Senior / Staff / Principal IC engineers (software, AI/ML, platform, data, infra, backend,
   full-stack, FDE) and architects.

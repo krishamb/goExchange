@@ -9604,5 +9604,42 @@
   "id": "f7b7ca3ef38c",
   "added": "2026-12-02T15:11:12Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Gravity",
+  "title": "Senior Ads ML Engineer",
+  "url": "https://jobs.ashbyhq.com/Gravity/7ea12f4e-3f4b-499a-ba69-226ba03298aa",
+  "apply_url": "https://jobs.ashbyhq.com/Gravity/7ea12f4e-3f4b-499a-ba69-226ba03298aa/application",
+  "note": "Posted 2026-11-19 (ashby); OnSite, San Francisco; $360K \u2013 $460K \u2022 $800K \u2013 $1.2M Equity. Ashby / Lever 60-day sweep Source: Ashby / Lever 60-day sweep 2026-12-02.",
+  "id": "e1aa40859f64",
+  "added": "2026-12-02T15:53:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Kovo",
+  "title": "Backend Engineer - senior hire",
+  "url": "https://jobs.ashbyhq.com/kovo/39328a36-5398-415e-9c30-7dd2efe460dd",
+  "apply_url": "https://jobs.ashbyhq.com/kovo/39328a36-5398-415e-9c30-7dd2efe460dd/application",
+  "note": "Posted 2026-10-06 (ashby); Remote, United States; $150K \u2013 $250K \u2022 0.005% \u2013 0.055% \u2022 Offers benefits. Ashby / Lever 60-day sweep Source: Ashby / Lever 60-day sweep 2026-12-02.",
+  "id": "a823f574c7ab",
+  "added": "2026-12-02T15:53:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Chainalysis",
+  "title": "Manager Engineering, Aggregation & Search",
+  "url": "https://jobs.ashbyhq.com/chainalysis-careers/a07ed8e9-6054-4307-9ea2-e78b22baaf99",
+  "apply_url": "https://jobs.ashbyhq.com/chainalysis-careers/a07ed8e9-6054-4307-9ea2-e78b22baaf99/application",
+  "note": "Posted 2026-12-02 (ashby); remote, Remote - USA limited to 18 eastern states (no West Coast); $200K \u2013 $265K \u2022 Offers Equity \u2022 Offers Bonus",
+  "dropped": "2026-12-02 review: remote limited to East Coast / Eastern-time states (excluded); harvest.py now checks this",
+  "id": "4190d96f833b",
+  "added": "2026-12-02T15:53:32Z",
+  "sent": []
  }
 ]
