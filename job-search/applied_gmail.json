@@ -4639,8 +4639,11 @@
     "2026-09-30"
    ],
    "count": 1,
-   "roles": [],
-   "status": "rejected 2026-10-07 (Staff Data Engineer): will not be moving forward with application"
+   "roles": [
+    "Principal Software Engineer"
+   ],
+   "status": "rejected 2026-10-07 (Staff Data Engineer): will not be moving forward with application; rejected 2026-12-02 (Principal Software Engineer): Code for America via Greenhouse 9:00 AM PT: not moving forward",
+   "rejected": true
   },
   "codepath": {
    "name": "CodePath",
