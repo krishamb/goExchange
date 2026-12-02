@@ -3717,7 +3717,9 @@
    "count": 1,
    "roles": [
     "Vice President of Technology"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (Vice President of Technology): CardioOne via Teamtailor 2:39 PM PT: moving forward with other candidates",
+   "rejected": true
   },
   "careaccess": {
    "name": "Care Access",
