@@ -105,6 +105,10 @@ for b in BOARDS:
             if slug and g.norm(urllib.parse.unquote(slug)) not in (g.norm(co), g.key(co)):   # (e.g. Gusto jobs listed under "Trellis Health"):
                 okg, gw = g.allow(urllib.parse.unquote(slug), t, u, extra=keep)          # gate the employer the posting URL names too
                 if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
+            bm = re.search(r"[?&]board=([A-Za-z0-9_-]+)", u)   # a careers page embedding another employer's Greenhouse board (W&B jobs on coreweave.com, 2026-12-02)
+            if bm and g.norm(bm.group(1)) not in (g.norm(co), g.key(co)):
+                okg, gw = g.allow(bm.group(1), t, u, extra=keep)
+                if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
             if re.search(r"salesforce\.com/company/careers", u) and g.key(co) != "salesforce":   # Salesforce-owned companies post on salesforce.com
                 okg, gw = g.allow("Salesforce", t, u, extra=keep)
                 if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
