@@ -338,5 +338,10 @@
   "location_out": "Blitzy, 7AI (Boston area); Glow, Wonderful, Noma, Vega (Israel); Parloa (Berlin); Ema leveled roles (India); Basis (NYC); Emergent, UnifyApps (India); Model ML (London); Future Secure AI (Austin); Lyzr (NJ / unclear)",
   "unleveled_only_offer": "Sierra 26, Brain Co. 7, Cognition 6, Factory 5, ElevenLabs 1 FDE, HappyRobot 2, Ema 2 (SF / remote, unleveled titles); waiting for the applicant to say 'include unleveled'",
   "notes": "the Ashby board 'vega' is a London investing firm, not Vega (cyber defense); not added"
+ },
+ "workday_pause_2026-12-02": {
+  "at": "2026-12-02T02:59Z",
+  "until": "2026-12-03T02:59:34Z",
+  "note": "7-day pass (WD_GAP=2, 8 phrases, NVIDIA left out) drew a 429 from mizuho.wd1 after ~45 of 81 tenants (~12 min, ~360 requests); kept 1 (Fiserv web accessibility = front-end, dropped). Next pass: WD_WORDS='vice president|head of|director|principal' (4 phrases) and WD_GAP=5, or split the tenants into two runs hours apart; resume from the tenants after Mizuho (WD_ONLY). Leads still waiting: AECOM, Labcorp, LPL, Cargill, Regeneron, J&J, BMS, ETS, 7-Eleven (rows already sent with Built In / LinkedIn links)."
  }
 }
