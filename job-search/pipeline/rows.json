@@ -8140,7 +8140,9 @@
   "note": "Posted 2026-02-27 (ashby); remote, San Francisco, CA or Remote (USA); $190K-$250K + equity. From the applicant's AI-agent company list (Dec 1): audit / advisory AI agents. Older posting, still open (named-company lists take any open role). Source: AI-agent company list re-screen (Dec 1).",
   "id": "4fe4c9b94e9e",
   "added": "2026-12-01T23:25:35Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
  },
  {
   "route": "one_click",
@@ -8178,7 +8180,9 @@
   "note": "Posted 2026-12-01 (greenhouse); remote, USA (remote unless near the Houston / Indiana / Arlington hubs); pay not stated. Cloud software for auto-repair shops (payments, customer engagement). Found on Built In. Source: Built In sweep b1202a.",
   "id": "5ac264474bcb",
   "added": "2026-12-02T00:24:26Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -8229,7 +8233,9 @@
   "note": "Posted 2026-12-01 (greenhouse); on-site, Oakland, CA office; $210K-$275K. Leads 2-5 engineers and sets the technical direction for the company's AI agents on Amazon Bedrock (agent platform, evals); hands-on. Source: Greenhouse h1202gh / SmartRecruiters s1202a.",
   "id": "c464c3d913cd",
   "added": "2026-12-02T00:32:38Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
  },
  {
   "route": "one_click",
@@ -8267,7 +8273,9 @@
   "note": "Posted 2026-12-02 (builtin); remote, USA (100% remote); up to $190K. Owns the whole relational database estate (SQL Server on EC2 + MySQL on RDS, AWS) as the senior technical lead on the Platform team; first job is a time-critical upgrade. No ATS board found; use Built In's Apply button. Source: Built In sweep b1202c.",
   "id": "cf164869b34c",
   "added": "2026-12-02T02:29:20Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -8281,5 +8289,176 @@
   "added": "2026-12-02T03:00:03Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff Machine Learning Engineer, Data Curation & Dataset Strategy",
+  "url": "https://jobs.ashbyhq.com/wayve/7ccefb0d-8264-4c72-9ddb-898ef56d3db5",
+  "note": "Wayve board review Dec 2",
+  "dropped": "driving-data curation strategy (vehicle / edge filtering)",
+  "id": "bde4ca4e314b",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff / Senior Machine Learning Engineer, Reinforcement Learning",
+  "url": "https://jobs.ashbyhq.com/wayve/5df6d6f2-5bf8-4623-97e3-4e82a940c674",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robotics ML (driving RL)",
+  "id": "f4c46bc11568",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Senior Machine Learning Engineer, Driving Product",
+  "url": "https://jobs.ashbyhq.com/wayve/6c77a737-9560-49fd-b687-72894adfc4d0",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robotics ML (driving product)",
+  "id": "ee24caf4921f",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff Software Engineer - OS, Robot Software",
+  "url": "https://jobs.ashbyhq.com/wayve/5642b27a-6fd5-4837-99ee-3819327f43b8",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robot / on-vehicle OS software",
+  "id": "ab7b58e4ee7d",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Senior Software Engineer - OS, Robot Software",
+  "url": "https://jobs.ashbyhq.com/wayve/aa7ad033-e6a1-43ca-a77f-6faa025479c2",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robot / on-vehicle OS software",
+  "id": "50cd74cc2069",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff Systems Engineer, AI Validation",
+  "url": "https://jobs.ashbyhq.com/wayve/15f91597-ffec-45c9-b31d-96dcbd5195af",
+  "note": "Wayve board review Dec 2",
+  "dropped": "AV systems validation",
+  "id": "c125221c322d",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Senior Software Engineer - Platform Integration, Robot Software",
+  "url": "https://jobs.ashbyhq.com/wayve/bdd7748b-d9d7-4c67-b798-617b345243ee",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robot software integration",
+  "id": "dfbda5f14a4e",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff Software Engineer - Platform Integration, Robot Software",
+  "url": "https://jobs.ashbyhq.com/wayve/7e84f725-96f3-4b89-b695-401ce12adb0f",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robot software integration",
+  "id": "1ed361fe29d9",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Distinguished Software Architect",
+  "url": "https://jobs.ashbyhq.com/wayve/9957c1f2-bb63-4b97-9ff8-a9201fb4148f",
+  "note": "Wayve board review Dec 2",
+  "dropped": "AV software architecture across on-vehicle, compute and robotaxi systems",
+  "id": "92a56fcc33ac",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Staff Machine Learning Engineer, Robotics",
+  "url": "https://jobs.ashbyhq.com/wayve/94f9b9c6-a4f6-45d8-bd61-7265d659a4e5",
+  "note": "Wayve board review Dec 2",
+  "dropped": "robotics ML",
+  "id": "ef56fee93391",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Principal System Architect",
+  "url": "https://jobs.ashbyhq.com/wayve/fb4f8940-2ebb-4b1d-80ba-9fcf9c281cc1",
+  "note": "Wayve board review Dec 2",
+  "dropped": "vehicle system architecture",
+  "id": "20dbc8022258",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Wayve",
+  "title": "Senior Machine Learning Engineer, Search & Index",
+  "url": "https://jobs.ashbyhq.com/wayve/fac02342-0f11-4538-9c3c-844c191bf3c4",
+  "apply_url": "https://jobs.ashbyhq.com/wayve/fac02342-0f11-4538-9c3c-844c191bf3c4/application",
+  "note": "Posting date not shown (ashby); Hybrid, Sunnyvale, California USA; $311,850 \u2013 $350,625 \u2022 Offers Equity. Billion-vector search and indexing backend (embeddings, retrieval, ingestion pipelines); infrastructure, not driving models. Autonomous-driving AI company. 60-day window. Source: Wayve board review / Built In b1202d.",
+  "id": "a37d8abf5bee",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Nucleus Security",
+  "title": "Senior Agentic Full Stack Engineer \u2013 Data Visualization & Reporting",
+  "url": "https://builtin.com/job/senior-agentic-full-stack-engineer-data-visualization-reporting/12729872",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (builtin); remote, USA (HQ Fort Lauderdale); pay not stated. Vulnerability-management platform; full-stack (React + APIs / backend) reporting and AI-agent data exploration. No ATS board found; use Built In's Apply button. Source: Wayve board review / Built In b1202d.",
+  "id": "fd68f066e79e",
+  "added": "2026-12-02T03:34:50Z",
+  "sent": [
+   "2026-12-02T03:35:16Z"
+  ]
  }
 ]
