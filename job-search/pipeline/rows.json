@@ -8748,7 +8748,9 @@
   "note": "Posted 2026-11-25 (ashby); remote, USA; pay not stated. From the applicant's AI-agent company list: enterprise agent-infrastructure platform (Accenture-backed). The posting now says Remote (US). Source: hourly 60-day sweep h1202h (Lyzr now remote).",
   "id": "a0729224b879",
   "added": "2026-12-02T07:41:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
  },
  {
   "route": "one_click",
@@ -8760,7 +8762,9 @@
   "note": "Posted 2026-11-25 (ashby); remote, USA; pay not stated. From the applicant's AI-agent company list: enterprise agent-infrastructure platform (Accenture-backed). The posting now says Remote (US). Source: hourly 60-day sweep h1202h (Lyzr now remote).",
   "id": "1f0d73e8ffb5",
   "added": "2026-12-02T07:41:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -8774,6 +8778,728 @@
   "dropped": "2026-12-02 review: data science (excluded; harvest.py now drops data science titles)",
   "id": "c8dadc40a8ca",
   "added": "2026-12-02T08:39:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Teladoc Health",
+  "title": "Director, Software Engineering, Healthcare Interoperability",
+  "url": "https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305",
+  "apply_url": "",
+  "note": "Posted 2026-11-26 (employer site); remote (US); $180,000 - $215,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "e2f25d158b17",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Holman",
+  "title": "Director - Digital Platform Engineering",
+  "url": "https://builtin.com/job/director-digital-platform-engineering/11005426",
+  "apply_url": "",
+  "note": "Posted 2026-11-24 (employer site); remote (US); $204,020 - $316,230. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "e5c4327d81b9",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "STARLIMS",
+  "title": "Director of Engineering",
+  "url": "https://builtin.com/job/director-engineering/12389083",
+  "apply_url": "",
+  "note": "Posted 2026-11-21 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "b1b1d5ee8bbe",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Fetch",
+  "title": "Director of Engineering, Advertiser Experience",
+  "url": "https://builtin.com/job/director-engineering-advertiser-experience/12087682",
+  "apply_url": "",
+  "note": "Posted 2026-11-05 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "c100e758a98a",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Nexcess",
+  "title": "Director, Engineering",
+  "url": "https://builtin.com/job/director-engineering/11893375",
+  "apply_url": "",
+  "note": "Posted 2026-10-26 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "e9b54235b54e",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Moxie (joinmoxie.com)",
+  "title": "Director of Engineering",
+  "url": "https://builtin.com/job/director-engineering-mgr-5/11730654",
+  "apply_url": "",
+  "note": "Posted 2026-10-16 (employer site); remote (US); $207,000 - $253,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "fd7bd5914007",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Avalon Healthcare Solutions",
+  "title": "Director, Software Engineering",
+  "url": "https://builtin.com/job/director-software-engineering/11719578",
+  "apply_url": "",
+  "note": "Posted 2026-10-16 (employer site); remote (US); quarterly travel to Tampa; pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "8b3e73cf92f9",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Providence",
+  "title": "Executive Director Software Engineering",
+  "url": "https://builtin.com/job/executive-director-software-engineering/11660623",
+  "apply_url": "",
+  "note": "Posted 2026-10-13 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "13e3cfc8260d",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Consilio LLC",
+  "title": "Director, Software Engineering",
+  "url": "https://builtin.com/job/director-software-engineering/11560145",
+  "apply_url": "",
+  "note": "Posted 2026-10-07 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "25644ab018ff",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Corcentric",
+  "title": "SVP, Technology",
+  "url": "https://builtin.com/job/svp-technology/11559472",
+  "apply_url": "",
+  "note": "Posted 2026-10-07 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "47391e5b6ee0",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "High 5 Games",
+  "title": "Director of Technology & Chief Architect",
+  "url": "https://builtin.com/job/director-technology-chief-architect/11469439",
+  "apply_url": "",
+  "note": "Posted 2026-10-01 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "8ac23b330852",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Magnitude Software",
+  "title": "Vice President, Engineering, EPM",
+  "url": "https://builtin.com/job/vice-president-engineering-epm/11442008",
+  "apply_url": "",
+  "note": "Posted 2026-09-30 (employer site); remote (US); $212,000 - $265,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "6e0019c9546c",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Clever Real Estate",
+  "title": "VP of Engineering",
+  "url": "https://builtin.com/job/vp-engineering/11431342",
+  "apply_url": "",
+  "note": "Posted 2026-09-29 (employer site); remote (US); $250,000 - $300,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "7080ee1c070a",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Mercury Insurance",
+  "title": "Director I Software Engineering (Claims Engineering)",
+  "url": "https://builtin.com/job/director-i-software-engineering-claims-engineering/11429589",
+  "apply_url": "",
+  "note": "Posted 2026-09-29 (employer site); remote (US); $118,078 - $330,661. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "359b2c811e12",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "First American Title",
+  "title": "Director, Engineering - Title Automation - Remote",
+  "url": "https://builtin.com/job/director-engineering-title-automation-remote/11219217",
+  "apply_url": "",
+  "note": "Posted 2026-09-16 (employer site); remote (US); $197,200 - $263,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "39923e7fb0e8",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Pika",
+  "title": "Head of Engineer, Product",
+  "url": "https://jobs.ashbyhq.com/pika/99c13be0-3acc-40cb-b0f9-b546dbd7cf1f",
+  "apply_url": "https://jobs.ashbyhq.com/pika/99c13be0-3acc-40cb-b0f9-b546dbd7cf1f/application",
+  "note": "Posted 2026-09-15 (ashby); Palo Alto, CA (hybrid preferred); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Built In listing: https://builtin.com/job/head-engineer-product/11175578 Source: Built In leadership sweep 2026-12-02.",
+  "id": "3fb296c95478",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Timely (timelyschools.com)",
+  "title": "Director of Engineering (Product)",
+  "url": "https://builtin.com/job/director-engineering-product/11126184",
+  "apply_url": "",
+  "note": "Posted 2026-09-11 (employer site); remote (US); $210,000 - $240,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "386ee5aaa4c7",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "GenLogs",
+  "title": "Director of Software Engineering",
+  "url": "https://builtin.com/job/director-software-engineering/11089224",
+  "apply_url": "",
+  "note": "Posted 2026-09-09 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "ae1fd88000e3",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Legion Technologies",
+  "title": "Chief Architect",
+  "url": "https://job-boards.greenhouse.io/legion/jobs/7763058003",
+  "apply_url": "",
+  "note": "Posted 2026-08-22 (greenhouse); remote (US); $300,000 - $385,000. Built In all-ages leadership sweep (applicant 2026-12-02); Built In listing: https://builtin.com/job/chief-architect/9606394 Source: Built In leadership sweep 2026-12-02.",
+  "id": "a8b0e1336086",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "PortPro Technologies, Inc.",
+  "title": "Director of Software Engineering (Node.js & Web Scraping Expert)",
+  "url": "https://builtin.com/job/director-software-engineering-node-js-web-scraping-expert/9883602",
+  "apply_url": "",
+  "note": "Posted 2026-08-14 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "a2d3635b9d36",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Prescryptive Health",
+  "title": "Director, Software Engineering",
+  "url": "https://builtin.com/job/director-software-engineering/10471552",
+  "apply_url": "",
+  "note": "Posted 2026-07-31 (employer site); remote (US); $220,000 - $275,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "eb4049f76ccb",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "teamLFG",
+  "title": "Game Engineering Director",
+  "url": "https://builtin.com/job/game-engineering-director/9672516",
+  "apply_url": "",
+  "note": "Posted 2026-07-31 (employer site); remote (US); $255,700 - $383,500. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "a28b9413cc39",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "MSIG USA",
+  "title": "Director - Data Analytics and Engineering",
+  "url": "https://builtin.com/job/director-data-analytics-and-engineering/12098209",
+  "apply_url": "",
+  "note": "Posted 2026-11-05 (employer site); remote (US); $180,000 - $200,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "7e87a4e3ba69",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "R1 RCM",
+  "title": "VP, Data Integration",
+  "url": "https://builtin.com/job/vp-data-integration/12084959",
+  "apply_url": "",
+  "note": "Posted 2026-11-04 (employer site); remote (US); $179,593 - $350,044. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "2648837bc8b6",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Marmon Holdings",
+  "title": "Director of Data and Analytics",
+  "url": "https://builtin.com/job/director-data-and-analytics/11437745",
+  "apply_url": "",
+  "note": "Posted 2026-11-03 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "39804beae134",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Authority Brands Inc.",
+  "title": "Director Principal Data Architect",
+  "url": "https://builtin.com/job/director-principal-data-architect/11652127",
+  "apply_url": "",
+  "note": "Posted 2026-10-21 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "b1b0210bdd2a",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Credit Acceptance Corporation",
+  "title": "Director, Data Platform",
+  "url": "https://builtin.com/job/director-data-platform/11243391",
+  "apply_url": "",
+  "note": "Posted 2026-09-17 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "7b6d46a9cb93",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "CPI Card Group",
+  "title": "Director Data Engineering - Remote Schedule",
+  "url": "https://builtin.com/job/director-data-engineering-remote-schedule/11084587",
+  "apply_url": "",
+  "note": "Posted 2026-09-09 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "40cb71d5e563",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Hyperion Group",
+  "title": "SVP of Data Management",
+  "url": "https://builtin.com/job/svp-data-management/10089855",
+  "apply_url": "",
+  "note": "Posted 2026-08-24 (employer site); remote (US); $200,000 - $240,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "476f35b88f43",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Nightingale Education LLC Sole MB",
+  "title": "Director, Data",
+  "url": "https://builtin.com/job/director-data/9856830",
+  "apply_url": "",
+  "note": "Posted 2026-08-12 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "525c44409a5b",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Mastercard",
+  "title": "Vice President, Software Engineering",
+  "url": "https://www.builtinsf.com/job/vice-president-software-engineering/11317717",
+  "apply_url": "",
+  "note": "Posted 2026-09-22 (employer site); San Francisco, CA (on-site / hybrid); $212,000 - $407,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "68491b4cdc38",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "HERE Technologies",
+  "title": "Director, Enterprise Architecture",
+  "url": "https://builtin.com/job/director-enterprise-architecture/10512329",
+  "apply_url": "",
+  "note": "Posted 2026-08-03 (employer site); remote (US); $194,000 - $278,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "44265020b48b",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Nuvei",
+  "title": "Enterprise Architect - Chief Architect for Agentic Delivery",
+  "url": "https://builtin.com/job/enterprise-architect-chief-architect-agentic-delivery/12689939",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "aa3bd3d604e7",
+  "added": "2026-12-02T10:19:56Z",
+  "sent": [
+   "2026-12-02T10:20:18Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Inspira Financial",
+  "title": "Director, Software Engineering (Remote)",
+  "url": "https://builtin.com/job/director-software-engineering-remote/12443392",
+  "apply_url": "",
+  "note": "Posted 2026-11-24 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: location: remote only in listed states (California not among them)",
+  "id": "2c8db92e4e49",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Advantage Solutions",
+  "title": "Director Technology",
+  "url": "https://builtin.com/job/director-technology/12342786",
+  "apply_url": "",
+  "note": "Posted 2026-11-19 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: IT department director (excluded: IT)",
+  "id": "740f3dcd00ca",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Denver School of the Arts Friends Foundation",
+  "title": "Vice President of Technology",
+  "url": "https://builtin.com/job/chief-technology-officer-cto-software-engineering-technology-strategy/12328940",
+  "apply_url": "",
+  "note": "Posted 2026-11-19 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: listing text does not match the employer (generic national-nonprofit text under a school foundation; possible fake listing)",
+  "id": "1fc2a336ca7b",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "BWH Hotels",
+  "title": "Director, Martech Platform (Adobe) - Remote",
+  "url": "https://builtin.com/job/director-martech-platform-adobe-hybrid-az/10406705",
+  "apply_url": "",
+  "note": "Posted 2026-11-06 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: martech / marketing platform (Adobe)",
+  "id": "4fe7a948f0e3",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "USAA",
+  "title": "Executive Director, Application Development \u2013 Telematics (P&C Insurance Technology)",
+  "url": "https://builtin.com/job/executive-director-application-development-telematics-p-c-insurance-technology/11121703",
+  "apply_url": "",
+  "note": "Posted 2026-09-10 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: location: San Antonio hybrid (remote only for military spouses); financial institution",
+  "id": "f1b4ef8fc3c5",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Green Dot Corporation",
+  "title": "Director, Data Management",
+  "url": "https://builtin.com/job/director-data-management/11527681",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: location: structured hybrid 3 days a week outside the Bay Area",
+  "id": "94e410413650",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Genworth",
+  "title": "Director, Data Analysis",
+  "url": "https://builtin.com/job/director-data-analysis/12434145",
+  "apply_url": "",
+  "note": "Posted 2026-11-24 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: data analysis (excluded: analyst / analytics)",
+  "id": "d38ffc597c57",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "NORTH WIND SYSTEMS LLC",
+  "title": "Director \u2013 Data & Knowledge Management",
+  "url": "https://builtin.com/job/director-data-knowledge-management/12224404",
+  "apply_url": "",
+  "note": "Posted 2026-11-13 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: knowledge management, not engineering",
+  "id": "5ceb82c22264",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "TTEC Digital",
+  "title": "Director - Data Architect (Microsoft Data & AI)",
+  "url": "https://builtin.com/job/director-data-architect-microsoft-data-ai/11208116",
+  "apply_url": "",
+  "note": "Posted 2026-09-16 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: consulting delivery (TTEC Digital)",
+  "id": "0b606ab236e4",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Veeva",
+  "title": "Head of Data Analytics - Veeva Ostro",
+  "url": "https://builtin.com/job/data-analytics-lead/10784542",
+  "apply_url": "",
+  "note": "Posted 2026-08-20 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: data analytics (excluded)",
+  "id": "d066ac7bd1c2",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Afterpay",
+  "title": "Director, AI Commercialization",
+  "url": "https://builtin.com/job/director-ai-commercialization/11201569",
+  "apply_url": "",
+  "note": "Posted 2026-11-05 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: AI commercialization (go-to-market)",
+  "id": "2b41b764c1a2",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Bristol Myers Squibb",
+  "title": "Director Project Services (ILC Campus Program), Global Engineering and Project Delivery",
+  "url": "https://builtin.com/job/director-project-services-ilc-campus-program-global-engineering-and-project-delivery/12691353",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: construction project services (Global Engineering campus program)",
+  "id": "c064783fa2f7",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Onix",
+  "title": "Technical Director - Delivery",
+  "url": "https://builtin.com/job/technical-director-delivery/12663561",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: consulting delivery (Onix)",
+  "id": "19c5e8bacb69",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Strada",
+  "title": "Director, Transformation & Optimization Architect",
+  "url": "https://builtin.com/job/director-transformation-optimization-architect/12663028",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: business transformation / process role",
+  "id": "5f47a2ff4fc9",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "EXL",
+  "title": "SVP, Product & Innovation Leader \u2013 Insurance AI",
+  "url": "https://builtin.com/job/svp-product-innovation-leader-insurance-ai/12660988",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: product role at a consulting firm",
+  "id": "171f7c0db922",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Infinitum",
+  "title": "Director, Fan Systems Delivery",
+  "url": "https://builtin.com/job/director-fan-systems-delivery/12652942",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: hardware (fan systems)",
+  "id": "045de2c763c4",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "New Charter Technologies",
+  "title": "Divisional Executive Vice President, Strategic AI Services",
+  "url": "https://builtin.com/job/divisional-executive-vice-president-strategic-ai-services/12641125",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: IT managed services",
+  "id": "0266e57f3237",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Backblaze",
+  "title": "Director, Enterprise Systems & Architecture",
+  "url": "https://builtin.com/job/director-enterprise-systems-architecture/12593377",
+  "apply_url": "",
+  "note": "Posted 2026-11-28 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: enterprise business systems (Salesforce / NetSuite; excluded: IT / business systems)",
+  "id": "b0b6dc410d12",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Baringa",
+  "title": "Director: Data, Analytics & AI \u2013 Commodity & Energy Trading",
+  "url": "https://builtin.com/job/director-data-analytics-ai-commodity-energy-trading/12584311",
+  "apply_url": "",
+  "note": "Posted 2026-11-27 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: consulting (Baringa)",
+  "id": "4b89dd8d9550",
+  "added": "2026-12-02T10:19:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Core Scientific",
+  "title": "Director, Engineering & Commissioning",
+  "url": "https://builtin.com/job/director-engineering-commissioning/12564000",
+  "apply_url": "",
+  "note": "Posted 2026-11-27 (Built In); all-ages leadership sweep 2026-12-02",
+  "dropped": "2026-12-02 review: data center construction / commissioning",
+  "id": "6466eb75ba20",
+  "added": "2026-12-02T10:19:57Z",
   "sent": []
  }
 ]
