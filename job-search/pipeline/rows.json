@@ -10173,5 +10173,31 @@
   "id": "492e154dd239",
   "added": "2026-12-02T21:03:24Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Databricks (listed as Tecton)",
+  "title": "Sr. Engineering Manager - Notebook Foundations",
+  "url": "https://www.linkedin.com/jobs/view/sr-engineering-manager-notebook-foundations-at-databricks-4493051486",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Getro / LinkedIn); San Francisco",
+  "dropped": "2026-12-02 review: a Databricks role (Tecton is part of Databricks); Databricks rejected the applicant before",
+  "id": "d1d73b477ed2",
+  "added": "2026-12-02T21:06:36Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "LinkedIn (listed as Lynda)",
+  "title": "Senior Manager, TA Technology Strategy & Programs",
+  "url": "https://www.linkedin.com/jobs/view/senior-manager-ta-technology-strategy-programs-at-linkedin-4496508595",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Getro / LinkedIn); Mountain View",
+  "dropped": "2026-12-02 review: talent acquisition (recruiting) technology role (excluded)",
+  "id": "74686d8553d7",
+  "added": "2026-12-02T21:06:36Z",
+  "sent": []
  }
 ]
