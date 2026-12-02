@@ -9501,5 +9501,18 @@
   "id": "6466eb75ba20",
   "added": "2026-12-02T10:19:57Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Path Robotics",
+  "title": "Senior Machine Learning Engineer (World Models, Robot Learning, Reinforcement Learning)",
+  "url": "https://boards.greenhouse.io/pathrobotics/jobs/8968350002?gh_jid=8968350002",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); Columbus, OH / San Francisco, CA",
+  "dropped": "2026-12-02 review: robot learning / world models for robots (robotics autonomy work; excluded by the robotics line)",
+  "id": "2f29484fdf30",
+  "added": "2026-12-02T12:47:34Z",
+  "sent": []
  }
 ]
