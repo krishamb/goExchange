@@ -8243,5 +8243,30 @@
   "added": "2026-12-02T01:25:54Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wayve",
+  "title": "Senior Sensor Technology Engineer",
+  "url": "https://jobs.ashbyhq.com/wayve/cc28eaa2-2625-4a7e-b18f-533f2c685e4f",
+  "note": "hourly 60-day sweep h1202c",
+  "dropped": "sensor hardware",
+  "id": "6adecc325718",
+  "added": "2026-12-02T02:29:19Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "TrustEngine",
+  "title": "Lead Data Platform & Database Engineer",
+  "url": "https://builtin.com/job/lead-data-platform-database-engineer/12727127",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (builtin); remote, USA (100% remote); up to $190K. Owns the whole relational database estate (SQL Server on EC2 + MySQL on RDS, AWS) as the senior technical lead on the Platform team; first job is a time-critical upgrade. No ATS board found; use Built In's Apply button. Source: Built In sweep b1202c.",
+  "id": "cf164869b34c",
+  "added": "2026-12-02T02:29:20Z",
+  "sent": []
  }
 ]

@@ -5904,9 +5904,13 @@
    "company": "Digital Turbine",
    "first": "2026-10-07",
    "via": "workday-cloud",
-   "roles": [],
+   "roles": [
+    "Senior Machine Learning Engineer"
+   ],
    "dates": [],
-   "status": "rejected 2026-10-08 (Principal Software Engineer): after careful review, moving forward with other candidates"
+   "status": "rejected 2026-10-08 (Principal Software Engineer): after careful review, moving forward with other candidates; rejected 2026-12-02 (Senior Machine Learning Engineer): Digital Turbine via Workday 5:23 PM PT Dec 1: proceeding with other candidates",
+   "count": 1,
+   "rejected": true
   },
   "diligentetechnologies": {
    "name": "Diligente Technologies",
