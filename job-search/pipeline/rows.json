@@ -8460,5 +8460,18 @@
   "sent": [
    "2026-12-02T03:35:16Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP",
+  "title": "Senior Machine Learning Engineer",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164465558-senior-machine-learning-engineer",
+  "note": "SmartRecruiters s1202a / s1202e",
+  "dropped": "gate: SAP 'senior' level bucket already used (SmartRecruiters lists SAP as 'SAP IT Business Systeme'; alias added)",
+  "id": "1e28c0ab82fe",
+  "added": "2026-12-02T04:37:13Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]

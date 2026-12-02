@@ -19,7 +19,8 @@ def norm(s):
     import urllib.parse   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
     return re.sub(r"[^a-z0-9]", "", urllib.parse.unquote(s or "").lower())
 ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
-         "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google"}   # company-name variants of one employer
+         "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google",
+         "sapitbusinesssysteme": "sap", "sapitbusinesssystems": "sap"}   # company-name variants of one employer
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
     import urllib.parse
