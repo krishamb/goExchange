@@ -9566,5 +9566,43 @@
   "id": "aba7a065c0e5",
   "added": "2026-12-02T14:52:26Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Interplay Learning",
+  "title": "Director of Data and AI Engineering",
+  "url": "https://ats.rippling.com/interplaylearning/jobs/8dcbedfa-1431-4fbf-aa66-69a82f95ca1c",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (rippling); remote (US / North America); pay not stated. Getro VC board Source: Getro VC boards 2026-12-02.",
+  "id": "8f2a5624f360",
+  "added": "2026-12-02T15:11:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Zoo",
+  "title": "Staff Software Engineer, CNC Programming",
+  "url": "https://boards.greenhouse.io/zoo/jobs/4758295005",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Getro); Remote / Los Angeles; 165000-215000 USD",
+  "dropped": "2026-12-02 review: CNC / CAM programming (manufacturing domain; excluded)",
+  "id": "a504dc2a32dc",
+  "added": "2026-12-02T15:11:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Qualcomm",
+  "title": "Software Engineer, Staff - Virtual Platforms",
+  "url": "https://careers.qualcomm.com/careers/job/446722177363",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Getro lists it under SAM Seamless Network); Santa Clara, CA; 159600-239400 USD",
+  "dropped": "2026-12-02 review: Qualcomm virtual platforms (pre-silicon SoC modeling; excluded: hardware)",
+  "id": "f7b7ca3ef38c",
+  "added": "2026-12-02T15:11:12Z",
+  "sent": []
  }
 ]
