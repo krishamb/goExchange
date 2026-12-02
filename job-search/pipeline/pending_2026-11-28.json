@@ -343,5 +343,13 @@
   "at": "2026-12-02T02:59Z",
   "until": "2026-12-03T02:59:34Z",
   "note": "7-day pass (WD_GAP=2, 8 phrases, NVIDIA left out) drew a 429 from mizuho.wd1 after ~45 of 81 tenants (~12 min, ~360 requests); kept 1 (Fiserv web accessibility = front-end, dropped). Next pass: WD_WORDS='vice president|head of|director|principal' (4 phrases) and WD_GAP=5, or split the tenants into two runs hours apart; resume from the tenants after Mizuho (WD_ONLY). Leads still waiting: AECOM, Labcorp, LPL, Cargill, Regeneron, J&J, BMS, ETS, 7-Eleven (rows already sent with Built In / LinkedIn links)."
+ },
+ "ninepm_2026-12-01": {
+  "at": "2026-12-02T05:05Z",
+  "check": "rows.py check: 313 postings checked, 3 closed (n8n Team Lead of FDE, Verda Platform Engineer, Dave Staff AI Acceleration Engineer)",
+  "linkedin": "l1202a (query 7, Bay Area): 6 rows (NVIDIA x2, Autzu, Pump.co, Alfa AI, Loop) as LinkedIn links; 3 hardware drops",
+  "file": "ALL_ROLES_2026-12-02_0505Z.html: build all 7 = 131 rows (78 apply-myself + 53 bot-hold); Ashby / Lever all went out on Click Run pages (#5-#13 today, incl. the 63-role 60-day page)",
+  "tally": "126 roles first sent on Dec 1 Pacific (87 Click Run, 30 apply-myself, 9 bot-hold); goal 100",
+  "open_questions": "Greenhouse 60-day window (~56 candidates) and unleveled titles at the AI-agent companies, both offered to the applicant, no answer yet"
  }
 }
