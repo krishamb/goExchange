@@ -6,7 +6,7 @@
   "at_ts": 1796185793.590578
  },
  "jobicy.com_last": {
-  "at_ts": 1796178379.8901868
+  "at_ts": 1796189513.318473
  },
  "myworkdayjobs.com": {
   "until": 1796266774.0884356,
@@ -130,5 +130,10 @@
   "code": 403,
   "at": "2026-11-30T23:42:30Z",
   "note": "careers/open-roles refused a one-off lookup (Rippling Fintech AI lead)"
+ },
+ "weworkremotely.com": {
+  "until": 1796275913.3146012,
+  "code": 503,
+  "at": "2026-12-02T05:31:53Z"
  }
 }

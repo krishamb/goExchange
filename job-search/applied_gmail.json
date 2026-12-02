@@ -25690,7 +25690,9 @@
    "count": 1,
    "roles": [
     "Director, Architecture and Data"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (Director, Architecture and Data, R5042400): GE Aerospace via Workday 9:30 PM PT Dec 1: not selected",
+   "rejected": true
   },
   "foxcorporation": {
    "name": "Fox Corporation",

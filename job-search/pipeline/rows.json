@@ -8724,5 +8724,18 @@
   "sent": [
    "2026-12-02T05:05:47Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Zoo (zoo.dev)",
+  "title": "Staff Software Engineer, CNC Programming",
+  "url": "https://builtin.com/job/staff-software-engineer-cnc-programming/12731952",
+  "note": "Built In b1202f",
+  "dropped": "manufacturing / CNC controller integration (shop-floor, EtherCAT)",
+  "id": "a68f8859050a",
+  "added": "2026-12-02T05:32:55Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
