@@ -12859,7 +12859,9 @@
    "roles": [
     "VP \u2013 Data Products and AI Enablement",
     "AVP \u2013 Data Products and AI Enablement"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (VP \u2013 Data Products and AI Enablement, 10080015-WD): MUFG Bank via Workday 12:44 AM PT Dec 2: not moving forward",
+   "rejected": true
   },
   "muonspace": {
    "name": "Muon Space",
