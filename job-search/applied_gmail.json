@@ -518,13 +518,16 @@
    "name": "Afresh",
    "dates": [
     "2026-09-30",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Forward Deployed Engineer"
+    "Senior Forward Deployed Engineer",
+    "Founding Senior Manager, Forward Deployed Engineering"
    ],
-   "status": "closed 2026-10-30 (Staff Data Engineer, Analytics): position filled (not a rejection of the applicant)"
+   "status": "closed 2026-10-30 (Staff Data Engineer, Analytics): position filled (not a rejection of the applicant)",
+   "via": "gmail confirmations (Greenhouse) 2026-12-02 8:10 and 8:26 AM PT"
   },
   "agent": {
    "company": "agent",
@@ -22976,7 +22979,9 @@
    "count": 1,
    "roles": [
     "Staff/Principal Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-02 (Staff/Principal Engineer): Phreesia via Workday 8:13 AM PT: moving forward with other candidates",
+   "rejected": true
   },
   "optimaldynamics": {
    "name": "Optimal Dynamics",
