@@ -21,6 +21,7 @@ const dbg = (...a) => { try { if (Array.isArray(window.__AKF_DEBUG)) window.__AK
 // ---------------- where it may act (only career / application pages of these domains) ----------------
 function pageOk() {
   const h = HOST, path = location.pathname.toLowerCase(), all = (location.pathname + location.search + location.hash).toLowerCase();
+  if (/(^|\.)wellfound\.com$/.test(h)) return !!window.__AKF_WF_ALLOW;   // Wellfound: only inside the apply form, when wellfound.js asks
   if (/(^|\.)oraclecloud\.com$/.test(h)) return /candidateexperience|\/hcmui\/candidate|recruit/.test(all);
   if (/(^|\.)adp\.com$/.test(h)) return /recruit|career|mascsr|\/jobs?\b|apply/.test(all);
   if (/(^|\.)bamboohr\.com$/.test(h)) return /^\/(careers|jobs|hiring)\b/.test(path);
@@ -37,9 +38,10 @@ function pageOk() {
 // ---------------- DOM helpers (open shadow roots included) ----------------
 const txt = el => clean((el && (el.innerText || el.textContent)) || '');
 function roots() {
-  const out = [document];
+  const wf = /(^|\.)wellfound\.com$/.test(HOST) && window.__AKF_WF_ROOT && window.__AKF_WF_ROOT.isConnected ? window.__AKF_WF_ROOT : null;   // Wellfound: the apply modal only
+  const base = wf || document, out = [base];
   const walk = r => { for (const el of r.querySelectorAll('*')) if (el.shadowRoot) { out.push(el.shadowRoot); walk(el.shadowRoot); } };
-  try { walk(document); } catch (e) {}
+  try { walk(base); } catch (e) {}
   return out;
 }
 function qsa(sel, rs) { const out = []; for (const r of rs || roots()) { try { for (const el of r.querySelectorAll(sel)) out.push(el); } catch (e) {} } return out; }
@@ -360,6 +362,7 @@ function slugCompany() {
   return /^(www|app|ats|recruiting|careers?|jobs|fa-\w+|workforcenow|myjobs)$/i.test(sub) || /oraclecloud|ultipro|adp|successfactors|sapsf/.test(HOST) ? '' : nice(sub);
 }
 function jobInfo() {
+  if (/(^|\.)wellfound\.com$/.test(HOST) && window.__AKF_WF_JOB) { const j = window.__AKF_WF_JOB; return { title: clean(j.title || '').slice(0, 120), company: clean(j.company || '').slice(0, 60), desc: clean(j.desc || '').slice(0, 6000) }; }
   const meta = n => { const m = document.querySelector(`meta[property="${n}"], meta[name="${n}"]`); return m ? clean(m.getAttribute('content') || '') : ''; };
   const dt = clean(document.title || '');
   let title = '', company = '';
@@ -816,7 +819,7 @@ async function fill(opts = {}) {
   try {
     const rs = roots();
     let fields = collect(rs);
-    if (!looksLikeForm(fields)) { busy = false; if (manual) status('No application form found on this page yet.'); return null; }
+    if (!opts.force && !looksLikeForm(fields)) { busy = false; if (manual) status('No application form found on this page yet.'); return null; }   // force: wellfound.js knows the modal is the form
     if (lastPath !== location.pathname) { lastPath = location.pathname; allLeft.clear(); allAsk.clear(); allFilled.length = 0; filledTotal = 0; resumeNote = ''; }
     setupJob();
     if (manual) for (const f of fields) { const s = st(f.el); s.done = false; s.tries = 0; }
@@ -969,6 +972,7 @@ function schedule(ms) {
 }
 function sig() { try { return location.href + '|' + collect(roots()).length; } catch (e) { return location.href; } }
 function start() {
+  if (/(^|\.)wellfound\.com$/.test(HOST)) { window.__AKF_GENERIC = { fill, last: () => lastRep, version: L.VERSION }; return; }   // Wellfound: no watching; wellfound.js calls fill() on the apply modal
   window.addEventListener('keydown', e => { if (e.isTrusted) lastKey = Date.now(); }, true);
   const auto = L.HAS_GM ? S.get('autofill', true) !== false : true;
   if (window.__AKF_LOADED) window.__AKF_LOADED.run = () => fill({ manual: true });

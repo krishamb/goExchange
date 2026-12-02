@@ -4,15 +4,25 @@
                       on the other ATS domains below generic.js only fills - the applicant reviews and submits)
   ashby_fill.js       the same code for the "Fill Ashby" bookmarklet (loaded from jsDelivr)
 usage: python3 build.py <profile.json> <answers.json>
+       python3 build.py --reuse-rules   (no private files: keep the rules already exported in ashby_fill.js)
+wellfound.js (the Wellfound Click Run, 2026-12-02) and wf_data.js (its rules / company gates, from ../pipeline/wf_data.py)
+are built in after the rules; refresh wf_data.js first: python3 ../pipeline/wf_data.py
 The applicant's email, phone and street address are NOT in the output (export_rules.py writes placeholders and refuses
 to export them); the applicant types them once in the filler's Setup panel, which keeps them in their own browser."""
 import os, re, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 BRANCH = "claude/ai-founding-engineer-jobs-l1urgc"
 RAW = f"https://raw.githubusercontent.com/krishamb/goExchange/{BRANCH}/job-search/ashby_fill/ashby_fill.user.js"
-rules = subprocess.run([sys.executable, os.path.join(HERE, "export_rules.py"), sys.argv[1], sys.argv[2]], capture_output=True, text=True, check=True).stdout
+if sys.argv[1:2] == ["--reuse-rules"]:   # the private profile / answers files are not here: reuse the rules exported last time
+    old = open(os.path.join(HERE, "ashby_fill.js")).read().split("\n")
+    i = next(n for n, l in enumerate(old) if l.startswith("const AKF_RULES = "))
+    rules = "\n".join(old[:i + 1]) + "\n"
+else:
+    rules = subprocess.run([sys.executable, os.path.join(HERE, "export_rules.py"), sys.argv[1], sys.argv[2]], capture_output=True, text=True, check=True).stdout
 core = open(os.path.join(HERE, "core.js")).read()
 generic = open(os.path.join(HERE, "generic.js")).read()
+wfdata = open(os.path.join(HERE, "wf_data.js")).read()
+wellfound = open(os.path.join(HERE, "wellfound.js")).read()
 # generic.js (fill only) runs on these ATS domains; frames are allowed so embedded forms (iCIMS, Greenhouse embeds) fill too -
 # core.js still runs Ashby / Lever in the top window only
 GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://*.bamboohr.com/*",
@@ -28,9 +38,10 @@ header = f"""// ==UserScript==
 // @name         Ashby filler (Ambarish)
 // @namespace    https://github.com/krishamb/goExchange
 // @version      {ver.replace('-', '.')}
-// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
+// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
 // @match        https://jobs.ashbyhq.com/*
 // @match        https://jobs.lever.co/*
+// @match        https://wellfound.com/*
 {matches}// @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_notification
@@ -40,7 +51,7 @@ header = f"""// ==UserScript==
 // @downloadURL  {RAW}
 // ==/UserScript==
 """
-body = rules + "\n" + generic + "\n" + core
+body = rules + "\n" + wfdata + "\n" + generic + "\n" + wellfound + "\n" + core
 open(os.path.join(HERE, "ashby_fill.user.js"), "w").write(header + body)
 open(os.path.join(HERE, "ashby_fill.js"), "w").write(body)
 print(f"built {ver}: ashby_fill.user.js {len(header + body)//1024} KB, ashby_fill.js {len(body)//1024} KB")

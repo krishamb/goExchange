@@ -58,6 +58,14 @@ here, in the repository, and are committed after each change. Personal data neve
   sign-in is needed. VentureLoop: its server is down (Cloudflare 521 on 2026-11-29 and 2026-12-02); re-check hourly.
   Wellfound: search and apply both need the signed-in account and no password is held here (never ask for one in chat),
   so Wellfound runs only in the applicant's own signed-in Chrome (an in-browser filler, offered 2026-12-02).
+- Wellfound Click Run (applicant 2026-12-02 "yes build the Wellfound one"): ashby_fill/wellfound.js inside the filler userscript
+  (v2026.12.02.1, @match wellfound.com). On a Wellfound job list the panel's "Collect this page" queues jobs whose titles
+  pass the leadership / engineering / exclusion rules and whose companies pass the gates (ashby_fill/wf_data.js, rebuilt by
+  pipeline/wf_data.py from the ledger, interviewing.json and rows.json); "Start" applies one job at a time: location (remote
+  US or Bay Area; no Eastern-time-only remote), pay >= $180K when stated, full time, then the note + generic.js answers;
+  sends only fully answered forms, pauses on CAPTCHAs, 25-55 s apart, max 40 per run. Rebuild without the private files:
+  python3 pipeline/wf_data.py && python3 ashby_fill/build.py --reuse-rules (keeps the exported answer rules). Record the
+  applicant's pasted "Copy summary" in the ledger; route its 'external' links like any other employer posting.
 
 ## Safety
 - Gmail is read-only. Never solve CAPTCHAs or human checks, never enter SSN / DOB / ID numbers, never take
