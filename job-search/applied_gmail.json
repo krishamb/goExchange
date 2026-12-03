@@ -529,13 +529,15 @@
     "2026-09-30",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 7,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Software Engineer, Backend (Online Storage)",
     "Manager, Software Engineering (Marketplace Performance)",
-    "Staff Software Engineer, Backend (Identity Decisioning)"
+    "Staff Software Engineer, Backend (Identity Decisioning)",
+    "Staff Software Engineer, Fullstack (Auth Experiences)",
+    "Manager, Machine Learning Engineering"
    ],
    "status": "rejected 2026-10-02 (Staff Security Engineer, Enterprise AI): thanked for interest; not moving forward; rejected 2026-11-06 (Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences)): Affirm email: not moving forward (decline; applies only to this role); rejected 2026-11-24 (Staff Software Engineer, Backend (Search)): Gem email: not moving forward"
   },
@@ -544,12 +546,14 @@
    "dates": [
     "2026-09-30",
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Forward Deployed Engineer",
-    "Founding Senior Manager, Forward Deployed Engineering"
+    "Founding Senior Manager, Forward Deployed Engineering",
+    "Sr. Backend Engineer, Ordering"
    ],
    "status": "closed 2026-10-30 (Staff Data Engineer, Analytics): position filled (not a rejection of the applicant)",
    "via": "gmail confirmations (Greenhouse) 2026-12-02 8:10 and 8:26 AM PT"
@@ -1737,10 +1741,15 @@
    "name": "Asana",
    "dates": [
     "2026-09-08",
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03"
    ],
-   "count": 2,
-   "roles": [],
+   "count": 5,
+   "roles": [
+    "Senior Staff Software Engineer, Developer Productivity",
+    "Senior Staff Engineer, AI",
+    "Staff Software Engineer, Realtime Sync Infrastructure"
+   ],
    "status": "rejected 2026-10-01 (Staff Software Engineer, AI Teammates): after careful review, decided not to move forward"
   },
   "asapp": {
@@ -1960,12 +1969,13 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Engineering Manager - Observability",
     "Senior Software Engineer - Transport Infrastructure",
     "Back-End Engineer - Fleet Management",
-    "Full-Stack Engineer - Fleet Management"
+    "Full-Stack Engineer - Fleet Management",
+    "Staff Software Engineer - Menu Platform"
    ],
    "status": "rejected 2026-10-19"
   },
@@ -4316,14 +4326,15 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "status": "rejected 2026-10-20 (Staff AI/ML Engineer)",
    "roles": [
     "Director, Machine Learning Engineering",
     "Senior Software Engineer, Data Platform",
     "Director, Data Engineering",
     "Tech Lead Manager, Data Integration Platform",
-    "Tech Lead Manager, Platform"
+    "Tech Lead Manager, Platform",
+    "Senior Software Engineer, Machine Learning Platform"
    ]
   },
   "chrobinson": {
@@ -7117,10 +7128,13 @@
   "eve": {
    "name": "Eve",
    "dates": [
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-03"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Staff Data Engineer"
+   ],
    "status": "rejected 2026-10-16 (Senior Data Engineer): moving forward with candidates who more closely match"
   },
   "eventual": {
@@ -8743,12 +8757,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 5,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Director of Engineering, Dedicated Infrastructure & Platforms",
-    "Director of Engineering, Database Excellence"
+    "Director of Engineering, Database Excellence",
+    "Principal Engineer, Monetization Engineering",
+    "Staff Backend Engineer, Database Automation (Go)"
    ],
    "status": "rejected 2026-10-01 (Staff Enterprise Architect): reviewed application; decided not to move forward; rejected 2026-11-04 (Staff Backend Engineer, AMER): Greenhouse email: position no longer available, other applications chosen; closed 2026-11-17 (Distinguished Engineer, Core DevOps): position no longer available - GitLab closed the role (shifting hiring priorities); not a rejection; rejected 2026-11-21 (Principal Engineer, Duo Agent Platform): Greenhouse email 8:59 AM PT: role filled, no longer available"
   },
@@ -10498,11 +10514,13 @@
   "ionq": {
    "name": "IonQ",
    "dates": [
-    "2026-10-01"
+    "2026-10-01",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Principal Distributed Systems Engineer"
+    "Principal Distributed Systems Engineer",
+    "Staff Software Engineer"
    ],
    "status": "rejected 2026-10-18 (position filled)"
   },
@@ -11049,10 +11067,11 @@
     "2026-10-15",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Fullstack Engineer - User Retention & App Ecosystem",
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Staff Machine Learning Engineer"
    ],
    "status": "rejected 2026-11-12: Kikoff email: decided not to move forward (role not named)"
   },
@@ -11666,13 +11685,16 @@
    "dates": [
     "2026-10-15",
     "2026-10-16",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Director, AI Platforms",
     "Staff Data Engineer, Data Platform Core (AI Native)",
-    "VP, Infrastructure Engineering"
+    "VP, Infrastructure Engineering",
+    "Principal Agentic Engineer, AI Ecosystem",
+    "Staff AI Platform Engineer"
    ],
    "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role)"
   },
@@ -11753,12 +11775,15 @@
    "dates": [
     "2026-09-29",
     "2026-10-17",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Senior Director, Data Platform Engineering",
-    "Director/ Senior Director, Lab Platform Engineering"
+    "Director/ Senior Director, Lab Platform Engineering",
+    "Staff/Principal Engineer, Search & Retrieval",
+    "Principal Machine Learning Engineer, Applied AI"
    ],
    "status": "rejected 2026-10-31 (ML Engineer, Applied AI): after careful consideration, not moving forward; rejected 2026-11-10 (Senior Director, Data Platform): Greenhouse email: position filled, not moving forward"
   },
@@ -12616,11 +12641,12 @@
     "2026-10-15",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Head of Off-Chain Engineering",
     "Senior Backend Engineer",
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Staff Backend Engineer"
    ],
    "status": "rejected 2026-11-11 (Solutions Architect): Greenhouse email 2026-11-11: moving forward with other candidates for the Solutions Architect role"
   },
@@ -13155,13 +13181,15 @@
    "dates": [
     "2026-10-08",
     "2026-10-15",
-    "2026-10-24"
+    "2026-10-24",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Software Engineering Manager, Information Systems",
     "Senior Software Engineer, Information Systems",
-    "(applicant via Greenhouse 2026-10-24 00:12 PT; role not stated in the email)"
+    "(applicant via Greenhouse 2026-10-24 00:12 PT; role not stated in the email)",
+    "Senior Software Engineer, Cloud Image/ML Compute Architecture"
    ],
    "status": "rejected 2026-12-02 (Software Engineering Manager, Information Systems): Muon Space via Greenhouse 1:06 PM PT: moving forward with other candidates",
    "rejected": true
@@ -13494,11 +13522,14 @@
    "name": "NewsBreak",
    "dates": [
     "2026-10-10",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
-    "Staff Machine Learning Engineer, Recommendation & AI Platform"
+    "Staff Machine Learning Engineer, Recommendation & AI Platform",
+    "Senior Recommendation Engineer",
+    "Senior Software Engineer, Lifecycle & Messaging Platform"
    ]
   },
   "newtglobal": {
@@ -14182,13 +14213,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Software Architect (Auth0)",
     "Staff Software Engineer, AI Platform & Infrastructure",
     "Staff Software Engineer",
     "Senior Software Engineer, OIG",
-    "Senior Software Engineer - Core Infrastructure"
+    "Senior Software Engineer - Core Infrastructure",
+    "Staff Observability Infrastructure Engineer"
    ],
    "note": "gmail history (pre-Sep 2026)",
    "status": "rejected 2026-10-28 (Technical Architect, Auth0): Moving forward with another candidate.; rejected 2026-10-28 (Technical Architect): Moving forward with another candidate."
@@ -14798,9 +14830,13 @@
   "pantheonsystems": {
    "name": "Pantheon Systems",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Principal Software Engineer, Collaborative Web Platform"
+   ]
   },
   "pantheonsystemsinc": {
    "name": "Pantheon Systems, Inc",
@@ -16937,12 +16973,17 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 9,
    "rejected": "2026-10-02",
    "roles": [
     "Staff Machine Learning Engineer, AI Platform & Agentic Apps",
     "Staff Software Engineer, Observability",
-    "Engineering Manager, AI Platform & Agentic Apps"
+    "Engineering Manager, AI Platform & Agentic Apps",
+    "Staff Software Engineer, Robinhood Command Center",
+    "Senior Staff Software Engineer, Developer Infrastructure",
+    "Senior Software Engineer, AI Infra",
+    "Senior Software Engineer, Developer Infrastructure -I5",
+    "Senior Software Engineer, Full Stack, Government Products"
    ],
    "status": "rejected 2026-10-07"
   },
@@ -17078,11 +17119,13 @@
    "name": "Rubrik",
    "dates": [
     "2026-09-30",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff AI Engineer, Enterprise Agentic Systems"
+    "Staff AI Engineer, Enterprise Agentic Systems",
+    "Senior Software Engineer - Backend & Cloud Infrastructure"
    ]
   },
   "rubrikjobboard": {
@@ -18300,11 +18343,13 @@
    "name": "SmithRx",
    "dates": [
     "2026-09-30",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Staff Software Engineer"
+    "Senior Staff Software Engineer",
+    "Senior Staff Data Engineer"
    ]
   },
   "snap": {
@@ -18728,13 +18773,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Senior Software Engineer, Core Infrastructure and Platforms",
     "Senior Staff Software Engineer, ML Training Infrastructure",
     "Staff Software Engineer, ML Platform",
     "Senior Software Engineer, ML Platform",
-    "Senior Machine Learning Engineer, Static World"
+    "Senior Machine Learning Engineer, Static World",
+    "Staff Full-Stack Software Engineer, Machine Learning Platform"
    ],
    "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic"
   },
@@ -24908,11 +24954,13 @@
   "freenome": {
    "name": "Freenome",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Staff Software Engineer"
+    "Senior Staff Software Engineer",
+    "Staff Software Engineer"
    ],
    "status": "rejected 2026-11-24 (Senior Staff Software Engineer): Greenhouse email: moving forward with other candidates"
   },
@@ -28771,9 +28819,10 @@
    "dates": [
     "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Platform Engineer - Infrastructure / MongoDB"
+    "Senior Platform Engineer - Infrastructure / MongoDB",
+    "Senior / Staff Backend Software Engineer"
    ]
   },
   "together": {
@@ -28793,9 +28842,10 @@
    "dates": [
     "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Staff Machine Learning Engineer"
    ]
   }
  }

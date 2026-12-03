@@ -14,7 +14,7 @@ CAP = 3
 QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
-_SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com)\b")
+_SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com|job ?board|careers)\b")   # 2026-12-03: "Rubrik Job Board" (a Greenhouse company name) is Rubrik
 def norm(s):
     import urllib.parse, unicodedata   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
