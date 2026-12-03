@@ -30,11 +30,15 @@ def embed(u):
     if m and idb.get(m.group(1)): return f"https://boards.greenhouse.io/embed/job_app?for={idb[m.group(1)]}&token={m.group(1)}"
     return None
 pick, seen = [], set()
+_ex = set()   # rows already on an earlier page of this kind (GH_EXCLUDE=none to include them again)
+if os.environ.get("GH_EXCLUDE") != "none":
+    for _f in glob.glob(os.path.join(R.SC, "gh_queue_*.json")): _ex |= {x.get("id") for x in json.load(open(_f))}
 for x in R.load():
     if x.get("dropped") or (x.get("added") or "") < cut: continue
     e = embed(x.get("url")) or embed(x.get("apply_url"))
     if not e or e in seen: continue
     pr = g.prior(x.get("company"))
+    if x["id"] in _ex: continue
     if any(g.same_role(x.get("title"), t) for t in pr["roles"]): continue   # applied (Gmail ledger)
     if g.level(x.get("title")) in {g.level(t) for t in pr["roles"]} or max(len(set(pr["roles"])), int(pr["count"] or 0)) >= g.CAP: continue   # level bucket used / 3 applied
     seen.add(e)

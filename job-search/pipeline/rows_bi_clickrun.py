@@ -7,17 +7,21 @@ URL hash (#akfbi=...); that tab opens each job's Apply link in a second tab; Ash
 by the usual filler (only when every required question is answered), other sites are recorded with their employer link.
 Rows: live Built In rows (not dropped, not in the Gmail ledger) added in the last <days> days, leadership first.
 No contact details in the page. Output: <scratchpad>/BUILTIN_AUTO_<stamp>_WIN.html (+ builtin_queue_<stamp>.json)."""
-import base64, html as H, json, os, sys, time
+import base64, glob, html as H, json, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g, rows as R
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
 RANK = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4}
 pick = []
+_ex = set()   # rows already on an earlier page of this kind (BI_EXCLUDE=none to include them again)
+if os.environ.get("BI_EXCLUDE") != "none":
+    for _f in glob.glob(os.path.join(R.SC, "builtin_queue_*.json")): _ex |= {x.get("id") for x in json.load(open(_f))}
 for x in R.load():
     u = (x.get("url") or "").split("?")[0]
     if "builtin.com/job/" not in u or x.get("dropped") or (x.get("added") or "") < cut: continue
     pr = g.prior(x.get("company"))
+    if x["id"] in _ex: continue
     if any(g.same_role(x.get("title"), t) for t in pr["roles"]): continue   # applied (Gmail ledger)
     if g.level(x.get("title")) in {g.level(t) for t in pr["roles"]} or max(len(set(pr["roles"])), int(pr["count"] or 0)) >= g.CAP: continue   # level bucket used / 3 applied
     pick.append({"u": u.rstrip("/"), "c": (x.get("company") or "")[:40], "t": (x.get("title") or "")[:70], "id": x["id"], "lvl": RANK.get(g.level(x.get("title")), 9)})

@@ -882,7 +882,16 @@
 "testlio",
 "zenbusiness",
 "zoo",
-"yipitdata"
+"yipitdata",
+"bicyclehealth",
+"calm",
+"goodinside",
+"grover",
+"nerostechnologies",
+"scandit",
+"simscale",
+"splice",
+"vay"
 ],
 "ashby": [
 "0g",
@@ -2534,7 +2543,14 @@
 "reflexai",
 "siena",
 "tem",
-"versemedical"
+"versemedical",
+"FloatMe",
+"Lido.fi",
+"fleetpulse",
+"klue",
+"tapcart",
+"weekend",
+"workerbase"
 ],
 "lever": [
 "1inch",
@@ -2836,6 +2852,7 @@
 "merklescience",
 "minesense",
 "superside",
-"teamshares"
+"teamshares",
+"houzz"
 ]
 }
