@@ -17606,7 +17606,9 @@
    "roles": [
     "Senior Software Engineer, Integrations"
    ],
-   "via": "Gmail confirmation found 2026-10-19 (Ashby)"
+   "via": "Gmail confirmation found 2026-10-19 (Ashby)",
+   "status": "rejected 2026-12-03 (Senior Software Engineer, Integrations): Scan.com via Ashby 11:00 AM PT: moving forward with other candidates",
+   "rejected": true
   },
   "scanhealthplan": {
    "name": "SCAN Health Plan",
@@ -26046,7 +26048,9 @@
    "roles": [
     "Senior Software Engineer",
     "Senior Data Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-03 (Senior Software Engineer): Keebo via Greenhouse 10:41 AM PT: not moving forward",
+   "rejected": true
   },
   "crosscountrymortgageroundpointmortgageservicing": {
    "name": "CrossCountry Mortgage (RoundPoint Mortgage Servicing)",
