@@ -2800,13 +2800,15 @@
    "via": "cloud_greenhouse (linkedin-resolved)",
    "dates": [
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
    "roles": [
     "Staff Software Development Engineer",
-    "Sr Software Development Engineer"
+    "Sr Software Development Engineer",
+    "Software Development Manager"
    ],
-   "count": 2,
+   "count": 3,
    "status": "closed 2026-11-30 (Staff Software Development Engineer): BeyondTrust via Greenhouse: position filled (not a turn-down of the applicant)"
   },
   "bigcommerce": {
