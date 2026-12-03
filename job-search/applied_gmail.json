@@ -3330,10 +3330,11 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer - Identity & Access Management",
-    "Staff Software Engineer, Acquisition"
+    "Staff Software Engineer, Acquisition",
+    "Senior Software Engineer, Backend (Product Engineering)"
    ]
   },
   "bridgeway": {
@@ -4043,12 +4044,14 @@
    "dates": [
     "2026-09-30",
     "2026-10-16",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Scanning Engineer",
-    "Senior Engineering Manager, Exposure Management"
+    "Senior Engineering Manager, Exposure Management",
+    "Senior AI/LLM Engineer"
    ]
   },
   "centerforinternetsecurity": {
@@ -4094,12 +4097,14 @@
    "dates": [
     "2026-09-30",
     "2026-10-15",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Sr. Software Engineer",
-    "Principal Platform Engineer"
+    "Principal Platform Engineer",
+    "Sr. Software Engineer, Ruby on Rails"
    ]
   },
   "centrumhealth": {
@@ -4287,12 +4292,14 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "roles": [
-    "Senior Machine Learning Engineer"
+    "Senior Machine Learning Engineer",
+    "Senior Software Engineer (Ruby/Rails), MVR"
    ],
    "dates": [
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline)"
   },
   "chghealthcare": {
@@ -4383,11 +4390,12 @@
     "2026-09-29",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "rejected": "2026-10-05/06",
    "roles": [
     "Staff Software Engineer, Delivery Engineering",
-    "Staff Software Engineer, On-Prem"
+    "Staff Software Engineer, On-Prem",
+    "Senior Software Engineer, Query"
    ],
    "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now"
   },
@@ -7592,10 +7600,11 @@
     "2026-11-17",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Full Stack & Platform Engineer",
-    "Senior AI Growth Engineer"
+    "Senior AI Growth Engineer",
+    "Senior Software Engineer (West Coast USA)"
    ]
   },
   "fiekondice": {
@@ -11871,11 +11880,12 @@
     "2026-09-30",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Software Engineer, Issuing",
     "Engineering Manager, Analytics",
-    "Senior Software Engineer, Processing"
+    "Senior Software Engineer, Processing",
+    "Senior Software Engineer, Product Platform"
    ],
    "status": "rejected 2026-11-10 (Engineering Manager, Privacy): Lithic (Privacy.com) email: not selected for the next stage"
   },
@@ -12556,12 +12566,13 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
     "Senior Data Engineer",
-    "Senior Software Engineer - Cards"
+    "Senior Software Engineer - Cards",
+    "Senior Software Engineer - Investments"
    ]
   },
   "mercyships": {
@@ -13184,12 +13195,13 @@
     "2026-10-24",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Software Engineering Manager, Information Systems",
     "Senior Software Engineer, Information Systems",
     "(applicant via Greenhouse 2026-10-24 00:12 PT; role not stated in the email)",
-    "Senior Software Engineer, Cloud Image/ML Compute Architecture"
+    "Senior Software Engineer, Cloud Image/ML Compute Architecture",
+    "Senior Software Engineer, Simulation Infrastructure"
    ],
    "status": "rejected 2026-12-02 (Software Engineering Manager, Information Systems): Muon Space via Greenhouse 1:06 PM PT: moving forward with other candidates",
    "rejected": true
@@ -18244,11 +18256,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "AI Solution Architecture Director"
+    "AI Solution Architecture Director",
+    "Director of AI Workload Intelligence"
    ]
   },
   "skillable": {
@@ -21053,11 +21067,12 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Software Engineer, Connectors (DPSM)",
     "Senior Engineering Manager",
-    "Technical Lead Manager, Forward Deployed Engineering"
+    "Technical Lead Manager, Forward Deployed Engineering",
+    "Senior Forward Deployed Engineer"
    ],
    "status": "rejected 2026-10-05 (Director, Graph Databases): after careful consideration, moving forward with others"
   },
@@ -28846,6 +28861,16 @@
    "roles": [
     "Staff Software Engineer",
     "Staff Machine Learning Engineer"
+   ]
+  },
+  "scale": {
+   "name": "Scale AI",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer, RL Environments"
    ]
   }
  }
