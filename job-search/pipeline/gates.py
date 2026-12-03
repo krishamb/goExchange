@@ -22,7 +22,8 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google",
-         "sapitbusinesssysteme": "sap", "sapitbusinesssystems": "sap"}   # company-name variants of one employer
+         "sapitbusinesssysteme": "sap", "sapitbusinesssystems": "sap",
+         "chimefinancial": "chime"}   # company-name variants of one employer
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
     import urllib.parse
@@ -59,6 +60,7 @@ def _never():
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca", re.I)   # applicant 2026-11-25
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
+APP_LIMIT = re.compile(r"\brobinhood\b", re.I)   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit
 
 ROWS = os.path.join(HERE, "rows.json")
 def queued():
@@ -122,6 +124,7 @@ def allow(company, title, url="", extra=()):
     blob = " ".join([company or "", title or "", url or ""])
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
+    if APP_LIMIT.search(blob): return False, "company application limit reached"
     u0 = (url or "").split("?")[0].rstrip("/").lower()
     if u0 and any(u0 in ((x.get("url") or "").split("?")[0].rstrip("/").lower(), (x.get("apply_url") or "").split("?")[0].rstrip("/").lower().removesuffix("/application"))
                   for x in list(queued()) + list(extra)):

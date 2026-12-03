@@ -145,7 +145,9 @@
    "count": 1,
    "roles": [
     "Partner 20, Senior IT & AI Platform Engineer, San Francisco/Menlo Park"
-   ]
+   ],
+   "status": "rejected 2026-12-03 (Partner 20, Senior IT & AI Platform Engineer, San Francisco/Menlo Park): a16z via email 11:51 AM PT: decided not to move forward",
+   "rejected": true
   },
   "abacum": {
    "name": "Abacum (YC)",
@@ -4348,7 +4350,7 @@
     "2026-12-03"
    ],
    "count": 8,
-   "status": "rejected 2026-10-20 (Staff AI/ML Engineer)",
+   "status": "rejected 2026-10-20 (Staff AI/ML Engineer); rejected 2026-12-03 (Tech Lead Manager, Data Integration Platform): Chime via email 12:00 PM PT: decided not to move forward",
    "roles": [
     "Director, Machine Learning Engineering",
     "Senior Software Engineer, Data Platform",
@@ -4357,7 +4359,8 @@
     "Tech Lead Manager, Platform",
     "Senior Software Engineer, Machine Learning Platform",
     "Senior Software Engineer, Growth"
-   ]
+   ],
+   "rejected": true
   },
   "chrobinson": {
    "name": "C.H. Robinson",
@@ -17048,7 +17051,8 @@
     "Senior Software Engineer, Developer Infrastructure -I5",
     "Senior Software Engineer, Full Stack, Government Products"
    ],
-   "status": "rejected 2026-10-07"
+   "status": "rejected 2026-10-07; declined 2026-12-03 (Staff Software Engineer, Observability): Robinhood via email 9:30 AM PT: the application exceeds Robinhood's application limit (not a review decision); application limit reached - further Robinhood applications are declined automatically",
+   "note": "application limit reached 2026-12-03 - do not send more Robinhood applications"
   },
   "roboflow": {
    "name": "Roboflow",
