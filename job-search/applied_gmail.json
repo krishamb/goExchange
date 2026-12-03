@@ -949,11 +949,15 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 8,
    "roles": [
     "Staff Engineer",
     "Head of People AI & Automation",
-    "Principal Engineer, Data Platform"
+    "Principal Engineer, Data Platform",
+    "Staff Platform Engineer, Cloud Developer Experience",
+    "Staff Platform Engineer, Core Cloud Platform",
+    "Principal Software Engineer \u2013 Platform Engineering",
+    "Principal Cloud DX Software Engineer (CI/CD)"
    ]
   },
   "alphasilicon": {
@@ -6301,7 +6305,7 @@
     "2026-11-25",
     "2026-12-03"
    ],
-   "count": 10,
+   "count": 11,
    "roles": [
     "Staff Software Engineer, Traffic",
     "Engineering Manager, Advertiser Experience",
@@ -6311,7 +6315,8 @@
     "Staff Software Engineer, Storage - Taulu",
     "Principal Machine Learning Engineer, Causal Decisioning",
     "Senior Software Engineer, Build Systems & CI",
-    "Principal Engineer AI/ML Platform"
+    "Principal Engineer AI/ML Platform",
+    "Staff Machine Learning Engineer, Causal Inference"
    ],
    "rejected": true,
    "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward"
@@ -7216,11 +7221,12 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Director of Software Engineering, CPBU",
     "Software Engineering Manager, Hyperscale Line of Business",
-    "Software Engineering Manager"
+    "Software Engineering Manager",
+    "Senior System Software Manager"
    ]
   },
   "evolutioniq": {
@@ -13117,11 +13123,13 @@
     "2026-09-30",
     "2026-12-03"
    ],
-   "count": 2,
+   "count": 4,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Senior Engineering Manager, Platform"
+    "Senior Engineering Manager, Platform",
+    "Staff Software Engineer, Backend",
+    "Director, Developer Platform & Experience"
    ],
    "status": "rejected 2026-10-02 (Senior GTM AI Engineer -Deal Desk): regret to inform, not moving forward",
    "aliases": [
@@ -16508,7 +16516,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 10,
+   "count": 11,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -16520,7 +16528,8 @@
     "Senior Software Engineer, Consumer Engineering",
     "Staff Software Engineer, Consumer Engineering",
     "Staff Software Engineer - Ingestion Platform",
-    "Senior Staff Machine Learning Systems Engineer, Ads ML Platform"
+    "Senior Staff Machine Learning Systems Engineer, Ads ML Platform",
+    "Staff Software Engineer , Observability"
    ],
    "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward"
   },
@@ -16901,13 +16910,15 @@
     "2026-09-29",
     "2026-10-15",
     "2026-11-22",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Staff Software Engineer, Financial Crimes",
     "Staff Software Engineer",
-    "Senior Staff Software Engineer"
+    "Senior Staff Software Engineer",
+    "Senior Software Engineer, RippleX (Platform)"
    ],
    "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others"
   },
@@ -21179,13 +21190,15 @@
    "first": "2026-10-06",
    "via": "cloud_greenhouse (ventureloop 40d feed)",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
    "roles": [
     "Senior Software Engineer",
-    "Senior Director, Data Development"
+    "Senior Director, Data Development",
+    "Senior Software Engineer (Hybrid - New York City or San Francisco)"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development)"
   },
   "verantos": {
@@ -28908,6 +28921,16 @@
    "count": 1,
    "roles": [
     "Director, Growth Engineering"
+   ]
+  },
+  "dynotherapeutics": {
+   "name": "Dyno Therapeutics",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr. Machine Learning Engineer - Machine Learning"
    ]
   }
  }
