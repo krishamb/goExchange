@@ -10160,7 +10160,9 @@
   "note": "Posted 2026-12-02 (greenhouse); San Francisco, CA or Remote (U.S.); $165,000 to $227,000,. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z.",
   "id": "b4f9cfa0a03b",
   "added": "2026-12-02T21:03:24Z",
-  "sent": []
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -10172,7 +10174,9 @@
   "note": "Posted 2026-12-02 (greenhouse); United States (Remote); pay not stated. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z.",
   "id": "492e154dd239",
   "added": "2026-12-02T21:03:24Z",
-  "sent": []
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -10210,7 +10214,9 @@
   "note": "Posted 2026-12-02 (ashby); Remote, Remote - United States; pay not stated. Ashby / Lever 60-day sweep Source: Ashby / Lever 60-day sweep 2026-12-02 22:00Z.",
   "id": "9df1e42eda90",
   "added": "2026-12-02T22:07:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
  },
  {
   "route": "one_click",
@@ -10235,7 +10241,9 @@
   "note": "Posted 2026-12-02 (greenhouse); Remote, Remote - United States; $200,000 - $235,000. Greenhouse 7-day sweep (also on Built In) Source: Greenhouse 7-day sweep 2026-12-02 23:02Z.",
   "id": "27678b892d67",
   "added": "2026-12-02T23:06:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
  },
  {
   "route": "one_click",
@@ -10300,6 +10308,47 @@
   "dropped": "2026-12-03 review: Oracle Fusion ERP architect (excluded: ERP / IT)",
   "id": "ccc362105574",
   "added": "2026-12-03T00:07:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Lighthouse",
+  "title": "Principal Software Engineer",
+  "url": "https://builtin.com/job/principal-software-engineer/12756888",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (employer site); Remote, remote (US); $157,632 - $250,000. Built In; Apply on Built In opens the employer's own page Source: Built In 2026-12-03 01:06Z.",
+  "id": "c66bd88ae4da",
+  "added": "2026-12-03T01:14:21Z",
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "ECP",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/12755523",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (employer site); Remote, remote (US); pay not stated. Built In; Apply on Built In opens the employer's own page Source: Built In 2026-12-03 01:06Z.",
+  "id": "d1d0bc8c144c",
+  "added": "2026-12-03T01:14:21Z",
+  "sent": [
+   "2026-12-03T01:14:34Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Western Digital",
+  "title": "Staff Equipment Engineer - Equipment Improvement",
+  "url": "https://jobs.smartrecruiters.com/WesternDigital/744000164919309-staff-equipment-engineer-equipment-improvement",
+  "apply_url": "",
+  "note": "Posted 2026-12-03; SF Bay Area (Fremont, CA, United States); pay not stated; SmartRecruiters.",
+  "dropped": "2026-12-03 review: manufacturing equipment engineering (excluded); harvest.py now drops equipment engineer titles",
+  "id": "2777411f59f3",
+  "added": "2026-12-03T01:14:21Z",
   "sent": []
  }
 ]
