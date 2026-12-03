@@ -28361,6 +28361,18 @@
    "roles": [
     "Senior Cloud Infrastructure Engineer"
    ]
+  },
+  "cadence": {
+   "name": "Cadence",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Engineering Manager"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-02 (Engineering Manager; Greenhouse rejection email)"
   }
  }
 }
