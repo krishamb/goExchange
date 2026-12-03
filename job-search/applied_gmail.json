@@ -663,10 +663,11 @@
     "2026-10-15",
     "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Machine Learning Engineer, Trust",
-    "Engineering Manager, External Search & AI Optimization"
+    "Engineering Manager, External Search & AI Optimization",
+    "Engineering Manager, Machine Learning"
    ],
    "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time"
   },
@@ -6172,7 +6173,14 @@
    "company": "doma",
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
-   "status": "rejected 2026-10-18"
+   "status": "rejected 2026-10-18",
+   "roles": [
+    "Senior Platform Engineer"
+   ],
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1
   },
   "domatechnology": {
    "name": "Doma Technology",
@@ -16899,11 +16907,13 @@
    "name": "Rubrik Job Board (Greenhouse alias)",
    "dates": [
     "2026-09-30",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior AI Engineer, Agentic Systems"
+    "Senior AI Engineer, Agentic Systems",
+    "Principal AI Architect"
    ]
   },
   "rula": {
@@ -28514,6 +28524,16 @@
    "count": 1,
    "roles": [
     "Senior AI/ML Data Model Architect"
+   ]
+  },
+  "endor": {
+   "name": "Endor Labs",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Platform Engineer - Infrastructure / MongoDB"
    ]
   }
  }
