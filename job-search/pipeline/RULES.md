@@ -72,7 +72,7 @@ here, in the repository, and are committed after each change. Personal data neve
 ## Safety
 - Gmail is read-only. Never solve CAPTCHAs or human checks, never enter SSN / DOB / ID numbers, never take
   assessments, never sign e-signatures or attestations, never answer a question outside the applicant's facts.
-- Salary answer, when asked: "$220,000 - $350,000 (negotiable, depending on scope)".
+- Salary answer, when asked: "$250,000 - $325,000 (negotiable, depending on scope)" (applicant 2026-12-03 ~8:25 PM PT: "Salary 250 - 325K base"; was $220,000 - $350,000).
 - Before every commit: no email addresses and no phone numbers in the diff.
 
 ## Files (applicant 2026-11-29 ~8:33 PM PST: "Please put everything in one")
@@ -214,3 +214,17 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Both pages skip roles already applied to (Gmail ledger), roles whose level bucket is already used at that company and
   companies with 3 applications. Run one Click Run at a time. Tested on mock pages (every request intercepted) only.
 - Built In robots.txt disallows "*?page=": builtin.py now always sends daysSinceUpdated first (BI_DAYS=0 means 30 days).
+
+## 2026-12-03 cloud Greenhouse bot restored (applicant ~8:10-8:45 PM PT)
+- The applicant re-uploaded the resumes ("These are my latest and greatest resumes"), the cover letter and the facts the
+  forms ask for (work authorization, travel / relocation, availability, self-identification answers, education, base
+  $250K-$325K). Files and personal facts live in the private profile only (never the repo).
+- "No rule. Apply to all 65 Roles minus 14 i had already applied" / "Do not apply to companies that rejected me for same role.
+  Other roles fine" / "I need at least 100 greenhouse jobs": runs use `MAX_PER_COMPANY=10 SAME_LEVEL_OK=1` (no
+  one-per-level rule; the same role twice is still blocked) and gates.py `GATES_NO_CAP=1`; a rejection blocks only that role.
+- Batch runs: `python3 tools/apply.py batch <jobs.json> --submit --pace 10 25`. Tags are `<board>_<job id>` (the company key
+  is the first token, so never a shared prefix); `level_rule: "relaxed ..."` lets level-unmarked titles through.
+- Background tasks stop at 2 hours: long batches run detached (setsid nohup) and log to <scratchpad>/gh_batch*.log.
+- Security codes: the bot writes `CODE REQUEST <tag>` and waits 290 s for out/<tag>_code.txt; the code is read from Gmail
+  (read-only search `from:greenhouse-mail.io subject:"security code"`, newest message, its preview line) and written there.
+- Never submitted by the bot: AI-use attestations (Dropzone AI), forms with a required question outside the facts.

@@ -122,14 +122,17 @@ def allow(company, title, url="", extra=()):
         return False, "same role already queued / listed (same posting URL)"   # catches company-name aliases (e.g. an ATS slug)
     if k1 in INTERVIEWING or k2 in INTERVIEWING: return False, "interviewing with the applicant"
     nolimit = k2 in NO_LIMIT or k1 in NO_LIMIT   # applicant 2026-11-22: lift limits for NVIDIA / frontier labs (a rejection of one role does not block the others)
-    if not nolimit and (k1 in REJECTED or k2 in REJECTED): return False, "rejected the applicant before"
     p = prior(company)
+    # applicant 2026-12-03 ~8:35 PM PT: "Do not apply to companies that rejected me for same role. Other roles fine" -> a
+    # rejection blocks only the role(s) applied to (the ledger roles of a rejected company), never the company's other roles
+    if not nolimit and (k1 in REJECTED or k2 in REJECTED) and any(same_role(title, r) for r in p["roles"]): return False, "rejected the applicant before for this role"
     if any(same_role(title, r) for r in p["roles"]): return False, "same role already applied"
     slug = slug_of(url)
     q = [x for x in list(queued()) + list(extra) if same_company(x, k1, k2, slug)]
     q = [x for x in q if not any(same_role(x.get("title"), r) for r in p["roles"])]   # a listed role the applicant has since applied to counts once
     if any(same_role(title, x.get("title")) for x in q): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
+    if os.environ.get("GATES_NO_CAP"): return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
     q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
     n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed
