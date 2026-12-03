@@ -415,11 +415,12 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Sr. Software Engineer - Customer Facing Applied AI ",
     "Sr. Software Engineer - Investor Solutions",
-    "Staff Software Engineer - Files Platform"
+    "Staff Software Engineer - Files Platform",
+    "Staff Software Engineer - Developer Experience"
    ]
   },
   "addepar1": {
@@ -467,13 +468,15 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Machine Learning Engineering Manager, Credit & Underwriting",
     "Staff Machine Learning Engineer, Financial Products",
-    "Senior Platform Engineer - Container Services"
+    "Senior Platform Engineer - Container Services",
+    "Staff Engineer - Data Foundations"
    ],
    "status": "rejected 2026-10-23 (Machine Learning Engineering Manager, Credit & Underwriting; Staff Machine Learning Engineer, Financial Products)"
   },
@@ -632,11 +635,13 @@
    "name": "AiDASH",
    "dates": [
     "2026-10-10",
-    "2026-10-13"
+    "2026-10-13",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff MLOps Engineer"
+    "Staff MLOps Engineer",
+    "Staff Engineer - Backend"
    ],
    "status": "rejected 2026-10-13 (Staff MLOps Engineer): after resume review, regret to inform"
   },
@@ -935,12 +940,14 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Engineer",
-    "Head of People AI & Automation"
+    "Head of People AI & Automation",
+    "Principal Engineer, Data Platform"
    ]
   },
   "alphasilicon": {
@@ -1413,11 +1420,13 @@
    "name": "Apollo",
    "dates": [
     "2026-09-30",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Software Engineer, Builder Studio"
+    "Senior Software Engineer, Builder Studio",
+    "Principal Product Builder, Data"
    ],
    "status": "rejected 2026-11-05 (Senior Director of Engineering, Native Data): moving forward with other candidates"
   },
@@ -2983,15 +2992,17 @@
     "2026-10-01",
     "2026-10-15",
     "2026-10-17",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Staff Software Engineer, Payments Acquiring",
     "Engineering Manager - Finance & Supply Chain Engineering",
     "Senior Machine Learning Engineer, Platform",
     "Senior Software Engineer, Developer Experience",
-    "Senior Software Engineer, Product Platform"
+    "Senior Software Engineer, Product Platform",
+    "Staff Data Engineer, Advanced Insights & Modeling"
    ]
   },
   "bloom": {
@@ -3215,12 +3226,14 @@
    "dates": [
     "2026-10-12",
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Data Scientist",
-    "Engineering Manager, Product Engineering"
+    "Engineering Manager, Product Engineering",
+    "Staff Software Engineer, Ecosystem"
    ],
    "status": "rejected 2026-10-19"
   },
@@ -3275,14 +3288,16 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 8,
    "note": "rejected (do not re-apply); gmail history (pre-Sep 2026)",
    "rejected": true,
    "roles": [
     "VP, Product Engineering",
     "Senior Lead Field Architect",
     "Staff Software Engineer, User Targeting",
-    "Senior Engineering Manager, Messaging Experience"
+    "Senior Engineering Manager, Messaging Experience",
+    "Staff Software Engineer, Canvas Logic & Execution",
+    "Staff Software Engineer, Messaging Experience"
    ],
    "status": "rejected 2026-10-05 (Staff Machine Learning Engineer, ML Platform): decided not to move forward with application"
   },
@@ -4148,11 +4163,13 @@
     "2026-09-29",
     "2026-09-30",
     "2026-10-03",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
-    "Engineering Manager, AI CICD"
+    "Engineering Manager, AI CICD",
+    "Principal Software Engineer, Containers"
    ],
    "status": "rejected 2026-11-11 (Staff Platform Database Engineer): Greenhouse email 2026-11-11: position filled"
   },
@@ -4352,11 +4369,15 @@
   "circleci": {
    "name": "CircleCI",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 3,
    "rejected": "2026-10-05/06",
-   "roles": [],
+   "roles": [
+    "Staff Software Engineer, Delivery Engineering",
+    "Staff Software Engineer, On-Prem"
+   ],
    "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now"
   },
   "cisco": {
@@ -4486,9 +4507,13 @@
   "clearstreet": {
    "name": "Clear Street",
    "dates": [
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-03"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior / Staff Software Engineer, Low Latency"
+   ]
   },
   "cleartelligence": {
    "name": "Cleartelligence",
@@ -6249,13 +6274,17 @@
     "2026-11-25",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 10,
    "roles": [
     "Staff Software Engineer, Traffic",
     "Engineering Manager, Advertiser Experience",
     "Engineering Manager, Merchant Integration",
     "Engineering Manager, Personalization",
-    "Engineering Manager, Parcel"
+    "Engineering Manager, Parcel",
+    "Staff Software Engineer, Storage - Taulu",
+    "Principal Machine Learning Engineer, Causal Decisioning",
+    "Senior Software Engineer, Build Systems & CI",
+    "Principal Engineer AI/ML Platform"
    ],
    "rejected": true,
    "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward"
@@ -7546,11 +7575,13 @@
    "name": "Fictiv",
    "dates": [
     "2026-10-08",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Full Stack & Platform Engineer"
+    "Senior Full Stack & Platform Engineer",
+    "Senior AI Growth Engineer"
    ]
   },
   "fiekondice": {
@@ -7653,13 +7684,15 @@
    "name": "Fingerprint",
    "dates": [
     "2026-09-30",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Engineering Manager, Automation Intelligence",
     "Senior Data Warehouse Engineer",
-    "Software Architect"
+    "Software Architect",
+    "Senior Infrastructure Engineer"
    ],
    "status": "rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Senior Data Warehouse Engineer)"
   },
@@ -8084,13 +8117,15 @@
    "name": "Formation Bio",
    "dates": [
     "2026-09-29",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Data Engineer",
     "Associate Director, Data Engineering",
-    "Engineering Manager, Infrastructure"
+    "Engineering Manager, Infrastructure",
+    "Senior Software Engineer"
    ],
    "status": "rejected 2026-10-16; rejected 2026-11-14 (Associate Director, Data Engineering): Large number of qualified candidates; not moving forward"
   },
@@ -8766,12 +8801,15 @@
    "dates": [
     "2026-10-08",
     "2026-10-13",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Tech Lead Manager, AI Evaluations",
-    "Machine Learning Engineer, Enterprise Brain"
+    "Machine Learning Engineer, Enterprise Brain",
+    "AI Engineer - Data and Evals",
+    "Software Engineer, Agentic Runtime"
    ],
    "status": "rejected 2026-10-29 (Machine Learning Engineer, Enterprise Brain): Gem notice: moving forward with other candidates whose experience more closely aligns."
   },
@@ -9679,11 +9717,13 @@
   "honehealth": {
    "name": "Hone Health",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Data Architect"
+    "Data Architect",
+    "Machine Learning Engineer - Health AI"
    ],
    "status": "rejected 2026-10-18"
   },
@@ -11806,10 +11846,11 @@
     "2026-09-30",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Issuing",
-    "Engineering Manager, Analytics"
+    "Engineering Manager, Analytics",
+    "Senior Software Engineer, Processing"
    ],
    "status": "rejected 2026-11-10 (Engineering Manager, Privacy): Lithic (Privacy.com) email: not selected for the next stage"
   },
@@ -12860,12 +12901,13 @@
     "2026-10-15",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Software Engineer, Distributed Systems ",
-    "Senior Software Engineer, Experimentation"
+    "Senior Software Engineer, Experimentation",
+    "Software Engineer, Growth"
    ],
    "status": "rejected 2026-10-02 (Engineering Manager, Query Service): after review, moving forward with other candidates; rejected 2026-11-20 (Software Engineer, Distributed Systems): Gem email (Mixpanel Recruiting): moving forward with other candidates"
   },
@@ -15524,12 +15566,14 @@
    "name": "Podium",
    "dates": [
     "2026-10-02",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff AI Engineer - USA",
-    "Senior AI Engineer - Agentic"
+    "Senior AI Engineer - Agentic",
+    "Senior Director of Engineering, AI Agents"
    ]
   },
   "point": {
@@ -16398,7 +16442,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 9,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -16406,7 +16450,10 @@
     "Senior Staff Machine Learning Engineer, ML Understanding",
     "Engineering Manager",
     "Engineering Manager, Ranking Platform",
-    "Engineering Manager, Knowledge Graph Platform"
+    "Engineering Manager, Knowledge Graph Platform",
+    "Senior Software Engineer, Consumer Engineering",
+    "Staff Software Engineer, Consumer Engineering",
+    "Staff Software Engineer - Ingestion Platform"
    ],
    "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward"
   },
@@ -17255,13 +17302,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Staff Software Engineer, Maps Services",
     "ML/AI - Supply Chain",
     "Staff Software Engineer, DevEx (CI/CD)",
     "Staff Software Engineer",
-    "Sr Software Engineer I/II, Operational AI"
+    "Sr Software Engineer I/II, Operational AI",
+    "Senior Manager, Software Engineering, Infrastructure"
    ],
    "status": "REJECTED 2026-10-24 (ML/AI - Supply Chain); on the rejected list"
   },
@@ -17551,9 +17599,13 @@
   "scowtt": {
    "name": "Scowtt",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Staff Software Engineer"
+   ]
   },
   "scribdinc": {
    "name": "Scribd",
@@ -18676,12 +18728,13 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Software Engineer, Core Infrastructure and Platforms",
     "Senior Staff Software Engineer, ML Training Infrastructure",
     "Staff Software Engineer, ML Platform",
-    "Senior Software Engineer, ML Platform"
+    "Senior Software Engineer, ML Platform",
+    "Senior Machine Learning Engineer, Static World"
    ],
    "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic"
   },
@@ -19347,12 +19400,15 @@
    "name": "Tanium",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
-   "roles": [],
+   "roles": [
+    "Senior Software Engineer -RDB/SPO"
+   ],
    "status": "rejected 2026-10-01 (Corporate AI Engineer): after careful review, not moving forward with next steps; rejected 2026-10-07 (Engineering Manager): after careful review, not moving forward with next steps"
   },
   "target": {
@@ -20951,10 +21007,11 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Software Engineer, Connectors (DPSM)",
-    "Senior Engineering Manager"
+    "Senior Engineering Manager",
+    "Technical Lead Manager, Forward Deployed Engineering"
    ],
    "status": "rejected 2026-10-05 (Director, Graph Databases): after careful consideration, moving forward with others"
   },
@@ -21076,14 +21133,17 @@
     "2026-10-02",
     "2026-10-15",
     "2026-10-20",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Engineering Manager, Dashboard",
     "Forward-Deployed Engineer\u00a0",
     "Director of Engineering",
-    "Engineering Director, Vercel for Platforms"
+    "Engineering Director, Vercel for Platforms",
+    "Software Engineer, Backend",
+    "Software Engineer, Agent Auth"
    ],
    "via": "2026-10-20 Director of Engineering: Greenhouse bot (EM push; first run stopped before the security code because it answered Yes to the AL/AK/DE... state-list question, rerun with the fixed rule)",
    "note": "2026-10-21 06:13Z: a second \"received your application for the Director of Engineering role\" email; the bot applied to that role (Greenhouse 6228758004) at 2026-10-20 18:04Z and no bot or lane applied again (likely the applicant re-applied themselves, or a duplicate email)"
@@ -21110,13 +21170,15 @@
    "dates": [
     "2026-10-01",
     "2026-10-15",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
     "Senior Backend Engineer - Intercom",
-    "Staff Backend Engineer - Licensing & Revenue Platform"
+    "Staff Backend Engineer - Licensing & Revenue Platform",
+    "Engineering Manager, Maps"
    ]
   },
   "versana": {
@@ -21186,10 +21248,11 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director of AI Engineering, Internal Products",
-    "Senior Software Engineer - Remix"
+    "Senior Software Engineer - Remix",
+    "Engineering Manager, Remix"
    ],
    "status": "rejected 2026-10-04: skills impressive, but decided not to progress application; rejected 2026-11-25 ((role not named; Via's second application, Oct 16)): Via 'Your application to Via': not moving forward (role not named in the email)"
   },
@@ -21764,11 +21827,13 @@
   "workato": {
    "name": "Workato",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Field Chief Technology Officer"
+    "Field Chief Technology Officer",
+    "Engineering Manager"
    ],
    "status": "rejected 2026-10-21 (Field Chief Technology Officer)"
   },
@@ -28308,11 +28373,13 @@
   "connectwise": {
    "name": "ConnectWise",
    "dates": [
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineering Manager"
+    "Senior Software Engineering Manager",
+    "Principal Machine Learning Engineer"
    ]
   },
   "acumatica": {
@@ -28510,12 +28577,14 @@
    ],
    "dates": [
     "2026-12-03T03:30:08Z",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Enterprise Architect",
-    "Sr. Forward Deployed Engineer"
+    "Sr. Forward Deployed Engineer",
+    "Director \u2013 Forward Deployed Engineering"
    ]
   },
   "peregrine": {
@@ -28687,11 +28756,14 @@
   "sapience": {
    "name": "Sapience AI Corporation",
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Senior AI/ML Data Model Architect"
+    "Senior AI/ML Data Model Architect",
+    "Principal AI Systems Architect",
+    "Head of Engineering"
    ]
   },
   "endor": {
@@ -28709,9 +28781,21 @@
    "dates": [
     "2026-12-03"
    ],
+   "count": 3,
+   "roles": [
+    "Staff Software Engineer - AI Compute, Together Cloud",
+    "Forward Deployed Engineer, Applied AI",
+    "Forward Deployed Engineer, Post-Training"
+   ]
+  },
+  "ethoslife": {
+   "name": "Ethos Life",
+   "dates": [
+    "2026-12-03"
+   ],
    "count": 1,
    "roles": [
-    "Staff Software Engineer - AI Compute, Together Cloud"
+    "Staff Software Engineer"
    ]
   }
  }
