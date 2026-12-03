@@ -99,6 +99,13 @@ if __name__ == "__main__":
             st, body = fetch(spec, as_json=False)
             links = sorted(set(m.group(0).rstrip("/\"'") for m in ATS_RX.finditer(body or "")))
             print(f"page {spec} [{co}] -> {st} | ATS links: {links[:12]}", flush=True)
+            if body:   # keep the page (no second request needed to read it again) and show where its jobs come from
+                pdir = out_path + ".pages"; os.makedirs(pdir, exist_ok=True)
+                open(os.path.join(pdir, re.sub(r"[^\w.-]+", "_", spec.split("//")[-1])[:120] + ".html"), "w").write(body)
+                srcs = sorted(set(urllib.parse.urlsplit(u).hostname or "" for u in re.findall(r"<(?:script|iframe)[^>]+src=[\"']([^\"']+)", body, re.I)) - {""})
+                jl = sorted(set(u for u in re.findall(r"href=[\"']([^\"'#]+)", body, re.I) if re.search(r"job|career|position|opening|apply|role", u, re.I)))
+                cm = re.findall(r"(?:company[_-]?uid|uid)[\"']?\s*[:=]\s*[\"']([\w.]+)[\"']|token[\"']?\s*[:=]\s*[\"']([\w]{16,})[\"']", body, re.I)
+                print(f"   script/iframe hosts: {srcs[:20]}\n   job links: {jl[:25]}\n   comeet uid/token: {cm[:4]}", flush=True)
             continue
         st, d = fetch(API[kind].format(urllib.parse.quote(spec)))
         r = rows(kind, spec, co, d) if st == 200 else []

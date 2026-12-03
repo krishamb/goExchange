@@ -3,10 +3,10 @@
   "t": 1796339414.4455972
  },
  "remotive.com_last": {
-  "at_ts": 1796252604.6296802
+  "at_ts": 1796341551.2785187
  },
  "jobicy.com_last": {
-  "at_ts": 1796267482.9199433
+  "at_ts": 1796341552.9552386
  },
  "myworkdayjobs.com": {
   "until": 1796356520.5982747,
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1796263753.7367218
+  "at_ts": 1796341578.5673268
  },
  "li_last": {
   "t": 1796280633.8988867
@@ -40,9 +40,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1796172186.4856563,
+  "until": 1796427982.175834,
   "code": 403,
-  "at": "2026-12-01T00:43:06Z"
+  "at": "2026-12-03T23:46:22Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -135,5 +135,11 @@
   "until": 1796275913.3146012,
   "code": 503,
   "at": "2026-12-02T05:31:53Z"
+ },
+ "builtin.com": {
+  "until": 1796428078.1309984,
+  "code": 403,
+  "at": "2026-12-03T23:47:58Z",
+  "note": "Cloudflare JS challenge (403 'Just a moment...') on /company/pwc/jobs to the leadership lane agent (one request); host paused 24 h"
  }
 }

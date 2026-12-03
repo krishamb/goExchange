@@ -1,0 +1,322 @@
+"""dice.py <tag> -> fresh Dice.com roles from public, signed-out pages, screened and resolved to the employer's own posting
+(added 2026-12-03 for the "dice" lane in LANES.md; research only: never signs in, never applies).
+
+robots.txt (www.dice.com; read once per run, cached 24 h) disallows /jobs?q*, /jobs/?q*, /job (but allows /jobs and
+/job-detail), /apply-redirect*, /jobs/dc-* and /jobs/djt-*. So this tool never sends a keyword search (no q parameter at
+all) and never follows an apply link: it reads the filter-only listing pages (/jobs?filters.postedDate=...; Dice links
+pages of this kind itself) for remote US and for the SF Bay Area (50 mi around San Francisco, remote left out), screens
+every card (posting age, full-time only, no third-party / contract, harvest.py title rules plus an IT-title rule,
+staffing names and recruiter-style summaries, location, pay floor, gates.allow), then reads each survivor's public
+/job-detail page: the JobPosting JSON-LD (date, location, pay, description) and the page data's applicationDetail (the
+employer's own apply URL, read from the page). Every dice.com URL is checked against robots.txt (longest match wins,
+RFC 9309) before it is sent.
+Routing: a Greenhouse URL -> greenhouse_bot with https://job-boards.greenhouse.io/<board>/jobs/<id> (company-site
+?gh_jid= links are matched to a board in boards.json; each Greenhouse job is confirmed with one boards-api lookup);
+Ashby / Lever -> one_click; anything else, Easy Apply or e-mail -> apply_myself with the Dice link as url and the
+employer link, when known, as apply_url. Tracking redirectors (appljack ...) are never followed.
+Pacing: dice.com one request every DICE_GAP s (default 3.5), at most DICE_MAX per run (default 40); ATS lookups 3 s apart.
+The first 401/403/406/429/503 (or a bot-check page) pauses that host 24 h in blocks.json (merge-on-write) and the run
+sends it nothing more. Pages are cached in <scratchpad>/dice_cache for DICE_CACHE_H hours (default 8), so a re-run
+(for example after a hand review with DICE_DROP) costs no new listing requests.
+Env: DICE_HOURS posting window in hours (default 48), DICE_PAGES listing pages per search (default 6, 100 cards each),
+DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
+dropped on hand review, DICE_SEARCHES (default remote,bay). Run with GATES_NO_CAP=1 in the 2026-12-03 mode.
+Output: <scratchpad>/lanes/dice_<tag>.json (LANES.md rows, leadership first) and <scratchpad>/harvest/dice_<tag>_cards.json
+(every card with its screening result)."""
+import json, os, re, sys, time, html, hashlib, random, datetime, urllib.request, urllib.error, urllib.parse
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import gates as g
+SC = os.environ.get("SC", "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad")
+TAG = sys.argv[1] if len(sys.argv) > 1 else time.strftime("%Y%m%d")
+HOURS = float(os.environ.get("DICE_HOURS", "48"))
+POSTED = "ONE" if HOURS <= 24 else "THREE" if HOURS <= 72 else "SEVEN"   # Dice's posting-date facet: Today / Last 3 Days / Last 7 Days
+PAGES = int(os.environ.get("DICE_PAGES", "6"))
+GAP = max(3.0, float(os.environ.get("DICE_GAP", "3.5")))
+MAXREQ = int(os.environ.get("DICE_MAX", "40"))
+DETAIL = int(os.environ.get("DICE_DETAIL", "25"))
+CACHE_H = float(os.environ.get("DICE_CACHE_H", "8"))
+DROP = {x.strip().lower() for x in os.environ.get("DICE_DROP", "").split("|") if x.strip()}
+SEARCH_KINDS = [x for x in os.environ.get("DICE_SEARCHES", "remote,bay").split(",") if x]
+CACHE = os.path.join(SC, "dice_cache"); os.makedirs(CACHE, exist_ok=True)
+for d in ("lanes", "harvest"): os.makedirs(os.path.join(SC, d), exist_ok=True)
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
+
+# title / location / staffing rules shared with harvest.py (read from its source, as builtin.py does)
+src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re, "os": os}
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "EAST"):
+    exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
+for fn in ("loc_ok", "pay_max"):
+    exec(re.search(rf"^def {fn}\(.*?(?=^\S)", src, re.M | re.S).group(0), ns)
+ITX = re.compile(r"(^|[^a-z])(IT|I\.T\.)([^a-z]|$)|information technology|information systems|\bcio\b|chief information officer|help ?desk|desktop|service ?now|\bm365\b|office 365|sharepoint|dynamics 365|mainframe|cobol|\bas/?400\b|peoplesoft|workday (developer|engineer|integration)|guidewire|duck ?creek|pega\b|\bmulesoft\b|tibco|\bboomi\b|informatica|\betl developer\b|\bsql developer\b|\bdba\b|database administrator|citrix|vmware|active directory|\bsccm\b|\bintune\b", re.I)
+TERMS = re.compile(r"\b(w-?2|c2c|corp[- ]to[- ]corp|1099|contract|contractor|temp|temporary|part[- ]time|hourly|per hour|/hr|h-?1b|visa)\b", re.I)
+STAFF2 = re.compile(r"\b(consult\w*|staffing|recruit\w*|talent|search|hires?|hiring|workforce|manpower|infotech|info ?tech|infosystems|info systems|soft ?tech|softsol\w*|technosoft|techno ?soft|it services|it solutions|it consult\w*|global services|global soft|tek\b|\w+tek|\w+soft (inc|llc|solutions)|solutions,? (inc|llc|corp|pvt)|systems,? (inc|llc)|technologies,? (inc|llc)|tech solutions|technology solutions|private limited|pvt\.? ?ltd|\(ics\)|resources|associates,? inc|placement|outsourc\w*|nearshore|offshore)\b", re.I)
+REAL = re.compile(r"\b(ibm|dell|boeing|cisco|oracle|microsoft|intel|amd|nvidia|apple|google|amazon|visa|mastercard|netapp|crowdstrike|pubmatic|disney|micron|applied materials|kla|lam research|salesforce|adobe|intuit|paypal|ebay|vmware|broadcom|qualcomm|walmart|target|capital one|jpmorgan|wells fargo|bank of america|leidos|motorola solutions|zebra technologies|keysight|teradata|guidewire software|nutanix|juniper|arista|palo alto networks|fortinet|okta|snowflake|databricks|stripe|block|square|uber|lyft|airbnb|doordash|instacart|pinterest|netflix|roblox|figma|gitlab|atlassian)\b", re.I)   # real employers whose Dice account says "Recruiter" or whose name trips STAFF2
+SUMX = re.compile(r"\b(our client|my client|the client|client of ours|for (one of )?our clients?|end client|direct client|implementation partner|prime vendor|c2c|corp[- ]to[- ]corp|w-?2 (only|candidates)|only w-?2|1099|h-?1b|green card|gc holders?|\bead\b|usc only|visa (status|holders?|sponsorship not)|local (candidates|consultants)|hello,? (i hope|hope)|i came across your profile|rate:|per hour|/hr\b|hourly|duration:|\d+\+? months?|contract[- ]to[- ]hire|\bcth\b)\b", re.I)
+CLEAR = re.compile(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|(active|current) (secret|top secret|ts)|security clearance|\bts/sci\b|polygraph|clearance (is )?required", re.I)
+AGENCY = re.compile(r"\bwe('re| are) an? (digital |creative |software |development |dev |product |technology |it )?(agency|consultancy|staffing firm|consulting firm)\b|\bour client(s|'s|’s|s'|s’)? |\bclient engagements?\b|staff augmentation|on behalf of (our|a) client", re.I)
+TRACKER = re.compile(r"appljack|jobs2web|click\.appcast|appcast\.io|jobadx|recruitics|clickcast|pandologic|jobtarget|joveo|tracking|/track/|redirect", re.I)
+
+# ---------------------------------------------------------------- requests: robots.txt, pauses, pacing, cache
+BLK = os.path.join(HERE, "blocks.json")
+def _blocks():
+    try: return json.load(open(BLK))
+    except Exception: return {}
+def paused(h):
+    b = _blocks()
+    for k in {h, ".".join(h.split(".")[-2:])}:   # a host, or its domain (e.g. myworkdayjobs.com pauses every tenant)
+        try:
+            if time.time() < float((b.get(k) or {}).get("until", 0) or 0): return True
+        except (TypeError, ValueError): pass
+    return False
+def save_block(h, code, note):   # merge-on-write: other lanes write blocks.json too
+    cur = _blocks(); cur[h] = {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": note}
+    json.dump(cur, open(BLK, "w"), indent=1)
+REFUSED, SPENT, LAST, COUNT = set(), set(), {}, {}
+CHALLENGE = re.compile(r"px-captcha|perimeterx|datadome|cf-chl|challenge-platform|are you a robot|access denied|verify you are human|request unsuccessful", re.I)
+ROBOTS = None
+def _robots():
+    global ROBOTS
+    if ROBOTS is None:
+        t = get("https://www.dice.com/robots.txt", cache_h=24, check_robots=False) or ""
+        groups, agents, rules, last_agent = [], [], [], False
+        for line in t.splitlines():
+            line = line.split("#", 1)[0].strip()
+            if ":" not in line: continue
+            k, v = (x.strip() for x in line.split(":", 1)); k = k.lower()
+            if k == "user-agent":
+                if not last_agent and agents: groups.append((agents, rules)); agents, rules = [], []
+                agents.append(v.lower()); last_agent = True
+            else:
+                last_agent = False
+                if k in ("allow", "disallow") and v: rules.append((k == "allow", v))
+        if agents: groups.append((agents, rules))
+        ROBOTS = [r for a, rs in groups if "*" in a for r in rs]
+        if not t: ROBOTS = [(False, "/")]   # robots.txt unreadable: send nothing else
+    return ROBOTS
+def robots_ok(u):
+    p = urllib.parse.urlsplit(u); path = (p.path or "/") + ("?" + p.query if p.query else "")
+    best = None
+    for allow, pat in _robots():
+        rx = "^" + re.escape(pat.rstrip("$")).replace(r"\*", ".*") + ("$" if pat.endswith("$") else "")
+        if re.match(rx, path) and (best is None or len(pat) > len(best[1]) or (len(pat) == len(best[1]) and allow)): best = (allow, pat)
+    return best is None or best[0]
+def get(u, cache_h=None, check_robots=True, gap=None):
+    cp = os.path.join(CACHE, hashlib.sha1(u.encode()).hexdigest() + ".html")
+    ch = CACHE_H if cache_h is None else cache_h
+    if os.path.exists(cp) and time.time() - os.path.getmtime(cp) < ch * 3600: return open(cp, encoding="utf-8", errors="replace").read()
+    h = urllib.parse.urlsplit(u).hostname or ""
+    if h in REFUSED or h in SPENT: return None
+    if paused(h): print("  paused in blocks.json:", h); REFUSED.add(h); return None
+    dice = h.endswith("dice.com")
+    if dice and COUNT.get(h, 0) >= MAXREQ: print(f"  request budget ({MAXREQ}) reached for {h}"); SPENT.add(h); return None
+    if dice and check_robots and not robots_ok(u): print("  robots.txt disallows", u); return None
+    wait = LAST.get(h, 0) + (gap or (GAP if dice else 3.0)) - time.time()
+    if wait > 0: time.sleep(wait + random.uniform(0, 0.7))
+    COUNT[h] = COUNT.get(h, 0) + 1
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r: t = r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        LAST[h] = time.time()
+        if e.code in (401, 403, 406, 429, 503):
+            REFUSED.add(h); save_block(h, e.code, f"dice.py {TAG}: {u[:140]}"); print("  REFUSED", e.code, h, "- paused 24 h")
+        else: print("  HTTP", e.code, u[:140])
+        return None
+    except Exception as e:
+        LAST[h] = time.time(); print("  error", type(e).__name__, str(e)[:80], u[:140]); return None
+    LAST[h] = time.time()
+    if dice and "robots.txt" not in u and '"jobList"' not in t and "JobPosting" not in t and CHALLENGE.search(t[:60000]):
+        REFUSED.add(h); save_block(h, "challenge", f"dice.py {TAG}: bot check on {u[:140]}"); print("  BOT CHECK on", h, "- paused 24 h"); return None
+    open(cp, "w", encoding="utf-8").write(t)
+    return t
+
+# ---------------------------------------------------------------- page parsing (Next.js RSC stream + JSON-LD)
+def rsc(h):
+    out = []
+    for m in re.finditer(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', h, re.S):
+        try: out.append(json.loads(m.group(1)))
+        except Exception: pass
+    return "".join(out)
+def obj_after(s, key):
+    i = s.find(key)
+    if i < 0: return None
+    try: return json.JSONDecoder().raw_decode(s, i + len(key))[0]
+    except Exception: return None
+def jobposting(h):
+    for b in re.findall(r'<script type="application/ld(?:\+|&#x2B;)json"[^>]*>(.*?)</script>', h, re.S):
+        try:
+            d = json.loads(b); d = d if isinstance(d, list) else d.get("@graph", [d])
+            jp = next((x for x in d if isinstance(x, dict) and x.get("@type") == "JobPosting"), None)
+            if jp: return jp
+        except Exception: pass
+    return None
+def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+def ts(s):
+    try: return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
+    except Exception: return None
+def pay_of(s):
+    """(annual max or None, hourly?) from Dice's free-text salary ("USD 130,000.00 - 200,000.00 per year", "$$180000 - $250000",
+    "200 - 300", "65 - 70", "Depends on Experience")."""
+    s = s or ""
+    if re.search(r"per hour|/ ?h(ou)?r\b|hourly|an hour", s, re.I): return None, True
+    v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*([kK]?)", s)]
+    v = [x for x in v if x > 0]
+    if not v: return None, False
+    m = max(v)
+    if m < 150: return None, True          # a bare 40-120 range is an hourly rate
+    if m < 1000: m *= 1000                  # "200 - 300" reads as $K
+    return m, False
+
+# ---------------------------------------------------------------- listing pages
+BAYLOC = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("longitude", "-122.4194155"), ("countryCode", "US"),
+          ("locationPrecision", "City"), ("adminDistrictCode", "CA"), ("radius", "50"), ("radiusUnit", "mi"), ("includeRemote", "false")]
+SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC}
+def list_url(kind, page):
+    ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME"), ("page", str(page)), ("pageSize", "100")]
+    assert all(k != "q" for k, _ in ps)     # robots.txt: no keyword searches
+    return "https://www.dice.com/jobs?" + urllib.parse.urlencode(ps)
+
+cards, meta = {}, {}
+for kind in SEARCH_KINDS:
+    for p in range(1, PAGES + 1):
+        h = get(list_url(kind, p))
+        if not h: break
+        jl = obj_after(rsc(h), '{"jobList":')
+        if not jl and '"jobList":' in rsc(h): jl = obj_after(rsc(h), '"jobList":')
+        if not isinstance(jl, dict): print(f"  {kind} page {p}: no job list in the page"); break
+        m = jl.get("meta") or {}
+        if p == 1:
+            meta[kind] = {"total": m.get("totalResults"), "pageSize": m.get("pageSize"), "pageCount": m.get("pageCount"),
+                          "facets": {f.get("facetName"): {str(x.get("value")): x.get("count") for x in f.get("facetResults") or []} for f in m.get("facetQueryResults") or []}}
+            print(f"{kind}: {m.get('totalResults')} results, {m.get('pageCount')} pages of {m.get('pageSize')} | posted {meta[kind]['facets'].get('postedDate')} | employer {meta[kind]['facets'].get('employerType')}")
+        for j in jl.get("data") or []:
+            c = cards.setdefault(j.get("guid"), dict(j, _kind=[]))
+            if kind not in c["_kind"]: c["_kind"].append(kind)
+        if p >= int(m.get("pageCount") or 1): break
+print(f"cards {len(cards)} | dice requests so far {sum(v for k, v in COUNT.items() if k.endswith('dice.com'))}")
+
+# ---------------------------------------------------------------- card screening
+NOW = time.time()
+def screen(c, kept):
+    t, co = txt(c.get("title")), txt(c.get("companyName"))
+    if not t or not co: return "unparsed card"
+    if (c.get("guid") or "").lower() in DROP or co.lower() in DROP or g.norm(co) in {g.norm(x) for x in DROP}: return "dropped on hand review"
+    pt = ts(c.get("postedDate"))
+    if not pt or NOW - pt > HOURS * 3600: return f"posted more than {HOURS:g} h ago"
+    et = c.get("employmentType") or ""
+    if re.search(r"third party|contract|part-time|temporary", et, re.I) or not re.search(r"full-time", et, re.I): return f"employment type ({et})"
+    if not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t): return "title"
+    if ITX.search(t): return "title (IT / enterprise apps)"
+    if TERMS.search(t): return "title (contract / W2 / visa terms)"
+    real = bool(REAL.search(co))
+    if not real and (ns["STAFF"].search(co) or STAFF2.search(co)): return "staffing / IT consultancy name"
+    if SUMX.search(txt(c.get("summary"))): return "recruiter-style summary (client / C2C / W2 / rate)"
+    jl = c.get("jobLocation") or {}
+    locs = [jl.get("displayName") or ""] if isinstance(jl, dict) else []
+    wps = [w.lower() for w in c.get("workplaceTypes") or []]
+    wp = "remote" if "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if wps else ""))
+    ok, lw = ns["loc_ok"](locs, bool(c.get("isRemote")) and wp in ("", "remote"), wp)
+    if not ok: return "location: " + lw
+    pm, hourly = pay_of(c.get("salary"))
+    if hourly: return f"hourly pay ({c.get('salary')})"
+    if pm and pm < 180000: return f"pay below floor ({c.get('salary')})"
+    ok, why = g.allow(co, t, c.get("detailsPageUrl") or "", extra=kept)
+    if not ok: return "gate: " + why
+    c["_loc"] = lw; c["_pay"] = c.get("salary") or ""
+    return None
+why, kept = {}, []
+for c in sorted(cards.values(), key=lambda c: c.get("postedDate") or "", reverse=True):
+    r = screen(c, kept); c["_screen"] = r or "kept"
+    k = (r or "kept").split(" (")[0].split(":")[0]; why[k] = why.get(k, 0) + 1
+    if not r: kept.append({"company": txt(c.get("companyName")), "title": txt(c.get("title")), "url": c.get("detailsPageUrl"), "_c": c})
+print("card screening:", dict(sorted(why.items(), key=lambda x: -x[1])))
+ORDER = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4, "other": 5}
+kept.sort(key=lambda x: (ORDER.get(g.level(x["title"]), 9), x["_c"].get("postedDate") or ""))
+for x in kept:
+    c = x["_c"]
+    print(f"  cand {c.get('postedDate','')[:16]} | {g.level(x['title']):8} | {x['company'][:30]:30} | {x['title'][:60]:60} | {c.get('employerType','')[:11]:11} | {c.get('_loc','')[:22]:22} | {(c.get('salary') or '')[:28]:28} | {c.get('guid')}")
+
+# ---------------------------------------------------------------- detail pages and the employer's own posting
+GH_DIRECT = re.compile(r"(?:job-)?boards(?:\.eu)?\.greenhouse\.io/(?!embed\b)([A-Za-z0-9_.%-]+)/jobs/(\d+)", re.I)
+ATS_HOSTS = [("greenhouse", r"greenhouse\.io"), ("ashby", r"ashbyhq\.com"), ("lever", r"lever\.co"), ("workday", r"myworkdayjobs\.com|myworkdaysite\.com"),
+             ("icims", r"icims\.com"), ("oracle", r"oraclecloud\.com"), ("smartrecruiters", r"smartrecruiters\.com"), ("ultipro", r"ultipro\.com|ukg"),
+             ("jobvite", r"jobvite\.com"), ("taleo", r"taleo\.net"), ("successfactors", r"successfactors|sapsf"), ("workable", r"workable\.com"),
+             ("bamboohr", r"bamboohr\.com"), ("paylocity", r"paylocity\.com"), ("paycor", r"paycor\.com"), ("adp", r"adp\.com"), ("eightfold", r"eightfold\.ai"),
+             ("phenom", r"phenompeople|phenom\.com"), ("avature", r"avature\.net"), ("rippling", r"rippling\.com"), ("dayforce", r"dayforcehcm\.com")]
+def ats_of(u):
+    h = (urllib.parse.urlsplit(u).hostname or "") + urllib.parse.urlsplit(u).path
+    return next((a for a, rx in ATS_HOSTS if re.search(rx, h, re.I)), "employer site")
+def gh_board_for(co):
+    B = json.load(open(os.path.join(HERE, "boards.json"))).get("greenhouse", [])
+    idx = {g.norm(x): x for x in B}
+    return idx.get(g.norm(co)) or idx.get(g.key(co))
+def gh_job(board, jid):
+    t = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(board))}/jobs/{jid}", cache_h=CACHE_H, gap=3.0)
+    try: return json.loads(t) if t else None
+    except Exception: return None
+def resolve(co, u):
+    """(route, ats, posting url, note) for the employer apply URL u read from the Dice page."""
+    if not u: return "apply_myself", "dice", "", "Easy Apply / e-mail only on Dice (no employer link on the page)"
+    if TRACKER.search(urllib.parse.urlsplit(u).hostname or "") or re.search(r"[?&](redirect|url|dest)=http", u, re.I):
+        return "apply_myself", "employer site", "", f"employer link is a tracking redirect ({urllib.parse.urlsplit(u).hostname}); not followed"
+    a = ats_of(u)
+    if a == "greenhouse" or re.search(r"[?&]gh_jid=\d+", u):
+        m = GH_DIRECT.search(u); q = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(u).query))
+        board, jid = (m.group(1), m.group(2)) if m else (q.get("for"), q.get("token")) if q.get("for") and q.get("token") else (gh_board_for(co), q.get("gh_jid"))
+        if board and jid:
+            d = gh_job(board, jid)
+            if d and str(d.get("id")) == str(jid):
+                return "greenhouse_bot", "greenhouse", f"https://job-boards.greenhouse.io/{board}/jobs/{jid}", f"Greenhouse {board}/{jid} confirmed open (first published {str(d.get('first_published') or d.get('updated_at') or '')[:10]})"
+            return "apply_myself", "greenhouse", u, f"Greenhouse link {board}/{jid} not confirmed on the boards API"
+        return "apply_myself", "greenhouse", u, f"Greenhouse job id on the company site; board not known (gh_jid={q.get('gh_jid')})"
+    if a in ("ashby", "lever"):
+        m = re.search(r"(https://jobs\.(?:ashbyhq\.com|lever\.co)/[^/?#]+/[0-9a-f-]{36})", u, re.I)
+        if m: return "one_click", a, m.group(1), f"{a.title()} posting"
+    return "apply_myself", a, u, f"employer posting on {a}"
+
+rows = []
+for x in kept[:DETAIL] if DETAIL else []:
+    c = x["_c"]; h = get(c["detailsPageUrl"])
+    if not h: c["_screen"] = "detail page not read"; continue
+    s = rsc(h); jp = jobposting(h) or {}
+    ad = obj_after(s, '"applicationDetail":') or {}
+    desc = txt(jp.get("description"))
+    co = txt((jp.get("hiringOrganization") or {}).get("name")) or x["company"]; ti = txt(jp.get("title")) or x["title"]
+    if CLEAR.search(desc): c["_screen"] = "detail: clearance / federal"; continue
+    if AGENCY.search(desc) or SUMX.search(desc[:600]): c["_screen"] = "detail: agency / staffing / contract terms"; continue
+    sal = jp.get("baseSalary") or {}; val = (sal.get("value") or {}) if isinstance(sal, dict) else {}
+    unit = str((val.get("unitText") if isinstance(val, dict) else "") or "YEAR").upper()
+    pmax = val.get("maxValue") if isinstance(val, dict) else None
+    if pmax and (unit in ("HOUR", "DAY", "WEEK") or float(pmax) < 1000): c["_screen"] = "detail: hourly / contract pay"; continue
+    if pmax and unit == "MONTH": pmax = float(pmax) * 12
+    pm = float(pmax) if pmax else (pay_of(c.get("salary"))[0] or ns["pay_max"](desc))
+    if pm and pm < 180000: c["_screen"] = f"detail: pay below floor ({pm:,.0f})"; continue
+    lr = jp.get("applicantLocationRequirements") or []; lr = lr if isinstance(lr, list) else [lr]
+    jl = jp.get("jobLocation") or []; jl = jl if isinstance(jl, list) else [jl]
+    locs = [x2.get("name") or "" for x2 in lr if isinstance(x2, dict)] + [", ".join(filter(None, [(x2.get("address") or {}).get(k) for k in ("addressLocality", "addressRegion", "addressCountry")])) for x2 in jl if isinstance(x2, dict)]
+    remote = (jp.get("jobLocationType") or "") == "TELECOMMUTE" or "Remote" in (c.get("workplaceTypes") or [])
+    wps = [w.lower() for w in c.get("workplaceTypes") or []]
+    ok, lw = ns["loc_ok"](locs, remote and "hybrid" not in wps and "on-site" not in wps, "remote" if remote and "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if "on-site" in wps else "")))
+    if not ok: c["_screen"] = "detail: location " + lw; continue
+    route, ats, post, rn = resolve(co, (ad.get("url") or "") if ad.get("type") == "APPLY_TO_URL" else "")
+    if route != "apply_myself":
+        ok, gw = g.allow(co, ti, post, extra=rows)
+        if not ok: c["_screen"] = "detail gate: " + gw; continue
+    pay = (f"${float(val.get('minValue') or 0):,.0f} - ${float(pmax):,.0f}" if pmax and val.get("minValue") else f"up to ${float(pmax):,.0f}" if pmax else (c.get("salary") or "not stated"))
+    loc = "Remote (US)" if lw.startswith("remote") else " / ".join(dict.fromkeys(l for l in locs if l)) or (c.get("jobLocation") or {}).get("displayName", "")
+    if not lw.startswith("remote"): loc += " (" + ("/".join(c.get("workplaceTypes") or []) or "on-site") + ")"
+    c["_screen"] = "row: " + route
+    rows.append({"route": route, "ats": ats, "company": co, "title": ti, "url": post if route != "apply_myself" else c["detailsPageUrl"],
+                 "apply_url": post if route == "apply_myself" and post else "", "location": loc, "pay": pay,
+                 "posted": (jp.get("datePosted") or c.get("postedDate") or "")[:10], "level": g.level(ti),
+                 "note": f"Dice {c.get('postedDate','')[:16]}Z ({c.get('employerType')}, {c.get('employmentType')}); {rn}. Dice listing: {c['detailsPageUrl']}",
+                 "dice_url": c["detailsPageUrl"], "jd": desc[:1500]})
+rows.sort(key=lambda r: (ORDER.get(r["level"], 9), r["company"]))
+out = os.path.join(SC, "lanes", f"dice_{TAG}.json")
+if DETAIL: json.dump([{k: v for k, v in r.items() if k != "jd"} for r in rows], open(out, "w"), indent=1)
+json.dump({"meta": meta, "cards": [{k: v for k, v in c.items() if k not in ("companyLogoUrl", "companyLogoUrlOptimized", "score")} for c in cards.values()]},
+          open(os.path.join(SC, "harvest", f"dice_{TAG}_cards.json"), "w"), indent=0)
+print(f"dice {TAG}: cards {len(cards)} | candidates {len(kept)} | rows {len(rows)} ({', '.join(f'{k} {sum(1 for r in rows if r['route'] == k)}' for k in ('greenhouse_bot', 'one_click', 'apply_myself'))}) | requests {COUNT} | refused {sorted(REFUSED)}")
+for r in rows: print(f"  {r['route']:14} {r['level']:8} | {r['company'][:28]:28} | {r['title'][:58]:58} | {r['location'][:26]:26} | {r['pay'][:24]:24} | {r['url']}")
+for c in cards.values():
+    if str(c.get("_screen", "")).startswith("detail"): print(f"  - {txt(c.get('companyName'))[:28]:28} | {txt(c.get('title'))[:58]:58} | {c['_screen']}")
