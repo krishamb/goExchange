@@ -10236,5 +10236,70 @@
   "id": "27678b892d67",
   "added": "2026-12-02T23:06:32Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Astro-Mechanica",
+  "title": "Principal Flight Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Astro-Mechanica/fda3b623-ab32-4d55-9f1d-7978fd1ea4c8",
+  "apply_url": "https://jobs.ashbyhq.com/Astro-Mechanica/fda3b623-ab32-4d55-9f1d-7978fd1ea4c8/application",
+  "note": "Posted 2026-12-02 (ashby); San Francisco",
+  "dropped": "2026-12-03 review: flight software / avionics (on-vehicle; excluded)",
+  "id": "9d5739475286",
+  "added": "2026-12-03T00:07:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Whop",
+  "title": "Director of Technical Accounting",
+  "url": "https://jobs.ashbyhq.com/whop/00aed881-b9ad-4aa9-9d5a-407364ee674e",
+  "apply_url": "https://jobs.ashbyhq.com/whop/00aed881-b9ad-4aa9-9d5a-407364ee674e/application",
+  "note": "Posted 2026-12-02 (ashby); Palo Alto, CA",
+  "dropped": "2026-12-03 review: technical accounting (finance; excluded)",
+  "id": "908963818d98",
+  "added": "2026-12-03T00:07:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "1X",
+  "title": "Senior Workplace Platforms Lead - IT and Business Systems",
+  "url": "https://jobs.ashbyhq.com/1x/aaf72252-0e28-4fa5-8a25-ec1191208f5b",
+  "apply_url": "https://jobs.ashbyhq.com/1x/aaf72252-0e28-4fa5-8a25-ec1191208f5b/application",
+  "note": "Posted 2026-12-02 (ashby); San Carlos, CA",
+  "dropped": "2026-12-03 review: IT and business systems (excluded)",
+  "id": "e75af3ccd795",
+  "added": "2026-12-03T00:07:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Hoffmaster Group, Inc.",
+  "title": "Senior Applications Developer",
+  "url": "https://builtin.com/job/senior-applications-developer/12754877",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Built In); remote",
+  "dropped": "2026-12-03 review: internal business applications on IBM i / RPG (excluded: IT / business systems)",
+  "id": "cd738d844aea",
+  "added": "2026-12-03T00:07:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Taylor Corporation",
+  "title": "Sr. Oracle Software Architect",
+  "url": "https://builtin.com/job/sr-oracle-software-architect/12754740",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (Built In); remote",
+  "dropped": "2026-12-03 review: Oracle Fusion ERP architect (excluded: ERP / IT)",
+  "id": "ccc362105574",
+  "added": "2026-12-03T00:07:32Z",
+  "sent": []
  }
 ]
