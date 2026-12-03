@@ -660,11 +660,13 @@
    "name": "Airbnb",
    "dates": [
     "2026-09-29",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Machine Learning Engineer, Trust"
+    "Senior Machine Learning Engineer, Trust",
+    "Engineering Manager, External Search & AI Optimization"
    ],
    "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time"
   },
@@ -4038,11 +4040,13 @@
    "name": "CentralReach",
    "dates": [
     "2026-09-30",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Sr. Software Engineer"
+    "Sr. Software Engineer",
+    "Principal Platform Engineer"
    ]
   },
   "centrumhealth": {
@@ -6046,10 +6050,12 @@
     "2026-10-16",
     "2026-12-02"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Staff Software Engineer - Consumer Revenue",
-    "Senior Software Engineer, Enterprise Platform"
+    "Senior Software Engineer, Enterprise Platform",
+    "Senior Software Engineer, Consumer Revenue",
+    "Senior Machine Learning Engineer (Growth)"
    ],
    "status": "rejected 2026-10-23 (Staff Software Engineer - Consumer Revenue)"
   },
@@ -14017,10 +14023,11 @@
     "2026-09-29",
     "2026-12-02"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Software Architect (Auth0)",
-    "Staff Software Engineer, AI Platform & Infrastructure"
+    "Staff Software Engineer, AI Platform & Infrastructure",
+    "Staff Software Engineer"
    ],
    "note": "gmail history (pre-Sep 2026)",
    "status": "rejected 2026-10-28 (Technical Architect, Auth0): Moving forward with another candidate.; rejected 2026-10-28 (Technical Architect): Moving forward with another candidate."
