@@ -105,6 +105,10 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
   passes per day (one 7-day pass + one WD_DAYS=1 re-check), 2 s apart: the 4th pass in ~10 h drew a 429 (2026-11-30 02:1xZ).
   2026-12-02 02:59Z: even a single pass (8 phrases, 2 s apart, NVIDIA left out) drew a 429 after ~45 tenants (~360 requests in
   12 min). Next passes: 4 phrases (WD_WORDS='vice president|head of|director|principal') with WD_GAP=5, or half the tenants per run.
+- 2026-12-03 ~03:57Z: after a clean 3-run pass (82 tenants, 4 phrases, 5 s apart), four hand-made job-description lookups
+  (5 s apart) drew 429 from marvell.wd1 and cadence.wd1; the script made one more request after the first 429. Workday is
+  paused 24 h. Hand-made lookups must use the same stop-at-first-refusal logic as the sweep tools, and Workday description
+  lookups wait at least 30 min after a pass.
 - `sr.py <tag> [days]`: SmartRecruiters companies in sr_companies.json (no bot: rows go to the Apply Myself file), every few hours.
 - `yc.py <tag> [days]`: public ycombinator.com/jobs pages (SF, remote, all; never signed in), a few times a day; rows
   without a known employer board go to the Apply Myself file (the applicant applies with their own YC account).

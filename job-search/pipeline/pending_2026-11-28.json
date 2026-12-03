@@ -258,17 +258,17 @@
   {
    "company": "Labcorp",
    "title": "Senior Director - Software Engineering",
-   "next": "row added 2026-11-30 (bot_hold, Built In 12599156); resolve the exact posting on labcorp.wd1 External after the Workday pause and set its url"
+   "next": "closed 2026-12-03: no further action - the Built In row (sent) opens the employer Workday page; the Built In Click Run handles it"
   },
   {
    "company": "AECOM",
    "title": "Staff Software Engineer",
-   "next": "row added 2026-12-01 (bot_hold, Built In 12685033); resolve the exact posting on AECOM's Workday after the pause and set its url"
+   "next": "closed 2026-12-03: no further action - the Built In row (sent) opens the employer Workday page; the Built In Click Run handles it"
   },
   {
    "company": "Cadence Design Systems",
    "title": "Senior OpenStack & RHEL Cloud Architect",
-   "next": "lead from a Google job alert 2026-12-02 (San Jose, via an aggregator; never follow its link): find it on Cadence's own Workday site after the pause, check fit (private-cloud infrastructure architect vs IT) and pay, then route"
+   "next": "closed 2026-12-03: Cadence Workday search found \"Lead Red Hat Linux Architect\" (San Jose, up to $254K): IT infrastructure, dropped"
   }
  ],
  "dropped_2026-11-30": [
