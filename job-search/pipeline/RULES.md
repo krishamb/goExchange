@@ -40,6 +40,8 @@ here, in the repository, and are committed after each change. Personal data neve
   harvest.py drops any title with "scientist" since 2026-12-01, and "data science" titles since 2026-12-02 unless the
   title is a data science platform / infrastructure / tooling role).
 - Excluded titles: unleveled ("Software Engineer"), founding, MTS, co-founder.
+  Also any explicit junior level in the title: I / II / III / IV, L1-L4, "Engineer 2" (applicant 2026-10-16: "Do not apply to
+  Senior Data Engineer II ... Apply to Level 5 and above"; tools/apply.py JUNIOR_LEVEL skips them, so screen them out first).
 - Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), consulting
   delivery, contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
   Settlement Miami, Morgan Stanley, Apaca).
