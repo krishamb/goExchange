@@ -16,7 +16,7 @@ PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
          ["https://builtin.com/jobs/remote/dev-engineering/expert-leader", "https://builtin.com/jobs/remote/data-analytics/expert-leader",
           "https://builtin.com/jobs/remote/dev-engineering/senior", "https://www.builtinsf.com/jobs/dev-engineering/expert-leader"])
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
-DAYS = os.environ.get("BI_DAYS", "1")   # "0" = every active listing (no daysSinceUpdated filter)
+DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
 LEAD = re.compile(r"\b(cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 BLK = os.path.join(HERE, "blocks.json"); SEEN = os.path.join(HERE, "bi_seen.json")
@@ -49,7 +49,7 @@ cards, why = {}, {}
 def W(k): why[k] = why.get(k, 0) + 1
 for base in PATHS:
     for p in range(1, MAXPAGES + 1):
-        h = get(f"{base}?daysSinceUpdated={DAYS}&page={p}" if DAYS != "0" else f"{base}?page={p}")
+        h = get(f"{base}?daysSinceUpdated={DAYS if DAYS != '0' else '30'}&page={p}")
         if not h: break
         parts = re.split(r'(?=<div[^>]+id="job-card-\d+")', h)[1:]
         if not parts: break

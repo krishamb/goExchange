@@ -23,6 +23,9 @@ core = open(os.path.join(HERE, "core.js")).read()
 generic = open(os.path.join(HERE, "generic.js")).read()
 wfdata = open(os.path.join(HERE, "wf_data.js")).read()
 wellfound = open(os.path.join(HERE, "wellfound.js")).read()
+builtin = open(os.path.join(HERE, "builtin.js")).read()   # the Built In Click Run (2026-12-03)
+ghrun = open(os.path.join(HERE, "ghrun.js")).read()   # the Greenhouse Click Run (2026-12-03)
+gmailcode = open(os.path.join(HERE, "gmailcode.js")).read()   # Greenhouse security codes from the Gmail tab (2026-12-03)
 # generic.js (fill only) runs on these ATS domains; frames are allowed so embedded forms (iCIMS, Greenhouse embeds) fill too -
 # core.js still runs Ashby / Lever in the top window only
 GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://*.bamboohr.com/*",
@@ -38,10 +41,13 @@ header = f"""// ==UserScript==
 // @name         Ashby filler (Ambarish)
 // @namespace    https://github.com/krishamb/goExchange
 // @version      {ver.replace('-', '.')}
-// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
+// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); on Built In it opens each Apply link and applies on Ashby / Lever (Built In Click Run); on Greenhouse it submits complete forms in a run (Greenhouse Click Run) and reads Greenhouse security codes from your Gmail tab; batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
 // @match        https://jobs.ashbyhq.com/*
 // @match        https://jobs.lever.co/*
 // @match        https://wellfound.com/*
+// @match        https://builtin.com/*
+// @match        https://www.builtin.com/*
+// @match        https://mail.google.com/*
 {matches}// @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_notification
@@ -51,7 +57,7 @@ header = f"""// ==UserScript==
 // @downloadURL  {RAW}
 // ==/UserScript==
 """
-body = rules + "\n" + wfdata + "\n" + generic + "\n" + wellfound + "\n" + core
+body = rules + "\n" + wfdata + "\n" + generic + "\n" + wellfound + "\n" + builtin + "\n" + ghrun + "\n" + gmailcode + "\n" + core
 open(os.path.join(HERE, "ashby_fill.user.js"), "w").write(header + body)
 open(os.path.join(HERE, "ashby_fill.js"), "w").write(body)
 print(f"built {ver}: ashby_fill.user.js {len(header + body)//1024} KB, ashby_fill.js {len(body)//1024} KB")

@@ -178,6 +178,35 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   co-founder titles stay out. Rows carry "unleveled": true. At most ONE unleveled role per company (record the others as
   dropped "second unleveled role at this company"), reviewed by hand like every Click Run batch (IT, hardware, marketing,
   devrel, SRE / tools, science, language requirements and East-Coast-only remote dropped).
+- Before ANY manual test request (curl / python) to a job site, check blocks.json for a pause on that host first: on
+  2026-12-03 ~03:15Z two test fetches went to weworkremotely.com while it was paused (503 on 2026-12-02 05:31Z, until
+  2026-12-03 05:31Z). feeds.py honours the pause; hand-made requests must too.
+- VC boards probed 2026-12-03 (one public /jobs page each): Kleiner Perkins, Lightspeed, Bessemer, Battery, First Round,
+  USV, Felicis, Costanoa, Initialized, Sequoia and GV are Consider boards (never read). Common Crawl's index drops every
+  CDX page request through the proxy (ws_closed_mid_exchange), so it is not a board-discovery source here.
 - Still not fetched: indeed.com (Indeed job-alert emails are read in Gmail and resolved on the employer's site), the a16z /
   Consider boards, theladders.com. LinkedIn stays at 2 public searches per 24 h (429 history). Wellfound runs only in the
   applicant's signed-in Chrome (Click Run). VentureLoop: probe hourly (521 since 2026-11-29).
+
+## 2026-12-03 Click Runs for Greenhouse and Built In (applicant ~7:25-7:45 PM PT)
+- "Please apply to all the builtin platform jobs ... Why can't you apply automatically", "Why are you not applying to greenhouse
+  Jobs like before ?", "use my gmail for any job code like before and just keep applying them", and four ALL_ROLES files:
+  "Apply to all Roles above as I cannot apply manually everything in greenhouse".
+- Why not from the cloud: the Greenhouse bot (tools/apply.py) needs the private files lost on 2026-11-28 (none re-provided;
+  never recreated from memory); Built In reveals a job's employer link only to signed-in visitors (?handler=ApplyRedirect
+  answers ?applyRequired=true when signed out; bi_resolve.py confirmed it for all 98 rows) and the cloud never signs in.
+- Greenhouse Click Run (ashby_fill/ghrun.js, filler v2026.12.03.3): `pipeline/rows_gh_clickrun.py [days]` writes
+  GREENHOUSE_AUTO_<stamp>_WIN.html; each job opens as boards.greenhouse.io/embed/job_app?for=<board>&token=<id> (company-site
+  ?gh_jid= links are matched to boards through the newest Greenhouse raw sweep), generic.js fills it, and it is submitted
+  only when no required field is left; random 5-50 s before each submission; CAPTCHA waits 3 min then moves on.
+- Greenhouse security codes (1,256 such emails in 60 days): ashby_fill/gmailcode.js runs on mail.google.com and does
+  nothing until ghrun.js asks ('ghcode_req'); then it searches that Gmail tab for greenhouse-mail.io "security code" mail
+  after the request (after:<epoch>), reads the 8-character code from the message list, hands it back ('ghcode') and puts
+  the tab back. Read-only: never opens, labels, archives, deletes or sends mail. The applicant keeps a Gmail tab open.
+- Built In Click Run (ashby_fill/builtin.js): `pipeline/rows_bi_clickrun.py [days]` writes BUILTIN_AUTO_<stamp>_WIN.html; the
+  Built In tab opens each job's Apply link in a second tab (applicant signed in); landing on Ashby / Lever -> one-job auto
+  batch (core.js biLanding), on Greenhouse -> one-job Greenhouse Click Run (biLandingOther), anything else -> employer link
+  recorded; signed out -> pause. Never takes over an Ashby or Greenhouse run the applicant started (guards in core.js).
+- Both pages skip roles already applied to (Gmail ledger), roles whose level bucket is already used at that company and
+  companies with 3 applications. Run one Click Run at a time. Tested on mock pages (every request intercepted) only.
+- Built In robots.txt disallows "*?page=": builtin.py now always sends daysSinceUpdated first (BI_DAYS=0 means 30 days).

@@ -15098,5 +15098,30 @@
   "added": "2026-12-03T03:14:07Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Credit Acceptance",
+  "title": "Distinguished Software Engineer",
+  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/California---San-Francisco-Bay-Area---Hybrid/Distinguished-Engineer_R13994",
+  "apply_url": "",
+  "note": "Posted 2026-11-10; SF Bay Area (California - San Francisco Bay Area - Hybrid / Washington - Bellevue - Hybrid / Michigan -); pay up to $391K; Workday (bot).",
+  "id": "6781fffa980a",
+  "added": "2026-12-03T03:16:04Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Hitachi",
+  "title": "Sr.Technical Advisor, Consulting Director",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Remote---North-Carolina-United-States/Principal-Consultant_R0115961",
+  "apply_url": "",
+  "note": "Posted 2026-10-26; remote (US) (Remote - North Carolina, United States / Remote - North Carolina, United States); pay not stated; Workday (bot).",
+  "dropped": "consulting delivery (technical advisor, consulting director)",
+  "id": "195a365a75e3",
+  "added": "2026-12-03T03:16:04Z",
+  "sent": []
  }
 ]

@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-03.2';
+const VERSION = '2026-12-03.3';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -884,6 +884,46 @@ function nextUrl(item) {
   if (/jobs\.lever\.co/.test(item.u)) return item.u.replace(/\/apply\/?$/, '').replace(/\/$/, '') + '/apply';
   return item.u.replace(/\/application\/?$/, '').replace(/\/$/, '') + '/application';
 }
+// ---- Built In Click Run (builtin.js): its second tab ("akf-bichild") lands here from a Built In Apply link ----
+const BIHOP_KEY = 'bihop', BI_CHILD = 'akf-bichild';
+function biHopActive() {   // the run's second tab: its window name, or (if a cross-site move cleared the name) a tab opened by the Built In tab
+  const h = S.get(BIHOP_KEY, null);
+  if (!h || h.state !== 'hop' || Date.now() - h.at > 90000) return null;
+  let op = false; try { op = !!W.opener; } catch (e) { op = true; }
+  return String(W.name || '') === BI_CHILD || op ? h : null;
+}
+async function biLanding() {   // an Ashby / Lever posting: a one-job auto batch (the usual fill + submit-when-complete); true when handled
+  const h = biHopActive(); if (!h) return false;
+  const m = location.pathname.match(/^\/([^/]+)\/([0-9a-f-]{36})/i);
+  if (!m) { h.state = 'external'; h.url = location.href.split('#')[0]; h.host = location.hostname; S.set(BIHOP_KEY, h); return false; }
+  const id = m[2].toLowerCase(), u = `https://${location.hostname}/${m[1]}/${id}`;
+  h.url = u; h.host = location.hostname;
+  const cq = S.get(Q_KEY, null);
+  if (cq && !cq.done && !cq.stopped && !cq.bi) { h.state = 'external'; h.url = location.href.split('#')[0]; S.set(BIHOP_KEY, h); return false; }   // the applicant's own Ashby / Lever run is active: do not take it over
+  if (doneMap()[id]) { h.state = 'result'; h.res = { status: 'already', why: 'already submitted from this browser' }; S.set(BIHOP_KEY, h); return true; }
+  h.state = 'ats'; S.set(BIHOP_KEY, h);
+  const item = { c: h.c, t: h.t, u, id };
+  S.set(Q_KEY, { name: 'Built In', auto: true, pace: h.pace || null, items: [item], i: 0, results: {}, bi: h.id });
+  location.href = nextUrl(item);
+  return true;
+}
+function biLandingOther() {   // Greenhouse: a one-job Greenhouse Click Run (ghrun.js); any other site: record the employer link (filled, never submitted)
+  try {
+    const h = biHopActive(); if (!h) return;
+    const m = location.href.match(/[?&](?:token|gh_jid)=(\d{5,})|\/jobs\/(\d{5,})/) || [];
+    const id = m[1] || m[2];
+    const board = (location.href.match(/[?&]for=([^&#]+)/) || location.pathname.match(/^\/([^/]+)\/jobs\//) || [])[1];
+    const gq = S.get('ghq', null), busy = gq && !gq.done && !gq.stopped && !gq.bi;   // never take over the applicant's own Greenhouse run
+    if (/(^|\.)greenhouse\.io$/.test(location.hostname) && id && board && !busy) {
+      const u = `https://boards.greenhouse.io/embed/job_app?for=${board}&token=${id}`;
+      h.state = 'ats'; h.kind = 'greenhouse'; h.url = u; h.host = location.hostname; S.set(BIHOP_KEY, h);
+      S.set('ghq', { name: 'Built In', items: [{ c: h.c, t: h.t, u, id }], i: 0, results: {}, pace: h.pace || null, bi: h.id, started: Date.now() });
+      if (location.href.split('#')[0] !== u) location.href = u;   // the hosted form; ghrun.js applies there
+      return;
+    }
+    h.state = 'external'; h.url = location.href.split('#')[0]; h.host = location.hostname; S.set(BIHOP_KEY, h);
+  } catch (e) {}
+}
 const LOG_KEY = 'runlog';
 function logRun(e) { try { const L = S.get(LOG_KEY, []) || []; L.push(Object.assign({ at: new Date().toISOString() }, e)); if (L.length > 4000) L.splice(0, L.length - 4000); S.set(LOG_KEY, L); } catch (x) {} }
 const LOG_LABEL = { submitted: 'SUBMITTED (confirmation seen)', unconfirmed: 'CLICKED SUBMIT - NO CONFIRMATION', needs: 'NOT SUBMITTED - needs an answer', blocked: 'BLOCKED by Ashby (spam / unavailable)', captcha: 'CAPTCHA - not submitted', closed: 'CLOSED / no form', skipped: 'SKIPPED - already submitted earlier', stuck: 'STUCK - moved on', error: 'ERROR', unknown: 'UNKNOWN' };
@@ -1149,6 +1189,7 @@ async function run(opts = {}) {
 async function boot() {
   if (!/(^|\.)jobs\.(ashbyhq\.com|lever\.co)$/.test(location.hostname)) { alert('Open an Ashby or Lever application page first.'); return; }
   banner(`✓ ${SITE === 'lever' ? 'Lever' : 'Ashby'} filler active · v` + VERSION, true);
+  if (await biLanding()) return;   // the Built In Click Run's second tab: this posting becomes a one-job auto batch
   const hq = readHashQueue();
   if (hq) {
     const n = hq.items.length;
@@ -1186,7 +1227,12 @@ window.__AKF_LOADED = { run, fillForm, submitForm, pick, techAnswer, bestIndex, 
 const LIB = { R, S, me, P, sub, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
 if (!window.__AKF_TEST) {
-  if (!CORE_SITE && typeof AKF_GENERIC === 'function') { try { AKF_GENERIC(LIB); } catch (e) { try { console.warn('job filler:', e); } catch (x) {} } }
+  if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
+  else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail
+  else if (!CORE_SITE && typeof AKF_GENERIC === 'function') {
+    biLandingOther(); try { AKF_GENERIC(LIB); } catch (e) { try { console.warn('job filler:', e); } catch (x) {} }
+    if (/(^|\.)greenhouse\.io$/.test(location.hostname) && typeof AKF_GHRUN === 'function') { try { AKF_GHRUN(LIB); } catch (e) { try { console.warn('greenhouse run:', e); } catch (x) {} } }   // the Greenhouse Click Run (ghrun.js)
+  }
   else boot();
   if (/(^|\.)wellfound\.com$/.test(location.hostname) && typeof AKF_WELLFOUND === 'function') { try { AKF_WELLFOUND(LIB); } catch (e) { try { console.warn('wellfound run:', e); } catch (x) {} } }   // the Wellfound Click Run (wellfound.js)
 }

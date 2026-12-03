@@ -22,6 +22,7 @@ const dbg = (...a) => { try { if (Array.isArray(window.__AKF_DEBUG)) window.__AK
 function pageOk() {
   const h = HOST, path = location.pathname.toLowerCase(), all = (location.pathname + location.search + location.hash).toLowerCase();
   if (/(^|\.)wellfound\.com$/.test(h)) return !!window.__AKF_WF_ALLOW;   // Wellfound: only inside the apply form, when wellfound.js asks
+  if (/(^|\.)builtin\.com$/.test(h)) return false;   // Built In: only the Click Run controller (builtin.js) runs there
   if (/(^|\.)oraclecloud\.com$/.test(h)) return /candidateexperience|\/hcmui\/candidate|recruit/.test(all);
   if (/(^|\.)adp\.com$/.test(h)) return /recruit|career|mascsr|\/jobs?\b|apply/.test(all);
   if (/(^|\.)bamboohr\.com$/.test(h)) return /^\/(careers|jobs|hiring)\b/.test(path);
