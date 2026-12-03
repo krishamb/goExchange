@@ -115,6 +115,18 @@ def greenhouse(slug):
                         emp="", pay=" ".join(re.findall(r"\$[\d,]+(?:\.\d+)?[kK]?\s*(?:-|–|to)\s*\$[\d,]+(?:\.\d+)?[kK]?", jd))[:80], jd=jd[:6000]))
     return out
 
+# 2026-12-03 applicant ("Go crazy and Aggressive ... I want to hit the number 100 Today"): HARVEST_UNLEVELED=1 also keeps
+# unleveled engineering titles ("Software Engineer, Infrastructure") when the posting itself shows seniority: stated pay
+# maximum >= $200K, or 6+ years of experience asked. Junior, founding, MTS and co-founder titles stay out; rows carry
+# "unleveled": true and are reviewed by hand before they are routed.
+UNLEV = bool(os.environ.get("HARVEST_UNLEVELED"))
+JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern\w*|apprentice\w*|associate|trainee|student|founding|co-?founder|member of (the )?technical staff|mts|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
+YRS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?(?:\s+of)?(?:\s+[\w/&.-]+){0,6}?\s+(?:experience|exp\b)", re.I)
+def senior_signal(j):
+    pm = pay_max(j.get("pay"))
+    if pm and pm >= 200000: return True
+    ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
+    return bool(ys) and max(ys) >= 6
 FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.g. HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
 if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
@@ -145,7 +157,10 @@ for j in jobs:
     if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
-    if not ENG.search(t) or not LEVEL.search(t) or NO.search(t): W("title"); continue
+    if not ENG.search(t) or NO.search(t): W("title"); continue
+    unlev = not LEVEL.search(t)
+    if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue
+    if unlev and not senior_signal(j): W("title: unleveled, no seniority in the posting"); continue
     if re.search(r"part[- ]?time|intern|temporary|contract", j["emp"], re.I): W("not full-time"); continue
     ok, lw = loc_ok(j["locs"], j["remote"], j["wp"])
     if not ok: W("location: " + lw); continue
@@ -157,7 +172,9 @@ for j in jobs:
     if not ok: W("gate: " + gw.split("(")[0].strip()); continue
     k = (g.key(j["company"]), t.lower())
     if k in seen: W("duplicate"); continue
-    seen.add(k); j["posted_iso"] = iso(j["ts"]); j["why_loc"] = lw; keep.append(j)
+    seen.add(k); j["posted_iso"] = iso(j["ts"]); j["why_loc"] = lw
+    if unlev: j["unleveled"] = True
+    keep.append(j)
 keep.sort(key=lambda j: -j["ts"])
 out = os.path.join(OUTD, f"{tag}.json"); json.dump(keep, open(out, "w"), indent=0)
 print(f"harvest {tag}: ats {ATS} | boards { {a: len(B.get(a, [])) for a in ATS} } | postings {len(jobs)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")

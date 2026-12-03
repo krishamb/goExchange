@@ -166,3 +166,18 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Greenhouse API).
 - Lever confirmations from the applicant's Click Run reach this Gmail (Neuron7.ai, 21:37Z): record each one in
   applied_gmail.json; that is the confirmed count toward the day's goal.
+
+## 2026-12-03 aggressive mode (applicant ~6:45 PM PT Dec 2)
+- "Go crazy and Aggressive on all the websites for Jobs in USA. I want to hit the number 100 Today. Target every VC, start up,
+  Remote job sites, wellsfound, ventureloop, dice, linkedin, lever, indeed, ashby, greenhouse."
+- Windows: Greenhouse, Getro (HARVEST_ALL=1, `getro.py <tag> 1440`), Oracle, SmartRecruiters, YC, Workday and Built In (BI_DAYS=0,
+  HARVEST_ALL=1, IC and leadership paths) widened to 60 days like Ashby / Lever. Greenhouse re-screens of a saved raw file
+  (HARVEST_FROM) cost no requests; the every-other-hour Greenhouse clock still applies to live sweeps.
+- Unleveled engineering titles: `HARVEST_UNLEVELED=1` keeps titles with no level word when the posting shows seniority
+  (stated pay maximum >= $200K, or 6+ years of experience asked); junior / I / II / new grad / associate / founding / MTS /
+  co-founder titles stay out. Rows carry "unleveled": true. At most ONE unleveled role per company (record the others as
+  dropped "second unleveled role at this company"), reviewed by hand like every Click Run batch (IT, hardware, marketing,
+  devrel, SRE / tools, science, language requirements and East-Coast-only remote dropped).
+- Still not fetched: indeed.com (Indeed job-alert emails are read in Gmail and resolved on the employer's site), the a16z /
+  Consider boards, theladders.com. LinkedIn stays at 2 public searches per 24 h (429 history). Wellfound runs only in the
+  applicant's signed-in Chrome (Click Run). VentureLoop: probe hourly (521 since 2026-11-29).
