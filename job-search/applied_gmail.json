@@ -100,12 +100,14 @@
    "via": "cloud_greenhouse (linkedin-resolved)",
    "roles": [
     "Sr. ML Ops Engineer, Forward-Deployed",
-    "Sr. AI Engineer"
+    "Sr. AI Engineer",
+    "Sr. Machine Learning Engineer"
    ],
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2
+   "count": 3
   },
   "8thlight": {
    "name": "8th Light",
@@ -1969,13 +1971,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Engineering Manager - Observability",
     "Senior Software Engineer - Transport Infrastructure",
     "Back-End Engineer - Fleet Management",
     "Full-Stack Engineer - Fleet Management",
-    "Staff Software Engineer - Menu Platform"
+    "Staff Software Engineer - Menu Platform",
+    "Staff Developer Experience Engineer"
    ],
    "status": "rejected 2026-10-19"
   },
@@ -4047,11 +4050,13 @@
     "2026-11-24",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Staff Scanning Engineer",
     "Senior Engineering Manager, Exposure Management",
-    "Senior AI/LLM Engineer"
+    "Senior AI/LLM Engineer",
+    "Senior Machine Learning Engineer",
+    "Engineering Manager- Data Collection & Scanning"
    ]
   },
   "centerforinternetsecurity": {
@@ -4333,7 +4338,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 7,
+   "count": 8,
    "status": "rejected 2026-10-20 (Staff AI/ML Engineer)",
    "roles": [
     "Director, Machine Learning Engineering",
@@ -4341,7 +4346,8 @@
     "Director, Data Engineering",
     "Tech Lead Manager, Data Integration Platform",
     "Tech Lead Manager, Platform",
-    "Senior Software Engineer, Machine Learning Platform"
+    "Senior Software Engineer, Machine Learning Platform",
+    "Senior Software Engineer, Growth"
    ]
   },
   "chrobinson": {
@@ -4930,13 +4936,15 @@
    "name": "CoLab Software",
    "dates": [
     "2026-09-29",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Senior Full Stack Software Developer -FedRAMP"
+    "Senior Full Stack Software Developer -FedRAMP",
+    "Senior 3D & AI Systems Software Developer"
    ],
    "status": "rejected 2026-10-04 (Engineering Manager - AutoReview): many applicants; moving forward with other candidates"
   },
@@ -10982,9 +10990,10 @@
    "roles": [
     "Senior Software Engineer, AI Platform Integration",
     "Senior Software Architect, Security Platform",
-    "Senior Software Engineer, Developer Tools & SDKs"
+    "Senior Software Engineer, Developer Tools & SDKs",
+    "Senior Software Architect, Browser Extension Platform"
    ],
-   "count": 3
+   "count": 4
   },
   "kemper": {
    "name": "Kemper",
@@ -12345,10 +12354,13 @@
   "mavenclinic": {
    "name": "Maven Clinic",
    "dates": [
-    "2026-10-03"
+    "2026-10-03",
+    "2026-12-03"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Staff Software Engineer, Infrastructure"
+   ],
    "status": "rejected 2026-10-07 (Senior Software Engineer, Backend Engineering): other candidates more closely match the role"
   },
   "mavenrobotics": {
@@ -12399,9 +12411,10 @@
     "2026-10-10",
     "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Software Performance Engineer"
+    "Senior Software Performance Engineer",
+    "Lead Machine Learning Engineer"
    ]
   },
   "mayoclinic": {
@@ -14322,11 +14335,14 @@
   "ondofinance": {
    "name": "Ondo Finance",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Blockchain Engineer"
+    "Blockchain Engineer",
+    "Senior Backend Engineer (Trading Infrastructure)",
+    "Senior Data Engineer"
    ],
    "status": "rejected 2026-11-20 (Blockchain Engineer): Greenhouse email: moving forward with other candidates"
   },
@@ -15493,12 +15509,14 @@
    "name": "Planet",
    "dates": [
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Software Engineer, Mission Optimization",
-    "Staff Software Engineer, Cloud Systems"
+    "Staff Software Engineer, Cloud Systems",
+    "Vice President Defense and Intelligence Engineering"
    ]
   },
   "planetscale": {
@@ -16490,7 +16508,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 9,
+   "count": 10,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -16501,7 +16519,8 @@
     "Engineering Manager, Knowledge Graph Platform",
     "Senior Software Engineer, Consumer Engineering",
     "Staff Software Engineer, Consumer Engineering",
-    "Staff Software Engineer - Ingestion Platform"
+    "Staff Software Engineer - Ingestion Platform",
+    "Senior Staff Machine Learning Systems Engineer, Ads ML Platform"
    ],
    "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward"
   },
@@ -21234,12 +21253,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 7,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
     "Senior Backend Engineer - Intercom",
     "Staff Backend Engineer - Licensing & Revenue Platform",
-    "Engineering Manager, Maps"
+    "Engineering Manager, Maps",
+    "Senior/Staff Software Engineer, Platform Infrastructure",
+    "Senior Software Engineer, Data Platform"
    ]
   },
   "versana": {
@@ -22377,12 +22398,14 @@
    "name": "Zocdoc",
    "dates": [
     "2026-09-29",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Provider Engagement",
-    "Senior Platform Engineering Manager"
+    "Senior Platform Engineering Manager",
+    "Staff Software Engineer, Marketplace Acquisition"
    ],
    "status": "rejected 2026-10-23 (Zocdoc application)"
   },
@@ -22940,11 +22963,13 @@
   "antoraenergy": {
    "name": "Antora Energy",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Staff Software Engineer"
+    "Senior Staff Software Engineer",
+    "Senior / Staff Software Engineer, Cloud & Real Time Infrastructure"
    ]
   },
   "datarobot": {
@@ -28657,14 +28682,16 @@
    ],
    "dates": [
     "2026-12-03T03:32:06Z",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Applied AI Engineering Lead",
     "Staff Software Engineer, Platform",
     "Staff Software Engineer, Data Governance",
-    "Staff Software Engineer, Applied AI"
+    "Staff Software Engineer, Applied AI",
+    "Staff Software Engineer, Traffic"
    ]
   },
   "squarespace": {
@@ -28871,6 +28898,16 @@
    "count": 1,
    "roles": [
     "Staff Software Engineer, RL Environments"
+   ]
+  },
+  "onx": {
+   "name": "onX",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Growth Engineering"
    ]
   }
  }
