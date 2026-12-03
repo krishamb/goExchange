@@ -233,3 +233,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   `rejected_roles` (also counted as applied roles), and the bot (apply.py rejected_same_role) skips any job whose title is
   the same role. Before this fix one application went to a same-titled Ripple role (Staff Software Engineer, rejected
   2026-10-08); 12 queued ones were stopped and the Octave code was withheld.
+- Sweeps for this mode run with `GATES_NO_CAP=1` too (`GATES_NO_CAP=1 python3 harvest.py <tag> 1 greenhouse`); a sweep
+  run without it can be re-screened from its saved rows with no new requests:
+  `GATES_NO_CAP=1 HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json python3 harvest.py <tag>2 1 greenhouse`.
+- Robinhood (2026-12-03): an application was declined as over Robinhood's per-candidate application limit; gates.py
+  APP_LIMIT skips Robinhood. Chime Financial and Chime are one employer (gates ALIAS).
+- Left for the applicant (never auto-answered): biometric consent questions (e.g. Life360 / BrightHire facial geometry
+  and voiceprint), "please do not use AI for any part of your application" forms (Chainguard), and free-text questions
+  about the applicant's own projects or product experience (Checkr "something you built with AI", Salesloft Okta).
