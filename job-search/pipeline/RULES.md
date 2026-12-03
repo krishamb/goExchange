@@ -5,6 +5,9 @@ every sweep tool, queue and private file with it). Rules, tools and open work th
 here, in the repository, and are committed after each change. Personal data never goes in the repository.
 
 ## Goal and routing
+- Daily source lanes (applicant 2026-12-03): pipeline/LANES.md. One background research agent per lane (Ashby + Lever, VC
+  boards, Built In, Dice + VentureLoop, leadership) starts every day at 10:47 AM PT (scheduled task "Daily source lanes");
+  this session stays the Greenhouse thread (bot + Gmail code relay) and routes every lane's rows.
 - At least 100 applications per Pacific day.
 - Apply directly with a bot whenever one can submit: Greenhouse `tools/apply.py`, Workday `tools/apply_workday.py`,
   Oracle Recruiting Cloud `tools/apply_oraclecloud.py`, Jobvite `tools/apply_jobvite.py`.
