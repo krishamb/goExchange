@@ -570,13 +570,15 @@
    "via": "cloud_greenhouse",
    "dates": [
     "2026-10-16",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-03T03:24:15Z"
    ],
    "roles": [
     "Senior AI Software Engineer, Perception",
-    "Staff Software Engineer, Data Platform"
+    "Staff Software Engineer, Data Platform",
+    "Director of Engineering, Fleet Applications"
    ],
-   "count": 2
+   "count": 3
   },
   "agtonomy": {
    "name": "Agtonomy",
@@ -4443,7 +4445,14 @@
   "clever": {
    "company": "clever",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "dates": [
+    "2026-12-03T03:23:07Z"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Product Engineering"
+   ]
   },
   "clicktherapeutics": {
    "name": "Click Therapeutics",
@@ -9404,7 +9413,14 @@
   "highnote": {
    "company": "Highnote",
    "first": "2026-10-06",
-   "via": "cloud_greenhouse (ventureloop member feed)"
+   "via": "cloud_greenhouse (ventureloop member feed)",
+   "dates": [
+    "2026-12-03T03:29:12Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Software Engineer"
+   ]
   },
   "hightouch": {
    "name": "Hightouch",
@@ -14312,13 +14328,15 @@
    "via": "cloud",
    "roles": [
     "Senior Director of Engineering",
-    "Staff Integration Engineer"
+    "Staff Integration Engineer",
+    "Senior Director of Engineering - Women's Health"
    ],
    "dates": [
     "2026-11-05",
-    "2026-12-03T02:39:16Z"
+    "2026-12-03T02:39:16Z",
+    "2026-12-03T03:24:14Z"
    ],
-   "count": 2,
+   "count": 3,
    "aliases": [
     "\u014cURA",
     "OURA"
@@ -15265,9 +15283,17 @@
   "pointdigitalfinance": {
    "name": "Point Digital Finance, Inc.",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03T03:29:18Z"
    ],
-   "count": 1
+   "count": 2,
+   "aliases": [
+    "Point",
+    "Point Digital Finance, Inc."
+   ],
+   "roles": [
+    "Engineering Manager"
+   ]
   },
   "pointwild": {
    "name": "Point Wild",
@@ -16071,11 +16097,13 @@
   "redcellpartners": {
    "name": "Red Cell Partners",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-03T03:22:13Z"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior/Staff Software Engineer (Platform and Execution Model)"
+    "Senior/Staff Software Engineer (Platform and Execution Model)",
+    "Head of Production and Infrastructure Engineering"
    ],
    "aliases": [
     "Trase",
@@ -17377,11 +17405,14 @@
   "serhant": {
    "name": "Serhant",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03T03:30:12Z",
+    "2026-12-03T03:30:45Z"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Senior Full Stack Engineer"
+    "Senior Full Stack Engineer",
+    "Principal Data Engineer"
    ]
   },
   "serova": {
@@ -28072,6 +28103,97 @@
    "count": 1,
    "roles": [
     "Principal Architect"
+   ]
+  },
+  "orbis": {
+   "name": "Orbis",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:23:10Z"
+   ],
+   "count": 1,
+   "roles": [],
+   "note": "2026-12-03 confirmation names no role (several roles listed): kept off the Greenhouse Click Run"
+  },
+  "safari": {
+   "name": "Safari AI",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:26:09Z"
+   ],
+   "count": 1,
+   "roles": [
+    "AI Deployment Engineer/Manager"
+   ]
+  },
+  "rebuild": {
+   "name": "RE:BUILD",
+   "aliases": [
+    "Re:Build",
+    "Re:Build Manufacturing"
+   ],
+   "dates": [
+    "2026-12-03T03:30:08Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Enterprise Architect"
+   ]
+  },
+  "peregrine": {
+   "name": "Peregrine Technologies",
+   "aliases": [
+    "Peregrine"
+   ],
+   "dates": [
+    "2026-12-03T03:32:06Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Applied AI Engineering Lead"
+   ]
+  },
+  "squarespace": {
+   "name": "Squarespace",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:32:07Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer, Revenue Systems"
+   ]
+  },
+  "asg": {
+   "name": "ASG",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:32:20Z"
+   ],
+   "count": 1,
+   "roles": [],
+   "note": "2026-12-03 confirmation names no role (several roles listed): kept off the Greenhouse Click Run"
+  },
+  "lettrlabs": {
+   "name": "LettrLabs",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:33:11Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff AI Product Engineer"
+   ]
+  },
+  "akido": {
+   "name": "Akido",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T03:35Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Platform Engineer"
    ]
   }
  }
