@@ -97,7 +97,14 @@
   "6sense": {
    "company": "6sense",
    "first": "2026-10-06",
-   "via": "cloud_greenhouse (linkedin-resolved)"
+   "via": "cloud_greenhouse (linkedin-resolved)",
+   "roles": [
+    "Sr. ML Ops Engineer, Forward-Deployed"
+   ],
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1
   },
   "8thlight": {
    "name": "8th Light",
@@ -400,11 +407,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Sr. Software Engineer - Customer Facing Applied AI "
+    "Sr. Software Engineer - Customer Facing Applied AI ",
+    "Sr. Software Engineer - Investor Solutions"
    ]
   },
   "addepar1": {
@@ -903,11 +912,13 @@
    "name": "AlphaSense",
    "dates": [
     "2026-09-29",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Engineer"
+    "Staff Engineer",
+    "Head of People AI & Automation"
    ]
   },
   "alphasilicon": {
@@ -2715,12 +2726,14 @@
    "first": "2026-10-06",
    "via": "cloud_greenhouse (linkedin-resolved)",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
    "roles": [
-    "Staff Software Development Engineer"
+    "Staff Software Development Engineer",
+    "Sr Software Development Engineer"
    ],
-   "count": 1,
+   "count": 2,
    "status": "closed 2026-11-30 (Staff Software Development Engineer): BeyondTrust via Greenhouse: position filled (not a turn-down of the applicant)"
   },
   "bigcommerce": {
@@ -5197,12 +5210,14 @@
    "name": "Cresta",
    "dates": [
     "2026-10-11",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Machine Learning Engineer",
-    "Senior Software Engineer, Backend (AI Agent)"
+    "Senior Software Engineer, Backend (AI Agent)",
+    "AI Growth Engineer"
    ]
   },
   "crexi": {
@@ -5235,11 +5250,13 @@
   "crossriver": {
    "name": "Cross River",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "AVP, Engineering"
    ]
   },
   "crowdstrike": {
@@ -5496,11 +5513,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Field CTO - America Industries"
+    "Field CTO - America Industries",
+    "Sr. Engineering Manager - Notebook Foundations"
    ],
    "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application"
   },
@@ -6233,9 +6252,13 @@
   "dropbox": {
    "name": "Dropbox",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-02"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Principal Software Engineer, Product Engineering"
+   ]
   },
   "drunixsolutioninc": {
    "name": "Drunix Solution Inc",
@@ -6357,11 +6380,13 @@
   "earnest": {
    "name": "Earnest",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Cloud Engineer"
    ]
   },
   "earnin": {
@@ -6760,11 +6785,13 @@
    "name": "EnergyHub",
    "dates": [
     "2026-10-08",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Software Engineer, Data and Partner Platform"
+    "Staff Software Engineer, Data and Partner Platform",
+    "Senior Data Engineer, C&I"
    ]
   },
   "engage60": {
@@ -9155,9 +9182,13 @@
    "name": "Hark",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-02"
    ],
-   "count": 2
+   "count": 3,
+   "roles": [
+    "Deployment Engineer"
+   ]
   },
   "harmony": {
    "company": "harmony",
@@ -9375,9 +9406,13 @@
   "heygen": {
    "name": "HeyGen",
    "dates": [
-    "2026-10-02"
+    "2026-10-02",
+    "2026-12-02"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Agent Infrastructure Engineer"
+   ]
   },
   "hiddenlayer": {
    "name": "HiddenLayer",
@@ -11110,11 +11145,13 @@
    "name": "Labelbox",
    "dates": [
     "2026-10-01",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Member of Technical Staff"
+    "Member of Technical Staff",
+    "Forward Deployed Engineering Manager"
    ]
   },
   "langchain": {
@@ -11352,11 +11389,13 @@
    "name": "Legion",
    "dates": [
     "2026-09-30",
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Principal Software Engineer, DevOps"
+    "Principal Software Engineer, DevOps",
+    "Chief Architect"
    ]
   },
   "legionintelligence": {
@@ -13432,12 +13471,14 @@
    "name": "NMI",
    "dates": [
     "2026-10-15",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Software Engineer",
-    "Engineering Manager"
+    "Engineering Manager",
+    "Senior Staff Software Engineer"
    ]
   },
   "noetik": {
@@ -13898,11 +13939,13 @@
    "name": "Okta",
    "dates": [
     "2026-07-20",
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Software Architect (Auth0)"
+    "Software Architect (Auth0)",
+    "Staff Software Engineer, AI Platform & Infrastructure"
    ],
    "note": "gmail history (pre-Sep 2026)",
    "status": "rejected 2026-10-28 (Technical Architect, Auth0): Moving forward with another candidate.; rejected 2026-10-28 (Technical Architect): Moving forward with another candidate."
@@ -14218,12 +14261,15 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "roles": [
-    "Staff Software Engineer, Infrastructure"
+    "Staff Software Engineer, Infrastructure",
+    "Senior Software Engineer, Pricing Lifecycle",
+    "Staff Software Engineer, Revenue"
    ],
    "dates": [
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-02"
    ],
-   "count": 1
+   "count": 3
   },
   "orcristtechnologies": {
    "name": "Orcrist Technologies",
@@ -14329,14 +14375,16 @@
    "roles": [
     "Senior Director of Engineering",
     "Staff Integration Engineer",
-    "Senior Director of Engineering - Women's Health"
+    "Senior Director of Engineering - Women's Health",
+    "Staff AI Engineer - Developer Productivity"
    ],
    "dates": [
     "2026-11-05",
     "2026-12-03T02:39:16Z",
-    "2026-12-03T03:24:14Z"
+    "2026-12-03T03:24:14Z",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "aliases": [
     "\u014cURA",
     "OURA"
@@ -15134,11 +15182,13 @@
   "planet": {
    "name": "Planet",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer, Mission Optimization"
+    "Senior Software Engineer, Mission Optimization",
+    "Staff Software Engineer, Cloud Systems"
    ]
   },
   "planetscale": {
@@ -15346,7 +15396,14 @@
   "postscript": {
    "company": "Postscript",
    "first": "2026-10-06",
-   "via": "cloud_greenhouse (vc-board a16z)"
+   "via": "cloud_greenhouse (vc-board a16z)",
+   "roles": [
+    "Senior Fullstack Engineer, Customer Context"
+   ],
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1
   },
   "pqshield": {
    "name": "PQShield",
@@ -15883,11 +15940,13 @@
    "name": "Quince",
    "dates": [
     "2026-10-03",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Engineer, Machine Learning Infrastructure"
+    "Staff Engineer, Machine Learning Infrastructure",
+    "Staff Engineer"
    ]
   },
   "quinstreet": {
@@ -15933,11 +15992,13 @@
    "name": "Qventus",
    "dates": [
     "2026-09-29",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-02"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Forward Deployed AI Solutions Architect"
    ]
   },
   "rackspacetechnology": {
@@ -16495,11 +16556,14 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
-    "Senior Staff Software Engineer, Financial Crimes"
+    "Senior Staff Software Engineer, Financial Crimes",
+    "Staff Software Engineer",
+    "Senior Staff Software Engineer"
    ],
    "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others"
   },
@@ -16732,9 +16796,13 @@
   "rubrik": {
    "name": "Rubrik",
    "dates": [
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-02"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Staff AI Engineer, Enterprise Agentic Systems"
+   ]
   },
   "rubrikjobboard": {
    "name": "Rubrik Job Board (Greenhouse alias)",
@@ -18352,12 +18420,14 @@
    "dates": [
     "2026-10-01",
     "2026-10-17",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Core Infrastructure and Platforms",
-    "Senior Staff Software Engineer, ML Training Infrastructure"
+    "Senior Staff Software Engineer, ML Training Infrastructure",
+    "Staff Software Engineer, ML Platform"
    ],
    "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic"
   },
@@ -19197,7 +19267,14 @@
   "tekmetric": {
    "company": "tekmetric",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Senior Engineering Manager"
+   ],
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1
   },
   "teledyneflir": {
    "name": "Teledyne FLIR",
@@ -19693,12 +19770,15 @@
   "thrivemarket": {
    "name": "Thrive Market",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "note": "rejected (do not re-apply)",
    "rejected": true,
-   "roles": [],
+   "roles": [
+    "Staff Software Engineer, Fullstack"
+   ],
    "status": "rejected 2026-10-01: after thorough review, moving forward with other candidates"
   },
   "thriventfinancialforlutherans": {
@@ -20123,9 +20203,13 @@
    "name": "Turnkey",
    "dates": [
     "2026-09-29",
-    "2026-10-01"
+    "2026-10-01",
+    "2026-12-02"
    ],
-   "count": 2
+   "count": 3,
+   "roles": [
+    "Senior Platform Engineer"
+   ]
   },
   "turnkeycareers": {
    "company": "turnkeycareers",
@@ -20758,12 +20842,14 @@
    "name": "Verkada",
    "dates": [
     "2026-10-01",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
-    "Senior Backend Engineer - Intercom"
+    "Senior Backend Engineer - Intercom",
+    "Staff Backend Engineer - Licensing & Revenue Platform"
    ]
   },
   "versana": {
@@ -21681,13 +21767,15 @@
    "dates": [
     "2026-09-30",
     "2026-10-01",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-02"
    ],
-   "count": 3,
+   "count": 4,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Staff Engineer Distributed Storage and Transaction"
+    "Staff Engineer Distributed Storage and Transaction",
+    "VP, Engineering"
    ],
    "status": "rejected 2026-10-19"
   },
@@ -26233,11 +26321,13 @@
   "datagrail": {
    "name": "DataGrail",
    "dates": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Software Engineer"
    ]
   },
   "firstdatabankhearst": {
@@ -28133,11 +28223,13 @@
     "Re:Build Manufacturing"
    ],
    "dates": [
-    "2026-12-03T03:30:08Z"
+    "2026-12-03T03:30:08Z",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Enterprise Architect"
+    "Enterprise Architect",
+    "Sr. Forward Deployed Engineer"
    ]
   },
   "peregrine": {
@@ -28146,11 +28238,15 @@
     "Peregrine"
    ],
    "dates": [
-    "2026-12-03T03:32:06Z"
+    "2026-12-03T03:32:06Z",
+    "2026-12-02"
    ],
-   "count": 1,
+   "count": 4,
    "roles": [
-    "Applied AI Engineering Lead"
+    "Applied AI Engineering Lead",
+    "Staff Software Engineer, Platform",
+    "Staff Software Engineer, Data Governance",
+    "Staff Software Engineer, Applied AI"
    ]
   },
   "squarespace": {
@@ -28194,6 +28290,76 @@
    "count": 1,
    "roles": [
     "Senior Platform Engineer"
+   ]
+  },
+  "litify": {
+   "name": "Litify",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Engineering (Law Firm Software)"
+   ]
+  },
+  "fictivmisumiamericas": {
+   "name": "Fictiv (MISUMI Americas)",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "AI Ops Manager"
+   ]
+  },
+  "arize": {
+   "name": "Arize AI",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior AI Product Engineer, Backend"
+   ]
+  },
+  "onxmaps": {
+   "name": "onXmaps, Inc.",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Data Engineer"
+   ]
+  },
+  "venice": {
+   "name": "Venice",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Inference Platform Lead"
+   ]
+  },
+  "palmettoclean": {
+   "name": "Palmetto Clean Technology",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer, Growth"
+   ]
+  },
+  "odin": {
+   "name": "ODIN Labs",
+   "dates": [
+    "2026-12-02"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Cloud Infrastructure Engineer"
    ]
   }
  }

@@ -111,6 +111,15 @@ def main():
         cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         if os.environ.get("ROWS_NO_ONECLICK"): pick = [x for x in pick if x["route"] != "one_click"]   # Ashby / Lever go out on Click Run pages (rows_clickrun.py), not as links
+        import glob, re
+        _bot = set()   # 2026-12-03: the cloud Greenhouse bot is back (applicant re-uploaded the files): roles in its batches are not listed for the applicant
+        for _f in glob.glob(os.path.join(SC, "gh_batch_*.json")):
+            try: _bot |= {m.group(1) for j in json.load(open(_f)) for m in [re.search(r"/jobs/(\d{5,})", j.get("url") or "")] if m}
+            except Exception: pass
+        def _gid(x):
+            m = re.search(r"(?:/jobs/|gh_jid=|[?&]token=)(\d{5,})", (x.get("url") or "") + " " + (x.get("apply_url") or ""))
+            return m.group(1) if m else None
+        pick = [x for x in pick if _gid(x) not in _bot or _gid(x) is None]
         stamp = time.strftime("%Y-%m-%d_%H%MZ", time.gmtime()); paths = []
         pick.sort(key=lambda x: (rank(x.get("title")), (x.get("company") or "").lower()))   # leadership first
         oc = [x for x in pick if x["route"] == "one_click"]; am = [x for x in pick if x["route"] == "apply_myself"]; bh = [x for x in pick if x["route"] == "bot_hold"]
@@ -118,10 +127,10 @@ def main():
         if os.environ.get("ROWS_ONE", "1") == "1":   # applicant 2026-11-29 ~8:33 PM PST: "Please put everything in one" -> ONE file
             p = os.path.join(SC, f"ALL_ROLES_{stamp}.html")
             open(p, "w").write(page(f"All open roles, {stamp[:10]}", what + ". One list: one-click roles first (Ashby / Lever: open the application and submit), then roles to apply"
-                                    " to on the employer's site, then the Greenhouse / Workday roles the bots will submit once your private files are back (apply"
-                                    " yourself now if you prefer). Leadership roles first within each section.",
+                                    " to on the employer's site, then bot-lane roles the bots cannot submit yet (Workday needs its login file; apply yourself if you"
+                                    " prefer). Greenhouse roles the cloud bot is applying to are not listed. Leadership roles first within each section.",
                                     [("One-click (Ashby / Lever)", oc, "Open the application"), ("Apply on the employer's site", am, "Open the posting"),
-                                     ("Bot lanes: Greenhouse / Workday (apply yourself now, or wait for the bots)", bh, "Open the posting")])); paths.append(p)
+                                     ("Bot lanes the bots cannot submit yet (apply yourself, or wait)", bh, "Open the posting")])); paths.append(p)
             oc = am = bh = []
         if oc:
             p = os.path.join(SC, f"ONE_CLICK_{stamp}.html")
