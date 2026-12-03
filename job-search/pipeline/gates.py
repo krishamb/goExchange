@@ -16,8 +16,10 @@ NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-1
 
 _SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com)\b")
 def norm(s):
-    import urllib.parse   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
-    return re.sub(r"[^a-z0-9]", "", urllib.parse.unquote(s or "").lower())
+    import urllib.parse, unicodedata   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
+    # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
+    s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", s.lower())
 ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google",
          "sapitbusinesssysteme": "sap", "sapitbusinesssystems": "sap"}   # company-name variants of one employer

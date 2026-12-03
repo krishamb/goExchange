@@ -35,7 +35,7 @@ const NEVER = new RegExp(D.never, 'i');
 const SUFFIX = new RegExp(D.suffix, 'g');
 const LEVELS = D.levels.map(([n, p]) => [n, new RegExp(p, 'i')]);
 const dec = s => { try { return decodeURIComponent(s || ''); } catch (e) { return s || ''; } };
-const norm = s => dec(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+const norm = s => dec(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');   // fold accents (ŌURA = Oura), as gates.norm does
 function key(s) {
   const x = dec(s);
   const k = norm(x.toLowerCase().replace(SUFFIX, ' ').trim().replace(/[\s,]+(usa|u\.s\.a\.?)\s*$/, '')) || norm(x);

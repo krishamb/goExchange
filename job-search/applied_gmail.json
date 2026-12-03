@@ -14311,12 +14311,18 @@
    "first": "2026-10-05",
    "via": "cloud",
    "roles": [
-    "Senior Director of Engineering"
+    "Senior Director of Engineering",
+    "Staff Integration Engineer"
    ],
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-03T02:39:16Z"
    ],
-   "count": 1
+   "count": 2,
+   "aliases": [
+    "\u014cURA",
+    "OURA"
+   ]
   },
   "outside": {
    "name": "Outside",
@@ -28012,9 +28018,10 @@
   "spotnana": {
    "name": "Spotnana",
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03T02:39:34Z"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
     "Senior Manager, Software Engineering"
    ],
@@ -28033,6 +28040,39 @@
    ],
    "status": "rejected 2026-12-02 (Staff Research Engineer - Owning the Agent Harness): Sequen head of talent 6:07 PM PT: not moving forward after the two coding rounds",
    "rejected": true
+  },
+  "doximity": {
+   "name": "Doximity",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T02:39:06Z"
+   ],
+   "count": 1,
+   "roles": []
+  },
+  "ecp": {
+   "name": "ECP",
+   "aliases": [],
+   "dates": [
+    "2026-12-03T02:38:23Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer"
+   ]
+  },
+  "redwoodsoftware": {
+   "name": "Redwood Software",
+   "aliases": [
+    "Redwood"
+   ],
+   "dates": [
+    "2026-12-03T02:38:11Z"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Architect"
+   ]
   }
  }
 }
