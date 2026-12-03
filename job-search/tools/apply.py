@@ -337,7 +337,7 @@ TEXT_RULES=[
  (r"what kind of teams have you managed|teams you('ve| have) managed|size and type of teams", "Engineering organisations and platform teams: at Yahoo Finance I directed 75+ engineers and partners (backend, data, SRE and front-end) through the platform's AWS modernisation; at JPMorgan Chase and Morgan Stanley I led technical leads and architects building trading and application platforms; at Hyperion AI I lead a small founding engineering team building agentic AI."),
  (r"something you('re| are) learning|what are you learning|currently learning", 'Post-training and inference efficiency for open-weight models: fine-tuning and evaluation workflows, and serving optimisations in vLLM and llama.cpp, so I can run agent workloads with smaller models without losing quality.'),
  (r"past experiences? or projects? (are )?most relevant|most relevant (experience|project)|relevant to the work you will do", ANS.get("impact","")),
- (r"(describe|tell us|explain) how you (currently )?(use|utilize|leverage|incorporate) (artificial intelligence|\(?ai\)?|ai tools|llms?)|how (do|have) you (currently )?(use|utilize|leverage) (artificial intelligence|ai|llms?)( tools)? in your (work|professional|day|daily)", 'AI tools are part of my daily engineering workflow, not an add-on. As CTO of Hyperion AI I build agentic systems - MCP clients and servers, a multi-agent plan-validate-dispatch-replan loop, and open-weight model serving with vLLM and llama.cpp - and I use the same tools in my own work: LLM coding assistants for scaffolding, refactoring and test generation, research assistants to survey papers and documentation quickly, and workflow automation that turns repetitive operational steps into agents with guardrails. The biggest change is how I approach complex problems: I break them into steps an agent can execute and a person can verify, and I put evaluation gates and replay tests in front of anything that ships. AI lets me explore more options faster, while correctness stays explicit and reviewable.'),   # 10-13 HopSkipDrive: facts from the resume (Hyperion AI agentic platform)
+ (r"(describe|tell us|explain) how you (currently )?(use|utilize|leverage|incorporate) (artificial intelligence|\(?ai\)?|ai tools|llms?)|how (do|have) you (currently )?(use|utilize|leverage) (artificial intelligence|ai|llms?)( tools)? in your (work|professional|day|daily)|how (do|have) you (currently )?incorporat\w* (artificial intelligence|ai|llms?)( tools)? into your (day[- ]to[- ]day |daily |everyday )?(work|workflow)", 'AI tools are part of my daily engineering workflow, not an add-on. As CTO of Hyperion AI I build agentic systems - MCP clients and servers, a multi-agent plan-validate-dispatch-replan loop, and open-weight model serving with vLLM and llama.cpp - and I use the same tools in my own work: LLM coding assistants for scaffolding, refactoring and test generation, research assistants to survey papers and documentation quickly, and workflow automation that turns repetitive operational steps into agents with guardrails. The biggest change is how I approach complex problems: I break them into steps an agent can execute and a person can verify, and I put evaluation gates and replay tests in front of anything that ships. AI lets me explore more options faster, while correctness stays explicit and reviewable.'),   # 10-13 HopSkipDrive: facts from the resume (Hyperion AI agentic platform)
  (r"interface or workflow you('ve| have) built that integrated ai|integrated ai capabilities|workflow .{0,30}advanced automation", 'At Yahoo Finance I architected the OpenAI/LangChain RAG research assistants that sit inside the Finance experience, and at Hyperion AI I built the agentic platform (plan-validate-dispatch-replan agents calling MCP tools). The main challenge in both was trust: answers had to be grounded in the right data and fail safely. I solved it with retrieval over curated sources, validation steps before any action, replay harnesses, and an evaluation scorecard that gated every release.'),
  (r"ux or design decision|more intuitive for non-technical users|intuitive for non-technical", 'For the Yahoo Finance research assistants the key decision was to put the assistant inside the pages investors already used, grounded in the same market data they were looking at, instead of a separate chat tool. People could ask plain-language questions in context, and the answers stayed tied to the data on the page, which made the tool feel familiar and trustworthy to non-technical users.'),
  (r"most challenging project|hardest project|most difficult project", ANS.get("impact","")),
@@ -1984,6 +1984,20 @@ def _title_of(tag):
         except Exception: pass
     return _META_TITLES.get(tag)
 NO_LIMIT_CO=re.compile(r"nvidia|anthropic|openai|open[ _-]?ai|(^|[^a-z])xai([^a-z]|$)|x\.ai|meta[ _-]?platforms|(^|[^a-z])meta( inc\.?)?([^a-z]|$)|meta superintelligence|mistral|cohere|thinking[ _-]?machines|safe[ _-]?superintelligence|deepmind|reflection[ _-]?ai",re.I)   # applicant 2026-11-22 ~1 AM PST: "Nvidia, Anthropic, Open AI, AI Frontier model companies have no limits"
+def rejected_same_role(company,title):
+    """The earlier role title this company rejected the applicant for when it is the same role as `title`, else "".
+    Reads the Gmail ledger through pipeline/gates.py (its rejected_roles come from the ledger's roles and the
+    "rejected <date> (<role>)" status text). Added 2026-12-03 after a same-titled Ripple role slipped through."""
+    if not (company and title): return ""
+    try:
+        _p=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","pipeline")
+        if _p not in sys.path: sys.path.insert(0,_p)
+        import gates as _G
+    except Exception: return ""
+    try: rr=_G.prior(company).get("rejected_roles") or []
+    except Exception: return ""
+    hit=[x for x in rr if _G.same_role(title,x)]
+    return hit[0] if hit else ""
 def applied_elsewhere(tag,company=None,days=45,title=None):
     """Return the tag of an earlier submitted application at the same company once the per-company cap is reached
     (MAX_PER_COMPANY, default 3: the applicant allows 2-3 different roles per company when they match the resume; the
@@ -2107,6 +2121,10 @@ async def run():
             if _rj and NO_LIMIT_CO.search(f"{job.get('tag') or ''} {job.get('company') or ''}"): _rj=None   # applicant 2026-11-22: no-limit labs (Anthropic etc.) - an earlier rejection does not block
             if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected him
                 r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":f"SKIPPED: {_rj} rejected the applicant before (never apply again)","unanswered":[],"errors":[]}
+                print(json.dumps(r),flush=True); continue
+            _rr=rejected_same_role(job.get("company") or "",job.get("title") or "")
+            if _rr:   # applicant 2026-12-03 ~8:35 PM PT: "Do not apply to companies that rejected me for same role. Other roles fine"
+                r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":f"SKIPPED: rejected the applicant before for this role ({_rr})","unanswered":[],"errors":[]}
                 print(json.dumps(r),flush=True); continue
             if str(job.get("title") or "").strip() and MIN_LEVEL_BELOW.search(str(job.get("title") or "")) and not str(job.get("level_rule") or "").startswith("relaxed"):   # a single-job run carries no title: the level gate has nothing to judge (it matched "" and skipped every hand retry)
                 r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":"SKIPPED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above; 2026-10-17)","unanswered":[],"errors":[]}

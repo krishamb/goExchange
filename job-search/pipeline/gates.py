@@ -98,7 +98,13 @@ def prior(company):
         for v in LEDGER.get(f(company), []):
             if id(v) not in seen: seen.add(id(v)); hits.append(v)
     roles = list(dict.fromkeys(r for v in hits for r in (v.get("roles") or [])))
-    return {"entries": len(hits), "roles": roles, "count": max([v.get("count") or 0 for v in hits] or [0])}
+    # 2026-12-03: a rejection can name its role only in the status / note text ("rejected 2026-10-03 (Head of Data Platform
+    # & AI): ..."), with an empty roles list (Octave) - those roles count as applied, and as rejected roles
+    rej = list(dict.fromkeys(m.strip() for v in hits for t in (str(v.get("status") or ""), str(v.get("note") or ""))
+                             for m in re.findall(r"rejected[^()]{0,40}\(((?:[^()]|\([^()]*\)){3,160})\)", t, re.I)))
+    rej = [r for x in rej for r in re.split(r";\s*", x) if r and not re.search(r"role not stated|unknown|not stated|do not re-?apply|never apply|re-?apply", r, re.I)]
+    roles = list(dict.fromkeys(roles + rej))
+    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] or [0])}
 
 _SLUGRX = re.compile(r"(?:jobs\.ashbyhq\.com|jobs\.lever\.co|(?:job-)?boards\.greenhouse\.io)/([A-Za-z0-9%._-]+)", re.I)
 def slug_of(u):

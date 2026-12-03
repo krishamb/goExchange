@@ -228,3 +228,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Security codes: the bot writes `CODE REQUEST <tag>` and waits 290 s for out/<tag>_code.txt; the code is read from Gmail
   (read-only search `from:greenhouse-mail.io subject:"security code"`, newest message, its preview line) and written there.
 - Never submitted by the bot: AI-use attestations (Dropzone AI), forms with a required question outside the facts.
+- Same-role rejections (2026-12-03 ~07:00Z): the ledger often names a rejected role only in its status text
+  ("rejected 2026-10-08 (Staff Software Engineer): ..."), with an empty roles list. gates.prior() now parses those into
+  `rejected_roles` (also counted as applied roles), and the bot (apply.py rejected_same_role) skips any job whose title is
+  the same role. Before this fix one application went to a same-titled Ripple role (Staff Software Engineer, rejected
+  2026-10-08); 12 queued ones were stopped and the Octave code was withheld.
