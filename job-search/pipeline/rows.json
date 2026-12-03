@@ -16390,7 +16390,8 @@
   "note": "Posted 2026-10-17 (greenhouse); remote, Remote / Washington, DC, USA / United States / North America; pay not stated. Getro VC board careers.antler.co (60 days, aggressive mode); remote (US) Source: getro 60d g1203x.",
   "id": "cf80c612d283",
   "added": "2026-12-03T04:02:23Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-03: sent to the cloud Greenhouse bot (not a file row)"
  },
  {
   "route": "bot_hold",

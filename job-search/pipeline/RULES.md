@@ -241,3 +241,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Left for the applicant (never auto-answered): biometric consent questions (e.g. Life360 / BrightHire facial geometry
   and voiceprint), "please do not use AI for any part of your application" forms (Chainguard), and free-text questions
   about the applicant's own projects or product experience (Checkr "something you built with AI", Salesloft Okta).
+- Review every harvest's kept rows (and any bot_hold row) by hand before a bot launch: the robotics line above
+  (autonomy / perception / robot learning / controls out; platform / dev-productivity / ML-infra software at robotics
+  and AV companies in), IT / business systems / PMO out, and a row's existing `dropped` reason in rows.json stands
+  unless a newer applicant rule overrides it (2026-12-03: "a rejection blocks only that role" re-opened CoreWeave's
+  other roles). 2026-12-03 ~22:30Z: a batch launched from dropped bot_hold rows was stopped before any submission;
+  May Mobility "Lead ML Engineer - Mapping" (AV mapping, autonomy-adjacent) had gone out at ~21:20Z without this review.
