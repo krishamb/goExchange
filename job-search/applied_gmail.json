@@ -949,7 +949,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Staff Engineer",
     "Head of People AI & Automation",
@@ -957,7 +957,8 @@
     "Staff Platform Engineer, Cloud Developer Experience",
     "Staff Platform Engineer, Core Cloud Platform",
     "Principal Software Engineer \u2013 Platform Engineering",
-    "Principal Cloud DX Software Engineer (CI/CD)"
+    "Principal Cloud DX Software Engineer (CI/CD)",
+    "Senior Engineering Manager, AI"
    ]
   },
   "alphasilicon": {
@@ -6139,13 +6140,14 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Staff Software Engineer - Consumer Revenue",
     "Senior Software Engineer, Enterprise Platform",
     "Senior Software Engineer, Consumer Revenue",
     "Senior Machine Learning Engineer (Growth)",
-    "Staff Software Engineer, Machine Learning (Consumer Revenue)"
+    "Staff Software Engineer, Machine Learning (Consumer Revenue)",
+    "Staff Data Engineer"
    ],
    "status": "rejected 2026-10-23 (Staff Software Engineer - Consumer Revenue)"
   },
@@ -8216,9 +8218,13 @@
   "forward": {
    "name": "Forward",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-03"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior AI Engineer, Agents & Evals"
+   ]
   },
   "forwardnetworks": {
    "company": "forwardnetworks",
@@ -11091,11 +11097,12 @@
     "2026-10-15",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Fullstack Engineer - User Retention & App Ecosystem",
     "Senior Software Engineer",
-    "Staff Machine Learning Engineer"
+    "Staff Machine Learning Engineer",
+    "Engineering Manager, Infrastructure"
    ],
    "status": "rejected 2026-11-12: Kikoff email: decided not to move forward (role not named)"
   },
@@ -11625,12 +11632,14 @@
    "name": "Legion Intelligence",
    "dates": [
     "2026-09-29",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "rejected": "2026-10-06",
    "roles": [
-    "Senior Software Engineer - Machine Learning (Remote US)"
+    "Senior Software Engineer - Machine Learning (Remote US)",
+    "Principal Software Engineer / Rust Programmer - Platform (Remote US)"
    ],
    "status": "rejected 2026-10-06: decided not to proceed; moved ahead with another; rejected 2026-10-31: decided not to proceed; moved ahead with another"
   },
@@ -12129,12 +12138,13 @@
     "2026-11-09",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Data Engineer, Core Migrations",
     "Senior Data Engineer - Analytics",
     "Engineering Manager, Enterprise Data Warehouse & Analytics",
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Sr/Staff Software Engineer, Backend | Web Products"
    ]
   },
   "macroscope": {
@@ -13216,13 +13226,14 @@
     "2026-10-24",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Software Engineering Manager, Information Systems",
     "Senior Software Engineer, Information Systems",
     "(applicant via Greenhouse 2026-10-24 00:12 PT; role not stated in the email)",
     "Senior Software Engineer, Cloud Image/ML Compute Architecture",
-    "Senior Software Engineer, Simulation Infrastructure"
+    "Senior Software Engineer, Simulation Infrastructure",
+    "Senior Software Engineer, Software Platform"
    ],
    "status": "rejected 2026-12-02 (Software Engineering Manager, Information Systems): Muon Space via Greenhouse 1:06 PM PT: moving forward with other candidates",
    "rejected": true
@@ -13558,11 +13569,12 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Machine Learning Engineer, Recommendation & AI Platform",
     "Senior Recommendation Engineer",
-    "Senior Software Engineer, Lifecycle & Messaging Platform"
+    "Senior Software Engineer, Lifecycle & Messaging Platform",
+    "Senior Machine Learning Engineer, Recommendation & AI Applications"
    ]
   },
   "newtglobal": {
@@ -15077,13 +15089,15 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
    "roles": [
     "Senior Software Engineer, Agent",
-    "Engineering Manager, Compensation Planning"
+    "Engineering Manager, Compensation Planning",
+    "Senior Software Engineer, Backend, Market Pricing"
    ],
-   "count": 2
+   "count": 3
   },
   "pax8": {
    "name": "Pax8",
@@ -21266,14 +21280,15 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
     "Senior Backend Engineer - Intercom",
     "Staff Backend Engineer - Licensing & Revenue Platform",
     "Engineering Manager, Maps",
     "Senior/Staff Software Engineer, Platform Infrastructure",
-    "Senior Software Engineer, Data Platform"
+    "Senior Software Engineer, Data Platform",
+    "Software Engineering Manager - Alarms"
    ]
   },
   "versana": {
@@ -28839,11 +28854,13 @@
   "built": {
    "name": "Built Technologies",
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Innovation Engineer, Marketplace"
+    "Senior Innovation Engineer, Marketplace",
+    "Staff Innovation Engineer, Marketplace"
    ]
   },
   "invisible": {
@@ -28931,6 +28948,17 @@
    "count": 1,
    "roles": [
     "Sr. Machine Learning Engineer - Machine Learning"
+   ]
+  },
+  "lightning": {
+   "name": "Lightning AI",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 2,
+   "roles": [
+    "Senior Software Engineer, Agents",
+    "Senior Software Engineer, Training & Experimentation"
    ]
   }
  }
