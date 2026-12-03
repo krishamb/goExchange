@@ -2510,11 +2510,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Engineer, Agentic Identity"
+    "Senior Engineer, Agentic Identity",
+    "Forward Deployed Engineer"
    ],
    "status": "rejected 2026-10-10"
   },
@@ -5293,13 +5295,15 @@
    "dates": [
     "2026-10-11",
     "2026-11-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Machine Learning Engineer",
     "Senior Software Engineer, Backend (AI Agent)",
-    "AI Growth Engineer"
+    "AI Growth Engineer",
+    "Growth Engineer"
    ]
   },
   "crexi": {
@@ -7135,12 +7139,13 @@
     "2026-11-25",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff AI Engineer",
     "Senior Software Engineer, AI Platform",
     "Director, Engineering",
-    "Manager, Engineering"
+    "Manager, Engineering",
+    "AI Automation Engineer"
    ]
   },
   "everpure": {
@@ -7468,11 +7473,12 @@
     "2026-10-29",
     "2026-12-03"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Engineering Manager",
     "Senior Software Engineer",
-    "Software Engineering Manager"
+    "Software Engineering Manager",
+    "Staff Software Engineer, AI Systems"
    ],
    "status": "closed 2026-10-29 (Senior Software Engineer): opening filled; not moving forward (role filled, not a rejection of the applicant)"
   },
@@ -12314,9 +12320,13 @@
   "maymobility": {
    "name": "May Mobility",
    "dates": [
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-03"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior Software Performance Engineer"
+   ]
   },
   "mayoclinic": {
    "name": "Mayo Clinic",
@@ -13210,7 +13220,14 @@
   "nametag": {
    "company": "nametag",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Engineering Manager"
+   ],
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1
   },
   "nasdaq": {
    "name": "Nasdaq",
@@ -16381,13 +16398,15 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 6,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Staff Machine Learning Engineer, Ads ML Efficiency",
     "Senior Staff Machine Learning Engineer, ML Understanding",
-    "Engineering Manager"
+    "Engineering Manager",
+    "Engineering Manager, Ranking Platform",
+    "Engineering Manager, Knowledge Graph Platform"
    ],
    "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward"
   },
@@ -16723,11 +16742,13 @@
    "name": "Rightway",
    "dates": [
     "2026-10-02",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Sr. Software Engineer"
+    "Sr. Software Engineer",
+    "Senior Manager, Infrastructure"
    ],
    "status": "rejected 2026-11-18 (Sr. Software Engineer): Greenhouse email: not moving forward"
   },
@@ -17886,11 +17907,13 @@
    "name": "Sidecar Health",
    "dates": [
     "2026-10-02",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Data Analytics Engineer"
+    "Staff Data Analytics Engineer",
+    "Senior Software Engineer, Full Stack (Member Experience)"
    ],
    "status": "rejected 2026-10-23 (Staff Data Analytics Engineer); rejected 2026-11-13 (Staff Software Engineer, Full Stack (Member Benefits)): Moved ahead with another candidate"
   },
@@ -18650,13 +18673,15 @@
     "2026-10-01",
     "2026-10-17",
     "2026-11-17",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Software Engineer, Core Infrastructure and Platforms",
     "Senior Staff Software Engineer, ML Training Infrastructure",
-    "Staff Software Engineer, ML Platform"
+    "Staff Software Engineer, ML Platform",
+    "Senior Software Engineer, ML Platform"
    ],
    "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic"
   },
@@ -18866,11 +18891,13 @@
    "dates": [
     "2026-10-01",
     "2026-10-03",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Solutions Architect, AI"
+    "Solutions Architect, AI",
+    "Engineering Manager, Stream Analytics"
    ]
   },
   "strivacity": {
@@ -19252,13 +19279,15 @@
    "first": "2026-10-06",
    "via": "cloud_greenhouse (ventureloop member feed)",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
    "roles": [
     "Forward Deployed Engineer",
-    "Engineering Manager, Control Plane"
+    "Engineering Manager, Control Plane",
+    "Engineering Manager"
    ],
-   "count": 1,
+   "count": 2,
    "status": "rejected 2026-10-19"
   },
   "taketwointeractivesoftwareinc": {
@@ -20919,11 +20948,13 @@
    "name": "Veeam Software",
    "dates": [
     "2026-09-29",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Software Engineer, Connectors (DPSM)"
+    "Staff Software Engineer, Connectors (DPSM)",
+    "Senior Engineering Manager"
    ],
    "status": "rejected 2026-10-05 (Director, Graph Databases): after careful consideration, moving forward with others"
   },
@@ -21152,11 +21183,13 @@
    "name": "Via",
    "dates": [
     "2026-10-02",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director of AI Engineering, Internal Products"
+    "Director of AI Engineering, Internal Products",
+    "Senior Software Engineer - Remix"
    ],
    "status": "rejected 2026-10-04: skills impressive, but decided not to progress application; rejected 2026-11-25 ((role not named; Via's second application, Oct 16)): Via 'Your application to Via': not moving forward (role not named in the email)"
   },

@@ -1987,6 +1987,20 @@ def _title_of(tag):
         except Exception: pass
     return _META_TITLES.get(tag)
 NO_LIMIT_CO=re.compile(r"nvidia|anthropic|openai|open[ _-]?ai|(^|[^a-z])xai([^a-z]|$)|x\.ai|meta[ _-]?platforms|(^|[^a-z])meta( inc\.?)?([^a-z]|$)|meta superintelligence|mistral|cohere|thinking[ _-]?machines|safe[ _-]?superintelligence|deepmind|reflection[ _-]?ai",re.I)   # applicant 2026-11-22 ~1 AM PST: "Nvidia, Anthropic, Open AI, AI Frontier model companies have no limits"
+def applied_same_role(company,title):
+    """The role already applied to at this company (Gmail ledger, any earlier container or the applicant's own
+    applications) when it is the same role as `title`, else "". The per-tag and report checks only see this container's
+    reports, so a role applied from an earlier container could be sent again (Veeam DPSM, Nov 25 and Dec 2).
+    Added 2026-12-03; the applicant: "the same role twice stays blocked"."""
+    if not (company and title): return ""
+    try:
+        _p=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","pipeline")
+        if _p not in sys.path: sys.path.insert(0,_p)
+        import gates as _G
+        rr=_G.prior(company).get("roles") or []
+    except Exception: return ""
+    hit=[x for x in rr if _G.same_role(title,x)]
+    return hit[0] if hit else ""
 def rejected_same_role(company,title):
     """The earlier role title this company rejected the applicant for when it is the same role as `title`, else "".
     Reads the Gmail ledger through pipeline/gates.py (its rejected_roles come from the ledger's roles and the
@@ -2124,6 +2138,10 @@ async def run():
             if _rj and NO_LIMIT_CO.search(f"{job.get('tag') or ''} {job.get('company') or ''}"): _rj=None   # applicant 2026-11-22: no-limit labs (Anthropic etc.) - an earlier rejection does not block
             if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected him
                 r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":f"SKIPPED: {_rj} rejected the applicant before (never apply again)","unanswered":[],"errors":[]}
+                print(json.dumps(r),flush=True); continue
+            _ar=applied_same_role(job.get("company") or "",job.get("title") or "")
+            if _ar and not os.environ.get("ALLOW_REAPPLY"):   # the same role twice stays blocked (ledger = earlier containers + the applicant's own applications)
+                r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":f"SKIPPED: already applied to this role ({_ar})","unanswered":[],"errors":[]}
                 print(json.dumps(r),flush=True); continue
             _rr=rejected_same_role(job.get("company") or "",job.get("title") or "")
             if _rr:   # applicant 2026-12-03 ~8:35 PM PT: "Do not apply to companies that rejected me for same role. Other roles fine"
