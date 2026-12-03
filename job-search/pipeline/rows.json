@@ -17161,7 +17161,9 @@
   "note": "Greenhouse sweep h1203k; the form asks applicants not to use AI for any part of the application (why-Chainguard answer in the applicant's own words)",
   "id": "7c507e5afe04",
   "added": "2026-12-03T23:11:11Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -17175,7 +17177,9 @@
   "note": "Greenhouse sweep h1203k; required: a link to something the applicant built with AI and a 100-word write-up",
   "id": "fb5148a1e109",
   "added": "2026-12-03T23:11:11Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18566,7 +18570,9 @@
   "builtin_url": "https://www.builtinsf.com/job/vice-president-engineering/12276857",
   "id": "af4910eae146",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18600,7 +18606,9 @@
   "builtin_url": "https://builtin.com/job/director-data-architecture-engineering-lead/12794454",
   "id": "0c15aa72b015",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18652,7 +18660,9 @@
   "builtin_url": "https://builtin.com/job/principal-software-engineer/12779802",
   "id": "2b60d69df581",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18687,7 +18697,9 @@
   "builtin_url": "https://builtin.com/job/senior-software-engineer/12784973",
   "id": "32ca7cbb130f",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18704,7 +18716,9 @@
   "builtin_url": "https://builtin.com/job/senior-web-developer/12809011",
   "id": "b81fc4356e84",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18721,7 +18735,9 @@
   "builtin_url": "https://builtin.com/job/senior-software-engineer-spacetimedb-core/12808549",
   "id": "c0478990af8e",
   "added": "2026-12-03T23:56:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18908,7 +18924,9 @@
   "gate": "ok (no cap / level rule this run, 6 prior)",
   "id": "2f17932507af",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -18985,7 +19003,9 @@
   "gate": "ok (no cap / level rule this run, 0 prior)",
   "id": "b31b482bf1c9",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19004,7 +19024,9 @@
   "gate": "ok (no cap / level rule this run, 3 prior)",
   "id": "a85ba39adcb6",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19023,7 +19045,9 @@
   "gate": "ok (no cap / level rule this run, 4 prior)",
   "id": "9b07cc889b92",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19042,7 +19066,9 @@
   "gate": "ok (no cap / level rule this run, 0 prior)",
   "id": "692e276996a8",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19061,7 +19087,9 @@
   "gate": "ok (no cap / level rule this run, 0 prior)",
   "id": "4a1568a1a141",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19140,7 +19168,9 @@
   "gate": "ok (no cap / level rule this run, 3 prior)",
   "id": "45772f0434ef",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19159,7 +19189,9 @@
   "gate": "ok (no cap / level rule this run, 3 prior)",
   "id": "82c6fde514fe",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19178,7 +19210,9 @@
   "gate": "ok (no cap / level rule this run, 3 prior)",
   "id": "14bc58752867",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  },
  {
@@ -19197,7 +19231,9 @@
   "gate": "ok (no cap / level rule this run, 1 prior)",
   "id": "20efb39ec10b",
   "added": "2026-12-03T23:58:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-03T23:59:07Z"
+  ],
   "apply_url": ""
  }
 ]
