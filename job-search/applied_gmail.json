@@ -26886,7 +26886,9 @@
    "count": 1,
    "roles": [
     "Manager, Software Engineering"
-   ]
+   ],
+   "status": "rejected 2026-12-03 (Manager, Software Engineering): Unanet via email 6:58 AM PT: not selected to proceed",
+   "rejected": true
   },
   "m0": {
    "name": "M0",
