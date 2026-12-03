@@ -245,5 +245,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (autonomy / perception / robot learning / controls out; platform / dev-productivity / ML-infra software at robotics
   and AV companies in), IT / business systems / PMO out, and a row's existing `dropped` reason in rows.json stands
   unless a newer applicant rule overrides it (2026-12-03: "a rejection blocks only that role" re-opened CoreWeave's
-  other roles). 2026-12-03 ~22:30Z: a batch launched from dropped bot_hold rows was stopped before any submission;
+  other roles). 2026-12-03 ~22:13Z: a batch launched from dropped bot_hold rows was stopped before any submission;
   May Mobility "Lead ML Engineer - Mapping" (AV mapping, autonomy-adjacent) had gone out at ~21:20Z without this review.

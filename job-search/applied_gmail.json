@@ -5207,14 +5207,16 @@
    "name": "CoreWeave",
    "dates": [
     "2026-09-29",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "aliases": [
     "Monolith AI"
    ],
    "roles": [
-    "Senior Engineer, Kubernetes Infrastructure"
+    "Senior Engineer, Kubernetes Infrastructure",
+    "Principal Software Engineer - Models"
    ],
    "status": "rejected 2026-11-05 (Senior Engineer, Kubernetes Infrastructure): Greenhouse email: not moving forward (decline)"
   },
