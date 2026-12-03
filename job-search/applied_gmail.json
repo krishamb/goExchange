@@ -371,11 +371,13 @@
    "name": "AcuityMD",
    "dates": [
     "2026-10-08",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Software Engineer, Applications"
+    "Senior Software Engineer, Applications",
+    "Senior Data and Analytics Manager"
    ],
    "status": "rejected 2026-10-17: decided not to proceed with candidacy for current opening"
   },
