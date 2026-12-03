@@ -10421,7 +10421,8 @@
     "Director, AI Solutions Strategy & Planning",
     "Engineering Manager, Site Reliability"
    ],
-   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability)"
+   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward",
+   "rejected": true
   },
   "instinct": {
    "name": "Instinct",
@@ -12391,7 +12392,8 @@
    "roles": [
     "Staff Software Engineer, Infrastructure"
    ],
-   "status": "rejected 2026-10-07 (Senior Software Engineer, Backend Engineering): other candidates more closely match the role"
+   "status": "rejected 2026-10-07 (Senior Software Engineer, Backend Engineering): other candidates more closely match the role; rejected 2026-12-03 (Staff Software Engineer, Infrastructure): Maven Clinic via email 1:37 PM PT: other candidates a closer fit",
+   "rejected": true
   },
   "mavenrobotics": {
    "company": "Maven Robotics",
