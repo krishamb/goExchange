@@ -29025,6 +29025,16 @@
     "Senior Software Engineer, Agents",
     "Senior Software Engineer, Training & Experimentation"
    ]
+  },
+  "8am": {
+   "name": "8am",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer | AI"
+   ]
   }
  }
 }
