@@ -52,15 +52,15 @@ for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "EA
 for fn in ("loc_ok", "pay_max"):
     exec(re.search(rf"^def {fn}\(.*?(?=^\S)", src, re.M | re.S).group(0), ns)
 ITX = re.compile(r"(?-i:(?<![A-Za-z])(IT|I\.T\.)(?![A-Za-z]))|information technology|information systems|\bcio\b|chief information officer|help ?desk|desktop|service ?now|\bm365\b|office 365|sharepoint|dynamics 365|mainframe|cobol|\bas/?400\b|peoplesoft|workday (developer|engineer|integration)|guidewire|duck ?creek|pega\b|\bmulesoft\b|tibco|\bboomi\b|informatica|\betl developer\b|\bsql developer\b|\bdba\b|database administrator|citrix|vmware|active directory|\bsccm\b|\bintune\b", re.I)
-DICE_NO = re.compile(r"cyber\w*|\biam\b|\bicam\b|identity|sailpoint|process engineer|wafer|transmission line|substation|nuclear|balance of plant|\besd\b|mission systems|integration developer|\bedi\b|\bplc\b|scada|hvac|structural|piping|\bcivil\b|\bclinical\b|\blab\b|validation|turbine|excitation|access management|\bpam\b|generator|switchgear|protection (and|&) control|\bp&c\b|\bgrid\b|utilit(y|ies)|geotechnical|environmental|wastewater|traffic|bridge|survey\w*|drafter|\bcad\b|\bbim\b|revit|\bot\b|\bgis\b", re.I)   # Dice titles that pass harvest.py rules but are not software roles
+DICE_NO = re.compile(r"cyber\w*|\biam\b|\bicam\b|identity|sailpoint|process engineer|wafer|transmission line|substation|nuclear|balance of plant|\besd\b|mission systems|integration developer|\bedi\b|\bplc\b|scada|hvac|structural|piping|\bcivil\b|\bclinical\b|\blab\b|validation|turbine|excitation|access management|\bpam\b|generator|switchgear|protection (and|&) control|\bp&c\b|\bgrid\b|utilit(y|ies)|geotechnical|environmental|wastewater|traffic|bridge|survey\w*|drafter|\bcad\b|\bbim\b|revit|\bot\b|\bgis\b|\bspecialist\b", re.I)   # Dice titles that pass harvest.py rules but are not software roles
 TERMS = re.compile(r"\b(w-?2|c2c|corp[- ]to[- ]corp|1099|contract|contractor|temp|temporary|part[- ]time|hourly|per hour|/hr|h-?1b|gc|usc)\b", re.I)
 STAFF2 = re.compile(r"\b(consult\w*|staffing|recruit\w*|talent|search|hires?|hiring|workforce|manpower|infotech|info ?tech|infosystems|info systems|soft ?tech|softsol\w*|technosoft|techno ?soft|it services|it solutions|it consult\w*|global services|global soft|tek\b|\w+tek|\w+soft (inc|llc|solutions)|solutions,? (inc|llc|corp|pvt)|systems,? (inc|llc)|technologies,? (inc|llc)|tech solutions|technology solutions|private limited|pvt\.? ?ltd|\(ics\)|resources|associates,? inc|placement|outsourc\w*|nearshore|offshore)\b|\((ics|cai)\)", re.I)
 STAFF3 = re.compile(r"\b(robert half|insight global|teksystems|apex systems|randstad|collabera|diverse lynx|hays|kforce|motion recruitment|brooksource|experis|akkodis|modis|genesis10|mindlance|judge group|vaco|harvey nash|cynet|bcforward|infinite computer|accion labs|tekaccel|lumen solutions|ltimindtree|mindtree|mphasis|hcl\w*|synechron|virtusa|persistent systems|zensar|photon|cai|compqsoft|astreya|nagarro|sogeti|ust( global)?|yoh|aerotek|allegis|beacon hill|russell tobin|addison group|system one|volt|kelly services|adecco|manpower\w*|spherion|dexian|procom|eliassen|matlen silver|talentburst|pyramid consulting|ampcus|ascii group|artech|idexcel|net2source|nityo|rangam|sonsoft|sriven|syntel|us tech solutions|v-?soft|vdart|xoriant|zolon|iris software|tanson|kanini|saxon global|stefanini|softpath|sysmind|ascendion|birlasoft|coforge|kpit|sonata software|happiest minds|mastech|ciber|unisys|booz allen|guidehouse|west monroe|perficient|credera|thoughtworks|publicis sapient|eviden|atos|dxc|kyndryl|cgi|kpmg|luxoft|endava|softserve|ciklum|innowise|itransition|10pearls|3pillar|bairesdev|turing|toptal|andela|crossover|dataannotation|outlier|alignerr|mercor|micro1|braintrust|a-?line|kappium|oraapps|helishores|exatech|nexiva|codeforce|prohires|purple hires|two95|tekaccel|spiceorb|marici|arnex|apetan|acro service|alliance it|altitude technology|bitsoft|blue space|collasys|edgeall|ekman|honorvet|ics global|it associates|it first source|jc corporations|leo does it|m2s tech|nimbusaitech|people force|primus global|rapsys|rivago|sra staffing|ssi people|saim technologies|sansutek|shree narayani|softcom|soojh|super technology|the dignify|top prospect|ecom solutions|4 consulting|aaratechnologies|ait global|aivanta|algo soft|allied consultants|amaze systems|amtex|anagha|aroha|avancer|cardinal integrated|chitech|cloud data vision|cloud destinations|cloudious|cognisoft|collaborate solutions|comtech global|conflux|critical river|cyber sphere|dcm infotech|dgn technologies|digitek|dotcom team|elevance systems|flairtech|galax|genaquarius|georgia it|global it con|gsk solutions|hptech|hr pundits|infobahn|inft solutions|innominds|isite|ideate technologies|jconnect|kbts|kanshe|key business solutions|kodeva|krasan|livemindz|lorven|m9 consulting|my recrue)\b", re.I)
 REAL = re.compile(r"\b(ibm|dell|boeing|cisco|oracle|microsoft|intel|amd|nvidia|apple|google|amazon|visa|mastercard|netapp|crowdstrike|pubmatic|disney|micron|applied materials|kla|lam research|salesforce|adobe|intuit|paypal|ebay|vmware|broadcom|qualcomm|walmart|target|capital one|jpmorgan|wells fargo|bank of america|leidos|motorola solutions|zebra technologies|keysight|teradata|guidewire software|nutanix|juniper|arista|palo alto networks|fortinet|okta|snowflake|databricks|stripe|block|square|uber|lyft|airbnb|doordash|instacart|pinterest|netflix|roblox|figma|gitlab|atlassian)\b", re.I)   # real employers whose Dice account says "Recruiter" or whose name trips STAFF2
 SUMX = re.compile(r"\b(our client,? (a|an|is)|my client|client of ours|for (one of )?our clients?|end client|direct client|implementation partner|prime vendor|c2c|corp[- ]to[- ]corp|w-?2 (only|candidates)|only w-?2|1099|h-?1b|green card|gc holders?|ead|usc only|visa (status|holders?)|local (candidates|consultants)|hello,? (i hope|hope)|i came across your profile|rate:|per hour|/hr|hourly rate|duration:|\d+\+? months? (contract|assignment|project)|contract[- ]to[- ]hire|cth)\b", re.I)
-CLEAR = re.compile(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|(active|current) (secret|top secret|ts)|security clearance|\bts/sci\b|polygraph|clearance (is )?required", re.I)
+CLEAR = re.compile(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|(active|current) (secret|top secret|ts)\b|(secret|security|ts|top secret) clearance (is )?required|must (have|hold|possess|maintain|be able to obtain) (an? )?(active |current )?(secret|top secret|ts|security|dod)[ /a-z]{0,12}clearance|\bts/sci\b|polygraph|clearance (is )?required", re.I)   # 2026-12-03: "an active or recent clearance is a significant plus" (Cyera) is not a requirement
 AGENCY = re.compile(r"\bwe('re| are) an? (digital |creative |software |development |dev |product |technology |it )?(agency|consultancy|staffing firm|consulting firm)\b|\bour client(s|'s|’s|s'|s’)? (e-?commerce )?(businesses|projects|engagements)\b|\bclient engagements?\b|staff augmentation|on behalf of (our|a) client|\bour client,? (a|an) ", re.I)
-TRACKER = re.compile(r"appljack|jobs2web|click\.appcast|appcast\.io|jobadx|recruitics|clickcast|pandologic|jobtarget|joveo|tracking|/track/|redirect", re.I)
+TRACKER = re.compile(r"doubleclick|googleadservices|appljack|jobs2web|click\.appcast|appcast\.io|jobadx|recruitics|clickcast|pandologic|jobtarget|joveo|tracking|/track/|redirect", re.I)
 
 # ---------------------------------------------------------------- requests: robots.txt, pauses, pacing, cache
 BLK = os.path.join(HERE, "blocks.json")
@@ -194,17 +194,20 @@ for kind in SEARCH_KINDS:
                           "facets": {f.get("facetName"): {str(x.get("value")): x.get("count") for x in f.get("facetResults") or []} for f in m.get("facetQueryResults") or []}}
             print(f"{kind}: {m.get('totalResults')} results, {m.get('pageCount')} pages of {m.get('pageSize')} | posted {meta[kind]['facets'].get('postedDate')} | employer {meta[kind]['facets'].get('employerType')}")
         for j in jl.get("data") or []:
+            if not re.fullmatch(r"[0-9a-f-]{36}", str(j.get("guid") or "")): continue
             c = cards.setdefault(j.get("guid"), dict(j, _kind=[]))
+            c["detailsPageUrl"] = f"https://www.dice.com/job-detail/{j['guid']}"   # never the /direct-apply/ hand-off some cards carry
             if kind not in c["_kind"]: c["_kind"].append(kind)
         if p >= int(m.get("pageCount") or 1): break
 print(f"cards {len(cards)} | dice requests so far {sum(v for k, v in COUNT.items() if k.endswith('dice.com'))}")
 
 # ---------------------------------------------------------------- card screening
 NOW = time.time()
+DROP_PAIRS = {(g.key(txt(c.get("companyName"))), txt(c.get("title")).lower()) for c in cards.values() if (c.get("guid") or "").lower() in DROP}   # the same job listed twice under another guid
 def screen(c, kept):
     t, co = txt(c.get("title")), txt(c.get("companyName"))
     if not t or not co: return "unparsed card"
-    if (c.get("guid") or "").lower() in DROP or co.lower() in DROP or g.norm(co) in {g.norm(x) for x in DROP}: return "dropped on hand review"
+    if (c.get("guid") or "").lower() in DROP or co.lower() in DROP or g.norm(co) in {g.norm(x) for x in DROP} or (g.key(co), t.lower()) in DROP_PAIRS: return "dropped on hand review"
     pt = ts(c.get("postedDate"))
     if not pt or NOW - pt > HOURS * 3600: return f"posted more than {HOURS:g} h ago"
     et = c.get("employmentType") or ""
@@ -264,6 +267,11 @@ def gh_job(board, jid):
 def resolve(co, u):
     """(route, ats, posting url, note) for the employer apply URL u read from the Dice page."""
     if not u: return "apply_myself", "dice", "", "Easy Apply / e-mail only on Dice (no employer link on the page)"
+    inner = re.search(r"(?<=[?;&=/])(https?(?::|%3A)(?://|%2F%2F)[^\s\"']+)", u[8:], re.I) if TRACKER.search(urllib.parse.urlsplit(u).hostname or "") else None
+    if inner:   # an ad / tracking wrapper (e.g. ad.doubleclick.net/...;j?https://employer/...): take the employer URL it carries, without following it
+        v = urllib.parse.unquote(inner.group(1)); sp = urllib.parse.urlsplit(v)
+        q = [(k, x) for k, x in urllib.parse.parse_qsl(sp.query) if not re.match(r"utm_|source$|src$|gh_src$|ref$|campaign", k, re.I)]
+        u = urllib.parse.urlunsplit((sp.scheme, sp.netloc, sp.path, urllib.parse.urlencode(q), ""))
     if TRACKER.search(urllib.parse.urlsplit(u).hostname or "") or re.search(r"[?&](redirect|url|dest)=http", u, re.I):
         return "apply_myself", "employer site", "", f"employer link is a tracking redirect ({urllib.parse.urlsplit(u).hostname}); not followed"
     a = ats_of(u)
@@ -301,6 +309,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     lr = jp.get("applicantLocationRequirements") or []; lr = lr if isinstance(lr, list) else [lr]
     jl = jp.get("jobLocation") or []; jl = jl if isinstance(jl, list) else [jl]
     locs = [x2.get("name") or "" for x2 in lr if isinstance(x2, dict)] + [", ".join(filter(None, [(x2.get("address") or {}).get(k) for k in ("addressLocality", "addressRegion", "addressCountry")])) for x2 in jl if isinstance(x2, dict)]
+    where = ((c.get("jobLocation") or {}).get("displayName") or next((l for l in locs[::-1] if l), "")).replace(", USA", "")
     remote = (jp.get("jobLocationType") or "") == "TELECOMMUTE" or "Remote" in (c.get("workplaceTypes") or [])
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
     if "bay" in c.get("_kind", []) and "remote" not in wps: locs = [l + " (Bay Area: within 50 mi of San Francisco)" for l in locs if l] or ["Bay Area"]
@@ -310,8 +319,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     ok, gw = g.allow(co, ti, post or c["detailsPageUrl"], extra=rows)
     if not ok: c["_screen"] = "detail gate: " + gw; continue
     pay = (f"${float(val.get('minValue') or 0):,.0f} - ${float(pmax):,.0f}" if pmax and val.get("minValue") else f"up to ${float(pmax):,.0f}" if pmax else (c.get("salary") or "not stated"))
-    loc = "Remote (US)" if lw.startswith("remote") else " / ".join(dict.fromkeys(l for l in locs if l)) or (c.get("jobLocation") or {}).get("displayName", "")
-    if not lw.startswith("remote"): loc += " (" + ("/".join(c.get("workplaceTypes") or []) or "on-site") + ")"
+    loc = ("Remote (US)" + (f"; listed at {where}" if where else "")) if lw.startswith("remote") else f"{where or 'Bay Area'} ({'/'.join(c.get('workplaceTypes') or []) or 'on-site'})"
     c["_screen"] = "row: " + route
     rows.append({"route": route, "ats": ats, "company": co, "title": ti, "url": post if route != "apply_myself" else c["detailsPageUrl"],
                  "apply_url": post if route == "apply_myself" and post else "", "location": loc, "pay": pay,
