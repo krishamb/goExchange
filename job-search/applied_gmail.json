@@ -11492,7 +11492,14 @@
   "latitude": {
    "company": "latitude",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Senior Engineering Manager - Scalable Machine Learning"
+   ],
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1
   },
   "latitudeai": {
    "name": "Latitude AI",
