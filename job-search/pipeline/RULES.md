@@ -124,6 +124,10 @@ Rows land in `<scratchpad>/harvest/`; review them, then route them with `rows.py
   new monthly thread appears (first weekday of the month) and once or twice later in the month as posts accumulate.
 - `gates.py "Company|Title"`: the company / role gates; `rows.py`: the file rows.
 - Job-alert emails (Indeed, LinkedIn, Built In ...): read in Gmail, resolve each role on the employer's own site.
+- 2026-12-04 ~23:55Z: gates.board_lookup() made its own requests without reading blocks.json, so feeds.py's slug guessing
+  (guess=True) could reach boards-api.greenhouse.io during its 24 h pause: at most about ten lookups across the 20:41-23:46Z
+  feeds runs, 1 s apart, no refusal seen. board_lookup now skips any paused ATS host (returns unresolved). Hand-made and
+  agent lookups during a pause use saved snapshots only (h<tag>_raw.json).
 
 ## Seen cutoff after the reset
 The old pipeline had screened every Ashby / Lever posting published before 2026-11-28T03:40Z and every Greenhouse

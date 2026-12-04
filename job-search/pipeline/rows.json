@@ -25122,5 +25122,70 @@
   "id": "0526e72d55f0",
   "added": "2026-12-04T23:46:33Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Swiftly",
+  "title": "Principal Software Engineer",
+  "url": "https://builtin.com/job/principal-software-engineer/12176469",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/principal-software-engineer/12176469",
+  "note": "Posted 2026-12-04 (Built In); remote (US); $220,000-$228,000. Retail AI platform (AI agents over retail data). Built In hides the employer link from signed-out visitors and Swiftly's own board was not found: use Apply on Built In (signed in). Source: Built In lane 2026-12-04 23:5xZ (30-day window).",
+  "id": "0c6335f3857e",
+  "added": "2026-12-04T23:53:47Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Centene",
+  "title": "Vice President, Engineering - Member Management",
+  "url": "https://builtin.com/job/vice-president-engineering-member-management/12849597",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/vice-president-engineering-member-management/12849597",
+  "note": "Posted 2026-12-04 (Built In); remote (US); pay not stated. Leadership: leads the platforms for member enrollment / eligibility, benefits, premium billing and payments. Centene applies through Workday (your own Workday login); use Apply on Built In (signed in). Source: Built In lane 2026-12-04 23:5xZ (30-day window).",
+  "id": "91961b8b2cac",
+  "added": "2026-12-04T23:53:47Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "U.S. Financial Technology",
+  "title": "Principal, Software Development",
+  "url": "https://builtin.com/job/principal-software-development/12837555",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/principal-software-development/12837555",
+  "note": "Posted 2026-12-04 (Built In); remote (US); $181,250-$208,500. Full-time remote; mortgage-securitization platform. Use Apply on Built In (signed in). Source: Built In lane 2026-12-04 23:5xZ (30-day window).",
+  "id": "0c9530519c39",
+  "added": "2026-12-04T23:53:47Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "IntelliPro Group",
+  "title": "Head of Product Engineering",
+  "url": "https://www.builtinsf.com/job/head-product-engineering/12831937",
+  "apply_url": "",
+  "note": "bi1204x",
+  "dropped": "hand review 2026-12-04: staffing / recruiting firm",
+  "id": "b0048a38e0d7",
+  "added": "2026-12-04T23:53:47Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Dropbox",
+  "title": "Senior Full Stack Product Software Engineer, Application Platform",
+  "url": "https://builtin.com/job/senior-full-stack-product-software-engineer-application-platform/12770920",
+  "apply_url": "",
+  "note": "bi1204x",
+  "dropped": "hand review 2026-12-04: Dropbox's own postings of this title are Remote - Poland and Remote - Mexico only (Greenhouse snapshot 19:39Z)",
+  "id": "4e2bc4b62116",
+  "added": "2026-12-04T23:53:47Z",
+  "sent": []
  }
 ]

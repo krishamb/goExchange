@@ -185,10 +185,16 @@ def board_lookup(co, ti, B=None, guess=False):
     same title is on it (a different employer can own the slug); it is then added to boards.json for the hourly sweeps."""
     import time, urllib.error, urllib.parse, urllib.request
     B = B or json.load(open(os.path.join(HERE, "boards.json")))
+    try: _blk = json.load(open(os.path.join(HERE, "blocks.json")))
+    except Exception: _blk = {}
+    def _paused(a):   # 2026-12-04: honour blocks.json (boards-api.greenhouse.io was paused after a 429; a lookup must not touch a paused host)
+        h = urllib.parse.urlsplit(_BOARD_API[a]).hostname
+        return time.time() < float((_blk.get(h) or {}).get("until", 0))
     for a in ("ashby", "lever", "greenhouse"):
         idx = {norm(x): x for x in B.get(a, [])}
         slug = idx.get(norm(co)) or idx.get(key(co))
         if not slug: continue
+        if _paused(a): return "", "", None   # host paused: unresolved (the caller routes the row for resolving by hand)
         time.sleep(1)
         try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(urllib.parse.quote(urllib.parse.unquote(slug))), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
         except Exception: return a, "", None
@@ -198,6 +204,7 @@ def board_lookup(co, ti, B=None, guess=False):
     full = re.findall(r"[a-z0-9]+", (co or "").lower()); core = re.findall(r"[a-z0-9]+", _SUFFIX.sub(" ", (co or "").lower())) or full
     cands = list(dict.fromkeys(s for s in ("".join(full), "".join(core), "-".join(full), "-".join(core)) if len(s) >= 4))
     for a in ("ashby", "lever", "greenhouse"):
+        if _paused(a): continue
         for slug in cands:
             time.sleep(1)
             try: d = json.loads(urllib.request.urlopen(urllib.request.Request(_BOARD_API[a].format(urllib.parse.quote(urllib.parse.unquote(slug))), headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())

@@ -15,9 +15,9 @@
   "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue) (host holmanautogroup.wd1.myworkdayjobs.com)"
  },
  "www.linkedin.com": {
-  "until": 1796013963.0145223,
+  "until": 1796514831.9882343,
   "code": 429,
-  "at": "2026-11-29T04:46:03Z"
+  "at": "2026-12-04T23:53:51Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -28,15 +28,15 @@
   "at_ts": 1796341578.5673268
  },
  "li_last": {
-  "t": 1796368878.2571394
+  "t": 1796428431.5911238
  },
  "li_rot": {
-  "i": 2
+  "i": 3
  },
  "li_hist": {
   "t": [
-   1796341795.4793544,
-   1796368878.2675934
+   1796368878.2675934,
+   1796428431.5930128
   ]
  },
  "himalayas.app": {
