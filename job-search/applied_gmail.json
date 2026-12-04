@@ -6341,7 +6341,7 @@
     "2026-11-25",
     "2026-12-03"
    ],
-   "count": 11,
+   "count": 12,
    "roles": [
     "Staff Software Engineer, Traffic",
     "Engineering Manager, Advertiser Experience",
@@ -6352,7 +6352,8 @@
     "Principal Machine Learning Engineer, Causal Decisioning",
     "Senior Software Engineer, Build Systems & CI",
     "Principal Engineer AI/ML Platform",
-    "Staff Machine Learning Engineer, Causal Inference"
+    "Staff Machine Learning Engineer, Causal Inference",
+    "Director of Engineering, Search"
    ],
    "rejected": true,
    "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward"
