@@ -3355,13 +3355,15 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Software Engineer - Identity & Access Management",
     "Staff Software Engineer, Acquisition",
-    "Senior Software Engineer, Backend (Product Engineering)"
+    "Senior Software Engineer, Backend (Product Engineering)",
+    "Engineering Manager, FinCrime Risk"
    ]
   },
   "bridgeway": {
@@ -6994,13 +6996,15 @@
     "2026-10-08",
     "2026-10-16",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Software Engineer, Data and Partner Platform",
     "Senior Data Engineer, C&I",
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Director, AI Enablement"
    ]
   },
   "engage60": {
