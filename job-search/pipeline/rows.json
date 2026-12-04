@@ -25096,5 +25096,31 @@
   "id": "3ac82535852a",
   "added": "2026-12-04T21:50:15Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sunday",
+  "title": "Developer Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/sunday/cec429ef-0567-433a-9c48-d892e32f3700",
+  "apply_url": "",
+  "note": "a1204x",
+  "dropped": "hand review 2026-12-04: unleveled developer-tooling role (RULES: SRE / tools dropped in unleveled review); on-site",
+  "id": "ede324c7b955",
+  "added": "2026-12-04T23:46:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "P-1 AI",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/P-1%20AI/92226d0c-eb0c-42da-b6ab-795728cf6184",
+  "apply_url": "",
+  "note": "a1204x",
+  "dropped": "hand review 2026-12-04: asks for aerospace / defense systems background and clearance eligibility (not on the resume)",
+  "id": "0526e72d55f0",
+  "added": "2026-12-04T23:46:33Z",
+  "sent": []
  }
 ]
