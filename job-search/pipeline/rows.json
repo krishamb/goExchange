@@ -24036,5 +24036,29 @@
   "added": "2026-12-04T15:34:29Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Mozilla",
+  "title": "AI Policy Manager",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
+  "dropped": "hand review 2026-12-04: policy role, not engineering",
+  "id": "d2f343046505",
+  "added": "2026-12-04T17:37:13Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "3Cloud",
+  "title": "Senior Manager - Software Engineering",
+  "url": "https://job-boards.greenhouse.io/3cloud/jobs/8972374002",
+  "dropped": "hand review 2026-12-04: 3Cloud is an Azure consulting firm (consulting excluded)",
+  "id": "97c5e285aa2a",
+  "added": "2026-12-04T17:37:13Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
