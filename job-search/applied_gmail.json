@@ -13326,16 +13326,18 @@
     "2026-10-08",
     "2026-10-15",
     "2026-10-24",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Software Engineering Manager, Information Systems",
     "Senior Software Engineer, Information Systems",
     "(applicant via Greenhouse 2026-10-24 00:12 PT; role not stated in the email)",
     "Senior Software Engineer, Cloud Image/ML Compute Architecture",
     "Senior Software Engineer, Simulation Infrastructure",
-    "Senior Software Engineer, Software Platform"
+    "Senior Software Engineer, Software Platform",
+    "Senior Software Engineer, Ground Station Platform"
    ],
    "status": "rejected 2026-12-02 (Software Engineering Manager, Information Systems): Muon Space via Greenhouse 1:06 PM PT: moving forward with other candidates",
    "rejected": true
@@ -22546,7 +22548,7 @@
     "2026-12-03",
     "2026-12-04"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Staff Software Engineer \u2013 Integrations Platform",
     "Senior Data Engineer - Data Platform",
@@ -22554,7 +22556,8 @@
     "Senior/Staff Cloud Infrastructure Engineer",
     "Staff Software Engineer - Routing Engine",
     "Sr. Manager, Software Engineering \u2013 Marketplace",
-    "Senior Full Stack Software Engineer, Data"
+    "Senior Full Stack Software Engineer, Data",
+    "AI Tooling Software Engineer - Data Platform, Autonomy"
    ],
    "status": "rejected 2026-10-21 (Staff Software Engineer - Integrations Platform); rejected 2026-11-03 (Senior/Staff Linux Kernel Engineer - Avionics SW): not moving forward with candidacy"
   },
