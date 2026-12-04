@@ -259,3 +259,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   SmithRx x2, BILL, ConnectWise, Dropbox, Orbis, Rubrik, Tailscale) and 7 in a name-pronunciation field. The why-us rules
   now carry a sentinel value that pick() turns into the why paragraph; an empty value stays empty, so a required zip field
   leaves the job unsubmitted until the applicant provides a zip code (profile.json "zip").
+- VentureLoop (2026-12-03 ~23:59Z): the site is back (no more Cloudflare 521; /ventureloop/home.php now 301s to a rebuilt
+  ventureloop.com) but signed-out searches show 0 roles, job pages need "Register free" and company names are masked, so it
+  only works in the applicant's own registered account in their browser; stop the hourly 521 probe.
+- Known tool issues found by the 2026-12-03 lane agents (not yet fixed): gates.board_lookup (used by feeds.py) sends
+  requests 1 s apart without checking blocks.json or recording a pause; gates.add_board re-stamps boards_added.json for
+  boards that are already known; gates.level() reads "Management" inside a team name (Identity & Access Management) as a
+  manager title; harvest.py's Bay Area test misses "San Francisco" without ", CA" when listed next to a non-US city;
+  gates.allow reports "rejected the applicant before for this role" for any already-applied role at a company that has
+  some rejection (the role is blocked either way; only the reason text is wrong); sr.py's ServiceNow id returns 0 postings.

@@ -13,16 +13,20 @@ RFC 9309) before it is sent.
 Routing: a Greenhouse URL -> greenhouse_bot with https://job-boards.greenhouse.io/<board>/jobs/<id> (company-site
 ?gh_jid= links are matched to a board in boards.json; each Greenhouse job is confirmed with one boards-api lookup);
 Ashby / Lever -> one_click; anything else, Easy Apply or e-mail -> apply_myself with the Dice link as url and the
-employer link, when known, as apply_url. Tracking redirectors (appljack ...) are never followed.
+employer link, when known, as apply_url. Ad / tracking wrappers (doubleclick, appljack ...) are never followed: the
+employer URL a wrapper carries is taken from the link itself (tracking parameters dropped), otherwise the row keeps the
+Dice link only.
 Pacing: dice.com one request every DICE_GAP s (default 3.5), at most DICE_MAX per run (default 40); ATS lookups 3 s apart.
 The first 401/403/406/429/503 (or a bot-check page) pauses that host 24 h in blocks.json (merge-on-write) and the run
 sends it nothing more. Pages are cached in <scratchpad>/dice_cache for DICE_CACHE_H hours (default 8), so a re-run
 (for example after a hand review with DICE_DROP) costs no new listing requests.
-Env: DICE_HOURS posting window in hours (default 48), DICE_PAGES listing pages per search (default 6, 100 cards each),
+Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3 Days / Last 7 Days is chosen to cover it and
+the cards are then cut to the window), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
 DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
 dropped on hand review, DICE_SEARCHES (default remote,bay), DICE_EASY (default false: Easy Apply listings left out; on
-2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops). Dice serves 30 cards per page whatever
-pageSize says. Run with GATES_NO_CAP=1 in the 2026-12-03 mode.
+2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops). Listing results are not sorted by
+date, so a partial page range is a sample of the window, not its newest part. Run with GATES_NO_CAP=1 in the 2026-12-03
+mode. Detail-stage drops are printed for review (the rules are conservative; restore a wrong drop by hand).
 Output: <scratchpad>/lanes/dice_<tag>.json (LANES.md rows, leadership first) and <scratchpad>/harvest/dice_<tag>_cards.json
 (every card with its screening result)."""
 import json, os, re, sys, time, html, hashlib, random, datetime, urllib.request, urllib.error, urllib.parse
@@ -130,7 +134,7 @@ def get(u, cache_h=None, check_robots=True, gap=None):
     except Exception as e:
         LAST[h] = time.time(); print("  error", type(e).__name__, str(e)[:80], u[:140]); return None
     LAST[h] = time.time()
-    if dice and "robots.txt" not in u and '"jobList"' not in t and "JobPosting" not in t and CHALLENGE.search(t[:60000]):
+    if dice and "robots.txt" not in u and "jobList" not in t and "JobPosting" not in t and CHALLENGE.search(t[:60000]):   # the RSC stream escapes quotes
         REFUSED.add(h); save_block(h, "challenge", f"dice.py {TAG}: bot check on {u[:140]}"); print("  BOT CHECK on", h, "- paused 24 h"); return None
     open(cp, "w", encoding="utf-8").write(t)
     return t
@@ -241,7 +245,7 @@ for c in sorted(cards.values(), key=lambda c: c.get("postedDate") or "", reverse
     if not r: kept.append({"company": txt(c.get("companyName")), "title": txt(c.get("title")), "url": c.get("detailsPageUrl"), "_c": c})
 print("card screening:", dict(sorted(why.items(), key=lambda x: -x[1])))
 ORDER = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4, "other": 5}
-kept.sort(key=lambda x: (ORDER.get(g.level(x["title"]), 9), x["_c"].get("postedDate") or ""))
+kept.sort(key=lambda x: (ORDER.get(g.level(x["title"]), 9), -(ts(x["_c"].get("postedDate")) or 0)))   # leadership first, newest first
 for x in kept:
     c = x["_c"]
     print(f"  cand {c.get('postedDate','')[:16]} | {g.level(x['title']):8} | {x['company'][:30]:30} | {x['title'][:60]:60} | {c.get('employerType','')[:11]:11} | {c.get('_loc','')[:22]:22} | {(c.get('salary') or '')[:28]:28} | {c.get('guid')}")
@@ -252,7 +256,8 @@ ATS_HOSTS = [("greenhouse", r"greenhouse\.io"), ("ashby", r"ashbyhq\.com"), ("le
              ("icims", r"icims\.com"), ("oracle", r"oraclecloud\.com"), ("smartrecruiters", r"smartrecruiters\.com"), ("ultipro", r"ultipro\.com|ukg"),
              ("jobvite", r"jobvite\.com"), ("taleo", r"taleo\.net"), ("successfactors", r"successfactors|sapsf"), ("workable", r"workable\.com"),
              ("bamboohr", r"bamboohr\.com"), ("paylocity", r"paylocity\.com"), ("paycor", r"paycor\.com"), ("adp", r"adp\.com"), ("eightfold", r"eightfold\.ai"),
-             ("phenom", r"phenompeople|phenom\.com"), ("avature", r"avature\.net"), ("rippling", r"rippling\.com"), ("dayforce", r"dayforcehcm\.com")]
+             ("phenom", r"phenompeople|phenom\.com"), ("avature", r"avature\.net"), ("rippling", r"rippling\.com"), ("dayforce", r"dayforcehcm\.com"),
+             ("comeet", r"comeet\.(com|co)"), ("teamtailor", r"teamtailor\.com"), ("pinpoint", r"pinpointhq\.com"), ("recruitee", r"recruitee\.com")]
 def ats_of(u):
     h = (urllib.parse.urlsplit(u).hostname or "") + urllib.parse.urlsplit(u).path
     return next((a for a, rx in ATS_HOSTS if re.search(rx, h, re.I)), "employer site")
@@ -264,13 +269,14 @@ def gh_job(board, jid):
     t = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(board))}/jobs/{jid}", cache_h=CACHE_H, gap=3.0)
     try: return json.loads(t) if t else None
     except Exception: return None
+PUB = {}
 def resolve(co, u):
     """(route, ats, posting url, note) for the employer apply URL u read from the Dice page."""
     if not u: return "apply_myself", "dice", "", "Easy Apply / e-mail only on Dice (no employer link on the page)"
     inner = re.search(r"(?<=[?;&=/])(https?(?::|%3A)(?://|%2F%2F)[^\s\"']+)", u[8:], re.I) if TRACKER.search(urllib.parse.urlsplit(u).hostname or "") else None
     if inner:   # an ad / tracking wrapper (e.g. ad.doubleclick.net/...;j?https://employer/...): take the employer URL it carries, without following it
         v = urllib.parse.unquote(inner.group(1)); sp = urllib.parse.urlsplit(v)
-        q = [(k, x) for k, x in urllib.parse.parse_qsl(sp.query) if not re.match(r"utm_|source$|src$|gh_src$|ref$|campaign", k, re.I)]
+        q = [(k, x) for k, x in urllib.parse.parse_qsl(sp.query) if not re.match(r"utm_|source$|src$|gh_src$|ref$|ss$|cid$|campaign", k, re.I)]
         u = urllib.parse.urlunsplit((sp.scheme, sp.netloc, sp.path, urllib.parse.urlencode(q), ""))
     if TRACKER.search(urllib.parse.urlsplit(u).hostname or "") or re.search(r"[?&](redirect|url|dest)=http", u, re.I):
         return "apply_myself", "employer site", "", f"employer link is a tracking redirect ({urllib.parse.urlsplit(u).hostname}); not followed"
@@ -281,7 +287,8 @@ def resolve(co, u):
         if board and jid:
             d = gh_job(board, jid)
             if d and str(d.get("id")) == str(jid):
-                return "greenhouse_bot", "greenhouse", f"https://job-boards.greenhouse.io/{board}/jobs/{jid}", f"Greenhouse {board}/{jid} confirmed open (first published {str(d.get('first_published') or d.get('updated_at') or '')[:10]})"
+                PUB[f"{board}/{jid}"] = str(d.get("first_published") or d.get("updated_at") or "")[:10]   # the employer ATS publish date (LANES.md)
+                return "greenhouse_bot", "greenhouse", f"https://job-boards.greenhouse.io/{board}/jobs/{jid}", f"Greenhouse {board}/{jid} confirmed open (first published {PUB[f'{board}/{jid}']})"
             return "apply_myself", "greenhouse", u, f"Greenhouse link {board}/{jid} not confirmed on the boards API"
         return "apply_myself", "greenhouse", u, f"Greenhouse job id on the company site; board not known (gh_jid={q.get('gh_jid')})"
     if a in ("ashby", "lever"):
@@ -304,7 +311,8 @@ for x in kept[:DETAIL] if DETAIL else []:
     pmax = val.get("maxValue") if isinstance(val, dict) else None
     if pmax and (unit in ("HOUR", "DAY", "WEEK") or float(pmax) < 1000): c["_screen"] = "detail: hourly / contract pay"; continue
     if pmax and unit == "MONTH": pmax = float(pmax) * 12
-    pm = float(pmax) if pmax else (pay_of(c.get("salary"))[0] or ns["pay_max"](desc))
+    pd = ns["pay_max"](desc); pd = pd if pd and pd >= 50000 else None   # a "$1,500 stipend" is not the salary
+    pm = float(pmax) if pmax else (pay_of(c.get("salary"))[0] or pd)
     if pm and pm < 180000: c["_screen"] = f"detail: pay below floor ({pm:,.0f})"; continue
     lr = jp.get("applicantLocationRequirements") or []; lr = lr if isinstance(lr, list) else [lr]
     jl = jp.get("jobLocation") or []; jl = jl if isinstance(jl, list) else [jl]
@@ -323,7 +331,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     c["_screen"] = "row: " + route
     rows.append({"route": route, "ats": ats, "company": co, "title": ti, "url": post if route != "apply_myself" else c["detailsPageUrl"],
                  "apply_url": post if route == "apply_myself" and post else "", "location": loc, "pay": pay,
-                 "posted": (jp.get("datePosted") or c.get("postedDate") or "")[:10], "level": g.level(ti),
+                 "posted": (PUB.get(post.split("greenhouse.io/")[-1].replace("/jobs/", "/"), "") if route == "greenhouse_bot" else "") or (jp.get("datePosted") or c.get("postedDate") or "")[:10], "level": g.level(ti),
                  "note": f"Dice {c.get('postedDate','')[:16]}Z ({c.get('employerType')}, {c.get('employmentType')}); {rn}. Dice listing: {c['detailsPageUrl']}",
                  "dice_url": c["detailsPageUrl"], "jd": desc[:1500]})
 rows.sort(key=lambda r: (ORDER.get(r["level"], 9), r["company"]))
