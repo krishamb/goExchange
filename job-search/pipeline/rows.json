@@ -24730,5 +24730,57 @@
   "id": "10c83ae98c25",
   "added": "2026-12-04T20:25:51Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Localize",
+  "title": "Senior Full Stack Product Engineer",
+  "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "feed_page": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+  "id": "a0a2aabd30cc",
+  "added": "2026-12-04T20:42:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Lemon.io",
+  "title": "Senior .NET Developer",
+  "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+  "apply_url": "",
+  "note": "feeds fd1204u",
+  "dropped": "hand review 2026-12-04: freelance / contract marketplace (staffing rule)",
+  "id": "733a540d42bf",
+  "added": "2026-12-04T20:42:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Wrike",
+  "title": "Strategic Client Architect",
+  "url": "https://job-boards.greenhouse.io/wrike/jobs/4760767005",
+  "apply_url": "",
+  "note": "feeds fd1204u",
+  "dropped": "hand review 2026-12-04: client-facing architect (pre-sales / solutions)",
+  "id": "0385b613f320",
+  "added": "2026-12-04T20:42:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Bounteous",
+  "title": "Director, Data Strategy",
+  "url": "https://jobs.lever.co/bounteous/a7653725-c8eb-4ac4-af01-eb3ab5eedcad",
+  "apply_url": "",
+  "note": "feeds fd1204u",
+  "dropped": "hand review 2026-12-04: digital consultancy (consulting rule)",
+  "id": "198f67810e8f",
+  "added": "2026-12-04T20:42:00Z",
+  "sent": []
  }
 ]
