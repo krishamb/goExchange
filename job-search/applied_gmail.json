@@ -5758,12 +5758,15 @@
    "name": "Datavant",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-04"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
-   "roles": [],
+   "roles": [
+    "Senior Machine Learning Platform Engineer"
+   ],
    "status": "rejected 2026-10-01 (Staff ML Platform Engineer): reviewed applications; decided not to proceed; rejected 2026-10-04 (Staff ML Platform Engineer): reviewed applications; decided not to proceed (second notice)"
   },
   "datavant2": {
@@ -13475,13 +13478,15 @@
     "2026-10-10",
     "2026-10-13",
     "2026-10-16",
-    "2026-10-19"
+    "2026-10-19",
+    "2026-12-04"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Principal ML Solutions Architect - Token Factory",
     "Senior Customer AI Engineer - Token Factory",
-    "Senior SWE (Search) - Platform"
+    "Senior SWE (Search) - Platform",
+    "Field CTO, Financial Services AI Infrastructure"
    ],
    "via": "2026-10-19: greenhouse (Gmail confirmation 05:02Z; role not named in the email)",
    "status": "rejected 2026-10-21 (Senior SWE (Search) - Platform; role recorded from the rejection email); rejected 2026-10-21 (Senior SWE (Search) - Platform; role recorded from the rejection email); rejected 2026-10-22 (Solutions Architect, Enterprise)"
