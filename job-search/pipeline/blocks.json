@@ -66,10 +66,10 @@
   "at": "2026-11-30T08:18:13Z"
  },
  "boards-api.greenhouse.io": {
-  "until": 1796158319,
+  "until": 1796499858.740728,
   "code": 429,
-  "at": "2026-11-30T20:51:59Z",
-  "note": "429 to the Greenhouse board-discovery agent (47th probe) at 20:51:59Z; this API host paused 24 h"
+  "at": "2026-12-04T19:44:18Z",
+  "note": "429 to the main session's form check (grafanalabs job) while the legal-AI lane was listing boards and after the 19:39Z sweep; boards-api paused 24 h (sweeps and form checks stop; the bot's job-boards.greenhouse.io is a different host)"
  },
  "www.genesys.com": {
   "until": 1796158320,
