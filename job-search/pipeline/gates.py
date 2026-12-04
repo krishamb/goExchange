@@ -161,7 +161,7 @@ def _board_match(d, ti):
             except Exception: pub = None
             return j.get("jobUrl") or j.get("hostedUrl") or j.get("absolute_url") or "", pub
     return "", None
-NEVER_READ_BOARDS = {"greenhouse": {"seatgeek"}}   # RULES.md: never read these boards (2026-12-01: a Getro import had re-added seatgeek)
+NEVER_READ_BOARDS = {"greenhouse": {"seatgeek", "spacexglobal"}}   # RULES.md: never read these boards (2026-12-01: a Getro import had re-added seatgeek)
 
 def add_board(a, slug):
     """Add a board found outside boards.json (merge-on-write) and mark it in boards_added.json (no old-pipeline cutoff)."""
