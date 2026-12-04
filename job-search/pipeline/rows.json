@@ -20117,7 +20117,7 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "C3 AI",
   "title": "Senior Forward Deployed Engineer (Redwood City)",
@@ -20127,9 +20127,8 @@
   "pay": "USD 152,000.00 - 180,000.00 per year",
   "posted": "2026-11-30",
   "level": "senior",
-  "note": "Greenhouse c3iot/8965753002 confirmed open by a single lookup (the Dice link is c3.ai ?gh_jid=8965753002; board 'c3iot' is not in boards.json), first published 2026-11-30. Customer-site travel at least 60%, otherwise on-site at the Redwood City HQ; $152,000 - $180,000 (maximum at the floor). On Dice 2026-12-02T21:10: https://www.dice.com/job-detail/b689e54a-e52c-4e71-8313-4e81d25f32f4.",
+  "note": "Greenhouse c3iot/8965753002 confirmed open by a single lookup (the Dice link is c3.ai ?gh_jid=8965753002; board 'c3iot' is not in boards.json), first published 2026-11-30. Customer-site travel at least 60%, otherwise on-site at the Redwood City HQ; $152,000 - $180,000 (maximum at the floor). On Dice 2026-12-02T21:10: https://www.dice.com/job-detail/b689e54a-e52c-4e71-8313-4e81d25f32f4.; the Greenhouse form's required School dropdown returns no options for University of Madras (or Other) to the bot - pick it yourself",
   "dice_url": "https://www.dice.com/job-detail/b689e54a-e52c-4e71-8313-4e81d25f32f4",
-  "dropped": "2026-12-03: sent to the cloud Greenhouse bot (not a file row)",
   "id": "be8d08848e73",
   "added": "2026-12-04T00:07:46Z",
   "sent": []
