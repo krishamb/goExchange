@@ -19097,10 +19097,11 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Solutions Architect, AI",
-    "Engineering Manager, Stream Analytics"
+    "Engineering Manager, Stream Analytics",
+    "Engineering Manager, Self Serve Direct Onboarding"
    ]
   },
   "strivacity": {
@@ -21326,7 +21327,7 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 10,
+   "count": 11,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
     "Senior Backend Engineer - Intercom",
@@ -21336,7 +21337,8 @@
     "Senior Software Engineer, Data Platform",
     "Software Engineering Manager - Alarms",
     "Senior Backend Engineer",
-    "Senior Backend Engineer - Device Platform"
+    "Senior Backend Engineer - Device Platform",
+    "Engineering Manager, Access Control"
    ]
   },
   "versana": {
