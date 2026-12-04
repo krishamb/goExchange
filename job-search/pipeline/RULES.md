@@ -252,3 +252,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   unless a newer applicant rule overrides it (2026-12-03: "a rejection blocks only that role" re-opened CoreWeave's
   other roles). 2026-12-03 ~22:13Z: a batch launched from dropped bot_hold rows was stopped before any submission;
   May Mobility "Lead ML Engineer - Mapping" (AV mapping, autonomy-adjacent) had gone out at ~21:20Z without this review.
+- 2026-12-04 ~00:05Z bot fix (tools/apply.py pick): with no answers.json, ANS.get("why_us","") is "", so EVERY rule
+  whose value was empty (zip / postal code - the profile has no zip -, name pronunciation, some free-text rules) matched
+  the why-us check and was filled with the "I want to join <company> as <title> because ..." paragraph. 23 Dec 3
+  submissions carry that paragraph in a zip / postal / address field (Samsara x4, Veeam x4, Natera x3, Fivetran x2, Lyft x2,
+  SmithRx x2, BILL, ConnectWise, Dropbox, Orbis, Rubrik, Tailscale) and 7 in a name-pronunciation field. The why-us rules
+  now carry a sentinel value that pick() turns into the why paragraph; an empty value stays empty, so a required zip field
+  leaves the job unsubmitted until the applicant provides a zip code (profile.json "zip").
