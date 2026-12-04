@@ -141,5 +141,11 @@
   "code": 403,
   "at": "2026-12-03T23:47:58Z",
   "note": "Cloudflare JS challenge (403 'Just a moment...') on /company/pwc/jobs to the leadership lane agent (one request); host paused 24 h"
+ },
+ "lensa.com": {
+  "until": 1796430926.7033303,
+  "code": 403,
+  "at": "2026-12-04T00:35:26Z",
+  "note": "Cloudflare JS challenge (403 'Just a moment...', cf_chl_opt) on /talent/job-opportunities to the lensa lane agent (4th request: robots.txt 200, /team-lead-software-engineer-jobs-hiring-remote 404, /team-lead-software-engineer-jobs 404); host paused 24 h"
  }
 }
