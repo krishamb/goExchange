@@ -23459,5 +23459,35 @@
    "2026-12-04T05:00:50Z"
   ],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Principal Software Engineer and System Architect",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Principal%20Software%20Engineer%20and%20System%20Architect",
+  "location": "Santa Clara, CA",
+  "pay": "$262K - $500K+ (Ladders estimate)",
+  "posted": "2026-12-03 (alert)",
+  "note": "from a Ladders alert (Dec 3); NVIDIA careers search link (Workday - needs your Workday account); NVIDIA is on the no-limit list",
+  "id": "69b699c0b152",
+  "added": "2026-12-04T05:18:23Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Distinguished Engineer, End to End GPU AI Software Architect",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Distinguished%20Engineer%2C%20End%20to%20End%20GPU%20AI%20Software%20Architect",
+  "location": "Santa Clara, CA",
+  "pay": "",
+  "posted": "2026-12-03 (alert)",
+  "note": "from the same Ladders alert; company not named in the alert text, almost certainly NVIDIA (Santa Clara GPU AI software) - confirm on NVIDIA's careers site",
+  "id": "cd21b7328749",
+  "added": "2026-12-04T05:18:23Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
