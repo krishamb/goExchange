@@ -5671,12 +5671,14 @@
     "2026-09-29",
     "2026-09-30",
     "2026-11-22",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Field CTO - America Industries",
-    "Sr. Engineering Manager - Notebook Foundations"
+    "Sr. Engineering Manager - Notebook Foundations",
+    "Engineering Manager - Notebook Dataplane"
    ],
    "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application"
   },
@@ -12629,14 +12631,15 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
     "Senior Data Engineer",
     "Senior Software Engineer - Cards",
     "Senior Software Engineer - Investments",
-    "Engineering Manager - Payroll"
+    "Engineering Manager - Payroll",
+    "Engineering Manager - Bank Accounts"
    ]
   },
   "mercyships": {
