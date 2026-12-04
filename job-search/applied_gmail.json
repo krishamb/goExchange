@@ -537,7 +537,7 @@
     "2026-12-03",
     "2026-12-04"
    ],
-   "count": 8,
+   "count": 9,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -546,7 +546,8 @@
     "Staff Software Engineer, Backend (Identity Decisioning)",
     "Staff Software Engineer, Fullstack (Auth Experiences)",
     "Manager, Machine Learning Engineering",
-    "Senior Software Engineer, Fullstack (Capital Orchestration)"
+    "Senior Software Engineer, Fullstack (Capital Orchestration)",
+    "Staff Software Engineer, Full Stack (App Experience)"
    ],
    "status": "rejected 2026-10-02 (Staff Security Engineer, Enterprise AI): thanked for interest; not moving forward; rejected 2026-11-06 (Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences)): Affirm email: not moving forward (decline; applies only to this role); rejected 2026-11-24 (Staff Software Engineer, Backend (Search)): Gem email: not moving forward"
   },
@@ -13038,13 +13039,15 @@
     "2026-10-10",
     "2026-10-11",
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Principal AI Engineer",
     "Sr Software Engineer",
-    "Senior Software Engineer (Python) - Remote"
+    "Senior Software Engineer (Python) - Remote",
+    "Senior Director, AI Platform"
    ],
    "status": "rejected 2026-10-11"
   },
@@ -13613,13 +13616,15 @@
     "2026-09-29",
     "2026-10-16",
     "2026-11-06",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-04"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Sr. Software Engineer, Client Backend",
     "Principal Engineer, Secure AI Gateway",
-    "Sr. Director, DSPM Engineering"
+    "Sr. Director, DSPM Engineering",
+    "Sr. Manager, Engineering, Foundation Services"
    ]
   },
   "neubergerberman": {
