@@ -24228,5 +24228,41 @@
   "id": "6957945d614f",
   "added": "2026-12-04T19:08:40Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "JPMorganChase",
+  "title": "Sr Manager of Software Engineering",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812279",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (employer site); Palo Alto, CA (SF Bay Area); not stated. Oracle Recruiting Cloud: the form needs your ZIP code, so apply here yourself (or send the ZIP and the Oracle bot can). Source: leadership daily lane 2026-12-04.",
+  "id": "387194387140",
+  "added": "2026-12-04T19:11:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Strive Health",
+  "title": "Sr. Manager, Engineering",
+  "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4733523006",
+  "dropped": "hand review 2026-12-04: stated pay $130,000-$163,000, under the $180K floor",
+  "id": "d64127a8a7be",
+  "added": "2026-12-04T19:11:19Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Red Ventures",
+  "title": "AI Engineering Manager | Platform",
+  "url": "https://job-boards.greenhouse.io/redventures/jobs/8438626",
+  "dropped": "hand review 2026-12-04: hybrid (#LI-HYBRID) with no Bay Area office named; the form also requires a ZIP code",
+  "id": "4508f043605a",
+  "added": "2026-12-04T19:11:19Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
