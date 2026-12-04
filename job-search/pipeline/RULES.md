@@ -234,6 +234,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   The cap counts submitted bot reports (plus ledger evidence) over the last 45 days, not per day (apply.py
   applied_elsewhere, days=45): a company at 10 stays capped after midnight Pacific. 2026-12-04: Reddit (11) is capped; do not
   queue "retry after midnight" runs for a capped company. Raising the cap above 10 is the applicant's call.
+- 2026-12-04: Stack AV rejected bot-submitted applications twice (2026-11-18 and 2026-12-04: "detected LLM assistance ... require
+  candidates to personally apply"). tools/apply.py NO_BOT_CO skips Stack AV ("NOT SUBMITTED: this employer requires candidates to
+  apply personally"); its roles go to the applicant's Apply Myself file only. Add an employer to NO_BOT_CO when it says the same.
 - Batch runs: `python3 tools/apply.py batch <jobs.json> --submit --pace 10 25`. Tags are `<board>_<job id>` (the company key
   is the first token, so never a shared prefix); `level_rule: "relaxed ..."` lets level-unmarked titles through.
 - Background tasks stop at 2 hours: long batches run detached (setsid nohup) and log to <scratchpad>/gh_batch*.log.

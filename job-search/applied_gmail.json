@@ -1765,7 +1765,7 @@
     "Senior Staff Engineer, AI",
     "Staff Software Engineer, Realtime Sync Infrastructure"
    ],
-   "status": "rejected 2026-10-01 (Staff Software Engineer, AI Teammates): after careful review, decided not to move forward"
+   "status": "rejected 2026-10-01 (Staff Software Engineer, AI Teammates): after careful review, decided not to move forward; rejected 2026-12-04 (Senior Staff Engineer, AI): after careful review, decided not to move forward"
   },
   "asapp": {
    "name": "ASAPP",
@@ -4366,7 +4366,7 @@
     "Staff AI/ML Engineer",
     "Tech Lead Manager, Growth"
    ],
-   "status": "rejected 2026-10-20 (Staff AI/ML Engineer)"
+   "status": "rejected 2026-10-20 (Staff AI/ML Engineer); rejected 2026-12-04 (Tech Lead Manager, Growth): decided not to move forward"
   },
   "chimefinancial": {
    "name": "Chime Financial",
@@ -18979,7 +18979,7 @@
     "Senior Machine Learning Engineer, Static World",
     "Staff Full-Stack Software Engineer, Machine Learning Platform"
    ],
-   "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic"
+   "status": "rejected 2026-11-18 (Senior Staff Software Engineer, ML Training Infrastructure): declined because LLM assistance was detected; they require candidates to apply personally and invite a personal reapplic; rejected 2026-12-04 (role not named; a recent bot application): LLM assistance detected again; they require candidates to personally apply (bot now skips Stack AV; the applicant may reapply by hand via their job page)"
   },
   "stacklok": {
    "name": "Stacklok",
@@ -28888,7 +28888,8 @@
     "Enterprise Architect",
     "Sr. Forward Deployed Engineer",
     "Director \u2013 Forward Deployed Engineering"
-   ]
+   ],
+   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward"
   },
   "peregrine": {
    "name": "Peregrine Technologies",
