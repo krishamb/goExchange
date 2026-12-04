@@ -24718,5 +24718,17 @@
   "id": "a1e5016e76ce",
   "added": "2026-12-04T20:13:16Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Abridge",
+  "title": "Engineering Leader, GenAI",
+  "url": "https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d",
+  "apply_url": "",
+  "note": "Posted 2026-11-17 (ashby); SF Office (hybrid); $235K \u2013 $320K \u2022 Offers Equity. Applicant-named list of 33 AI companies (2026-12-04, any posting age); Ashby board 'abridge'; gates ok (GATES_NO_CAP); company already has 1 application(s) in the ledger, 0 in the last 45 days. Location re-read: SF office Mon/Wed/Fri hybrid (harvest's Bay Area test misses 'SF Office'). Hands-on engineering leader for the GenAI team (2+ yrs managing engineers). Ledger: Abridge was applied once 2026-10-05 and annotated 'removed by applicant' under the old one-application-per-company rule; gates do not block it. Source: applicant's AI-companies (international talent) list 2026-12-04.",
+  "id": "10c83ae98c25",
+  "added": "2026-12-04T20:25:51Z",
+  "sent": []
  }
 ]

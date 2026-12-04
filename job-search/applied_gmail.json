@@ -433,7 +433,10 @@
   "addepar1": {
    "company": "addepar1",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "aliases": [
+    "Addepar"
+   ]
   },
   "adeia": {
    "company": "adeia",
@@ -1489,6 +1492,9 @@
    "via": "ashby browser run (part 1)",
    "roles": [
     "Senior Software Engineer - Data Engine"
+   ],
+   "aliases": [
+    "Applied Intuition"
    ]
   },
   "applovin": {
@@ -2528,7 +2534,10 @@
   "bamboohr17": {
    "company": "bamboohr17",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "aliases": [
+    "BambooHR"
+   ]
   },
   "bankrate": {
    "name": "bankrate",
@@ -5782,7 +5791,10 @@
   "datavant2": {
    "company": "datavant2",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "aliases": [
+    "Datavant"
+   ]
   },
   "datavations": {
    "name": "Datavations",
@@ -6130,7 +6142,10 @@
   "digitalocean98": {
    "company": "digitalocean98",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "aliases": [
+    "DigitalOcean"
+   ]
   },
   "digitalturbine": {
    "company": "Digital Turbine",
@@ -27818,6 +27833,9 @@
    "count": 1,
    "roles": [
     "Staff Machine Learning Engineer, Evaluations"
+   ],
+   "aliases": [
+    "ASAPP"
    ]
   },
   "render": {
