@@ -5394,14 +5394,16 @@
    "dates": [
     "2026-10-16",
     "2026-10-31",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-12-03"
    ],
    "roles": [
     "Sr Software Engineer, Stream Integrations",
     "Staff Software Engineer, Agentic Tools",
-    "Sr Mgr, Software Engineering (Cribl Detect)"
+    "Sr Mgr, Software Engineering (Cribl Detect)",
+    "Staff Software Engineer, Control Plane"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-11-20 (Sr Mgr, Software Engineering (Cribl Detect)): Talent partner email: decided not to move forward"
   },
   "crossriver": {
@@ -10424,13 +10426,15 @@
    "dates": [
     "2026-10-05",
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-03"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer II, Ads Data Solutions Engineering",
     "Director, AI Solutions Strategy & Planning",
-    "Engineering Manager, Site Reliability"
+    "Engineering Manager, Site Reliability",
+    "Senior Staff Software Engineer, AI Productivity"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward",
    "rejected": true
@@ -20975,13 +20979,15 @@
    "name": "Upstart",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Senior Engineering Manager, Servicing"
+    "Senior Engineering Manager, Servicing",
+    "Principal Engineer, LLM"
    ],
    "status": "rejected 2026-10-27 (Senior Engineering Manager, Servicing): the role went to a candidate already in final rounds"
   },
@@ -22479,11 +22485,13 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Senior Software Engineer, Provider Engagement",
     "Senior Platform Engineering Manager",
-    "Staff Software Engineer, Marketplace Acquisition"
+    "Staff Software Engineer, Marketplace Acquisition",
+    "Staff Software Engineer, Care Access Network",
+    "Staff Software Engineer, Appointment Management"
    ],
    "status": "rejected 2026-10-23 (Zocdoc application)"
   },
