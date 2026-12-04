@@ -227,6 +227,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - "No rule. Apply to all 65 Roles minus 14 i had already applied" / "Do not apply to companies that rejected me for same role.
   Other roles fine" / "I need at least 100 greenhouse jobs": runs use `MAX_PER_COMPANY=10 SAME_LEVEL_OK=1` (no
   one-per-level rule; the same role twice is still blocked) and gates.py `GATES_NO_CAP=1`; a rejection blocks only that role.
+  The cap counts submitted bot reports (plus ledger evidence) over the last 45 days, not per day (apply.py
+  applied_elsewhere, days=45): a company at 10 stays capped after midnight Pacific. 2026-12-04: Reddit (11) is capped; do not
+  queue "retry after midnight" runs for a capped company. Raising the cap above 10 is the applicant's call.
 - Batch runs: `python3 tools/apply.py batch <jobs.json> --submit --pace 10 25`. Tags are `<board>_<job id>` (the company key
   is the first token, so never a shared prefix); `level_rule: "relaxed ..."` lets level-unmarked titles through.
 - Background tasks stop at 2 hours: long batches run detached (setsid nohup) and log to <scratchpad>/gh_batch*.log.
