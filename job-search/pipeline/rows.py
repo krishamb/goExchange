@@ -112,9 +112,14 @@ def main():
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         if os.environ.get("ROWS_NO_ONECLICK"): pick = [x for x in pick if x["route"] != "one_click"]   # Ashby / Lever go out on Click Run pages (rows_clickrun.py), not as links
         import glob, re
+        def _bot_failed(tag):   # 2026-12-04: a role the bot tried and could not submit (cap, ZIP, a question only the applicant can answer) IS listed
+            try: r = json.load(open(os.path.join(SC, "f", "out", f"{tag}_report.json")))
+            except Exception: return False   # no report yet: the bot still has it
+            res = r.get("result") or ""
+            return not r.get("submitted") and not res.startswith("ALREADY") and "ALREADY SUBMITTED" not in res
         _bot = set()   # 2026-12-03: the cloud Greenhouse bot is back (applicant re-uploaded the files): roles in its batches are not listed for the applicant
         for _f in glob.glob(os.path.join(SC, "gh_batch_*.json")):
-            try: _bot |= {m.group(1) for j in json.load(open(_f)) for m in [re.search(r"/jobs/(\d{5,})", j.get("url") or "")] if m}
+            try: _bot |= {m.group(1) for j in json.load(open(_f)) for m in [re.search(r"/jobs/(\d{5,})", j.get("url") or "")] if m and not _bot_failed(j.get("tag"))}
             except Exception: pass
         def _gid(x):
             m = re.search(r"(?:/jobs/|gh_jid=|[?&]token=)(\d{5,})", (x.get("url") or "") + " " + (x.get("apply_url") or ""))
