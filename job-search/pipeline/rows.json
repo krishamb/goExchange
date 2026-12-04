@@ -24300,5 +24300,65 @@
   "id": "c2ab7e17fcb0",
   "added": "2026-12-04T19:49:43Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ivo",
+  "title": "Staff Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/ivo-inc/8db33da6-f6d4-4f69-adc2-5779e98a25a3",
+  "apply_url": "",
+  "note": "Posted 2026-08-12 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
+  "id": "f970772bc093",
+  "added": "2026-12-04T20:03:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ivo",
+  "title": "Staff Software Engineer, Fullstack",
+  "url": "https://jobs.ashbyhq.com/ivo-inc/dbd2c216-a206-42db-93dd-422323935b4e",
+  "apply_url": "",
+  "note": "Posted 2026-04-14 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
+  "id": "db71e1ccaf6d",
+  "added": "2026-12-04T20:03:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ivo",
+  "title": "Staff Software Engineer, Backend",
+  "url": "https://jobs.ashbyhq.com/ivo-inc/c57524a1-81a6-47bc-a8f7-6c898a893002",
+  "apply_url": "",
+  "note": "Posted 2026-04-14 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
+  "id": "17ea4ba26f02",
+  "added": "2026-12-04T20:03:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Norm Ai",
+  "title": "Senior Software Engineer \u2013 Norm Compliance",
+  "url": "https://jobs.ashbyhq.com/norm/0c70bd1b-2755-4c3d-8136-78d01ab5b9a1",
+  "apply_url": "",
+  "note": "Posted 2026-11-16 (ashby); US - Remote; $170,000 - $225,000 (base, from the posting text). Source: applicant's legal-AI company list 2026-12-04.",
+  "id": "1f8b4961fcf9",
+  "added": "2026-12-04T20:03:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Conga",
+  "title": "Senior Technical Architect",
+  "url": "https://job-boards.greenhouse.io/conga/jobs/5285407007",
+  "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5285407007",
+  "note": "Greenhouse form requires a ZIP code, which isn't in your profile yet: apply here yourself (or send the ZIP and the bot will do it). Bot run 2026-12-04 stopped at 'Zip Code'; every other question was filled.",
+  "id": "19637b0b9cb3",
+  "added": "2026-12-04T20:05:52Z",
+  "sent": []
  }
 ]

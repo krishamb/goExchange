@@ -69,7 +69,7 @@
   "until": 1796499858.740728,
   "code": 429,
   "at": "2026-12-04T19:44:18Z",
-  "note": "429 to the main session's form check (grafanalabs job) while the legal-AI lane was listing boards and after the 19:39Z sweep; boards-api paused 24 h (sweeps and form checks stop; the bot's job-boards.greenhouse.io is a different host)"
+  "note": "429 to the main session's form check (grafanalabs job) at 19:44Z, a few minutes after the 19:39Z full sweep (4 workers, ~913 boards); the legal-AI lane had sent nothing to Greenhouse yet. boards-api paused 24 h (sweeps and form checks stop; the bot's job-boards.greenhouse.io is a different host)"
  },
  "www.genesys.com": {
   "until": 1796158320,
