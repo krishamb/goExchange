@@ -24264,5 +24264,17 @@
   "added": "2026-12-04T19:11:19Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Natera",
+  "title": "Sr Director, System Engineering",
+  "url": "https://job-boards.greenhouse.io/natera/jobs/6279869004",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (greenhouse); US Remote; pay not stated. Leads the systems-integration and test-automation team for Natera's oncology genomic-profiling software. The Greenhouse form requires a street address and postal code, which are not in your profile, so the bot cannot submit it (Natera declined your Senior Director of AI Diagnostics application today; this is a different role).",
+  "id": "43aa84218ecc",
+  "added": "2026-12-04T19:40:05Z",
+  "sent": []
  }
 ]
