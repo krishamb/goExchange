@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-04T13:29:22Z",
+ "updated": "2026-12-04T19:38:59Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -330,7 +330,7 @@
    "company": "Klaviyo",
    "aliases": [],
    "since": "2026-11-30",
-   "evidence": "Nov 30 (11:11 AM PT): recruiter invited a 30-minute recruiter phone screen for Senior Machine Learning Engineer; the applicant booked Wed Dec 2, 9:30-10:00 AM PT (video); Dec 2 (9:13 AM PT): the recruiter postponed the screen (technical issues); rescheduled to Fri Dec 4, 12:30-1:00 PM PT (updated invite sent 9:37 AM PT)"
+   "evidence": "Nov 30 (11:11 AM PT): recruiter invited a 30-minute recruiter phone screen for Senior Machine Learning Engineer; the applicant booked Wed Dec 2, 9:30-10:00 AM PT (video); Dec 2 (9:13 AM PT): the recruiter postponed the screen (technical issues); rescheduled to Fri Dec 4, 12:30-1:00 PM PT (updated invite sent 9:37 AM PT); Dec 4: the recruiter cancelled the 12:30 PM PT screen (technical difficulties) and asked for the applicant's availability early next week"
   },
   {
    "company": "Mesh",
@@ -340,6 +340,12 @@
    ],
    "since": "2026-12-04",
    "evidence": "interview invitation (Staff Backend Engineer): recruiter asked for availability via a Greenhouse scheduling link, Dec 4 5:18 AM PT"
+  },
+  {
+   "company": "TabaPay",
+   "aliases": [],
+   "since": "2026-12-04",
+   "evidence": "recruiter-screen availability request (Engineering Manager), Dec 4 11:23 AM PT: book via the recruiter's Calendly or the Greenhouse availability link"
   }
  ]
 }
