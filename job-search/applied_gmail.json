@@ -2840,11 +2840,13 @@
    "name": "BILL",
    "dates": [
     "2026-09-30",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Staff AI Security Engineer"
+    "Senior Staff AI Security Engineer",
+    "Staff Software Engineer - Card Issuing Platform"
    ],
    "status": "rejected 2026-11-16 (Staff Software Engineer): BILL email Nov 16: decided not to move forward"
   },
@@ -4335,11 +4337,13 @@
    "name": "Chime",
    "dates": [
     "2026-10-01",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff AI/ML Engineer"
+    "Staff AI/ML Engineer",
+    "Tech Lead Manager, Growth"
    ],
    "status": "rejected 2026-10-20 (Staff AI/ML Engineer)"
   },
@@ -12618,13 +12622,14 @@
     "2026-10-16",
     "2026-12-03"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
     "Senior Data Engineer",
     "Senior Software Engineer - Cards",
-    "Senior Software Engineer - Investments"
+    "Senior Software Engineer - Investments",
+    "Engineering Manager - Payroll"
    ]
   },
   "mercyships": {
@@ -15469,11 +15474,12 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Machine Learning Engineer, Shopping Ads",
     "Director, Engineering-Agentic Ads Business Platform",
-    "Staff Software Engineer, Ads Formats"
+    "Staff Software Engineer, Ads Formats",
+    "Principal Machine Learning Engineer, Ads Quality"
    ],
    "status": "rejected 2026-11-06 (Staff Machine Learning Engineer, Shopping Ads): Pinterest email: won't be moving forward (decline)"
   },
