@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-04T20:45Z",
+ "updated": "2026-12-04T22:45Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -339,7 +339,7 @@
     "meshconnect"
    ],
    "since": "2026-12-04",
-   "evidence": "interview invitation (Staff Backend Engineer): recruiter asked for availability via a Greenhouse scheduling link, Dec 4 5:18 AM PT"
+   "evidence": "interview invitation (Staff Backend Engineer): recruiter asked for availability via a Greenhouse scheduling link, Dec 4 5:18 AM PT; Dec 4 (2:04 PM PT): the applicant replied that they are looking for leadership roles, and an IC role would need to be remote and architect-level"
   },
   {
    "company": "TabaPay",
