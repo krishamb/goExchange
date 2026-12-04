@@ -5912,7 +5912,8 @@
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "2026-12-04: explicit level in the title (applicant 2026-10-16)"
  },
  {
   "route": "apply_myself",
@@ -9515,7 +9516,8 @@
    "2026-12-02T10:20:18Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "2026-12-04: explicit level in the title (applicant 2026-10-16)"
  },
  {
   "route": "apply_myself",
