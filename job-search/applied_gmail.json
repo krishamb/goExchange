@@ -4981,7 +4981,7 @@
     "Senior Full Stack Software Developer -FedRAMP",
     "Senior 3D & AI Systems Software Developer"
    ],
-   "status": "rejected 2026-10-04 (Engineering Manager - AutoReview): many applicants; moving forward with other candidates"
+   "status": "rejected 2026-10-04 (Engineering Manager - AutoReview): many applicants; moving forward with other candidates; rejected 2026-12-04 (Senior 3D & AI Systems Software Developer): CoLab email - not moving forward"
   },
   "collasysllc": {
    "name": "Collasys LLC",
@@ -15192,7 +15192,8 @@
     "Senior Software Engineer, Backend, Market Pricing",
     "Senior Software Engineer, Compensation Planning"
    ],
-   "count": 4
+   "count": 4,
+   "status": "rejected 2026-12-04 (Senior Software Engineer, Compensation Planning): Gem email - moving forward with other candidates"
   },
   "pax8": {
    "name": "Pax8",
@@ -18518,7 +18519,8 @@
    "roles": [
     "Senior Staff Software Engineer",
     "Senior Staff Data Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-04 (Senior Staff Data Engineer): SmithRx email - reapplication not considered (6-month wait after an earlier decision on this position); SmithRx allows at most 4 applications per 30 days"
   },
   "snap": {
    "company": "Snap",

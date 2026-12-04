@@ -62,7 +62,7 @@ def _never():
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca", re.I)   # applicant 2026-11-25
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
-APP_LIMIT = re.compile(r"\brobinhood\b", re.I)   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit
+APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b", re.I)   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit; 2026-12-04: SmithRx (max 4 applications per 30 days, 6-month wait per position; drop it from here after 2027-01-03)
 
 ROWS = os.path.join(HERE, "rows.json")
 def queued():
