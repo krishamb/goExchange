@@ -2439,16 +2439,19 @@
    "dates": [
     "2026-10-09",
     "2026-10-23",
-    "2026-10-24"
+    "2026-10-24",
+    "2026-12-04"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Managing Director \u2013 Enterprise Architecture, Data & AI Governance",
     "Principal Platform Engineer - Integrations",
     "Head of Data & AI Platform",
-    "Head of Agent Engineering (applicant via Indeed, 2026-10-23 22:47 PT)"
+    "Head of Agent Engineering (applicant via Indeed, 2026-10-23 22:47 PT)",
+    "Head of AI Engineering"
    ],
-   "status": "Baker Tilly US = Baker Tilly (same employer, bakertilly.wd5 Workday); 3 bot applications (director, staff, exec) + the applicant's own Indeed application (Head of Agent Engineering, Oct 23): cap reached; Workday \"Thank You For Applying\" 2026-10-24 08:11Z (role not stated; most likely the Indeed Head of Agent Engineering application arriving in Workday)"
+   "status": "Baker Tilly US = Baker Tilly (same employer, bakertilly.wd5 Workday); 3 bot applications (director, staff, exec) + the applicant's own Indeed application (Head of Agent Engineering, Oct 23): cap reached; Workday \"Thank You For Applying\" 2026-10-24 08:11Z (role not stated; most likely the Indeed Head of Agent Engineering application arriving in Workday)",
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "bakertillycanada": {
    "name": "Baker Tilly Canada",
@@ -3793,14 +3796,16 @@
    "via": "workday-cloud",
    "dates": [
     "2026-10-15",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-04"
    ],
    "roles": [
     "Full- stack Engineer 5 - Capital One Shopping Tech (Categories Team) (Remote - Eligible)",
     "Machine Learning Engineer 5 (Senior Manager, IC)",
-    "Director AI Engineer"
+    "Director AI Engineer",
+    "Director, Full-stack Engineer - Shopping (Remote-eligible)"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-11-20 (Machine Learning Engineer 5 (R1004465)): Nov 20 (12:32 AM PT): Workday email - moving forward with other candidates"
   },
   "capy": {
@@ -4447,7 +4452,14 @@
   "citi": {
    "company": "Citi",
    "first": "2026-10-01",
-   "via": "workday-cloud"
+   "via": "workday-cloud",
+   "dates": [
+    "2026-12-04"
+   ],
+   "roles": [
+    "Public Cloud Services \u2013 Engineering Manager - SVP"
+   ],
+   "count": 1
   },
   "citizant": {
    "name": "Citizant",
@@ -12212,7 +12224,14 @@
   "magnitudesoftware": {
    "company": "Magnitude Software",
    "first": "2026-10-01",
-   "via": "workday-cloud"
+   "via": "workday-cloud",
+   "dates": [
+    "2026-12-04"
+   ],
+   "roles": [
+    "Vice President, Engineering, EPM"
+   ],
+   "count": 1
   },
   "mahway": {
    "company": "mahway",
@@ -12318,12 +12337,15 @@
    "name": "Mastercard",
    "dates": [
     "2026-09-30",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-04"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, Product Management - Tokenized Deposits"
-   ]
+    "Director, Product Management - Tokenized Deposits",
+    "Vice President, Software Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "matchgroup": {
    "name": "Match Group",
@@ -16715,7 +16737,14 @@
    "aliases": [
     "kcura",
     "Relativity (kCura)"
-   ]
+   ],
+   "dates": [
+    "2026-12-04"
+   ],
+   "roles": [
+    "Senior Director, Engineering - AI & Extensibility"
+   ],
+   "count": 1
   },
   "relic": {
    "company": "relic",
@@ -17393,15 +17422,17 @@
     "2026-10-15",
     "2026-10-16",
     "2026-10-29",
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-04"
    ],
    "roles": [
     "LMTS (Lead Member of Technical Staff)",
     "Senior Manager - Software Engineering",
     "Senior Software Engineer- Infrastructure & Distributed Systems",
-    "Director, Software Engineering"
+    "Director, Software Engineering",
+    "Head of Technology and AI Innovation - Life Sciences"
    ],
-   "count": 4,
+   "count": 5,
    "aliases": [
     "MuleSoft",
     "MuleSoft (Salesforce)",
@@ -20473,12 +20504,15 @@
   "transamerica": {
    "name": "Transamerica",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-04"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Head of Life and Annuities Technology"
-   ]
+    "Head of Life and Annuities Technology",
+    "Senior Director, Software Engineering - AI Assisted Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "transunion": {
    "name": "TransUnion",
@@ -21120,9 +21154,14 @@
   "vantora": {
    "name": "Vantora",
    "dates": [
-    "2026-10-11"
+    "2026-10-11",
+    "2026-12-04"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Head of Engineering - Claims Intelligence"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "varsitybrands": {
    "name": "Varsity Brands",
@@ -23649,12 +23688,15 @@
   "r1rcm": {
    "name": "R1 RCM",
    "dates": [
-    "2026-10-30"
+    "2026-10-30",
+    "2026-12-04"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer - R37 (Platform Engineering)"
-   ]
+    "Staff Software Engineer - R37 (Platform Engineering)",
+    "VP, Data Integration"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "payolisolar": {
    "name": "Payoli Solar",
@@ -24409,12 +24451,15 @@
   "jpmorganchase": {
    "name": "JPMorganChase",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-04"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Vice President - Senior Lead Architect | Card Present"
-   ]
+    "Vice President - Senior Lead Architect | Card Present",
+    "Sr Director of Software Engineering- Corporate Storage"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "stand": {
    "name": "Stand",
@@ -24631,12 +24676,15 @@
   "leidos": {
    "name": "Leidos",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-04"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "SVP, Chief Technology Officer, Homeland Sector"
-   ]
+    "SVP, Chief Technology Officer, Homeland Sector",
+    "Senior Director, Data and AI"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   },
   "siriusxm": {
    "name": "SiriusXM",
@@ -29046,6 +29094,413 @@
     "Enterprise Architect - Chief Architect for Agentic Delivery"
    ],
    "via": "Workable confirmation (applicant)"
+  },
+  "alfa": {
+   "name": "Alfa AI",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "CTO"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "cincinnatichildrens": {
+   "name": "Cincinnati Children's",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "SVP - Chief AI Officer"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "digitalharborfoundation": {
+   "name": "Digital Harbor Foundation",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "exante": {
+   "name": "EXANTE",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "ghost": {
+   "name": "Ghost AI",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "high5games": {
+   "name": "High 5 Games",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Technology & Chief Architect"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "xnurta": {
+   "name": "Xnurta",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer \u2014 AI Systems & Agentic Intelligence"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "billd": {
+   "name": "Billd",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "cleverrealestate": {
+   "name": "Clever Real Estate",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "corcentric": {
+   "name": "Corcentric",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "SVP, Technology"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "econolite": {
+   "name": "Econolite",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President, Software Development"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "fuseenergy": {
+   "name": "Fuse Energy",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "greenboxcapital": {
+   "name": "Greenbox Capital",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President, Technology"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "hyperion": {
+   "name": "Hyperion Group",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "SVP of Data Management"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "m3usamdlinx": {
+   "name": "M3 USA (MDLinx)",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President, Technology and Product (Remote)"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "pods": {
+   "name": "PODS",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP - Native AI Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "secondfront": {
+   "name": "Second Front",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "shipwell": {
+   "name": "Shipwell",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "simx": {
+   "name": "SimX",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "voyafinancial": {
+   "name": "Voya Financial",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "SVP, Enterprise AI & Automation Platforms"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "autzu": {
+   "name": "Autzu",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "axisaxiscapital": {
+   "name": "AXIS (AXIS Capital)",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Applied Science and AI Delivery"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "barclays": {
+   "name": "Barclays",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of US Securities Settlements Technology"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "canyoncode": {
+   "name": "Canyon Code",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Enterprise AI"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "gridcare": {
+   "name": "GridCARE",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Software Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "omvrti": {
+   "name": "OmVrti.ai",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Engineering & AI at OmVrti.ai"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "statestreet": {
+   "name": "State Street",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Engineering Manager, Head of Data & Info Delivery Platform, MD"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "supportiv": {
+   "name": "Supportiv",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Product and Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "wearise": {
+   "name": "We Arise AI",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "cotiviti": {
+   "name": "Cotiviti",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director Software Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "oncoursehomesolutions": {
+   "name": "Oncourse Home Solutions",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director - Platform Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "onsemi": {
+   "name": "onsemi",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director, AI NPD Platforms & Engineering Intelligence"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "ypo": {
+   "name": "YPO",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr. Director of Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "aegon": {
+   "name": "Aegon",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Software Engineering - Life Insurance"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "authoritybrands": {
+   "name": "Authority Brands Inc.",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Director Principal Data Architect"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "avalonhealthcaresolutions": {
+   "name": "Avalon Healthcare Solutions",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Software Engineering"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
+  },
+  "bny": {
+   "name": "BNY",
+   "dates": [
+    "2026-12-04"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Engineering Group Leader"
+   ],
+   "via": "applicant (Apply Myself list, 2026-12-04)"
   }
  }
 }
