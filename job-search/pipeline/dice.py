@@ -23,7 +23,8 @@ sends it nothing more. Pages are cached in <scratchpad>/dice_cache for DICE_CACH
 Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3 Days / Last 7 Days is chosen to cover it and
 the cards are then cut to the window), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
 DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
-dropped on hand review, DICE_SEARCHES (default remote,bay), DICE_EASY (default false: Easy Apply listings left out; on
+dropped on hand review, DICE_KEEP '|'-separated job guids restored on hand review (they skip the title, staffing-name and
+recruiter-account card rules only), DICE_SEARCHES (default remote,bay), DICE_EASY (default false: Easy Apply listings left out; on
 2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops), DICE_GH_LOOKUP (default 1; 0 = no
 Greenhouse request at all: greenhouse_bot rows carry the board / id built from the employer link and boards.json, unconfirmed,
 for lanes whose Greenhouse checks the main session runs). Listing results are not sorted by
@@ -44,9 +45,10 @@ MAXREQ = int(os.environ.get("DICE_MAX", "40"))
 DETAIL = int(os.environ.get("DICE_DETAIL", "25"))
 CACHE_H = float(os.environ.get("DICE_CACHE_H", "8"))
 DROP = {x.strip().lower() for x in os.environ.get("DICE_DROP", "").split("|") if x.strip()}
+KEEP = {x.strip().lower() for x in os.environ.get("DICE_KEEP", "").split("|") if x.strip()}   # 2026-12-04: job guids restored on hand review (a title / name / account-type rule misfired: "Engineering Manager - Payroll", Ripple's "Recruiter" account)
 SEARCH_KINDS = [x for x in os.environ.get("DICE_SEARCHES", "remote,bay").split(",") if x]
 GH_LOOKUP = os.environ.get("DICE_GH_LOOKUP", "1") != "0"   # 2026-12-04: "0" sends no Greenhouse request (lanes whose Greenhouse checks the main session runs)
-EASY = os.environ.get("DICE_EASY", "false")   # "false": leave out Dice Easy Apply listings (mostly staffing shops; applying needs the applicant's Dice login); "any": keep them
+EASY = os.environ.get("DICE_EASY", "false")   # "false": leave out Dice Easy Apply listings (mostly staffing shops; applying needs the applicant's Dice login); "any": keep them; "only": Easy Apply listings alone (2026-12-04, to look for direct employers among them)
 CACHE = os.path.join(SC, "dice_cache"); os.makedirs(CACHE, exist_ok=True)
 for d in ("lanes", "harvest"): os.makedirs(os.path.join(SC, d), exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -184,7 +186,7 @@ BAYLOC = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("
           ("locationPrecision", "City"), ("adminDistrictCode", "CA"), ("radius", "50"), ("radiusUnit", "mi"), ("includeRemote", "false")]
 SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC}
 def list_url(kind, page):
-    ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME")] + ([("filters.easyApply", "false")] if EASY == "false" else []) + [("page", str(page)), ("pageSize", "100")]
+    ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME")] + ([("filters.easyApply", "false")] if EASY == "false" else [("filters.easyApply", "true")] if EASY == "only" else []) + [("page", str(page)), ("pageSize", "100")]
     assert all(k != "q" for k, _ in ps)     # robots.txt: no keyword searches
     return "https://www.dice.com/jobs?" + urllib.parse.urlencode(ps)
 
@@ -219,13 +221,14 @@ def screen(c, kept):
     if not pt or NOW - pt > HOURS * 3600: return f"posted more than {HOURS:g} h ago"
     et = c.get("employmentType") or ""
     if re.search(r"third party|contract|part-time|temporary", et, re.I) or not re.search(r"full-time", et, re.I): return f"employment type ({et})"
-    if not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t): return "title"
-    if ITX.search(t): return "title (IT / enterprise apps)"
-    if DICE_NO.search(t): return "title (not a software role)"
+    if (c.get("guid") or "").lower() not in KEEP:   # DICE_KEEP: restored on hand review; posting age, terms, location, pay and gates still apply
+        if not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t): return "title"
+        if ITX.search(t): return "title (IT / enterprise apps)"
+        if DICE_NO.search(t): return "title (not a software role)"
+        real = bool(REAL.search(co))
+        if not real and (ns["STAFF"].search(co) or STAFF2.search(co) or STAFF3.search(co)): return "staffing / IT consultancy name"
+        if not real and c.get("employerType") == "Recruiter": return "recruiter account (not a known direct employer)"
     if TERMS.search(t): return "title (contract / W2 / visa terms)"
-    real = bool(REAL.search(co))
-    if not real and (ns["STAFF"].search(co) or STAFF2.search(co) or STAFF3.search(co)): return "staffing / IT consultancy name"
-    if not real and c.get("employerType") == "Recruiter": return "recruiter account (not a known direct employer)"
     if SUMX.search(txt(c.get("summary"))): return "recruiter-style summary (client / C2C / W2 / rate)"
     jl = c.get("jobLocation") or {}
     locs = [jl.get("displayName") or ""] if isinstance(jl, dict) else []

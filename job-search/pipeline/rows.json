@@ -24060,5 +24060,113 @@
   "added": "2026-12-04T17:37:13Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "GameChanger",
+  "title": "Staff Data Engineer",
+  "url": "https://jobs.ashbyhq.com/gamechanger/d77c6c9e-4016-44d2-a6bd-91e3f9c8ac51",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T18:29Z (ashby); GameChanger Remote - US (remote (US)); $193K \u2013 $210K \u2022 Offers Equity \u2022 Offers Bonus. Staff IC data engineer (data platform for analytics), remote US; the posting excludes hires in AK, DE, HI, IA, LA, MS, MT, OK and SC. 8+ yrs. Ashby shows it re-published 2026-12-04; first published 2026-11-18T15:59Z (16 days, inside the one-month limit). Earlier application here was a different role Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "6968ab7e8491",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Docker",
+  "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+  "url": "https://jobs.ashbyhq.com/docker/52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T00:18Z (ashby); United States (remote (US)); $198K - $319K base, United States (from the posting text). Principal IC: sets technical direction for Docker's workload Runtime (sandboxed AI agents, on-node orchestration; Go / Rust), on-call. Remote-first US; 'Seattle preferred' is a preference, not a requirement. 10+ yrs. Docker already has 2 roles applied and 3 more listed (no-cap mode; under the 10-per Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "cbb3d8edb82c",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Slash",
+  "title": "Staff Risk Engineer",
+  "url": "https://jobs.ashbyhq.com/slash-financial/08c71656-ad27-4a25-a6c2-a24554693f20",
+  "apply_url": "",
+  "note": "Posted 2026-12-02T19:39Z (ashby); San Francisco Office / New York / Remote (bay area); $325K \u2013 $500K \u2022 Offers Equity. Staff IC: backend + ML engineer who owns real-time fraud / risk scoring in Slash's payment path (ACH, wires, RTP, cards, stablecoins). A real engineering role whose title the default filter drops for the word 'risk'; surfaced by the relaxed re-screen. SF office (in-person culture; also lists NY and  Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "c06bf41619f8",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Antithesis",
+  "title": "Senior Systems Engineer, Database",
+  "url": "https://jobs.ashbyhq.com/antithesis/0fbda610-4975-4b5a-8af6-fc344ac356c0",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T18:48Z (ashby); Vienna, VA, USA / San Francisco, CA (bay area); $170K \u2013 $250K \u2022 Offers Equity. Senior IC: database systems engineer on Antithesis's own Pangolin database (tree-structured, ACID, S3-backed storage). Posting: 5 days in office in San Francisco or Vienna, VA; SF on-site qualifies. Gates OK (GATES_NO_CAP). Source: a1204. Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "465e891c93a0",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Defense Unicorns",
+  "title": "Senior Software Engineer - UDS Fleet (RD285)",
+  "url": "https://jobs.ashbyhq.com/defenseunicorns/86a1c3b6-7cc9-4002-bae1-375fb09bed34",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T18:36Z (ashby); United States - Remote (remote (US)); not stated. Senior IC: Go/TypeScript platform software for UDS (Kubernetes operators, OpenTofu), fully remote US, 5-15% travel, shared 24x7 on-call. No clearance or citizenship requirement in the posting; product role, not contracting. 5+ yrs. Earlier rejection here was for a different role (Senior Platform Eng Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "88e2a5460818",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ambient.ai",
+  "title": "Senior Software Engineer, AI Data Systems & Database Infrastructure",
+  "url": "https://jobs.ashbyhq.com/ambient.ai/72198761-177c-41d9-9190-fe883f605a68",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T18:27Z (ashby); Redwood City  (bay area); $168K \u2013 $205K \u2022 Offers Equity. Senior IC: database / distributed-systems infrastructure for production and AI workloads (sharding, replication, vector search) at a physical-security AI company; not a security role. Redwood City hybrid. 7+ yrs. Gates OK (GATES_NO_CAP). Source: a1204. Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "b171cf79e453",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lumin Digital",
+  "title": "Senior MLOps/Data Engineer",
+  "url": "https://jobs.ashbyhq.com/lumin-digital/0c08e68a-c544-4d74-9f8f-5c2b05f7d2c0",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T16:21Z (ashby); Remote - United States (remote (US)); $180K \u2013 $200K \u2022 Offers Bonus. Senior IC: combined MLOps + data engineering role (MLOps pipelines on AWS / Databricks, training-data pipelines), remote US. 5+ yrs. The applicant applied to Lumin Digital's separate 'Senior Data Engineer' posting (still open, published 2026-11-03); this is a different requisition (new posting, MLOp Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "5fa5d3e880dd",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "LiveRamp",
+  "title": "Sr. Data Engineer",
+  "url": "https://jobs.ashbyhq.com/liveramp-inc/8552f65e-1db3-4121-9942-3bafa1f1c38d",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T14:25Z (ashby); San Francisco, CA / Little Rock, AR / New York, NY / Seattle, WA (bay area); $154,000 - $196,500 base (from the posting text). Senior IC data engineer (Python / SQL / Spark pipelines, Cross-Media Intelligence team). SF hybrid; also listed for Little Rock, NY and Seattle. 4+ yrs. Earlier rejection here was for a different role (Staff Software Engineer, Clean Room), which blocks only that role. Gates OK (GATES_NO_CAP). Source Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "b6f49f424d4c",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Astra",
+  "title": "Senior Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
+  "apply_url": "",
+  "note": "Posted 2026-12-04T14:15Z (ashby); Remote - US Only (remote (US)); $190K \u2013 $230K \u2022 Offers Equity. Senior IC platform engineer (Terraform, CI/CD, provisioning, observability) at a payments-API fintech; remote, US only. 5+ yrs. Earlier application here was a different role (Staff Backend Engineer). Gates OK (GATES_NO_CAP). Source: a1204. Source: Ashby/Lever daily lane 2026-12-04.",
+  "id": "bc0366adc0f7",
+  "added": "2026-12-04T19:01:37Z",
+  "sent": []
  }
 ]
