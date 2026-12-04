@@ -24168,5 +24168,65 @@
   "id": "bc0366adc0f7",
   "added": "2026-12-04T19:01:37Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.apple.com)",
+  "company": "Apple",
+  "title": "Manager, Machine Learning (GenAI)",
+  "url": "https://jobs.apple.com/en-us/details/200694952/manager-machine-learning-genai?team=APPST",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (employer site); Cupertino, CA (on-site; Bay Area); $206,200 - $310,000. Leadership. Apple Product Operations ML team: manager leading GenAI / LLM application engineering (RAG, agents, Python, distributed systems; 2+ years leading engineers). Posted 2026-11-30 on Apple's site (Dice 2026-12-03T21:16Z); pay from Apple's posting. Apply on the employer's site (Dice listing:  Source: Dice daily lane 2026-12-04.",
+  "id": "28ede7c7d2f2",
+  "added": "2026-12-04T19:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold (Microsoft careers)",
+  "company": "Microsoft",
+  "title": "Principal Software Engineer, AI Infrastructure - Performance",
+  "url": "https://apply.careers.microsoft.com/careers/job?pid=1970393557079431&domain=microsoft.com",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (employer site); Mountain View, CA (on-site; Bay Area); $142,800 - $274,800. AI Infrastructure Efficiency team: GPU fleet and model-inference performance, hands-on technical lead. Microsoft datePosted 2026-12-02 (Dice 2026-12-03T21:12Z); pay as listed on Dice (Microsoft's page renders it client-side). Apply on the employer's site (Dice listing: https://www.dice.com/job-detai Source: Dice daily lane 2026-12-04.",
+  "id": "0a3157132370",
+  "added": "2026-12-04T19:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.apple.com)",
+  "company": "Apple",
+  "title": "Senior ML Engineer - Multi-Modal Agentic Engineering",
+  "url": "https://jobs.apple.com/en-us/details/200695320-0836/senior-ml-engineer-multi-modal-agentic-engineering?team=APPST",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (employer site); Cupertino, CA (on-site; Bay Area); $184,700 - $324,800. SIML Content Understanding (Apple Intelligence): senior technical lead for multimodal LLM agents, data synthesis and model evaluation. Posted 2026-12-01 on Apple's site (Dice 2026-12-03T21:19Z); pay from Apple's posting. Apply on the employer's site (Dice listing: https://www.dice.com/job-detail/36d Source: Dice daily lane 2026-12-04.",
+  "id": "5c32b901e678",
+  "added": "2026-12-04T19:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors (careers.paramount.com)",
+  "company": "Paramount",
+  "title": "Lead Software Engineer - CMS Platform",
+  "url": "https://careers.paramount.com/job/San-Francisco-Lead-Software-Engineer-CMS-Platform-CA-94107/1454413500/",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (employer site); San Francisco, CA (on-site; Bay Area); $157,000 - $215,000. Paramount Streaming Core Services CMS platform (Paramount+, Pluto TV, CBS.com): hands-on technical lead for 2-5 engineers, no direct reports; based in San Francisco. Listed on Dice as ViacomCBS (Paramount Skydance). Paramount datePosted 2026-11-30 (Dice 2026-12-03T21:00Z). Apply on the employer's si Source: Dice daily lane 2026-12-04.",
+  "id": "6b67d8d73cdf",
+  "added": "2026-12-04T19:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling (ats.rippling.com)",
+  "company": "Rippling",
+  "title": "Senior Software Engineer, Search Platform",
+  "url": "https://ats.rippling.com/rippling/jobs/e1a0d369-380d-4b99-a9fd-60a37f75f132",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (employer site); San Francisco, CA (on-site; Bay Area); $168,000 - $280,000. Search platform: indexing, retrieval, relevance / ranking (OpenSearch / Elasticsearch, hybrid and vector search). Rippling ATS createdOn 2026-12-01 (Dice 2026-12-03T20:56Z). Apply on the employer's site (Dice listing: https://www.dice.com/job-detail/afd6e00b-d5f0-4311-821c-cfc093ca9293). Source: Dice daily lane 2026-12-04.",
+  "id": "6957945d614f",
+  "added": "2026-12-04T19:08:40Z",
+  "sent": []
  }
 ]
