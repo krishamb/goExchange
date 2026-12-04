@@ -171,5 +171,11 @@
   "code": 403,
   "at": "2026-12-04T07:30:01Z",
   "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue)"
+ },
+ "www.litera.com": {
+  "until": 1796500503.1416137,
+  "code": 403,
+  "at": "2026-12-04T19:55:03Z",
+  "note": "refused a board_probe.py lookup (applicant-named list)"
  }
 }

@@ -1972,9 +1972,14 @@
    "company": "Atomic Machines",
    "first": "2026-10-05",
    "via": "gmail confirmation (Oct 3-6 scan)",
-   "roles": [],
-   "dates": [],
-   "status": "rejected 2026-10-09: after careful consideration, not moving forward"
+   "roles": [
+    "Senior/Staff Software Engineer, Compilers"
+   ],
+   "dates": [
+    "2026-12-04"
+   ],
+   "status": "rejected 2026-10-09: after careful consideration, not moving forward",
+   "count": 1
   },
   "atoms": {
    "name": "Atoms",
@@ -13625,12 +13630,13 @@
     "2026-12-02",
     "2026-12-04"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Sr. Software Engineer, Client Backend",
     "Principal Engineer, Secure AI Gateway",
     "Sr. Director, DSPM Engineering",
-    "Sr. Manager, Engineering, Foundation Services"
+    "Sr. Manager, Engineering, Foundation Services",
+    "Distinguished Engineer, Remote Browser Isolation"
    ]
   },
   "neubergerberman": {
@@ -22537,16 +22543,18 @@
     "2026-10-03",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Staff Software Engineer \u2013 Integrations Platform",
     "Senior Data Engineer - Data Platform",
     "Staff Software Engineer - Maps & Routing",
     "Senior/Staff Cloud Infrastructure Engineer",
     "Staff Software Engineer - Routing Engine",
-    "Sr. Manager, Software Engineering \u2013 Marketplace"
+    "Sr. Manager, Software Engineering \u2013 Marketplace",
+    "Senior Full Stack Software Engineer, Data"
    ],
    "status": "rejected 2026-10-21 (Staff Software Engineer - Integrations Platform); rejected 2026-11-03 (Senior/Staff Linux Kernel Engineer - Avionics SW): not moving forward with candidacy"
   },
