@@ -165,5 +165,11 @@
   "code": 401,
   "at": "2026-12-04T06:57:33Z",
   "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue)"
+ },
+ "us.macmillan.com": {
+  "until": 1796455801.1354525,
+  "code": 403,
+  "at": "2026-12-04T07:30:01Z",
+  "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue)"
  }
 }
