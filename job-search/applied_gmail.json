@@ -23595,13 +23595,16 @@
   "captivateiq": {
    "name": "CaptivateIQ",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-04"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Engineering Manager - Core Platform"
+    "Sr. Engineering Manager - Core Platform",
+    "Senior Director, Engineering - ICM"
    ],
-   "status": "rejected 2026-10-31 (Sr. Engineering Manager - Core Platform): pursuing other candidates for this role"
+   "status": "rejected 2026-10-31 (Sr. Engineering Manager - Core Platform): pursuing other candidates for this role; 2026-12-04: Lever confirmation 4:49 PM PT Dec 3 (Senior Director, Engineering - ICM); CaptivateIQ asks the applicant to finish a 10-second application verification",
+   "via": "Click Run (Lever), applicant's browser"
   },
   "duckcreektechnologies": {
    "name": "Duck Creek Technologies",
