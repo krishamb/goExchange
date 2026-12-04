@@ -23988,5 +23988,53 @@
   "id": "791e98cd6581",
   "added": "2026-12-04T10:24:58Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Circles",
+  "title": "Field CTO, US",
+  "url": "https://circles.wd103.myworkdayjobs.com/en-US/Circles/job/Field-CTO--US_R-100369",
+  "dropped": "hand review 2026-12-04 (Built In CTO alert): employer posting dated 2026-06-22 (a month old or older); telecom BSS pre-sales role asking 15+ years in telecom",
+  "id": "d17bfae9599e",
+  "added": "2026-12-04T15:34:29Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Nokia",
+  "title": "Client Chief Technology Officer",
+  "url": "https://jobs.nokia.com/en/sites/CX_1/jobs",
+  "dropped": "hand review 2026-12-04 (Built In CTO alert): telecom CSP role whose must-have is 15+ years in the telecommunications industry",
+  "id": "f7a546ca93f3",
+  "added": "2026-12-04T15:34:29Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Nebius",
+  "title": "Field CTO, Media & Entertainment AI Infrastructure",
+  "url": "https://job-boards.greenhouse.io/nebius/jobs/4769272101",
+  "dropped": "hand review 2026-12-04 (Built In CTO alert): employer posting first published 2026-02-12 (a month old or older)",
+  "id": "cfda8855fdf3",
+  "added": "2026-12-04T15:34:29Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Coinbase",
+  "title": "Chief of Staff, CTO",
+  "url": "",
+  "dropped": "hand review 2026-12-04 (Built In CTO alert): Coinbase is on the applicant's never-apply list",
+  "id": "976b6b5a49ac",
+  "added": "2026-12-04T15:34:29Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
