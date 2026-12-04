@@ -3025,14 +3025,15 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Staff Software Engineer, Payments Acquiring",
     "Engineering Manager - Finance & Supply Chain Engineering",
     "Senior Machine Learning Engineer, Platform",
     "Senior Software Engineer, Developer Experience",
     "Senior Software Engineer, Product Platform",
-    "Staff Data Engineer, Advanced Insights & Modeling"
+    "Staff Data Engineer, Advanced Insights & Modeling",
+    "Staff Software Engineer, Financial Platform - Issuing"
    ]
   },
   "bloom": {
@@ -7862,7 +7863,8 @@
    "count": 2,
    "roles": [
     "Director, Clover Engineering \u2013 Merchant Onboarding & Growth"
-   ]
+   ],
+   "status": "rejected 2026-12-04 (Director, Clover Engineering \u2013 Merchant Onboarding & Growth): Workday email Dec 3 10:51 PM PT - not selected for the next stage"
   },
   "fitch": {
    "name": "Fitch Ratings / Fitch Group",
@@ -12186,13 +12188,16 @@
   "m3usa": {
    "name": "M3USA",
    "dates": [
-    "2026-10-13"
+    "2026-10-13",
+    "2026-12-03"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Head of Engineering (Remote)"
+    "Head of Engineering (Remote)",
+    "Vice President, Technology and Product (Remote)"
    ],
-   "status": "rejected 2026-10-23 (Head of Engineering (Remote))"
+   "status": "rejected 2026-10-23 (Head of Engineering (Remote))",
+   "note": "2026-12-03 PT: SmartRecruiters confirmation for Vice President, Technology and Product (Remote) (applicant)."
   },
   "machinify": {
    "name": "Machinify",
@@ -29694,6 +29699,26 @@
    "roles": [
     "Senior AI Engineer",
     "Senior Software Engineer, Full Stack"
+   ]
+  },
+  "teamlfgsonyinteractiveentertainment": {
+   "name": "teamLFG (Sony Interactive Entertainment)",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Game Engineering Director"
+   ]
+  },
+  "taketwointeractivesoftware": {
+   "name": "Take-Two Interactive Software",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Game AI Engineer"
    ]
   }
  }
