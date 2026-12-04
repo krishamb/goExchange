@@ -24,7 +24,9 @@ Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3
 the cards are then cut to the window), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
 DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
 dropped on hand review, DICE_SEARCHES (default remote,bay), DICE_EASY (default false: Easy Apply listings left out; on
-2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops). Listing results are not sorted by
+2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops), DICE_GH_LOOKUP (default 1; 0 = no
+Greenhouse request at all: greenhouse_bot rows carry the board / id built from the employer link and boards.json, unconfirmed,
+for lanes whose Greenhouse checks the main session runs). Listing results are not sorted by
 date, so a partial page range is a sample of the window, not its newest part. Run with GATES_NO_CAP=1 in the 2026-12-03
 mode. Detail-stage drops are printed for review (the rules are conservative; restore a wrong drop by hand).
 Output: <scratchpad>/lanes/dice_<tag>.json (LANES.md rows, leadership first) and <scratchpad>/harvest/dice_<tag>_cards.json
@@ -43,6 +45,7 @@ DETAIL = int(os.environ.get("DICE_DETAIL", "25"))
 CACHE_H = float(os.environ.get("DICE_CACHE_H", "8"))
 DROP = {x.strip().lower() for x in os.environ.get("DICE_DROP", "").split("|") if x.strip()}
 SEARCH_KINDS = [x for x in os.environ.get("DICE_SEARCHES", "remote,bay").split(",") if x]
+GH_LOOKUP = os.environ.get("DICE_GH_LOOKUP", "1") != "0"   # 2026-12-04: "0" sends no Greenhouse request (lanes whose Greenhouse checks the main session runs)
 EASY = os.environ.get("DICE_EASY", "false")   # "false": leave out Dice Easy Apply listings (mostly staffing shops; applying needs the applicant's Dice login); "any": keep them
 CACHE = os.path.join(SC, "dice_cache"); os.makedirs(CACHE, exist_ok=True)
 for d in ("lanes", "harvest"): os.makedirs(os.path.join(SC, d), exist_ok=True)
@@ -266,6 +269,7 @@ def gh_board_for(co):
     idx = {g.norm(x): x for x in B}
     return idx.get(g.norm(co)) or idx.get(g.key(co))
 def gh_job(board, jid):
+    if not GH_LOOKUP: return None   # DICE_GH_LOOKUP=0: never send a Greenhouse request
     t = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(board))}/jobs/{jid}", cache_h=CACHE_H, gap=3.0)
     try: return json.loads(t) if t else None
     except Exception: return None
@@ -284,6 +288,8 @@ def resolve(co, u):
     if a == "greenhouse" or re.search(r"[?&]gh_jid=\d+", u):
         m = GH_DIRECT.search(u); q = dict(urllib.parse.parse_qsl(urllib.parse.urlsplit(u).query))
         board, jid = (m.group(1), m.group(2)) if m else (q.get("for"), q.get("token")) if q.get("for") and q.get("token") else (gh_board_for(co), q.get("gh_jid"))
+        if board and jid and not GH_LOOKUP:   # DICE_GH_LOOKUP=0: no Greenhouse request at all; the main session checks each Greenhouse job itself
+            return "greenhouse_bot", "greenhouse", f"https://job-boards.greenhouse.io/{board}/jobs/{jid}", f"Greenhouse {board}/{jid} built from the employer link (not looked up: DICE_GH_LOOKUP=0, the main session checks it)"
         if board and jid:
             d = gh_job(board, jid)
             if d and str(d.get("id")) == str(jid):
