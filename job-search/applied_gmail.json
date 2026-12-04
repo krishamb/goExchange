@@ -534,9 +534,10 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 7,
+   "count": 8,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -544,7 +545,8 @@
     "Manager, Software Engineering (Marketplace Performance)",
     "Staff Software Engineer, Backend (Identity Decisioning)",
     "Staff Software Engineer, Fullstack (Auth Experiences)",
-    "Manager, Machine Learning Engineering"
+    "Manager, Machine Learning Engineering",
+    "Senior Software Engineer, Fullstack (Capital Orchestration)"
    ],
    "status": "rejected 2026-10-02 (Staff Security Engineer, Enterprise AI): thanked for interest; not moving forward; rejected 2026-11-06 (Senior Staff Software Engineer, Fullstack (Marketplace and Consumer Experiences)): Affirm email: not moving forward (decline; applies only to this role); rejected 2026-11-24 (Staff Software Engineer, Backend (Search)): Gem email: not moving forward"
   },
