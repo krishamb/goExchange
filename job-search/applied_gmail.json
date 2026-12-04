@@ -4326,13 +4326,15 @@
    "via": "cloud_greenhouse",
    "roles": [
     "Senior Machine Learning Engineer",
-    "Senior Software Engineer (Ruby/Rails), MVR"
+    "Senior Software Engineer (Ruby/Rails), MVR",
+    "Engineering Manager, Verifications"
    ],
    "dates": [
     "2026-11-04",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline)"
   },
   "chghealthcare": {
