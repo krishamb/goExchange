@@ -10493,7 +10493,7 @@
     "Engineering Manager, Site Reliability",
     "Senior Staff Software Engineer, AI Productivity"
    ],
-   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward",
+   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward",
    "rejected": true
   },
   "instinct": {
@@ -14820,7 +14820,8 @@
    "roles": [
     "Staff Software Engineer - Menu Platform",
     "Senior Engineering Manager, Product"
-   ]
+   ],
+   "status": "rejected 2026-12-04 (Senior Engineering Manager, Product): moving forward with other applicants"
   },
   "otterai": {
    "name": "Otter.ai",
@@ -21381,7 +21382,7 @@
     "Senior Software Engineer (Hybrid - New York City or San Francisco)"
    ],
    "count": 3,
-   "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development)"
+   "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development); rejected 2026-12-04 (Senior Software Engineer (Hybrid - New York City or San Francisco)): decided not to move forward"
   },
   "verantos": {
    "name": "Verantos",
