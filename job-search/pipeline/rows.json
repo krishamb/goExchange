@@ -24276,5 +24276,29 @@
   "id": "43aa84218ecc",
   "added": "2026-12-04T19:40:05Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Grafana Labs",
+  "title": "Senior Engineering Manager, Grafana Data Visualization | USA | Remote",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6266529004",
+  "apply_url": "",
+  "note": "Posted 2026-11-19 (greenhouse); United States (Remote). The form asks 'I am an AI or automated program / I am a human being', which the bot never answers, so this one is yours to send.",
+  "id": "5046d8a9d69f",
+  "added": "2026-12-04T19:49:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Grafana Labs",
+  "title": "Engineering Manager - Grafana Productivity | USA | Remote",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256088004",
+  "apply_url": "",
+  "note": "Posted 2026-11-16 (greenhouse); United States (Remote). The form asks 'I am an AI or automated program / I am a human being', which the bot never answers, so this one is yours to send.",
+  "id": "c2ab7e17fcb0",
+  "added": "2026-12-04T19:49:43Z",
+  "sent": []
  }
 ]
