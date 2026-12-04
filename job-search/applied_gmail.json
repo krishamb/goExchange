@@ -29721,6 +29721,16 @@
    "roles": [
     "Principal Game AI Engineer"
    ]
+  },
+  "picnic": {
+   "name": "Picnic",
+   "dates": [
+    "2026-12-03"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer"
+   ]
   }
  }
 }
