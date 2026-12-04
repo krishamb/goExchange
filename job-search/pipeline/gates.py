@@ -91,7 +91,7 @@ def level(title):
         if re.search(rx, t): return name
     return "other"
 
-def _words(t): return set(re.findall(r"[a-z0-9]+", (t or "").lower())) - {"the", "of", "and", "for", "a", "an", "to", "in", "remote", "us", "usa", "-"}
+def _words(t): return set(re.findall(r"[a-z0-9]+", re.sub(r"^\s*\d{4}-\d{2}(?:-\d{2})?\s+", "", (t or "").lower()))) - {"the", "of", "and", "for", "a", "an", "to", "in", "remote", "us", "usa", "-"}   # 2026-12-04: a leading date ("2026-11 Senior/Staff ...", Vectara) is ignored
 def same_role(a, b):
     wa, wb = _words(a), _words(b)
     return bool(wa and wb) and (wa == wb or len(wa & wb) / max(1, len(wa | wb)) >= 0.8)

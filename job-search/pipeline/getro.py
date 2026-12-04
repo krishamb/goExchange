@@ -120,7 +120,7 @@ for b in BOARDS:
                          "pay": f"{(j.get('compensationAmountMinCents') or 0)/100:.0f}-{(mx or 0)/100:.0f} {j.get('compensationCurrency') or ''}".strip() if mx else "", "why_loc": lw})
         time.sleep(1.5)
     print(f"{b}: {nb} jobs")
-added = {a: sorted(v) for a, v in newb.items()}
+added = {a: sorted(x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}) for a, v in newb.items()}   # 2026-12-04: never-read boards (gates.NEVER_READ_BOARDS: seatgeek, spacexglobal) are never added to boards.json
 BA = os.path.join(HERE, "boards_added.json")   # boards added after the reset: harvest.py screens all their postings (no old-pipeline cutoff)
 try: ba = json.load(open(BA))
 except Exception: ba = {}

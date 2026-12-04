@@ -143,6 +143,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Applicant-named company lists (e.g. the 2026-12-01 "AI agent companies" list, "review and apply to everyone"): any open
   role at those companies that passes the title / location / gate rules, whatever its posting date (`HARVEST_ONLY=<slugs>` with a
   long window); boards not yet listed are looked up first.
+- Applicant 2026-12-04 ~06:29Z (on an uploaded ALL_ROLES file): "Please remove any job that is already month old. Also skip job that
+  has 70 Plus Linkedin applications. Sort by the most recent." Applied to every list and Click Run page since then, company
+  lists included: roles posted more than a month ago are held back (kept in the lane's *_held.json, listed in the hand-back
+  so the applicant can ask for them), LinkedIn postings with 70+ applicants are skipped, newest first.
 - Posting window for Ashby / Lever widened to 30 days (still-open roles) — applicant, 2026-11-30 ~1:20 PM PT ("30 days");
   then to **60 days** — applicant, 2026-12-01 ~2:35 PM PT ("yes 60"). Hourly: `HARVEST_ALL=1 python3 harvest.py <tag> 60 ashby,lever`
   and the relaxed re-screen with 60 as well. (The 30-day form below is the older command.)
