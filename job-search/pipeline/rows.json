@@ -2018,7 +2018,7 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "octopyd",
   "company": "Cognichip",
   "title": "Staff Software Engineer - Agentic AI Systems",
   "url": "https://talent.octopyd.com/careers/cognichip/apply/ae2bdd7c-6574-4f4a-be9d-7cf3e0d38c52",
@@ -2032,7 +2032,10 @@
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Octopyd page is a JavaScript app: the one request returned only the app shell (no date, status or job data). Redwood City on-site; $150K - $250K. Ledger: Cognichip 'Director of Software Engineering' applied earlier (different role)."
  },
  {
   "route": "one_click",
@@ -2141,7 +2144,7 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "company site (email)",
   "company": "Presto",
   "title": "Senior Backend Engineer (US)",
   "url": "https://www.prestocharging.com/job-openings/senior-backend-engineer-us",
@@ -2155,7 +2158,10 @@
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "2026-11-20",
+  "open_check": "True",
+  "fresh_note": "JSON-LD datePosted 2026-11-20; hybrid Oakland / SF Bay Area or remote US; $175K - $205K + equity; applications by email from the posting page."
  },
  {
   "route": "one_click",
@@ -5968,11 +5974,11 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workday",
   "company": "NVIDIA",
   "title": "Senior Math Libraries Engineer - Direct Sparse Solvers",
   "url": "https://builtin.com/job/senior-math-libraries-engineer-direct-sparse-solvers/12637860",
-  "apply_url": "",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Senior%20Math%20Libraries%20Engineer%20-%20Direct%20Sparse%20Solvers",
   "note": "Posted 2026-12-01 (builtin); remote, USA; $187.5K-$442K. CUDA math libraries (direct sparse solvers). NVIDIA's own site is Workday (paused here until tomorrow evening): use Built In's Apply button. Source: Built In b1201l.",
   "id": "79133be3e451",
   "added": "2026-12-01T12:03:04Z",
@@ -5981,7 +5987,11 @@
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/senior-math-libraries-engineer-direct-sparse-solvers/12637860",
+  "employer_posted": "2026-12-01",
+  "open_check": "unknown",
+  "fresh_note": "NVIDIA posts only on Workday: careers-site search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. An earlier NVIDIA posting with this title ran in June 2026 (applications to 2026-06-13, $184K - $356.5K); Built In's 12-01 listing ($187.5K - $442K, remote US) looks like a new requisition - confirm the JR's own date. cuDSS direct sparse solvers."
  },
  {
   "route": "one_click",
@@ -9611,7 +9621,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/director-engineering-product/11126184",
-  "bi_note": "Ashby posting confirmed open 2026-12-04 (Timely, timelyschools.com). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Ashby posting confirmed open 2026-12-04 (Timely, timelyschools.com). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "fresh-list check 2026-12-04: employer posting date 2026-09-11 is before Nov 4 (a month old or older)"
  },
  {
   "route": "apply_myself",
@@ -9661,7 +9672,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/director-software-engineering-node-js-web-scraping-expert/9883602",
-  "bi_note": "Lever posting confirmed open 2026-12-04 (evergreen since 2025-03). Drayage TMS company; role owns large-scale Node.js scraping (Puppeteer / Playwright, proxy management, anti-bot and CAPTCHA handling) - check fit. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Lever posting confirmed open 2026-12-04 (evergreen since 2025-03). Drayage TMS company; role owns large-scale Node.js scraping (Puppeteer / Playwright, proxy management, anti-bot and CAPTCHA handling) - check fit. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "fresh-list check 2026-12-04: employer posting date 2025-03-11 is before Nov 4 (a month old or older)"
  },
  {
   "route": "apply_myself",
@@ -14268,7 +14280,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/team-lead-software-engineering/12406932",
-  "bi_note": "Lever posting confirmed open 2026-12-04 (evergreen). 12+ yrs, 2+ yrs technical direction. CHECK FIRST: the ledger has an earlier Tenna application (2026-10-05) with no role recorded - it may have been this posting. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Lever posting confirmed open 2026-12-04 (evergreen). 12+ yrs, 2+ yrs technical direction. CHECK FIRST: the ledger has an earlier Tenna application (2026-10-05) with no role recorded - it may have been this posting. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "fresh-list check 2026-12-04: employer posting date 2022-09-15 is before Nov 4 (a month old or older)"
  },
  {
   "route": "apply_myself",
@@ -14392,7 +14405,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/architect/12228115",
-  "bi_note": "Lever posting confirmed open 2026-12-04. Technical architecture for the OnitX AppBuilder platform (Ruby on Rails, React, distributed systems, AI integration); 12-15+ yrs. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Lever posting confirmed open 2026-12-04. Technical architecture for the OnitX AppBuilder platform (Ruby on Rails, React, distributed systems, AI integration); 12-15+ yrs. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "fresh-list check 2026-12-04: employer posting date 2026-07-08 is before Nov 4 (a month old or older)"
  },
  {
   "route": "apply_myself",
@@ -14731,12 +14745,12 @@
   "bi_note": "Rippling posting, open. Hands-on EM for quote-to-cash and customer authentication (cart, checkout, billing, auth); reviews PRs and runs AI-assisted development. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Whatnot",
   "title": "Staff Software Engineer, CX",
-  "url": "https://www.builtinsf.com/job/staff-software-engineer-cx/12315371",
-  "apply_url": "",
+  "url": "https://jobs.ashbyhq.com/whatnot/7b01cdd6-9bf8-4c2f-b576-38b2fd92e7ac",
+  "apply_url": "https://jobs.ashbyhq.com/whatnot/7b01cdd6-9bf8-4c2f-b576-38b2fd92e7ac",
   "note": "Posted 2026-11-20 (employer site); On-site / hybrid (Bay Area), USA; San Francisco, California, USA; pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "d85c7483dd79",
   "added": "2026-12-03T02:58:27Z",
@@ -14744,7 +14758,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/staff-software-engineer-cx/12315371",
+  "employer_posted": "2026-11-09",
+  "open_check": "True",
+  "fresh_note": "Found on Whatnot's Ashby board page (jobs.ashbyhq.com/whatnot; the posting API is off): JSON-LD datePosted 2026-11-09, listed. New York / San Francisco / Seattle; $230K - $290K. Ledger: one Whatnot application 2026-10-05, role not recorded."
  },
  {
   "route": "apply_myself",
@@ -14760,7 +14778,8 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Ashby datePosted 2026-04-02)"
  },
  {
   "route": "apply_myself",
@@ -14792,7 +14811,8 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: closed (One Identity iCIMS job 13641 answers 410: 'no longer open')"
  },
  {
   "route": "apply_myself",
@@ -14808,15 +14828,16 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Ashby publishedAt 2026-08-04)"
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "NVIDIA",
   "title": "Senior Systems Software Engineer - Chromium Engineering For GeForce Now",
   "url": "https://www.builtinsf.com/job/senior-systems-software-engineer-chromium-engineering-geforce-now/12440070",
-  "apply_url": "",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Senior%20Systems%20Software%20Engineer%20-%20Chromium%20Engineering%20For%20GeForce%20Now",
   "note": "Posted 2026-11-24 (employer site); Remote, remote (US); $187,500 - $442,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "16462f3f6f7d",
   "added": "2026-12-03T02:58:27Z",
@@ -14824,15 +14845,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-systems-software-engineer-chromium-engineering-geforce-now/12440070",
+  "employer_posted": "2026-11-24",
+  "open_check": "unknown",
+  "fresh_note": "NVIDIA Workday search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date (an aggregator copy is also dated 2026-11-24). Remote US; $187.5K - $442K; GeForce NOW browser client (Chromium)."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "NVIDIA",
   "title": "Senior System Software Engineer, Telemetry at Scale",
   "url": "https://www.builtinsf.com/job/senior-system-software-engineer-telemetry-scale/12440075",
-  "apply_url": "",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Senior%20System%20Software%20Engineer%2C%20Telemetry%20at%20Scale",
   "note": "Posted 2026-11-24 (employer site); Remote, remote (US); $187,500 - $442,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "43fdef5630c8",
   "added": "2026-12-03T02:58:27Z",
@@ -14840,15 +14865,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-system-software-engineer-telemetry-scale/12440075",
+  "employer_posted": "2026-11-24",
+  "open_check": "unknown",
+  "fresh_note": "NVIDIA Workday search link; the exact title was not found by web search (closest: 'Senior System Software Engineer - Data Platform Observability' JR2012588). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. Remote US; $187.5K - $442K."
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Picnic",
   "title": "Senior Software Engineer",
   "url": "https://www.builtinsf.com/job/senior-software-engineer/12755395",
-  "apply_url": "",
+  "apply_url": "https://job-boards.greenhouse.io/try-picnic/jobs/8453513002",
   "note": "Posted 2026-12-03 (employer site); On-site / hybrid (Bay Area), USA; San Francisco, California, USA; $176,000 - $242,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "51cdd76b97d7",
   "added": "2026-12-03T02:58:27Z",
@@ -14856,15 +14885,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer/12755395",
+  "employer_posted": "2026-12-02",
+  "open_check": "True",
+  "fresh_note": "Employer posting found: Picnic Delivery's Greenhouse board (try-picnic) job 8453513002, first published 2026-12-02 (Built In showed 12-03), open per boards-api 07:21Z. San Francisco office, in office 5 days a week; base $176,000 - $242,000 (same range as Built In). Same company as Built In's 'Picnic' (workplace food-delivery platform), not the Dutch grocer. Form extras for the bot: 'willing to work in the office 5 days a week' (Y/N) and a free-text 'main programming languages and technologies you have worked with' (answer from the resume or leave to the applicant)."
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "San Francisco Compute Company",
   "title": "Senior Software Engineer - Billing",
-  "url": "https://www.builtinsf.com/job/senior-software-engineer-billing/12734129",
-  "apply_url": "",
+  "url": "https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210",
+  "apply_url": "https://jobs.ashbyhq.com/sfcompute/d700d817-875e-4152-940f-1132d9883210",
   "note": "Posted 2026-12-02 (employer site); On-site / hybrid (Bay Area), USA; San Francisco, California, USA; $220,000 - $300,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "22b543f0ef3e",
   "added": "2026-12-03T02:58:27Z",
@@ -14872,7 +14905,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer-billing/12734129",
+  "employer_posted": "2026-12-03",
+  "open_check": "True",
+  "fresh_note": "Ashby posting published 2026-12-03 22:43Z, listed (posting API 07:18Z). San Francisco; $220K - $300K + equity. Owns SFC's financial engineering stack (double-entry ledger, Stripe, bank rails, usage-based billing) - product platform work, not IT / business systems."
  },
  {
   "route": "apply_myself",
@@ -14880,7 +14917,7 @@
   "company": "SwiftLynx AI",
   "title": "Staff Software Engineer",
   "url": "https://www.builtinsf.com/job/staff-software-engineer/12621112",
-  "apply_url": "",
+  "apply_url": "https://swiftlynx.ai",
   "note": "Posted 2026-12-01 (employer site); On-site / hybrid (Bay Area), USA; San Francisco, California, USA; pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "08fa39c96b2a",
   "added": "2026-12-03T02:58:27Z",
@@ -14888,7 +14925,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/staff-software-engineer/12621112",
+  "employer_posted": "2026-12-01",
+  "open_check": "unknown",
+  "fresh_note": "Employer posting NOT found. swiftlynx.ai has no careers page (/careers answers 404, no jobs link in the site nav) and web searches find only aggregator copies (hirenata, jobless.dev) of a ~6-month-old 'Staff Software / Infrastructure Engineer' listing; no Ashby / Lever / Greenhouse / Rippling / Workable board. SwiftLynx sells AI resume screening. URL is the company site; posted is Built In's date, not verified. Needs the applicant: use the employer link behind Built In's Apply if they want it."
  },
  {
   "route": "apply_myself",
@@ -14904,15 +14945,16 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (SmartRecruiters releasedDate 2019-12-12)"
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "Guidewire Software",
   "title": "Senior Software Engineer - Cloud Platform",
   "url": "https://www.builtinsf.com/job/senior-software-engineer-cloud-platform/12492978",
-  "apply_url": "",
+  "apply_url": "https://guidewire.wd5.myworkdayjobs.com/external?q=Senior%20Software%20Engineer%20-%20Cloud%20Platform",
   "note": "Posted 2026-11-26 (employer site); On-site / hybrid (Bay Area), USA; San Mateo, California, USA; $160,000 - $271,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "3495fdd7dfc2",
   "added": "2026-12-03T02:58:27Z",
@@ -14920,15 +14962,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer-cloud-platform/12492978",
+  "employer_posted": "2026-11-26",
+  "open_check": "unknown",
+  "fresh_note": "Guidewire posts on Workday (guidewire.wd5 site 'external'): search link; exact JR not found by web search (guidewire.com and aggregators show Cloud Platform / Cloud Data Platform / Tech Lead variants; 'Senior Software Engineer, Tech Lead' JR_15320 carries the same $160K - $271K range). Guidewire's Lever board answers 404 (not used). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Hybrid San Mateo. Posted is Built In's date."
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Scribd, Inc.",
   "title": "Senior Software Engineer, Core Infrastructure",
-  "url": "https://www.builtinsf.com/job/senior-software-engineer-core-infrastructure/12397160",
-  "apply_url": "",
+  "url": "https://jobs.ashbyhq.com/ScribdInc/22c1d410-2522-4e48-8a49-e1623dcae46f",
+  "apply_url": "https://jobs.ashbyhq.com/ScribdInc/22c1d410-2522-4e48-8a49-e1623dcae46f",
   "note": "Posted 2026-11-21 (employer site); Remote, remote (US); pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "a258f4b39e0c",
   "added": "2026-12-03T02:58:27Z",
@@ -14936,15 +14982,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer-core-infrastructure/12397160",
+  "employer_posted": "2026-11-20",
+  "open_check": "True",
+  "fresh_note": "Ashby posting (board ScribdInc) published 2026-11-20, listed. Remote (US and Canada hub cities; occasional in-person); California range $151K - $235K, rest of US $124K - $223K. Content Library storage platform (S3-scale). Ledger: one earlier Scribd application 2026-10-05, role not recorded."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "rippling",
   "company": "Seamless.AI",
   "title": "Senior Full Stack Software Engineer",
   "url": "https://www.builtinsf.com/job/senior-full-stack-software-engineer/12131347",
-  "apply_url": "",
+  "apply_url": "https://ats.rippling.com/seamless/jobs/48d31e83-7e8d-469d-a375-8fef4d614752",
   "note": "Posted 2026-11-07 (employer site); Remote, remote (US); pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "e76dff0aa051",
   "added": "2026-12-03T02:58:27Z",
@@ -14952,15 +15002,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-full-stack-software-engineer/12131347",
+  "employer_posted": "2026-11-06",
+  "open_check": "True",
+  "fresh_note": "Seamless.AI moved from Greenhouse (board 'seamlessai' now 404) to Rippling (seamless.ai/company/careers reads the Rippling board). Rippling createdOn 2026-11-06, Remote US, pay not stated; React / Node / Postgres / AWS; no visa sponsorship."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "ukg",
   "company": "Baylor Genetics",
   "title": "Senior Bioinformatics Software Engineer",
   "url": "https://www.builtinsf.com/job/senior-bioinformatics-software-engineer/12127405",
-  "apply_url": "",
+  "apply_url": "https://recruiting2.ultipro.com/BAY1006BML/JobBoard/0669eed3-5441-4f8e-a7b1-c5df596a4dfe/OpportunityDetail?opportunityId=512103b8-064f-42de-922b-77af5a8c7bfe",
   "note": "Posted 2026-11-07 (employer site); Remote, remote (US); pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "3ea752a64227",
   "added": "2026-12-03T02:58:27Z",
@@ -14968,7 +15022,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-bioinformatics-software-engineer/12127405",
+  "employer_posted": "2026-11-16",
+  "open_check": "True",
+  "fresh_note": "Employer posting found on Baylor Genetics' UKG (UltiPro) board (linked from baylorgenetics.com/careers): requisition SENIO002606, Remote, full time, posted 2026-11-16 (Built In showed 11-07); pay not in the listing summary."
  },
  {
   "route": "apply_myself",
@@ -14984,15 +15042,16 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: stated pay tops out under $180K ($125,000 - $175,000)"
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "Qualys",
   "title": "Senior Software Engineer (Job Code: JC08)",
   "url": "https://www.builtinsf.com/job/senior-software-engineer-job-code-jc08/12311225",
-  "apply_url": "",
+  "apply_url": "https://qualys.wd5.myworkdayjobs.com/Careers?q=JC08",
   "note": "Posted 2026-11-18 (employer site); On-site / hybrid (Bay Area), USA; Foster City, California, USA; pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "b696e1215c6d",
   "added": "2026-12-03T02:58:27Z",
@@ -15000,15 +15059,19 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer-job-code-jc08/12311225",
+  "employer_posted": "2026-11-18",
+  "open_check": "unknown",
+  "fresh_note": "Qualys posts on Workday (qualys.wd5 site 'Careers'): search link. A search snippet of that Workday site shows 'Senior Software Engineer (Job Code: JC08)', Foster City, requisition R0005316 / R0005317. Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Pay not stated: other Qualys Foster City senior SWE postings list $125K - $145K, which would fail the $180K floor - check the range. Posted is Built In's date."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "NVIDIA",
   "title": "Senior Systems Software Engineer, Containers, Kubernetes, and Confidential Computing",
   "url": "https://www.builtinsf.com/job/senior-systems-software-engineer-containers-kubernetes-and-confidential-computing/11511426",
-  "apply_url": "",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=Senior%20Systems%20Software%20Engineer%2C%20Containers%2C%20Kubernetes%2C%20and%20Confidential%20Computing",
   "note": "Posted 2026-11-04 (employer site); Remote, remote (US); $184,000 - $287,500. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "5b27ffbe32f0",
   "added": "2026-12-03T02:58:27Z",
@@ -15016,7 +15079,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-systems-software-engineer-containers-kubernetes-and-confidential-computing/11511426",
+  "employer_posted": "2026-11-04",
+  "open_check": "unknown",
+  "fresh_note": "NVIDIA Workday search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date and probably a refresh: Built In's job id 11511426 dates from about spring 2026 and earlier postings of this title ran in 2025 - check the JR's own date. Remote US; $184K - $287.5K."
  },
  {
   "route": "apply_myself",
@@ -15024,7 +15091,7 @@
   "company": "Macmillan",
   "title": "Senior Software Engineer",
   "url": "https://www.builtinsf.com/job/senior-software-engineer/12485441",
-  "apply_url": "",
+  "apply_url": "https://us.macmillan.com/careers",
   "note": "Posted 2026-11-25 (employer site); Remote, remote (US); $175,000 - $200,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "6ff765dca6f0",
   "added": "2026-12-03T02:58:27Z",
@@ -15032,7 +15099,11 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinsf.com/job/senior-software-engineer/12485441",
+  "employer_posted": "2026-11-25",
+  "open_check": "unknown",
+  "fresh_note": "Employer posting NOT found: web searches return only Built In copies (Macmillan, remote US, $175K - $200K; possibly Macmillan Learning / Bedford, Freeman & Worth). Macmillan's ATS was not identified and us.macmillan.com refused the one request (403 at 07:30Z, paused 24 h). URL is the careers page (not verified); posted is Built In's date."
  },
  {
   "route": "apply_myself",
@@ -15048,7 +15119,8 @@
    "2026-12-03T02:59:14Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Lever createdAt 2026-10-31)"
  },
  {
   "route": "apply_myself",
@@ -15155,7 +15227,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/principal-data-architect/12283707",
-  "bi_note": "Lever posting (Bay Area version) confirmed open 2026-12-04; Built In said remote but the employer posting is hybrid; the Sacramento version (3d72a98d...) is outside the Bay Area. Workers' comp insurer: enterprise data architecture (Fabric, Snowflake, Iceberg / Delta), 12+ yrs. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Lever posting (Bay Area version) confirmed open 2026-12-04; Built In said remote but the employer posting is hybrid; the Sacramento version (3d72a98d...) is outside the Bay Area. Workers' comp insurer: enterprise data architecture (Fabric, Snowflake, Iceberg / Delta), 12+ yrs. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "fresh-list check 2026-12-04: employer posting date 2026-01-20 is before Nov 4 (a month old or older)"
  },
  {
   "route": "apply_myself",
@@ -17496,63 +17569,75 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "greenhouse",
   "company": "MrBeast",
   "title": "Director of Engineering",
   "url": "https://www.linkedin.com/jobs/view/4497833238",
-  "apply_url": "",
+  "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube",
   "note": "LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
   "id": "5574ebb435c8",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "LinkedIn row (LinkedIn not requested). MrBeast's Greenhouse board (mrbeastyoutube, 79 open jobs via boards-api 07:18Z) lists no Director of Engineering; earlier Director of Engineering postings (e.g. job 5841363004, Bay Area, $275K - $350K) are gone. It may be LinkedIn-only, unlisted or closed. URL is the employer board; date unknown."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "avature",
   "company": "Sandisk",
   "title": "Sr. Engineering Manager - Consumer Software North America",
   "url": "https://www.linkedin.com/jobs/view/4489641661",
-  "apply_url": "",
+  "apply_url": "https://avature.sandisk.com/Careers/SearchJobs",
   "note": "LinkedIn 2026-12-02 (Milpitas, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
   "id": "a8c960304be5",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "LinkedIn row (not requested). No employer posting found by web search on Sandisk's Avature career site or SmartRecruiters board (only an Associate SWE - Consumer Application and product roles). Milpitas. URL is Sandisk's career-site search; date unknown."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "greenhouse",
   "company": "MrBeast",
   "title": "Senior Engineering Manager",
   "url": "https://www.linkedin.com/jobs/view/4497825661",
-  "apply_url": "",
+  "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube",
   "note": "LinkedIn 2026-12-02 (San Francisco, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
   "id": "d5242d661c02",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "LinkedIn row (not requested). MrBeast's Greenhouse board (79 open jobs via boards-api 07:18Z) lists no Senior Engineering Manager (closest past title: Quality & Reliability Engineering Manager). May be LinkedIn-only, unlisted or closed. URL is the employer board; date unknown."
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "Guidewire Software",
   "title": "Engineering Manager/Technical Lead - Application Platform",
   "url": "https://www.linkedin.com/jobs/view/4414636130",
-  "apply_url": "",
+  "apply_url": "https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352",
   "note": "LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
   "id": "f958e6ad9caf",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "LinkedIn row (not requested). Employer posting found by web search: guidewire.com job JR_14352 (Workday-backed), hybrid San Mateo, $173K - $259K. Aggregator copies date it 2026-08-05 (not the employer's date) and JR_14352 is older than Guidewire's current JR_15xxx requisitions, so it is probably more than a month old - check the date before applying."
  },
  {
   "route": "apply_myself",
@@ -17585,7 +17670,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-03",
+  "open_check": "True",
+  "fresh_note": "Greenhouse first published 2026-12-03 03:43Z (12-02 US time), open (boards-api 07:18Z). US or Canada remote; $157K - $184K. Not a bot row: required why-Chainguard essay with 'please do not use AI for any part of your application', and a required 'I am a human / I am an AI' question. Ledger: other Chainguard roles applied (Staff Platform Database Engineer rejected) - different roles."
  },
  {
   "route": "apply_myself",
@@ -17602,7 +17690,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-02",
+  "open_check": "True",
+  "fresh_note": "Greenhouse first published 2026-12-02, updated 12-03, open (boards-api 07:18Z). San Francisco hub, office 3+ days a week; $157K - $185K. Fit check: a go-to-market growth role (reports to Head of AI Strategic Initiatives, works with GTM leaders on pipeline and revenue), not core engineering. Not a bot row: required link to something the applicant built with AI plus a 100-word write-up."
  },
  {
   "route": "apply_myself",
@@ -19033,7 +19124,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://maxar.wd1.myworkdayjobs.com/Vantor?q=Director%20Data%20Architecture",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Vantor (ex-Maxar Intelligence) posts on Workday maxar.wd1 site 'Vantor': search link; the exact posting was not found by web search. Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US (prefers Westminster CO / Herndon VA); $165K - $278.3K; U.S. person required (export control), no clearance stated. Built In showed 2026-12-03. Ledger: one Vantor application 2026-10-08, role not recorded."
  },
  {
   "route": "bot_hold",
@@ -19088,7 +19182,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday-backed (cars.com/careers; tenant not identified); Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US (100% remote team); $175.8K - $350K; Built In showed 2026-12-03. Older Cars Commerce Principal SWE postings exist (Built In 8160793 / 9076158) - make sure it is the current requisition."
  },
  {
   "route": "one_click",
@@ -19126,7 +19223,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=12b42754-ce4b-494b-8ac4-b514a41ae8bf&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter&jobId=624691",
+  "employer_posted": "2026-12-03",
+  "open_check": "True",
+  "fresh_note": "SambaSafety ADP career center: requisition 'Senior Software Engineer' (external job id 624691) posted 2026-12-03, one of 6 openings; $120,000 - $180,000 a year (top of range is exactly $180K, so it passes the floor); remote. Data-platform backend (Java / Spring Boot / Kafka / AWS)."
  },
  {
   "route": "apply_myself",
@@ -19146,7 +19246,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-03",
+  "open_check": "True",
+  "fresh_note": "Rippling createdOn 2026-12-03, live; fully remote US; pay not stated. Ting Labs (Whisker Labs) internal data-science web tools (Python + Vue; front-end heavy but full stack)."
  },
  {
   "route": "apply_myself",
@@ -19166,7 +19269,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://clockworklabs.io/join",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Employer posting still NOT found: Clockwork Labs' careers page (clockworklabs.io/join) listed no jobs on 12-03 (earlier pass) and web searches find only closed SpacetimeDB postings; no Ashby / Lever / Greenhouse board. URL is the careers page; the Built In page was not used. The ledger's 'Senior Systems Engineer - AI Infrastructure' application is at Clockwork.io / Clockwork Systems (a different company that gates.key folds into the same key)."
  },
  {
   "company": "HealthEquity, Inc.",
@@ -19356,7 +19462,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-23",
+  "open_check": "True",
+  "fresh_note": "Greenhouse first published 2026-11-23, updated 12-03, open (boards-api 07:18Z). Cambridge MA or San Francisco; base $288K - $480K. Not a bot row: required essay 'Why Lila, why this role, and why at this moment in your life?' (personal), plus sponsorship / reside in continental US / able to work in location / privacy acknowledgment. Ledger: other Lila roles applied (Senior Director Data Platform and ML Engineer, Applied AI were rejected) - different roles."
  },
  {
   "route": "bot_hold",
@@ -19440,7 +19549,7 @@
  },
  {
   "route": "apply_myself",
-  "ats": "workday (via careers.snap.com)",
+  "ats": "workday",
   "company": "Snap",
   "title": "Director, Machine Learning Engineer, Content",
   "url": "https://careers.snap.com/jobs",
@@ -19458,7 +19567,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://careers.snap.com/jobs?q=Director%2C%20Machine%20Learning%20Engineer%2C%20Content",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday-backed (not requested). Search results show it on careers.snap.com (Bellevue / Los Angeles / San Francisco / Sunnyvale, one copy Palo Alto; in office 4+ days); General Catalyst's Getro board carries two copies (ids 97859402 and 100497359), so it was reposted; Getro shows $284K - $500K. Date unknown."
  },
  {
   "route": "apply_myself",
@@ -19606,7 +19718,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-02",
+  "open_check": "True",
+  "fresh_note": "Oracle Recruiting Cloud req 352446: posted 2026-12-02, no end date. Seattle / Santa Clara / Austin / United States; $114,600 - $234,600; OCI high-availability service engineering. Oracle bot lane (tools/apply_oraclecloud.py) can take it. Ledger: Oracle 'Software Development Snr Manager' rejected (different role)."
  },
  {
   "route": "apply_myself",
@@ -19628,7 +19743,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-01",
+  "open_check": "True",
+  "fresh_note": "Oracle Recruiting Cloud req 352194: posted 2026-12-01, no end date. Seattle / Santa Clara; $114,600 - $234,600; distributed data-plane systems (SR-IOV / VirtIO virtualization). Oracle bot lane can take it."
  },
  {
   "route": "apply_myself",
@@ -19650,7 +19768,8 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: hardware / firmware role (Oracle Hardware Development: server diagnostics in BMC / OpenBMC / UEFI, platform bring-up and manufacturing failure analysis)"
  },
  {
   "route": "apply_myself",
@@ -19672,7 +19791,10 @@
    "2026-12-03T23:59:07Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-02",
+  "open_check": "True",
+  "fresh_note": "Oracle Recruiting Cloud req 210813133: posted 2026-12-02, no end date. Palo Alto / Jersey City / New York (financial institution: Palo Alto qualifies); pay not stated. Agentic-AI applied lead (IC) in CIB Applied AI; Oracle bot lane can take it."
  },
  {
   "route": "one_click",
@@ -20470,7 +20592,10 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday req R1103698; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US; $144.2K - $288.4K; Dice showed 2026-12-02. Ledger: two other CVS roles applied (Senior Manager SDE, Lead Director SDE) - different roles."
  },
  {
   "route": "apply_myself",
@@ -20490,7 +20615,8 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "fresh-list check 2026-12-04: likely already applied (same role): Cyera 'Platform Architect - US' was applied 2026-10-13, and this Comeet posting (EC.937, mail alias 'SA-US') looks like the same position retitled"
  },
  {
   "route": "apply_myself",
@@ -20510,7 +20636,10 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday JR7235; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Alameda on-site; $213K - $270K; Dice showed 2026-12-03. Ledger: one Exelixis application 2026-10-08, role not recorded."
  },
  {
   "route": "bot_hold",
@@ -20585,7 +20714,7 @@
  },
  {
   "route": "apply_myself",
-  "ats": "employer site",
+  "ats": "icims (jibe)",
   "company": "DocuSign",
   "title": "Lead Software Engineer",
   "url": "https://www.dice.com/job-detail/74a5438c-44ba-4fe1-99eb-0ac165cb25c3",
@@ -20601,7 +20730,10 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "2026-11-30",
+  "open_check": "True",
+  "fresh_note": "Docusign careers page JSON-LD datePosted 2026-11-30 (valid through 2027-11-30). Hybrid San Francisco (2+ office days); $186,100 - $300,550; applications go through uscareers-docusign.icims.com. Ledger: Docusign 'Sr. AI Engineer' rejected (different role)."
  },
  {
   "route": "apply_myself",
@@ -20621,11 +20753,14 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday R2026-1721; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US (listed Georgia); pay not stated; Dice showed 2026-12-02."
  },
  {
   "route": "apply_myself",
-  "ats": "employer site",
+  "ats": "icims (jibe)",
   "company": "Rivian",
   "title": "Senior Platform Engineer",
   "url": "https://www.dice.com/job-detail/b8a8796d-b1f1-4a79-baf8-7b9acb9bc5c6",
@@ -20641,7 +20776,10 @@
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "employer_posted": "2026-11-30",
+  "open_check": "True",
+  "fresh_note": "Rivian careers page JSON-LD datePosted 2026-11-30 (valid through 2027-11-30). Palo Alto on-site; $146,900 - $183,600; cloud platform (Kubernetes, OPA, IaC), not autonomy."
  },
  {
   "route": "one_click",
@@ -21513,7 +21651,7 @@
  },
  {
   "route": "apply_myself",
-  "ats": "workday (careers.circle.com)",
+  "ats": "phenom (workday)",
   "company": "Circle",
   "title": "Manager, Software Engineering, Platform Engineering",
   "url": "https://careers.circle.com/us/en/job/JR100344",
@@ -21528,7 +21666,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-26",
+  "open_check": "True",
+  "fresh_note": "Circle careers page JSON-LD datePosted 2026-11-26 (postedDate 2026-11-25), live. San Francisco on-site (financial company: Bay Area OK); $195K - $236,667. Ledger: Circle 'Engineering Manager, Identity & Access Platform' applied earlier (different role)."
  },
  {
   "route": "apply_myself",
@@ -21547,7 +21688,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: not remote US or Bay Area (Rippling posting: remote from Toronto, Canada only, CAD $230K - $245K) and it is contractor / 1099"
  },
  {
   "route": "bot_hold",
@@ -21610,14 +21752,17 @@
   "pay": "$196,033-$245,042",
   "posted": "2026-11-30",
   "level": "staff",
-  "note": "Oakland (Bay Area) on-site. Getro board jobs.longjourney.vc; Fivetran form requires a postal / zip code (not in the profile yet)",
+  "note": "Oakland (Bay Area) on-site. Getro board jobs.longjourney.vc; Fivetran form requires a postal / zip code (not in the profile yet) | fresh-list check 2026-12-04: the Greenhouse form requires a street address and ZIP code, which are not in your profile, so the bot cannot submit it.",
   "id": "dfc93909b06a",
   "added": "2026-12-04T01:03:39Z",
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-30",
+  "open_check": "True",
+  "fresh_note": "Greenhouse first published 2026-11-30, open (boards-api 07:18Z). Oakland hybrid; $196,033 - $245,041.50. Needs from the profile: street address and postal / zip code (required; the profile has no zip, so the bot leaves it unsubmitted until one is added). Ledger: 4 other Fivetran roles applied (different)."
  },
  {
   "route": "bot_hold",
@@ -21653,7 +21798,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-30)"
  },
  {
   "route": "apply_myself",
@@ -21672,7 +21818,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-30)"
  },
  {
   "route": "apply_myself",
@@ -21691,7 +21838,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-23)"
  },
  {
   "route": "apply_myself",
@@ -21710,7 +21858,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-12",
+  "open_check": "True",
+  "fresh_note": "Greenhouse first published 2026-11-12 00:45Z (11-11 US time), updated 12-03, open (boards-api 07:18Z). Remote US; $211,920 - $311,700 by location band; Data Substrate platform architect. Not a bot row: required 'Candidate AI Responsible Use Policy' attestation checkbox (the bot never ticks AI-use attestations). Ledger: Twilio 'Software Architect - Enterprise AI' rejected (different role)."
  },
  {
   "route": "bot_hold",
@@ -22276,7 +22427,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-15 (aggregator date, so probably more than a month old). San Jose on-site; $180K - $195K; the main session already sent A10's Principal SWE - AI ADC."
  },
  {
   "route": "apply_myself",
@@ -22327,7 +22481,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000162321220-staff-backend-ai-platform-engineer",
+  "employer_posted": "2026-11-18",
+  "open_check": "True",
+  "fresh_note": "SmartRecruiters API: active, released 2026-11-18. Hybrid, San Mateo HQ 3 days a week (Tue - Thu); $225,000 - $278,000."
  },
  {
   "route": "apply_myself",
@@ -22346,7 +22503,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-12-03",
+  "open_check": "True",
+  "fresh_note": "Google careers page live (apply link present); its page-data timestamps are all 2026-12-03. Sunnyvale CA or Kirkland WA; $207K - $300K."
  },
  {
   "route": "apply_myself",
@@ -22365,7 +22525,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-25",
+  "open_check": "True",
+  "fresh_note": "Google careers page live; page data shows created 2026-11-25, updated 2026-12-03. Mountain View on-site; $207K - $300K."
  },
  {
   "route": "apply_myself",
@@ -22384,7 +22547,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "2026-11-14",
+  "open_check": "True",
+  "fresh_note": "Rippling createdOn 2026-11-13 16:23 PT (2026-11-14 UTC), live. Remote US. Pay by level: Mid $160K - $220K, Senior $220K - $270K, Principal $270K - $350K (the title also lists Mid; apply at Senior / Principal). Developer platform for LLM coding agents (software, not hardware)."
  },
  {
   "route": "apply_myself",
@@ -22403,7 +22569,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Rippling createdOn 2026-08-13)"
  },
  {
   "route": "apply_myself",
@@ -22422,7 +22589,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "salesforce.com job pages render client-side: one request for JR368846 (07:21Z) returned no date, status or job data (Workday behind it is paused), so the other Salesforce pages were not requested. Getro (Basis Set) listed it 2026-11-26. San Francisco or Bellevue on-site. Ledger: 5 other Salesforce roles applied (none the same)."
  },
  {
   "route": "apply_myself",
@@ -22441,7 +22611,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Not requested (salesforce.com job pages carry no date or status in their HTML; Workday behind them is paused). Getro listed it 2026-11-18, but JR343623 is an older requisition than the other Salesforce rows (JR363305 - JR368846), so it may have been open for months. Remote US or SF / Seattle / Atlanta. Ledger: 5 other Salesforce roles applied (none the same)."
  },
  {
   "route": "apply_myself",
@@ -22460,7 +22633,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Not requested (salesforce.com job pages carry no date or status in their HTML; Workday behind them is paused). Getro listed it 2026-11-05. San Francisco / Bellevue / Seattle / Atlanta on-site. Ledger: 5 other Salesforce roles applied (none the same)."
  },
  {
   "route": "apply_myself",
@@ -22479,7 +22655,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Not requested (salesforce.com job pages carry no date or status in their HTML; Workday behind them is paused). Getro listed it 2026-10-31 (aggregator date, so probably more than a month old). San Francisco or New York on-site. Ledger: 5 other Salesforce roles applied (none the same)."
  },
  {
   "route": "apply_myself",
@@ -22498,7 +22677,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: closed (SmartRecruiters posting no longer active)"
  },
  {
   "route": "apply_myself",
@@ -22517,7 +22697,8 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "fresh-list check 2026-12-04: closed (SmartRecruiters posting no longer active)"
  },
  {
   "route": "apply_myself",
@@ -22536,7 +22717,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-30 (aggregator date, so probably more than a month old; the '-1' suffix marks a reposted req). Remote US. Ledger: ServiceTitan Staff SWE and Senior Staff SWE applied (Senior Staff and a Senior Manager role rejected) - different titles."
  },
  {
   "route": "apply_myself",
@@ -22555,7 +22739,10 @@
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "True",
+  "fresh_note": "Listed on arcol.io careers (San Francisco / New York / Remote) with an on-page application form (resume URL, 'why Arcol?'). The page shows no posting date; Getro first listed it 2026-10-08, so it has probably been open since early October."
  },
  {
   "company": "Momentum",
@@ -23611,7 +23798,10 @@
   "sent": [
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "employer_posted": "",
+  "open_check": "unknown",
+  "fresh_note": "Workday row (not requested). PwC's own site lists it as jobs.us.pwc.com/job/new-york/ai-engineering-lead-director-commercial-technology-and-innovation/932/99364543248 under 'Multiple Locations' (snippets name New York, Tampa, Atlanta, Chicago, Washington DC, Dallas): no San Francisco / San Jose or remote location confirmed - check before applying, otherwise it fails the location rule. A third-party copy is dated 2026-08-18 (possibly an earlier requisition). Applicant asked for PwC Director / MD roles; PwC Workday needs the applicant's own Workday account."
  },
  {
   "route": "apply_myself",
