@@ -26767,5 +26767,96 @@
   "sent": [
    "2026-12-05T21:15:57Z"
   ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "netic",
+  "title": "Software Engineer, Gap Year",
+  "url": "https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (ashby); San Francisco / New York City; $145K \u2013 $330K.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): gap-year program for students (junior)",
+  "id": "1999b3cf4b09",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "goodleap",
+  "title": "Director, Servicing AI & Strategic Projects",
+  "url": "https://jobs.lever.co/goodleap/922fb9d5-9600-4457-837f-3f2b00fbecc4",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (lever); Remote, US / Remote, US; not stated.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): not engineering: Servicing-department AI subject-matter expert / project manager reporting to the Head of Servicing",
+  "id": "b4b4c3ae262c",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "appfolio",
+  "title": "Sr. Software Engineer - Investor/Owner",
+  "url": "https://jobs.ashbyhq.com/appfolio/3d24c44b-3ba6-400b-8499-a784eadab6ae",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (ashby); Office Hub - Santa Barbara / Remote Hub - Atlanta, GA / Offi; $138.4K \u2013 $190.3K \u2022 Offers Equity \u2022 Offers Bonus.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): same role at another level (Staff Software Engineer - Owner / Investor kept)",
+  "id": "87afa2e580a8",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "tera-ai",
+  "title": "Director of Engineering (Vehicle Autonomy)",
+  "url": "https://jobs.ashbyhq.com/tera-ai/0dd9cb3d-089c-456f-8055-f9a17cc9b124",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (ashby); SF-HQ; $230K \u2013 $330K \u2022 Offers Equity.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): robotics line: vehicle-autonomy engineering leadership (autonomy is excluded)",
+  "id": "ad276a7e3899",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "tera-ai",
+  "title": "Senior Software Engineer \u2014 Product",
+  "url": "https://jobs.ashbyhq.com/tera-ai/af7d718f-1bd0-4324-ac4b-27ba11ea2beb",
+  "apply_url": "",
+  "note": "Posted 2026-11-25 (ashby); SF-HQ; $175K \u2013 $250K \u2022 Offers Equity.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): robotics line: autonomy product role (C++, hardware attached, robotics / aviation domain)",
+  "id": "39a40f806516",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "sieve",
+  "title": "Deployment Engineer, Global Ops",
+  "url": "https://jobs.ashbyhq.com/sieve/b8a87691-3b2a-4960-aa0e-cda34894039c",
+  "apply_url": "",
+  "note": "Posted 2026-11-11 (ashby); San Francisco; $100K \u2013 $300K \u2022 Offers Equity.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): field deployment role: 75-85% global travel on-site, 'a couple of years' experience",
+  "id": "f1e1da4a64f3",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "david-ai",
+  "title": "Forward Deployed Engineer, Production",
+  "url": "https://jobs.ashbyhq.com/david-ai/04943bcf-5496-4eb5-a515-d8c2e13cc539",
+  "apply_url": "",
+  "note": "Posted 2026-11-10 (ashby); San Francisco; $165K \u2013 $225K \u2022 Offers Equity.",
+  "dropped": "hand review 2026-12-05 (Ashby / Lever lane): second unleveled role at this company (David AI: FDE, Evals kept)",
+  "id": "7e741e8ab6b2",
+  "added": "2026-12-05T21:18:55Z",
+  "sent": []
  }
 ]
