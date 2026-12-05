@@ -9,10 +9,11 @@
   "at_ts": 1796490733.9444764
  },
  "myworkdayjobs.com": {
-  "until": 1796452963.652354,
-  "code": 429,
-  "at": "2026-12-04T06:42:43Z",
-  "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue) (host holmanautogroup.wd1.myworkdayjobs.com)"
+  "until": 1796586035.3649013,
+  "code": 403,
+  "at": "2026-12-05T19:40:35Z",
+  "host": "caresource.wd1.myworkdayjobs.com",
+  "note": "dice lane 20261205: one job-detail lookup per row (10 s apart, 30 min after the day's last pass)"
  },
  "www.linkedin.com": {
   "until": 1796514831.9882343,

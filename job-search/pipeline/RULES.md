@@ -282,3 +282,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   manager title; harvest.py's Bay Area test misses "San Francisco" without ", CA" when listed next to a non-US city;
   gates.allow reports "rejected the applicant before for this role" for any already-applied role at a company that has
   some rejection (the role is blocked either way; only the reason text is wrong); sr.py's ServiceNow id returns 0 postings.
+
+## 2026-12-05 (afternoon UTC)
+- VentureLoop: ventureloop.com's robots.txt disallows ClaudeBot, Claude-Web and anthropic-ai, and its listings need
+  registration. Never fetch VentureLoop again (home page and robots.txt only were read once, by the Dice lane); the
+  Dice + VentureLoop lane is Dice only from now on.
+- Workday: the Dice lane's single job-detail lookup (caresource.wd1, 30 min after the leadership lane's pass) drew a 403
+  at 19:40:35Z, so all of myworkdayjobs.com is paused until 2026-12-06T19:40:35Z (no sweeps, lookups or bot runs).
+- Greenhouse sweeps run with HARVEST_GH_WORKERS=2 (harvest.py; default 4): the 12-04 429 came to a form check a few
+  minutes after a 4-worker sweep. Same total requests, lower peak rate.
+- gates ALIAS: "Kobie" is the ledger's Kobie Marketing; "BeyondTrust Software" (Dice's name) is BeyondTrust.
+- The cloud bot cannot submit forms that require the home ZIP code (Samsara 2026-12-05, Conga): those roles go to the
+  Apply Myself file until the applicant adds a ZIP code to the private profile.

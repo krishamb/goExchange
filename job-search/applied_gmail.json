@@ -691,14 +691,16 @@
     "2026-09-29",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-05"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Machine Learning Engineer, Trust",
     "Engineering Manager, External Search & AI Optimization",
     "Engineering Manager, Machine Learning",
-    "Engineering Manager, Payments"
+    "Engineering Manager, Payments",
+    "Senior Engineering Manager, Storage"
    ],
    "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time"
   },
@@ -4048,11 +4050,13 @@
   "cedar": {
    "name": "Cedar",
    "dates": [
-    "2026-10-09"
+    "2026-10-09",
+    "2026-12-05"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Software Engineer (Data & Integrations Engineering)"
+    "Sr. Software Engineer (Data & Integrations Engineering)",
+    "Engineering Manager - Kora"
    ]
   },
   "celeco": {
@@ -6203,16 +6207,18 @@
     "2026-10-01",
     "2026-10-16",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-05"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Staff Software Engineer - Consumer Revenue",
     "Senior Software Engineer, Enterprise Platform",
     "Senior Software Engineer, Consumer Revenue",
     "Senior Machine Learning Engineer (Growth)",
     "Staff Software Engineer, Machine Learning (Consumer Revenue)",
-    "Staff Data Engineer"
+    "Staff Data Engineer",
+    "Engineering Manager, Machine Learning - Safety"
    ],
    "status": "rejected 2026-10-23 (Staff Software Engineer - Consumer Revenue)"
   },
@@ -7870,12 +7876,14 @@
    "name": "First Due (Locality Media)",
    "dates": [
     "2026-10-10",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-05"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director of Engineering",
-    "Engineering Manager"
+    "Engineering Manager",
+    "Senior Engineering Manager"
    ],
    "status": "rejected 2026-10-22 (role not named)"
   },
@@ -7999,13 +8007,15 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-05"
    ],
    "roles": [
     "Senior Staff Software Engineer, Partner Integrations",
-    "Senior Software Engineer, Backend"
+    "Senior Software Engineer, Backend",
+    "Senior Engineering Manager, Consumer / New Verticals"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-11-04 (Director, Financial Systems & Transformation): email: decided to not move forward; closed 2026-11-30 (Senior Staff Software Engineer, Partner Integrations): role closed, not moving forward (Flex email)"
   },
   "flexera": {
@@ -13197,12 +13207,14 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-05"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Manager, AI and People Transformation",
-    "Senior Software Engineer, Atlas Agent Engine"
+    "Senior Software Engineer, Atlas Agent Engine",
+    "Engineering Manager, Workload Resilience"
    ],
    "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application"
   },
@@ -29796,6 +29808,16 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer"
+   ]
+  },
+  "paynearme": {
+   "name": "PayNearMe",
+   "dates": [
+    "2026-12-05"
+   ],
+   "count": 1,
+   "roles": [
+    "VP, Platform Engineering"
    ]
   }
  }

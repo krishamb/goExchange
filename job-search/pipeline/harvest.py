@@ -142,7 +142,7 @@ except Exception: ADDED = {}
 if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}
 if os.environ.get("HARVEST_ONLY"): _only = {x.strip().lower() for x in os.environ["HARVEST_ONLY"].split(",")}; B = {a: [x for x in v if x.lower() in _only] for a, v in B.items()}   # one-off re-sweep of named boards
 B = {a: [x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}] for a, v in B.items()}   # never-read boards (RULES.md)
-FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": 4}
+FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
 jobs, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
 for a in ([] if FROM else ATS):
