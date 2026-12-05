@@ -25209,7 +25209,9 @@
   "note": "Posted 2026-12-05 (Built In); remote (US); $207,000-$250,000. Leadership: Director of Engineering for its software platform. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "cebb0751ec2b",
   "added": "2026-12-05T00:49:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25222,7 +25224,9 @@
   "note": "Posted 2026-12-05 (Built In); remote (US); $147,000-$221,000. Financial institution, role is remote. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "0a621d89a860",
   "added": "2026-12-05T00:49:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25235,7 +25239,9 @@
   "note": "Posted 2026-12-05 (Built In); remote (US); $161,250-$268,750. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "3ff1a92746ff",
   "added": "2026-12-05T00:49:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25248,7 +25254,9 @@
   "note": "Posted 2026-12-04 (Built In); remote (US); $187,500-$220,000. Staff / Principal IC: performance and reliability of the software platform. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "9cfa5979c4e7",
   "added": "2026-12-05T00:49:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25315,5 +25323,49 @@
   "id": "2862af6b5359",
   "added": "2026-12-05T02:51:24Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Arch Capital",
+  "title": "VP, Software Engineering - Hybrid (Preferred, Raleigh or Jersey City) OR Remote",
+  "url": "https://builtin.com/job/vp-software-engineering-hybrid-preferred-raleigh-or-jersey-city-or-remote/12908029",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/vp-software-engineering-hybrid-preferred-raleigh-or-jersey-city-or-remote/12908029",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $155,000-$280,000. Leadership. Insurance / reinsurance (financial institution): remote allowed, but the posting says ideally near a Northeast office, hybrid in Raleigh or Jersey City strongly preferred. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 03:5xZ.",
+  "id": "35a44ca86c3b",
+  "added": "2026-12-05T04:00:19Z",
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "OnTrac",
+  "title": "Director of Software Development (HYBRID / Remote)",
+  "url": "https://builtin.com/job/director-software-development-hybrid-remote/12907316",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/director-software-development-hybrid-remote/12907316",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $180,000-$270,000. Leadership (logistics). Remote allowed in the states where the company is authorized to employ (California not confirmed). Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 03:5xZ.",
+  "id": "4603aeeec980",
+  "added": "2026-12-05T04:00:19Z",
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "City and County of San Francisco",
+  "title": "Technology Director (0933) - Port of San Francisco (163429)",
+  "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017262526-technology-director-0933-port-of-san-francisco-163429-",
+  "apply_url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017262526-technology-director-0933-port-of-san-francisco-163429-?oga=true",
+  "note": "Posted 2026-12-04; SF Bay Area (San Francisco, CA, United States); pay up to $238K; SmartRecruiters. Leadership (City and County of San Francisco civil service, class 0933).",
+  "id": "665026ed853b",
+  "added": "2026-12-05T04:00:19Z",
+  "sent": [
+   "2026-12-05T04:00:32Z"
+  ]
  }
 ]
