@@ -1,583 +1,91 @@
 [
- {
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-  "tenant": "salesforce",
-  "site": "External_Career_Site",
-  "company": "Salesforce"
- },
- {
-  "url": "https://unitytech.wd1.myworkdayjobs.com/Unity",
-  "tenant": "unitytech",
-  "site": "Unity",
-  "company": "Unity"
- },
- {
-  "url": "https://workday.wd5.myworkdayjobs.com/Workday",
-  "tenant": "workday",
-  "site": "Workday",
-  "company": "Workday"
- },
- {
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-  "tenant": "nvidia",
-  "site": "NVIDIAExternalCareerSite",
-  "company": "NVIDIA",
-  "company_site_name": "IL00 Mellanox Technologies, Ltd."
- },
- {
-  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT",
-  "tenant": "fiserv",
-  "site": "EXT",
-  "company": "Fiserv",
-  "company_site_name": "Fiserv Solutions LLC"
- },
- {
-  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site",
-  "tenant": "thomsonreuters",
-  "site": "External_Career_Site",
-  "company": "Thomson Reuters"
- },
- {
-  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
-  "tenant": "marvell",
-  "site": "MarvellCareers",
-  "company": "Marvell",
-  "company_site_name": "31 MSI - (Marvell Semiconductor Inc.) US"
- },
- {
-  "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi",
-  "tenant": "quantiphi",
-  "site": "Careers_at_Quantiphi",
-  "company": "quantiphi",
-  "skip": "consulting services firm"
- },
- {
-  "url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers",
-  "tenant": "connect",
-  "site": "ztsystemscareers",
-  "company": "ZT Systems",
-  "company_site_name": "ZT Group Intl, Inc. dba ZT Systems"
- },
- {
-  "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers",
-  "tenant": "recar",
-  "site": "SLATEcareers",
-  "company": "SLATE",
-  "company_site_name": "Re:Car, Inc"
- },
- {
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
-  "tenant": "generalmotors",
-  "site": "Careers_GM",
-  "company": "General Motors"
- },
- {
-  "url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
-  "tenant": "broadridge",
-  "site": "Careers",
-  "company": "Broadridge",
-  "company_site_name": "BR Financial Solutions India Pvt Ltd - hyd"
- },
- {
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
-  "tenant": "adobe",
-  "site": "external_experienced",
-  "company": "Adobe"
- },
- {
-  "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers",
-  "tenant": "genpact",
-  "site": "External_Careers",
-  "company": "genpact",
-  "skip": "consulting / BPO firm"
- },
- {
-  "url": "https://confluentmedical.wd503.myworkdayjobs.com/Confluent_Medical",
-  "tenant": "confluentmedical",
-  "site": "Confluent_Medical",
-  "company": "Confluent Medical"
- },
- {
-  "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
-  "tenant": "zillow",
-  "site": "Zillow_Group_External",
-  "company": "Zillow",
-  "company_site_name": "ZINC Zillow, Inc."
- },
- {
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa",
-  "tenant": "visa",
-  "site": "Visa",
-  "company": "Visa"
- },
- {
-  "url": "https://ptc.wd1.myworkdayjobs.com/PTC",
-  "tenant": "ptc",
-  "site": "PTC",
-  "company": "PTC"
- },
- {
-  "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-  "tenant": "mastercard",
-  "site": "CorporateCareers",
-  "company": "Mastercard",
-  "company_site_name": "India: Mastercard Technology Private Limited"
- },
- {
-  "url": "https://lendingclub.wd1.myworkdayjobs.com/External",
-  "tenant": "lendingclub",
-  "site": "External",
-  "company": "LendingClub"
- },
- {
-  "url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers",
-  "tenant": "earlywarning",
-  "site": "earlywarningcareers",
-  "company": "Early Warning"
- },
- {
-  "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers",
-  "tenant": "mufgub",
-  "site": "MUFG-Careers",
-  "company": "MUFG"
- },
- {
-  "url": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers",
-  "tenant": "doubleverify",
-  "site": "DV_Careers",
-  "company": "DoubleVerify"
- },
- {
-  "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-  "tenant": "capitalone",
-  "site": "Capital_One",
-  "company": "Capital One"
- },
- {
-  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
-  "tenant": "cadence",
-  "site": "External_Careers",
-  "company": "Cadence",
-  "company_site_name": "CADENCE US"
- },
- {
-  "url": "https://autodesk.wd1.myworkdayjobs.com/Ext",
-  "tenant": "autodesk",
-  "site": "Ext",
-  "company": "Autodesk"
- },
- {
-  "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise",
-  "tenant": "ameriprise",
-  "site": "Ameriprise",
-  "company": "Ameriprise Financial",
-  "company_site_name": "00036 Columbia Mgmt Invst Adv LLC"
- },
- {
-  "url": "https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers",
-  "tenant": "wealthenhancement",
-  "site": "WEG_Careers",
-  "company": "Wealth Enhancement Group",
-  "company_site_name": "Wealth Enhancement Group, LLC"
- },
- {
-  "url": "https://stblaw.wd1.myworkdayjobs.com/careers",
-  "tenant": "stblaw",
-  "site": "careers",
-  "company": "stblaw",
-  "skip": "law firm"
- },
- {
-  "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers",
-  "tenant": "paloaltonetworks",
-  "site": "panwexternalcareers",
-  "company": "Palo Alto Networks"
- },
- {
-  "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle",
-  "tenant": "carlyle",
-  "site": "Carlyle",
-  "company": "Carlyle",
-  "company_site_name": "6ZWPF CARLYLE INTERNATIONAL"
- },
- {
-  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal",
-  "tenant": "walmart",
-  "site": "WalmartExternal",
-  "company": "Walmart"
- },
- {
-  "url": "https://valeris.wd108.myworkdayjobs.com/Valeris",
-  "tenant": "valeris",
-  "site": "Valeris",
-  "company": "Valeris",
-  "company_site_name": "Valeris, Inc."
- },
- {
-  "url": "https://toryburch.wd1.myworkdayjobs.com/toryburchcareers",
-  "tenant": "toryburch",
-  "site": "toryburchcareers",
-  "company": "Tory Burch",
-  "company_site_name": "Tory Burch LLC"
- },
- {
-  "url": "https://snapchat.wd1.myworkdayjobs.com/snap",
-  "tenant": "snapchat",
-  "site": "snap",
-  "company": "Snap"
- },
- {
-  "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
-  "tenant": "nasdaq",
-  "site": "Global_External_Site",
-  "company": "Nasdaq",
-  "company_site_name": "NADQ Nasdaq, Inc."
- },
- {
-  "url": "https://ms.wd5.myworkdayjobs.com/External",
-  "tenant": "ms",
-  "site": "External",
-  "company": "ms",
-  "skip": "Morgan Stanley (never apply)"
- },
- {
-  "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
-  "tenant": "illumina",
-  "site": "illumina-careers",
-  "company": "Illumina",
-  "company_site_name": "IN01 Illumina India"
- },
- {
-  "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers",
-  "tenant": "factset",
-  "site": "FactSetCareers",
-  "company": "FactSet"
- },
- {
-  "url": "https://citi.wd5.myworkdayjobs.com/2",
-  "tenant": "citi",
-  "site": "2",
-  "company": "Citi",
-  "company_site_name": "12542 Citicorp Services India Private Limited"
- },
- {
-  "url": "https://target.wd5.myworkdayjobs.com/targetcareers",
-  "tenant": "target",
-  "site": "targetcareers",
-  "company": "Target"
- },
- {
-  "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
-  "tenant": "slrconsulting",
-  "site": "SLRCareers",
-  "company": "SLR Consulting",
-  "company_site_name": "SLR Environmental Consulting (Namibia) P/L"
- },
- {
-  "url": "https://roswellpark.wd5.myworkdayjobs.com/ExternalCareers",
-  "tenant": "roswellpark",
-  "site": "ExternalCareers",
-  "company": "Roswell Park Comprehensive Cancer Center"
- },
- {
-  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE",
-  "tenant": "roche",
-  "site": "ROG-A2O-GENE",
-  "company": "Roche"
- },
- {
-  "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT",
-  "tenant": "proceptbiorobotics",
-  "site": "PROCEPT",
-  "company": "PROCEPT BioRobotics"
- },
- {
-  "url": "https://postman.wd108.myworkdayjobs.com/careers",
-  "tenant": "postman",
-  "site": "careers",
-  "company": "Postman",
-  "company_site_name": "Postman, Inc."
- },
- {
-  "url": "https://pax8inc.wd12.myworkdayjobs.com/Pax8Careers",
-  "tenant": "pax8inc",
-  "site": "Pax8Careers",
-  "company": "Pax8"
- },
- {
-  "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems",
-  "tenant": "outsystems",
-  "site": "OutSystems",
-  "company": "OutSystems",
-  "company_site_name": "Outsystems India Private Limited"
- },
- {
-  "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12",
-  "tenant": "modmed",
-  "site": "ModMed12",
-  "company": "ModMed",
-  "company_site_name": "Modernizing Medicine, Inc."
- },
- {
-  "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas",
-  "tenant": "mizuho",
-  "site": "mizuhoamericas",
-  "company": "Mizuho",
-  "company_site_name": "Mizuho Americas Services LLC"
- },
- {
-  "url": "https://lplfinancial.wd1.myworkdayjobs.com/External",
-  "tenant": "lplfinancial",
-  "site": "External",
-  "company": "LPL Financial",
-  "company_site_name": "LPL Financial Corp"
- },
- {
-  "url": "https://levistraussandco.wd5.myworkdayjobs.com/External",
-  "tenant": "levistraussandco",
-  "site": "External",
-  "company": "Levi Strauss & Co."
- },
- {
-  "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
-  "tenant": "keybank",
-  "site": "External_Career_Site",
-  "company": "KeyBank",
-  "company_site_name": "0100 KeyBank National Association"
- },
- {
-  "url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site",
-  "tenant": "kcura",
-  "site": "External_Career_Site",
-  "company": "Relativity"
- },
- {
-  "url": "https://invesco.wd1.myworkdayjobs.com/IVZ",
-  "tenant": "invesco",
-  "site": "IVZ",
-  "company": "Invesco",
-  "company_site_name": "1110 Invesco Group Services, INC."
- },
- {
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
-  "tenant": "hitachi",
-  "site": "hitachi",
-  "company": "Hitachi",
-  "company_site_name": "HITACHI ENERGY USA INC"
- },
- {
-  "url": "https://geico.wd1.myworkdayjobs.com/External",
-  "tenant": "geico",
-  "site": "External",
-  "company": "GEICO"
- },
- {
-  "url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC",
-  "tenant": "gapinc",
-  "site": "GAPINC",
-  "company": "Gap Inc."
- },
- {
-  "url": "https://fenwick.wd1.myworkdayjobs.com/Fenwick_External_Careers",
-  "tenant": "fenwick",
-  "site": "Fenwick_External_Careers",
-  "company": "fenwick",
-  "skip": "law firm"
- },
- {
-  "url": "https://exelixis.wd1.myworkdayjobs.com/Exel",
-  "tenant": "exelixis",
-  "site": "Exel",
-  "company": "Exelixis"
- },
- {
-  "url": "https://dowjones.wd1.myworkdayjobs.com/New_York_Post_Careers",
-  "tenant": "dowjones",
-  "site": "New_York_Post_Careers",
-  "company": "Dow Jones",
-  "company_site_name": "NYP Holdings, Inc"
- },
- {
-  "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
-  "tenant": "crowdstrike",
-  "site": "crowdstrikecareers",
-  "company": "CrowdStrike"
- },
- {
-  "url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors",
-  "tenant": "collectorsuniverse",
-  "site": "collectors",
-  "company": "Collectors"
- },
- {
-  "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers",
-  "tenant": "cohesity",
-  "site": "Cohesity_Careers",
-  "company": "Cohesity"
- },
- {
-  "url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers",
-  "tenant": "cna",
-  "site": "CNA_Careers",
-  "company": "CNA",
-  "company_site_name": "01460 Continental Casualty Company"
- },
- {
-  "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career",
-  "tenant": "cloudera",
-  "site": "External_Career",
-  "company": "Cloudera"
- },
- {
-  "url": "https://bullhorn.wd1.myworkdayjobs.com/BullhornCareers",
-  "tenant": "bullhorn",
-  "site": "BullhornCareers",
-  "company": "Bullhorn"
- },
- {
-  "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers",
-  "tenant": "aaaie",
-  "site": "CSAACareers",
-  "company": "AAA"
- },
- {
-  "url": "https://verawholehealth.wd1.myworkdayjobs.com/External",
-  "tenant": "verawholehealth",
-  "site": "External",
-  "company": "Vera Whole Health"
- },
- {
-  "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
-  "tenant": "synchronyfinancial",
-  "site": "careers",
-  "company": "Synchrony",
-  "company_site_name": "Synchrony International Services Private Limited"
- },
- {
-  "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
-  "tenant": "statestreet",
-  "site": "Global",
-  "company": "State Street",
-  "company_site_name": "2001 SSB&T"
- },
- {
-  "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers",
-  "tenant": "pwc",
-  "site": "US_Experienced_Careers",
-  "company": "pwc",
-  "note": "2026-12-03 applicant: 'Managing Director PWC' roles requested (consulting skip lifted for PwC only)"
- },
- {
-  "url": "https://mtb.wd5.myworkdayjobs.com/MTB",
-  "tenant": "mtb",
-  "site": "MTB",
-  "company": "M&T Bank",
-  "company_site_name": "001 Manufacturers and Traders Trust Co"
- },
- {
-  "url": "https://magnitudesoftware.wd1.myworkdayjobs.com/External",
-  "tenant": "magnitudesoftware",
-  "site": "External",
-  "company": "Magnitude Software",
-  "company_site_name": "insightsoftware International Pvt. Ltd."
- },
- {
-  "url": "https://k2services.wd503.myworkdayjobs.com/Opensity",
-  "tenant": "k2services",
-  "site": "Opensity",
-  "company": "k2services",
-  "skip": "staffing / services firm"
- },
- {
-  "url": "https://gmh.wd12.myworkdayjobs.com/external_careers",
-  "tenant": "gmh",
-  "site": "external_careers",
-  "company": "GMH"
- },
- {
-  "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers",
-  "tenant": "gilead",
-  "site": "gileadcareers",
-  "company": "Gilead Sciences"
- },
- {
-  "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers",
-  "tenant": "formfactor",
-  "site": "FFI-Careers",
-  "company": "FormFactor",
-  "company_site_name": "FormFactor, Inc."
- },
- {
-  "url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers",
-  "tenant": "firstam",
-  "site": "firstamericancareers",
-  "company": "First American",
-  "company_site_name": "95-2566122 First American Title Insurance Co"
- },
- {
-  "url": "https://destinationpet.wd5.myworkdayjobs.com/DPEC",
-  "tenant": "destinationpet",
-  "site": "DPEC",
-  "company": "Destination Pet"
- },
- {
-  "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
-  "tenant": "cvshealth",
-  "site": "CVS_Health_Careers",
-  "company": "CVS Health",
-  "company_site_name": "8152 DDAT Ireland Technology Ltd"
- },
- {
-  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
-  "tenant": "cisco",
-  "site": "Cisco_Careers",
-  "company": "Cisco"
- },
- {
-  "url": "https://baldwin.wd1.myworkdayjobs.com/Baldwin",
-  "tenant": "baldwin",
-  "site": "Baldwin",
-  "company": "The Baldwin Group",
-  "company_site_name": "Baldwin Group Colleague, Inc."
- },
- {
-  "url": "https://asurion.wd5.myworkdayjobs.com/AsurionCareers_US",
-  "tenant": "asurion",
-  "site": "AsurionCareers_US",
-  "company": "Asurion"
- },
- {
-  "url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks",
-  "tenant": "extremenetworks",
-  "site": "Extreme_Networks",
-  "company": "Extreme Networks",
-  "company_site_name": "300 Extreme Networks India Private Ltd \u2013 TN"
- },
- {
-  "url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma",
-  "tenant": "jsrglobal",
-  "site": "KBI_Biopharma",
-  "company": "KBI Biopharma",
-  "company_site_name": "KBI Biopharma, Inc."
- },
- {
-  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance",
-  "tenant": "creditacceptance",
-  "site": "Credit_Acceptance",
-  "company": "Credit Acceptance",
-  "company_site_name": "Credit Acceptance Corporation"
- },
- {
-  "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH",
-  "tenant": "invitationhomes",
-  "site": "INVH",
-  "company": "Invitation Homes",
-  "company_site_name": "1KD THR Property Management LP"
- },
- {
-  "url": "https://labcorp.wd1.myworkdayjobs.com/External",
-  "tenant": "labcorp",
-  "site": "External",
-  "company": "Labcorp"
- }
+{"url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "tenant": "salesforce", "site": "External_Career_Site", "company": "Salesforce"},
+{"url": "https://unitytech.wd1.myworkdayjobs.com/Unity", "tenant": "unitytech", "site": "Unity", "company": "Unity"},
+{"url": "https://workday.wd5.myworkdayjobs.com/Workday", "tenant": "workday", "site": "Workday", "company": "Workday"},
+{"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite", "tenant": "nvidia", "site": "NVIDIAExternalCareerSite", "company": "NVIDIA", "company_site_name": "IL00 Mellanox Technologies, Ltd."},
+{"url": "https://fiserv.wd5.myworkdayjobs.com/EXT", "tenant": "fiserv", "site": "EXT", "company": "Fiserv", "company_site_name": "Fiserv Solutions LLC"},
+{"url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site", "tenant": "thomsonreuters", "site": "External_Career_Site", "company": "Thomson Reuters"},
+{"url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers", "tenant": "marvell", "site": "MarvellCareers", "company": "Marvell", "company_site_name": "31 MSI - (Marvell Semiconductor Inc.) US"},
+{"url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi", "tenant": "quantiphi", "site": "Careers_at_Quantiphi", "company": "quantiphi", "skip": "consulting services firm"},
+{"url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers", "tenant": "connect", "site": "ztsystemscareers", "company": "ZT Systems", "company_site_name": "ZT Group Intl, Inc. dba ZT Systems"},
+{"url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers", "tenant": "recar", "site": "SLATEcareers", "company": "SLATE", "company_site_name": "Re:Car, Inc"},
+{"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM", "tenant": "generalmotors", "site": "Careers_GM", "company": "General Motors"},
+{"url": "https://broadridge.wd5.myworkdayjobs.com/Careers", "tenant": "broadridge", "site": "Careers", "company": "Broadridge", "company_site_name": "22-2640844 BR Securities Processing Solutions Inc"},
+{"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced", "tenant": "adobe", "site": "external_experienced", "company": "Adobe"},
+{"url": "https://genpact.wd108.myworkdayjobs.com/External_Careers", "tenant": "genpact", "site": "External_Careers", "company": "genpact", "skip": "consulting / BPO firm"},
+{"url": "https://confluentmedical.wd503.myworkdayjobs.com/Confluent_Medical", "tenant": "confluentmedical", "site": "Confluent_Medical", "company": "Confluent Medical"},
+{"url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External", "tenant": "zillow", "site": "Zillow_Group_External", "company": "Zillow", "company_site_name": "ZINC Zillow, Inc."},
+{"url": "https://visa.wd5.myworkdayjobs.com/Visa", "tenant": "visa", "site": "Visa", "company": "Visa"},
+{"url": "https://ptc.wd1.myworkdayjobs.com/PTC", "tenant": "ptc", "site": "PTC", "company": "PTC"},
+{"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers", "tenant": "mastercard", "site": "CorporateCareers", "company": "Mastercard", "company_site_name": "India: Mastercard Technology Private Limited"},
+{"url": "https://lendingclub.wd1.myworkdayjobs.com/External", "tenant": "lendingclub", "site": "External", "company": "LendingClub"},
+{"url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers", "tenant": "earlywarning", "site": "earlywarningcareers", "company": "Early Warning"},
+{"url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers", "tenant": "mufgub", "site": "MUFG-Careers", "company": "MUFG"},
+{"url": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers", "tenant": "doubleverify", "site": "DV_Careers", "company": "DoubleVerify"},
+{"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One", "tenant": "capitalone", "site": "Capital_One", "company": "Capital One"},
+{"url": "https://cadence.wd1.myworkdayjobs.com/External_Careers", "tenant": "cadence", "site": "External_Careers", "company": "Cadence", "company_site_name": "CADENCE US"},
+{"url": "https://autodesk.wd1.myworkdayjobs.com/Ext", "tenant": "autodesk", "site": "Ext", "company": "Autodesk"},
+{"url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise", "tenant": "ameriprise", "site": "Ameriprise", "company": "Ameriprise Financial", "company_site_name": "56672 Ameriprise India LLP"},
+{"url": "https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers", "tenant": "wealthenhancement", "site": "WEG_Careers", "company": "Wealth Enhancement Group", "company_site_name": "Wealth Enhancement Group, LLC"},
+{"url": "https://stblaw.wd1.myworkdayjobs.com/careers", "tenant": "stblaw", "site": "careers", "company": "stblaw", "skip": "law firm"},
+{"url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers", "tenant": "paloaltonetworks", "site": "panwexternalcareers", "company": "Palo Alto Networks"},
+{"url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle", "tenant": "carlyle", "site": "Carlyle", "company": "Carlyle", "company_site_name": "6ZWPF CARLYLE INTERNATIONAL"},
+{"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal", "tenant": "walmart", "site": "WalmartExternal", "company": "Walmart"},
+{"url": "https://valeris.wd108.myworkdayjobs.com/Valeris", "tenant": "valeris", "site": "Valeris", "company": "Valeris", "company_site_name": "Valeris, Inc."},
+{"url": "https://toryburch.wd1.myworkdayjobs.com/toryburchcareers", "tenant": "toryburch", "site": "toryburchcareers", "company": "Tory Burch", "company_site_name": "Tory Burch LLC"},
+{"url": "https://snapchat.wd1.myworkdayjobs.com/snap", "tenant": "snapchat", "site": "snap", "company": "Snap"},
+{"url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site", "tenant": "nasdaq", "site": "Global_External_Site", "company": "Nasdaq", "company_site_name": "NOIP Nasdaq Corporate Solutions (India) Private Limited"},
+{"url": "https://ms.wd5.myworkdayjobs.com/External", "tenant": "ms", "site": "External", "company": "ms", "skip": "Morgan Stanley (never apply)"},
+{"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers", "tenant": "illumina", "site": "illumina-careers", "company": "Illumina", "company_site_name": "IN01 Illumina India"},
+{"url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers", "tenant": "factset", "site": "FactSetCareers", "company": "FactSet", "company_site_name": "10051 FactSet Brasil Consultoria Ltda"},
+{"url": "https://citi.wd5.myworkdayjobs.com/2", "tenant": "citi", "site": "2", "company": "Citi", "company_site_name": "00002 Citibank, N.A."},
+{"url": "https://target.wd5.myworkdayjobs.com/targetcareers", "tenant": "target", "site": "targetcareers", "company": "Target", "company_site_name": "1114 Target Enterprise Inc"},
+{"url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers", "tenant": "slrconsulting", "site": "SLRCareers", "company": "SLR Consulting", "company_site_name": "SLR International Corporation"},
+{"url": "https://roswellpark.wd5.myworkdayjobs.com/ExternalCareers", "tenant": "roswellpark", "site": "ExternalCareers", "company": "Roswell Park Comprehensive Cancer Center"},
+{"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE", "tenant": "roche", "site": "ROG-A2O-GENE", "company": "Roche"},
+{"url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT", "tenant": "proceptbiorobotics", "site": "PROCEPT", "company": "PROCEPT BioRobotics"},
+{"url": "https://postman.wd108.myworkdayjobs.com/careers", "tenant": "postman", "site": "careers", "company": "Postman", "company_site_name": "Postman Fern"},
+{"url": "https://pax8inc.wd12.myworkdayjobs.com/Pax8Careers", "tenant": "pax8inc", "site": "Pax8Careers", "company": "Pax8"},
+{"url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems", "tenant": "outsystems", "site": "OutSystems", "company": "OutSystems", "company_site_name": "Outsystems India Private Limited"},
+{"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12", "tenant": "modmed", "site": "ModMed12", "company": "ModMed", "company_site_name": "Modernizing Medicine, Inc."},
+{"url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas", "tenant": "mizuho", "site": "mizuhoamericas", "company": "Mizuho", "company_site_name": "Mizuho Americas Services LLC"},
+{"url": "https://lplfinancial.wd1.myworkdayjobs.com/External", "tenant": "lplfinancial", "site": "External", "company": "LPL Financial", "company_site_name": "LPL Financial Corp"},
+{"url": "https://levistraussandco.wd5.myworkdayjobs.com/External", "tenant": "levistraussandco", "site": "External", "company": "Levi Strauss & Co."},
+{"url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site", "tenant": "keybank", "site": "External_Career_Site", "company": "KeyBank", "company_site_name": "0100 KeyBank National Association"},
+{"url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site", "tenant": "kcura", "site": "External_Career_Site", "company": "Relativity"},
+{"url": "https://invesco.wd1.myworkdayjobs.com/IVZ", "tenant": "invesco", "site": "IVZ", "company": "Invesco", "company_site_name": "5220 Invesco (India) Private Limited"},
+{"url": "https://hitachi.wd1.myworkdayjobs.com/hitachi", "tenant": "hitachi", "site": "hitachi", "company": "Hitachi", "company_site_name": "HITACHI ENERGY CANADA INC."},
+{"url": "https://geico.wd1.myworkdayjobs.com/External", "tenant": "geico", "site": "External", "company": "GEICO"},
+{"url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC", "tenant": "gapinc", "site": "GAPINC", "company": "Gap Inc."},
+{"url": "https://fenwick.wd1.myworkdayjobs.com/Fenwick_External_Careers", "tenant": "fenwick", "site": "Fenwick_External_Careers", "company": "fenwick", "skip": "law firm"},
+{"url": "https://exelixis.wd1.myworkdayjobs.com/Exel", "tenant": "exelixis", "site": "Exel", "company": "Exelixis"},
+{"url": "https://dowjones.wd1.myworkdayjobs.com/New_York_Post_Careers", "tenant": "dowjones", "site": "New_York_Post_Careers", "company": "Dow Jones", "company_site_name": "NYP Holdings, Inc"},
+{"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers", "tenant": "crowdstrike", "site": "crowdstrikecareers", "company": "CrowdStrike"},
+{"url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors", "tenant": "collectorsuniverse", "site": "collectors", "company": "Collectors"},
+{"url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers", "tenant": "cohesity", "site": "Cohesity_Careers", "company": "Cohesity"},
+{"url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers", "tenant": "cna", "site": "CNA_Careers", "company": "CNA", "company_site_name": "01460 Continental Casualty Company"},
+{"url": "https://cloudera.wd5.myworkdayjobs.com/External_Career", "tenant": "cloudera", "site": "External_Career", "company": "Cloudera"},
+{"url": "https://bullhorn.wd1.myworkdayjobs.com/BullhornCareers", "tenant": "bullhorn", "site": "BullhornCareers", "company": "Bullhorn"},
+{"url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers", "tenant": "aaaie", "site": "CSAACareers", "company": "AAA", "company_site_name": "501 CSAA Insurance Services, Inc."},
+{"url": "https://verawholehealth.wd1.myworkdayjobs.com/External", "tenant": "verawholehealth", "site": "External", "company": "Vera Whole Health"},
+{"url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers", "tenant": "synchronyfinancial", "site": "careers", "company": "Synchrony", "company_site_name": "Synchrony International Services Private Limited"},
+{"url": "https://statestreet.wd1.myworkdayjobs.com/Global", "tenant": "statestreet", "site": "Global", "company": "State Street", "company_site_name": "2001 SSB&T"},
+{"url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers", "tenant": "pwc", "site": "US_Experienced_Careers", "company": "pwc", "note": "2026-12-03 applicant: 'Managing Director PWC' roles requested (consulting skip lifted for PwC only)"},
+{"url": "https://mtb.wd5.myworkdayjobs.com/MTB", "tenant": "mtb", "site": "MTB", "company": "M&T Bank", "company_site_name": "001 Manufacturers and Traders Trust Co"},
+{"url": "https://magnitudesoftware.wd1.myworkdayjobs.com/External", "tenant": "magnitudesoftware", "site": "External", "company": "Magnitude Software", "company_site_name": "insightsoftware International Pvt. Ltd."},
+{"url": "https://k2services.wd503.myworkdayjobs.com/Opensity", "tenant": "k2services", "site": "Opensity", "company": "k2services", "skip": "staffing / services firm"},
+{"url": "https://gmh.wd12.myworkdayjobs.com/external_careers", "tenant": "gmh", "site": "external_careers", "company": "GMH"},
+{"url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers", "tenant": "gilead", "site": "gileadcareers", "company": "Gilead Sciences"},
+{"url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers", "tenant": "formfactor", "site": "FFI-Careers", "company": "FormFactor", "company_site_name": "FormFactor, Inc."},
+{"url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers", "tenant": "firstam", "site": "firstamericancareers", "company": "First American", "company_site_name": "95-2566122 First American Title Insurance Co"},
+{"url": "https://destinationpet.wd5.myworkdayjobs.com/DPEC", "tenant": "destinationpet", "site": "DPEC", "company": "Destination Pet"},
+{"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers", "tenant": "cvshealth", "site": "CVS_Health_Careers", "company": "CVS Health", "company_site_name": "8152 DDAT Ireland Technology Ltd"},
+{"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers", "tenant": "cisco", "site": "Cisco_Careers", "company": "Cisco"},
+{"url": "https://baldwin.wd1.myworkdayjobs.com/Baldwin", "tenant": "baldwin", "site": "Baldwin", "company": "The Baldwin Group", "company_site_name": "Baldwin Group Colleague, Inc."},
+{"url": "https://asurion.wd5.myworkdayjobs.com/AsurionCareers_US", "tenant": "asurion", "site": "AsurionCareers_US", "company": "Asurion"},
+{"url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks", "tenant": "extremenetworks", "site": "Extreme_Networks", "company": "Extreme Networks", "company_site_name": "300 Extreme Networks India Private Ltd \u2013 TN"},
+{"url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma", "tenant": "jsrglobal", "site": "KBI_Biopharma", "company": "KBI Biopharma", "company_site_name": "KBI Biopharma, Inc."},
+{"url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance", "tenant": "creditacceptance", "site": "Credit_Acceptance", "company": "Credit Acceptance", "company_site_name": "Credit Acceptance Corporation"},
+{"url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH", "tenant": "invitationhomes", "site": "INVH", "company": "Invitation Homes", "company_site_name": "1KD THR Property Management LP"},
+{"url": "https://labcorp.wd1.myworkdayjobs.com/External", "tenant": "labcorp", "site": "External", "company": "Labcorp"}
 ]
