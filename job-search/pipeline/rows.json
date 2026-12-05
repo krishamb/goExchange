@@ -25616,7 +25616,9 @@
   "note": "Posted 2026-12-05 (Built In); remote (US); $175,000-$225,000. Leadership: manages the PK1Cloud product software team (insurance regulatory software, in-house product). Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 05:5xZ.",
   "id": "915d10e902c5",
   "added": "2026-12-05T05:55:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T10:03:40Z"
+  ]
  },
  {
   "route": "one_click",
@@ -25642,7 +25644,9 @@
   "feed_page": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
   "id": "e13815fc9400",
   "added": "2026-12-05T06:57:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T10:03:40Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25668,7 +25672,9 @@
   "feed_page": "https://jobicy.com/jobs/149981-software-architect-containers-virtualisation",
   "id": "956c18f86849",
   "added": "2026-12-05T07:59:16Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T10:03:40Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25681,7 +25687,9 @@
   "note": "Posted 2026-12-05 (Built In); remote (US); $170,000-$200,000. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 08:5xZ.",
   "id": "944896d7f804",
   "added": "2026-12-05T09:00:45Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T10:03:40Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -25708,5 +25716,20 @@
   "id": "51c7b2d1fab9",
   "added": "2026-12-05T09:00:45Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Cisco",
+  "title": "Senior Software Engineer, Agentic Platform Interfaces \u2013 ThousandEyes (Remote)",
+  "url": "https://builtin.com/job/senior-software-engineer-agentic-platform-interfaces-thousandeyes-remote/12914420",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/senior-software-engineer-agentic-platform-interfaces-thousandeyes-remote/12914420",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $139,300-$282,000. Use Apply on Built In (signed in) or Cisco's careers site. Source: Built In lane 2026-12-05 09:5xZ.",
+  "id": "d002bc7fd097",
+  "added": "2026-12-05T10:03:22Z",
+  "sent": [
+   "2026-12-05T10:03:40Z"
+  ]
  }
 ]
