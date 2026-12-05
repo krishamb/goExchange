@@ -26697,5 +26697,75 @@
   "sent": [
    "2026-12-05T21:14:55Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Mirantis",
+  "title": "Senior Software Engineer \u2014 Integrations & AI Agents",
+  "url": "https://jobs.smartrecruiters.com/Mirantis/744000162220659-senior-software-engineer-integrations-ai-agents",
+  "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162220659-senior-software-engineer-integrations-ai-agents?oga=true",
+  "note": "Posted 2026-11-18; remote (US) (Raleigh, NC, United States); pay not stated; SmartRecruiters. Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
+  "id": "aa330d203ff5",
+  "added": "2026-12-05T21:15:42Z",
+  "sent": [
+   "2026-12-05T21:15:57Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Mirantis",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.smartrecruiters.com/Mirantis/744000161110609-senior-software-engineer-",
+  "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000161110609-senior-software-engineer-?oga=true",
+  "note": "Posted 2026-11-11; remote (US) (Raleigh, NC, United States); pay not stated; SmartRecruiters. Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
+  "id": "cdc5b216f62a",
+  "added": "2026-12-05T21:15:42Z",
+  "sent": [
+   "2026-12-05T21:15:57Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Principal Software Engineer, OpenSearch Platform",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351941",
+  "apply_url": "",
+  "note": "Posted 2026-12-05; SF Bay Area (Nashville, TN, United States / Austin, TX, United States / Seattle, WA, United States / Re); pay up to $235K; Oracle Recruiting Cloud (bot). Oracle's form asks for your street address and ZIP code. Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
+  "id": "9c033798025c",
+  "added": "2026-12-05T21:15:42Z",
+  "sent": [
+   "2026-12-05T21:15:57Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Senior Principal Platform Software Engineer",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352867",
+  "apply_url": "",
+  "note": "Posted 2026-12-04; SF Bay Area (South Bay, CA, United States / Seattle, WA, United States); pay up to $306K; Oracle Recruiting Cloud (bot). Oracle's form asks for your street address and ZIP code. Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
+  "id": "c1f80643121d",
+  "added": "2026-12-05T21:15:42Z",
+  "sent": [
+   "2026-12-05T21:15:57Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Director of Software Development \u2014 DPU Networking and Storage",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350030",
+  "apply_url": "",
+  "note": "Posted 2026-11-09; SF Bay Area (South Bay, CA, United States / Seattle, WA, United States); pay up to $355K; Oracle Recruiting Cloud (bot). Oracle's form asks for your street address and ZIP code. Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
+  "id": "a515d80a3666",
+  "added": "2026-12-05T21:15:42Z",
+  "sent": [
+   "2026-12-05T21:15:57Z"
+  ]
  }
 ]
