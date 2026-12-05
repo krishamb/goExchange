@@ -25757,7 +25757,9 @@
   "note": "Indeed job alert 2026-12-05 (remote; $160,000-$225,000). Leadership: AI-driven data infrastructure for decentralized ad attribution (crypto / ad tech). No employer job page found; apply from the Indeed alert in your Gmail ('Chief Technology Officer (CTO) at Decentral Holding Corporation', Dec 5) or through the company's site (its past postings took applications by email).",
   "id": "5f9910c0a64e",
   "added": "2026-12-05T15:08:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
  },
  {
   "route": "one_click",
@@ -25781,7 +25783,9 @@
   "note": "Posted 2026-12-03; remote (US) (Fort Mill/Charlotte / Fort Mill/Charlotte); pay up to $184K; Workday (bot). Financial institution (broker-dealer); the role is remote. Workday: apply with your own Workday login (the Workday bot needs its login file).",
   "id": "12e6eabc1095",
   "added": "2026-12-05T16:33:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -25794,6 +25798,98 @@
   "dropped": "hand review 2026-12-05: VMware infrastructure (IT operations) role",
   "id": "c9f1647b0f63",
   "added": "2026-12-05T16:33:07Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "WEX",
+  "title": "Senior Director, Engineering",
+  "url": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/sr-director-engineering_r23394",
+  "apply_url": "https://wexinc.wd5.myworkdayjobs.com/wexinc/job/us---remote/sr-director-engineering_r23394",
+  "note": "Posted 2026-12-04 (workday); US - Remote; $230,800 - $283,600. Web search (RemoteRocketship index 2026-12-04). Leads WEX Mobility's SaaS, payment and fleet-management platform engineering (strategy, architecture, delivery). Workday (no bot login file) -> apply yourself. Workday page not opened (lane kept Workday lookups to the one sweep); WEX is not in wd_tenants.json. Gates OK (0 prior). Source: leadership lane 2026-12-05.",
+  "id": "e5c9de64e186",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "Indeed",
+  "title": "Senior Engineering Manager",
+  "url": "https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job",
+  "apply_url": "https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job",
+  "note": "Posted 2026-12-04 (icims); United States (remote); $166,000 - $346,000. Web search (RemoteRocketship index 2026-12-04). Indeed's own careers site (iCIMS): leads multiple engineering teams, sets technical direction, develops engineering leaders. Not opened by this lane (no Indeed host is fetched); confirm remote eligibility on the page. Gates OK (3 prior Indeed roles, none the same). Source: leadership lane 2026-12-05.",
+  "id": "6d1576bae5d3",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "adp",
+  "company": "Revelation Pharma",
+  "title": "Vice President of Engineering",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618071",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618071",
+  "note": "Posted 2026-12-03 (adp); United States (remote); $180,000 - $200,000. Web search (RemoteRocketship index 2026-12-03). VP of Engineering for the telehealth platform (engineering execution, vendor partnerships, team building, AWS architecture, HIPAA delivery). ADP page not opened (script-rendered); details from RemoteRocketship's copy. Pay max $200K. Gates OK (0 prior). Source: leadership lane 2026-12-05.",
+  "id": "a94f53a25a3b",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "SimSpace",
+  "title": "Senior Manager, Engineering",
+  "url": "https://jobs.ashbyhq.com/simspace-corporation/131ff871-a2c0-4f4a-bc2f-47e417c94951",
+  "apply_url": "",
+  "note": "Posted 2026-11-24 (ashby); Remote - U.S.; $180K - $250K. Web search (RemoteRocketship) confirmed in the main session's 18:13Z Ashby sweep (published 2026-11-24). Senior software engineering manager for the AI Proving Grounds Scoring and Evaluation team (AI-agent evaluation in cyber ranges; spec-driven, AI-native delivery). Defense-adjacent cyber-range company, but no clearance wording in the saved description (cut at 6,000 chars). A second posting with the same title (published 2026-11-13, e0938a9a-...) is the same role: list only one. Gates OK (1 prior: Staff Software Engineer, Greyspace). Source: leadership lane 2026-12-05.",
+  "id": "b3ebbafc6654",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Hyperbolic",
+  "title": "Head of Inference",
+  "url": "https://jobs.ashbyhq.com/hyperbolic/b61545f3-d101-4659-987d-704e4c79076c",
+  "apply_url": "",
+  "note": "Posted 2026-11-23 (ashby); San Francisco, CA (hybrid); $290K - $390K + equity + bonus. Web search hit on a known board (main session's 18:13Z Ashby sweep has it; its title filter skips 'Head of Inference', no engineering word). Hands-on head of the inference offering at a GPU-cloud company: leads the inference engineering team (model serving, routing, gateways, autoscaling on Kubernetes) and owns its roadmap, with product and commercial scope too. Gates OK (3 prior). Source: leadership lane 2026-12-05.",
+  "id": "cbee8d54f83d",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Care.com",
+  "title": "Senior Engineering Manager",
+  "url": "https://jobs.smartrecruiters.com/carecom1/3743990017018256-sr-engineering-manager",
+  "apply_url": "https://jobs.smartrecruiters.com/carecom1/3743990017018256-sr-engineering-manager",
+  "note": "Posted 2026-11-20 (smartrecruiters); Remote US (Austin, TX listed; hybrid in Dallas / Austin preferred); $180,000 - $200,000. Web search (RemoteRocketship) checked on SmartRecruiters' public API: released 2026-11-20, remote flag on, #LI-Remote; Care.com does not hire in 19 states (incl. WA, OR; California is allowed). Leads the 9-engineer Pricing and Subscription team (rate cards, upsell, checkout; Java / Go, AWS). Posted 15 days ago (inside the month window, just outside the 2-week search target). Gates OK (0 prior). Source: leadership lane 2026-12-05.",
+  "id": "8e06d03aea83",
+  "added": "2026-12-05T19:15:45Z",
+  "sent": [
+   "2026-12-05T19:16:20Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FAR.AI",
+  "title": "Head of Engineering (Frontier Safety)",
+  "url": "https://jobs.ashbyhq.com/far.ai/67519d2f-da83-4dc2-9d98-d89a1454f44f",
+  "apply_url": "",
+  "note": "Posted 2026-11-11 (ashby); Remote (International); $225K - $400K. Web search hit on a known board (in the main session's 18:13Z Ashby sweep; its title filter drops the word 'Safety'). Senior technical owner of engineering for the Frontier Safety division of an AI-safety research non-profit: builds the engineering team and systems for frontier-model testing / evaluations / safeguards tooling. Remote worldwide (the posting says it can sponsor US visas). Not a frontier lab itself. Gates OK (1 prior). Source: leadership lane 2026-12-05.",
+  "id": "7e53e186fd6a",
+  "added": "2026-12-05T19:15:45Z",
   "sent": []
  }
 ]

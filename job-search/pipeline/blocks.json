@@ -183,5 +183,11 @@
   "code": 403,
   "at": "2026-12-05T18:55:26Z",
   "note": "403 to the builtin lane agent (one company-page fetch, /company/trial-library, while looking for the employer posting); host paused 24 h"
+ },
+ "careers.amperecomputing.com": {
+  "until": 1796584185.6981063,
+  "code": 403,
+  "at": "2026-12-05T19:09:45Z",
+  "note": "dice lane 20261205 employer posting check: https://careers.amperecomputing.com/jobs/18541022-principal-software-engineer-ai-compiler"
  }
 }

@@ -87,5 +87,8 @@
 {"url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma", "tenant": "jsrglobal", "site": "KBI_Biopharma", "company": "KBI Biopharma", "company_site_name": "KBI Biopharma, Inc."},
 {"url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance", "tenant": "creditacceptance", "site": "Credit_Acceptance", "company": "Credit Acceptance", "company_site_name": "Credit Acceptance Corporation"},
 {"url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH", "tenant": "invitationhomes", "site": "INVH", "company": "Invitation Homes", "company_site_name": "1KD THR Property Management LP"},
-{"url": "https://labcorp.wd1.myworkdayjobs.com/External", "tenant": "labcorp", "site": "External", "company": "Labcorp"}
+{"url": "https://labcorp.wd1.myworkdayjobs.com/External", "tenant": "labcorp", "site": "External", "company": "Labcorp"},
+{"url": "https://wexinc.wd5.myworkdayjobs.com/wexinc", "tenant": "wexinc", "site": "wexinc", "company": "WEX"},
+{"url": "https://centene.wd5.myworkdayjobs.com/centene_external", "tenant": "centene", "site": "centene_external", "company": "Centene"},
+{"url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers", "tenant": "vetsource", "site": "vetsource_careers", "company": "Vetsource"}
 ]
