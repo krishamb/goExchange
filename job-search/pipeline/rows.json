@@ -25768,5 +25768,30 @@
   "id": "025bbd7242f6",
   "added": "2026-12-05T15:10:16Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "LPL Financial",
+  "title": "AVP, Tech Lead, Software Development (Req# 000147)",
+  "url": "https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP--Tech-Lead--Software-Development--Req--000147-_R-055327",
+  "apply_url": "",
+  "note": "Posted 2026-12-03; remote (US) (Fort Mill/Charlotte / Fort Mill/Charlotte); pay up to $184K; Workday (bot). Financial institution (broker-dealer); the role is remote. Workday: apply with your own Workday login (the Workday bot needs its login file).",
+  "id": "12e6eabc1095",
+  "added": "2026-12-05T16:33:07Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "AAA",
+  "title": "Sr. VMware Engineer - Remote",
+  "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers/job/Arizona---Home-Teleworkers/Sr-VMware-Engineer---Remote_R8136",
+  "apply_url": "",
+  "note": "Posted 2026-12-03; remote (US) (Arizona - Home Teleworkers / Arizona - Home Teleworkers); pay up to $182K; Workday (bot).",
+  "dropped": "hand review 2026-12-05: VMware infrastructure (IT operations) role",
+  "id": "c9f1647b0f63",
+  "added": "2026-12-05T16:33:07Z",
+  "sent": []
  }
 ]
