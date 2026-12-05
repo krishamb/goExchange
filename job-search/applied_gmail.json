@@ -15010,8 +15010,10 @@
     "2026-09-29"
    ],
    "count": 1,
-   "roles": [],
-   "status": "rejected 2026-10-09 (Principal Software Engineer, Collaborative Web Platform): many applications; moving forward with other candidates"
+   "roles": [
+    "Principal Software Engineer, Collaborative Web Platform"
+   ],
+   "status": "rejected 2026-10-09 (Principal Software Engineer, Collaborative Web Platform): many applications; moving forward with other candidates; rejected 2026-12-05 (Principal Software Engineer, Collaborative Web Platform): moving forward with other candidates"
   },
   "pantheonsystems": {
    "name": "Pantheon Systems",
@@ -17189,9 +17191,10 @@
     "Senior Staff Software Engineer, Developer Infrastructure",
     "Senior Software Engineer, AI Infra",
     "Senior Software Engineer, Developer Infrastructure -I5",
-    "Senior Software Engineer, Full Stack, Government Products"
+    "Senior Software Engineer, Full Stack, Government Products",
+    "Staff Software Engineer, Event Contracts"
    ],
-   "status": "rejected 2026-10-07; declined 2026-12-03 (Staff Software Engineer, Observability): Robinhood via email 9:30 AM PT: the application exceeds Robinhood's application limit (not a review decision); application limit reached - further Robinhood applications are declined automatically; 2026-12-04: a repeat application to Senior Staff Software Engineer, Developer Infrastructure was declined as a duplicate (Robinhood allows one application per role per 90 days)",
+   "status": "rejected 2026-10-07; declined 2026-12-03 (Staff Software Engineer, Observability): Robinhood via email 9:30 AM PT: the application exceeds Robinhood's application limit (not a review decision); application limit reached - further Robinhood applications are declined automatically; 2026-12-04: a repeat application to Senior Staff Software Engineer, Developer Infrastructure was declined as a duplicate (Robinhood allows one application per role per 90 days); rejected 2026-12-05 (Staff Software Engineer, Event Contracts): decided not to move forward",
    "note": "application limit reached 2026-12-03 - do not send more Robinhood applications"
   },
   "roboflow": {
