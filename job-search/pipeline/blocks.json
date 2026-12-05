@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1796100775.1099749,
+  "until": 1796583549.7167525,
   "code": 429,
-  "at": "2026-11-30T04:52:55Z",
-  "note": "429 to the radar-list agent (Hugging Face board)"
+  "at": "2026-12-05T18:59:09Z",
+  "note": "refused the leadership lane agent (board workable/iv-ai)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
