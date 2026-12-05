@@ -14249,7 +14249,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/engineering-manager-geospatial-pipeline/11930128",
-  "bi_note": "SmartRecruiters posting, active 2026-12-04. Manages the Geospatial Pipeline engineering and DevOps teams; 10+ yrs; C++ / Python a plus. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "SmartRecruiters posting, active 2026-12-04. Manages the Geospatial Pipeline engineering and DevOps teams; 10+ yrs; C++ / Python a plus. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "hand review 2026-12-05: first posted more than a month ago (Built In dates Oct 28 / Oct 30; applicant month-old rule)"
  },
  {
   "route": "bot_hold",
@@ -14633,7 +14634,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/manager-software-engineering/11997918",
-  "bi_note": "Commerce (BigCommerce) Workday career site, requisition JR102675 (Feedonomics engineering team; search the title). 5+ yrs building systems, 2+ managing; on-call. One earlier Commerce application (role not recorded). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Commerce (BigCommerce) Workday career site, requisition JR102675 (Feedonomics engineering team; search the title). 5+ yrs building systems, 2+ managing; on-call. One earlier Commerce application (role not recorded). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "hand review 2026-12-05: first posted more than a month ago (Built In dates Oct 28 / Oct 30; applicant month-old rule)"
  },
  {
   "route": "apply_myself",
@@ -25549,10 +25551,10 @@
   "ats": "",
   "company": "OnTrac",
   "title": "Director of Software Development (HYBRID / Remote)",
-  "url": "https://builtin.com/job/director-software-development-hybrid-remote/12907316",
-  "apply_url": "",
+  "url": "https://jobs.ontrac.com/en/job/phoenix/director-of-software-development-hybrid-remote/47156/104077777968",
+  "apply_url": "https://jobs.ontrac.com/en/job/phoenix/director-of-software-development-hybrid-remote/47156/104077777968",
   "builtin_url": "https://builtin.com/job/director-software-development-hybrid-remote/12907316",
-  "note": "Posted 2026-12-05 (Built In); remote (US); $180,000-$270,000. Leadership (logistics). Remote allowed in the states where the company is authorized to employ (California not confirmed). Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 03:5xZ.",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $180,000-$270,000. Leadership (logistics). Remote allowed in the states where the company is authorized to employ (California not confirmed). Employer posting: jobs.ontrac.com (Remote). Source: Built In lane 2026-12-05 03:5xZ.",
   "id": "4603aeeec980",
   "added": "2026-12-05T04:00:19Z",
   "sent": [
@@ -25606,14 +25608,14 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "one_click",
+  "ats": "lever",
   "company": "Perr&Knight",
   "title": "Senior Manager - Software Development",
-  "url": "https://builtin.com/job/senior-manager-software-development/12910788",
+  "url": "https://jobs.lever.co/perrknight/a06d2d57-7b1b-4756-8c36-0a4567549544",
   "apply_url": "",
   "builtin_url": "https://builtin.com/job/senior-manager-software-development/12910788",
-  "note": "Posted 2026-12-05 (Built In); remote (US); $175,000-$225,000. Leadership: manages the PK1Cloud product software team (insurance regulatory software, in-house product). Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 05:5xZ.",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $175,000-$225,000. Leadership: manages the PK1Cloud product software team (insurance regulatory software, in-house product). Employer posting found on Lever (created 2026-12-04): moved to the Click Run page. Source: Built In lane 2026-12-05 05:5xZ.",
   "id": "915d10e902c5",
   "added": "2026-12-05T05:55:36Z",
   "sent": [
