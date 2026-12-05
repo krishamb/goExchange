@@ -56,7 +56,7 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 
 # title / location / staffing rules shared with harvest.py (read from its source, as builtin.py does)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re, "os": os}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "EAST"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "BAY_SURE", "US_CITY", "STAFF", "EAST"):   # 2026-12-05: loc_ok() uses BAY_SURE since 2026-12-04 20:41Z; this file copies only the def body, so without it every card raised NameError
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 for fn in ("loc_ok", "pay_max"):
     exec(re.search(rf"^def {fn}\(.*?(?=^\S)", src, re.M | re.S).group(0), ns)
