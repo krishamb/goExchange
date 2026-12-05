@@ -25630,5 +25630,31 @@
   "id": "c0c3338a23f6",
   "added": "2026-12-05T06:55:28Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Maven Clinic",
+  "title": "Senior Engineering Manager, Infrastructure",
+  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-05 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Leadership. Maven Clinic has a known greenhouse board (mavenclinic): once the Greenhouse pause ends (2026-12-05 19:44Z) this role can go to the bot.",
+  "feed_page": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "id": "e13815fc9400",
+  "added": "2026-12-05T06:57:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Northramp",
+  "title": "Senior ServiceNow Developer/Architect",
+  "url": "https://builtin.com/job/senior-servicenow-developer-architect/12912734",
+  "apply_url": "",
+  "note": "bi1205g",
+  "dropped": "hand review 2026-12-05: government IT consultancy; ServiceNow (IT platform) role",
+  "id": "18ab86580358",
+  "added": "2026-12-05T06:57:27Z",
+  "sent": []
  }
 ]
