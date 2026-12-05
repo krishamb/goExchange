@@ -25669,5 +25669,44 @@
   "id": "956c18f86849",
   "added": "2026-12-05T07:59:16Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Faro AI",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/12913958",
+  "apply_url": "",
+  "builtin_url": "https://builtin.com/job/senior-software-engineer/12913958",
+  "note": "Posted 2026-12-05 (Built In); remote (US); $170,000-$200,000. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 08:5xZ.",
+  "id": "944896d7f804",
+  "added": "2026-12-05T09:00:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Clara",
+  "title": "Senior Backend Engineer (Ingeniero Backend Senior) - Remote First",
+  "url": "https://builtin.com/job/senior-backend-engineer-ingeniero-backend-senior-remote-first/12913892",
+  "apply_url": "",
+  "note": "bi1205i",
+  "dropped": "hand review 2026-12-05: Spanish-language role at a Latin American fintech (language requirement; non-US)",
+  "id": "a3f96353bc84",
+  "added": "2026-12-05T09:00:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Indinterns",
+  "title": "Senior Webflow Developer",
+  "url": "https://builtin.com/job/senior-webflow-developer/12913820",
+  "apply_url": "",
+  "note": "bi1205i",
+  "dropped": "hand review 2026-12-05: Webflow (marketing website) developer at an intern / staffing platform",
+  "id": "51c7b2d1fab9",
+  "added": "2026-12-05T09:00:45Z",
+  "sent": []
  }
 ]
