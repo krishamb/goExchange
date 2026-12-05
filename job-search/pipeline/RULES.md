@@ -294,3 +294,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - gates ALIAS: "Kobie" is the ledger's Kobie Marketing; "BeyondTrust Software" (Dice's name) is BeyondTrust.
 - The cloud bot cannot submit forms that require the home ZIP code (Samsara 2026-12-05, Conga): those roles go to the
   Apply Myself file until the applicant adds a ZIP code to the private profile.
+- Remote postings that exclude the applicant's area: Twilio's remote roles say "not eligible to be hired in San Francisco,
+  Oakland, San Jose or the surrounding areas". One (Staff Software Engineer, Backend, 8447760) went out from the 19:44Z
+  sweep batch before this was caught (ledger note). harvest.py NOT_HERE now drops postings whose text excludes the Bay Area
+  or California, and JUNIOR_LV drops explicit I-IV / P4 / "Engineer 3" titles (the bot skipped them anyway). When a lane
+  reviews by hand, read the posting's location paragraph, not only its location field.
+- More forms the bot cannot finish (they go to the Apply Myself file): ZIP / postal code or "City, State and Zip" (Box,
+  Veeam, Toast, Samsara, Fivetran, Natera, Conga), questions about the applicant's own work (Clover Health: systems built,
+  AI use, agentic-product experience; AssemblyAI: language skills), FINRA licenses (SoFi), biometric consent (Life360).

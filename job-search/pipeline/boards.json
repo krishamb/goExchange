@@ -936,7 +936,18 @@
 "aidocmedical",
 "localitymediallcdbafirstdue",
 "boxinc",
-"empowerpharmacy"
+"empowerpharmacy",
+"acryldata",
+"anydesk",
+"ceros",
+"cognite",
+"cookunity",
+"exclaimer",
+"found",
+"gocardless",
+"offerup",
+"onemodel",
+"paytient"
 ],
 "ashby": [
 "0g",
@@ -2701,7 +2712,15 @@
 "pylon-labs",
 "scout-ai",
 "solidroad",
-"watney"
+"watney",
+"Trexo%20Robotics",
+"cobot",
+"frontier-health",
+"lilt-production",
+"optery",
+"reflect-orbital",
+"somethings",
+"spaitial"
 ],
 "lever": [
 "1inch",
@@ -3048,6 +3067,10 @@
 "drivetrain",
 "goodleap",
 "nitra",
-"wealthfront"
+"wealthfront",
+"Cofactr",
+"Osmind",
+"redoxengine",
+"synthego"
 ]
 }

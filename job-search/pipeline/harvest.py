@@ -158,6 +158,10 @@ OLD_SCREENED = {"ashby": "2026-11-28T03:40:00", "lever": "2026-11-28T03:40:00", 
 OLD_CUT = {a: datetime.datetime.fromisoformat(v).replace(tzinfo=datetime.timezone.utc).timestamp() for a, v in OLD_SCREENED.items()}
 RANK = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4}
 jobs.sort(key=lambda j: (RANK.get(g.level(j.get("title")), 9), -(j.get("ts") or 0)))   # leadership first, so the 3-role cap keeps the senior-most roles
+# 2026-12-05: a remote posting that excludes the applicant's area (Twilio: "remote, but is not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA")
+NOT_HERE = re.compile(r"(?i)\b(?:not|isn['’]t)\s+(?:be\s+)?eligible\s+(?:to\s+be\s+hired\s+|for\s+hire\s+|for\s+candidates\s+)?(?:in|from)\b[^.;]{0,140}?(?:san francisco|bay area|san jose|oakland|santa clara|california)|\b(?:unable|not able|cannot|can['’]t)\s+(?:to\s+)?(?:hire|employ|consider)\b[^.;]{0,60}\b(?:in|from)\b[^.;]{0,80}?(?:california|san francisco|bay area|san jose)|\b(?:excluding|except(?:\s+for)?)\s+(?:the\s+)?(?:state\s+of\s+)?(?:california|san francisco|the bay area)\b")
+# 2026-12-05: the applicant's "Level 5 and above" rule (tools/apply.py JUNIOR_LEVEL skips these titles at run time; screen them out here)
+JUNIOR_LV = re.compile(r"(?<![A-Za-z0-9&'/.])(?:I|II|III|IV)(?![A-Za-z0-9&'/.+])|(?i:\blevel\s*(?:[1-4]|iv|i{1,3})\b)|(?:^|[\s(\[,/–-])(?:L|IC|E|P|T|SDE|SWE|SE|MTS)[ -]?[1-4](?=\s*(?:[)\],/–-]|$))|(?i:\b(?:engineer|developer|scientist|analyst|architect|programmer|sde|swe)\s*[–-]?\s*[1-4]\b(?!\s*(?:\+|years?|yrs)))")
 keep, seen = [], set()
 for j in jobs:
     if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
@@ -171,6 +175,8 @@ for j in jobs:
     if re.search(r"part[- ]?time|intern|temporary|contract", j["emp"], re.I): W("not full-time"); continue
     ok, lw = loc_ok(j["locs"], j["remote"], j["wp"])
     if not ok: W("location: " + lw); continue
+    if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
+    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
     pm = pay_max(j["pay"])
     if pm is not None and pm < 180000: W("pay below floor"); continue
     if STAFF.search(j["company"] + " " + j["board"]): W("staffing / aggregator"); continue
