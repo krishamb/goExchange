@@ -32997,5 +32997,101 @@
   "id": "4d37b84dad43",
   "added": "2026-12-06T19:15:58Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.netapp.com)",
+  "company": "NetApp",
+  "title": "Director, Software Engineer",
+  "url": "https://jobs.netapp.com/job/San-Jose-Director,-Software-Engineer-CA-95128/1455848600/",
+  "apply_url": "https://jobs.netapp.com/job/San-Jose-Director,-Software-Engineer-CA-95128/1455848600/",
+  "note": "Posted 2026-12-04 (employer site (jobs.netapp.com)); San Jose, CA (hybrid; Bay Area); $292,600 - $338,800. Leadership. Leads Novus, NetApp's strategic AI-infrastructure storage program: builds and leads teams delivering high-performance storage systems, owning architecture, execution, quality and performance; manages people, budget and lab resources across teams and locations (15+ years, 7+ in people management including managing managers). Hybrid, up to 10% travel. Posted 2026-12-04 on jobs.netapp.com (Dice 2026-12-06T16:10Z). NetApp: 3 earlier applications, all other roles. Dice listing: https://www.dice.com/job-detail/b5b22151-0842-4c72-9f2f-0b040a036bfd Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "4d4c74ade5b6",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday (wexinc.wd5)",
+  "company": "WEX Inc",
+  "title": "Sr. Director, Engineering",
+  "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Sr-Director-Engineering_R23394",
+  "apply_url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Sr-Director-Engineering_R23394",
+  "note": "Posted 2026-12-06 (workday (wexinc.wd5)); Remote (US); $230,800 - $283,600. Leadership. Leads engineering for one of WEX's global Mobility organizations (fleet-management SaaS, closed-loop fuel cards and discounts, payment acceptance and job-scheduling SaaS for trades customers; teams in the US, Brazil, India and the UK): 15 years in software engineering with 7 managing managers and ICs, 10+ building customer-facing web and mobile systems. US remote (payments / fintech employer: remote is allowed). Company name kept as 'WEX Inc' so the gates match the ledger key 'wexinc' (3 earlier applications; one rejection, for a different role). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T15:57Z. Dice listing: https://www.dice.com/job-detail/17588b19-4957-47a3-8bb4-927c68e46aca Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "e16f87697c77",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.apple.com)",
+  "company": "Apple",
+  "title": "Senior Engineering Manager, GenAI Collaboration & Internal Platforms - Employee Experience & Productivity",
+  "url": "https://jobs.apple.com/en-us/details/200697838/senior-engineering-manager-genai-collaboration-internal-platforms-employee-experience-productivity?team=APPST",
+  "apply_url": "https://jobs.apple.com/en-us/details/200697838/senior-engineering-manager-genai-collaboration-internal-platforms-employee-experience-productivity?team=APPST",
+  "note": "Posted 2026-12-04 (employer site (jobs.apple.com)); Sunnyvale, CA (on-site; Bay Area); $267,800 - $401,700. Leadership. Leads managers and engineers across multiple teams that design, architect and deliver GenAI-powered collaboration and internal-platform applications for Apple employees (10+ years in software engineering, 5+ managing teams including other managers or multiple teams). Sits in Apple IS&T's Employee Experience & Productivity org (internal platforms: engineering leadership, not IT support). Posted 2026-12-04 on jobs.apple.com (Dice 2026-12-06T16:21Z). Dice listing: https://www.dice.com/job-detail/1558f977-890a-4d86-a8b9-cccb91ecbdee Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "8d6cb4cdb49a",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.apple.com)",
+  "company": "Apple",
+  "title": "Principal ML Engineer, Search & Knowledge Applications",
+  "url": "https://jobs.apple.com/en-us/details/200697855/principal-ml-engineer-search-knowledge-applications?team=APPST",
+  "apply_url": "https://jobs.apple.com/en-us/details/200697855/principal-ml-engineer-search-knowledge-applications?team=APPST",
+  "note": "Posted 2026-12-04 (employer site (jobs.apple.com)); Cupertino, CA (on-site; Bay Area); $262,500 - $394,000. Senior Staff-level, hands-on technical lead for search quality, knowledge systems and LLM-powered capabilities across Apple's information ecosystem (information retrieval, knowledge representation, RAG and agent architectures); writes and reviews production code and mentors engineers and researchers (8+ years). Posted 2026-12-04 on jobs.apple.com (Dice 2026-12-06T16:19Z). Dice listing: https://www.dice.com/job-detail/e0925ba3-d7be-4feb-b924-f40a117fbbbf Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "508eed317bb1",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold (micron.eightfold.ai)",
+  "company": "Micron Technology",
+  "title": "Principal Engineer, AI & Data Architecture",
+  "url": "https://micron.eightfold.ai/careers/job?pid=45870855&domain=micron.com",
+  "apply_url": "https://micron.eightfold.ai/careers/job?pid=45870855&domain=micron.com",
+  "note": "Posted 2026-12-03 (eightfold (micron.eightfold.ai)); San Jose, CA (on-site per Dice; Bay Area); $165,000 - $351,000. Enterprise data and AI architecture: defines data and storage architectures across cloud, on-prem, lakehouse, engineering and manufacturing environments so analytics, ML, RAG / GraphRAG, knowledge graphs and agents can use them without overloading systems of record (CDC, replication, data products, ontology and semantic layers; 10+ years; semiconductor / manufacturing data a strong plus). Architect role in Micron's enterprise data organization (not IT support). Posted 2026-12-03 on micron.eightfold.ai (Dice 2026-12-06T16:08Z). Dice listing: https://www.dice.com/job-detail/420c7140-82c7-4800-89e8-60a4cd6e826c Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "725f9773d3c5",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday (snapchat.wd1)",
+  "company": "Snap",
+  "title": "Staff Machine Learning Engineer, Content Ranking Foundation, Level 6",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Staff-Machine-Learning-Engineer--Content-Ranking-Foundation--Level-6_R0047678-1",
+  "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Staff-Machine-Learning-Engineer--Content-Ranking-Foundation--Level-6_R0047678-1",
+  "note": "Posted 2026-12-06 (workday (snapchat.wd1)); Palo Alto, CA (in office 4+ days a week; Bay Area); $229,000 - $343,000. Sets technical direction for the ML behind core Snapchat content ranking: user foundation models over long interaction sequences, ranking and recommendation systems, cross-team ML initiatives (8+ years of post-BS ML experience). Snap's 'default together' policy: office 4+ days a week. Listed on Dice as Snapchat; company name 'Snap' matches the ledger (3 earlier applications, all other roles). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T16:03Z. Dice listing: https://www.dice.com/job-detail/df466572-fb6e-4af1-a110-6c2fa03aeb7a Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "15b5b3fd65ad",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site (jobs.apple.com)",
+  "company": "Apple",
+  "title": "Senior Agent Platform Engineer - Apple Ads",
+  "url": "https://jobs.apple.com/en-us/details/200697480/senior-agent-platform-engineer-apple-ads?team=APPST",
+  "apply_url": "https://jobs.apple.com/en-us/details/200697480/senior-agent-platform-engineer-apple-ads?team=APPST",
+  "note": "Posted 2026-12-03 (employer site (jobs.apple.com)); Cupertino, CA (on-site; Bay Area); $216,200 - $394,000. Lead engineer and senior IC technical authority for Apple Ads' Agentic Engineering Platform: sets direction and builds the platform (requirements-to-spec-to-code-to-validation pipeline, context and knowledge management for agents, AI-driven validation harness) and drives adoption across dozens of engineering teams (9+ years; 15+ preferred). Posted 2026-12-03 on jobs.apple.com (Dice 2026-12-06T16:20Z). Dice listing: https://www.dice.com/job-detail/a2f54307-d48b-4c86-a43b-f58a487be3fe Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "8f8571f93886",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle recruiting cloud (fa-euwp-saasfaprod1, site CX_1)",
+  "company": "Mayo Clinic",
+  "title": "Sr. AI/ML Engineer - Shared Services Automation-Remote",
+  "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397176",
+  "apply_url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397176",
+  "note": "Posted 2026-12-04 (oracle recruiting cloud (fa-euwp-saasfaprod1, site CX_1)); Remote (US; may live anywhere in the US); not stated. Hands-on senior AI/ML engineer for Mayo's Finance Shared Services automation program: multi-agent and LLM solutions, intelligent document processing at scale, predictive / generative models beyond RPA (UiPath Maestro orchestration); mentors AI/ML engineers (bachelor's + 6 years or master's + 4). 100% remote; no visa sponsorship. Borderline: an internal finance-operations automation program (applicant may skip). Mayo's Oracle Recruiting Cloud tenant is not in orc_tenants.json. Mayo Clinic: 2 earlier applications, other roles. Posted 2026-12-04 on Mayo's careers site (Dice 2026-12-06T15:55Z). Dice listing: https://www.dice.com/job-detail/3b4358bf-1c55-48dc-9c52-fef3fd19928d Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "id": "ea6cc9ec4d05",
+  "added": "2026-12-06T19:23:14Z",
+  "sent": []
  }
 ]

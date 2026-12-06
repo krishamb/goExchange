@@ -341,5 +341,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   5C, Yotta and G42: no US engineering board found. Nscale confirmation emails do not name the role: the three earlier
   Nscale applications were matched by date to Staff / Principal AI Product Engineer and Senior Manager, Developer
   Platforms (posted the day of the Oct 29 confirmation), which are recorded as dropped rows.
+- 2026-12-06 Dice lane review: dice.py pay_of() treats a lone salary figure as unknown (Dice cards often show only the
+  range minimum, e.g. Oracle "$113,600" of $113,600-$306,400, which used to fail the $180K floor); DICE_NO drops only
+  "clinical engineer / specialist / research / trial / lab" titles (an "Engineering Manager, Clinical" software team
+  passed by hand); ITX drops "desktop support / technician / engineer / administrator / services", not "Software
+  Engineer, Desktop"; harvest.py NO drops sales / revenue / customer / partner / field / GTM / marketing / learning
+  "enablement" titles only (Engineering / Developer Enablement roles are platform roles). Dice listing pages overlap:
+  a second pass with the Easy Apply filter off (EASY=false) found 9 more postings, so lanes run both passes.
+  gates.ALIAS: snapchat -> snap, wex -> wexinc, empowerannuityinsurancecompanyofamerica -> empower (Dice company names).
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
