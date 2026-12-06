@@ -324,3 +324,22 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   companies on the applicant's named company lists (AI-35 agents, legal-AI 35, AI-33 international, remote-AI 24, and
   the four lists of 2026-12-06); everything else (titles, levels, location, pay, caps, same-role blocks) still applies,
   and the month-old rule still applies to every other source.
+- 2026-12-06 ~08:20Z: applicant's AI-infrastructure / compute list (33 companies: Volta, SambaNova, Verda, Gimlet Labs,
+  Fluidstack, Firmus, Positron AI, Velaura AI, Nscale, Lumilens, TensorWave, Runpod, fal, Cowboy Space, Modal, MatX,
+  GMI Cloud, Vultr, Fractile, Unconventional AI, 5C, Crusoe, OLIX, Etched, Lambda, Armada, FuriosaAI, Together AI,
+  Ayar Labs, Tenstorrent, Axelera AI, Yotta, G42) is a named list too: older roles allowed (any open role).
+  Blocked as before: Crusoe and Gimlet Labs (never-apply, applicant 2026-10-28), SambaNova (interviewing), MatX kernels
+  roles (rejected for Lead Software Engineer, Kernels), Together AI (10-per-company cap). Chip / hardware companies:
+  keep software, compiler, ML-runtime and cloud-platform roles; leave out hardware, silicon, firmware / drivers,
+  performance modeling, hardware simulation, on-device robotics software and EDA / CAD infrastructure.
+  Boards found: Greenhouse firmus, furiosaai, nscaleoperationsukltd (an EU board, job-boards.eu.greenhouse.io: the
+  public boards-api and the bot's US embed form both serve it; dry run and 6 submissions 2026-12-06), Ashby axelera,
+  gmi-cloud, Lever velaura (Velaura AI, formerly Auradine). Positron AI is on Rippling (ats.rippling.com/positron: the
+  board root redirects to positron.ai/careers, whose cards link each job; job pages carry __NEXT_DATA__ jobPost with
+  createdOn / workLocations, pay in the description). Ayar Labs is on Paycor (recruitingbypaycor.com, clientId
+  8a7883c66a3387ef016a468ba9d104e6; CareerHome.action lists every job). Nscale's own careers page shows no ATS link.
+  5C, Yotta and G42: no US engineering board found. Nscale confirmation emails do not name the role: the three earlier
+  Nscale applications were matched by date to Staff / Principal AI Product Engineer and Senior Manager, Developer
+  Platforms (posted the day of the Oct 29 confirmation), which are recorded as dropped rows.
+- nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
+  AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
