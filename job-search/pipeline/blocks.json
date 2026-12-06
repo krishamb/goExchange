@@ -6,14 +6,13 @@
   "at_ts": 1796572811.882026
  },
  "jobicy.com_last": {
-  "at_ts": 1796576387.4947755
+  "at_ts": 1796587442.5349324
  },
  "myworkdayjobs.com": {
-  "until": 1796586035.3649013,
-  "code": 403,
-  "at": "2026-12-05T19:40:35Z",
-  "host": "caresource.wd1.myworkdayjobs.com",
-  "note": "dice lane 20261205: one job-detail lookup per row (10 s apart, 30 min after the day's last pass)"
+  "until": 1796673908.5381987,
+  "code": 429,
+  "at": "2026-12-06T20:05:08Z",
+  "host": "unitytech.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1796602883.5744123,

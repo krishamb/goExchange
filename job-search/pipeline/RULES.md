@@ -356,5 +356,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   coordinator / director / engineer" titles, so "VP, Software Engineering - Clinical" passes. builtinsf.com robots.txt
   allows listing pages 1-3 only. Greenhouse forms asking the applicant's own experience in essays (Elastic vector
   search) go to Apply Myself.
+- 2026-12-06 20:05Z: the day's Workday pass (GATES_NO_CAP=1 WD_DAYS=30 workday.py wd1206a, after the 12-05 403 pause
+  expired) got a 429 from unitytech.wd1 on its SECOND tenant (after Salesforce's 113 postings): every Workday tenant is
+  paused until 2026-12-07T20:05Z. Two refusals on two consecutive days within the first requests suggest Workday throttles
+  this environment's egress; keep to one short pass a day (WD_ONLY=<tenants> for targeted checks) and expect Workday rows
+  to come mostly from Built In / Dice links. Salesforce is at the 10-per-company cap (5 applied + 6 listed).
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
