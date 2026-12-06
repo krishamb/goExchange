@@ -214,5 +214,11 @@
   "code": 429,
   "at": "2026-12-06T18:56:28Z",
   "note": "ashbylever lane 20261206: one funding-roundup page read (board discovery) refused"
+ },
+ "growthlist.co": {
+  "until": 1796670288.9871228,
+  "code": 403,
+  "at": "2026-12-06T19:04:48Z",
+  "note": "ashbylever lane 20261206: one funding-list page read (board discovery) refused"
  }
 }
