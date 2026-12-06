@@ -107,7 +107,7 @@ if __name__ == "__main__":
                 cm = re.findall(r"(?:company[_-]?uid|uid)[\"']?\s*[:=]\s*[\"']([\w.]+)[\"']|token[\"']?\s*[:=]\s*[\"']([\w]{16,})[\"']", body, re.I)
                 print(f"   script/iframe hosts: {srcs[:20]}\n   job links: {jl[:25]}\n   comeet uid/token: {cm[:4]}", flush=True)
             continue
-        st, d = fetch(API[kind].format(urllib.parse.quote(spec)))
+        st, d = fetch(API[kind].format(urllib.parse.quote(urllib.parse.unquote(spec))))   # 2026-12-06: unquote first, so a slug stored URL-encoded ("Forward%20Financing") is not double-encoded
         r = rows(kind, spec, co, d) if st == 200 else []
         allrows = [x for x in allrows if not (x["ats"] == kind and x["board"].lower() == spec.lower())] + r
         print(f"{kind}:{spec} [{co}] -> {st} | postings {len(r)}", flush=True)

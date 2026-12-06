@@ -220,5 +220,11 @@
   "code": 403,
   "at": "2026-12-06T19:04:48Z",
   "note": "ashbylever lane 20261206: one funding-list page read (board discovery) refused"
+ },
+ "www.trendhealthpartners.com": {
+  "until": 1796670941.337948,
+  "code": 403,
+  "at": "2026-12-06T19:15:41Z",
+  "note": "builtin lane 20261206 careers-page lookup: 403 on https://www.trendhealthpartners.com/careers"
  }
 }

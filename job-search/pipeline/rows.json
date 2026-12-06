@@ -32925,5 +32925,77 @@
   "id": "1038a26d9b25",
   "added": "2026-12-06T19:12:29Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Energy Vault",
+  "title": "Senior Software Engineer, Applied AI",
+  "url": "https://jobs.lever.co/EnergyVault/647cb8de-b4be-4432-858f-bd078a660834",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (lever); Board found today (ashbylever lane board discovery, web search; lever:EnergyVault not yet in boards.json). Senior IC on Energy Vault's applied-AI software team: agentic tools over power-plant operational time-series data, LLM training / fine-tuning, Python / Java / Rust, small team owning design and production code. Remote, United States; no location exclusion in the posting. Years and pay not stated. Energy Vault (NYSE: NRGV) is a grid-scale energy-storage / power infrastructure company (software role, not hardware). Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "fe8f0c7f6cf4",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Meshy",
+  "title": "Senior Software Engineer, API",
+  "url": "https://jobs.ashbyhq.com/meshy/20a6a5bc-5030-4102-bf80-64dd79e4526a",
+  "apply_url": "",
+  "note": "Posted 2026-11-13 (ashby); Meshy (3D generative AI, Sunnyvale): owns the systems behind the Meshy API; on-site, Bay Area office; pay not in the API data (web listing showed $150K-$300K). Board not yet in boards.json (found today). Passed the automatic screen and a hand review of the posting. Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "46905e0be340",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "GridUnity",
+  "title": "Senior Full Stack Engineer",
+  "url": "https://jobs.ashbyhq.com/gridunity/85a12769-c16e-4c9f-929d-6e131d516ec7",
+  "apply_url": "",
+  "note": "Posted 2026-11-11 (ashby); GridUnity (grid-interconnection SaaS): senior full-stack and technical lead / mentor; 7+ yrs (3+ senior); remote US; $150K-$199K + bonus. Board not yet in boards.json (found today). Passed the automatic screen and a hand review of the posting. Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "3efd969dac6d",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "CommodityAI",
+  "title": "Senior AI Engineer",
+  "url": "https://jobs.ashbyhq.com/CommodityAI/5de4fbad-0428-4b8c-aa04-7737aa3ad823",
+  "apply_url": "",
+  "note": "Posted 2026-11-10 (ashby); CommodityAI (Series A, AI automation for physical commodity trading): agent systems and evals; SF hybrid; $200K-$250K + 0.25%-0.5% equity. Board not yet in boards.json (found today). Passed the automatic screen and a hand review of the posting. Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "cb679559f190",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "CommodityAI",
+  "title": "Senior Product Engineer",
+  "url": "https://jobs.ashbyhq.com/CommodityAI/bb5c4a5e-e980-40f9-862a-5bcb2711442f",
+  "apply_url": "",
+  "note": "Posted 2026-11-10 (ashby); CommodityAI (Series A, commodity-trading workflow software): senior product / full-stack engineer; SF hybrid; $200K-$250K + equity. Board not yet in boards.json (found today). Passed the automatic screen and a hand review of the posting. Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "200eb0dd2130",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Luminal",
+  "title": "Senior Compiler Engineer",
+  "url": "https://jobs.ashbyhq.com/luminal/4d69d8c4-7f66-461c-9623-3f25f707f02e",
+  "apply_url": "",
+  "note": "Posted 2026-11-07 (ashby); Luminal (YC S25, $25M Series A Nov 2026, AI compiler): search-based ML compiler work; SF on-site; $200K-$350K + 0.5%-2%; the description calls it a founding compiler role (title itself is Senior). Board not yet in boards.json (found today). Passed the automatic screen and a hand review of the posting. Source: daily Ashby / Lever lane 2026-12-06 (board discovery), hand-reviewed.",
+  "id": "4d37b84dad43",
+  "added": "2026-12-06T19:15:58Z",
+  "sent": []
  }
 ]
