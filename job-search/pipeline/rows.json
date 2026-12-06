@@ -27987,7 +27987,9 @@
   "note": "Posted 2026-11-14 (greenhouse); Remote, US; not stated. Principal level of Toast's Vision AI ML role (listed instead of the Staff level). Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse sweep 2026-12-06 00:25Z.",
   "id": "873952940b92",
   "added": "2026-12-06T00:29:55Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T02:35:44Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -28014,5 +28016,126 @@
   "id": "5bd27941c552",
   "added": "2026-12-06T00:29:55Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Instacart",
+  "title": "Sr. MarTech Platform Strategist, Integrated Programs",
+  "url": "https://job-boards.greenhouse.io/instacart/jobs/8448620",
+  "apply_url": "https://job-boards.greenhouse.io/instacart/jobs/8448620",
+  "note": "Posted 2026-12-04 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): marketing technology, not engineering",
+  "id": "2ee3c5f68b09",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Stripe",
+  "title": "Indirect Tax Systems Specialist",
+  "url": "https://job-boards.greenhouse.io/stripe/jobs/7997359",
+  "apply_url": "https://job-boards.greenhouse.io/stripe/jobs/7997359",
+  "note": "Posted 2026-11-23 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): tax / finance systems, not engineering",
+  "id": "704a0ebd90aa",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Fivetran",
+  "title": "Senior Value Engineer",
+  "url": "https://job-boards.greenhouse.io/fivetran/jobs/8201842003",
+  "apply_url": "https://job-boards.greenhouse.io/fivetran/jobs/8201842003",
+  "note": "Posted 2026-11-17 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): sales (value engineering)",
+  "id": "a03b33bae4b9",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Nuro",
+  "title": "Senior Software Engineer, Performance",
+  "url": "https://job-boards.greenhouse.io/nuro/jobs/8386877",
+  "apply_url": "https://job-boards.greenhouse.io/nuro/jobs/8386877",
+  "note": "Posted 2026-11-13 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): robotics line: onboard / embedded autonomy compute (Nuro)",
+  "id": "b5235de0f33d",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Toast",
+  "title": "Staff Software Engineer, Application Infrastructure",
+  "url": "https://job-boards.greenhouse.io/toast/jobs/8371715",
+  "apply_url": "https://job-boards.greenhouse.io/toast/jobs/8371715",
+  "note": "Posted 2026-11-11 (greenhouse); Remote, US ; not stated. Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse sweep 2026-12-06 02:25Z.",
+  "id": "ab1d769812ff",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": [
+   "2026-12-06T02:35:44Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Mozilla",
+  "title": "Staff Software Engineer, Browser (New Products)",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8375679",
+  "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8375679",
+  "note": "Posted 2026-11-10 (greenhouse); Remote US; not stated. Browser-engine work in a new-products team. The cloud bot could not submit it (Dec 3): the form asks about your hands-on browser-engine experience and whether you have written JavaScript tooling to exercise browser behavior (only you can answer). Source: Greenhouse sweep 2026-12-06 02:25Z.",
+  "id": "867e68e19cff",
+  "added": "2026-12-06T02:26:53Z",
+  "sent": [
+   "2026-12-06T02:35:44Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Toast",
+  "title": "Senior Software Engineer, Vision AI",
+  "url": "https://job-boards.greenhouse.io/toast/jobs/8368751",
+  "apply_url": "https://job-boards.greenhouse.io/toast/jobs/8368751",
+  "note": "Posted 2026-11-12 (greenhouse); Remote, US; not stated. Full-stack product engineering with AI / vision-language model integration (Kotlin / Java, AWS, Kafka / Pulsar; 5+ yrs). Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse re-screen 2026-12-06 02:30Z.",
+  "id": "8958ca8bac9b",
+  "added": "2026-12-06T02:30:07Z",
+  "sent": [
+   "2026-12-06T02:35:44Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Nuro",
+  "title": "Senior Software Engineer, Nuro Driver Core Software",
+  "url": "https://job-boards.greenhouse.io/nuro/jobs/8357721",
+  "apply_url": "https://job-boards.greenhouse.io/nuro/jobs/8357721",
+  "note": "Posted 2026-11-10 (greenhouse).",
+  "dropped": "hand review 2026-12-06: robotics line: onboard Nuro Driver C++ software (autonomy stack)",
+  "id": "88d8170690ce",
+  "added": "2026-12-06T02:35:15Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Toast",
+  "title": "Senior Software Engineer, Business Map",
+  "url": "https://job-boards.greenhouse.io/toast/jobs/8301214",
+  "apply_url": "https://job-boards.greenhouse.io/toast/jobs/8301214",
+  "note": "Posted 2026-11-06 (greenhouse); Remote USA; not stated. Backend services (Java / Kotlin, Postgres, event-driven microservices; 5+ yrs). Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse re-screen 2026-12-06 02:37Z.",
+  "id": "94da86a14c6e",
+  "added": "2026-12-06T02:35:15Z",
+  "sent": [
+   "2026-12-06T02:35:44Z"
+  ]
  }
 ]

@@ -307,3 +307,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   rely on job-alert emails and employer boards instead.
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
+- harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in
+  the same run, so each hand-review drop lets the next sibling surface on the following sweep. After recording drops,
+  re-screen the saved raw sweep (HARVEST_FROM=<raw>, no requests) until it keeps nothing new (2026-12-06: three passes
+  surfaced Pinterest x2, Nuro Routing TL, Instacart Ads Data Platform and four Toast roles).
