@@ -9363,7 +9363,8 @@
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "hand review 2026-12-06: recruiter listing for an unnamed client (the Indeed alert says Alfa AI is hiring 'on behalf of a client based in San Francisco'); RULES.md excludes staffing / recruiter listings for unnamed clients"
  },
  {
   "route": "apply_myself",
@@ -25953,6 +25954,10 @@
   "sent": [
    "2026-12-05T19:16:20Z",
    "2026-12-06T05:09:24Z"
+  ],
+  "aliases": [
+   "Decentral Holding Corporation",
+   "Lucia Protocol"
   ]
  },
  {
@@ -32906,6 +32911,19 @@
   "dropped": "hand review 2026-12-06: client-side JavaScript ad-tech role (Prebid / header bidding scripting; 4+ yrs JS / TypeScript and significant ad-tech industry experience required) - front-end / client-side only",
   "id": "59598550f12a",
   "added": "2026-12-06T13:00:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Scopely",
+  "title": "Senior Technical Director - External Development",
+  "url": "https://job-boards.greenhouse.io/scopely/jobs/5499636008",
+  "apply_url": "https://job-boards.greenhouse.io/scopely/jobs/5499636008",
+  "note": "Posted 2026-12-04 (greenhouse); United States (remote; posting metadata Work Arrangement 'Remote', office 'Remote - California'; text says 'hybrid or remote basis'); not stated. Source: daily leadership lane 2026-12-06.",
+  "dropped": "hand review 2026-12-06: game-engine (Unity) external-development leadership for partner studios mostly in China, Mandarin strongly preferred (language requirement)",
+  "id": "1038a26d9b25",
+  "added": "2026-12-06T19:12:29Z",
   "sent": []
  }
 ]
