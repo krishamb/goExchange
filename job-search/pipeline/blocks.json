@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1796576504.4260502
+  "t": 1796583868.291617
  },
  "remotive.com_last": {
   "at_ts": 1796572811.882026
@@ -202,5 +202,17 @@
   "at": "2026-12-06T06:17:55Z",
   "host": "us.dnotitia.com",
   "note": "AWS WAF JavaScript challenge (bot check, HTTP 202) on the home page to the lists3 lane agent (one request; www.dnotitia.com redirects to us.dnotitia.com); not solved, host paused 24 h"
+ },
+ "www.startuphub.ai": {
+  "until": 1796669788.2665098,
+  "code": 403,
+  "at": "2026-12-06T18:56:28Z",
+  "note": "ashbylever lane 20261206: one funding-roundup page read (board discovery) refused"
+ },
+ "vcbeast.com": {
+  "until": 1796669788.2939725,
+  "code": 429,
+  "at": "2026-12-06T18:56:28Z",
+  "note": "ashbylever lane 20261206: one funding-roundup page read (board discovery) refused"
  }
 }
