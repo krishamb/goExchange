@@ -4677,9 +4677,14 @@
   "cline": {
    "name": "Cline",
    "dates": [
-    "2026-10-12"
+    "2026-10-12",
+    "2026-12-05"
    ],
-   "count": 1
+   "count": 3,
+   "roles": [
+    "Senior Agent Software Engineer",
+    "Senior Infrastructure Engineer"
+   ]
   },
   "clio": {
    "name": "Clio",
@@ -8948,14 +8953,16 @@
     "2026-10-08",
     "2026-10-13",
     "2026-10-17",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-05"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Tech Lead Manager, AI Evaluations",
     "Machine Learning Engineer, Enterprise Brain",
     "AI Engineer - Data and Evals",
-    "Software Engineer, Agentic Runtime"
+    "Software Engineer, Agentic Runtime",
+    "Tech Lead Manager, Product Growth"
    ],
    "status": "rejected 2026-10-29 (Machine Learning Engineer, Enterprise Brain): Gem notice: moving forward with other candidates whose experience more closely aligns."
   },
@@ -29164,13 +29171,19 @@
   "together": {
    "name": "Together AI",
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-05"
    ],
-   "count": 3,
+   "count": 8,
    "roles": [
     "Staff Software Engineer - AI Compute, Together Cloud",
     "Forward Deployed Engineer, Applied AI",
-    "Forward Deployed Engineer, Post-Training"
+    "Forward Deployed Engineer, Post-Training",
+    "Staff Engineer, Distributed Storage & AI Infrastructure",
+    "Staff Platform Infrastructure Engineer",
+    "Senior Backend Engineer, Inference Platform",
+    "Senior Developer Productivity Engineer",
+    "Senior Product Engineer, Fullstack"
    ]
   },
   "ethoslife": {
@@ -29187,11 +29200,18 @@
   "scale": {
    "name": "Scale AI",
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-05"
    ],
-   "count": 1,
+   "count": 7,
    "roles": [
-    "Staff Software Engineer, RL Environments"
+    "Staff Software Engineer, RL Environments",
+    "Frontier Agent Engineering Manager, Enterprise",
+    "Tech Lead Manager- MLRE, ML Systems",
+    "Staff Frontier Agents Engineer (Applied AI)",
+    "Staff Software Engineer, Data Platform",
+    "Staff Software Engineer, Enterprise GenAI",
+    "Staff Software Engineer, Full Stack - Gen AI"
    ],
    "status": "2026-12-05: Scale says its policy is a 90-day wait before reconsidering a candidate for the same role (Staff Software Engineer, RL Environments) - this application will not be reviewed; reapply after 90 days"
   },

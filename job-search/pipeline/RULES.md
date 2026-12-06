@@ -319,3 +319,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (ashby 'vega' is a London investing startup, not Vega Security). Across the lists' Greenhouse / Ashby / Lever boards,
   11 roles fit inside the month window and 64 more fit except for age (posted Aug - early Nov; held under the
   month-old rule pending the applicant's answer).
+- 2026-12-06 ~05:50Z (9:50 PM PT Dec 5), applicant's answer to "include roles at my named company lists that fit
+  everything except being posted more than a month ago?": "Yes, include them". The month-old rule no longer applies to
+  companies on the applicant's named company lists (AI-35 agents, legal-AI 35, AI-33 international, remote-AI 24, and
+  the four lists of 2026-12-06); everything else (titles, levels, location, pay, caps, same-role blocks) still applies,
+  and the month-old rule still applies to every other source.
