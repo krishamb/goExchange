@@ -11812,7 +11812,11 @@
    "dates": [
     "2026-10-08"
    ],
-   "count": 1
+   "count": 1,
+   "roles": [
+    "Lead Software Engineer, Plan Intelligence"
+   ],
+   "status": "rejected 2026-12-06 (Lead Software Engineer, Plan Intelligence): moving in another direction"
   },
   "lenovo": {
    "name": "Lenovo",
@@ -23723,12 +23727,14 @@
    "name": "Agiloft",
    "dates": [
     "2026-10-29",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-06"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Director, Software Engineering - Contract Intelligence",
-    "Staff Software Engineer - Cloud Services"
+    "Staff Software Engineer - Cloud Services",
+    "Staff Data Engineer"
    ]
   },
   "payjoy": {
