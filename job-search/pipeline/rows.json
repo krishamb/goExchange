@@ -24632,7 +24632,9 @@
   "note": "Oracle bot 2026-12-06: JPMorganChase's form shows a CAPTCHA (never solved by the bot); apply on the employer site. Posted 2026-12-04 (employer site); Palo Alto, CA (SF Bay Area); not stated. Source: leadership daily lane 2026-12-04.",
   "id": "387194387140",
   "added": "2026-12-04T19:11:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T21:28:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -24838,7 +24840,9 @@
   "note": "Oracle bot 2026-12-06: Oracle's new 'import your profile from your resume' box refused the resume upload ('We couldn't import your profile'); apply on Oracle's site and attach the resume there. Posted 2026-11-10 (oracle recruiting cloud); Bay Area (South Bay) (primary; also Burlington, MA / Nashville, TN); $113,600-$306,400. Java Platform Group: technical lead for HotSpot JVM garbage collection (G1 / ZGC), C++; expects deep GC / VM expertise; posted 2026-11-10 on Oracle's site (24 days ago: inside the applicant's one-month limit, older than 7 days); Getro listed it under OPOWER; ledger: Oracle rejected a different role (Software Development Snr Manager), other roles allowed; Oracle Recruiting Cloud posting (tools/apply_oraclecloud.py can submit ORC forms). Getro board jobs.accel.com. Oracle Recruiting Cloud form needs your ZIP code (not in the profile yet). Source: VC boards lane 2026-12-04.",
   "id": "da066aa15dab",
   "added": "2026-12-04T20:10:41Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T21:28:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -26977,7 +26981,9 @@
   "note": "Oracle bot 2026-12-06: Oracle's new 'import your profile from your resume' box refused the resume upload ('We couldn't import your profile'); apply on Oracle's site and attach the resume there. Posted 2026-12-05; SF Bay Area (Nashville, TN, United States / Austin, TX, United States / Seattle, WA, United States / Re); pay up to $235K; Oracle Recruiting Cloud (bot). Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
   "id": "9c033798025c",
   "added": "2026-12-05T21:15:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T21:28:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -26989,7 +26995,9 @@
   "note": "Oracle bot 2026-12-06: Oracle's new 'import your profile from your resume' box refused the resume upload ('We couldn't import your profile'); apply on Oracle's site and attach the resume there. Posted 2026-12-04; SF Bay Area (South Bay, CA, United States / Seattle, WA, United States); pay up to $306K; Oracle Recruiting Cloud (bot). Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
   "id": "c1f80643121d",
   "added": "2026-12-05T21:15:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T21:28:59Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -27001,7 +27009,9 @@
   "note": "Oracle bot 2026-12-06: the form filled (address and ZIP now on file) but stops at the 'Full Name' e-signature line, which only the applicant signs. Posted 2026-11-09; SF Bay Area (South Bay, CA, United States / Seattle, WA, United States); pay up to $355K; Oracle Recruiting Cloud (bot). Source: SmartRecruiters / Oracle re-run 2026-12-05 (volume-mode cap).",
   "id": "a515d80a3666",
   "added": "2026-12-05T21:15:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-06T21:28:59Z"
+  ]
  },
  {
   "route": "one_click",
