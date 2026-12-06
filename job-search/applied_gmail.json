@@ -10112,12 +10112,14 @@
     "2026-09-29",
     "2026-10-15",
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-06"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer- Agentic SOC",
-    "Director, Engineering - Platform"
+    "Director, Engineering - Platform",
+    "Principal Data Architect"
    ],
    "status": "rejected 2026-10-21 (Director, Engineering - Platform: role filled); closed 2026-10-30 (Staff Platform Engineer): Job Filled (not a rejection of the applicant); rejected 2026-12-02 (Senior Software Engineer- Agentic SOC): moving forward with other candidates",
    "rejected": true
@@ -11887,11 +11889,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-06"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Staff Software Engineer, eCommerce"
+    "Staff Software Engineer, eCommerce",
+    "Staff Software Engineer, Analytics Platform"
    ],
    "status": "closed 2026-11-05 (Machine Learning Engineer): position filled"
   },

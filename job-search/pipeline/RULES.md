@@ -349,5 +349,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "enablement" titles only (Engineering / Developer Enablement roles are platform roles). Dice listing pages overlap:
   a second pass with the Easy Apply filter off (EASY=false) found 9 more postings, so lanes run both passes.
   gates.ALIAS: snapchat -> snap, wex -> wexinc, empowerannuityinsurancecompanyofamerica -> empower (Dice company names).
+- 2026-12-06 Built In lane review: the hourly sweep templates now run feeds.py and builtin.py with GATES_NO_CAP=1 too
+  (cards dropped on the old 3-role cap were marked seen and lost: the lane recovered 28 rows from a 30-day re-scan);
+  builtin.py's clearance screen ignores the EEO-poster line "Employee Polygraph Protection Act" (it dropped Elastic);
+  harvest.py NO drops only "clinical research / trial / operations / specialist / lab / nurse / pharmacy / scientist /
+  coordinator / director / engineer" titles, so "VP, Software Engineering - Clinical" passes. builtinsf.com robots.txt
+  allows listing pages 1-3 only. Greenhouse forms asking the applicant's own experience in essays (Elastic vector
+  search) go to Apply Myself.
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
