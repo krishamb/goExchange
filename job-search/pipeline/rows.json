@@ -32856,5 +32856,30 @@
   "id": "6f1a5d56f1a3",
   "added": "2026-12-06T08:47:03Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "VetsEZ",
+  "title": "Ruby API Senior Developer (Remote Opportunity)",
+  "url": "https://weworkremotely.com/remote-jobs/vetsez-ruby-api-senior-developer-remote-opportunity",
+  "apply_url": "https://weworkremotely.com/remote-jobs/vetsez-ruby-api-senior-developer-remote-opportunity",
+  "note": "Posted 2026-12-06 (We Work Remotely); remote (US); pay not stated. Senior Ruby on Rails API developer at a VA health-IT contractor; 5+ yrs hands-on Rails asked; US citizenship required and the ability to obtain a Public Trust (background check, fingerprinting) when required - not a security clearance. Apply from the We Work Remotely page (no employer link on it). Source: hourly feeds sweep fd1206ag, hand-reviewed.",
+  "id": "cc825a7c6326",
+  "added": "2026-12-06T10:59:37Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "VetsEZ",
+  "title": "Director of AI Automation (Remote Opportunitiy)",
+  "url": "https://weworkremotely.com/remote-jobs/vetsez-director-of-ai-automation-remote-opportunitiy",
+  "apply_url": "https://weworkremotely.com/remote-jobs/vetsez-director-of-ai-automation-remote-opportunitiy",
+  "note": "Posted 2026-12-05 (We Work Remotely); remote (US); pay not stated. Source: hourly feeds sweep fd1206ag.",
+  "dropped": "hand review 2026-12-06: QA / test-automation leadership (15+ yrs in software QA, quality engineering and test automation; leads QA managers)",
+  "id": "f5c70b0d5d92",
+  "added": "2026-12-06T10:59:37Z",
+  "sent": []
  }
 ]
