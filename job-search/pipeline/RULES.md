@@ -361,5 +361,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   paused until 2026-12-07T20:05Z. Two refusals on two consecutive days within the first requests suggest Workday throttles
   this environment's egress; keep to one short pass a day (WD_ONLY=<tenants> for targeted checks) and expect Workday rows
   to come mostly from Built In / Dice links. Salesforce is at the 10-per-company cap (5 applied + 6 listed).
+- 2026-12-06 ~12:20 PM PT, applicant: provided the ZIP code and street address (stored ONLY in the private
+  JOBS_DIR/profile.json "zip" / "street", never in this repository); the 16 Greenhouse forms that had stopped on ZIP /
+  postal / "City, State and Zip" questions (Box x3, Toast x5, Fivetran x2, Natera x2, Veeam x2, Samsara, Conga) were
+  re-run and all submitted. Answer to the narrowing question: "Go for both leadership and IC Roles" (leadership plus
+  Senior / Staff / Principal IC roles, as the screens already do). Workday logins provided (stored ONLY in the private
+  JOBS_DIR/wf_creds.json); Workday is paused until 2026-12-07T20:05Z (429), so apply_workday.py runs after that.
+  The applicant ran the 114-role Click Run page of 2026-12-06 06:25Z and reported all 114 applied (ledger updated).
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
