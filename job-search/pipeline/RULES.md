@@ -302,3 +302,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - More forms the bot cannot finish (they go to the Apply Myself file): ZIP / postal code or "City, State and Zip" (Box,
   Veeam, Toast, Samsara, Fivetran, Natera, Conga), questions about the applicant's own work (Clover Health: systems built,
   AI use, agentic-product experience; AssemblyAI: language skills), FINRA licenses (SoFi), biometric consent (Life360).
+- 2026-12-06 00:2xZ: LinkedIn answered 429 to the first guest search after the 24 h pause (li.py paused it again for
+  24 h). Two pauses in a row: LinkedIn guest search looks blocked for this environment; keep the 2-per-24 h limit and
+  rely on job-alert emails and employer boards instead.
+- harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
+  US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).

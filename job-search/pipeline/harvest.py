@@ -54,7 +54,8 @@ NONUS = re.compile(r"\b(malaysia|kuala lumpur|china|beijing|shanghai|shenzhen|ho
 # 2026-12-04: AMER / NAMER / NORAM (Supabase, ClickHouse) are US-inclusive regions
 USOK = re.compile(r"united states|\busa?\b|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere|\b(n?amer|noram|nam)\b", re.I)
 BAY = re.compile(r"san francisco|bay area|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
-US_CITY = re.compile(r", ?(al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\b|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
+# 2026-12-06: state codes match in capitals only ("BC, or NS Only" read "or" as Oregon and passed a Canada-only role)
+US_CITY = re.compile(r"(?-i:, ?(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
 
 EAST = re.compile(r"^\s*(maine|new hampshire|vermont|massachusetts|rhode island|connecticut|new york|new jersey|pennsylvania|delaware|maryland|d\.?\s?c\.?|washington,? d\.?c\.?|district of columbia|virginia|west virginia|north carolina|south carolina|georgia|florida|ohio|michigan|indiana|kentucky|tennessee|boston|philadelphia|pittsburgh|baltimore|atlanta|miami|charlotte|raleigh|columbus|cleveland|detroit|(me|nh|vt|ma|ri|ct|ny|nj|pa|de|md|dc|va|wv|nc|sc|ga|fl|oh|mi|in|ky|tn))\s*(,.*)?$", re.I)   # eastern-time states and cities (US-East-Coast-only remote is excluded)
 

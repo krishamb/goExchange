@@ -27935,7 +27935,8 @@
   "note": "Posted 2026-11-14 (greenhouse); Remote, US; not stated. Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse sweep 2026-12-05 22:18Z.",
   "id": "89565f0908c4",
   "added": "2026-12-05T22:21:34Z",
-  "sent": []
+  "sent": [],
+  "dropped": "hand review 2026-12-06: same Vision AI role at a lower level; the Principal posting is listed instead"
  },
  {
   "route": "one_click",
@@ -27948,6 +27949,70 @@
   "dropped": "hand review 2026-12-05: second unleveled role at Netic (Software Engineer, Infrastructure listed)",
   "id": "15688c2d1450",
   "added": "2026-12-05T23:22:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Stripe",
+  "title": "Software Engineer",
+  "url": "https://job-boards.greenhouse.io/stripe/jobs/8421452",
+  "apply_url": "https://job-boards.greenhouse.io/stripe/jobs/8421452",
+  "note": "Posted 2026-11-27 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): unleveled posting asking 4 years (reads as a sponsored-employee / PERM-style requisition), below the applicant's level",
+  "id": "f56ebc66e3d2",
+  "added": "2026-12-06T00:29:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Fivetran",
+  "title": "Lead Technical Instructor",
+  "url": "https://job-boards.greenhouse.io/fivetran/jobs/8209739003",
+  "apply_url": "https://job-boards.greenhouse.io/fivetran/jobs/8209739003",
+  "note": "Posted 2026-11-20 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): education / training, not engineering",
+  "id": "dd17e6ea645d",
+  "added": "2026-12-06T00:29:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Toast",
+  "title": "Principal Machine Learning Engineer, Vision AI",
+  "url": "https://job-boards.greenhouse.io/toast/jobs/8368740",
+  "apply_url": "https://job-boards.greenhouse.io/toast/jobs/8368740",
+  "note": "Posted 2026-11-14 (greenhouse); Remote, US; not stated. Principal level of Toast's Vision AI ML role (listed instead of the Staff level). Toast's application form requires your postal code (not in the bot's profile), so apply yourself. Source: Greenhouse sweep 2026-12-06 00:25Z.",
+  "id": "873952940b92",
+  "added": "2026-12-06T00:29:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Nuro",
+  "title": "Principal Software Engineer, Performance",
+  "url": "https://job-boards.greenhouse.io/nuro/jobs/8384407",
+  "apply_url": "https://job-boards.greenhouse.io/nuro/jobs/8384407",
+  "note": "Posted 2026-11-12 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): robotics line: onboard / embedded autonomy compute (Nuro)",
+  "id": "faff7048128b",
+  "added": "2026-12-06T00:29:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Instacart",
+  "title": "Staff Software Engineer, Developer Experience",
+  "url": "https://job-boards.greenhouse.io/instacart/jobs/8415557",
+  "apply_url": "https://job-boards.greenhouse.io/instacart/jobs/8415557",
+  "note": "Posted 2026-11-24 (greenhouse).",
+  "dropped": "hand review 2026-12-06 (Greenhouse sweep): Canada-only remote (ON, AB, BC or NS)",
+  "id": "5bd27941c552",
+  "added": "2026-12-06T00:29:55Z",
   "sent": []
  }
 ]

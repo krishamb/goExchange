@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1796509216.1655836
+  "t": 1796516599.4825172
  },
  "remotive.com_last": {
   "at_ts": 1796505401.140309
  },
  "jobicy.com_last": {
-  "at_ts": 1796505402.7867095
+  "at_ts": 1796516491.8800282
  },
  "myworkdayjobs.com": {
   "until": 1796586035.3649013,
@@ -16,9 +16,9 @@
   "note": "dice lane 20261205: one job-detail lookup per row (10 s apart, 30 min after the day's last pass)"
  },
  "www.linkedin.com": {
-  "until": 1796514831.9882343,
+  "until": 1796602883.5744123,
   "code": 429,
-  "at": "2026-12-04T23:53:51Z"
+  "at": "2026-12-06T00:21:23Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -29,15 +29,14 @@
   "at_ts": 1796499971.680339
  },
  "li_last": {
-  "t": 1796428431.5911238
+  "t": 1796516483.3630235
  },
  "li_rot": {
-  "i": 3
+  "i": 4
  },
  "li_hist": {
   "t": [
-   1796368878.2675934,
-   1796428431.5930128
+   1796516483.3655677
   ]
  },
  "himalayas.app": {
