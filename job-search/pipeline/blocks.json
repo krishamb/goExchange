@@ -189,5 +189,11 @@
   "code": 403,
   "at": "2026-12-05T19:09:45Z",
   "note": "dice lane 20261205 employer posting check: https://careers.amperecomputing.com/jobs/18541022-principal-software-engineer-ai-compiler"
+ },
+ "www.bloomreach.com": {
+  "until": 1796623179.7577164,
+  "code": 403,
+  "at": "2026-12-06T05:59:39Z",
+  "note": "refused a board_probe.py lookup (applicant-named list)"
  }
 }

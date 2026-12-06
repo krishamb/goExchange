@@ -311,3 +311,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   the same run, so each hand-review drop lets the next sibling surface on the following sweep. After recording drops,
   re-screen the saved raw sweep (HARVEST_FROM=<raw>, no requests) until it keeps nothing new (2026-12-06: three passes
   surfaced Pinterest x2, Nuro Routing TL, Instacart Ads Data Platform and four Toast roles).
+- 2026-12-06: the hourly Ashby / Lever sweep now runs with GATES_NO_CAP=1 like the Greenhouse sweeps. Without it the old
+  3-roles-per-company cap and one-role-per-level rule hid 128 postings (re-screen a1206nc of a1206ab_raw); volume mode
+  allows up to 10 per company (the same role twice is still blocked).
+- Applicant company lists 2026-12-06 (AI search 22, AI security 29, AI dev tools 21, healthcare AI 34): boards found and
+  added: Greenhouse brave, bloomreach, island, bugcrowd, houserx; Ashby snyk, hackerone, upguard, voize, forus, archy
+  (ashby 'vega' is a London investing startup, not Vega Security). Across the lists' Greenhouse / Ashby / Lever boards,
+  11 roles fit inside the month window and 64 more fit except for age (posted Aug - early Nov; held under the
+  month-old rule pending the applicant's answer).
