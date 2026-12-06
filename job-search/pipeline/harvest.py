@@ -79,7 +79,7 @@ def loc_ok(locs, remote, wp):
 # tools that exec the loc_ok() slice of this file (feeds, builtin, dice, getro, li, oracle, sr, workday, yc) get it too
 BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|walnut creek|pleasanton|livermore", re.I)
 
-STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech", re.I)
+STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly", re.I)
 def pay_max(s):
     v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
     v = [x for x in v if x >= 1000]
