@@ -33804,5 +33804,18 @@
   "id": "0c3e8dccbfbd",
   "added": "2026-12-06T21:23:43Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Teleport",
+  "title": "Senior Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/goteleport/0a448299-d1f6-4eab-ac8e-efdfda2efc04",
+  "apply_url": "https://jobs.ashbyhq.com/goteleport/0a448299-d1f6-4eab-ac8e-efdfda2efc04",
+  "note": "Jobicy feed listed it as posted 2026-12-06; the employer's own Ashby posting dates from 2026-02-17. Source: feeds fd1206as.",
+  "dropped": "hand review 2026-12-06: employer posting dated 2026-02-17, older than the one-month window (the feed re-dated it)",
+  "id": "9ce186559995",
+  "added": "2026-12-06T23:17:45Z",
+  "sent": []
  }
 ]
