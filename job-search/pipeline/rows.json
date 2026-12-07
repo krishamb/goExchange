@@ -33993,5 +33993,18 @@
   "id": "da7e3552d9d6",
   "added": "2026-12-07T00:26:00Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Twilio",
+  "title": "Staff Software Engineer, Developer Success",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
+  "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
+  "note": "RemoteOK listing (posted 2026-12-06) of Twilio's Greenhouse posting 8447760 'Staff Software Engineer, Backend' on the Developer Success team. Source: feeds fd1207au.",
+  "dropped": "hand review 2026-12-07: same role as Staff Software Engineer, Backend (Greenhouse 8447760), already applied",
+  "id": "5ed769b16daa",
+  "added": "2026-12-07T01:18:10Z",
+  "sent": []
  }
 ]
