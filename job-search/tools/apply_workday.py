@@ -1579,7 +1579,9 @@ async def main():
         print(json.dumps({"result": f"WORKDAY REFUSED: {REFUSED['host']} answered {REFUSED['status']} -> batch stopped, Workday paused until {until}"}), flush=True)
         return True
     async with async_playwright() as p:
-        br = await p.chromium.launch(headless=not HEADED)
+        kw = dict(headless=not HEADED, args=["--no-sandbox"])
+        if os.path.exists("/opt/pw-browsers/chromium"): kw["executable_path"] = "/opt/pw-browsers/chromium"   # cloud container (2026-12-07: the pip playwright wanted a browser build that is not installed)
+        br = await p.chromium.launch(**kw)
         ctx = await br.new_context(user_agent=UA, viewport={"width": 1280, "height": 1800}, locale="en-US", timezone_id="America/Los_Angeles")
         def _on_resp(resp):
             try:

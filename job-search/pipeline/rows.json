@@ -34342,13 +34342,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
-  "ats": "workday",
+  "route": "apply_myself",
+  "ats": "builtin",
   "company": "Akamai Technologies",
   "title": "Engineering Manager - Linux Performance",
   "url": "https://builtin.com/job/engineering-manager-linux-performance/12931418",
   "apply_url": "https://builtin.com/job/engineering-manager-linux-performance/12931418",
-  "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $151.8K-$273.2K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday: held for the Workday bot (wf_creds) after the myworkdayjobs.com pause ends 2026-12-07 20:05Z; resolve the Workday posting then (Built In shows the employer link only to signed-in visitors).",
+  "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $151.8K-$273.2K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday, but its Workday site could not be found from the cloud (2026-12-07 20:05Z: akamai.wd1 'akamai_careers' answered 422; akamai.com/careers answered 403): use Built In's Apply button while signed in.",
   "id": "07985412453f",
   "added": "2026-12-07T04:19:28Z",
   "sent": [
@@ -34356,13 +34356,13 @@
   ]
  },
  {
-  "route": "bot_hold",
-  "ats": "workday",
+  "route": "apply_myself",
+  "ats": "builtin",
   "company": "Akamai Technologies",
   "title": "Senior II Software Engineer - Linux Performance",
   "url": "https://builtin.com/job/senior-ii-software-engineer-linux-performance/12931417",
   "apply_url": "https://builtin.com/job/senior-ii-software-engineer-linux-performance/12931417",
-  "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $146.4K-$263.6K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday: held for the Workday bot (wf_creds) after the myworkdayjobs.com pause ends 2026-12-07 20:05Z; resolve the Workday posting then (Built In shows the employer link only to signed-in visitors).",
+  "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $146.4K-$263.6K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday, but its Workday site could not be found from the cloud (2026-12-07 20:05Z: akamai.wd1 'akamai_careers' answered 422; akamai.com/careers answered 403): use Built In's Apply button while signed in.",
   "id": "944c1106c767",
   "added": "2026-12-07T04:19:28Z",
   "sent": [

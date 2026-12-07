@@ -402,7 +402,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   NO_LIMIT, so its ledger count of 160 is not a cap breach). Left out: Postman (posted 2026-10-07) and A10 Networks
   (2026-10-15), past the month-old rule. Links resolved by ONE CXS search per tenant (scratchpad wd_lookup_1207.py,
   5 s apart, stop at the first refusal). www.akamai.com/careers answered 403 (bot wall): paused 24 h in blocks.json;
-  Akamai's Workday is akamai.wd1.myworkdayjobs.com/akamai_careers. Each Workday review (out/<tag>_wd_review.json) is
-  read before the OK goes into out/<tag>_wd_approve.txt (290 s window); no e-signature or attestation is approved.
+  the guessed Akamai Workday site (akamai.wd1 / akamai_careers) answered 422 (no such site, not a throttle), so the two
+  Akamai rows moved to apply_myself (Built In's Apply button, signed in). Each Workday review (out/<tag>_wd_review.json)
+  is read before the OK goes into out/<tag>_wd_approve.txt (290 s window); no e-signature or attestation is approved.
+- apply_workday.py launched the pip playwright's own headless shell (build 1255, not installed here) and crashed;
+  it now uses /opt/pw-browsers/chromium with --no-sandbox when present, like apply.py and apply_oraclecloud.py.
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
