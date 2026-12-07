@@ -13,6 +13,8 @@ import json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g, rows as R
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
+if not os.environ.get("BI_RESOLVE_FORCE"):   # 2026-12-07: every run since 2026-12-03 resolved 0 rows (signed-out ApplyRedirect -> builtin.com ?applyRequired=true); it only spends builtin.com requests
+    raise SystemExit("bi_resolve.py: Built In shows employer links only to signed-in visitors (RULES.md); set BI_RESOLVE_FORCE=1 to run anyway")
 OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))

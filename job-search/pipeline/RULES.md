@@ -377,5 +377,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Senior / Staff / Principal IC roles, as the screens already do). Workday logins provided (stored ONLY in the private
   JOBS_DIR/wf_creds.json); Workday is paused until 2026-12-07T20:05Z (429), so apply_workday.py runs after that.
   The applicant ran the 114-role Click Run page of 2026-12-06 06:25Z and reported all 114 applied (ledger updated).
+- Workday bot queue after the pause (2026-12-07 20:05Z): rows with route "bot_hold" and ats "workday" (first: Akamai
+  Engineering Manager and Senior II Software Engineer, Linux Performance, from Built In 2026-12-07) are resolved on the
+  employer's Workday site and run through apply_workday.py with wf_creds.json; a form the bot cannot finish moves the
+  row to apply_myself. bi_resolve.py now refuses to run without BI_RESOLVE_FORCE=1 (signed-out Built In never reveals
+  the employer link; the 2026-12-07 04:20Z run spent 18 builtin.com requests for nothing).
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
