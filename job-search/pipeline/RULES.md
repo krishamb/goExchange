@@ -311,6 +311,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   other companies' roles (resolve to the client: here Highnote, already applied), and an amazon.jobs posting's own date
   decides the window (search.json posted_date). gates.ALIAS gained "fordmotor": "ford": "Ford Motor Company" keyed to
   fordmotor and missed the ledger's ford entry (a prior same-role rejection).
+- 2026-12-07: iCIMS (Docusign, uscareers-docusign.icims.com) puts an invisible hCaptcha on the email "Next" step of
+  sign-in, and it raised a "Verify" challenge for the headless browser: iCIMS roles stay apply_myself (no bot; never
+  solve or bypass the check). The applicant already has a Docusign Careers profile (October application).
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
 - harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in
