@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-07T17:24:50Z",
+ "updated": "2026-12-07T18:25:24Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -290,7 +290,7 @@
     "Zeta"
    ],
    "since": "2026-11-16",
-   "evidence": "Nov 16 (10:36 AM PT): corporate recruiter email for Staff Software Engineer (Req 1265) - before scheduling next steps, asks the applicant to reply YES/NO to three questions: offered salary $240,000 meets expectations; US permanent residency or citizenship; can work in the San Francisco office 2 days a week"
+   "evidence": "Nov 16 (10:36 AM PT): corporate recruiter email for Staff Software Engineer (Req 1265) - before scheduling next steps, asks the applicant to reply YES/NO to three questions: offered salary $240,000 meets expectations; US permanent residency or citizenship; can work in the San Francisco office 2 days a week; 2026-12-07: recruiter says the San Francisco hybrid role is $240K salary only, below the applicant's $300K hybrid ask (remote $240K was acceptable); suggested other positions"
   },
   {
    "company": "Butterfly Network",
@@ -352,6 +352,14 @@
    "aliases": [],
    "since": "2026-12-05",
    "evidence": "recruiter phone-screen request (Senior/Staff Software Engineer, Compilers), Dec 5 11:17 AM PT: 30-min Zoom tomorrow or the day after; enter availability through the Greenhouse availability link in the email; 2026-12-07 ~9:10 AM PT: the applicant replied to the recruiter about the Zoom phone interview"
+  },
+  {
+   "company": "Ripple",
+   "aliases": [
+    "Ripple Labs"
+   ],
+   "since": "2026-12-07",
+   "evidence": "recruiter invitation to a 30-min introductory call (Senior Staff Software Engineer); applicant to choose times"
   }
  ]
 }

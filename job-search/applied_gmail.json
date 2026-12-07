@@ -668,7 +668,7 @@
     "Staff MLOps Engineer",
     "Staff Engineer - Backend"
    ],
-   "status": "rejected 2026-10-13 (Staff MLOps Engineer): after resume review, regret to inform"
+   "status": "rejected 2026-10-13 (Staff MLOps Engineer): after resume review, regret to inform; rejected 2026-12-07 (Staff Engineer - Backend): not moving forward"
   },
   "aidashinc": {
    "name": "AiDASH, Inc.",
@@ -4071,7 +4071,8 @@
    "roles": [
     "Sr. Software Engineer (Data & Integrations Engineering)",
     "Engineering Manager - Kora"
-   ]
+   ],
+   "status": "rejected 2026-12-07 (Engineering Manager - Kora): not moving forward"
   },
   "celeco": {
    "company": "celeco",
@@ -7358,7 +7359,7 @@
     "Principal Software Engineer",
     "Senior Platform Software Engineer"
    ],
-   "status": "rejected 2026-12-07 (Senior System Software Manager): moving forward with other candidates"
+   "status": "rejected 2026-12-07 (Senior System Software Manager): moving forward with other candidates; rejected 2026-12-07 (Software Engineering Manager, Hyperscale Line of Business): moving forward with other candidates"
   },
   "evolutioniq": {
    "company": "evolutioniq",
@@ -16865,7 +16866,7 @@
     "Senior Staff Machine Learning Systems Engineer, Ads ML Platform",
     "Staff Software Engineer , Observability"
    ],
-   "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward"
+   "status": "rejected 2026-10-05 (Senior Director, Data Science): reviewed background; decided not to move forward; rejected 2026-12-07 (Senior Software Engineer, Consumer Engineering): not moving forward"
   },
   "redhat": {
    "name": "Red Hat",
@@ -17263,7 +17264,7 @@
     "Senior Staff Software Engineer",
     "Senior Software Engineer, RippleX (Platform)"
    ],
-   "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others"
+   "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others; 2026-12-07: recruiter invited the applicant to a 30-min introductory call (Senior Staff Software Engineer); applicant to pick 3+ times in the GoodTime link"
   },
   "risepoint": {
    "name": "risepoint",
@@ -22743,8 +22744,10 @@
    "count": 3,
    "roles": [
     "Senior Software Engineer, Data Platform",
-    "Staff Software Engineer - Performance Advisor"
-   ]
+    "Staff Software Engineer - Performance Advisor",
+    "Staff Software Engineer (San Francisco)"
+   ],
+   "status": "2026-12-07: recruiter: hybrid San Francisco role is $240K salary only (no bonus), below the applicant's $300K hybrid ask; recruiter suggested other positions (process stalled on pay)"
   },
   "zilliontechnologiesdice": {
    "name": "Zillion Technologies (Dice)",
@@ -22897,9 +22900,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-10-01"
+    "2026-10-01",
+    "2026-12-07"
    ],
-   "count": 3
+   "count": 4,
+   "roles": [
+    "Principal Software Engineer (Applied AI)"
+   ]
   },
   "zoominfotechnologies": {
    "name": "ZoomInfo Technologies LLC",
