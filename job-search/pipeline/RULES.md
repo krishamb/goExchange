@@ -417,5 +417,20 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "Principal Architect II" (Cencora) stays out: the applicant's 2026-10-16 rule bars I / II / III / IV titles.
   Reviews are relayed with <scratchpad>/wdreview.py (wait / show / ok / no / link; personal details masked) because a
   Monitor on the log did not wake the session in time (both Walmart reviews expired at 290 s).
+- 2026-12-07 Workday reviews DECLINED (read every review; the rule tables can be wrong on Workday forms):
+  NVIDIA "Will you require employer support to obtain or maintain authorization to work in that country?" was answered
+  Yes by the generic "authorization to work -> Yes" rule; that rule now skips questions that ask whether support /
+  sponsorship is required (they fall to the "maintain authorization -> No" rule). Do not anchor that rule with "^"
+  without ".*?" (a 30-minute slip left HubSpot's "Do you currently have legal US work authorization?" unanswered).
+  Vetsource's essay questions got rule answers that did not fit ("Why are you interested" -> "LinkedIn", largest org
+  "7550", a degree as the modernization story): essay / free-text experience questions are the applicant's (apply_myself).
+  ModMed's "hybrid schedule from our Boca Raton, FL headquarters?" was answered Yes (dropped: not remote). Valeris /
+  ModMed confirmations that all information is "accurate and complete" / "true and correct" are attestations.
+  Also routed: Cencora Senior Manager (terms attest), Marvell (citizenship countries + inquiry acknowledgement),
+  Surescripts (new account never got a verification email). Closed: SLR, CSI, Assurant. Already applied: Credit
+  Acceptance, Extreme Networks (roles added to their earlier ledger entries, not counted again).
+- <scratchpad>/wd_autoapprove.py <log> <template_tag> <company> approves ONLY reviews identical (questions + answers,
+  Skills / Resume aside) to a review a person read and approved; everything else waits for the reviewer. Used for
+  NVIDIA's form (template wd_nvidia_dc23580b) on 2026-12-07; its decisions are in <scratchpad>/wd_autoapprove.log.
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
