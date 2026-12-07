@@ -34393,5 +34393,43 @@
   "id": "083df8e8c371",
   "added": "2026-12-07T08:21:40Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "Senior HPC Systems Architect",
+  "url": "https://jobs.ashbyhq.com/Lambda/ca617948-e0eb-46fc-afef-fbd91f5cb1a1",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/ca617948-e0eb-46fc-afef-fbd91f5cb1a1",
+  "note": "Posted 2026-12-07 (ashby); San Jose / San Francisco office 4 days a week; $296K-$395K. Source: hourly Ashby sweep a1207bh.",
+  "dropped": "hand review 2026-12-07: Lambda is at the 10-per-company cap (1 applied + 9 listed, three of them on the 22-role Click Run page)",
+  "id": "9f7a95994306",
+  "added": "2026-12-07T14:25:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "VP, AI Factory Construction",
+  "url": "https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834",
+  "note": "Posted 2026-12-07 (ashby); remote USA; $400K-$500K. Source: hourly Ashby sweep a1207bh.",
+  "dropped": "hand review 2026-12-07: data-center construction delivery (building, commissioning, energizing sites), not a software / AI engineering role; Lambda also at the 10-per-company cap",
+  "id": "c9af2f757e71",
+  "added": "2026-12-07T14:25:30Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "The Depository Trust & Clearing Corporation (DTCC)",
+  "title": "Enterprise Architecture Senior Principal - Application",
+  "url": "https://builtin.com/job/enterprise-architecture-senior-principal-application/12935939",
+  "apply_url": "https://builtin.com/job/enterprise-architecture-senior-principal-application/12935939",
+  "note": "Posted 2026-12-07 (builtin); Built In marks it remote (USA; offices listed: Coppell, TX and Jersey City, NJ); pay not stated. DTCC hires through Workday: held for the Workday bot after the 2026-12-07 20:05Z pause; financial institution, so apply only if DTCC's own posting confirms remote. Source: hourly Built In sweep bi1207bh.",
+  "id": "56db769b1c68",
+  "added": "2026-12-07T14:25:30Z",
+  "sent": []
  }
 ]

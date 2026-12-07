@@ -7878,7 +7878,7 @@
     "Software Architect",
     "Senior Infrastructure Engineer"
    ],
-   "status": "rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Senior Data Warehouse Engineer)"
+   "status": "rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Software Architect; role recorded from the rejection email); rejected 2026-10-21 (Senior Data Warehouse Engineer); rejected 2026-12-07 (Senior Infrastructure Engineer): not moving forward (looking for a different background)"
   },
   "finra": {
    "name": "FINRA",
@@ -15285,7 +15285,11 @@
    "dates": [
     "2026-10-11"
    ],
-   "count": 1
+   "count": 1,
+   "roles": [
+    "Senior Agent Architect"
+   ],
+   "status": "rejected 2026-12-07 (Senior Agent Architect): not moving forward"
   },
   "particula": {
    "name": "Particula",
