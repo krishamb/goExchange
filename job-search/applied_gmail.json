@@ -5428,7 +5428,11 @@
    "dates": [
     "2026-10-08"
    ],
-   "count": 1
+   "count": 1,
+   "roles": [
+    "Distinguished Software Engineer"
+   ],
+   "via": "workday (Workday bot 2026-12-07: 'already applied' on the company site for Distinguished Software Engineer; most likely the 2026-10-08 application, whose role was not recorded)"
   },
   "cresta": {
    "name": "Cresta",
@@ -5868,14 +5872,15 @@
    "name": "Dealpath",
    "dates": [
     "2026-10-01",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-07"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Full Stack Engineer",
     "Senior Full Stack Engineer"
    ],
-   "status": "rejected 2026-10-31 (Engineering Manager, Platform): not moving forward with the application"
+   "status": "rejected 2026-10-31 (Engineering Manager, Platform): not moving forward with the application; applied 2026-12-07 (Staff Full Stack Engineer): the applicant's own application, Greenhouse confirmation 12:33 PM PT (the same title was applied 2026-10; likely a new posting)"
   },
   "debtbook": {
    "name": "DebtBook",
@@ -7514,7 +7519,11 @@
     "2026-10-05"
    ],
    "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "AI Staff SW Systems Engineer"
+   ],
+   "via": "Workday bot 2026-12-07: 'already applied' on the company site for AI Staff SW Systems Engineer (most likely the earlier application, whose role was not recorded)"
   },
   "f2": {
    "name": "F2",
@@ -13455,7 +13464,7 @@
     "VP \u2013 Data Products and AI Enablement",
     "AVP \u2013 Data Products and AI Enablement"
    ],
-   "status": "rejected 2026-12-02 (VP \u2013 Data Products and AI Enablement, 10080015-WD): MUFG Bank via Workday 12:44 AM PT Dec 2: not moving forward",
+   "status": "rejected 2026-12-02 (VP \u2013 Data Products and AI Enablement, 10080015-WD): MUFG Bank via Workday 12:44 AM PT Dec 2: not moving forward; closed 2026-12-07 (Analyst - Data Products and AI Enablement, 10080016-WD): MUFG Workday email: position closed due to a change in business needs",
    "rejected": true
   },
   "muonspace": {
@@ -24262,7 +24271,7 @@
     "Senior Software Engineer, Cloud Engineering",
     "Senior Machine Learning Engineer - Search"
    ],
-   "status": "rejected 2026-11-06 (Senior Staff Software Engineer - Monetization): Gem email: moving forward with other candidates (decline)"
+   "status": "rejected 2026-11-06 (Senior Staff Software Engineer - Monetization): Gem email: moving forward with other candidates (decline); rejected 2026-12-07 (Senior Machine Learning Engineer - Search): Greenhouse email 12:15 PM PT: not moving forward; rejected 2026-12-07 (Senior Software Engineer, Cloud Engineering): Greenhouse email 12:15 PM PT: not moving forward"
   },
   "chargepoint": {
    "name": "ChargePoint",
