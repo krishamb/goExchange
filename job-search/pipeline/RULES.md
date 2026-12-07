@@ -433,6 +433,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   the run) drew 429 on its FIRST request: every Workday tenant is paused until 2026-12-08T23:26:25Z. Run Workday
   searches BEFORE a bot run on the same tenant, or wait hours after one. apply_workday.py now also honors the
   blocks.json "myworkdayjobs.com" pause (it used to read only its own out/wd_refused.json).
+- Retitled postings keep their job id (Engine 8223985003, Veeam 5007283101 on 2026-12-07: the title check let both
+  through; Veeam was stopped at the security code, Engine was removed before launch). Before launching ANY bot batch,
+  run `python3 pipeline/batchcheck.py <batch.json>` and remove every flagged item (SUBMITTED / EARLIER under the same
+  job id).
 - <scratchpad>/wd_autoapprove.py <log> <template_tag> <company> approves ONLY reviews identical (questions + answers,
   Skills / Resume aside) to a review a person read and approved; everything else waits for the reviewer. Used for
   NVIDIA's form (template wd_nvidia_dc23580b) on 2026-12-07; its decisions are in <scratchpad>/wd_autoapprove.log.

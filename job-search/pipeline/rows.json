@@ -34973,5 +34973,57 @@
   "id": "d3c4af894478",
   "added": "2026-12-07T22:30:36Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "eClinical Solutions",
+  "title": "Senior Clinical Data Manager",
+  "url": "https://job-boards.greenhouse.io/eclinicalsolutions/jobs/5319168007",
+  "apply_url": "https://job-boards.greenhouse.io/eclinicalsolutions/jobs/5319168007",
+  "note": "Posted 2026-12-07 (greenhouse); Remote.",
+  "dropped": "not an engineering role (clinical data management); hourly sweep 2026-12-07",
+  "id": "45c5ef22b92c",
+  "added": "2026-12-07T23:29:02Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Together AI",
+  "title": "Engineering Manager, API Platform",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5312346007",
+  "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5312346007",
+  "note": "Posted 2026-12-07 (greenhouse); San Francisco.",
+  "dropped": "10-per-company cap (Together AI at 10 in the last 45 days); hourly sweep 2026-12-07",
+  "id": "da21ea917c52",
+  "added": "2026-12-07T23:29:02Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Engine",
+  "title": "Senior Software Engineer, AI Platform",
+  "url": "https://job-boards.greenhouse.io/engine/jobs/8223985003",
+  "apply_url": "https://job-boards.greenhouse.io/engine/jobs/8223985003",
+  "note": "Posted 2026-12-07 (greenhouse); Remote - US.",
+  "dropped": "already applied 2026-12-07: the same posting (job 8223985003) was titled 'Sr. AI Platform Engineer' when the bot submitted it",
+  "id": "22018e7c823d",
+  "added": "2026-12-07T23:29:02Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Veeam Software",
+  "title": "Senior Engineer, Connector Framework",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5007283101",
+  "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5007283101",
+  "note": "Posted 2026-11-17 (greenhouse); San Jose, CA.",
+  "dropped": "already applied: the same posting (job 5007283101) was 'Tech Lead - Connector Framework' when applied (2026-12-06 ZIP re-run); retitled, not a new role. The 2026-12-07 bot run was stopped at the security code.",
+  "id": "8cb2315ed6c3",
+  "added": "2026-12-07T23:35:42Z",
+  "sent": []
  }
 ]

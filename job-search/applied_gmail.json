@@ -20610,13 +20610,15 @@
    "name": "Thrive Market",
    "dates": [
     "2026-09-29",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-07"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Staff Software Engineer, Fullstack"
+    "Staff Software Engineer, Fullstack",
+    "Principal Software Engineer, Web"
    ],
    "status": "rejected 2026-10-01: after thorough review, moving forward with other candidates; rejected 2026-12-04 (Staff Software Engineer, Fullstack): Gem email - position filled"
   },
