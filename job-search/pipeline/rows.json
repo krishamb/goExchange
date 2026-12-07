@@ -1000,7 +1000,8 @@
    "2026-12-04T05:00:50Z",
    "2026-12-05T05:07:36Z",
    "2026-12-06T05:09:24Z"
-  ]
+  ],
+  "dropped": "posting closed (Workday bot 2026-12-07: job closed)"
  },
  {
   "route": "apply_myself",
@@ -5174,13 +5175,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Las Vegas Sands",
   "title": "Executive Director - Head of Software Development",
   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/remote-united-states/executive-director---central-head-of-software-development_r26_0252",
   "apply_url": "",
-  "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship and Built In SF listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In).",
+  "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship and Built In SF listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the Terms and Conditions box certifies the application is true and complete, represents and warrants, and releases references from liability (an attestation: only you can tick it). The draft is saved on Sands' Workday (account created with your Gmail).",
   "id": "c397eabd9ab6",
   "added": "2026-11-30T21:20:56Z",
   "sent": [
@@ -5234,13 +5235,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Las Vegas Sands",
   "title": "Director, AI-First Development",
   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/remote-united-states/director---ai-first-development_r26_0248",
   "apply_url": "",
-  "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In).",
+  "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the Terms and Conditions box certifies the application is true and complete, represents and warrants, and releases references from liability (an attestation: only you can tick it). The draft is saved on Sands' Workday (account created with your Gmail).",
   "id": "b3e8256bbd6b",
   "added": "2026-11-30T21:20:56Z",
   "sent": [
@@ -5396,7 +5397,8 @@
    "2026-12-05T05:07:36Z",
    "2026-12-06T05:09:24Z",
    "2026-12-07T05:10:21Z"
-  ]
+  ],
+  "dropped": "explicit level II in the title (applicant 2026-10-16: no I / II / III / IV titles); Workday bot 2026-12-07"
  },
  {
   "route": "bot_hold",
@@ -34660,37 +34662,37 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "(USA) Distinguished, Software Engineer",
   "url": "https://careers.walmart.com/us/en/jobs/R-2725626",
   "apply_url": "https://careers.walmart.com/us/en/jobs/R-2725626",
-  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $169,000 - $338,000. Distinguished-level IC (above Principal): leads design and development of scalable cloud-native AI-powered systems and intelligent automation, architecture and reliability across teams, DevOps / CI/CD Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $169,000 - $338,000. Distinguished-level IC (above Principal): leads design and development of scalable cloud-native AI-powered systems and intelligent automation, architecture and reliability across teams, DevOps / CI/CD Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit.",
   "id": "5533ec876d82",
   "added": "2026-12-07T19:08:31Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "(USA) Principal, Software Engineer",
   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
   "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
-  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit.",
   "id": "28a6edf165e1",
   "added": "2026-12-07T19:08:31Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Cadence Design Systems",
   "title": "Lead Software Engineer, AI Platform",
   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer--AI-Platform_R57471-1",
   "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer--AI-Platform_R57471-1",
-  "note": "Posted ~2026-12-04 (job aggregators; Workday date not checked) ; San Jose, CA (on-site; Bay Area); $119,000 - $221,000. LLM/ML engineer and key contributor building scalable, resilient agentic-AI solutions on Cadence's AI platform (LangChain, Spark, PyTorch / TensorFlow; Python or C++; distributed systems; EDA backgrou Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "note": "Posted ~2026-12-04 (job aggregators; Workday date not checked) ; San Jose, CA (on-site; Bay Area); $119,000 - $221,000. LLM/ML engineer and key contributor building scalable, resilient agentic-AI solutions on Cadence's AI platform (LangChain, Spark, PyTorch / TensorFlow; Python or C++; distributed systems; EDA backgrou Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: Cadence's form asks whether you ever applied to Cadence before (and the date) and whether you have commitments to another employer that might interfere; only you can answer. The draft is saved on Cadence's Workday.",
   "id": "97a70b1ecab3",
   "added": "2026-12-07T19:08:31Z",
   "sent": []
@@ -34766,6 +34768,66 @@
   "dropped": "hand review 2026-12-07: regional AI business / sales lead (not engineering); Everpure also at the 10-per-company cap",
   "id": "0ba585cc28c6",
   "added": "2026-12-07T19:28:18Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Horizon3.ai",
+  "title": "Senior Software Engineer, ML Platform",
+  "url": "https://jobs.ashbyhq.com/horizon3ai/100fddf3-26c7-4570-a6bb-703743236bc7",
+  "apply_url": "https://jobs.ashbyhq.com/horizon3ai/100fddf3-26c7-4570-a6bb-703743236bc7/application",
+  "note": "Posted 2026-12-07 (ashby); US remote; pay not stated. ML platform for an autonomous security-testing product (6 earlier Horizon3 applications, all other roles). Source: hourly Ashby sweep a1207bn.",
+  "id": "70b377819605",
+  "added": "2026-12-07T20:47:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Whop",
+  "title": "Staff Engineer, Automations",
+  "url": "https://jobs.ashbyhq.com/whop/d946083d-1ac1-45c1-a763-1698cbc7d72c",
+  "apply_url": "https://jobs.ashbyhq.com/whop/d946083d-1ac1-45c1-a763-1698cbc7d72c/application",
+  "note": "Posted 2026-12-07 (ashby); Palo Alto, CA (Bay Area); pay not stated. Source: hourly Ashby sweep a1207bn.",
+  "id": "775e6c9f5801",
+  "added": "2026-12-07T20:47:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Whop",
+  "title": "Staff Engineer, Websites",
+  "url": "https://jobs.ashbyhq.com/whop/7d46cb01-e54c-48bc-b4ad-72b75200d5b1",
+  "apply_url": "https://jobs.ashbyhq.com/whop/7d46cb01-e54c-48bc-b4ad-72b75200d5b1/application",
+  "note": "Posted 2026-12-07 (ashby); Palo Alto, CA (Bay Area); pay not stated. Source: hourly Ashby sweep a1207bn.",
+  "id": "556b178716d6",
+  "added": "2026-12-07T20:47:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Fluidstack",
+  "title": "Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/cfe88c41-c069-49b3-81be-3a7cc9141e58/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco, CA (on-site; also Austin / New York); $224K-$344K plus equity (senior pay band; title unleveled). Source: hourly Ashby sweep a1207bn.",
+  "id": "12fe40db629c",
+  "added": "2026-12-07T20:47:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "CloudZero",
+  "title": "Staff Data Platform Engineer, Analytics Serving",
+  "url": "https://jobs.ashbyhq.com/CloudZero/bc09ac10-fab2-4bc4-bbd2-a434e8c93742",
+  "apply_url": "https://jobs.ashbyhq.com/CloudZero/bc09ac10-fab2-4bc4-bbd2-a434e8c93742/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco, CA (hybrid; also Boston); $180K-$240K plus equity. Source: hourly Ashby sweep a1207bn.",
+  "id": "761a89c9a2ef",
+  "added": "2026-12-07T20:47:29Z",
   "sent": []
  }
 ]

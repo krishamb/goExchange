@@ -743,7 +743,7 @@ CHOICE_RULES=[
  (r"paid (work )?trial|mutual trial", ["Yes","yes"]),   # applicant 2026-10-12: willing to do a paid trial
  (r"experience in the credit industry|credit industry experience", ["Yes","yes"]),   # applicant 2026-10-12: 10+ years
  (r"(able|willing) to work .{0,30}eastern time|eastern time zone hours", ["Yes","yes"]),   # applicant 2026-10-12
- (r"ethnicities listed below|select (your|from the) ethnicit|please select .{0,40}ethnicit|race ?/ ?ethnicity|race and ethnicity|racial ?/ ?ethnic|select your race", ["South Asian (Not Latinx or Hispanic)","South Asian (Not Hispanic or Latino)","Asian (Not Hispanic or Latino)","Asian (Not Latinx or Hispanic)","Asian (Not Hispanic)","Asian (United States of America)","Asian: Indian","Asian - Indian","Asian Indian","Asian (Indian)","Asian - South Asian","South Asian","Asian","Asian or Pacific Islander","Asian or Asian American"]),   # applicant 2026-10-13: Asian; 10-01: Asian (Indian) -> South Asian where the list splits Asian into subgroups
+ (r"what ethnicit(y|ies) do you identify with|ethnicities listed below|select (your|from the) ethnicit|please select .{0,40}ethnicit|race ?/ ?ethnicity|race and ethnicity|racial ?/ ?ethnic|select your race", ["South Asian (Not Latinx or Hispanic)","South Asian (Not Hispanic or Latino)","Asian (Not Hispanic or Latino)","Asian (Not Latinx or Hispanic)","Asian (Not Hispanic)","Asian (United States of America)","Asian: Indian","Asian - Indian","Asian Indian","Asian (Indian)","Asian - South Asian","South Asian","Asian","Asian or Pacific Islander","Asian or Asian American"]),   # applicant 2026-10-13: Asian; 10-01: Asian (Indian) -> South Asian where the list splits Asian into subgroups
  (r"(new york city|\bnyc\b|new york state|new jersey|connecticut|massachusetts|washington state|colorado|illinois|texas) resident|resident of (new york|nyc|new jersey|connecticut|massachusetts|colorado|illinois|texas|washington)|(live|reside) in (new york city|nyc|new jersey)", ["No","NO, I am not a New York City resident","NO","no"]),   # lives in Santa Clara, CA (10-13 Cloud Software Group answered YES)
  (r"who is completing this application", ["An AI agent is submitting this on the applicant’s behalf","An AI agent is submitting"]),   # truthful disclosure
  (r"what (encouraged|prompted|motivated|led) you to apply", ["Job board / search engine","Job board","Job Board","Online job board","LinkedIn","Other"]),   # 10-13 HopSkipDrive: found via a job-board sweep
@@ -816,7 +816,7 @@ CHOICE_RULES=[
  (r"^race or national origin \(option [23]\)", []),   # Uber: one race in Option 1; the optional extra slots stay blank
  (r"select the races you identify with|^race\b", ["South Asian (Not Latinx or Hispanic)","South Asian (Not Hispanic or Latino)","Asian (Not Latinx or Hispanic)","Asian","asian","Asian Indian","South Asian"]),
  (r"employed by one of the following organizations in the stanford", ["No","no"]),
- (r"desired schedule|employment desired:? full time or part time", ["Full-Time","Full Time","Full-time","Regular"]),
+ (r"desired schedule|employment desired:? full time or part time|^employment desired\s*\*?$", ["Full-Time","Full Time","Full-time","Regular"]),   # 2026-12-07 Vetsource (Workday): bare "Employment Desired" listbox; the applicant seeks full-time roles only
  (r"desired shift|shift preference", ["Day","Days","Day Shift","First Shift","1st Shift","Any"]),
  (r"drake software professional customer|taxact professional customer", ["No","no"]),
  (r"track and report certain payments and transfers of value", ["No","no"]),

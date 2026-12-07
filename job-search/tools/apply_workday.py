@@ -790,6 +790,8 @@ SIGN_BOX = re.compile(r"checking the box is equivalent to a handwritten signatur
 NO_AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote)|\b(did not|didn.t|have not|haven.t|never) (use|used|utilize|utilized)\b.{0,40}(\bai\b|artificial intelligence|generative|chatgpt)|(without|no) (the )?(use|help|assistance) of (any )?(ai\b|artificial intelligence|generative|chatgpt|automated tools)|my own (independent )?work|not (to )?(use|used) (any )?(ai\b|artificial intelligence|generative)", re.I)   # a no-AI / personally-completed certification is never signed by the bot
 DISC = re.compile(r"non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|yes, i (have|had) (a |an )?(disabilit|relative|family|conflict|financial|non-?compete|criminal|conviction)|^\s*i have a disability", re.I)   # 'Yes, I have read the Terms' is an acknowledgement, not a disclosure
 ACK = re.compile(r"i (hereby )?(have read|acknowledge|agree|understand|consent|certify|confirm)|please confirm your consent|terms and conditions|privacy (notice|policy|statement)|^accept\*?$|i accept|by (selecting|checking|clicking) (the|this) (check)?box|(check|select|tick) (this|the) (check)?box to (confirm|agree|acknowledg|accept|consent|certif|indicate)|confirm the statement|you (hereby )?(declare|confirm|acknowledge|certify|agree) that you have read|read, understood,? and accepted|have read and accept(ed)? the", re.I)
+ACK_TC = re.compile(r"^\s*acknowledged\s*\*?\s*$|^\s*(please )?(click|check|tick) (on )?the (check ?box|box) (below )?to continue\.?\s*\*?\s*$", re.I)   # 2026-12-07: bare terms boxes (Zillow "Acknowledged", Sands "Please click on the check box below to continue."): ticked only when ATTEST finds nothing on the page
+ATTEST = re.compile(r"\bi (hereby )?certify\b|\bcertif(y|ies) that (all|the)? ?(of )?(the )?(information|statements|answers)|represent and warrant|\battest(ation)?\b|true,? (correct|accurate),? and complete|true and (accurate|complete|correct)|correct, true and complete|true, complete and (accurate|correct)|\bfalsif(y|ied|ication)\b|misrepresentation|release[sd]? .{0,80}\bliabilit|\bhereby authori[sz]e", re.I)
 class Job:
     def __init__(self, item):
         self.item = item; self.tag = item["tag"]; self.url = item["url"]; self.title = item.get("title", "")
@@ -984,7 +986,14 @@ async def fill_field(page, job, f):
             except Exception: body = ""
             # 2026-11-09: an e-signature box is the applicant's own legal act: never ticked by the filler (left and reported)
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> signature box left for the applicant"); job.report["esignature"] = True; return None
-        if DISC.search(t) or not (ACK.search(t) or ACK.search(lab)): return cur or None
+        if DISC.search(t) or not (ACK.search(t) or ACK.search(lab) or ACK_TC.search(t) or ACK_TC.search(lab)): return cur or None
+        # 2026-12-07: an acknowledgement box under terms that certify the application is true / complete, represent and
+        # warrant, release liability or authorize background checks is an attestation (Las Vegas Sands): never ticked, left
+        # and reported. Consent-only terms (privacy notice, recruiting texts: Zillow "Acknowledged") are ticked.
+        try: _body = await page.inner_text("body")
+        except Exception: _body = ""
+        if ATTEST.search(_body):
+            job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> attestation in the terms (certify / warrant / release / authorize): left for the applicant"); job.report["attestation"] = True; return None
         return keep(t) if await set_check(cb, True) else None
     if kind in ("text", "textarea"):
         v = text_for(key)

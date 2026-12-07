@@ -407,5 +407,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   is read before the OK goes into out/<tag>_wd_approve.txt (290 s window); no e-signature or attestation is approved.
 - apply_workday.py launched the pip playwright's own headless shell (build 1255, not installed here) and crashed;
   it now uses /opt/pw-browsers/chromium with --no-sandbox when present, like apply.py and apply_oraclecloud.py.
+- 2026-12-07 Workday run, first results: Zillow Director, Software Engineering, Big Data SUBMITTED. Walmart's Terms and
+  Conditions box ("Yes, I have read and consent ...") sits under text that CERTIFIES the application is correct and
+  AUTHORIZES background inquiries; Las Vegas Sands' box certifies, represents and warrants, and releases liability.
+  Those are attestations: apply_workday.py now reads the page before ticking any acknowledgement box (ATTEST) and leaves
+  it for the applicant when such text is there; consent-only terms (Zillow "Acknowledged": recruiting texts + privacy
+  notice) are ticked (ACK_TC). Walmart x2, Sands x2 and Cadence (asks whether the applicant ever applied there, and
+  about commitments to another employer) moved to apply_myself with their drafts saved on the employer's Workday.
+  "Principal Architect II" (Cencora) stays out: the applicant's 2026-10-16 rule bars I / II / III / IV titles.
+  Reviews are relayed with <scratchpad>/wdreview.py (wait / show / ok / no / link; personal details masked) because a
+  Monitor on the log did not wake the session in time (both Walmart reviews expired at 290 s).
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.

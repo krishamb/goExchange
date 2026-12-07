@@ -22771,12 +22771,14 @@
   "zillow": {
    "name": "Zillow",
    "dates": [
-    "2026-10-20"
+    "2026-10-20",
+    "2026-12-07"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Principal Machine Learning Engineer, Agentic AI",
-    "Senior Fullstack Engineer, Mortgage Fulfillment AI"
+    "Senior Fullstack Engineer, Mortgage Fulfillment AI",
+    "Director, Software Engineering, Big Data"
    ],
    "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
   },
