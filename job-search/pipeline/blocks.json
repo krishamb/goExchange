@@ -226,5 +226,11 @@
   "code": 403,
   "at": "2026-12-06T19:15:41Z",
   "note": "builtin lane 20261206 careers-page lookup: 403 on https://www.trendhealthpartners.com/careers"
+ },
+ "www.akamai.com": {
+  "until": 1796759052.155099,
+  "code": 403,
+  "at": "2026-12-07T19:44:12Z",
+  "host": "www.akamai.com"
  }
 }

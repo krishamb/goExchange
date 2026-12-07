@@ -396,5 +396,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   employer's Workday site and run through apply_workday.py with wf_creds.json; a form the bot cannot finish moves the
   row to apply_myself. bi_resolve.py now refuses to run without BI_RESOLVE_FORCE=1 (signed-out Built In never reveals
   the employer link; the 2026-12-07 04:20Z run spent 18 builtin.com requests for nothing).
+- 2026-12-07 ~19:45Z: the Workday bot queue (<scratchpad>/gh_batch_wd1207a.json; the gh_batch_ prefix lets record_bot.py
+  read company / title by tag) = the 5 rows held today (Walmart Distinguished + Principal, Cadence Lead SWE AI Platform,
+  Akamai x2), then 18 older held rows (leadership first), then NVIDIA's 19 (no-limit company since 2026-11-22: gates
+  NO_LIMIT, so its ledger count of 160 is not a cap breach). Left out: Postman (posted 2026-10-07) and A10 Networks
+  (2026-10-15), past the month-old rule. Links resolved by ONE CXS search per tenant (scratchpad wd_lookup_1207.py,
+  5 s apart, stop at the first refusal). www.akamai.com/careers answered 403 (bot wall): paused 24 h in blocks.json;
+  Akamai's Workday is akamai.wd1.myworkdayjobs.com/akamai_careers. Each Workday review (out/<tag>_wd_review.json) is
+  read before the OK goes into out/<tag>_wd_approve.txt (290 s window); no e-signature or attestation is approved.
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
