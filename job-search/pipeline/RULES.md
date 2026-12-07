@@ -429,6 +429,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Also routed: Cencora Senior Manager (terms attest), Marvell (citizenship countries + inquiry acknowledgement),
   Surescripts (new account never got a verification email). Closed: SLR, CSI, Assurant. Already applied: Credit
   Acceptance, Extreme Networks (roles added to their earlier ledger entries, not counted again).
+- 2026-12-07 23:26Z: a WD_ONLY=nvidia workday.py search 43 min after the bot's 19-job NVIDIA run (no refusals during
+  the run) drew 429 on its FIRST request: every Workday tenant is paused until 2026-12-08T23:26:25Z. Run Workday
+  searches BEFORE a bot run on the same tenant, or wait hours after one. apply_workday.py now also honors the
+  blocks.json "myworkdayjobs.com" pause (it used to read only its own out/wd_refused.json).
 - <scratchpad>/wd_autoapprove.py <log> <template_tag> <company> approves ONLY reviews identical (questions + answers,
   Skills / Resume aside) to a review a person read and approved; everything else waits for the reviewer. Used for
   NVIDIA's form (template wd_nvidia_dc23580b) on 2026-12-07; its decisions are in <scratchpad>/wd_autoapprove.log.

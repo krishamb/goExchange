@@ -1580,6 +1580,11 @@ async def main():
         if _r.get("until", "") > datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"):
             print(json.dumps({"result": f"WORKDAY PAUSED until {_r['until']} ({_r.get('host')} answered {_r.get('status')}) - nothing run"}), flush=True); return
     except Exception: pass
+    try:   # 2026-12-07: the sweep tools' pause (pipeline/blocks.json "myworkdayjobs.com", set on any 401/403/406/429/503) applies here too
+        _b = json.load(open(os.path.join(HERE, "..", "pipeline", "blocks.json"))).get("myworkdayjobs.com") or {}
+        if float(_b.get("until") or 0) > time.time():
+            print(json.dumps({"result": f"WORKDAY PAUSED until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(_b['until'])))} ({_b.get('host')} answered {_b.get('code')}) - nothing run"}), flush=True); return
+    except Exception: pass
     REFUSED = {}
     def _refused_stop():
         if not REFUSED: return False
