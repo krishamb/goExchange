@@ -21538,11 +21538,14 @@
    "name": "Velaura",
    "dates": [
     "2026-10-11",
-    "2026-10-24"
+    "2026-10-24",
+    "2026-12-06"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
-    "Edge AI SDK Lead (applicant via Lever one-click page, 2026-10-24 00:09 PT)"
+    "Edge AI SDK Lead (applicant via Lever one-click page, 2026-10-24 00:09 PT)",
+    "Principal AI SoC Runtime Software Architect",
+    "Accelerator Compiler and Tool Chain Lead"
    ]
   },
   "velora": {
@@ -30380,6 +30383,16 @@
     "Software Engineer, Product"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
+  },
+  "energyvault": {
+   "name": "Energy Vault",
+   "dates": [
+    "2026-12-06"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, Applied AI"
+   ]
   }
  }
 }
