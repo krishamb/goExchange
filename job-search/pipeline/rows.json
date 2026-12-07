@@ -33817,5 +33817,181 @@
   "id": "9ce186559995",
   "added": "2026-12-06T23:17:45Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "breezy",
+  "company": "Bitdeer",
+  "title": "Staff MaaS Backend Engineer",
+  "url": "https://bitdeer.breezy.hr/p/0ca522264ec0-staff-maas-backend-engineer",
+  "note": "Posted 2026-11-18 (Breezy HR); San Jose, CA; pay not stated; re-architect Bitdeer's Model-as-a-Service API into a multi-tenant token service. LinkedIn 2026-12-06 (San Jose, CA). Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://bitdeer.breezy.hr/p/0ca522264ec0-staff-maas-backend-engineer",
+  "id": "a9886a17f225",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "breezy",
+  "company": "Bitdeer",
+  "title": "Staff AI Observability & Telemetry Engineer",
+  "url": "https://bitdeer.breezy.hr/p/54a9f94f2b5a-staff-ai-observability-telemetry-engineer",
+  "note": "Posted 2026-11-12 (Breezy HR); San Jose, CA; pay not stated. Found on Bitdeer's board while resolving the LinkedIn MaaS role. Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://bitdeer.breezy.hr/p/54a9f94f2b5a-staff-ai-observability-telemetry-engineer",
+  "id": "5048b9f3f959",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "breezy",
+  "company": "Bitdeer",
+  "title": "Staff Slurm Cluster & HPC Engineer",
+  "url": "https://bitdeer.breezy.hr/p/c1f0e37d4f5c-staff-slurm-cluster-hpc-engineer",
+  "note": "Posted 2026-11-12 (Breezy HR); San Jose, CA; pay not stated. Found on Bitdeer's board while resolving the LinkedIn MaaS role. Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://bitdeer.breezy.hr/p/c1f0e37d4f5c-staff-slurm-cluster-hpc-engineer",
+  "id": "cbcfbbef2f17",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Mojo Vision",
+  "title": "Staff Software Engineer - Mojo Studio",
+  "url": "https://www.mojo.vision/careers/staff-software-engineer-mojo-studio",
+  "note": "LinkedIn 2026-12-06; Cupertino, CA (on-site); $141K-$211K; Mojo Studio is an AI-assisted engineering platform (simulation, agent workflows). The careers page takes applications by email (address on the page). Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://www.mojo.vision/careers/staff-software-engineer-mojo-studio",
+  "id": "97534376f9d8",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Ampere Computing",
+  "title": "AI Accelerator Software Principal Engineer - Runtime Library",
+  "url": "https://www.linkedin.com/jobs/view/4474528634/",
+  "note": "LinkedIn 2026-12-06 (Santa Clara, CA); about $158K-$212K (ZipRecruiter); runtime library / user-mode driver for Ampere AI accelerators. Employer posting not found online (aggregator copies date from 2026-10-01): apply on Ampere's careers site or the LinkedIn link. Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://www.linkedin.com/jobs/view/4474528634/",
+  "id": "6878cbb38a5f",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Arlo Technologies",
+  "title": "Director/Principal Engineer, Data & AI Platform",
+  "url": "https://www.linkedin.com/jobs/view/4454130017/",
+  "note": "LinkedIn 2026-12-06 (Milpitas, CA); pay not shown. Employer posting not found online: apply on Arlo's careers site or the LinkedIn link. Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://www.linkedin.com/jobs/view/4454130017/",
+  "id": "710f827ec391",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "TruTec",
+  "title": "Staff Software Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4498951277/",
+  "note": "LinkedIn 2026-12-06 (San Francisco, CA); pre-seed AI construction-takeoff startup (Pear VC); about $140K-$200K (Dice, founding-engineer posting). Apply via the LinkedIn link. Source: LinkedIn search li1207a (public, past 24 h).",
+  "apply_url": "https://www.linkedin.com/jobs/view/4498951277/",
+  "id": "fd46dafb71c8",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": [
+   "2026-12-07T00:26:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Arm",
+  "title": "Principal High-Speed I/O Architect (PCIe, CXL, UA Link)",
+  "url": "https://www.linkedin.com/jobs/view/4481915944/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4481915944/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: hardware (silicon I/O architecture)",
+  "id": "76f335511d30",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Eliyan Corporation",
+  "title": "Digital - Principal Systems/DSP Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4427629676/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4427629676/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: hardware (DSP / chiplet interconnect)",
+  "id": "625969a50188",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Ford Motor Company",
+  "title": "Senior Staff Software Engineer OTA",
+  "url": "https://www.linkedin.com/jobs/view/4474784328/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4474784328/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: Ford rejected the applicant before for this role",
+  "id": "04d4aab01be9",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Highnote",
+  "title": "Principal Software Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4497506502/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4497506502/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: LinkedIn listing by Jack & Jill (recruiting platform) for Highnote's Principal Software Engineer, already applied",
+  "id": "ad1297e6721c",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Amazon Web Services (AWS)",
+  "title": "Principal, Senior Principal and Distinguished Engineer, AWS Database Services",
+  "url": "https://www.linkedin.com/jobs/view/4455914367/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4455914367/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: amazon.jobs 3195765 is a Seattle posting dated 2026-03-04, older than the one-month window",
+  "id": "1c7355737054",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Archer",
+  "title": "Lead Principal Data Systems Software Engineer - Database Appliance (Cloud Architecture)",
+  "url": "https://www.linkedin.com/jobs/view/4497790084/",
+  "apply_url": "https://www.linkedin.com/jobs/view/4497790084/",
+  "note": "LinkedIn 2026-12-06. Source: LinkedIn search li1207a (public, past 24 h).",
+  "dropped": "hand review 2026-12-07: third-party listing of an Oracle-style role; not on Oracle's own careers board",
+  "id": "da7e3552d9d6",
+  "added": "2026-12-07T00:26:00Z",
+  "sent": []
  }
 ]

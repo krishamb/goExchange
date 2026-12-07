@@ -305,6 +305,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-06 00:2xZ: LinkedIn answered 429 to the first guest search after the 24 h pause (li.py paused it again for
   24 h). Two pauses in a row: LinkedIn guest search looks blocked for this environment; keep the 2-per-24 h limit and
   rely on job-alert emails and employer boards instead.
+- 2026-12-07 00:22Z: LinkedIn guest search answered again after the second 24 h pause (query 4, IC + Bay Area: 11 cards).
+  Resolved by hand: Bitdeer posts on Breezy HR (bitdeer.breezy.hr/json lists every role; apply_myself), Mojo Vision takes
+  applications by email (apply_myself with the careers page), "Jack" is Jack & Jill (an AI recruiting platform) listing
+  other companies' roles (resolve to the client: here Highnote, already applied), and an amazon.jobs posting's own date
+  decides the window (search.json posted_date). gates.ALIAS gained "fordmotor": "ford": "Ford Motor Company" keyed to
+  fordmotor and missed the ledger's ford entry (a prior same-role rejection).
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
 - harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in
