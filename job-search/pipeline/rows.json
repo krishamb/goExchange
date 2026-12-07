@@ -5176,25 +5176,16 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Vetsource",
   "title": "Vice President, Technology",
   "url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers/job/remote---or-ptz/vice-president--technology_r-101042",
   "apply_url": "",
-  "note": "Posted 2026-11-24 (workday); remote, Remote (US; Pacific time zone); $218,592 - $275,000. Remote Rocketship listed 2026-11-24; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In).",
+  "note": "Posted 2026-11-24 (workday); remote, Remote (US; Pacific time zone); $218,592 - $275,000. Remote Rocketship listed 2026-11-24; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the form asks why you want the role, the size of the largest engineering org you led, your warehouse / inventory / fulfillment platforms, a modernization initiative with its business outcome, and Oracle Fusion Cloud experience: only you can answer. The draft is saved on Vetsource's Workday.",
   "id": "a9b5e793bfc9",
   "added": "2026-11-30T21:20:56Z",
-  "sent": [
-   "2026-11-30T21:21:27Z",
-   "2026-12-01T05:03:21Z",
-   "2026-12-02T05:05:47Z",
-   "2026-12-03T06:56:01Z",
-   "2026-12-04T05:00:50Z",
-   "2026-12-05T05:07:36Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z"
-  ]
+  "sent": []
  },
  {
   "route": "apply_myself",
