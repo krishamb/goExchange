@@ -710,7 +710,7 @@
     "Engineering Manager, Payments",
     "Senior Engineering Manager, Storage"
    ],
-   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time"
+   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match"
   },
   "aircall": {
    "name": "Aircall",
@@ -3897,7 +3897,7 @@
     "Senior Manager, Engineering",
     "Senior Software Engineer, Full-Stack"
    ],
-   "status": "rejected 2026-10-19"
+   "status": "rejected 2026-10-19; rejected 2026-12-07 (Senior Manager, Engineering): Greenhouse email 2:00 PM PT: decided not to move forward"
   },
   "caredx": {
    "name": "CareDx",
@@ -8365,7 +8365,8 @@
    "dates": [
     "2026-09-29"
    ],
-   "count": 1
+   "count": 1,
+   "status": "closed 2026-12-07 (Engineering Manager, Care Delivery): Greenhouse email 1:30 PM PT: position filled"
   },
   "fortitudere": {
    "name": "Fortitude Re",
@@ -17800,7 +17801,7 @@
     "Staff Engineer, Compiler",
     "Senior Engineer, Compiler"
    ],
-   "status": "rejected 2026-10-06 (Technical Director, Large-Scale AI Model Inferencing): team decided to move forward with other candidates; rejected 2026-10-12 (Staff Engineer, ML Profiling Tools): team decided to move forward with other candidates"
+   "status": "rejected 2026-10-06 (Technical Director, Large-Scale AI Model Inferencing): team decided to move forward with other candidates; rejected 2026-10-12 (Staff Engineer, ML Profiling Tools): team decided to move forward with other candidates; rejected 2026-12-07 (Staff Engineer, Compiler): Greenhouse email 2:12 PM PT: moving forward with other candidates"
   },
   "san": {
    "company": "san",
@@ -29300,7 +29301,8 @@
    "count": 1,
    "roles": [
     "Staff Software Engineer, Revenue Systems"
-   ]
+   ],
+   "status": "rejected 2026-12-07 (Staff Software Engineer, Revenue Systems): Greenhouse email 1:45 PM PT: not a match for current needs"
   },
   "asg": {
    "name": "ASG",
