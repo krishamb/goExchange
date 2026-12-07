@@ -3960,7 +3960,7 @@
    "roles": [
     "Senior Principal Engineer, NPU Compiler"
    ],
-   "status": "rejected 2026-10-03 (Staff Engineer, Autonomous Driving Data Platform & Curation): moving forward with other candidates"
+   "status": "rejected 2026-10-03 (Staff Engineer, Autonomous Driving Data Platform & Curation): moving forward with other candidates; rejected 2026-12-07 (Senior Principal Engineer, NPU Compiler): CARIAD update email"
   },
   "cariadinc": {
    "company": "cariadinc",
@@ -7101,12 +7101,15 @@
    "dates": [
     "2026-09-29",
     "2026-10-17",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-07"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Senior Manager, Software Engineering",
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Staff AI Platform Engineer",
+    "Sr. AI Platform Engineer"
    ]
   },
   "enova": {
@@ -13933,9 +13936,13 @@
   "nice": {
    "name": "NICE",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-07"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior Software Engineer, AI, Actimize"
+   ]
   },
   "nightfallai": {
    "name": "Nightfall AI",
@@ -21048,12 +21055,14 @@
    "name": "Twilio",
    "dates": [
     "2026-09-29",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Software Architect - Enterprise AI",
-    "Staff Software Engineer, Backend"
+    "Staff Software Engineer, Backend",
+    "Architect, Software Engineering"
    ],
    "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.",
    "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline."

@@ -34718,5 +34718,54 @@
   "id": "3249a26bd866",
   "added": "2026-12-07T19:13:42Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Stand Insurance",
+  "title": "Machine Learning Engineer (Physics AI)",
+  "url": "https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e",
+  "apply_url": "https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco; $225K-$275K plus equity (senior pay band; title unleveled). Source: hourly Ashby sweep a1207bm.",
+  "id": "8cde31aab516",
+  "added": "2026-12-07T19:28:18Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Amplitude",
+  "title": "Senior Software Engineer (Data Infrastructure)",
+  "url": "https://jobs.ashbyhq.com/amplitude/8ae9a49d-36b2-470a-be85-17ec15ef35c3",
+  "apply_url": "https://jobs.ashbyhq.com/amplitude/8ae9a49d-36b2-470a-be85-17ec15ef35c3/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco; pay not stated. Source: hourly Ashby sweep a1207bm.",
+  "id": "4881450d7e6f",
+  "added": "2026-12-07T19:28:18Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Honeydew",
+  "title": "Sr Fullstack Engineer",
+  "url": "https://jobs.ashbyhq.com/honeydew/7522ccd7-f1fa-4ce0-b944-5e427cb12637",
+  "apply_url": "https://jobs.ashbyhq.com/honeydew/7522ccd7-f1fa-4ce0-b944-5e427cb12637/application",
+  "note": "Posted 2026-12-07 (ashby); remote; $155K-$191K. Source: hourly Ashby sweep a1207bm.",
+  "id": "f5bdf8116efb",
+  "added": "2026-12-07T19:28:18Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "wwr",
+  "company": "Everpure",
+  "title": "Regional AI Business Lead (Central)",
+  "url": "https://weworkremotely.com/remote-jobs/everpure-regional-ai-business-lead-central",
+  "apply_url": "https://weworkremotely.com/remote-jobs/everpure-regional-ai-business-lead-central",
+  "note": "Posted 2026-12-07 (wwr); remote US. Source: feeds fd1207bm.",
+  "dropped": "hand review 2026-12-07: regional AI business / sales lead (not engineering); Everpure also at the 10-per-company cap",
+  "id": "0ba585cc28c6",
+  "added": "2026-12-07T19:28:18Z",
+  "sent": []
  }
 ]
