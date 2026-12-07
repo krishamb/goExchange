@@ -466,9 +466,10 @@
    "count": 3,
    "roles": [
     "Core Agent Engineer",
-    "Senior Software Development Engineer"
+    "Senior Software Development Engineer",
+    "Senior Full Stack Engineer - Agentic Engineering"
    ],
-   "status": "rejected 2026-11-17 (Senior Software Development Engineer): R171470 Senior Software Development Engineer: lot of interest in this role, not moving forward (Workday email Nov 17 12:"
+   "status": "rejected 2026-11-17 (Senior Software Development Engineer): R171470 Senior Software Development Engineer: lot of interest in this role, not moving forward (Workday email Nov 17 12:; rejected 2026-12-07 (Senior Full Stack Engineer - Agentic Engineering, R172779): decided not to move forward"
   },
   "adonis": {
    "name": "Adonis",
@@ -17705,7 +17706,7 @@
     "Slack",
     "Slack Technologies"
    ],
-   "status": "closed 2026-11-12 (Director, Software Engineering): Salesforce Workday email: position filled and closed (the applicant was not turned down)"
+   "status": "closed 2026-11-12 (Director, Software Engineering): Salesforce Workday email: position filled and closed (the applicant was not turned down); closed 2026-12-07 (Senior Software Engineer- Infrastructure & Distributed Systems, JR358362): position filled and closed (not a rejection)"
   },
   "salesloft": {
    "name": "Salesloft",
