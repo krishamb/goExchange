@@ -28,7 +28,9 @@ ALIAS = {"amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws":
          "veeamsoftware": "veeam",
          "kobie": "kobiemarketing", "beyondtrustsoftware": "beyondtrust",
          "snapchat": "snap", "wex": "wexinc", "empowerannuityinsurancecompanyofamerica": "empower",
-         "fordmotor": "ford"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
+         "fordmotor": "ford",
+         "everpureformerlypurestorage": "everpure", "purestorage": "everpure",
+         "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
     import urllib.parse

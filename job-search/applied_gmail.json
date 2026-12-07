@@ -1407,7 +1407,7 @@
     "Staff+ Software Engineer, Platform Connectivity"
    ],
    "via": "applicant's own application (Greenhouse confirmation email)",
-   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only); rejected 2026-12-01 (Tech Lead Manager, Growth Data Science): Greenhouse email 8:30 AM PT: not moving forward (this role only); rejected 2026-12-05 (Staff+ Software Engineer, Platform): Greenhouse email 6:28 PM PT: not moving forward (this role only)"
+   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only); rejected 2026-12-01 (Tech Lead Manager, Growth Data Science): Greenhouse email 8:30 AM PT: not moving forward (this role only); rejected 2026-12-05 (Staff+ Software Engineer, Platform): Greenhouse email 6:28 PM PT: not moving forward (this role only); rejected 2026-12-07 (Engineering Manager, Agent Runtime Platform): not moving forward"
   },
   "anttech": {
    "name": "Ant-Tech",
@@ -1492,21 +1492,6 @@
     "Chief Technology Officer"
    ],
    "note": "gmail history (pre-Sep 2026)"
-  },
-  "applied": {
-   "name": "Applied",
-   "dates": [
-    "2026-10-08",
-    "2026-11-23"
-   ],
-   "count": 2,
-   "via": "ashby browser run (part 1)",
-   "roles": [
-    "Senior Software Engineer - Data Engine"
-   ],
-   "aliases": [
-    "Applied Intuition"
-   ]
   },
   "applovin": {
    "name": "AppLovin",
@@ -7372,7 +7357,8 @@
     "Principal Sofware Engineer, Applied AI",
     "Principal Software Engineer",
     "Senior Platform Software Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-07 (Senior System Software Manager): moving forward with other candidates"
   },
   "evolutioniq": {
    "company": "evolutioniq",
@@ -13619,16 +13605,18 @@
     "2026-10-15",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Principal AI Engineer",
     "Senior Director of AI Diagnostics",
     "Director of Bioinformatics and Machine Learning",
     "Senior Software Engineer",
     "Sr Director, System Engineering",
-    "Sr. Forward Deployed Data Engineer"
+    "Sr. Forward Deployed Data Engineer",
+    "Lead Data Engineer, Data Commons & Data Solutions"
    ],
    "status": "rejected 2026-11-07 (Director, Data Product Engineering): Natera email: moving forward with other candidates (decline); rejected 2026-12-04 (Senior Director of AI Diagnostics): Natera email - moving forward with other candidates"
   },
@@ -25871,17 +25859,12 @@
   "appliedintuition": {
    "name": "Applied Intuition",
    "dates": [
+    "2026-10-08",
     "2026-11-03",
-    "2026-12-06",
-    "2026-12-06",
-    "2026-12-06",
-    "2026-12-06",
-    "2026-12-06",
-    "2026-12-06",
-    "2026-12-06",
+    "2026-11-23",
     "2026-12-06"
    ],
-   "count": 9,
+   "count": 11,
    "roles": [
     "Senior Software Engineer \u2013 Developer Studio",
     "Engineering Manager - Autonomy Data",
@@ -25891,7 +25874,8 @@
     "Senior Software Engineer - Data Infrastructure",
     "Senior Software Engineer - Simulation Orchestration",
     "Senior Software Engineer - Neural Simulation",
-    "Senior Software Engineer \u2013 Maps Infrastructure"
+    "Senior Software Engineer \u2013 Maps Infrastructure",
+    "Senior Software Engineer - Data Engine"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
