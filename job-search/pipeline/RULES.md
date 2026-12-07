@@ -314,6 +314,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-07: iCIMS (Docusign, uscareers-docusign.icims.com) puts an invisible hCaptcha on the email "Next" step of
   sign-in, and it raised a "Verify" challenge for the headless browser: iCIMS roles stay apply_myself (no bot; never
   solve or bypass the check). The applicant already has a Docusign Careers profile (October application).
+- 2026-12-07 05:00Z: a second LinkedIn guest search 4.6 h after the good 00:22Z one drew a 429 (paused 24 h again):
+  li.py now allows ONE request per 24 h.
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
 - harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in

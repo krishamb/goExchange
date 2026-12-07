@@ -33,7 +33,7 @@ if not FROM and time.time() < float(BLOCKS.get(HOST, {}).get("until", 0)):
     raise SystemExit(f"li: {HOST} paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[HOST]['until'])))}")
 HIST = [t for t in BLOCKS.get("li_hist", {}).get("t", []) if time.time() - t < 86400]   # 2026-11-29: the 3rd hourly request got 429
 if not FROM and time.time() - float(BLOCKS.get("li_last", {}).get("t", 0)) < 120 * 60: raise SystemExit("li: less than 2 hours since the last LinkedIn request")
-if not FROM and len(HIST) >= 2: raise SystemExit("li: already 2 LinkedIn requests in the last 24 h")
+if not FROM and len(HIST) >= 1: raise SystemExit("li: already a LinkedIn request in the last 24 h")   # 2026-12-07: a 2nd search 4.6 h after a good one drew a 429 -> 1 per 24 h
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
