@@ -34706,5 +34706,17 @@
   "id": "06394bb7cf73",
   "added": "2026-12-07T19:08:31Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Senior Manager, Core Infrastructure Engineering",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/349614",
+  "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/349614",
+  "note": "Posted 2026-12-07 (Oracle Recruiting Cloud, req 349614); Santa Clara, CA (primary; also listed: Pleasanton, CA, Seattle, WA, United States); workplace type not stated; $146,300 - $306,400 (US hiring range) + bonus / equity eligibility. Software engineering manager for OCI core infrastructure (leans toward network operations). The Oracle bot's resume import is failing, so apply on Oracle's site. Source: leadership lane 2026-12-07.",
+  "id": "3249a26bd866",
+  "added": "2026-12-07T19:13:42Z",
+  "sent": []
  }
 ]

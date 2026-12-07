@@ -8,7 +8,7 @@
 {"id": "SGS", "company": "SGS"},
 {"id": "EVB", "company": "EVB"},
 {"id": "CityAndCountyOfSanFrancisco1", "company": "City and County of San Francisco"},
-{"id": "NextStepSystems", "company": "Next Step Systems"},
+{"id": "NextStepSystems", "company": "Next Step Systems", "skip": "staffing agency (leadership lane 2026-12-07: its CTO listing is for a client)"},
 {"id": "Mirantis", "company": "Mirantis"},
 {"id": "BoschGroup", "company": "Bosch Group"}
 ]
