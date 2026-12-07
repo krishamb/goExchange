@@ -30397,6 +30397,16 @@
    "roles": [
     "Engineering Platform Lead"
    ]
+  },
+  "picarro": {
+   "name": "Picarro",
+   "dates": [
+    "2026-12-07"
+   ],
+   "count": 1,
+   "roles": [
+    "Lead Software Product Engineer"
+   ]
   }
  }
 }

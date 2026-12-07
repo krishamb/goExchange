@@ -34658,5 +34658,53 @@
   "id": "1b0ca66f309c",
   "added": "2026-12-07T19:05:23Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Walmart",
+  "title": "(USA) Distinguished, Software Engineer",
+  "url": "https://careers.walmart.com/us/en/jobs/R-2725626",
+  "apply_url": "https://careers.walmart.com/us/en/jobs/R-2725626",
+  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $169,000 - $338,000. Distinguished-level IC (above Principal): leads design and development of scalable cloud-native AI-powered systems and intelligent automation, architecture and reliability across teams, DevOps / CI/CD Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "id": "5533ec876d82",
+  "added": "2026-12-07T19:08:31Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Walmart",
+  "title": "(USA) Principal, Software Engineer",
+  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
+  "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
+  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "id": "28a6edf165e1",
+  "added": "2026-12-07T19:08:31Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cadence Design Systems",
+  "title": "Lead Software Engineer, AI Platform",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer--AI-Platform_R57471-1",
+  "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer--AI-Platform_R57471-1",
+  "note": "Posted ~2026-12-04 (job aggregators; Workday date not checked) ; San Jose, CA (on-site; Bay Area); $119,000 - $221,000. LLM/ML engineer and key contributor building scalable, resilient agentic-AI solutions on Cadence's AI platform (LangChain, Spark, PyTorch / TensorFlow; Python or C++; distributed systems; EDA backgrou Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07.",
+  "id": "97a70b1ecab3",
+  "added": "2026-12-07T19:08:31Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "netflix",
+  "company": "Netflix",
+  "title": "Software Engineer - Model Development and Management, AI Platform",
+  "url": "https://www.dice.com/job-detail/5ea88693-a0f1-4adc-8577-ba1dc664b40f",
+  "apply_url": "https://www.dice.com/job-detail/5ea88693-a0f1-4adc-8577-ba1dc664b40f",
+  "note": "Posted 2026-12-07 (Dice); remote US; $500K-$860K. Netflix titles carry no level; the pay band marks a senior role. Apply on Netflix's own careers site (search the title) or via the Dice link. Source: Dice lane 2026-12-07 (restored from its drops).",
+  "id": "06394bb7cf73",
+  "added": "2026-12-07T19:08:31Z",
+  "sent": []
  }
 ]
