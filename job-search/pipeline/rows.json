@@ -34431,5 +34431,41 @@
   "id": "56db769b1c68",
   "added": "2026-12-07T14:25:30Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dave",
+  "title": "Senior Software Engineer, Backend",
+  "url": "https://jobs.ashbyhq.com/dave/4dc84662-c6f3-4316-8a52-c4eb8c28c37d",
+  "apply_url": "https://jobs.ashbyhq.com/dave/4dc84662-c6f3-4316-8a52-c4eb8c28c37d/application",
+  "note": "Posted 2026-12-01 (ashby); United States, remote; $150K-$187K. Fintech: remote qualifies. Source: hourly Ashby sweep a1207bi.",
+  "id": "375c88865f2b",
+  "added": "2026-12-07T15:26:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dave",
+  "title": "Senior Software Engineer, Fullstack",
+  "url": "https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d",
+  "apply_url": "https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d/application",
+  "note": "Posted 2026-12-01 (ashby); United States, remote; $150K-$224K plus equity. Fintech: remote qualifies. Source: hourly Ashby sweep a1207bi.",
+  "id": "4cd7257b3507",
+  "added": "2026-12-07T15:26:36Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Grafana Labs",
+  "title": "Senior Software Engineer - Platform InfraSec | US | Remote",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004",
+  "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004",
+  "note": "Posted 2026-12-07 (greenhouse); United States (Remote); pay not stated. The bot stopped: Grafana's form asks 'Which of the following best describes you? (I am an AI or automated program / I am a human being)', a human-verification question the bot never answers. Source: hourly Greenhouse sweep h1207bi.",
+  "id": "c695c127d9ec",
+  "added": "2026-12-07T15:32:32Z",
+  "sent": []
  }
 ]
