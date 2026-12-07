@@ -34380,5 +34380,18 @@
   "id": "4ef8e343d9f5",
   "added": "2026-12-07T07:21:24Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Teleport",
+  "title": "Senior Full Stack Engineer",
+  "url": "https://jobs.ashbyhq.com/goteleport/f0ef2e82-1d4b-440c-b1b6-4f02e4472e37",
+  "apply_url": "https://jobs.ashbyhq.com/goteleport/f0ef2e82-1d4b-440c-b1b6-4f02e4472e37",
+  "note": "Jobicy feed listed it as posted 2026-12-07; the employer's own Ashby posting dates from 2026-07-24. Source: feeds fd1207bb.",
+  "dropped": "hand review 2026-12-07: employer posting dated 2026-07-24, older than the one-month window (the feed re-dated it)",
+  "id": "083df8e8c371",
+  "added": "2026-12-07T08:21:40Z",
+  "sent": []
  }
 ]

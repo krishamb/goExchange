@@ -316,6 +316,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   solve or bypass the check). The applicant already has a Docusign Careers profile (October application).
 - 2026-12-07 05:00Z: a second LinkedIn guest search 4.6 h after the good 00:22Z one drew a 429 (paused 24 h again):
   li.py now allows ONE request per 24 h.
+- Jobicy re-dates Teleport's evergreen Ashby postings as new (2026-12-06 Senior Backend Engineer from 2026-02-17,
+  2026-12-07 Senior Full Stack Engineer from 2026-07-24): a feed row whose company has a known board is checked against
+  that board's own publish date before it is listed.
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
 - harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in
