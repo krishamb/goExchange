@@ -479,7 +479,9 @@
   "note": "Posted 2026-11-23; SF Bay Area (South Bay / South Bay); pay not stated; Workday (bot). Workday bot 2026-12-07: Marvell asks every country of citizenship / permanent residency and an acknowledgement that Marvell may inquire further into your background (only you can answer / tick); the draft is saved on Marvell's Workday.",
   "id": "da4dda7b4b05",
   "added": "2026-11-28T16:35:02Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -5173,7 +5175,9 @@
   "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship and Built In SF listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the Terms and Conditions box certifies the application is true and complete, represents and warrants, and releases references from liability (an attestation: only you can tick it). The draft is saved on Sands' Workday (account created with your Gmail).",
   "id": "c397eabd9ab6",
   "added": "2026-11-30T21:20:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5185,7 +5189,9 @@
   "note": "Posted 2026-11-24 (workday); remote, Remote (US; Pacific time zone); $218,592 - $275,000. Remote Rocketship listed 2026-11-24; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the form asks why you want the role, the size of the largest engineering org you led, your warehouse / inventory / fulfillment platforms, a modernization initiative with its business outcome, and Oracle Fusion Cloud experience: only you can answer. The draft is saved on Vetsource's Workday.",
   "id": "a9b5e793bfc9",
   "added": "2026-11-30T21:20:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -5215,7 +5221,9 @@
   "note": "Posted 2026-11-25 (workday); remote, Remote, United States; pay not stated. Remote Rocketship listed 2026-11-25; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the Terms and Conditions box certifies the application is true and complete, represents and warrants, and releases references from liability (an attestation: only you can tick it). The draft is saved on Sands' Workday (account created with your Gmail).",
   "id": "b3e8256bbd6b",
   "added": "2026-11-30T21:20:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -5248,7 +5256,9 @@
   "note": "Posted 2026-11-24 (workday); remote, Remote (US; WI); pay not stated. Remote Rocketship listed 2026-11-24; not verified (Workday paused) Employer posting date not verified yet (Workday / Greenhouse paused): date from Remote Rocketship. Source: startup job boards sweep 2026-11-30 (Remote Rocketship, Wellfound, YC, HN, Built In). Workday bot 2026-12-07: the 'I agree to the Terms and Conditions and Voluntary Disclosures' box sits under text that certifies / authorizes (an attestation: only you can tick it). The draft is saved on Cencora's Workday (account created with your Gmail).",
   "id": "e9014aacbc33",
   "added": "2026-11-30T21:20:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -16468,7 +16478,9 @@
   "note": "Posted 2026-11-09; remote (US) (Remote, Kentucky / Remote, Kentucky); pay up to $300K; Workday (bot). Workday bot 2026-12-07: the form asks you to confirm that all information is accurate and complete (an attestation: only you can tick it); the draft is saved on Valeris' Workday.",
   "id": "6ad299836c55",
   "added": "2026-12-03T03:55:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -34302,7 +34314,9 @@
   "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $151.8K-$273.2K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday, but its Workday site could not be found from the cloud (2026-12-07 20:05Z: akamai.wd1 'akamai_careers' answered 422; akamai.com/careers answered 403): use Built In's Apply button while signed in.",
   "id": "07985412453f",
   "added": "2026-12-07T04:19:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -34314,7 +34328,8 @@
   "note": "Posted 2026-12-07 (builtin); remote (USA; also Cambridge, MA); $146.4K-$263.6K. Linux Performance team (kernel performance across Akamai's server fleet). Source: hourly Built In sweep bi1207ax. Akamai hires through Workday, but its Workday site could not be found from the cloud (2026-12-07 20:05Z: akamai.wd1 'akamai_careers' answered 422; akamai.com/careers answered 403): use Built In's Apply button while signed in.",
   "id": "944c1106c767",
   "added": "2026-12-07T04:19:28Z",
-  "sent": []
+  "sent": [],
+  "dropped": "explicit level II in the title (applicant 2026-10-16: no I / II / III / IV titles)"
  },
  {
   "route": "apply_myself",
@@ -34415,7 +34430,9 @@
   "note": "Posted 2026-12-07 (greenhouse); United States (Remote); pay not stated. The bot stopped: Grafana's form asks 'Which of the following best describes you? (I am an AI or automated program / I am a human being)', a human-verification question the bot never answers. Source: hourly Greenhouse sweep h1207bi.",
   "id": "c695c127d9ec",
   "added": "2026-12-07T15:32:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "one_click",
@@ -34616,7 +34633,9 @@
   "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $169,000 - $338,000. Distinguished-level IC (above Principal): leads design and development of scalable cloud-native AI-powered systems and intelligent automation, architecture and reliability across teams, DevOps / CI/CD Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit.",
   "id": "5533ec876d82",
   "added": "2026-12-07T19:08:31Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -34628,7 +34647,9 @@
   "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit.",
   "id": "28a6edf165e1",
   "added": "2026-12-07T19:08:31Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -34640,7 +34661,9 @@
   "note": "Posted ~2026-12-04 (job aggregators; Workday date not checked) ; San Jose, CA (on-site; Bay Area); $119,000 - $221,000. LLM/ML engineer and key contributor building scalable, resilient agentic-AI solutions on Cadence's AI platform (LangChain, Spark, PyTorch / TensorFlow; Python or C++; distributed systems; EDA backgrou Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: Cadence's form asks whether you ever applied to Cadence before (and the date) and whether you have commitments to another employer that might interfere; only you can answer. The draft is saved on Cadence's Workday.",
   "id": "97a70b1ecab3",
   "added": "2026-12-07T19:08:31Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -34652,7 +34675,9 @@
   "note": "Posted 2026-12-07 (Dice); remote US; $500K-$860K. Netflix titles carry no level; the pay band marks a senior role. Apply on Netflix's own careers site (search the title) or via the Dice link. Source: Dice lane 2026-12-07 (restored from its drops).",
   "id": "06394bb7cf73",
   "added": "2026-12-07T19:08:31Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -34664,7 +34689,9 @@
   "note": "Posted 2026-12-07 (Oracle Recruiting Cloud, req 349614); Santa Clara, CA (primary; also listed: Pleasanton, CA, Seattle, WA, United States); workplace type not stated; $146,300 - $306,400 (US hiring range) + bonus / equity eligibility. Software engineering manager for OCI core infrastructure (leans toward network operations). The Oracle bot's resume import is failing, so apply on Oracle's site. Source: leadership lane 2026-12-07.",
   "id": "3249a26bd866",
   "added": "2026-12-07T19:13:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ]
  },
  {
   "route": "one_click",
@@ -34788,7 +34815,9 @@
   "note": "leadership; manages software engineers and tech leads in Google Cloud Business Platforms engineering productivity: 1P / 3P system governance (registry, lifecycle and configuration management, audit pipelines), test infrastructure and AI-driven DevOps tooling, plus the lifecycle / security governance program for Cloud's third-party SaaS usage (with Security and Procurement), so partly governance work; asks 8 yrs software development, 3 yrs technical leadership and direct-report management; Google's job data shows it created and published 2026-12-07 12:07Z (Getro first listed it the same day); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29..2026-10-12 (none in the last 45 days); 2 Google rows listed and sent 2026-12-04. Getro board jobs.accel.com",
   "id": "ae47d005c0aa",
   "added": "2026-12-07T21:34:26Z",
-  "sent": [],
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ],
   "apply_url": ""
  },
  {
@@ -34804,7 +34833,9 @@
   "note": "Search Intelligence: owns the technical roadmap for Image Search personalization (multimodal user representations, retrieval / ranking, agentic AI workflows, offline / online evaluation); asks 8 yrs software development incl. 5 with large-scale design / launch and 7 yrs leading ML design / end-to-end ML; Google's job data shows it created and published 2026-12-07 08:41Z (Getro first listed it the same day); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29..2026-10-12 (none in the last 45 days), rejected 2026-08-20 only for Solutions Architect, Financial Services; 2 Google rows listed and sent 2026-12-04. Getro board jobs.accel.com",
   "id": "0d7e9d9bcb5e",
   "added": "2026-12-07T21:34:26Z",
-  "sent": [],
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ],
   "apply_url": ""
  },
  {
@@ -34820,7 +34851,9 @@
   "note": "Gmail ads targeting: technical roadmap and design of recommendation / ranking / prediction model architectures, real-time personalization and retrieval systems; asks 8 yrs software development, 5 yrs building and deploying recommendation models in production and 5 yrs ML design / end-to-end ML; Google's job data shows it created and published 2026-12-07 11:06Z (Getro first listed it the same day); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29..2026-10-12 (none in the last 45 days), rejected 2026-08-20 only for Solutions Architect, Financial Services; 2 Google rows listed and sent 2026-12-04. Getro board jobs.accel.com",
   "id": "10830ed2d1de",
   "added": "2026-12-07T21:34:26Z",
-  "sent": [],
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ],
   "apply_url": ""
  },
  {
@@ -34836,7 +34869,9 @@
   "note": "Copilot, Agents, and Platforms: design, build and own an automated GPU capacity control plane (reliability, scale, efficiency; co-designed with Azure); cloud-scale control planes / orchestrators / schedulers with live-site ownership and end-to-end use of AI agents; asks 6+ yrs (BS) / 8+ (MS) / 12+ yrs coding; JSON-LD datePosted 2026-12-04, full time; a different team from the Microsoft roles already listed (Principal Software Engineer, AI Infrastructure - Performance; Principal Software Engineer) and from the 2026-11-19 rejection (Principal Software Engineer, Xbox Media); Getro lists it under Swiftkey (a Microsoft company); apply on Microsoft's careers site with your own sign-in. Getro board jobs.accel.com",
   "id": "b544b8e9f698",
   "added": "2026-12-07T21:34:26Z",
-  "sent": [],
+  "sent": [
+   "2026-12-07T22:00:45Z"
+  ],
   "apply_url": ""
  }
 ]
