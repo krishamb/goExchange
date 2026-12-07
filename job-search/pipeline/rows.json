@@ -34379,7 +34379,8 @@
   "note": "Posted 2026-12-07 (builtin); Built In marks it remote (USA; offices listed: Columbus, OH and Seattle, WA); pay not stated. Cybersecurity and Technology Controls (anti-misuse / tamper-proof systems). Financial institution: apply only if JPMC's own posting confirms remote. JPMC's careers site shows a CAPTCHA, so no bot. Source: hourly Built In sweep bi1207ba.",
   "id": "4ef8e343d9f5",
   "added": "2026-12-07T07:21:24Z",
-  "sent": []
+  "sent": [],
+  "dropped": "hand review 2026-12-07 (Built In lane): JPMC's own posting (req 210782710) lists Columbus, OH and Seattle, WA and never says remote; financial institution, so not eligible"
  },
  {
   "route": "apply_myself",
@@ -34430,7 +34431,8 @@
   "note": "Posted 2026-12-07 (builtin); Built In marks it remote (USA; offices listed: Coppell, TX and Jersey City, NJ); pay not stated. DTCC hires through Workday: held for the Workday bot after the 2026-12-07 20:05Z pause; financial institution, so apply only if DTCC's own posting confirms remote. Source: hourly Built In sweep bi1207bh.",
   "id": "56db769b1c68",
   "added": "2026-12-07T14:25:30Z",
-  "sent": []
+  "sent": [],
+  "dropped": "hand review 2026-12-07 (Built In lane): DTCC's posting says hybrid, 3 days on site; financial institution, so not eligible"
  },
  {
   "route": "one_click",
@@ -34618,6 +34620,43 @@
   "dropped": "hand review 2026-12-07: corporate IT systems role (Windows / M365 / Azure administration) and pay maximum $130K, below the $180K floor",
   "id": "1becc321db86",
   "added": "2026-12-07T17:27:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Coupa",
+  "title": "VP, Software Engineering, Quality and Developer Experience - 11981",
+  "url": "https://jobs.lever.co/coupa/238047a1-f7ac-430b-a255-9ccf9d2f31ea",
+  "apply_url": "https://jobs.lever.co/coupa/238047a1-f7ac-430b-a255-9ccf9d2f31ea/apply",
+  "note": "Posted 2026-11-30 (lever); San Francisco Bay Area, United States (Lever workplace type: remote); $249,000 - $355,333. Source: Built In lane 2026-12-07 (employer posting resolved). Leads quality engineering and developer experience (QA is normally excluded; listed as a VP software-engineering leadership role).",
+  "id": "8af568881a39",
+  "added": "2026-12-07T19:05:23Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "CVS Health",
+  "title": "Principal Software Engineer - Specialty Pharmacy",
+  "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Massachusetts/Principal-Software-Engineer---Specialty-Pharmacy_R1111532",
+  "apply_url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Massachusetts/Principal-Software-Engineer---Specialty-Pharmacy_R1111532",
+  "note": "Posted 2026-12-05 (workday); Work at home: MA, GA, NC, RI, TX, WA (California not listed); $144,200 - $288,400. Source: Built In lane 2026-12-07.",
+  "dropped": "hand review 2026-12-07: work-at-home limited to MA, GA, NC, RI, TX, WA (California not eligible)",
+  "id": "a249d701d3c2",
+  "added": "2026-12-07T19:05:23Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Luxury Presence",
+  "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+  "url": "https://jobs.lever.co/luxurypresence/a6a31d7c-5f53-4140-9328-4e64e6ae234a",
+  "apply_url": "https://jobs.lever.co/luxurypresence/a6a31d7c-5f53-4140-9328-4e64e6ae234a/apply",
+  "note": "Posted 2026-12-01 (lever); Remote (US) - 'This is a fully remote role'; $220,000 - $250,000 base + equity. Source: Built In lane 2026-12-07 (employer posting resolved).",
+  "id": "1b0ca66f309c",
+  "added": "2026-12-07T19:05:23Z",
   "sent": []
  }
 ]

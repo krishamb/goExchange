@@ -322,6 +322,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Grafana Labs' Greenhouse form (2026-12-07) asks "Which of the following best describes you?" with "I am an AI or
   automated program" / "I am a human being": a human-verification question. The bot never answers it (either answer is
   wrong for a bot-filled form); such roles go to the Apply Myself file.
+- 2026-12-07 (Built In lane): harvest.py NOT_HERE also matches "not open to candidates / applicants located in ...
+  California" (LeadVenture), and builtin.py now applies NOT_HERE to each posting's description (it never did).
+  Built In lane rows: Coupa VP Software Engineering, Quality and Developer Experience (listed as a VP engineering
+  leadership role despite the QA half) and Luxury Presence Staff Product Engineer (Click Run); CVS Health Principal SWE
+  dropped (work-at-home states exclude California); the JPMC Lead SWE and DTCC architect holds dropped after reading
+  the employers' postings (Columbus / Seattle offices; hybrid 3 days on site).
 - harvest.py US_CITY: state codes now match in capitals only. "Canada - Remote (ON, AB, BC, or NS Only)" had passed as a
   US city because ", or" read as Oregon (Instacart Staff SWE, Developer Experience; caught on review, not applied).
 - harvest.py hides sibling roles: gates.allow(extra=keep) blocks a second same-role posting at a company once one is kept in

@@ -29,7 +29,7 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
 try: seen = set(json.load(open(SEEN)))
 except Exception: seen = set()
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
 def get(u):
@@ -99,6 +99,7 @@ for c in cards.values():
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue
+    if ns["NOT_HERE"].search(txt(jp.get("description"))): W("location: posting excludes the Bay Area / California"); continue   # 2026-12-07 (Built In lane): LeadVenture "not open to candidates located in ... California"
     if re.search(r"\bwe('re| are) an? (digital |creative |software |development |dev |product |technology )?(agency|consultancy)\b|\bour client(s|'s|’s|s'|s’)? (e-?commerce )?(businesses|projects|engagements)\b|\bclient engagements?\b|staff augmentation", txt(jp.get("description")), re.I):
         W("agency / consulting delivery"); continue
     if (jp.get("datePosted") or "9999") < "2026-11-28" and not os.environ.get("HARVEST_ALL"): W("screened by the old pipeline"); continue   # the old Built In lane ran hourly until 03:43Z Nov 28
