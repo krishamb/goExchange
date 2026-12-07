@@ -34467,5 +34467,68 @@
   "id": "c695c127d9ec",
   "added": "2026-12-07T15:32:32Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Wayve",
+  "title": "Full Stack Software Engineer, Evaluation Tools",
+  "url": "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31",
+  "apply_url": "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31/application",
+  "note": "Posted 2026-12-07 (ashby); Sunnyvale, CA; $209.7K-$311.4K. Evaluation tooling for Wayve's driving models (full stack). Source: hourly Ashby sweep a1207bj.",
+  "id": "4e580ae123b6",
+  "added": "2026-12-07T16:26:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Cerebras",
+  "title": "Sr. Network Development Engineer",
+  "url": "https://jobs.ashbyhq.com/cerebras/b1026ed1-1134-48cc-a8ad-780241ca7651",
+  "apply_url": "https://jobs.ashbyhq.com/cerebras/b1026ed1-1134-48cc-a8ad-780241ca7651/application",
+  "note": "Posted 2026-11-30 (ashby); Sunnyvale, CA (hybrid; also Toronto / Finland); $185K-$235K plus equity. Data-center network development: provisioning and validating network infrastructure with Python automation. Source: hourly Ashby sweep a1207bj.",
+  "id": "6abed8da862e",
+  "added": "2026-12-07T16:26:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Snowflake",
+  "title": "Senior Software Engineer - Cortex Tools",
+  "url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b/application",
+  "note": "Posted 2026-12-07 (ashby); Menlo Park, CA; $230K-$330.6K. Source: hourly Ashby sweep a1207bj.",
+  "dropped": "hand review 2026-12-07: Snowflake is over the 10-per-company cap (3 applied + 8 listed)",
+  "id": "4e92cb73df08",
+  "added": "2026-12-07T16:26:29Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Snowflake",
+  "title": "AI Incubation & Platform Specialist",
+  "url": "https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/2c400fc5-2a0b-44ae-a6ab-501bb942f50f/application",
+  "note": "Posted 2026-12-07 (ashby); US remote; $180K-$236.3K. Source: hourly Ashby sweep a1207bj.",
+  "dropped": "hand review 2026-12-07: go-to-market product owner for new AI products (not an engineering role); Snowflake also over the 10-per-company cap",
+  "id": "d844ba191987",
+  "added": "2026-12-07T16:26:29Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Aras Corporation",
+  "title": "Senior Software Engineer (m/f/d)",
+  "url": "https://builtin.com/job/senior-software-engineer-m-f-d/12937332",
+  "apply_url": "https://builtin.com/job/senior-software-engineer-m-f-d/12937332",
+  "note": "Posted 2026-12-07 (builtin); listed as remote USA. Source: hourly Built In sweep bi1207bj.",
+  "dropped": "hand review 2026-12-07: the posting says 'Available to candidates located in Poland' (non-US)",
+  "id": "22a72963bf2a",
+  "added": "2026-12-07T16:26:29Z",
+  "sent": []
  }
 ]
