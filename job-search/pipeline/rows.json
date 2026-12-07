@@ -34873,5 +34873,104 @@
    "2026-12-07T22:00:45Z"
   ],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "G2",
+  "title": "Director of AI/ML Platform",
+  "url": "https://jobs.ashbyhq.com/G2/1efe638d-32bf-4800-9175-90a20704030c",
+  "apply_url": "https://jobs.ashbyhq.com/G2/1efe638d-32bf-4800-9175-90a20704030c/application",
+  "note": "Posted 2026-12-07 (ashby); remote (US); $250K-$270K. Leadership: AI/ML platform. Source: hourly Ashby sweep a1207bp.",
+  "id": "a9de43607a83",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "MeridianLink",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/meridianlink/876b7abd-7452-40a0-9d30-23b197639ff2",
+  "apply_url": "https://jobs.ashbyhq.com/meridianlink/876b7abd-7452-40a0-9d30-23b197639ff2/application",
+  "note": "Posted 2026-12-07 (ashby); US remote; $126K-$195K. Source: hourly Ashby sweep a1207bp.",
+  "id": "d4a34fa94a1d",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "MeridianLink",
+  "title": "Sr Database Engineer",
+  "url": "https://jobs.ashbyhq.com/meridianlink/c2439d3f-4ff5-4002-9533-4814fddf3a70",
+  "apply_url": "https://jobs.ashbyhq.com/meridianlink/c2439d3f-4ff5-4002-9533-4814fddf3a70/application",
+  "note": "Posted 2026-12-07 (ashby); US remote; pay not stated. Source: hourly Ashby sweep a1207bp.",
+  "id": "0dbab38ba4c5",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rula",
+  "title": "Senior Forward Deployed Engineer, Applied AI",
+  "url": "https://jobs.ashbyhq.com/rula/e00921e0-a0e0-425d-8987-1211fba11397",
+  "apply_url": "https://jobs.ashbyhq.com/rula/e00921e0-a0e0-425d-8987-1211fba11397/application",
+  "note": "Posted 2026-12-07 (ashby); remote (US); $180K-$221K plus equity. Source: hourly Ashby sweep a1207bp.",
+  "id": "f1a3dee71a70",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rula",
+  "title": "Sr. Software Engineer - MarTech (Remote)",
+  "url": "https://jobs.ashbyhq.com/rula/aa8f066a-0f4a-414a-abb7-18f7b83af30e",
+  "apply_url": "https://jobs.ashbyhq.com/rula/aa8f066a-0f4a-414a-abb7-18f7b83af30e/application",
+  "note": "Posted 2026-12-07 (ashby); remote (US); $166K-$203K plus equity. Source: hourly Ashby sweep a1207bp.",
+  "id": "ea7022eaf8ec",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Orchard",
+  "title": "Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa",
+  "apply_url": "https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco / Seattle (on-site); $150K-$220K.",
+  "dropped": "unleveled title with no senior level shown (level 5+ rule); hourly sweep 2026-12-07",
+  "id": "be2fb0c6727e",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rivian and Volkswagen Group Technologies",
+  "title": "Staff Failure Analysis Engineer, Infotainment, Connectivity, Vehicle Access ECU",
+  "url": "https://jobs.ashbyhq.com/rivianvw.tech/af78b9e2-1dc8-42aa-88d6-527e8e48b013",
+  "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/af78b9e2-1dc8-42aa-88d6-527e8e48b013/application",
+  "note": "Posted 2026-12-07 (ashby); Palo Alto (hybrid); $135.8K-$180K.",
+  "dropped": "hardware failure analysis (vehicle ECUs), not a software / AI / platform role; hourly sweep 2026-12-07",
+  "id": "78cc24b31616",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Filiz (Hexa)",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/hexa/adffbd87-1fad-4084-a8be-3a29c6958705",
+  "apply_url": "https://jobs.ashbyhq.com/hexa/adffbd87-1fad-4084-a8be-3a29c6958705/application",
+  "note": "Posted 2026-11-13 (ashby); Remote (France).",
+  "dropped": "location: a French startup (posting in French), remote in France, not the US; hourly sweep 2026-12-07",
+  "id": "d3c4af894478",
+  "added": "2026-12-07T22:30:36Z",
+  "sent": []
  }
 ]
