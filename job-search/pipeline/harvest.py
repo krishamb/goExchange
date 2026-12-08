@@ -52,7 +52,8 @@ FRONTIER = re.compile(r"^(openai|xai|x\.ai|spacex ?si|anthropic|meta|thinking ma
 FIN = re.compile(r"financ|payment|billing|fintech|revenue|treasury|accounting|commerce|monetiz|trading|risk", re.I)
 NONUS = re.compile(r"\b(malaysia|kuala lumpur|china|beijing|shanghai|shenzhen|hong kong|taiwan|taipei|thailand|bangkok|new zealand|nz|wellington|auckland|pakistan|bangladesh|egypt|cairo|morocco|saudi|qatar|costa rica|uruguay|guatemala|canada|toronto|vancouver|montreal|mexico|brazil|argentina|colombia|chile|peru|uk|united kingdom|london|england|ireland|dublin|europe|emea|apac|germany|berlin|munich|france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|poland|warsaw|india|bengaluru|bangalore|hyderabad|pune|singapore|australia|sydney|japan|tokyo|korea|israel|tel aviv|switzerland|zurich|sweden|stockholm|denmark|norway|finland|italy|romania|ukraine|philippines|vietnam|indonesia|uae|dubai|south africa|nigeria|kenya|turkey|czech|hungary|austria|belgium|greece|estonia|latvia|lithuania|serbia|croatia)\b", re.I)
 # 2026-12-04: AMER / NAMER / NORAM (Supabase, ClickHouse) are US-inclusive regions
-USOK = re.compile(r"united states|\busa?\b|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere|\b(n?amer|noram|nam)\b", re.I)
+# 2026-12-08: USOK also takes "U.S." written with periods (Tessera Labs "Remote in the U.S." had been dropped as outside the US)
+USOK = re.compile(r"united states|\busa?\b|\bu\.\s?s\.|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere|\b(n?amer|noram|nam)\b", re.I)
 BAY = re.compile(r"san francisco|bay area|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
 # 2026-12-06: state codes match in capitals only ("BC, or NS Only" read "or" as Oregon and passed a Canada-only role)
 US_CITY = re.compile(r"(?-i:, ?(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
@@ -67,7 +68,7 @@ def loc_ok(locs, remote, wp):
     is_remote = w == "remote" or remote or re.search(r"remote|anywhere|distributed", s, re.I)
     if not is_remote:
         return False, ("non-US" if NONUS.search(s) and not USOK.search(s) else "on-site / hybrid outside the Bay Area")
-    rest = [l for l in locs if l and not re.search(r"remote|united states|\busa?\b|anywhere|north america|americas", l, re.I)]   # the states / cities a "Remote - USA" role is limited to
+    rest = [l for l in locs if l and not re.search(r"remote|united states|\busa?\b|\bu\.\s?s\.|anywhere|north america|americas", l, re.I)]   # the states / cities a "Remote - USA" role is limited to
     if len(rest) >= 3 and all(EAST.search(l) for l in rest): return False, "remote limited to East Coast / Eastern-time states"   # 2026-12-02 (Chainalysis: 18 eastern states, no West)
     if USOK.search(s): return True, "remote (US)"
     if NONUS.search(s) and not US_CITY.search(s): return False, "non-US"   # 2026-12-04: "New York / Toronto (Remote)" lists a US city too

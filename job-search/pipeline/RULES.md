@@ -512,3 +512,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-08 ~14:40Z: run rows_ingest.py with GATES_NO_CAP=1 (the applicant's cap is 10 applications per company in 45
   days, counted with the listed rows; gates.py's CAP = 3 is the old rule). Hinge Health Senior Software Engineer, App
   Enablement had been dropped at ingest by the old 3-cap and was restored (3 applied + 3 listed).
+- 2026-12-08 ~19:00Z: harvest.py USOK (and loc_ok's "rest" filter) now read "U.S." written with periods; "Remote in the
+  U.S." / "U.S. Remote" postings had been dropped as "remote outside the US" by every tool that execs loc_ok (harvest,
+  feeds, builtin, dice, getro, li, oracle, sr, workday, yc). Found by the 2026-12-08 ashby+lever lane (Tessera Labs).
