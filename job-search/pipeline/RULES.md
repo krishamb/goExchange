@@ -505,3 +505,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   cloud cannot read them (LinkedIn refuses this host after about one guest request a day; search engines do not show
   counts; saved search pages only carry "Be an early applicant" badges). Asked the applicant about a checker in their own
   signed-in Chrome (LinkedIn's terms forbid automated tools: a risk to their account).
+- 2026-12-08 ~10:40Z: the applicant's 14-day rule ("Eliminate jobs that has 100s of linkedin applications, max is 70 or
+  older than 14 days", on the trimmed ALL_ROLES file) is applied to every NEW role routed from now on (lists, Click Run
+  pages and bot batches), judged by the employer's own publish date when known (Greenhouse first_published etc.): an
+  aggregator's fresh date on an evergreen repost does not count (Canonical's "Dec 8" roles were first published 2021-2026).

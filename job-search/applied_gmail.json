@@ -12947,7 +12947,8 @@
     "Senior Data Engineer",
     "Staff Backend Engineer"
    ],
-   "status": "rejected 2026-11-11 (Solutions Architect): Greenhouse email 2026-11-11: moving forward with other candidates for the Solutions Architect role; interview invitation 2026-12-04 (Staff Backend Engineer): recruiter scheduling request"
+   "status": "rejected 2026-11-11 (Solutions Architect): Greenhouse email 2026-11-11: moving forward with other candidates for the Solutions Architect role; interview invitation 2026-12-04 (Staff Backend Engineer): recruiter scheduling request; rejected 2026-12-08 (Senior Data Engineer): Mesh email 2:22 AM PT: position filled, not moving forward",
+   "rejected": true
   },
   "metalightsolutionsinc": {
    "name": "Metalight Solutions Inc",

@@ -36035,5 +36035,82 @@
   "id": "ea5700c1bcd9",
   "added": "2026-12-08T09:38:17Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Canonical",
+  "title": "Staff Engineer, Development Lifecycle",
+  "url": "https://jobicy.com/jobs/159593-staff-engineer-development-lifecycle",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "dropped": "older than 2 weeks: Canonical Greenhouse job 5103218 first published 2023-10-04 (evergreen repost)",
+  "id": "50ee8c57a7a8",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Canonical",
+  "title": "Staff Software Engineer for Identity Management (Go/Golang)",
+  "url": "https://jobicy.com/jobs/159594-staff-software-engineer-for-identity-management-go-golang",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "dropped": "older than 2 weeks: Canonical Greenhouse job 3880952 first published 2022-07-13 (evergreen repost)",
+  "id": "c2009881f735",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Canonical",
+  "title": "Software Alliance Ecosystem Manager",
+  "url": "https://jobicy.com/jobs/159483-software-alliance-ecosystem-manager",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "dropped": "not an engineering role (partner ecosystem management)",
+  "id": "298adaab5472",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Canonical",
+  "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+  "url": "https://jobicy.com/jobs/159482-senior-software-engineer-python-golang-kubernetes",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "dropped": "older than 2 weeks: Canonical Greenhouse job 7774649 first published 2026-04-02 (evergreen repost)",
+  "id": "30ddaad614a2",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "ECP",
+  "title": "Lead Software Engineer, Clinical",
+  "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). ECP applied once before (Senior Software Engineer, a different role).",
+  "id": "588c42ee2f57",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Hotplate",
+  "title": "Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/hotplate/6bc29ce4-d4f5-47c5-90a8-e9fcfe5d1100",
+  "apply_url": "",
+  "note": "Posted 2026-11-20 (ashby); San Francisco office; $180K \u2013 $220K \u2022 Offers Equity",
+  "dropped": "older than 2 weeks (posted 2026-11-20; applicant 2026-12-08: no positions older than 14 days)",
+  "id": "bdec0b68e220",
+  "added": "2026-12-08T10:36:32Z",
+  "sent": []
  }
 ]
