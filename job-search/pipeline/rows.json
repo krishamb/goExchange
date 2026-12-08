@@ -36563,5 +36563,65 @@
   "id": "a5a291c682a4",
   "added": "2026-12-08T19:01:08Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP",
+  "title": "SVP, SAP SuccessFactors Engineering",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164819354-svp-sap-successfactors-engineering",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (smartrecruiters); Palo Alto, CA (hybrid; SAP Labs, 3410 Hillview Avenue); not stated (SAP grade: Senior Executive Level). SmartRecruiters releasedDate 2026-12-02T15:20Z (employer date); active, public. SAP Labs LLC, SAP SuccessFactors HCM (Board Area: Product & Engineering; Job Family: Development Executive). Owns engineering strategy and execution for the SuccessFactors HCM portfolio, a global organisation of 1,000+ engineers, through the move to AI-native / agentic ('Autonomous HCM') product architecture; asks deep AI / ML / LLM-agent, cloud and enterprise data-platform knowledge. Not kept by sr.py: harvest.py's title filter drops every title containing 'SAP' (meant for SAP-consultant roles elsewhere), a team-word drop at SAP itself; found by reading the saved SmartRecruiters responses (one detail request). The posting says the salary range is 'included in the job posting' but the public API carries none. Gates OK (1 prior SAP application, Oct; 2 SAP rows listed, different roles). Source: daily lane leadership 2026-12-08.",
+  "id": "e3950038731e",
+  "added": "2026-12-08T19:07:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Senior Director, Application Software Engineering",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351373",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (oracle); United States (country only; no office or workplace type named); $150,000 - $355,400 (US hiring range) + bonus / equity eligibility. Oracle Recruiting Cloud requisition 351373, posted 2026-11-30T21:20Z (employer date); flex fields: People Manager, 10+ years, no security clearance. Oracle Health: leads a large, potentially global application development group modernizing the Electronic Health Record with generative AI, natural-language and modernized applications (open APIs, AI, UX). Location: Oracle lists the country only (PrimaryLocation 'United States', geocoded to the US centroid; no office, no secondary locations, no workplace type), so no non-Bay office is named; remote eligibility is not stated in the text: confirm on the form. Found by the lane's facet-narrowed Oracle search (US + Software Engineering function); oracle.py's own pass dropped it on location ('United States' is neither remote nor Bay Area in its rules). A second requisition with the same title, 351379 (same date, range and generic text), exists: one listed here (same-role rule). Same posting on careers.oracle.com/en/sites/jobsearch/job/351373. Oracle count for the 10-per-company / 45-day cap: the 3 ledger applications are 2026-10-08 to 10-15 (older than 45 days); 7 Oracle rows are listed (Dec 4-7); the 3 Oracle rows in this file bring it to 10. Gates OK (Oracle's Oct rejection was for 'Software Development Snr Manager', a different role). Location listed only as 'United States' (no workplace type): confirm remote eligibility on the form before applying. Oracle applications end with an e-signature step only you can sign. Source: daily lane leadership 2026-12-08.",
+  "id": "fb38b9774c01",
+  "added": "2026-12-08T19:07:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Experian",
+  "title": "Engineering Manager, Data Platforms",
+  "url": "https://jobs.smartrecruiters.com/Experian/744000166045349-engineering-manager-data-platforms-",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (smartrecruiters); Hybrid, in or near an Experian collaboration hub: San Jose, CA qualifies (also Costa Mesa CA, Allen / Austin TX, Franklin TN, New York, Schaumburg IL, Washington DC, Atlanta, Boston, Seattle); $137,102 - $246,784 base + variable pay. SmartRecruiters releasedDate 2026-12-08T18:34Z (employer date); active, public. Experian Employer Services (Technology department; reports to the Director of Software Engineering): leads the database engineering team behind client payroll-data ingestion for I-9, income verification and work tax credits (relational architecture, data modeling, query performance, pipelines, reliability), hands-on code / SQL / design reviews, and champions AI coding assistants and spec-driven development. Asks 15+ years in software, 8+ with data platforms / database engineering, 3+ managing engineers; SQL Server, Azure Data Factory / Synapse / Fabric / Databricks preferred. sr.py dropped it on location (API location 'United States', remote false; the record's 'Work Location' field says Schaumburg, IL), but the posting text lets the hire reside in or near any hub, San Jose included (the same reading as the listed Experian 'Software Development Manager' row). Financial-services company: Bay Area hub qualifies. Gates OK (1 prior Experian application: VP, Platform Engineering; 1 row listed). Source: daily lane leadership 2026-12-08.",
+  "id": "9c0fff5441f2",
+  "added": "2026-12-08T19:07:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Senior Manager, Platform Software Engineering",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350900",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (oracle); United States (country only; no office or workplace type named); $132,000 - $306,400 (US hiring range) + bonus / equity eligibility. Oracle Recruiting Cloud requisition 350900, posted 2026-12-08T02:03Z (employer date); People Manager, 10+ years, no clearance. Oracle Health and AI: owns the vision and execution of software design and development for major components of the Health and AI platform (high-scale, multi-tenant distributed services; AI / ML-powered features); 8+ years engineering, 5+ years engineering management. Location: Oracle lists the country only (PrimaryLocation 'United States', geocoded to the US centroid; no office, no secondary locations, no workplace type), so no non-Bay office is named; remote eligibility is not stated in the text: confirm on the form. Found by the facet-narrowed Oracle search; oracle.py dropped it on location. NOT the dropped rows of this title in rows.json ('Oracle (Getro: OPOWER)', requisitions 352012 = OCI incident management / SRE and 351986 = Nashville). Other requisitions of this title in the window: 351374 (middleware platform teams, 'United States', 2026-12-03; alternate), 350912 (enterprise AI agent platform, 'United States' / Austin, but its flex field says a security clearance IS required: excluded), 352012 (OCI incident management: SRE, already dropped). Oracle count for the 10-per-company / 45-day cap: the 3 ledger applications are 2026-10-08 to 10-15 (older than 45 days); 7 Oracle rows are listed (Dec 4-7); the 3 Oracle rows in this file bring it to 10. Location listed only as 'United States' (no workplace type): confirm remote eligibility on the form before applying. Oracle applications end with an e-signature step only you can sign. Source: daily lane leadership 2026-12-08.",
+  "id": "60d934eaf3a1",
+  "added": "2026-12-08T19:07:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Oracle",
+  "title": "Senior Manager, Application Software Engineering",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/349742",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (oracle); United States (country only; no office or workplace type named); $105,400 - $264,100 (US hiring range) + bonus / equity eligibility. Oracle Recruiting Cloud requisition 349742, posted 2026-11-30 (employer date); People Manager (career level M3), 10+ years, no clearance. Oracle Health AI: senior engineering manager for the Health Applications team building EHR products on cloud / microservices (Kubernetes), modern UI and conversational / generative AI; leads 10+ engineers across the US and India. Location: Oracle lists the country only (PrimaryLocation 'United States', geocoded to the US centroid; no office, no secondary locations, no workplace type), so no non-Bay office is named; remote eligibility is not stated in the text: confirm on the form. Found by the facet-narrowed Oracle search; oracle.py dropped it on location. Oracle count for the 10-per-company / 45-day cap: the 3 ledger applications are 2026-10-08 to 10-15 (older than 45 days); 7 Oracle rows are listed (Dec 4-7); the 3 Oracle rows in this file bring it to 10. Location listed only as 'United States' (no workplace type): confirm remote eligibility on the form before applying. Oracle applications end with an e-signature step only you can sign. Source: daily lane leadership 2026-12-08.",
+  "id": "dfa2e9505a4e",
+  "added": "2026-12-08T19:07:34Z",
+  "sent": []
  }
 ]

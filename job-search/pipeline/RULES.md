@@ -515,3 +515,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-08 ~19:00Z: harvest.py USOK (and loc_ok's "rest" filter) now read "U.S." written with periods; "Remote in the
   U.S." / "U.S. Remote" postings had been dropped as "remote outside the US" by every tool that execs loc_ok (harvest,
   feeds, builtin, dice, getro, li, oracle, sr, workday, yc). Found by the 2026-12-08 ashby+lever lane (Tessera Labs).
+- 2026-12-08 leadership lane: tool gaps reported for later fixes: oracle.py reads one 50-result page per keyword (full inside
+  the window for most searches) and treats "United States"-only postings as on-site; harvest.py's title filter drops every
+  title containing "SAP" (meant for SAP-consultant roles, it also drops SAP's own engineering leadership); sr.py drops
+  hub-hybrid roles whose API location is just "United States" (Experian). Western Digital Senior Director AI Platforms stays
+  held (IT department).
