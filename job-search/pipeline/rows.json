@@ -35204,5 +35204,30 @@
   "id": "49dbdd2181b9",
   "added": "2026-12-08T02:28:01Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Envoy",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/Envoy/614eb3ea-53d8-4e79-8236-68bc790b498b",
+  "apply_url": "https://jobs.ashbyhq.com/Envoy/614eb3ea-53d8-4e79-8236-68bc790b498b/application",
+  "note": "Posted 2026-12-08 (ashby); San Francisco, CA; $250K-$275K plus equity. Leadership (engineering manager). Source: hourly Ashby sweep a1208bu.",
+  "id": "028749915b28",
+  "added": "2026-12-08T03:28:21Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Clover Health",
+  "title": "Lead, Actuarial AI & Enterprise Performance",
+  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8382877",
+  "apply_url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8382877",
+  "note": "Posted 2026-11-16 (greenhouse); Remote - USA.",
+  "dropped": "not an engineering role: an actuarial / finance strategic-operations business partner (Medicare Advantage); hourly sweep 2026-12-08",
+  "id": "3386fe343e25",
+  "added": "2026-12-08T03:28:21Z",
+  "sent": []
  }
 ]
