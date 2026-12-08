@@ -6723,12 +6723,14 @@
    "name": "Echo Neurotechnologies",
    "dates": [
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-08"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Full Stack Software Engineer",
-    "Software Engineering Manager, Applications"
+    "Software Engineering Manager, Applications",
+    "Staff Software Full Stack Engineer"
    ],
    "status": "rejected 2026-10-26 (the email names no role; applied: Senior Full Stack Software Engineer, Software Engineering Manager, Applications)"
   },
@@ -30559,6 +30561,16 @@
     "Principal Software Engineer"
    ],
    "via": "cloud Jobvite bot 2026-12-08 (Built In row, employer posting jobs.jobvite.com/veson/job/oz69Bfw9)"
+  },
+  "stability": {
+   "name": "Stability AI",
+   "dates": [
+    "2026-12-08"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Backend Engineer, Platform & API"
+   ]
   }
  }
 }

@@ -523,3 +523,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-08 dice lane: dice.py's clearance screen ignores the EEO boilerplate "Office of Federal Contract Compliance
   Programs" / OFCCP (it had dropped Allstate's VP); gates.ALIAS maps Dice's "NICE Systems" -> nice and "HP Development
   Company, L.P." -> hp. VentureLoop is not fetched (RULES 2026-12-05; its robots.txt blocks AI crawlers).
+- 2026-12-08 builtin lane: Stability AI (Greenhouse EU board job-boards.eu.greenhouse.io: the bot handles it) and Echo
+  Neurotechnologies applied by the cloud bot after a dry run confirmed both forms; n8n Team Lead of FDE - US re-posted under
+  a new Ashby id (added by hand: gates counts the old sent-then-closed row as listed). gates.ALIAS "slashslash" -> slash
+  (Built In's "Slash (slash.com)"). Tool issues reported: builtin.py's NOT_HERE misses "unable to pursue candidates in ...
+  California", its agency check misses the curly apostrophe in "We're an agency", and Built In maps "Republic of Georgia"
+  to Georgia, USA; Whatnot left Ashby (a Greenhouse board "whatnot" is unverified).
