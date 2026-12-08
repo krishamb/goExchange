@@ -21,6 +21,10 @@ for f in _exf:
 for x in R.load():
     if x["id"] in _ex: continue
     if x["route"] != "one_click" or x.get("dropped") or x["added"] < cut or R.applied(x): continue
+    # applicant 2026-12-08: only roles posted in the last 14 days (ROWS_POST_DAYS), by the employer's own date (rows.posted);
+    # undated rows are left out unless ROWS_KEEP_UNDATED=1, the same rule as rows.py build and rows_bi_clickrun.py
+    _d, _ = R.posted(x); _pd = float(os.environ.get("ROWS_POST_DAYS", "14"))
+    if _pd and ((not _d and not os.environ.get("ROWS_KEEP_UNDATED")) or (_d and _d < time.strftime("%Y-%m-%d", time.gmtime(time.time() - _pd * 86400)))): continue
     m = re.search(r"Posted (\d{4}-\d{2}-\d{2})", x.get("note") or "")
     ts = calendar.timegm(time.strptime(m.group(1), "%Y-%m-%d")) if m else calendar.timegm(time.strptime(x["added"], "%Y-%m-%dT%H:%M:%SZ"))
     loc = re.search(r"\); ([^;]+);", x.get("note") or "")
