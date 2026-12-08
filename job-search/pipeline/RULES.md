@@ -453,3 +453,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Aircall Head of Data (data-science title rule), Harvey EM Production Engineering (Harvey at 13 listed rows), Apple SEM
   (cap), CoreWeave EM and Rippling Director (older than a month). Instacart's "What state or province do you currently
   live in?" ("(US) California") is now a rule.
+- 2026-12-08 ~01:58Z applicant: "Yes apply to Aircall Head of Data and Harvey EM" (approved over the data-science title
+  rule and Harvey's 10-per-company cap). Harvey EM, Production Engineering went to a Click Run page. Aircall's posting had
+  CLOSED: its job URL redirected to the board listing, where apply.py read the board's "Function" filter as an unanswered
+  question and then reported "no visible submit button". A job URL that lands on a board listing ("Current openings at",
+  "jobs that fit these filter criteria") is a closed posting, not a form problem.

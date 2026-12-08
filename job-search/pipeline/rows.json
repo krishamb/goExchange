@@ -35167,5 +35167,30 @@
   "id": "7147492bf020",
   "added": "2026-12-08T01:28:28Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Harvey",
+  "title": "Engineering Manager, Production Engineering",
+  "url": "https://jobs.ashbyhq.com/harvey/8e420b36-6711-49dd-8a64-f246270af7d3",
+  "apply_url": "https://jobs.ashbyhq.com/harvey/8e420b36-6711-49dd-8a64-f246270af7d3/application",
+  "note": "Posted 2026-11-23 (ashby); San Francisco (hybrid); $260K-$340K plus equity and bonus. Infrastructure Production Engineering EM (compute, networking, Kubernetes platform, orchestration). Applicant 2026-12-08 ~5:58 PM PT: 'Yes apply to ... Harvey EM' (approved over the 10-per-company cap). Source: leadership sweep 2026-12-08.",
+  "id": "9a0c1cf54018",
+  "added": "2026-12-08T01:58:54Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Aircall",
+  "title": "Head of Data (Data Science and Data Engineering)",
+  "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4487815009",
+  "apply_url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4487815009",
+  "note": "Posted 2026-11-13 (greenhouse); San Francisco office; $300K-$350K. Applicant 2026-12-08 ~5:58 PM PT approved it over the data-science title rule.",
+  "dropped": "posting closed: on 2026-12-08 ~02:00Z the job URL redirected to Aircall's board listing (the bot read the board's Function filter as a question)",
+  "id": "2e9585347fd4",
+  "added": "2026-12-08T02:01:53Z",
+  "sent": []
  }
 ]
