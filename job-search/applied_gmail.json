@@ -1792,7 +1792,9 @@
    "count": 1,
    "roles": [
     "Forward Deployed Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-08 (Forward Deployed Engineer): Ascend email 2:53 PM PT: other candidates a better match",
+   "rejected": true
   },
   "ascension": {
    "name": "Ascension",
@@ -6954,7 +6956,8 @@
    "roles": [
     "Tech Lead Engineer"
    ],
-   "status": "rejected 2026-11-18 (Tech Lead Engineer): not proceeding (Greenhouse email Nov 17 4:25 PM PT)"
+   "status": "rejected 2026-11-18 (Tech Lead Engineer): not proceeding (Greenhouse email Nov 17 4:25 PM PT); rejected 2026-12-08 (Tech Lead Engineer): Elite Technology (Greenhouse) email 3:07 PM PT: not proceeding (second notice)",
+   "rejected": true
   },
   "ellipsishealth": {
    "name": "Ellipsis Health",
@@ -15272,8 +15275,10 @@
    "dates": [
     "2026-12-06"
    ],
-   "status": "rejected 2026-10-17: decided not to proceed; moved ahead with others",
-   "count": 1
+   "status": "rejected 2026-10-17: decided not to proceed; moved ahead with others; rejected 2026-12-08 (Senior Engineering Manager, Clinical): Parachute Health (Greenhouse) email 3:37 PM PT: not proceeding with the current opening",
+   "count": 1,
+   "rejected": true,
+   "name": "Parachute Health"
   },
   "paraform": {
    "name": "Paraform",
@@ -16326,7 +16331,8 @@
    "count": 1,
    "roles": [
     "Software Engineer, Machine Learning Platform"
-   ]
+   ],
+   "status": "interview invitation 2026-12-08 (Software Engineer, Machine Learning Platform; Emeryville): Profluent talent partner email 3:21 PM PT: 30-min interview, applicant to pick a time on the Greenhouse scheduling link"
   },
   "prointegrate": {
    "name": "Pro Integrate",

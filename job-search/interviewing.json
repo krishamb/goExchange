@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-08T21:45:00Z",
+ "updated": "2026-12-08T23:45:00Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -369,6 +369,15 @@
    ],
    "since": "2026-12-08",
    "evidence": "interview invitation (Technical Lead, Customs Platform; hybrid San Jose): the Senior Director of Engineering asked for a 30-min call Tue Dec 8 or Wed Dec 9 after 12 PM PT (email 2026-12-07 4:45 PM PT); applicant to reply with a time; 2026-12-07 ~6:2x PM PT: the applicant replied to the director | 2026-12-07 10:53 PM PT: KlearNow's contact replied on 'Sync up - Technical Lead, Customs Platform' and the applicant answered at 10:58 PM PT."
+  },
+  {
+   "company": "Profluent",
+   "aliases": [
+    "profluent",
+    "Profluent Bio"
+   ],
+   "since": "2026-12-08",
+   "evidence": "interview invitation (Software Engineer, Machine Learning Platform; Emeryville, applied Oct 16): Profluent's talent partner asked for a 30-min interview (45 min on the calendar) via a Greenhouse self-scheduling link (email 2026-12-08 3:21 PM PT); the applicant picks the time."
   }
  ]
 }
