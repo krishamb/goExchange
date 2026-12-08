@@ -36623,5 +36623,77 @@
   "id": "dfa2e9505a4e",
   "added": "2026-12-08T19:07:34Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Allstate",
+  "title": "Vice President, Network, Storage & Database Platform Engineering",
+  "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Vice-President--Network--Storage---Database-Platform-Engineering_R37764",
+  "apply_url": "",
+  "note": "Posted ~2026-12-08 (first Dice listing 2026-12-08T15:55Z; Allstate Workday date not checked) (workday); Remote (US); commute to a nearby office / travel for connection events; $301,600 - $368,575. Leadership. Reports to the SVP, Core Engineering & Platforms; leads a global org of engineers and digital product managers with end-to-end ownership of strategy, modernization and delivery for Allstate's enterprise network, storage and database platforms (self-service, policy-driven, automated), plus enterprise cyber recovery / data protection; 15+ yrs technology leadership preferred. Infrastructure-platform VP (IT-infrastructure flavour, not IT support): drop it if the IT exclusion should cover it. Insurer, remote, so the financial-institution rule is met. Not in the 7-day Dice leadership pass of 2026-12-08 00:24Z; req R37764 is about 1,500 reqs newer than Allstate's October req R36272. Workday link taken from Dice's apply data, not opened (Workday paused until 23:26Z). dice.py's clearance rule dropped it by mistake (it matched 'Office of Federal Contract Compliance Programs' in the EEO poster text); restored by hand. Company total incl. this row: 4 of 10. Source: daily lane dice 2026-12-08.",
+  "id": "02c7f094ddab",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "HP",
+  "title": "Principal Connectivity Software Engineer",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Principal-Connectivity-Software-Engineer_3171504-1",
+  "apply_url": "",
+  "note": "Posted ~2026-12-08 (first Dice listing; HP Workday date not checked) (workday); San Francisco, CA (on-site per Dice); $252,150 - $336,200. HP's generic principal-software text: leads a software team's standards, design and deployment automation, technology strategy, roadmaps and proofs of concept; 16+ yrs; Java / C++ / Python, AWS / Azure, Docker / Kubernetes, microservices, React. 'Connectivity' in SF is probably HP IQ's connectivity team (its other SF postings are Android / Windows / embedded connectivity SDKs and Wi-Fi / Bluetooth), so check it is not device-firmware work before applying. The '-1' suffix on the Workday id suggests a re-posted req: confirm the publish date on Workday after the pause (Workday link from Dice, not opened). Company total incl. this row: 5 of 10 (HP + HP IQ). Source: daily lane dice 2026-12-08.",
+  "id": "9a0f9809c985",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "WEX",
+  "title": "Principal Software Engineer, Payments",
+  "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Principal-Software-Engineer--Payments_R23409",
+  "apply_url": "",
+  "note": "Posted ~2026-12-06 or later (req R23409 follows R23394, the Sr. Director role that went up 2026-12-06; first Dice listing 2026-12-08) (workday); Remote (US); $200,600 - $250,400. Hands-on principal engineer and technical leader for WEX Payments Technology (AP / AR, treasury, commercial payments): enterprise architecture, engineering strategy and execution across the payments platforms. Requires 12+ yrs overall, including 10+ yrs of hands-on engineering in the payments industry (stated as non-negotiable). Fintech, remote, so the financial-institution rule is met. Workday link from Dice, not opened. Company total incl. this row: 8 of 10 (4 applied + 3 listed). Source: daily lane dice 2026-12-08.",
+  "id": "2cb8ef370f95",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "RTX",
+  "title": "Senior Agentic AI Engineer",
+  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Senior-Agentic-AI-Engineer_01889323",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (RTX's own 'Date Posted' in the posting) (workday); Remote (US: must live and work in one of the 50 states; listed at Virginia); $132,400 - $251,600. Designs, builds and deploys agentic AI systems: multi-agent orchestration (LangGraph / LangChain / Semantic Kernel), LLM applications, RAG and vector search, MCP, evaluation and guardrails, enterprise integrations; mentors AI/ML developers. 10+ yrs (7+ with an advanced degree). Security clearance: none required. The interview may include an in-person step. Workday link from Dice, not opened. Company total incl. this row: 2 of 10. Source: daily lane dice 2026-12-08.",
+  "id": "d642d17e7bf4",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Aerospike",
+  "title": "Senior Software Engineer, Cloud",
+  "url": "https://ats.rippling.com/aerospike-inc/jobs/b7553c6a-0656-4da7-ad92-edfa479edfa3",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (Rippling createdOn 2026-12-07T15:58-08:00) (rippling); Mountain View, CA (on-site); $160,000 - $205,000. Aerospike Cloud (multi-cloud, multi-tenant database service): designs, builds and operates high-throughput control-plane and data-plane services, debugs deep distributed-systems issues (networking, consistency, multi-tenancy, state), adopts cloud-native tooling, mentors engineers. Salaried, full time. Employer posting read once on ats.rippling.com (no bot for Rippling). Company total incl. this row: 3 of 10. Source: daily lane dice 2026-12-08.",
+  "id": "2212cf0cdc58",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Zendesk",
+  "title": "Senior Software Engineer",
+  "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Senior-Software-Engineer_R36005",
+  "apply_url": "",
+  "note": "Posted ~2026-12-08 (first Dice listing; Zendesk Workday date not checked; req R36005 is newer than R35858, which went up 2026-11-13) (workday); San Francisco, CA (hybrid, 2 days a week on site; Austin and Madison also listed); $174,000 - $260,000. Full-stack senior engineer on the new ITSM core of Zendesk Employee Service (ITIL change enablement, problem and incident management, request fulfilment, asset data, admin configuration): building an ITSM product, not IT support. 5+ yrs; on-call rotation after ramp-up; must live within commuting distance of SF, Austin or Madison. The posting says AI or automated decision systems may screen applications. Workday link from Dice, not opened. Company total incl. this row: 4 of 10. Source: daily lane dice 2026-12-08.",
+  "id": "af2faba91482",
+  "added": "2026-12-08T19:11:51Z",
+  "sent": []
  }
 ]

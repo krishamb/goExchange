@@ -79,6 +79,41 @@
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-NY-Remote/Principal-Software-Development-Engineer_JR-0112177",
    "tag": "wd_workday_2f6c4850",
    "row": "2f6c485032a7"
+  },
+  {
+   "company": "Allstate",
+   "title": "Vice President, Network, Storage & Database Platform Engineering",
+   "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Vice-President--Network--Storage---Database-Platform-Engineering_R37764",
+   "tag": "wd_allstate_02c7f094",
+   "row": "02c7f094ddab"
+  },
+  {
+   "company": "HP",
+   "title": "Principal Connectivity Software Engineer",
+   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Principal-Connectivity-Software-Engineer_3171504-1",
+   "tag": "wd_hp_9a0f9809",
+   "row": "9a0f9809c985"
+  },
+  {
+   "company": "WEX",
+   "title": "Principal Software Engineer, Payments",
+   "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Principal-Software-Engineer--Payments_R23409",
+   "tag": "wd_wexinc_2cb8ef37",
+   "row": "2cb8ef370f95"
+  },
+  {
+   "company": "RTX",
+   "title": "Senior Agentic AI Engineer",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Senior-Agentic-AI-Engineer_01889323",
+   "tag": "wd_globalhr_d642d17e",
+   "row": "d642d17e7bf4"
+  },
+  {
+   "company": "Zendesk",
+   "title": "Senior Software Engineer",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Senior-Software-Engineer_R36005",
+   "tag": "wd_zendesk_af2faba9",
+   "row": "af2faba91482"
   }
  ],
  "search_first": [
@@ -142,5 +177,6 @@
   "then apply_workday.py on batch_ready + the found jobs, with wdreview / wd_autoapprove",
   "never approve attestations"
  ],
- "batch_file": "<scratchpad>/gh_batch_wdx12080843.json"
+ "batch_file": "<scratchpad>/gh_batch_wdx12080843.json",
+ "note_dice": "Dice lane 2026-12-08: Workday publish dates for Allstate, HP, Zendesk unconfirmed (check the Posted line during the run; 14-day rule). HP: confirm it is not device-firmware work."
 }

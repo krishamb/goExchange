@@ -520,3 +520,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   title containing "SAP" (meant for SAP-consultant roles, it also drops SAP's own engineering leadership); sr.py drops
   hub-hybrid roles whose API location is just "United States" (Experian). Western Digital Senior Director AI Platforms stays
   held (IT department).
+- 2026-12-08 dice lane: dice.py's clearance screen ignores the EEO boilerplate "Office of Federal Contract Compliance
+  Programs" / OFCCP (it had dropped Allstate's VP); gates.ALIAS maps Dice's "NICE Systems" -> nice and "HP Development
+  Company, L.P." -> hp. VentureLoop is not fetched (RULES 2026-12-05; its robots.txt blocks AI crawlers).

@@ -314,7 +314,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     ad = obj_after(s, '"applicationDetail":') or {}
     desc = txt(jp.get("description"))
     co = txt((jp.get("hiringOrganization") or {}).get("name")) or x["company"]; ti = txt(jp.get("title")) or x["title"]
-    if CLEAR.search(desc): c["_screen"] = "detail: clearance / federal"; continue
+    if CLEAR.search(re.sub(r"office of federal contract compliance programs?|\bofccp\b", " ", desc, flags=re.I)): c["_screen"] = "detail: clearance / federal"; continue   # 2026-12-08: the EEO boilerplate "Office of Federal Contract Compliance Programs" is not a federal-contract role (Allstate VP was dropped)
     if AGENCY.search(desc) or SUMX.search(desc[:600]): c["_screen"] = "detail: agency / staffing / contract terms"; continue
     sal = jp.get("baseSalary") or {}; val = (sal.get("value") or {}) if isinstance(sal, dict) else {}
     unit = str((val.get("unitText") if isinstance(val, dict) else "") or "YEAR").upper()
