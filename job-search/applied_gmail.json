@@ -19859,7 +19859,8 @@
     "Engineering Manager"
    ],
    "count": 2,
-   "status": "rejected 2026-10-19"
+   "status": "rejected 2026-10-19; rejected 2026-12-08 (Engineering Manager): Tailscale (Greenhouse) email 9:45 AM PT: moving forward with other candidates",
+   "rejected": true
   },
   "taketwointeractivesoftwareinc": {
    "name": "Take-Two Interactive Software, Inc.",
@@ -20037,7 +20038,9 @@
    "dates": [
     "2026-10-03"
    ],
-   "count": 1
+   "count": 1,
+   "status": "rejected 2026-12-08 (Staff Gameplay Engineer - Systems and Performance): teamLFG (Sony) email 10:26 AM PT: not moving forward (high volume)",
+   "rejected": true
   },
   "teamworks": {
    "name": "Teamworks",

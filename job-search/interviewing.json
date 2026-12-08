@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-08T07:36:00Z",
+ "updated": "2026-12-08T18:50:00Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -359,7 +359,7 @@
     "Ripple Labs"
    ],
    "since": "2026-12-07",
-   "evidence": "recruiter invitation to a 30-min introductory call (Senior Staff Software Engineer); applicant to choose times; 2026-12-07 (~11 AM PT): the applicant replied to the recruiter"
+   "evidence": "recruiter invitation to a 30-min introductory call (Senior Staff Software Engineer); applicant to choose times; 2026-12-07 (~11 AM PT): the applicant replied to the recruiter | 2026-12-08 9:52 AM PT: GoodTime reminder - Ripple recruiter interview (Senior Staff Software Engineer) still needs the applicant to pick times ('Find a Time')."
   },
   {
    "company": "KlearNow",
