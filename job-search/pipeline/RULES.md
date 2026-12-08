@@ -465,3 +465,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   of the real employers only 1upHealth and Lenovo were remote US (Radar, Dispatch: NYC on-site). careers.rapid7.com (bot check)
   and jobs.marathonpetroleum.com (403) are paused 24 h. Decisions left to the applicant: Rapid7 Senior Director AI Engineering
   (unresolved), Lenovo Head of AI Architecture (posted 2026-11-01), Qualcomm VP Data Center CPU Software (chip rule).
+- 2026-12-08 ~06:40Z (hourly 1208bx): roles screened out by hand are now stored as rows with "dropped" (reason) so the
+  hourly sweeps stop re-listing them (gates.py treats a dropped, never-sent row as listed: it blocks that role but takes no
+  cap slot): Hinge Health Senior Software Engineer, App Enablement (company cap), Ironsite Sr. Electronics Engineer
+  (hardware), Databook AI Strategy & Deployment Director / Manager (customer-success roles with commission). feeds.py now
+  repairs double-encoded names from remoteok ("ŌURA" arrived as Latin-1 mojibake, so the gates never matched the Oura rows
+  already listed / rejected and the same 2 roles came back every hour).

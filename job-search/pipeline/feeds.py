@@ -152,11 +152,18 @@ def ats_check(u):
 
 keep, why, seen, COUNT = [], {}, set(), {}
 def W(k): why[k] = why.get(k, 0) + 1
+def fix_moji(v):
+    """2026-12-08: remoteok sends some names double-encoded ("\u00c5\u008cURA" = the UTF-8 bytes of "\u014cURA" read as Latin-1), so
+    the gates never matched them to the rows already listed and the same 2 Oura roles came back every hour. Undo it when the text
+    round-trips cleanly; anything else is returned unchanged."""
+    if not v or not re.search(r"[\u00c2-\u00f4][\u0080-\u00bf]", v): return v
+    try: return v.encode("latin-1").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError): return v
 for s in SRC:
     n = 0
     for r in feed_rows(s):
         n += 1; COUNT[s] = n
-        t, co = (r["title"] or "").strip(), (r["company"] or "").strip()
+        t, co = fix_moji((r["title"] or "").strip()), fix_moji((r["company"] or "").strip())
         k = (g.key(co), t.lower())
         if not t or not co or k in seen: continue
         seen.add(k)

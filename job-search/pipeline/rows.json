@@ -35650,5 +35650,57 @@
   "id": "375b44251060",
   "added": "2026-12-08T05:35:45Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Hinge Health",
+  "title": "Senior Software Engineer, App Enablement",
+  "url": "https://jobs.ashbyhq.com/hinge-health/8109df99-d62c-4949-ad6c-9b341e73a0f6",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (ashby); San Francisco-HQ; $158K \u2013 $217K \u2022 Offers Equity. Recorded so the hourly sweeps stop re-listing it. Source: hourly sweeps 1208bw / 1208bx.",
+  "dropped": "company cap reached (gates: 3 roles applied + queued, 2026-12-08); mobile-app platform role",
+  "id": "8547cc502dec",
+  "added": "2026-12-08T06:33:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Ironsite",
+  "title": "Sr. Electronics Engineer",
+  "url": "https://jobs.ashbyhq.com/ironsite/bb2e223d-b6a4-4e23-b991-7bec24d2a9e3",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (ashby); San Francisco; $225K \u2013 $300K \u2022 Offers Equity. Recorded so the hourly sweeps stop re-listing it. Source: hourly sweeps 1208bw / 1208bx.",
+  "dropped": "misfit: hardware (electronics / PCB) discipline, not software (screened 2026-12-08)",
+  "id": "c29d1b5579a4",
+  "added": "2026-12-08T06:33:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Databook",
+  "title": "AI Strategy & Deployment Director",
+  "url": "https://jobs.ashbyhq.com/databook/c37bb99b-cf15-41d1-aa6f-e0c96a5eab9d",
+  "apply_url": "",
+  "note": "Posted 2026-11-23 (ashby); Palo Alto; $180K \u2013 $200K \u2022 Offers Equity \u2022 Offers Commission. Recorded so the hourly sweeps stop re-listing it. Source: hourly sweeps 1208bw / 1208bx.",
+  "dropped": "misfit: customer-success / account role with commission (client portfolio, renewals, net retention), not engineering (JD read 2026-12-08)",
+  "id": "5ed34dbea8f2",
+  "added": "2026-12-08T06:33:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ashby",
+  "company": "Databook",
+  "title": "AI Strategy & Deployment Manager",
+  "url": "https://jobs.ashbyhq.com/databook/3f487f03-d580-4cc4-af09-92fcc2600f98",
+  "apply_url": "",
+  "note": "Posted 2026-11-23 (ashby); Palo Alto; $160K \u2013 $180K \u2022 Offers Equity \u2022 Offers Commission. Recorded so the hourly sweeps stop re-listing it. Source: hourly sweeps 1208bw / 1208bx.",
+  "dropped": "misfit: customer-success / account role with commission, not engineering (JD read 2026-12-08)",
+  "id": "2af6678eff5e",
+  "added": "2026-12-08T06:33:35Z",
+  "sent": []
  }
 ]
