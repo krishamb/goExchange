@@ -9728,7 +9728,9 @@
    "count": 1,
    "roles": [
     "Senior Manager, Software Development"
-   ]
+   ],
+   "status": "rejected 2026-12-08 (Principal Architect): Hearst careers email 8:16 AM PT: not moving forward",
+   "rejected": true
   },
   "heartflow": {
    "name": "Heartflow",

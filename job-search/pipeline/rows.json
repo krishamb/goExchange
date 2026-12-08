@@ -36232,5 +36232,43 @@
   "id": "df73093927c6",
   "added": "2026-12-08T15:39:27Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "OpenLoop",
+  "title": "Senior Manager, Demand Generation, Health Systems & Employer",
+  "url": "https://jobs.ashbyhq.com/openloophealth/4529bf36-fbc6-4bff-ab4b-4e2581a8468e",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (ashby); United States - Remote; pay not stated.",
+  "dropped": "not an engineering role (marketing: demand generation / ABM)",
+  "id": "c9952c8f1538",
+  "added": "2026-12-08T16:40:02Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Clutch",
+  "title": "Director, AI Product",
+  "url": "https://jobs.ashbyhq.com/withclutch/ef31c02c-9b10-4320-b798-a822ef90fc74",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (ashby); United States; $190.8K \u2013 $255K \u2022 Multiple Ranges.",
+  "dropped": "not an engineering role (product management: leads AI product managers)",
+  "id": "d2c9002d9c50",
+  "added": "2026-12-08T16:40:02Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Concept",
+  "title": "Member of Technical Staff, Product Engineer",
+  "url": "https://jobs.ashbyhq.com/concept/0473ae94-afbe-498d-9266-750dbcdb338b",
+  "apply_url": "https://jobs.ashbyhq.com/concept/0473ae94-afbe-498d-9266-750dbcdb338b/application",
+  "note": "Posted 2026-11-27 (ashby); on-site, San Francisco; pay not stated. Seed-stage applied-research lab ($18M seed; founders ex-Ramp Labs and ex-OpenAI / DeepMind) building Operator, an agent that learns how a company works and completes work end to end; founding-team product engineer working with the founders. Found in the a16z jobs newsletter 2026-12-08; employer posting on its Ashby board. Source: a16z jobs newsletter 2026-12-08.",
+  "id": "b009c42871d0",
+  "added": "2026-12-08T16:40:28Z",
+  "sent": []
  }
 ]
