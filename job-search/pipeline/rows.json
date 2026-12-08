@@ -35614,5 +35614,41 @@
   "sent": [
    "2026-12-08T05:31:54Z"
   ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dyna Robotics",
+  "title": "Robotics Software Engineer, Onboard Runtime",
+  "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
+  "apply_url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837/application",
+  "note": "Posted 2026-12-08 (ashby); on-site, Redwood City, CA; $210K \u2013 $320K \u2022 Offers Equity.  Source: hourly sweep 1208bw (Ashby).",
+  "id": "605a77f9b698",
+  "added": "2026-12-08T05:35:28Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ironsite",
+  "title": "Staff Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/ironsite/33732551-fd13-4e34-87b5-d682ce012515",
+  "apply_url": "https://jobs.ashbyhq.com/ironsite/33732551-fd13-4e34-87b5-d682ce012515/application",
+  "note": "Posted 2026-12-03 (ashby); on-site, San Francisco; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1208bw (Ashby).",
+  "id": "b655dda21243",
+  "added": "2026-12-08T05:35:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "ExtraHop",
+  "title": "Sr. Software Engineer | Framework",
+  "url": "https://builtin.com/job/sr-software-engineer-framework/12952550",
+  "apply_url": "https://builtin.com/job/sr-software-engineer-framework/12952550",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); 165000 - 180000. Senior IC (Framework team). ExtraHop rejected the applicant 2026-10-08 for a different role (Principal Software Engineer | Data Science); a rejection blocks the same role only. No employer board in the saved Greenhouse / Ashby / Lever sweeps (bi_match.py): apply through Built In while signed in (employer: ExtraHop). Source: hourly Built In run bi1208bw.",
+  "id": "375b44251060",
+  "added": "2026-12-08T05:35:45Z",
+  "sent": []
  }
 ]

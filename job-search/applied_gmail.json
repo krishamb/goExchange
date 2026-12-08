@@ -26900,7 +26900,9 @@
    "count": 1,
    "roles": [
     "Senior Enterprise Architect"
-   ]
+   ],
+   "status": "rejected 2026-12-07 (Senior Enterprise Architect, R_356423): Workday email 9:17 PM PT: not selected after evaluation",
+   "rejected": true
   },
   "thewashingtonpost": {
    "name": "The Washington Post",
