@@ -494,7 +494,8 @@
     "Senior Platform Engineer - Container Services",
     "Staff Engineer - Data Foundations"
    ],
-   "status": "rejected 2026-10-23 (Machine Learning Engineering Manager, Credit & Underwriting; Staff Machine Learning Engineer, Financial Products)"
+   "status": "rejected 2026-10-23 (Machine Learning Engineering Manager, Credit & Underwriting; Staff Machine Learning Engineer, Financial Products); rejected 2026-12-08 (Staff Engineer - Data Foundations): Adyen email 9:15 AM PT: not moving forward",
+   "rejected": true
   },
   "aegisventures": {
    "name": "Aegis Ventures",
@@ -3901,7 +3902,8 @@
     "Senior Manager, Engineering",
     "Senior Software Engineer, Full-Stack"
    ],
-   "status": "rejected 2026-10-19; rejected 2026-12-07 (Senior Manager, Engineering): Greenhouse email 2:00 PM PT: decided not to move forward"
+   "status": "rejected 2026-10-19; rejected 2026-12-07 (Senior Manager, Engineering): Greenhouse email 2:00 PM PT: decided not to move forward; rejected 2026-12-08 (Senior Machine Learning Engineer): Care Access (a Reify Health company) email 8:45 AM PT: not moving forward",
+   "rejected": true
   },
   "caredx": {
    "name": "CareDx",
@@ -4471,13 +4473,13 @@
     "2026-12-03"
    ],
    "count": 4,
-   "rejected": "2026-10-05/06",
+   "rejected": true,
    "roles": [
     "Staff Software Engineer, Delivery Engineering",
     "Staff Software Engineer, On-Prem",
     "Senior Software Engineer, Query"
    ],
-   "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now; rejected 2026-12-05 (Staff Software Engineer, Delivery Engineering): not the best fit at this time; rejected 2026-12-07 (Staff Software Engineer, On-Prem): not the best fit at this time"
+   "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now; rejected 2026-12-05 (Staff Software Engineer, Delivery Engineering): not the best fit at this time; rejected 2026-12-07 (Staff Software Engineer, On-Prem): not the best fit at this time; rejected 2026-12-08 (Senior Software Engineer, Query): CircleCI (Greenhouse) email 9:32 AM PT: not the best fit at this time"
   },
   "cisco": {
    "name": "Cisco",
