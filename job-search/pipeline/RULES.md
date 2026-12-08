@@ -509,3 +509,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   older than 14 days", on the trimmed ALL_ROLES file) is applied to every NEW role routed from now on (lists, Click Run
   pages and bot batches), judged by the employer's own publish date when known (Greenhouse first_published etc.): an
   aggregator's fresh date on an evergreen repost does not count (Canonical's "Dec 8" roles were first published 2021-2026).
+- 2026-12-08 ~14:40Z: run rows_ingest.py with GATES_NO_CAP=1 (the applicant's cap is 10 applications per company in 45
+  days, counted with the listed rows; gates.py's CAP = 3 is the old rule). Hinge Health Senior Software Engineer, App
+  Enablement had been dropped at ingest by the old 3-cap and was restored (3 applied + 3 listed).

@@ -35824,14 +35824,13 @@
   "dropped": "employer posting found 2026-12-08 (greenhouse): https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280152004 - listed as its own row"
  },
  {
-  "route": "apply_myself",
+  "route": "one_click",
   "ats": "ashby",
   "company": "Hinge Health",
   "title": "Senior Software Engineer, App Enablement",
   "url": "https://jobs.ashbyhq.com/hinge-health/8109df99-d62c-4949-ad6c-9b341e73a0f6",
-  "apply_url": "",
-  "note": "Posted 2026-12-08 (ashby); San Francisco-HQ; $158K \u2013 $217K \u2022 Offers Equity. Recorded so the hourly sweeps stop re-listing it. Source: hourly sweeps 1208bw / 1208bx.",
-  "dropped": "company cap reached (gates: 3 roles applied + queued, 2026-12-08); mobile-app platform role",
+  "apply_url": "https://jobs.ashbyhq.com/hinge-health/8109df99-d62c-4949-ad6c-9b341e73a0f6/application",
+  "note": "Posted 2026-12-08 (ashby); San Francisco-HQ; $158K \u2013 $217K \u2022 Offers Equity.  Source: hourly sweeps 1208bw / 1208bx. Re-checked 2026-12-08 06:40 AM PT: the 3-per-company gate that dropped it is outdated (applicant cap: 10 in 45 days; Hinge Health has 3 applications + 3 listed roles).",
   "id": "8547cc502dec",
   "added": "2026-12-08T06:33:35Z",
   "sent": []
@@ -36160,6 +36159,18 @@
   "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $262K-$364K; 10+ yrs; leads capacity planning and resource management for Google's compute infrastructure (AI/ML accelerators, cloud). Apply on Google Careers (search the title; needs your Google sign-in). Google: last application 2026-10-12.",
   "id": "595bea8a3cf6",
   "added": "2026-12-08T13:38:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Acceldata",
+  "title": "Senior Software Engineer - Data & Agentic AI",
+  "url": "https://jobs.lever.co/acceldata/f22d2b3c-e7d6-4ca3-8baa-8813a1fc154c",
+  "apply_url": "https://jobs.lever.co/acceldata/f22d2b3c-e7d6-4ca3-8baa-8813a1fc154c/apply",
+  "note": "Posted 2026-12-07 (lever); Campbell, CA, Campbell, CA; $150000 - $200000. Data observability + agentic AI platform. Source: hourly sweep 1208cf (Lever).",
+  "id": "096580577b08",
+  "added": "2026-12-08T14:39:09Z",
   "sent": []
  }
 ]
