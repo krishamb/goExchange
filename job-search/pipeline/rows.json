@@ -37426,5 +37426,41 @@
   "id": "f36ff18ecaff",
   "added": "2026-12-08T19:41:47Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "DocuSign",
+  "title": "Principal Software Engineer",
+  "url": "https://uscareers-docusign.icims.com/jobs/33465/principal-software-engineer/job",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (icims); San Francisco, CA (hybrid, at least 2 days a week in the office); $212,100-$342,650 base (California) + bonus + RSUs. Identity Platform team (identity, authentication and authorization services used across Docusign products): principal backend / distributed-systems engineer who sets architecture and mentors engineers; asks 15+ yrs software engineering; iCIMS JSON-LD datePosted 2026-12-08 (req 2026-33465); not eligible in AK, HI, ME, MS, ND, SD, VT, WV, WY (California is fine). iCIMS has no bot (hCaptcha on its sign-in, RULES 2026-12-07): apply on Docusign's iCIMS careers site yourself. Ledger: rejected 2026-10-20 only for Sr. AI Engineer; Lead Software Engineer and Principal Forward-Deployed Engineer are already listed (different roles). Getro board jobs.accel.com Source: daily lane vc 2026-12-08.",
+  "id": "ca341c2d9857",
+  "added": "2026-12-08T20:15:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "google careers (company site)",
+  "company": "Google",
+  "title": "Staff Software Engineer, Data Engineering, Search",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/127589984973529798-staff-software-engineer-data-engineering-search",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (google careers (company site)); Mountain View, CA or New York, NY (Google office; the preferred location is picked on the form); $207,000-$300,000 base + 20% bonus target + equity. Search Data Science org: a software engineering (data engineering) role that builds the scalable data foundations (batch and real-time pipelines, warehousing, distributed data processing) behind Search metrics and analysis, as a tech lead mentoring senior and junior engineers; asks 8 yrs software development and 5 yrs data pipelines / warehousing / distributed data processing; Google's job data shows it created and published 2026-12-08 07:38Z (Getro listed it 10:52Z); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29.2026-10-12 (none in the last 45 days), rejected 2026-08-20 only for Solutions Architect, Financial Services; 6 Google rows already listed (5 sent), so this is the 7th within the 10-per-company cap. Getro board jobs.accel.com Source: daily lane vc 2026-12-08.",
+  "id": "9f7b79b858c4",
+  "added": "2026-12-08T20:15:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Nucleus Security",
+  "title": "Staff Agentic Software Engineer - US Discover Team Lead",
+  "url": "https://nucleussecurity.applytojob.com/apply/uHLJoaF9JE/Staff-Agentic-Software-Engineer-US-Discover-Team-Lead",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (jazzhr); Remote, US (JazzHR shows 'Remote, FL', the company's home state; its US Ticketing Team Lead sibling was listed as remote US); $180,000 base (single figure stated). hands-on staff engineer and team lead for Nucleus's new Discover team (vulnerability-management platform): owns a data-driven security application end to end (software inventory correlated with vulnerability intelligence, customer-facing dashboards), builds agentic tooling for development / testing / CI-CD, and helps build and mentor the team; PHP-heavy stack (modern PHP, Composer, PSR) with SQL / SingleStore; asks 5+ yrs software engineering, 2+ yrs technical leadership and 1+ yr agentic development; JazzHR JSON-LD datePosted 2026-12-07; the form has a required 'Human Check' (yours to complete). Already listed at Nucleus: Staff Agentic Software Engineer - US Ticketing Team Lead (sent), Staff Agentic Data Engineer, Senior Agentic Full Stack Engineer. Getro board jobs.leadedge.com The JazzHR form has a required 'Human Check' only you can complete. Source: daily lane vc 2026-12-08.",
+  "id": "5bc02afa6652",
+  "added": "2026-12-08T20:15:43Z",
+  "sent": []
  }
 ]

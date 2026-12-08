@@ -29483,11 +29483,13 @@
   "invisible": {
    "name": "Invisible Technologies",
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-08"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Director of Engineering, Data Labs"
+    "Director of Engineering, Data Labs",
+    "VP of Engineering, Data Labs"
    ]
   },
   "sapience": {
