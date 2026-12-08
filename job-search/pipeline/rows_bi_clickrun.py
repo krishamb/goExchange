@@ -17,13 +17,26 @@ pick = []
 _ex = set()   # rows already on an earlier page of this kind (BI_EXCLUDE=none to include them again)
 if os.environ.get("BI_EXCLUDE") != "none":
     for _f in glob.glob(os.path.join(R.SC, "builtin_queue_*.json")): _ex |= {x.get("id") for x in json.load(open(_f))}
+try: _LEDGER = json.load(open(os.path.join(g.JS, "applied_gmail.json")))["companies"]
+except Exception: _LEDGER = {}
+import re as _re
+_ATS = _re.compile(r"(myworkdayjobs\.com|icims\.com|workable\.com|rippling\.com|applytojob\.com|zohorecruit\.com|ultipro\.com|jobvite\.com|greenhouse\.io|ashbyhq\.com|lever\.co|oraclecloud\.com|smartrecruiters\.com)", _re.I)
 for x in R.load():
     u = (x.get("url") or "").split("?")[0]
+    u = _re.sub(r"^https?://(www\.)?builtin(sf|nyc|la|boston|chicago|austin|colorado|seattle)\.(com|org)/job/", "https://builtin.com/job/", u)   # city sites share builtin.com's job ids
     if "builtin.com/job/" not in u or x.get("dropped") or (x.get("added") or "") < cut: continue
     pr = g.prior(x.get("company"))
     if x["id"] in _ex: continue
     if any(g.same_role(x.get("title"), t) for t in pr["roles"]): continue   # applied (Gmail ledger)
-    if g.level(x.get("title")) in {g.level(t) for t in pr["roles"]} or max(len(set(pr["roles"])), int(pr["count"] or 0)) >= g.CAP: continue   # level bucket used / 3 applied
+    # 2026-12-08: the applicant's 2-week rule (rows.posted) and the bots' cap (10 per company in 45 days, no level-bucket rule
+    # since the applicant's 2026-12-03 "No rule ... I need at least 100"); rows whose employer link is already known
+    # (ext_apply.py: apply_url off Built In) are listed with that link instead (BI_INCLUDE_RESOLVED=1 keeps them here).
+    _d, _ = R.posted(x)
+    if not _d or _d < time.strftime("%Y-%m-%d", time.gmtime(time.time() - float(os.environ.get("ROWS_POST_DAYS", "14")) * 86400)): continue
+    if _ATS.search(x.get("apply_url") or "") and not os.environ.get("BI_INCLUDE_RESOLVED"): continue   # employer ATS already known: the cloud bots or the list take it
+    _k = g.key(x.get("company")); _since = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 45 * 86400))
+    _n45 = sum(1 for dd in (_LEDGER.get(_k) or {}).get("dates", []) if str(dd)[:10] >= _since)
+    if _k not in g.NO_LIMIT and _n45 >= int(os.environ.get("BI_CAP", "10")): continue   # company at the cap (applications in the last 45 days)
     pick.append({"u": u.rstrip("/"), "c": (x.get("company") or "")[:40], "t": (x.get("title") or "")[:70], "id": x["id"], "lvl": RANK.get(g.level(x.get("title")), 9)})
 pick.sort(key=lambda j: j["lvl"])
 if not pick: raise SystemExit("no Built In rows to run")
@@ -42,13 +55,14 @@ a.start{{display:inline-block;padding:14px 26px;background:#2b6cb0;color:#fff;bo
 ol li{{margin:4px 0}} .box{{background:#f4f8fd;border:1px solid #c9dcf2;border-radius:10px;padding:12px 16px;margin:14px 0}}</style></head><body>
 <h1>Built In Click Run - {len(pick)} jobs</h1>
 <div class="box"><b>Before you press START</b><ol>
-<li>Tampermonkey: Dashboard &rarr; "Check for userscript updates" so the filler is <b>v2026.12.03.3 or newer</b>.</li>
+<li>Tampermonkey: Dashboard &rarr; "Check for userscript updates" so the filler is <b>v2026.12.03.3 or newer</b> (if START shows nothing, open the filler in Tampermonkey and update it).</li>
 <li>Be <b>signed in to Built In</b> in this Chrome (builtin.com).</li>
 <li>If Chrome blocks the second tab, click the pop-up icon in the address bar &rarr; "Always allow pop-ups from builtin.com" &rarr; press Resume in the Built In panel.</li></ol>
 The Built In tab stays open and opens each job's Apply link in a second tab, one at a time. Ashby and Lever applications are
-filled and submitted automatically (only when every required question is answered by your rules; CAPTCHAs pause). Other
-sites (Greenhouse, Workday, ...) are recorded with their employer link. At the end press <b>Copy summary</b> in the Built In
-panel and paste it into the chat.</div>
+filled and submitted automatically, and so are Greenhouse ones (security codes read from your Gmail tab), only when every
+required question is answered by your rules; CAPTCHAs pause. Other sites (Workday, iCIMS, ...) are recorded with their
+employer link: press <b>Copy summary</b> in the Built In panel at the end and paste it into the chat, and the cloud bots
+apply to the Workday ones.</div>
 <p><a class="start" href="{H.escape(start)}" target="_blank" rel="noopener">START</a></p>
 <ol>{lis}</ol></body></html>"""
 out = os.path.join(R.SC, f"BUILTIN_AUTO_{stamp}_WIN.html"); open(out, "w").write(page)

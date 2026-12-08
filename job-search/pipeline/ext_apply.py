@@ -105,6 +105,8 @@ def main():
         url, by, cands = "", "", []
         if s.endswith("-employer"): url, by = x.get("url"), "row link"
         elif x["id"] in links: url, by = links[x["id"]]["url"], "ext_links.json (" + (links[x["id"]].get("by") or "") + ")"
+        elif ats_of(x.get("apply_url") or "") in ("greenhouse", "ashby", "lever", "workday", "jobvite", "oracle") and re.search(r"/jobs?/[^/?#]+|[?&]gh_jid=\d", x.get("apply_url") or ""):
+            url, by = x["apply_url"], "the row's employer apply link"   # resolved earlier (e.g. a lane read the employer page)
         else:
             cc = {}
             for k in ckeys(x.get("company")):

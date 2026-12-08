@@ -1,0 +1,134 @@
+{
+ "created": "2026-12-08T08:45Z",
+ "why": "applicant 2026-12-08: apply to all Built In jobs automatically (ext_apply.py); Workday paused until 2026-12-08T23:26:25Z",
+ "run_after": "2026-12-08T23:26:25Z",
+ "batch_ready": [
+  {
+   "company": "Las Vegas Sands",
+   "title": "Executive Director - Head of Software Development",
+   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/remote-united-states/executive-director---central-head-of-software-development_r26_0252",
+   "tag": "wd_sands_c397eabd",
+   "row": "c397eabd9ab6"
+  },
+  {
+   "company": "Vetsource",
+   "title": "Vice President, Technology",
+   "url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers/job/remote---or-ptz/vice-president--technology_r-101042",
+   "tag": "wd_vetsource_a9b5e793",
+   "row": "a9b5e793bfc9"
+  },
+  {
+   "company": "Las Vegas Sands",
+   "title": "Director, AI-First Development",
+   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/remote-united-states/director---ai-first-development_r26_0248",
+   "tag": "wd_sands_b3e8256b",
+   "row": "b3e8256bbd6b"
+  },
+  {
+   "company": "Cencora",
+   "title": "Senior Manager, Software Engineering",
+   "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-wi/senior-manager--software-engineering_r2619398",
+   "tag": "wd_myhrabc_e9014aac",
+   "row": "e9014aacbc33"
+  },
+  {
+   "company": "Surescripts",
+   "title": "Senior AI Engineer",
+   "url": "https://surescripts.wd503.myworkdayjobs.com/surescriptscareers/job/united-states/senior-ai-engineer_req3254-1",
+   "tag": "wd_surescripts_4d75eebf",
+   "row": "4d75eebfca70"
+  },
+  {
+   "company": "Holman",
+   "title": "Director - Digital Platform Engineering",
+   "url": "https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Director---Digital-Platform-Engineering_R0056586",
+   "tag": "wd_holmanautogroup_e5c4327d",
+   "row": "e5c4327d81b9"
+  },
+  {
+   "company": "Expedia Group",
+   "title": "Vice President, Engineering \u2013 Fraud & Risk",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Vice-President--Engineering---Fraud---Risk_R-109483",
+   "tag": "wd_expedia_51a92a19",
+   "row": "51a92a1983cd"
+  },
+  {
+   "company": "Teladoc Health",
+   "title": "Director, Software Engineering, Healthcare Interoperability",
+   "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Director--Software-Engineering--Healthcare-Interoperability_JR21317",
+   "tag": "wd_teladoc_3d823de7",
+   "row": "3d823de77c3e"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Senior Systems Software Engineer - Chromium Engineering For GeForce Now",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---Chromium-Engineering-For-GeForce-Now_JR2030271",
+   "tag": "wd_nvidia_ec71d838",
+   "row": "ec71d8385c40"
+  },
+  {
+   "company": "Cisco",
+   "title": "Senior Software Engineer, Agentic Platform Interfaces \u2013 ThousandEyes (Remote)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Senior-Software-Engineer--Agentic-Platform-Interfaces---ThousandEyes--Remote-_2031785",
+   "tag": "wd_cisco_17e5c521",
+   "row": "17e5c521e291"
+  },
+  {
+   "company": "Workday",
+   "title": "Principal Software Development Engineer",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-NY-Remote/Principal-Software-Development-Engineer_JR-0112177",
+   "tag": "wd_workday_2f6c4850",
+   "row": "2f6c485032a7"
+  }
+ ],
+ "search_first": [
+  {
+   "row": "9ff4dd2d5c7a",
+   "company": "Labcorp",
+   "title": "Senior Director - Software Engineering",
+   "tenant_site": "https://labcorp.wd1.myworkdayjobs.com/External"
+  },
+  {
+   "row": "2737f685b4c4",
+   "company": "Relativity",
+   "title": "Staff Software Engineer",
+   "tenant_site": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+   "row": "54b8391c5f90",
+   "company": "OneSource Virtual",
+   "title": "Sr. Software Developer",
+   "tenant_site": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site"
+  },
+  {
+   "row": "f87228c0f427",
+   "company": "Relativity",
+   "title": "Senior Software Engineer",
+   "tenant_site": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+   "row": "abdcbe990631",
+   "company": "SailPoint",
+   "title": "Staff Java Software Engineer",
+   "tenant_site": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint"
+  },
+  {
+   "row": "43fdef5630c8",
+   "company": "NVIDIA",
+   "title": "Senior System Software Engineer, Telemetry at Scale",
+   "tenant_site": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  },
+  {
+   "row": "3495fdd7dfc2",
+   "company": "Guidewire Software",
+   "title": "Senior Software Engineer - Cloud Platform",
+   "tenant_site": "https://guidewire.wd5.myworkdayjobs.com/external"
+  }
+ ],
+ "steps": [
+  "targeted Workday searches first (search_first: find the job URL on each tenant site by title)",
+  "then apply_workday.py on batch_ready + the found jobs, with wdreview / wd_autoapprove",
+  "never approve attestations"
+ ],
+ "batch_file": "<scratchpad>/gh_batch_wdx12080843.json"
+}

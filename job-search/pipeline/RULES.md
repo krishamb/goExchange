@@ -479,3 +479,29 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (ALL_ROLES_2026-12-08_0758Z, ROWS_SINCE=2026-12-01T05:31:38Z) had 155 roles: 102 older postings and 35 undated rows left
   out (still in rows.json), ExtraHop added. The bots and the Click Run pages keep the 30-day window unless the applicant
   asks otherwise.
+- 2026-12-08 ~08:05-08:50Z, applicant: "Also please apply to all builtin jobs, No need to ask me to apply. Prepare a script
+  to automate", "Also apply to all YC Combinator jobs automatically". The cloud signs in to neither Built In nor YC Work at
+  a Startup, so: pipeline/ext_apply.py (plan | write [days=14]) matches each Built In / YC row posted in the last 2 weeks to
+  the employer's own posting (pipeline/ext_links.json: links found by hand or by a research lane from public pages; the
+  row's own employer apply link; the saved Greenhouse / Ashby / Lever sweeps; public board-slug guesses) and routes it:
+  Greenhouse -> cloud bot batch, Workday -> cloud Workday batch (after any pause), Ashby / Lever -> one_click (Click Run),
+  anything else -> the row's apply_url becomes the employer link (Apply Myself list). First run: 48 unresolved rows went to a
+  research lane (web search + public ATS APIs; 22 found, 3 closed, 23 not found). Applied from the cloud the same night:
+  Housecall Pro (Greenhouse, three self-assessment answers taken from the resume: company-wide technical strategy /
+  architectural strategy across multiple systems / cross-team AI strategy, standards and guardrails), ExtraHop (Greenhouse),
+  Veson Nautical (Jobvite bot; work option Fully Remote; comfort: C++ / Golang Very Comfortable, JavaScript / SQL
+  Comfortable (listed on the resume), C# N/A (not on the resume)). Workday queue for after 2026-12-08T23:26Z:
+  pipeline/pending_2026-12-08_workday.json (11 ready + 7 to search on their tenants first). rows_bi_clickrun.py now applies
+  the 2-week rule, the bots' cap (10 per company in 45 days, no level-bucket rule), accepts Built In city sites and skips rows
+  whose employer ATS link is already known; BUILTIN_AUTO_2026-12-08_0842Z (16 jobs) sent. Hosts that refused the research
+  lane are paused 24 h (apply.workable.com and www.guidewire.com 429; therealreal.com, apply.careers.microsoft.com,
+  search-careers.gm.com, purpose.jobs, jobs.anitab.org 403).
+- YC: ycombinator.com/jobs shows 20 postings per public page; the full list lives behind the YC sign-in. pipeline/yc_boards.py
+  takes the public yc-oss dataset of hiring YC companies (1,478; 1,385 US / remote; 284 already in boards.json) and finds
+  each one's public Ashby / Lever / Greenhouse board (slug = YC slug or website stem; the board must name the company),
+  adding them to boards.json so the hourly sweeps screen and route their roles. YC-only roles (no public board) need the
+  applicant's YC account.
+- LinkedIn applicant counts (applicant 2026-12-08: "Eliminate jobs that has 100s of linkedin applications, max is 70"): the
+  cloud cannot read them (LinkedIn refuses this host after about one guest request a day; search engines do not show
+  counts; saved search pages only carry "Be an early applicant" badges). Asked the applicant about a checker in their own
+  signed-in Chrome (LinkedIn's terms forbid automated tools: a risk to their account).

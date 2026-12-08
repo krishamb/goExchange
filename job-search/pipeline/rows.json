@@ -5969,7 +5969,8 @@
    "2026-12-07T05:10:21Z"
   ],
   "builtin_url": "https://builtin.com/job/senior-ruby-engineer/12621824",
-  "bi_note": "Workable posting, open. E-commerce backend (Ruby on Rails, PostgreSQL, AWS): catalog, checkout, fulfillment, payments sync. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Workable posting, open. E-commerce backend (Ruby on Rails, PostgreSQL, AWS): catalog, checkout, fulfillment, payments sync. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "older than 2 weeks: employer posting (Workable) dated 2026-03-06 (applicant 2026-12-08: only positions posted in the last 2 weeks)"
  },
  {
   "route": "apply_myself",
@@ -6093,7 +6094,8 @@
   "builtin_url": "https://builtin.com/job/senior-math-libraries-engineer-direct-sparse-solvers/12637860",
   "employer_posted": "2026-12-01",
   "open_check": "unknown",
-  "fresh_note": "NVIDIA posts only on Workday: careers-site search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. An earlier NVIDIA posting with this title ran in June 2026 (applications to 2026-06-13, $184K - $356.5K); Built In's 12-01 listing ($187.5K - $442K, remote US) looks like a new requisition - confirm the JR's own date. cuDSS direct sparse solvers."
+  "fresh_note": "NVIDIA posts only on Workday: careers-site search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. An earlier NVIDIA posting with this title ran in June 2026 (applications to 2026-06-13, $184K - $356.5K); Built In's 12-01 listing ($187.5K - $442K, remote US) looks like a new requisition - confirm the JR's own date. cuDSS direct sparse solvers.",
+  "dropped": "older than 2 weeks: employer posting dates from about June 2026 (older pay band) (applicant 2026-12-08: only positions posted in the last 2 weeks)"
  },
  {
   "route": "one_click",
@@ -9222,7 +9224,7 @@
   "company": "Nucleus Security",
   "title": "Senior Agentic Full Stack Engineer \u2013 Data Visualization & Reporting",
   "url": "https://builtin.com/job/senior-agentic-full-stack-engineer-data-visualization-reporting/12729872",
-  "apply_url": "https://nucleussecurity.applytojob.com/apply/jobs/details/PuwYSUwbWd",
+  "apply_url": "https://nucleussecurity.applytojob.com/apply/PuwYSUwbWd/Senior-Agentic-Full-Stack-Engineer-Data-Visualization-Reporting",
   "note": "Posted 2026-12-02 (builtin); remote, USA (HQ Fort Lauderdale); pay not stated. Vulnerability-management platform; full-stack (React + APIs / backend) reporting and AI-agent data exploration. No ATS board found; use Built In's Apply button. Source: Wayve board review / Built In b1202d.",
   "id": "fd68f066e79e",
   "added": "2026-12-02T03:34:50Z",
@@ -9467,7 +9469,8 @@
    "2026-12-08T07:58:57Z"
   ],
   "builtin_url": "https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305",
-  "bi_note": "Workday JR21317, confirmed open (canApply) 2026-12-04 06:42Z. FHIR / HL7 / EHR integrations, provider scheduling and access; 10+ yrs, leads multiple teams or managers; no visa sponsorship. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Workday JR21317, confirmed open (canApply) 2026-12-04 06:42Z. FHIR / HL7 / EHR integrations, provider scheduling and access; 10+ yrs, leads multiple teams or managers; no visa sponsorship. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "employer posting found 2026-12-08 (workday): https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Director--Software-Engineering--Healthcare-Interoperability_JR21317 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -9490,7 +9493,8 @@
    "2026-12-08T07:58:57Z"
   ],
   "builtin_url": "https://builtin.com/job/director-digital-platform-engineering/11005426",
-  "bi_note": "Workday R0056586 (Holman Enterprises). Azure platform engineering leadership (App Services, AKS, .NET, CI/CD), 10+ yrs incl. 5+ leading. Some posting copies show an application deadline of 2026-10-31 / 11-04, but Built In shows an employer date of 2026-11-24: check it is still open. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Workday R0056586 (Holman Enterprises). Azure platform engineering leadership (App Services, AKS, .NET, CI/CD), 10+ yrs incl. 5+ leading. Some posting copies show an application deadline of 2026-10-31 / 11-04, but Built In shows an employer date of 2026-11-24: check it is still open. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "employer posting found 2026-12-08 (workday): https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Director---Digital-Platform-Engineering_R0056586 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -14456,7 +14460,7 @@
   "company": "Embrace Software Inc.",
   "title": "Lead Engineer/ Developer (.NET) - EdTech",
   "url": "https://builtin.com/job/engineering-lead-net-edtech/12462650",
-  "apply_url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000053222004/Lead-Engineer-Developer-NET-EdTech",
+  "apply_url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000053222004/Engineering-Lead-NET-EdTech",
   "note": "Posted 2026-11-25 (employer site); Remote, remote (US); pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "86db83ff7c35",
   "added": "2026-12-03T02:58:27Z",
@@ -14680,7 +14684,7 @@
   "company": "Golden Software",
   "title": "Senior Software Developer (C++)",
   "url": "https://builtin.com/job/senior-software-developer-c/12111167",
-  "apply_url": "https://www.goldensoftware.com/about/join-our-team/",
+  "apply_url": "https://goldensoftware.com/about/join-our-team/",
   "note": "Posted 2026-12-02 (employer site); Remote, remote (US); $150,000 - $210,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
   "id": "87da918bf310",
   "added": "2026-12-03T02:58:27Z",
@@ -14872,7 +14876,8 @@
    "2026-12-08T07:58:57Z"
   ],
   "builtin_url": "https://builtin.com/job/director-engineering-global-remote/12759337",
-  "bi_note": "Workable posting, open. Pharmacy-automation AI company; builds out the engineering org and a team of managers. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Workable posting, open. Pharmacy-automation AI company; builds out the engineering org and a team of managers. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "older than 2 weeks: employer posting (Workable) dated 2026-11-03 (applicant 2026-12-08: only positions posted in the last 2 weeks)"
  },
  {
   "route": "apply_myself",
@@ -14918,7 +14923,8 @@
    "2026-12-08T07:58:57Z"
   ],
   "builtin_url": "https://builtin.com/job/sr-software-engineer/12759276",
-  "bi_note": "Oracle Cloud requisition 6447, open. Java / Spring Boot, Kafka, AWS; 8+ yrs. Check: the description calls the role 'Software Engineer Level IV' (title has no level) and requires US citizen or green-card holder status. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Oracle Cloud requisition 6447, open. Java / Spring Boot, Kafka, AWS; 8+ yrs. Check: the description calls the role 'Software Engineer Level IV' (title has no level) and requires US citizen or green-card holder status. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "closed on the employer's board (research lane 2026-12-08): Myriad's Oracle board (ekgn.fa.us6.oraclecloud.com, site CX_2001) public API lists 26 open jobs on 2026-12-08, none 'Sr Software Engineer' or any software-engin"
  },
  {
   "route": "apply_myself",
@@ -15123,7 +15129,8 @@
   "builtin_url": "https://www.builtinsf.com/job/senior-systems-software-engineer-chromium-engineering-geforce-now/12440070",
   "employer_posted": "2026-11-24",
   "open_check": "unknown",
-  "fresh_note": "NVIDIA Workday search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date (an aggregator copy is also dated 2026-11-24). Remote US; $187.5K - $442K; GeForce NOW browser client (Chromium)."
+  "fresh_note": "NVIDIA Workday search link (exact JR not found by web search). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date (an aggregator copy is also dated 2026-11-24). Remote US; $187.5K - $442K; GeForce NOW browser client (Chromium).",
+  "dropped": "employer posting found 2026-12-08 (workday): https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---Chromium-Engineering-For-GeForce-Now_JR2030271 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -15475,7 +15482,8 @@
    "2026-12-08T07:58:57Z"
   ],
   "builtin_url": "https://builtin.com/job/lead-data-engineer/12494827",
-  "bi_note": "ADP Workforce Now job 575162, open. Owns the lakehouse and bank-core ingestion for Navanta's AI platforms (Iceberg, dbt, CDC). The UFS LLC Built In row is the same posting (UFS checked separately in the ledger: no prior roles). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "ADP Workforce Now job 575162, open. Owns the lakehouse and bank-core ingestion for Navanta's AI platforms (Iceberg, dbt, CDC). The UFS LLC Built In row is the same posting (UFS checked separately in the ledger: no prior roles). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "closed on the employer's board (research lane 2026-12-08): Navanta iCIMS req 2026-1434 'Lead Data Engineer' now returns 410 Gone; Navanta's iCIMS board lists only 1 open job (Solutions Specialist III) on 2026-12-08"
  },
  {
   "route": "apply_myself",
@@ -25895,7 +25903,7 @@
   "company": "Centene",
   "title": "Vice President, Engineering - Member Management",
   "url": "https://builtin.com/job/vice-president-engineering-member-management/12849597",
-  "apply_url": "",
+  "apply_url": "https://jobs.centene.com/us/en/jobs/1677698/vice-president-engineering-member-management/",
   "builtin_url": "https://builtin.com/job/vice-president-engineering-member-management/12849597",
   "note": "Posted 2026-12-04 (Built In); remote (US); pay not stated. Leadership: leads the platforms for member enrollment / eligibility, benefits, premium billing and payments. Centene applies through Workday (your own Workday login); use Apply on Built In (signed in). Source: Built In lane 2026-12-04 23:5xZ (30-day window).",
   "id": "91961b8b2cac",
@@ -25927,7 +25935,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "closed on the employer's board (research lane 2026-12-08): U.S. FinTech (Common Securitization Solutions) iCIMS board careers-usfintech.icims.com lists 6 open jobs on 2026-12-08, none 'Principal, Software Development'"
  },
  {
   "route": "apply_myself",
@@ -26022,7 +26031,7 @@
   "company": "Seeq",
   "title": "System Performance Engineer - Staff/Principal",
   "url": "https://builtin.com/job/system-performance-engineer-staff-principal/12889783",
-  "apply_url": "",
+  "apply_url": "https://apply.workable.com/seeq/jobs/view/0778ACFC73",
   "builtin_url": "https://builtin.com/job/system-performance-engineer-staff-principal/12889783",
   "note": "Posted 2026-12-04 (Built In); remote (US); $187,500-$220,000. Staff / Principal IC: performance and reliability of the software platform. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "9cfa5979c4e7",
@@ -26284,7 +26293,7 @@
   "company": "Faro AI",
   "title": "Senior Software Engineer",
   "url": "https://builtin.com/job/senior-software-engineer/12913958",
-  "apply_url": "",
+  "apply_url": "https://apply.workable.com/faro/j/6BA81EC4EA",
   "builtin_url": "https://builtin.com/job/senior-software-engineer/12913958",
   "note": "Posted 2026-12-05 (Built In); remote (US); $170,000-$200,000. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 08:5xZ.",
   "id": "944896d7f804",
@@ -26340,7 +26349,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "employer posting found 2026-12-08 (workday): https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Senior-Software-Engineer--Agentic-Platform-Interfaces---ThousandEyes--Remote-_2031785 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -28948,7 +28958,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "same Cisco posting as row d002bc7fd097 (Workday job 2031785)"
  },
  {
   "route": "one_click",
@@ -33780,7 +33791,7 @@
   "company": "NorthWinds Technology Solutions",
   "title": "Manager, Product Engineering",
   "url": "https://builtin.com/job/manager-product-engineering/12823641",
-  "apply_url": "https://builtin.com/job/manager-product-engineering/12823641",
+  "apply_url": "https://recruiting.ultipro.com/DEL1009/JobBoard/f8d0fddb-e8bc-4f98-8761-f8b9c6082a70/OpportunityDetail?opportunityId=1eafd96b-df6a-4a47-be68-0212ba75350a",
   "note": "Posted 2026-12-04 (builtin); Remote (US); Roanoke, VA / Naperville, IL / Stevens Point, WI listed; pay not stated. Leads one of six agile product teams (engineers and QA, with a Product Owner and Tech Lead) on Keyspring, the dental-insurance administration SaaS NorthWinds builds for Delta Dental companies (AWS, Java / Spring Boot, Angular); 5+ yrs OO development and databases, 3+ yrs cloud, managing experience preferred; also tracks delivery against SOWs with Customer Success. Full-time remote. Pay not stated. No Greenhouse / Ashby / Lever board found for the employer; apply through Built In. No prior applications. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "8ce1fd8d9ae5",
   "added": "2026-12-06T19:33:18Z",
@@ -33839,7 +33850,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "employer posting found 2026-12-08 (workday): https://workday.wd5.myworkdayjobs.com/Workday/job/USA-NY-Remote/Principal-Software-Development-Engineer_JR-0112177 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -33881,7 +33893,7 @@
   "company": "Veson Nautical",
   "title": "Principal Software Engineer",
   "url": "https://builtin.com/job/principal-software-engineer/12852234",
-  "apply_url": "https://builtin.com/job/principal-software-engineer/12852234",
+  "apply_url": "https://jobs.jobvite.com/veson/job/oz69Bfw9",
   "note": "Posted 2026-12-04 (builtin); Remote (US; #LI-Remote; HQ Boston); pay not stated. Hands-on principal on the Veson Platform (TypeScript services, APIs and the 'CoCaptain' agentic workflows alongside IMOS) for maritime shipping; work spans backend, frontend, data, infra and AI engineering; 8+ yrs. Remote. Pay not stated. Employer ATS not identified (veson.com/careers loads jobs by script). No prior applications. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "26f8615ba84c",
   "added": "2026-12-06T19:33:18Z",
@@ -33890,7 +33902,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "applied 2026-12-08 by the cloud Jobvite bot (employer posting jobs.jobvite.com/veson/job/oz69Bfw9)"
  },
  {
   "route": "apply_myself",
@@ -33932,7 +33945,7 @@
   "company": "General Motors",
   "title": "Senior Software Engineer - Virtual Cloud Platform",
   "url": "https://builtin.com/job/senior-software-engineer-virtual-cloud-platform/12628027",
-  "apply_url": "https://builtin.com/job/senior-software-engineer-virtual-cloud-platform/12628027",
+  "apply_url": "https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/",
   "note": "Posted 2026-12-01 (workday); Hybrid; Mountain View, CA among the listed sites (also Austin, TX; Warren / Milford, MI); $129,400 - $198,400. VEST team (Virtualization & Embedded Software Development Tools): cloud / virtualization platform and co-simulation tooling that speeds vehicle software development (platform side, not on-vehicle code); 10+ yrs. Hybrid; Mountain View qualifies. Workday (generalmotors.wd5.myworkdayjobs.com/Careers_GM): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). 3 prior GM applications (other roles). Built In lane 2026-12-06 (re-screen of the 30-day listings; the hourly sweep had marked this card seen and dropped it on the old 3-role company cap or level rule (volume mode allows it now)). Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "c60ca74d1248",
   "added": "2026-12-06T19:33:18Z",
@@ -35530,7 +35543,7 @@
   "company": "DigniFi",
   "title": "Engineering Manager",
   "url": "https://builtin.com/job/engineering-manager/12945191",
-  "apply_url": "https://builtin.com/job/engineering-manager/12945191",
+  "apply_url": "https://dignifi.applytojob.com/apply/zGYoNwctdN/Engineering-Manager",
   "note": "Posted 2026-12-07 (builtin); Remote (US): '100% Remote Work ... This is a remote position'; $155,000 - $185,000. Leadership (hands-on EM). Leads DigniFi's Post-Originations Engineering team: partner-facing APIs that let dealers / service centers integrate its point-of-sale financing; people management plus technical design. Fintech lender: allowed because the role is remote. Source: Built In card 12945191 (hourly run bi1207bq, never routed); full posting read 2026-12-08 (full time, telecommute, USA). No employer board in the saved Greenhouse / Ashby / Lever sweeps (bi_match.py): apply through Built In while signed in (employer: DigniFi). Gates OK; DigniFi: 0 applications, 0 rows. Source: leadership sweep 2026-12-08.",
   "id": "e114a25eb81e",
   "added": "2026-12-08T00:49:12Z",
@@ -35807,7 +35820,8 @@
   "added": "2026-12-08T05:35:45Z",
   "sent": [
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "employer posting found 2026-12-08 (greenhouse): https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280152004 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -35883,6 +35897,78 @@
   "note": "Posted 2026-12-05; builtin listing https://builtin.com/job/senior-staff-software-engineer-united-states/12892664; employer posting found via saved greenhouse sweep (housecall). Posted 2026-12-05 (Built In); remote (US); $161,250-$268,750. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "81bb0ba742ad",
   "added": "2026-12-08T08:13:29Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Teladoc Health",
+  "title": "Director, Software Engineering, Healthcare Interoperability",
+  "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Director--Software-Engineering--Healthcare-Interoperability_JR21317",
+  "apply_url": "",
+  "note": "Posted 2026-11-26; builtin listing https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305; employer posting found via ext_links.json (research lane 2026-12-08 (high): Workday req JR21317 (USA any location remote) from General Catalyst Getro board apply link (exact title, $180K-$215K, Getro first seen Nov 4 2026); utm params stripped; not opened (Workday paused)). Posted 2026-11-26 (employer site); remote (US); $180,000 - $215,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "3d823de77c3e",
+  "added": "2026-12-08T08:35:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Senior Systems Software Engineer - Chromium Engineering For GeForce Now",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Software-Engineer---Chromium-Engineering-For-GeForce-Now_JR2030271",
+  "apply_url": "",
+  "note": "Posted 2026-11-24; builtin listing https://www.builtinsf.com/job/senior-systems-software-engineer-chromium-engineering-geforce-now/12440070; employer posting found via ext_links.json (research lane 2026-12-08 (high): Exact title, req JR2030271 (Santa Clara + Remote, $187.5K-$442K, Getro shows posted Nov 24 2026) from AnitaB Getro board apply link; not opened (Workday paused)). Posted 2026-11-24 (employer site); Remote, remote (US); $187,500 - $442,000. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
+  "id": "ec71d8385c40",
+  "added": "2026-12-08T08:35:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Senior Software Engineer, Agentic Platform Interfaces \u2013 ThousandEyes (Remote)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Senior-Software-Engineer--Agentic-Platform-Interfaces---ThousandEyes--Remote-_2031785",
+  "apply_url": "",
+  "note": "Posted 2026-12-05; builtin listing https://builtin.com/job/senior-software-engineer-agentic-platform-interfaces-thousandeyes-remote/12914420; employer posting found via ext_links.json (research lane 2026-12-08 (high): Exact title, Cisco Workday req 2031785 (RTP NC + Atlanta/Boston, Remote) from Scoutify's original-job link (posted Dec 5 2026, closes 12/30/2026); not opened (Workday paused)). Posted 2026-12-05 (Built In); remote (US); $139,300-$282,000. Use Apply on Built In (signed in) or Cisco's careers site. Source: Built In lane 2026-12-05 09:5xZ.",
+  "id": "17e5c521e291",
+  "added": "2026-12-08T08:35:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Workday",
+  "title": "Principal Software Development Engineer",
+  "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-NY-Remote/Principal-Software-Development-Engineer_JR-0112177",
+  "apply_url": "",
+  "note": "Posted 2026-12-04; builtin listing https://builtin.com/job/principal-software-development-engineer/12890213; employer posting found via ext_links.json (research lane 2026-12-08 (high): Workday req JR-0112177 (USA NY Remote, $206,400-$309,600 NY / $173,300-$309,600 other US, 'identity as the control plane') from Scoutify original link, posted Dec 4 2026; not opened). Posted 2026-12-04 (workday); Remote 'home office' role, US (primary NY metro; other US locations allowed); $173,300 - $309,600 ($206,400 - $309,600 NY metro). Identity / governance product ('identity as the control plane'): distributed systems, identity, security or large-scale data experience, platforms for developers; 12+ yrs. Remote home-office role. Workday (workday.wd5.myworkdayjobs.com/Workday): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). CHECK: Workday rejected the applicant for P",
+  "id": "2f6c485032a7",
+  "added": "2026-12-08T08:35:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "ExtraHop",
+  "title": "Sr. Software Engineer | Framework",
+  "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280152004",
+  "apply_url": "",
+  "note": "Posted 2026-12-08; builtin listing https://builtin.com/job/sr-software-engineer-framework/12952550; employer posting found via ext_links.json (research lane 2026-12-08 (high): Greenhouse API: 'Sr. Software Engineer | Framework', Remote | Seattle, WA, first published 2026-12-07). Posted 2026-12-08 (builtin); Remote (US); 165000 - 180000. Senior IC (Framework team). ExtraHop rejected the applicant 2026-10-08 for a different role (Principal Software Engineer | Data Science); a rejection blocks the same role only. No employer board in the saved Greenhouse / Ashby / Lever sweeps (bi_match.py): apply through Built In while signed in (employer: ExtraHop). Source: hourly Built In run bi1208bw.",
+  "id": "1ea90a331622",
+  "added": "2026-12-08T08:35:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Holman",
+  "title": "Director - Digital Platform Engineering",
+  "url": "https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Director---Digital-Platform-Engineering_R0056586",
+  "apply_url": "",
+  "note": "Posted 2026-11-24; builtin listing https://builtin.com/job/director-digital-platform-engineering/11005426; employer posting found via the row's employer apply link. Posted 2026-11-24 (employer site); remote (US); $204,020 - $316,230. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "id": "e40df31ff5f6",
+  "added": "2026-12-08T08:43:21Z",
   "sent": []
  }
 ]
