@@ -137,10 +137,10 @@
   "at": "2026-12-06T18:01:44Z"
  },
  "builtin.com": {
-  "until": 1796428078.1309984,
-  "code": 403,
-  "at": "2026-12-03T23:47:58Z",
-  "note": "Cloudflare JS challenge (403 'Just a moment...') on /company/pwc/jobs to the leadership lane agent (one request); host paused 24 h"
+  "until": 1796776057.363898,
+  "code": "challenge",
+  "at": "2026-12-08T00:27:37Z",
+  "note": "lead3 lane 20261208: challenge page on https://builtin.com/robots.txt"
  },
  "lensa.com": {
   "until": 1796430926.7033303,
