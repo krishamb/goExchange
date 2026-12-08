@@ -2,7 +2,7 @@
 
 Applicant 2026-12-03 ~7:25 PM PT: "Please apply to all the builtin platform jobs ... Why can't you apply automatically".
 Built In reveals each job's employer link only to signed-in visitors, so the run happens in the applicant's own Chrome
-(ashby_fill/builtin.js inside the filler userscript, v2026.12.03.3+): START opens the first Built In job with the list in the
+(ashby_fill/builtin.js inside the filler userscript, v2026.12.08.1+): START opens the first Built In job with the list in the
 URL hash (#akfbi=...); that tab opens each job's Apply link in a second tab; Ashby / Lever postings are filled and submitted
 by the usual filler (only when every required question is answered), other sites are recorded with their employer link.
 Rows: live Built In rows (not dropped, not in the Gmail ledger) added in the last <days> days, leadership first.
@@ -55,14 +55,15 @@ a.start{{display:inline-block;padding:14px 26px;background:#2b6cb0;color:#fff;bo
 ol li{{margin:4px 0}} .box{{background:#f4f8fd;border:1px solid #c9dcf2;border-radius:10px;padding:12px 16px;margin:14px 0}}</style></head><body>
 <h1>Built In Click Run - {len(pick)} jobs</h1>
 <div class="box"><b>Before you press START</b><ol>
-<li>Tampermonkey: Dashboard &rarr; "Check for userscript updates" so the filler is <b>v2026.12.03.3 or newer</b> (if START shows nothing, open the filler in Tampermonkey and update it).</li>
-<li>Be <b>signed in to Built In</b> in this Chrome (builtin.com).</li>
-<li>If Chrome blocks the second tab, click the pop-up icon in the address bar &rarr; "Always allow pop-ups from builtin.com" &rarr; press Resume in the Built In panel.</li></ol>
-The Built In tab stays open and opens each job's Apply link in a second tab, one at a time. Ashby and Lever applications are
+<li>Tampermonkey: Dashboard &rarr; "Check for userscript updates" so the filler is <b>v2026.12.08.1 or newer</b> (the Built In panel shows the version; if START shows nothing, open the filler in Tampermonkey and update it).</li>
+<li>Your email is saved in the filler's <b>Setup (once)</b> (on any Ashby job page). Built In now asks for your first name, last name and email before it shows the employer's page; the filler answers that form for you once (name from your profile, email from Setup). No Built In sign-in is needed.</li>
+<li>Pop-ups allowed for builtin.com (pop-up icon in the address bar &rarr; "Always allow pop-ups from builtin.com" &rarr; Resume in the Built In panel).</li></ol>
+The Built In tab stays open and opens each job's Apply link in <b>its own tab</b>, one at a time. Ashby and Lever applications are
 filled and submitted automatically, and so are Greenhouse ones (security codes read from your Gmail tab), only when every
-required question is answered by your rules; CAPTCHAs pause. Other sites (Workday, iCIMS, ...) are recorded with their
-employer link: press <b>Copy summary</b> in the Built In panel at the end and paste it into the chat, and the cloud bots
-apply to the Workday ones.</div>
+required question is answered by your rules; CAPTCHAs pause; a submitted job's tab closes. On other sites (SmartRecruiters, iCIMS,
+Workable, Rippling ...) the form is filled where the filler runs and that tab <b>stays open</b> for you to check and submit; sites the
+filler does not run on (Workday, company pages) stay open too. At the end press <b>Copy summary</b> in the Built In panel and paste
+it into the chat (the cloud bots apply to the Workday ones).</div>
 <p><a class="start" href="{H.escape(start)}" target="_blank" rel="noopener">START</a></p>
 <ol>{lis}</ol></body></html>"""
 out = os.path.join(R.SC, f"BUILTIN_AUTO_{stamp}_WIN.html"); open(out, "w").write(page)

@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-03.3';
+const VERSION = '2026-12-08.1';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -886,11 +886,13 @@ function nextUrl(item) {
 }
 // ---- Built In Click Run (builtin.js): its second tab ("akf-bichild") lands here from a Built In Apply link ----
 const BIHOP_KEY = 'bihop', BI_CHILD = 'akf-bichild';
-function biHopActive() {   // the run's second tab: its window name, or (if a cross-site move cleared the name) a tab opened by the Built In tab
+function biHopActive() {   // the CURRENT job's tab: its window name ("akf-bichild:<job>", 2026-12-08: one tab per job), or (if a cross-site move cleared the name) a tab opened by the Built In tab
   const h = S.get(BIHOP_KEY, null);
   if (!h || h.state !== 'hop' || Date.now() - h.at > 90000) return null;
+  const nm = String(W.name || '');
+  if (nm.startsWith(BI_CHILD)) return nm === BI_CHILD || nm === BI_CHILD + ':' + h.id ? h : null;   // another job's tab, left open for the applicant: never answers for this job
   let op = false; try { op = !!W.opener; } catch (e) { op = true; }
-  return String(W.name || '') === BI_CHILD || op ? h : null;
+  return op ? h : null;
 }
 async function biLanding() {   // an Ashby / Lever posting: a one-job auto batch (the usual fill + submit-when-complete); true when handled
   const h = biHopActive(); if (!h) return false;

@@ -529,3 +529,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (Built In's "Slash (slash.com)"). Tool issues reported: builtin.py's NOT_HERE misses "unable to pursue candidates in ...
   California", its agency check misses the curly apostrophe in "We're an agency", and Built In maps "Republic of Georgia"
   to Georgia, USA; Whatnot left Ashby (a Greenhouse board "whatnot" is unverified).
+- 2026-12-08 ~3 PM PT (applicant: "Built in does not populate, please fix it, I have removed the pop up block"): Built In
+  changed its Apply flow. A visitor it does not recognise is sent from /job/<slug>/<id>?handler=ApplyRedirect to
+  ?applyRequired=true, a First name / Last name / Email form ("Continue"; isApplyIdentityRequired) that POSTs
+  {firstName, lastName, email} to ?handler=HandleSaveNewUser and only then opens the employer's page; sign-in is not
+  involved. builtin.js (filler v2026.12.08.1) now answers that form in the job's own tab from the filler's data (name from
+  the exported profile, email from Setup in the applicant's browser; nothing personal in the repo), the same request Built
+  In's Continue sends, then follows the Apply link again in that tab. If Built In refuses, or no email is saved in Setup,
+  the run pauses with the form filled and says what to do. Each job now opens in its own tab ("akf-bichild:<job id>"): a
+  submitted job's tab closes; every other job's tab stays open (the generic filler's filled form, or the employer page) so
+  nothing filled is navigated away. core.js biHopActive accepts only the current job's tab name. Tested end to end against
+  a local mock of Built In + employer sites (scratchpad bi_test/run2.js: identity success, refusal, no email). Built In
+  pages were read signed out only (public GETs); never submit Built In's form from the cloud.
