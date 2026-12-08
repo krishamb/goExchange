@@ -6,7 +6,7 @@
   "at_ts": 1796682404.1498177
  },
  "jobicy.com_last": {
-  "at_ts": 1796675230.8980389
+  "at_ts": 1796689977.3681076
  },
  "myworkdayjobs.com": {
   "until": 1796772385.568671,
@@ -137,10 +137,10 @@
   "at": "2026-12-06T18:01:44Z"
  },
  "builtin.com": {
-  "until": 1796776057.363898,
-  "code": "challenge",
-  "at": "2026-12-08T00:27:37Z",
-  "note": "lead3 lane 20261208: challenge page on https://builtin.com/robots.txt"
+  "until": 1796428078.1309984,
+  "code": 403,
+  "at": "2026-12-03T23:47:58Z",
+  "note": "Cloudflare JS challenge (403 'Just a moment...') on /company/pwc/jobs to the leadership lane agent (one request); host paused 24 h. 2026-12-08T00:27:37Z: the lead3 lane wrote a 'challenge' pause here by mistake: its pattern matched the robots.txt line 'Disallow: *challenge-platform' in a normal HTTP 200 response (normal Built In pages also carry Cloudflare's /cdn-cgi/challenge-platform/ beacon); builtin.com did not refuse; the same lane restored this entry at 2026-12-08T00:28:36Z."
  },
  "lensa.com": {
   "until": 1796430926.7033303,

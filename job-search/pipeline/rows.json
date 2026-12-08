@@ -35025,5 +35025,109 @@
   "id": "8cb2315ed6c3",
   "added": "2026-12-07T23:35:42Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Instacart",
+  "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+  "url": "https://job-boards.greenhouse.io/instacart/jobs/8458413",
+  "apply_url": "https://job-boards.greenhouse.io/instacart/jobs/8458413",
+  "note": "Posted 2026-12-07 (greenhouse); United States - Remote (Flex First; remote anywhere in the US); $230,000 - $242,500 base in CA (NY/CT/NJ same; WA $220K-$232K; other states $192K-$242.5K) + equity. First published 2026-12-07 22:13Z (Greenhouse API). Engineering manager for a Data Infrastructure team (open Iceberg lakehouse, governance / access patterns, multi-engine compute: Flink, Trino, Spark, Kafka, Snowflake / Databricks); 6+ yrs SWE incl. 2+ yrs managing data-infra / distributed-systems engineers. Hidden from the hourly sweep only because the team name contains 'Governance' (relaxed re-screen of h1207bq, then read by hand: a real engineering leadership role). Gates OK (5 prior Instacart roles, none the same; rejections were for EM Site Reliability, Sr SWE II Ads Data Solutions, Director AI Solutions Strategy). Cap: ~2 in the last 45 days, 0 open rows. Job id not in any earlier bot batch or report (batchcheck.py: 0 flagged). Source: Greenhouse h1207bq (23:28Z) + Ashby/Lever a1207bq (23:28Z) / a1208br (00:27Z) saved sweeps, 30-day leadership re-screen (no requests) + one boards-api job lookup. Source: leadership sweep 2026-12-08.",
+  "id": "03a264b8801b",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Censys",
+  "title": "Director of Engineering, Infrastructure & Security",
+  "url": "https://job-boards.greenhouse.io/censys/jobs/8966012002",
+  "apply_url": "https://job-boards.greenhouse.io/censys/jobs/8966012002",
+  "note": "Posted 2026-12-07 (greenhouse); Remote (US or Canada): 'located remotely but requires you to be in the United States or Canada'; $185,000 - $245,000 (SF / Seattle / NYC); $155,000 - $210,000 other US locations; + bonus and equity. First published 2026-12-07 19:50Z (Greenhouse API). Leads a multi-team infrastructure org: on-prem infrastructure and networking (three colo data centers), cloud SRE (GCP), application security and FinOps; grows Staff engineers into managers, owns infra spend. Not security-only (infra / networking / SRE / FinOps plus AppSec), so it fits the Director of Engineering / Infrastructure target; the title tripped the 'security' word in harvest.py's filter, which is why no sweep routed it. No clearance language. Gates OK (5 prior Censys roles, all different; no rejections). Cap: ~3 in the last 45 days, 0 open rows. batchcheck.py: 0 flagged. Source: Greenhouse h1207bq (23:28Z) + Ashby/Lever a1207bq (23:28Z) / a1208br (00:27Z) saved sweeps, 30-day leadership re-screen (no requests) + one boards-api job lookup (the saved text stopped mid-way through the location paragraph). Greenhouse bot 2026-12-08: the form asks 'Did AI complete this application?' (an AI-use question only you can answer). Source: leadership sweep 2026-12-08.",
+  "id": "cefe92120608",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": [
+   "2026-12-08T00:55:38Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Airbnb",
+  "title": "Engineering Manager, Marketing Technology",
+  "url": "https://job-boards.greenhouse.io/airbnb/jobs/8374941",
+  "apply_url": "https://job-boards.greenhouse.io/airbnb/jobs/8374941",
+  "note": "Posted 2026-11-10 (greenhouse); United States - Remote ('eligible for remote work within the United States'; onsite gatherings 2-4 times a year); $212,000 - $265,000 + bonus, equity. First published 2026-11-10 21:22Z (updated 2026-12-07; inside the 30-day window). Leads two engineering teams that own Airbnb's communications platform end to end: Orchestration (event- / list-triggered journeys at Airbnb scale) and Delivery (routing billions of email / SMS / push / WhatsApp messages, contact preferences, vendor routing), AI-native (agents, LLM automation), 24/7 on-call production services. A software-infrastructure EM inside the Marketing Technology engineering org, not a marketing role; harvest.py's 'marketing' title word hid it. Gates OK (6 prior Airbnb roles, all different; the 2026-12-07 rejection was for EM, Payments, a different role). Cap: ~4 in the last 45 days, 0 open rows. batchcheck.py: 0 flagged. Source: Greenhouse h1207bq (23:28Z) + Ashby/Lever a1207bq (23:28Z) / a1208br (00:27Z) saved sweeps, 30-day leadership re-screen (no requests) + one boards-api job lookup. Source: leadership sweep 2026-12-08.",
+  "id": "cdf8de919122",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Airbnb",
+  "title": "Engineering Manager, Profile & Community",
+  "url": "https://job-boards.greenhouse.io/airbnb/jobs/8407574",
+  "apply_url": "https://job-boards.greenhouse.io/airbnb/jobs/8407574",
+  "note": "Posted 2026-12-07 (greenhouse); Remote (US): 'This position is US - Remote Eligible' (must live in a state where Airbnb, Inc. has a registered entity; occasional office / offsite visits); $212,000 - $265,000. Leadership. Leads the multi-platform Profile & Community team (profiles, onboarding, the Airbnb social graph and in-person social features). Source: Built In card 12944635 (https://builtin.com/job/engineering-manager-profile-community/12944635) from the hourly run bi1207bp, never routed. Employer posting confirmed open 2026-12-08 00:27Z: job-boards.greenhouse.io/airbnb/jobs/8407574 redirects to careers.airbnb.com/positions/8407574 (published 2026-12-07T23:53Z); matched offline by bi_match.py against h1207bq_raw (Greenhouse airbnb, posted 2026-12-07). Gates OK (GATES_NO_CAP); Airbnb: 3 applications in the last 45 days, 0 open rows; an earlier Airbnb rejection was for a different role. Source: leadership sweep 2026-12-08.",
+  "id": "12a794ebaba0",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "DigniFi",
+  "title": "Engineering Manager",
+  "url": "https://builtin.com/job/engineering-manager/12945191",
+  "apply_url": "https://builtin.com/job/engineering-manager/12945191",
+  "note": "Posted 2026-12-07 (builtin); Remote (US): '100% Remote Work ... This is a remote position'; $155,000 - $185,000. Leadership (hands-on EM). Leads DigniFi's Post-Originations Engineering team: partner-facing APIs that let dealers / service centers integrate its point-of-sale financing; people management plus technical design. Fintech lender: allowed because the role is remote. Source: Built In card 12945191 (hourly run bi1207bq, never routed); full posting read 2026-12-08 (full time, telecommute, USA). No employer board in the saved Greenhouse / Ashby / Lever sweeps (bi_match.py): apply through Built In while signed in (employer: DigniFi). Gates OK; DigniFi: 0 applications, 0 rows. Source: leadership sweep 2026-12-08.",
+  "id": "e114a25eb81e",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": [
+   "2026-12-08T00:55:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "HealthEquity",
+  "title": "Manager, Data Engineering",
+  "url": "https://www.dice.com/job-detail/726679d3-1bd8-4308-acc1-75f7f2573cdf",
+  "apply_url": "https://www.dice.com/job-detail/726679d3-1bd8-4308-acc1-75f7f2573cdf",
+  "note": "Posted 2026-12-06 (icims); Remote (US): 'This is a remote position' (hybrid only for people within 40 miles of Draper, UT; quarterly onsite 'Trailhead' with travel paid); $115,000 - $184,500. Leadership (data engineering manager, part hands-on). Owns strategy, architecture and operations of HealthEquity's enterprise data-integration platform (API / event-driven / cloud integrations, data quality, observability, secure patterns for AI agents). HSA custodian (financial services): allowed because remote. Source: Dice 72 h pass l3d1208t (Direct Hire, Full-time; posted 2026-12-06T16:09Z, valid through 2027-01-07). Employer posting on iCIMS: https://careers-healthequity.icims.com/jobs/8829/manager%2c-data-engineering/job (not fetched; iCIMS stays apply_myself). Gates OK; HealthEquity: 0 applications; its one row in rows.json is a different, dropped analytics role. Source: leadership sweep 2026-12-08.",
+  "id": "c3ac8f96b442",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": [
+   "2026-12-08T00:55:38Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Grow Therapy",
+  "title": "Engineering Manager, Partnerships",
+  "url": "https://jobs.ashbyhq.com/grow-therapy/7c1a3ad0-985a-4b66-85f4-910d8e8256ec",
+  "apply_url": "https://jobs.ashbyhq.com/grow-therapy/7c1a3ad0-985a-4b66-85f4-910d8e8256ec",
+  "note": "Posted 2026-12-02 (ashby); Hybrid: San Francisco, CA (Bay Area; the posting also lists New York City and Seattle); $225K - $300K + equity. Leadership. Leads Partnerships engineering: two backend / full-stack teams (~8 engineers) building partner integrations, scheduling / booking APIs, eligibility-file ingestion at millions of records, LLM-based referral / authorization intake. 'Partnerships' is the team's name: the business-development title rule had hidden it (RULES 2026-11-30 relaxed re-screen). Source: Built In SF card 12755222 (builtinsf.com/jobs/dev-engineering/senior, a listing builtin.py does not read); Ashby posting open in the 00:26Z sweep a1208br (publishedAt 2026-12-02, Hybrid). Gates OK; Grow Therapy: 0 applications + 1 open row (Senior Manager, Data). Source: leadership sweep 2026-12-08.",
+  "id": "7688e9660661",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Asurion",
+  "title": "Director, Data Engineering",
+  "url": "https://www.builtinsf.com/job/director-data-engineering/12379909",
+  "apply_url": "https://www.builtinsf.com/job/director-data-engineering/12379909",
+  "note": "Posted 2026-11-20 (workday); San Mateo, CA (on-site; Bay Area); travel up to 20%; not stated. Leadership. Owns the data pillar's platform engineering team on Databricks: ingestion, batch / streaming platform operations, data contracts, migration of reporting workloads, AI / self-service analytics enablement; manages managers and senior engineers. Workday: Asurion hires on asurion.wd5.myworkdayjobs.com (AsurionCareers_US, wd_tenants.json); myworkdayjobs.com is paused until 2026-12-08T23:26Z, so the Workday job link and its own date were not looked up (posted = Built In's datePosted). Source: Built In SF card 12379909 (builtinsf.com/jobs/data-analytics/expert-leader, a listing builtin.py does not read). Gates OK; Asurion: 1 application in the last 45 days, 0 rows. Source: leadership sweep 2026-12-08.",
+  "id": "dea5a0d23ee0",
+  "added": "2026-12-08T00:49:12Z",
+  "sent": [
+   "2026-12-08T00:55:38Z"
+  ]
  }
 ]

@@ -700,15 +700,18 @@
     "2026-10-15",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
    ],
-   "count": 6,
+   "count": 8,
    "roles": [
     "Senior Machine Learning Engineer, Trust",
     "Engineering Manager, External Search & AI Optimization",
     "Engineering Manager, Machine Learning",
     "Engineering Manager, Payments",
-    "Senior Engineering Manager, Storage"
+    "Senior Engineering Manager, Storage",
+    "Engineering Manager, Marketing Technology",
+    "Engineering Manager, Profile & Community"
    ],
    "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match"
   },
@@ -10603,15 +10606,17 @@
     "2026-10-15",
     "2026-10-16",
     "2026-12-03",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Software Engineer II, Ads Data Solutions Engineering",
     "Director, AI Solutions Strategy & Planning",
     "Engineering Manager, Site Reliability",
     "Senior Staff Software Engineer, AI Productivity",
-    "Staff Software Engineer, Ads Data Platform"
+    "Staff Software Engineer, Ads Data Platform",
+    "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward",
    "rejected": true

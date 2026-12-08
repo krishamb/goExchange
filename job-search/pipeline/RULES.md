@@ -442,3 +442,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   NVIDIA's form (template wd_nvidia_dc23580b) on 2026-12-07; its decisions are in <scratchpad>/wd_autoapprove.log.
 - nextcode.sh picks the first unserved CODE REQUEST in ANY gh_batch*.log: a request left unserved on purpose (Together
   AI 2026-12-06 06:46Z, stopped at the cap) must be appended to gh_served.txt, or the relay hands the next code to it.
+- 2026-12-08 00:15Z leadership sweep (applicant: "Sweep all the CTO Head of Eng VP Senior Director Director Engineering
+  Manager Role across builtin, VCboards, dice, start up boards, linkedin, indeed"): two lane agents (lanes/lead2_20261208
+  = ATS raw re-screens, YC, feeds, Oracle, SmartRecruiters, Gmail job alerts incl. Indeed; lanes/lead3_20261208 = Built In
+  leadership + Dice). Submitted by the Greenhouse bot: Airbnb EM Marketing Technology, Airbnb EM Profile & Community,
+  Instacart EM Data Infrastructure. Censys asks "Did Ai complete this application?" (apply_myself). VC boards were swept
+  the same day (1 leadership role). harvest.py's title filter hid leadership roles whose TEAM name is "Security",
+  "Marketing", "Partnerships" or "Production Engineering" (Censys, Airbnb, Grow Therapy, Harvey): read team-word drops
+  by hand in leadership sweeps. Held for the applicant: Western Digital Senior Director AI Platforms (department IT),
+  Aircall Head of Data (data-science title rule), Harvey EM Production Engineering (Harvey at 13 listed rows), Apple SEM
+  (cap), CoreWeave EM and Rippling Director (older than a month). Instacart's "What state or province do you currently
+  live in?" ("(US) California") is now a rule.
