@@ -35970,5 +35970,70 @@
   "id": "e40df31ff5f6",
   "added": "2026-12-08T08:43:21Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Affirm",
+  "title": "Manager, Software Engineering",
+  "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "dropped": "Affirm's own Greenhouse posting with this title is Remote UK (job 8199288003); the WWR 'remote US' label is not borne out",
+  "id": "95f0e09e7287",
+  "added": "2026-12-08T09:38:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Pinterest",
+  "title": "Sr. UX Engineer",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-ux-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-06 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "dropped": "title: UX engineering is outside the target titles",
+  "id": "dce28963b8e4",
+  "added": "2026-12-08T09:38:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Pinterest",
+  "title": "Sr Software Engineer, EPD Ads",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "dropped": "applied 2026-12-08 by the Greenhouse bot (job-boards.greenhouse.io/pinterest/jobs/8231071)",
+  "id": "50722c022b9f",
+  "added": "2026-12-08T09:38:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Reddit",
+  "title": "Senior Machine Learning Engineer, Ads ML Efficiency",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "dropped": "Reddit at the company cap (10 applications in 45 days)",
+  "id": "2adb14444a78",
+  "added": "2026-12-08T09:38:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Reddit",
+  "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "dropped": "Reddit at the company cap (10 applications in 45 days)",
+  "id": "ea5700c1bcd9",
+  "added": "2026-12-08T09:38:17Z",
+  "sent": []
  }
 ]

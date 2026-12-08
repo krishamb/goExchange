@@ -21,7 +21,7 @@ BLK = os.path.join(HERE, "blocks.json"); REFUSE = (401, 403, 406, 429, 503)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "https://api.lever.co/v0/postings/{}?mode=json",
        "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}"}
-GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": 3.2}
+GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": 6.0}
 ORDER = ["ashby", "lever", "greenhouse"]
 lock = threading.Lock()
 
@@ -46,10 +46,10 @@ def names_company(c, text):
 def probe(ats, slug, c):
     """(jobs, ok, refused_code)"""
     try:
-        if ats == "greenhouse":
-            meta = get(API[ats].format(urllib.parse.quote(slug)))
+        if ats == "greenhouse":   # 2026-12-08: one request per probe (the meta + jobs pair drew a 429 after 78 probes)
             jobs = get(API[ats].format(urllib.parse.quote(slug)) + "/jobs").get("jobs", [])
-            return len(jobs), bool(jobs) and names_company(c, meta.get("name") or ""), None
+            names = " ".join({(j.get("company_name") or "") for j in jobs[:20]})
+            return len(jobs), bool(jobs) and names_company(c, names), None
         d = get(API[ats].format(urllib.parse.quote(slug)))
         jobs = d.get("jobs", []) if ats == "ashby" else d
         text = " ".join((j.get("descriptionPlain") or j.get("description") or "")[:4000] + " " + (j.get("additionalPlain") or "")[:2000] for j in jobs[:5]) if jobs else ""
@@ -62,6 +62,15 @@ def probe(ats, slug, c):
 def main():
     src = sys.argv[1]; add = "--add" in sys.argv
     comps = json.load(open(src))
+    STATE = os.path.join(OUTD, "yc_boards_state.json")   # 2026-12-08: resumable across container restarts
+    try: st = json.load(open(STATE))
+    except Exception: st = {}
+    st.setdefault("found", []); st.setdefault("done", {a: [] for a in ORDER})
+    done = {a: set(st["done"].get(a, [])) for a in ORDER}; have = {f["company"] for f in st["found"]}
+    def save_state():
+        with lock:
+            st["done"] = {a: sorted(done[a]) for a in ORDER}; st["at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+            json.dump(st, open(STATE + ".tmp", "w"), indent=0); os.replace(STATE + ".tmp", STATE)
     B = json.load(open(os.path.join(HERE, "boards.json")))
     known = {k for v in B.values() for s in v for k in (g.norm(s), g.key(s))}
     todo = []
@@ -69,12 +78,13 @@ def main():
         loc = (c.get("all_locations") or "") + " " + " ".join(c.get("regions") or [])
         if not c.get("isHiring", True) or not re.search(r"United States|USA|\bUS\b|Remote|America|California|San Francisco", loc, re.I): continue
         if g.norm(c.get("slug") or "") in known or g.key(c.get("name") or "") in known or g.norm(c.get("name") or "") in known: continue
+        if c.get("name") in have: continue
         host = re.sub(r"^www\.", "", urllib.parse.urlsplit(c.get("website") or "").hostname or "")
         c["_stem"] = host.split(".")[0] if host else ""
         cands = [s for s in dict.fromkeys([(c.get("slug") or "").lower(), c["_stem"].lower()]) if re.fullmatch(r"[a-z0-9][a-z0-9-]{2,}", s or "")]
         if cands: c["_cands"] = cands; todo.append(c)
     print(f"yc_boards: {len(comps)} companies, {len(todo)} to probe (US / remote hiring, board not known)", flush=True)
-    found, stats = [], {a: {"probed": 0, "found": 0, "stopped": None} for a in ORDER}
+    found, stats = st["found"], {a: {"probed": 0, "found": 0, "stopped": None} for a in ORDER}
     Q = {a: queue.Queue() for a in ORDER}
     for c in todo: Q["ashby"].put(c)
     DONE = object(); Q["ashby"].put(DONE)
@@ -87,7 +97,8 @@ def main():
                 if nxt: Q[nxt].put(DONE)
                 return
             hit = None
-            if stats[a]["stopped"] is None:
+            if c.get("slug") in done[a]: pass   # probed on this ATS before a restart: not found there
+            elif stats[a]["stopped"] is None:
                 if blocked(h): stats[a]["stopped"] = "paused (blocks.json)"
                 for slug in c["_cands"]:
                     if stats[a]["stopped"] is not None: break
@@ -95,9 +106,14 @@ def main():
                     n, ok, refused = probe(a, slug, c)
                     if refused: pause(h, refused); stats[a]["stopped"] = f"HTTP {refused}: host paused 24 h"; print(f"  {a}: {stats[a]['stopped']}", flush=True); break
                     if ok: hit = {"company": c["name"], "yc_slug": c.get("slug"), "website": c.get("website"), "batch": c.get("batch"), "ats": a, "slug": slug, "jobs": n}; break
+            if stats[a]["stopped"] is None and c.get("slug") not in done[a] and not hit: done[a].add(c.get("slug"))   # fully probed here, nothing found
             if hit:
                 with lock: found.append(hit); stats[a]["found"] += 1
                 print(f"  + {a:10} {slug:28} {c['name'][:40]} ({n} jobs)", flush=True)
+                if add:
+                    try: g.add_board(a, slug)
+                    except Exception as e: print("  add_board failed", a, slug, e, flush=True)
+                save_state()
             elif nxt: Q[nxt].put(c)
     ts = [threading.Thread(target=worker, args=(a,), daemon=True) for a in ORDER]
     for t in ts: t.start()
@@ -106,15 +122,12 @@ def main():
         time.sleep(5)
         if time.time() - last > 300:
             last = time.time(); print(f"  progress {time.strftime('%H:%M:%SZ', time.gmtime())}: {stats}", flush=True)
-            json.dump(found, open(os.path.join(OUTD, "yc_boards_partial.json"), "w"), indent=1)
+        save_state()
     out = os.path.join(OUTD, f"yc_boards_{time.strftime('%Y-%m-%d_%H%MZ', time.gmtime())}.json")
     json.dump(found, open(out, "w"), indent=1)
     print(f"yc_boards: found {len(found)} boards {stats} -> {out}", flush=True)
-    if add:
-        n = 0
-        for f in found:
-            try: g.add_board(f["ats"], f["slug"]); n += 1
-            except Exception as e: print("  add_board failed", f, e)
-        print(f"added {n} boards to boards.json", flush=True)
+    save_state()
+    left = {a: sum(1 for c in todo if c.get("slug") not in done[a] and c.get("name") not in {f["company"] for f in found}) for a in ORDER}
+    print(f"not yet probed (run again after a pause ends): {left}", flush=True)
 
 if __name__ == "__main__": main()
