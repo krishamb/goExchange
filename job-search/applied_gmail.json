@@ -30498,6 +30498,15 @@
    "roles": [
     "Software Engineering, Agentic AI"
    ]
+  },
+  "klearnow": {
+   "name": "KlearNow",
+   "dates": [],
+   "count": 1,
+   "roles": [
+    "Technical Lead, Customs Platform"
+   ],
+   "via": "applicant's own application, date unknown (no confirmation email in the ledger); KlearNow's Senior Director of Engineering replied 2026-12-07 4:45 PM PT inviting a call (interviewing.json)"
   }
  }
 }
