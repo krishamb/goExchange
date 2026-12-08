@@ -5767,7 +5767,8 @@
     "Engineering Manager - Notebook Dataplane",
     "Senior Forward Deployed Engineer (Retail)"
    ],
-   "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application"
+   "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application; rejected 2026-12-08 (Senior Forward Deployed Engineer (Retail)): Databricks Recruiting email 12:31 PM PT: not moving forward",
+   "rejected": true
   },
   "datacor": {
    "name": "Datacor",
@@ -13361,7 +13362,8 @@
     "Engineering Manager, Workload Resilience",
     "Senior Software Engineer, Cloud Payments"
    ],
-   "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application"
+   "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application; rejected 2026-12-08 (Engineering Manager, Workload Resilience): MongoDB Recruiting email 11:45 AM PT: not proceeding with the application",
+   "rejected": true
   },
   "montecarlo": {
    "name": "Monte Carlo",
@@ -17811,7 +17813,8 @@
     "Senior Manager, Software Engineering, Infrastructure",
     "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)"
    ],
-   "status": "REJECTED 2026-10-24 (ML/AI - Supply Chain); on the rejected list; rejected 2026-12-06 (Staff Software Engineer): hiring team moved forward with other candidates"
+   "status": "REJECTED 2026-10-24 (ML/AI - Supply Chain); on the rejected list; rejected 2026-12-06 (Staff Software Engineer): hiring team moved forward with other candidates; rejected 2026-12-08 (Sr Software Engineer I/II, Operational AI): Samsara Recruiting email 12:02 PM PT: moving forward with other candidates",
+   "rejected": true
   },
   "samsungresearchamerica": {
    "name": "Samsung Research America",
