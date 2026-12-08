@@ -12,6 +12,9 @@ optional dropped (reason: the row is left out of every later file).
                                       new = rows never sent (the 5+ rows send); all = rows added in the last <days>
                                       days (the 9 PM send). Rows whose role is already in the Gmail ledger are left out.
                                       Prints the paths and the row ids written to <scratchpad>/last_build.json.
+                                      Since 2026-12-08 (applicant): only roles POSTED in the last ROWS_POST_DAYS (14) days are
+                                      listed, rows with no posting date are left out (ROWS_KEEP_UNDATED=1 keeps them;
+                                      ROWS_POST_DAYS=0 turns the window off); ROWS_SINCE=<UTC ISO> replaces the 'added' cut.
   rows.py mark-sent                   stamp the rows of the last build as sent (run after SendUserFile succeeds)
 
 The Apply Myself file stays contact-free: rows carry only public posting facts."""
@@ -39,6 +42,41 @@ def applied(x):
     import gates as g
     return any(g.same_role(x.get("title"), r) for r in g.prior(x.get("company"))["roles"])
 
+# Applicant 2026-12-08 ~11:55 PM PT, on the ALL_ROLES file of 2026-12-08 05:31Z: "Please only keep new positions and positions
+# within last 2 weeks" -> the applicant's files list only roles whose posting date is known and within ROWS_POST_DAYS (default 14)
+# days; a row with no posting date anywhere is left out (ROWS_KEEP_UNDATED=1 keeps it). The date comes from the row's note
+# (first match wins, in this order), else from the newest saved Greenhouse / Ashby / Lever sweep (harvest *_raw.json, no requests).
+_POSTED = [(r"(?:copies|copied) (?:the )?date from (\d{4}-\d{2}-\d{2})", "older copy"),   # an aggregator shows the posting is older than its listing
+           (r"\bPosted\s*~?\s*(\d{4}-\d{2}-\d{2})", "posted"), (r"\b(?:first )?published (?:on )?(\d{4}-\d{2}-\d{2})", "published"),
+           (r"datePosted (\d{4}-\d{2}-\d{2})", "datePosted"), (r"\b[Pp]osted (?:on )?(\d{4}-\d{2}-\d{2})", "posted"),
+           (r"posting (?:dated|first published) (\d{4}-\d{2}-\d{2})", "posted"), (r"^\s*LinkedIn (\d{4}-\d{2}-\d{2})", "LinkedIn listing (past-24 h search)"),
+           (r"Indeed job alert (\d{4}-\d{2}-\d{2})", "Indeed alert (new jobs)"), (r"\bPosted (\d{4}-\d{2})\b", "posted (month only)")]
+_SWEPT = None
+def posted(x):
+    """(YYYY-MM-DD, source) of the role's posting, or (None, None) when no date is known."""
+    global _SWEPT
+    n = x.get("note") or ""
+    for rx, src in _POSTED:
+        m = re.search(rx, n)
+        if m: return (m.group(1) + ("-01" if len(m.group(1)) == 7 else "")), src
+    if _SWEPT is None:
+        import glob
+        _SWEPT = {}
+        for pat in ("h*_raw.json", "a*_raw.json"):
+            for f in sorted(glob.glob(os.path.join(SC, "harvest", pat)), key=os.path.getmtime)[-1:]:
+                try: jobs = json.load(open(f))
+                except Exception: continue
+                for j in jobs:
+                    u = (j.get("url") or "").split("?")[0].rstrip("/")
+                    if not (u and j.get("ts")): continue
+                    _SWEPT[u] = j["ts"]; m = re.search(r"/jobs/(\d{5,})", u)
+                    if m: _SWEPT["gh:" + m.group(1)] = j["ts"]
+    for u in (x.get("url") or "", x.get("apply_url") or ""):
+        u2 = u.split("?")[0].rstrip("/"); m = re.search(r"(?:/jobs/|gh_jid=)(\d{5,})", u)
+        ts = _SWEPT.get(u2) or (_SWEPT.get("gh:" + m.group(1)) if m else None)
+        if ts: return time.strftime("%Y-%m-%d", time.gmtime(ts)), "saved sweep"
+    return None, None
+
 CSS = ("body{font:15px/1.45 system-ui,sans-serif;margin:16px;color:#111;background:#fff}table{border-collapse:collapse;width:100%}"
        "td,th{border:1px solid #ccc;padding:8px;vertical-align:top;text-align:left}th{background:#f3f3f3}a{color:#0b57d0}"
        "p.note{color:#444}h2{margin-top:28px}@media (max-width:600px){table,tbody,tr,td{display:block;width:100%;box-sizing:border-box}tr{border:1px solid #ccc;border-radius:8px;margin:0 0 12px;padding:8px 10px}thead{display:none}td{border:none;padding:3px 0}td:first-child{display:none}}@media (prefers-color-scheme:dark){body{background:#111;color:#eee}th{background:#222}td,th{border-color:#444}a{color:#8ab4f8}p.note{color:#bbb}}")
@@ -52,7 +90,8 @@ def page(title, intro, sections):
         for i, x in enumerate(rows, 1):
             u = x.get("apply_url") or x.get("url") or ""
             a = f'<a href="{e(u)}" target="_blank" rel="noopener">{e(link_text)}</a>' if u else "-"
-            out.append(f"<tr><td>{i}</td><td><b>{e(x['company'])}</b><br>{e(x['title'])}</td><td>{a}</td><td>{e(x.get('note') or '')}</td></tr>")
+            pd = f"<br><small>Posted {e(x['_posted'])}</small>" if x.get("_posted") else ""
+            out.append(f"<tr><td>{i}</td><td><b>{e(x['company'])}</b><br>{e(x['title'])}{pd}</td><td>{a}</td><td>{e(x.get('note') or '')}</td></tr>")
         out.append("</tbody></table>")
     out.append("</body></html>")
     return "\n".join(out)
@@ -108,7 +147,7 @@ def main():
         save(R); print(f"check: {n_chk} postings checked, {len(closed)} closed"); [print("  closed:", c) for c in closed]
     elif cmd == "build":
         mode = sys.argv[2] if len(sys.argv) > 2 else "new"; days = float(sys.argv[3]) if len(sys.argv) > 3 else 7
-        cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+        cut = os.environ.get("ROWS_SINCE") or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))   # ROWS_SINCE=<UTC ISO>: rows added since then
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         if os.environ.get("ROWS_NO_ONECLICK"): pick = [x for x in pick if x["route"] != "one_click"]   # Ashby / Lever go out on Click Run pages (rows_clickrun.py), not as links
         import glob, re
@@ -125,10 +164,20 @@ def main():
             m = re.search(r"(?:/jobs/|gh_jid=|[?&]token=)(\d{5,})", (x.get("url") or "") + " " + (x.get("apply_url") or ""))
             return m.group(1) if m else None
         pick = [x for x in pick if _gid(x) not in _bot or _gid(x) is None]
+        post_days = float(os.environ.get("ROWS_POST_DAYS", "14")); post_cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - post_days * 86400))
+        _kept, _old, _undated = [], [], []
+        for x in pick:
+            d, _src = posted(x)
+            if post_days and not d and not os.environ.get("ROWS_KEEP_UNDATED"): _undated.append(x); continue
+            if post_days and d and d < post_cut: _old.append(x); continue
+            _kept.append(dict(x, _posted=d or ""))
+        pick = _kept
+        if post_days: print(f"posting-date window {post_days:g} days (posted on or after {post_cut}): left out {len(_old)} older, {len(_undated)} with no posting date")
         stamp = time.strftime("%Y-%m-%d_%H%MZ", time.gmtime()); paths = []
         pick.sort(key=lambda x: (rank(x.get("title")), (x.get("company") or "").lower()))   # leadership first
         oc = [x for x in pick if x["route"] == "one_click"]; am = [x for x in pick if x["route"] == "apply_myself"]; bh = [x for x in pick if x["route"] == "bot_hold"]
         what = "New roles since the last file" if mode == "new" else f"Open roles from the last {days:g} days"
+        if post_days: what = ("New roles since the last file" if mode == "new" else f"Roles found in the last {days:g} days") + f" and posted in the last {post_days:g} days (on or after {post_cut}; roles with no posting date are left out)"
         if os.environ.get("ROWS_ONE", "1") == "1":   # applicant 2026-11-29 ~8:33 PM PST: "Please put everything in one" -> ONE file
             p = os.path.join(SC, f"ALL_ROLES_{stamp}.html")
             open(p, "w").write(page(f"All open roles, {stamp[:10]}", what + ". One list: one-click roles first (Ashby / Lever: open the application and submit), then roles to apply"

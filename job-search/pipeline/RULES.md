@@ -471,3 +471,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (hardware), Databook AI Strategy & Deployment Director / Manager (customer-success roles with commission). feeds.py now
   repairs double-encoded names from remoteok ("ŌURA" arrived as Latin-1 mojibake, so the gates never matched the Oura rows
   already listed / rejected and the same 2 roles came back every hour).
+- 2026-12-08 ~07:55Z (11:55 PM PT Dec 7), applicant on the ALL_ROLES file of 05:31Z (291 roles): "Please only keep new
+  positions and positions within last 2 weeks". rows.py build now lists only roles POSTED in the last 14 days
+  (ROWS_POST_DAYS; posting date from the row note - Posted / published / datePosted / LinkedIn past-24 h listing / Indeed
+  alert date, an aggregator's older copy wins - else from the newest saved Greenhouse / Ashby / Lever sweep); rows with no
+  posting date are left out (ROWS_KEEP_UNDATED=1 keeps them) and each listed role shows its posting date. The trimmed file
+  (ALL_ROLES_2026-12-08_0758Z, ROWS_SINCE=2026-12-01T05:31:38Z) had 155 roles: 102 older postings and 35 undated rows left
+  out (still in rows.json), ExtraHop added. The bots and the Click Run pages keep the 30-day window unless the applicant
+  asks otherwise.
