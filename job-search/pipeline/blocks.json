@@ -9,10 +9,11 @@
   "at_ts": 1796769633.1272247
  },
  "myworkdayjobs.com": {
-  "until": 1796772385.568671,
+  "until": 1796858932.4864838,
   "code": 429,
-  "at": "2026-12-07T23:26:25Z",
-  "host": "nvidia.wd5.myworkdayjobs.com"
+  "at": "2026-12-08T23:28:52Z",
+  "host": "kcura.wd1.myworkdayjobs.com",
+  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
  },
  "www.linkedin.com": {
   "until": 1796706036.6859932,

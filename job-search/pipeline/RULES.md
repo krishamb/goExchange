@@ -541,3 +541,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   nothing filled is navigated away. core.js biHopActive accepts only the current job's tab name. Tested end to end against
   a local mock of Built In + employer sites (scratchpad bi_test/run2.js: identity success, refusal, no email). Built In
   pages were read signed out only (public GETs); never submit Built In's form from the cloud.
+- 2026-12-08 23:28Z: the first Workday searches after the 24 h pause: labcorp answered, then kcura (wd1) drew 429 on its
+  FIRST request (no bot run since 2026-12-07 ~22:43Z). Every Workday tenant is paused again until 2026-12-09T23:28:52Z
+  (pending_2026-12-08_workday.json: 12 ready jobs incl. Labcorp Senior Director 2639818, 8 searches left). The cloud
+  egress looks rate-limited by Workday across tenants for a long time after a busy day: next time run the bot batch on
+  the ready jobs FIRST (their URLs are known: no searches), then at most a few searches, never a sweep, on the same day.
