@@ -11042,13 +11042,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Doximity",
   "title": "Senior Software Engineer",
   "url": "https://job-boards.greenhouse.io/doximity/jobs/8396204",
   "apply_url": "",
-  "note": "Posted 2026-12-02 (greenhouse); San Francisco, CA or Remote (U.S.); $165,000 to $227,000,. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z.",
+  "note": "Posted 2026-12-02 (greenhouse); San Francisco, CA or Remote (U.S.); $165,000 to $227,000,. hourly sweep 21:00Z Source: hourly sweeps 2026-12-02 21:00Z. Greenhouse bot 2026-12-08: the form requires 'What age group are you in?' (not in your saved facts), so apply yourself.",
   "id": "b4f9cfa0a03b",
   "added": "2026-12-02T21:03:24Z",
   "sent": [
