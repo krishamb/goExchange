@@ -15213,7 +15213,8 @@
   "builtin_url": "https://www.builtinsf.com/job/staff-software-engineer/12621112",
   "employer_posted": "2026-12-01",
   "open_check": "unknown",
-  "fresh_note": "Employer posting NOT found. swiftlynx.ai has no careers page (/careers answers 404, no jobs link in the site nav) and web searches find only aggregator copies (hirenata, jobless.dev) of a ~6-month-old 'Staff Software / Infrastructure Engineer' listing; no Ashby / Lever / Greenhouse / Rippling / Workable board. SwiftLynx sells AI resume screening. URL is the company site; posted is Built In's date, not verified. Needs the applicant: use the employer link behind Built In's Apply if they want it."
+  "fresh_note": "Employer posting NOT found. swiftlynx.ai has no careers page (/careers answers 404, no jobs link in the site nav) and web searches find only aggregator copies (hirenata, jobless.dev) of a ~6-month-old 'Staff Software / Infrastructure Engineer' listing; no Ashby / Lever / Greenhouse / Rippling / Workable board. SwiftLynx sells AI resume screening. URL is the company site; posted is Built In's date, not verified. Needs the applicant: use the employer link behind Built In's Apply if they want it.",
+  "dropped": "employer posting found 2026-12-08 (lever): https://jobs.lever.co/swiftlynx/6acb92df-19c6-44e2-8a0a-733fc75d5dbf - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -26012,7 +26013,8 @@
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z",
    "2026-12-08T07:58:57Z"
-  ]
+  ],
+  "dropped": "employer posting found 2026-12-08 (greenhouse): https://job-boards.greenhouse.io/housecall/jobs/6280626004 - listed as its own row"
  },
  {
   "route": "apply_myself",
@@ -35857,6 +35859,30 @@
   "dropped": "misfit: customer-success / account role with commission, not engineering (JD read 2026-12-08)",
   "id": "2af6678eff5e",
   "added": "2026-12-08T06:33:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "SwiftLynx AI",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.lever.co/swiftlynx/6acb92df-19c6-44e2-8a0a-733fc75d5dbf",
+  "apply_url": "https://jobs.lever.co/swiftlynx/6acb92df-19c6-44e2-8a0a-733fc75d5dbf/apply",
+  "note": "Posted 2026-12-01; builtin listing https://www.builtinsf.com/job/staff-software-engineer/12621112; employer posting found via public lever board (slug guess). Posted 2026-12-01 (employer site); On-site / hybrid (Bay Area), USA; San Francisco, California, USA; pay not stated. Built In (any age, aggressive mode); Apply on Built In opens the employer's own page Source: builtin any-age b1203x.",
+  "id": "6aa6ef05f987",
+  "added": "2026-12-08T08:13:29Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Housecall Pro",
+  "title": "Senior Staff Software Engineer - United States",
+  "url": "https://job-boards.greenhouse.io/housecall/jobs/6280626004",
+  "apply_url": "",
+  "note": "Posted 2026-12-05; builtin listing https://builtin.com/job/senior-staff-software-engineer-united-states/12892664; employer posting found via saved greenhouse sweep (housecall). Posted 2026-12-05 (Built In); remote (US); $161,250-$268,750. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
+  "id": "81bb0ba742ad",
+  "added": "2026-12-08T08:13:29Z",
   "sent": []
  }
 ]
