@@ -35229,5 +35229,30 @@
   "id": "3386fe343e25",
   "added": "2026-12-08T03:28:21Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dyna Robotics",
+  "title": "Robotics Software Engineer, Robot API & SDK",
+  "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
+  "apply_url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583/application",
+  "note": "Posted 2026-12-08 (ashby); Redwood City, CA (Bay Area); $190K-$300K plus equity (senior pay band; title unleveled). Robot API / SDK platform software (inside the robotics line: platform, not autonomy / controls). Source: hourly Ashby sweep a1208bv.",
+  "id": "8531c2895873",
+  "added": "2026-12-08T04:28:18Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Snowflake",
+  "title": "Senior Forward Deployed Engineer - AI/ML",
+  "url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1/application",
+  "note": "Posted 2026-12-08 (ashby); Menlo Park, CA (also New York); $200K-$287.5K.",
+  "dropped": "10-per-company cap: Snowflake has 2 applications in the last 45 days plus 8 listed rows",
+  "id": "b30d8df0e58e",
+  "added": "2026-12-08T04:28:18Z",
+  "sent": []
  }
 ]
