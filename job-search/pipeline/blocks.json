@@ -231,5 +231,17 @@
   "code": 403,
   "at": "2026-12-07T19:44:12Z",
   "host": "www.akamai.com"
+ },
+ "careers.rapid7.com": {
+  "until": 1796793031.3858702,
+  "code": 202,
+  "at": "2026-12-08T05:10:31Z",
+  "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://careers.rapid7.com/jobs/search?query=AI+Engineering (Rapid7 jobs search AI Engineering)"
+ },
+ "jobs.marathonpetroleum.com": {
+  "until": 1796793262.4951744,
+  "code": 403,
+  "at": "2026-12-08T05:14:22Z",
+  "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://jobs.marathonpetroleum.com/search/?createNewAlert=false&q=Product+Engineering+Director (MPC careers search)"
  }
 }

@@ -458,3 +458,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   CLOSED: its job URL redirected to the board listing, where apply.py read the board's "Function" filter as an unanswered
   question and then reported "no visible submit button". A job URL that lands on a board listing ("Current openings at",
   "jobs that fit these filter criteria") is a closed posting, not a form problem.
+- 2026-12-08 05:01Z LinkedIn leadership search (li_rot set to 0 = LEAD / US / remote filter; one request): 32 cards; the
+  resolve lane (lanes/li_lead_20261208*) kept 1upHealth VP Engineering (remote), Databook Head of Applied AI, Ironsite Head of
+  Platform + Head of ML Engineering (Ashby boards 1uphealth, databook, ironsite added) and Expedia VP Engineering - Fraud &
+  Risk (Workday req R-109483, Seattle + San Jose: San Jose must be picked on the form). LinkedIn's remote filter is unreliable:
+  of the real employers only 1upHealth and Lenovo were remote US (Radar, Dispatch: NYC on-site). careers.rapid7.com (bot check)
+  and jobs.marathonpetroleum.com (403) are paused 24 h. Decisions left to the applicant: Rapid7 Senior Director AI Engineering
+  (unresolved), Lenovo Head of AI Architecture (posted 2026-11-01), Qualcomm VP Data Center CPU Software (chip rule).
