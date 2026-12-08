@@ -36172,5 +36172,65 @@
   "id": "096580577b08",
   "added": "2026-12-08T14:39:09Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Zero Hash",
+  "title": "Engineering Manager, Web Automation & Open Banking Infrastructure",
+  "url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
+  "apply_url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg.",
+  "id": "e00a7c788f8d",
+  "added": "2026-12-08T15:39:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Zero Hash",
+  "title": "Senior Software Engineer, Fiat Payments & Banking Infrastructure",
+  "url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
+  "apply_url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg.",
+  "id": "56348fb3ffec",
+  "added": "2026-12-08T15:39:27Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Capital One",
+  "title": "Staff full- Stack Engineer (Remote Eligible) - Director IC",
+  "url": "https://himalayas.app/companies/capital-one/jobs/staff-full-stack-engineer-remote-eligible-director-ic",
+  "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
+  "note": "Posted 2026-12-08 (himalayas); remote (remote (US)); pay up to $335K; found on himalayas. Apply from the feed page (no employer link found). Capital One applies through Workday (capitalone.wd12, site Capital_One): the Workday bot searches the title after the pause. Financial institution: remote role, allowed. Capital One: 4 earlier applications (one turn-down for a different role).",
+  "id": "97af192d0c26",
+  "added": "2026-12-08T15:39:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Bluesight",
+  "title": "Software Engineering Manager - Prism",
+  "url": "https://jobs.lever.co/bluesight/e199a171-9025-4092-88da-1450c2f3df95",
+  "apply_url": "https://jobs.lever.co/bluesight/e199a171-9025-4092-88da-1450c2f3df95/apply",
+  "note": "Posted 2026-12-08 (lever); remote, United States - Remote / United States - Remote; $165000 - $180000. Engineering manager (Prism product), remote US. Source: hourly sweep 1208cg.",
+  "id": "2285ac0238f7",
+  "added": "2026-12-08T15:39:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dispatch",
+  "title": "VP of Engineering",
+  "url": "https://jobs.ashbyhq.com/Dispatch/d838aa92-0747-4b39-a6fb-c3d7ac02778a",
+  "apply_url": "https://jobs.ashbyhq.com/Dispatch/d838aa92-0747-4b39-a6fb-c3d7ac02778a/application",
+  "note": "Posted 2026-12-07 (ashby); New York / San Francisco / Remote; pay not stated. Leadership. Employer posting lists New York / San Francisco / Remote (SF or remote US qualifies; an earlier LinkedIn copy read NYC on-site). Source: hourly sweep 1208cg.",
+  "id": "df73093927c6",
+  "added": "2026-12-08T15:39:27Z",
+  "sent": []
  }
 ]
