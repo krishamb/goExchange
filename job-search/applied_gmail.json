@@ -3319,7 +3319,8 @@
     "Senior Software Engineer, Omni"
    ],
    "count": 6,
-   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications."
+   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward",
+   "rejected": true
   },
   "brainco": {
    "name": "Brainco",
@@ -3368,7 +3369,7 @@
     "Staff Software Engineer, Canvas Logic & Execution",
     "Staff Software Engineer, Messaging Experience"
    ],
-   "status": "rejected 2026-10-05 (Staff Machine Learning Engineer, ML Platform): decided not to move forward with application"
+   "status": "rejected 2026-10-05 (Staff Machine Learning Engineer, ML Platform): decided not to move forward with application; rejected 2026-12-08 (Senior Engineering Manager, Messaging Experience): Braze email 6:15 AM PT: position filled"
   },
   "brellium": {
    "name": "Brellium",
@@ -10621,7 +10622,7 @@
     "Staff Software Engineer, Ads Data Platform",
     "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team"
    ],
-   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward",
+   "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward; rejected 2026-12-08 (Staff Software Engineer, Ads Data Platform): Instacart email 6:32 AM PT: unable to move forward",
    "rejected": true
   },
   "instinct": {
@@ -13223,7 +13224,8 @@
     "Senior Software Engineer (Python) - Remote",
     "Senior Director, AI Platform"
    ],
-   "status": "rejected 2026-10-11"
+   "status": "rejected 2026-10-11; rejected 2026-12-08 (Principal AI Engineer): Mitratech email 5:46 AM PT: not moving forward after review",
+   "rejected": true
   },
   "mixpanel": {
    "name": "Mixpanel",
