@@ -83,12 +83,15 @@
 {"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers", "tenant": "cisco", "site": "Cisco_Careers", "company": "Cisco"},
 {"url": "https://baldwin.wd1.myworkdayjobs.com/Baldwin", "tenant": "baldwin", "site": "Baldwin", "company": "The Baldwin Group", "company_site_name": "Baldwin Group Colleague, Inc."},
 {"url": "https://asurion.wd5.myworkdayjobs.com/AsurionCareers_US", "tenant": "asurion", "site": "AsurionCareers_US", "company": "Asurion"},
-{"url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks", "tenant": "extremenetworks", "site": "Extreme_Networks", "company": "Extreme Networks", "company_site_name": "300 Extreme Networks India Private Ltd \u2013 TN"},
+{"url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks", "tenant": "extremenetworks", "site": "Extreme_Networks", "company": "Extreme Networks", "company_site_name": "300 Extreme Networks India Private Ltd – TN"},
 {"url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma", "tenant": "jsrglobal", "site": "KBI_Biopharma", "company": "KBI Biopharma", "company_site_name": "KBI Biopharma, Inc."},
 {"url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance", "tenant": "creditacceptance", "site": "Credit_Acceptance", "company": "Credit Acceptance", "company_site_name": "Credit Acceptance Corporation"},
 {"url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH", "tenant": "invitationhomes", "site": "INVH", "company": "Invitation Homes", "company_site_name": "1KD THR Property Management LP"},
 {"url": "https://labcorp.wd1.myworkdayjobs.com/External", "tenant": "labcorp", "site": "External", "company": "Labcorp"},
 {"url": "https://wexinc.wd5.myworkdayjobs.com/wexinc", "tenant": "wexinc", "site": "wexinc", "company": "WEX"},
 {"url": "https://centene.wd5.myworkdayjobs.com/centene_external", "tenant": "centene", "site": "centene_external", "company": "Centene"},
-{"url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers", "tenant": "vetsource", "site": "vetsource_careers", "company": "Vetsource"}
+{"url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers", "tenant": "vetsource", "site": "vetsource_careers", "company": "Vetsource"},
+{"url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site", "tenant": "vhr-osvhr", "site": "OSV_External_Career_Site", "company": "OneSource Virtual"},
+{"url": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint", "tenant": "sailpoint", "site": "SailPoint", "company": "SailPoint"},
+{"url": "https://guidewire.wd5.myworkdayjobs.com/external", "tenant": "guidewire", "site": "external", "company": "Guidewire Software"}
 ]
