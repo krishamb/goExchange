@@ -6443,7 +6443,7 @@
     "Director of Engineering, Search"
    ],
    "rejected": true,
-   "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward; rejected 2026-12-07 (Engineering Manager, Merchant Integration): not moving forward"
+   "status": "rejected 2026-11-30 (Engineering Manager, Advertiser Experience): DoorDash via Greenhouse: not moving forward; rejected 2026-12-07 (Engineering Manager, Merchant Integration): not moving forward; rejected 2026-12-08 (Director of Engineering, Search): DoorDash (Greenhouse) email 1:28 PM PT: not moving forward"
   },
   "doordashusa": {
    "name": "DoorDash USA",
@@ -23170,7 +23170,9 @@
    "count": 1,
    "roles": [
     "AI Enterprise Architect"
-   ]
+   ],
+   "status": "rejected 2026-12-08 (AI Enterprise Architect): Gong email 1:22 PM PT: moving forward with other candidates",
+   "rejected": true
   },
   "vectara": {
    "name": "Vectara",
