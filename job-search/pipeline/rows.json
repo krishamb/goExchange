@@ -36137,5 +36137,29 @@
   "id": "ae4c5cece408",
   "added": "2026-12-08T11:56:50Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Snap",
+  "title": "Staff Software Engineer, Spam and Abuse",
+  "url": "https://wellfound.com/jobs?job_listing_slug=5174583-staff-software-engineer-spam-and-abuse",
+  "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap",
+  "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $229K-$343K; 9+ yrs; leads the Spam & Abuse team (account protection: spam, bots, account takeover). Snap applies through Workday (snapchat.wd1, site snap): the Workday bot searches the title there after the pause (2026-12-08T23:26Z). Snap: 3 earlier applications (no turn-down; one role closed).",
+  "id": "38752fe35337",
+  "added": "2026-12-08T13:38:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "google",
+  "company": "Google",
+  "title": "Senior Staff Software Engineer (capacity planning, AI/ML compute infrastructure)",
+  "url": "https://wellfound.com/jobs?job_listing_slug=5182906-senior-staff-software-engineer",
+  "apply_url": "",
+  "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $262K-$364K; 10+ yrs; leads capacity planning and resource management for Google's compute infrastructure (AI/ML accelerators, cloud). Apply on Google Careers (search the title; needs your Google sign-in). Google: last application 2026-10-12.",
+  "id": "595bea8a3cf6",
+  "added": "2026-12-08T13:38:33Z",
+  "sent": []
  }
 ]
