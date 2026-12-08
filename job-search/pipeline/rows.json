@@ -35129,5 +35129,43 @@
   "sent": [
    "2026-12-08T00:55:38Z"
   ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Fazeshift",
+  "title": "Senior Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/fazeshift/572a4da0-ce03-43a4-b5ec-db4d744ef6f7",
+  "apply_url": "https://jobs.ashbyhq.com/fazeshift/572a4da0-ce03-43a4-b5ec-db4d744ef6f7/application",
+  "note": "Posted 2026-12-08 (ashby); San Francisco (also New York); pay not stated. Source: hourly Ashby sweep a1208bs.",
+  "id": "3dc6713957c5",
+  "added": "2026-12-08T01:28:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Oura",
+  "title": "Staff Integration Engineer",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (remoteok); remote (US).",
+  "dropped": "gates: rejected the applicant before for this role",
+  "id": "ce3b7a70f2be",
+  "added": "2026-12-08T01:28:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Oura",
+  "title": "Senior Integration Engineer",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (remoteok); remote (US).",
+  "dropped": "gates: same role already queued / listed",
+  "id": "7147492bf020",
+  "added": "2026-12-08T01:28:28Z",
+  "sent": []
  }
 ]
