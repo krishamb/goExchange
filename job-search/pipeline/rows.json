@@ -36112,5 +36112,30 @@
   "id": "bdec0b68e220",
   "added": "2026-12-08T10:36:32Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Spectrum San Diego",
+  "title": "Lead Software Engineer",
+  "url": "https://builtin.com/job/lead-software-engineer/12959028",
+  "apply_url": "https://builtin.com/job/lead-software-engineer/12959028",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Lead IC / technical lead: 14 years of software engineering, 3+ years leading technically; no clearance language in the posting. Built In only (employer link hidden when signed out). Source: hourly Built In run bi1208cc.",
+  "id": "f543acaf6d7e",
+  "added": "2026-12-08T11:56:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Airont Labs",
+  "title": "Fullstack .Net/Angular Architect",
+  "url": "https://builtin.com/job/fullstack-net-angular-architect/12961586",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (builtin); remote (global list incl. USA).",
+  "dropped": "misfit: .NET / Angular architect (stack not in the applicant background)",
+  "id": "ae4c5cece408",
+  "added": "2026-12-08T11:56:50Z",
+  "sent": []
  }
 ]

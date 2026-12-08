@@ -136,6 +136,10 @@ def main():
     print("lanes:", dict(Counter(p["lane"] for p in plan)), "->", pth)
     if cmd != "write": return
     by_id = {x["id"]: x for x in store}; new_rows, gh, wd = [], [], []
+    batched = set()   # 2026-12-08: a link already in a bot batch file is not batched again by a later run
+    for f in glob.glob(os.path.join(SC, "gh_batch_x*.json")) + glob.glob(os.path.join(SC, "gh_batch_wdx*.json")):
+        try: batched |= {j.get("url") for j in json.load(open(f))}
+        except Exception: pass
     try: wd_paused = time.time() < float((json.load(open(os.path.join(HERE, "blocks.json"))).get("myworkdayjobs.com") or {}).get("until") or 0)
     except Exception: wd_paused = False
     for p in plan:
@@ -153,6 +157,7 @@ def main():
         else:
             x["apply_url"] = u   # other employer sites: the applicant's list links straight to the employer page
             continue
+        if u in batched: continue
         jid = re.search(r"/jobs/(\d{5,})|[?&]gh_jid=(\d{5,})", u)
         if a == "greenhouse" and jid:
             bm = re.search(r"greenhouse\.io/(?:embed/job_app\?for=)?([^/?#&]+)", u)
