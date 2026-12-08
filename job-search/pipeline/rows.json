@@ -37690,5 +37690,41 @@
   "id": "fdd9648c5938",
   "added": "2026-12-08T21:42:52Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rivian and Volkswagen Group Technologies",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/rivianvw.tech/c93c1a90-2966-41a3-afbe-16282d2e13e7",
+  "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/c93c1a90-2966-41a3-afbe-16282d2e13e7/application",
+  "note": "Posted 2026-12-08 (ashby); On-site, Palo Alto, California; $146,900 \u2013 $201,950. Rivian-VW joint venture (software-defined vehicles: OS, zonal controllers, cloud, connectivity); Bay Area on-site. Company total incl. this row: 2 of 10. Source: hourly sweep 1208co.",
+  "id": "f304c9b3f763",
+  "added": "2026-12-08T23:43:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Niche",
+  "title": "Tech Lead Manager, Consumer Growth",
+  "url": "https://builtin.com/job/tech-lead-manager-consumer-growth/13003953",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (builtin); Remote, Remote (US); USA; $146,000 - $183,000. Tech lead manager (single technical and people leader) for Niche's student-facing growth team. Built In only (employer link hidden when signed out): on the next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1208co. Source: hourly sweep 1208co.",
+  "id": "a40e0ab04968",
+  "added": "2026-12-08T23:43:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Mirantis",
+  "title": "Senior Backend Engineer",
+  "url": "https://builtin.com/job/senior-backend-engineer/13003815",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (builtin); Remote, Remote (US); USA, Campbell, California, USA; pay not stated. Backend / internal developer platform for Mirantis k0rdent AI (engineering analytics APIs, ingest pipeline, CI health). Built In only (employer link hidden when signed out): on the next Built In Click Run. Company total incl. this row: 6 of 10. Source: hourly Built In run bi1208co. Source: hourly sweep 1208co.",
+  "id": "5340a0b79da9",
+  "added": "2026-12-08T23:43:17Z",
+  "sent": []
  }
 ]
