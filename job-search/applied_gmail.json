@@ -17563,14 +17563,16 @@
     "2026-10-05",
     "2026-10-08",
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-09"
    ],
-   "count": 3,
+   "count": 4,
    "note": "cloud-applied today",
    "roles": [
     "Senior Software Engineer ",
     "Engineering Manager, Ad Serving",
-    "Architect, Front-End/Client Engineering"
+    "Architect, Front-End/Client Engineering",
+    "Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform"
    ],
    "status": "rejected 2026-10-08; again 2026-10-21 (Engineering Manager, Ad Serving)"
   },

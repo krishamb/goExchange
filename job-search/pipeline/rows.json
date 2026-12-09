@@ -39083,5 +39083,78 @@
   "id": "4d868b658bdf",
   "added": "2026-12-09T19:13:53Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Comcast",
+  "title": "Principal Architect, Generative & Agentic AI",
+  "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/Principal-Architect--Generative---Agentic-AI_R450103",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (workday); Remote (US) (jobs.comcast.com: 'Remote, US', IsTelecommute Yes; Pennsylvania / Chicago offices also listed; California pay range given); $129,801 - $304,220 national; California $146,026 - $270,418. FreeWheel (a Comcast company), Enterprise Architecture: sets FreeWheel's architecture strategy and roadmap for generative and agentic AI (secure model access, RAG, agent orchestration, evaluation, observability, governance, cost), prototypes high-value AI use cases and guides engineering teams into production; 10+ yrs software architecture / engineering on distributed, cloud-native, data-intensive systems; AdTech helpful, not required. Workday req R450103: link taken from Dice's apply data, not opened (myworkdayjobs.com paused until 2026-12-09T23:28:52Z), so a Workday-bot candidate after the pause. Comcast page: https://jobs.comcast.com/job/pennsylvania/principal-architect-generative-and-agentic-ai/45483/104329607152 Source: dice lane 2026-12-09.",
+  "id": "ac9b81f631c3",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Lumen",
+  "title": "Principal Software Engineer",
+  "url": "https://careers.lumen.com/careers/job?pid=1133917014166&domain=lumen.com",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (eightfold); Remote (US): 'remote position open to candidates based anywhere in the US'; $167,273 - $223,031 in CA (top tier); $152,066 - $202,755 lowest tier. Senior technical leader for Lumen's next-generation software architecture: AI-native engineering, agentic systems, intelligent automation and large-scale distributed software; reusable architecture patterns / frameworks for customer-facing solutions; hands-on plus cross-org influence; asks for prior success as a Principal Engineer / Enterprise Architect / Distinguished Engineer. Requisition 344558. Lumen's own Eightfold career site (apply there; no bot). Source: dice lane 2026-12-09.",
+  "id": "c30b5cc534f0",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Fiserv",
+  "title": "Sr Fullstack Engineer",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sr-Fullstack-Engineer_R-10403886",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (workday); Sunnyvale, CA (on-site Monday - Friday); $146,000 - $228,000 (Sunnyvale). Clover (Fiserv) Customer Engagement team: ~70% backend (Java / Spring Boot microservices and REST APIs for the customer-engagement, loyalty and rewards platform), ~30% merchant web dashboards; 10+ yrs. Fintech in the Bay Area, so the financial-institution rule is met. careers.fiserv.com also shows dateCreated 2026-10-02, but that is a bulk record date (R-10403905 carries the same timestamp and was posted 2026-11-23), so 2026-12-07 is the posting date. Dice's apply link goes to eFinancialCareers, whose page names this Workday URL (not opened: Workday paused until 23:28:52Z; Workday-bot candidate after the pause). Fiserv's Dice account is typed 'Recruiter' (in-house), so dice.py dropped it; restored by hand. A different req from the August 'Sr Full Stack Engineer' (Loyalty Program, R-10393014). Fiserv rows: 1 earlier (dropped). Source: dice lane 2026-12-09.",
+  "id": "e510ec8ab525",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Netflix",
+  "title": "Software Engineer 5 - Ads Signals & Targeting",
+  "url": "https://explore.jobs.netflix.net/careers/job/790319856035",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (eightfold); Los Gatos, CA (on-site; New York also listed); $388,000 - $619,000. Netflix level 5 (senior; applicant 2026-10-16: 'Level 5 and above'). Netflix Ads, Ads Signals & Targeting: user / contextual signals and audience targeting, outcome-based optimisation and modeled audiences, with member-privacy focus; 5+ yrs building high-throughput distributed systems (Java / Scala / Python) with technical leadership; ads-targeting experience asked. Req JR43941. dice.py's title rule reads 'Software Engineer 5' as unleveled; restored by hand. Netflix: 2 prior (1 listed row). Source: dice lane 2026-12-09.",
+  "id": "0c5663fcef4f",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Roku",
+  "title": "Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform",
+  "url": "https://job-boards.greenhouse.io/roku/jobs/8457752",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (greenhouse); San Jose, CA (hybrid: in office Monday - Thursday); $350,000 - $380,000 (California). Roku Entertainment Assistant (REA): platform infrastructure for the AI discovery stack (API services, indexing pipelines, retrieval, ranking / personalisation, GenAI / agentic experiences) at scale; 8+ yrs cloud-native or full-stack engineering. Greenhouse job 8457752 behind Roku's Clinch career site; Roku's Greenhouse board token is not in boards.json or the saved sweeps, and boards-api.greenhouse.io is paused until 2026-12-10T11:12:49Z, so no job-boards.greenhouse.io URL was built (no Greenhouse request sent). After the pause, one board lookup (likely 'roku') can move it to greenhouse_bot; adding Roku's board to boards.json would also bring its roles into the sweeps. Roku: 3 prior. Employer page weareroku.com gh_jid=8457752. Source: dice lane 2026-12-09.",
+  "id": "b575d215b745",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Rippling",
+  "title": "Senior Software Engineer - GTM AI",
+  "url": "https://ats.rippling.com/rippling/jobs/e5565795-ae3c-4d53-8150-3cbf14c0e41b",
+  "apply_url": "",
+  "note": "Dice lane 2026-12-09.",
+  "dropped": "internal sales-tools team (Growth Operations under Marketing): business systems, excluded",
+  "id": "fb929506a5a3",
+  "added": "2026-12-09T19:15:18Z",
+  "sent": []
  }
 ]
