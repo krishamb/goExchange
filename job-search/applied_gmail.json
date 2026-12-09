@@ -14976,7 +14976,9 @@
     "2026-12-02",
     "2026-12-03"
    ],
-   "count": 5
+   "count": 5,
+   "rejected": true,
+   "status": "rejected 2026-12-09 (Senior Software Engineer, Entitlements & Spend Platform): Gmail 20:27Z"
   },
   "orcristtechnologies": {
    "name": "Orcrist Technologies",
@@ -15872,7 +15874,8 @@
     "Sr. Staff Machine Learning Engineer, Growth Science",
     "Sr. Software Engineer, Big Data, tvScientific"
    ],
-   "status": "rejected 2026-11-06 (Staff Machine Learning Engineer, Shopping Ads): Pinterest email: won't be moving forward (decline)"
+   "status": "rejected 2026-11-06 (Staff Machine Learning Engineer, Shopping Ads): Pinterest email: won't be moving forward (decline); rejected 2026-12-09 (Staff Machine Learning Engineer, Ads Lightweight Ranking): Gmail 19:56Z",
+   "rejected": true
   },
   "pinwheel": {
    "name": "Pinwheel",
