@@ -14006,7 +14006,9 @@
    "count": 2,
    "roles": [
     "Senior Software Engineer, AI, Actimize"
-   ]
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-09 (Senior Software Engineer, AI, Actimize): Gmail 'Regarding your application to NICE' 16:32Z"
   },
   "nightfallai": {
    "name": "Nightfall AI",
@@ -29191,7 +29193,8 @@
    "count": 1,
    "roles": [
     "VP of Engineering"
-   ]
+   ],
+   "status": "VP of Engineering placed on indefinite hold by the employer 2026-12-09 (Rippling email 15:47Z); not a rejection"
   },
   "mindrobotics": {
    "name": "Mind Robotics",
