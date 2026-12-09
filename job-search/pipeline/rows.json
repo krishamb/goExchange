@@ -38207,7 +38207,9 @@
   "note": "Posted 2026-12-08 (google careers (company site)); On-site, Sunnyvale, CA; $262,000 - $364,000 + bonus + equity. Google Cloud AI Research team; employer date from the posting's metadata. Apply on Google's careers site (no bot). Company total incl. this row: 8 of 10. Source: LinkedIn search li1209a (9 PM routine 2026-12-08 PT), resolved on the employer's site 2026-12-09. Source: LinkedIn li1209a resolved.",
   "id": "bdd66733b003",
   "added": "2026-12-09T05:24:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38348,7 +38350,9 @@
   "note": "Posted 2026-11-25 (workday); not stated, Santa Clara, CA (also Austin, Charlottesville, Durham, Herndon, Boulder); $285,000 - $546,000 (L4) / $360,000 - $650,000 (L5) + equity. Isaac robotics manipulation software team (JR2020949; requisition created 2026-07-06, re-posted 2026-11-25 per NVIDIA's own job page metadata, jobs.nvidia.com/careers/job/893396253720). At the 14-day limit: the Workday bot applies on 2026-12-09 (the cut that day is 2026-11-25) or the row drops out. NVIDIA has no company cap. Source: LinkedIn search li1209a (9 PM routine 2026-12-08 PT), resolved 2026-12-09. Source: LinkedIn li1209a resolved (Workday).",
   "id": "efe77d7203d4",
   "added": "2026-12-09T05:25:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38360,7 +38364,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $180,000 - $200,000. Quilter (AI for circuit-board design): senior / staff IC on AI-native CAD tool integrations. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 3 of 10. Source: hourly Built In run bi1209cu. Source: hourly sweep 1209cu.",
   "id": "9e9c214e3cde",
   "added": "2026-12-09T05:45:45Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38372,7 +38378,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $80,000 - $180,000. The Home Depot booking platform (services scheduling); Built In lists USA remote with Georgia; pay range tops out at exactly $180,000. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cu. Source: hourly sweep 1209cu.",
   "id": "fe3dbb03cc30",
   "added": "2026-12-09T05:45:45Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -38523,7 +38531,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $200,000 - $240,000. Sidecar Health (health insurance; remote role): staff IC on the Money (payments / financial systems) team. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cv. Source: hourly sweep 1209cv.",
   "id": "ec08fd821840",
   "added": "2026-12-09T06:49:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38559,7 +38569,9 @@
   "note": "Posted 2026-12-03 (greenhouse); San Francisco, CA; pay not stated. Re-posted under a new job id after the earlier posting (8912047002) closed; never applied. Applicant-named AI-healthcare list 2026-12-09. Greenhouse bot. Greenhouse bot 2026-12-09 07:23Z: NOT submitted, two required questions only you can answer: the largest dataset or table you have personally owned in production (under 100 GB / 100 GB-1 TB / 1-10 TB / over 10 TB) and your deepest hands-on pipeline-orchestration experience (operated Airflow itself / built reusable Airflow DAG frameworks / wrote Airflow DAGs / another orchestrator / none).",
   "id": "ef9d0024c60c",
   "added": "2026-12-09T07:15:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -38645,7 +38657,9 @@
   "note": "Built In 2026-12-09 (remote, USA listed). Workday bot lane: find the req on https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers after the 2026-12-09T23:28Z pause; Posted 2026-12-09 (Built In).",
   "id": "498cc275441c",
   "added": "2026-12-09T08:08:41Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38657,7 +38671,9 @@
   "note": "Posted 2026-12-08 (greenhouse); Remote; pay not stated. Greenhouse sweep h1209cy (remote (region unstated)). Requires U.S. citizenship and the ability to obtain a clearance (an active clearance is only preferred). Source: Greenhouse sweep h1209cy 2026-12-09. Greenhouse bot 2026-12-09: the form requires 'Have you personally migrated real-time, data-intensive applications from bare-metal systems into containerized environments?' (Yes/No, not in your saved facts), so apply yourself.",
   "id": "4b484fa29591",
   "added": "2026-12-09T08:51:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -38717,7 +38733,9 @@
   "note": "Posted 2026-12-08 (greenhouse); United States - Remote; pay not stated. Greenhouse sweep h1209cy (remote (US)). Source: Greenhouse sweep h1209cy 2026-12-09. Greenhouse bot 2026-12-09: the form requires 'Have you defined a multi-quarter technical roadmap that other engineering teams aligned around?' (Yes/No, not in your saved facts), so apply yourself.",
   "id": "027f73788052",
   "added": "2026-12-09T08:51:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -38839,7 +38857,9 @@
   "note": "Google job alert 2026-12-09 (posted 2026-12-08, San Jose, CA: SF Bay Area). Workday bot lane: find the req on cadence.wd1 after the 2026-12-09T23:28Z pause; before applying, check it is product / software-security engineering and not the corporate IT department (IT roles are excluded).",
   "id": "31f37e277899",
   "added": "2026-12-09T10:27:21Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38851,7 +38871,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote (USA); pay not stated. Libra Solutions (legal-process financing technology). Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209da.",
   "id": "8eabe14d82d7",
   "added": "2026-12-09T10:29:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38863,7 +38885,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote (USA; Fremont / Oakland, CA listed); pay not stated. Auto-finance lender: remote, so it qualifies under the financial-institution rule. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
   "id": "8c18279388fa",
   "added": "2026-12-09T11:29:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38875,7 +38899,9 @@
   "note": "Posted 2026-12-09 (builtin); Remote (USA among several countries); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
   "id": "6575611a632f",
   "added": "2026-12-09T11:29:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38913,7 +38939,9 @@
   "note": "Posted 2026-12-09 (Built In); remote (USA / California); $232,500 - $442,000. Workday bot lane: find the req on https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite after the 2026-12-09T23:28Z pause. Source: hourly Built In run bi1209dc.",
   "id": "58e4cfe7a136",
   "added": "2026-12-09T12:30:53Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -38925,7 +38953,9 @@
   "note": "Posted 2026-12-09 (Built In); remote (USA; Santa Clara, CA); $157,500 - $364,000. Workday bot lane: find the req on https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite after the 2026-12-09T23:28Z pause. Source: hourly Built In run bi1209dc.",
   "id": "3371b7fa7b0e",
   "added": "2026-12-09T12:30:53Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39094,7 +39124,9 @@
   "note": "Posted 2026-12-07 (workday); Remote (US) (jobs.comcast.com: 'Remote, US', IsTelecommute Yes; Pennsylvania / Chicago offices also listed; California pay range given); $129,801 - $304,220 national; California $146,026 - $270,418. FreeWheel (a Comcast company), Enterprise Architecture: sets FreeWheel's architecture strategy and roadmap for generative and agentic AI (secure model access, RAG, agent orchestration, evaluation, observability, governance, cost), prototypes high-value AI use cases and guides engineering teams into production; 10+ yrs software architecture / engineering on distributed, cloud-native, data-intensive systems; AdTech helpful, not required. Workday req R450103: link taken from Dice's apply data, not opened (myworkdayjobs.com paused until 2026-12-09T23:28:52Z), so a Workday-bot candidate after the pause. Comcast page: https://jobs.comcast.com/job/pennsylvania/principal-architect-generative-and-agentic-ai/45483/104329607152 Source: dice lane 2026-12-09.",
   "id": "ac9b81f631c3",
   "added": "2026-12-09T19:15:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39106,7 +39138,9 @@
   "note": "Posted 2026-12-08 (eightfold); Remote (US): 'remote position open to candidates based anywhere in the US'; $167,273 - $223,031 in CA (top tier); $152,066 - $202,755 lowest tier. Senior technical leader for Lumen's next-generation software architecture: AI-native engineering, agentic systems, intelligent automation and large-scale distributed software; reusable architecture patterns / frameworks for customer-facing solutions; hands-on plus cross-org influence; asks for prior success as a Principal Engineer / Enterprise Architect / Distinguished Engineer. Requisition 344558. Lumen's own Eightfold career site (apply there; no bot). Source: dice lane 2026-12-09.",
   "id": "c30b5cc534f0",
   "added": "2026-12-09T19:15:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -39118,7 +39152,9 @@
   "note": "Posted 2026-12-07 (workday); Sunnyvale, CA (on-site Monday - Friday); $146,000 - $228,000 (Sunnyvale). Clover (Fiserv) Customer Engagement team: ~70% backend (Java / Spring Boot microservices and REST APIs for the customer-engagement, loyalty and rewards platform), ~30% merchant web dashboards; 10+ yrs. Fintech in the Bay Area, so the financial-institution rule is met. careers.fiserv.com also shows dateCreated 2026-10-02, but that is a bulk record date (R-10403905 carries the same timestamp and was posted 2026-11-23), so 2026-12-07 is the posting date. Dice's apply link goes to eFinancialCareers, whose page names this Workday URL (not opened: Workday paused until 23:28:52Z; Workday-bot candidate after the pause). Fiserv's Dice account is typed 'Recruiter' (in-house), so dice.py dropped it; restored by hand. A different req from the August 'Sr Full Stack Engineer' (Loyalty Program, R-10393014). Fiserv rows: 1 earlier (dropped). Source: dice lane 2026-12-09.",
   "id": "e510ec8ab525",
   "added": "2026-12-09T19:15:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39130,7 +39166,9 @@
   "note": "Posted 2026-12-08 (eightfold); Los Gatos, CA (on-site; New York also listed); $388,000 - $619,000. Netflix level 5 (senior; applicant 2026-10-16: 'Level 5 and above'). Netflix Ads, Ads Signals & Targeting: user / contextual signals and audience targeting, outcome-based optimisation and modeled audiences, with member-privacy focus; 5+ yrs building high-throughput distributed systems (Java / Scala / Python) with technical leadership; ads-targeting experience asked. Req JR43941. dice.py's title rule reads 'Software Engineer 5' as unleveled; restored by hand. Netflix: 2 prior (1 listed row). Source: dice lane 2026-12-09.",
   "id": "0c5663fcef4f",
   "added": "2026-12-09T19:15:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -39279,7 +39317,9 @@
   "note": "Posted 2026-12-09 (google careers (company site)); San Jose, CA (Google office, SF Bay Area); $207,000-$300,000 base + 20% bonus target + equity. leadership; engineering manager (10 direct reports, working with tech leads) for Google's web acquisition engine: the largest-scale crawling, rendering and scraping infrastructure (tens of billions of web content items a day) that feeds Search and Gemini model training, plus its storage layer for analytics and training; asks 8 yrs software development, 7 yrs building scalable distributed systems, 3 yrs technical leadership and 2 yrs people management; Google's own job data shows it created and published 2026-12-09 09:08Z (Getro listed it 12:39Z); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29.2026-10-12 (none in the last 45 days), rejected 2026-08-20 only for Solutions Architect, Financial Services; 8 Google rows are listed (6 sent), so the two Google roles kept today make 10, the per-company cap (the sweep's other three Google roles were left out: see the drops / held files). Getro board jobs.accel.com Source: vc lane 2026-12-09.",
   "id": "3f55736d4dd9",
   "added": "2026-12-09T20:15:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39291,7 +39331,9 @@
   "note": "Posted 2026-12-08 (google careers (company site)); San Jose, CA (Google office, SF Bay Area); $364,000-$505,000 base + 40% bonus target + equity. Android XR: sets the architecture and technical roadmap for low-latency on-device LLM engines and voice AI across Google's spatial-computing products (speech recognition / text-to-speech integration with local conversational AI, inference-pipeline and memory-management optimization within wearable power / thermal limits); ML runtime software, not hardware design, but it asks 15 yrs software engineering in large-scale ML systems, on-device ML / LLM experience, low-level performance optimization of AI/ML models and AR / VR / XR consumer-electronics experience; Google's own job data shows it created and published 2026-12-08 14:07Z (Getro listed it 2026-12-09 12:39Z); apply on google.com with your own Google careers sign-in. Ledger: 15 Google confirmations 2026-01-29.2026-10-12 (none in the last 45 days), rejected 2026-08-20 only for Solutions Architect, Financial Services; 8 Google rows are listed (6 sent), so the two Google roles kept today make 10, the per-company cap (the sweep's other three Google roles were left out: see the drops / held files). Getro board jobs.accel.com Source: vc lane 2026-12-09.",
   "id": "fa1033ac97a3",
   "added": "2026-12-09T20:15:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-09T20:16:32Z"
+  ]
  },
  {
   "company": "Ragana",
