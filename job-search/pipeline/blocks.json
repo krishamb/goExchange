@@ -179,10 +179,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1796583326.900664,
+  "until": 1796880307.2451522,
   "code": 403,
-  "at": "2026-12-05T18:55:26Z",
-  "note": "403 to the builtin lane agent (one company-page fetch, /company/trial-library, while looking for the employer posting); host paused 24 h"
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  },
  "careers.amperecomputing.com": {
   "until": 1796584185.6981063,
@@ -286,5 +286,41 @@
   "code": 403,
   "at": "2026-12-08T08:35:23Z",
   "by": "research lane (ext_apply) 2026-12-08"
+ },
+ "www.whatnot.com": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "careers.servicenow.com": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "www.coupang.jobs": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "www.careers.jnj.com": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "www.evenbreak.com": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "www.jobleads.com": {
+  "until": 1796880307.2451522,
+  "code": 403,
+  "at": "2026-12-09T05:25:07Z",
+  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  }
 }

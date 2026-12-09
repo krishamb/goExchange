@@ -121,6 +121,13 @@
    "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818",
    "tag": "wd_labcorp_9ff4dd2d",
    "row": "9ff4dd2d5c7a"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Senior Manager, Software Engineering - Robotics Manipulation",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Software-Engineering---Robotics-Manipulation_JR2020949",
+   "tag": "wd_nvidia_efe77d72",
+   "row": "efe77d7203d4"
   }
  ],
  "search_first": [
@@ -181,7 +188,8 @@
  "batch_file": "<scratchpad>/gh_batch_wdx12080843.json",
  "note_dice": "Dice lane 2026-12-08: Workday publish dates for Allstate, HP, Zendesk unconfirmed (check the Posted line during the run; 14-day rule). HP: confirm it is not device-firmware work.",
  "history": [
-  "2026-12-08T23:28Z: targeted searches started after the pause; labcorp found its posting (Senior Director - Software Engineering, req 2639818, posted ~2026-11-30); the next search (kcura / Relativity, wd1) drew 429 on its first request, so every Workday tenant is paused until 2026-12-09T23:28:52Z. No bot run today."
+  "2026-12-08T23:28Z: targeted searches started after the pause; labcorp found its posting (Senior Director - Software Engineering, req 2639818, posted ~2026-11-30); the next search (kcura / Relativity, wd1) drew 429 on its first request, so every Workday tenant is paused until 2026-12-09T23:28:52Z. No bot run today.",
+  "2026-12-09T05:3xZ: NVIDIA Senior Manager, Software Engineering - Robotics Manipulation (JR2020949, re-posted 2026-11-25) added from the 9 PM LinkedIn lane: apply on 2026-12-09 only (14-day limit)."
  ],
  "note_14day": "Re-check the 14-day rule at run time: on 2026-12-09 the cut is 2026-11-25, so NVIDIA Chromium (posted 2026-11-24) and Holman (2026-11-24) drop out; Teladoc (11-26) drops after 2026-12-10.",
  "skip_applicant": "Las Vegas Sands x2, Vetsource, Cencora, Surescripts stopped on 2026-12-07 for the applicant (attestation / essays / verification email): never re-batch them."
