@@ -714,7 +714,8 @@
     "Engineering Manager, Marketing Technology",
     "Engineering Manager, Profile & Community"
    ],
-   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match"
+   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match; rejected 2026-12-08 (Engineering Manager, Marketing Technology): Airbnb Recruiting (Gem) email 4:24 PM PT: qualifications not a match",
+   "rejected": true
   },
   "aircall": {
    "name": "Aircall",
@@ -25639,7 +25640,9 @@
    "count": 1,
    "roles": [
     "Senior Infrastructure Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-08 (Senior Infrastructure Engineer): Candidly (Greenhouse) email 3:58 PM PT: not moving forward",
+   "rejected": true
   },
   "pontera": {
    "name": "Pontera",
