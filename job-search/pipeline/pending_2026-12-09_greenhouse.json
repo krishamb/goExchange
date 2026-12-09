@@ -3,7 +3,8 @@
  "run_after": "2026-12-09T08:36:20Z",
  "why": "boards-api.greenhouse.io paused until 2026-12-09T08:36:20Z (yc_boards 429)",
  "steps": [
-  "resolve the 5 feed rows (bot_hold, note 'Greenhouse bot lane: resolve the job id on boards-api') with ONE boards-api request per board: pinterest, cloverhealth, consensys, tebra; title match, employer first_published within 14 days, US location",
+  "resolve the 5 feed rows (bot_hold, note 'Greenhouse bot lane: resolve the job id on boards-api') with ONE boards-api request per board: pinterest, cloverhealth, consensys, tebra, reddit, veeamsoftware; title match, employer first_published within 14 days, US location",
+  "applicant 2026-12-09 ~08:05Z ('Databricks has 81 open FDE roles'): ONE boards-api request for the databricks board; keep Forward Deployed Engineer (and other fitting senior) roles that are remote US or SF Bay Area, first_published within 14 days, pay max >= $180K; 10-per-company / 45-day cap (ledger + listed); then the Greenhouse bot",
   "pipeline/batchcheck.py, then tools/apply.py batch --submit (MAX_PER_COMPANY=10 SAME_LEVEL_OK=1) with the Gmail code relay",
   "then resume yc_boards.py --add for Greenhouse (945 companies, GAP 6 s) and the full Greenhouse sweep (run_hourly_u.sh), stopping at the first refusal"
  ],
@@ -12,6 +13,8 @@
   "9747c0eead24",
   "65719c7cfdf2",
   "8bdb881e4c15",
-  "101d5d183e4d"
+  "101d5d183e4d",
+  "9fcd84ad699f",
+  "cf57c09888cd"
  ]
 }

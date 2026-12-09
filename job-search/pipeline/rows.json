@@ -38607,5 +38607,41 @@
   "id": "da1c9600f036",
   "added": "2026-12-09T07:33:13Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Reddit",
+  "title": "Principal UX Engineer, Ads",
+  "url": "https://jobicy.com/jobs/159806-principal-ux-engineer-ads",
+  "apply_url": "",
+  "note": "Found on jobicy 2026-12-09 (remote US, pay not stated). Greenhouse bot lane: resolve the job id on boards-api (board reddit) after the 08:36Z pause; check the employer's first_published is within 14 days and the location is remote US / Bay Area.",
+  "id": "9fcd84ad699f",
+  "added": "2026-12-09T08:08:41Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Veeam Software",
+  "title": "Senior Staff Platform Engineer",
+  "url": "https://jobicy.com/jobs/159794-senior-staff-platform-engineer",
+  "apply_url": "",
+  "note": "Found on jobicy 2026-12-09 (remote US, pay not stated). Greenhouse bot lane: resolve the job id on boards-api (board veeamsoftware) after the 08:36Z pause; check the employer's first_published is within 14 days and the location is remote US / Bay Area.",
+  "id": "cf57c09888cd",
+  "added": "2026-12-09T08:08:41Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "CVS Health",
+  "title": "Senior Full Stack Software Development Engineer",
+  "url": "https://builtin.com/job/senior-full-stack-software-development-engineer/13039407",
+  "apply_url": "",
+  "note": "Built In 2026-12-09 (remote, USA listed). Workday bot lane: find the req on https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers after the 2026-12-09T23:28Z pause; Posted 2026-12-09 (Built In).",
+  "id": "498cc275441c",
+  "added": "2026-12-09T08:08:41Z",
+  "sent": []
  }
 ]
