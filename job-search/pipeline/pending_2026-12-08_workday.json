@@ -216,6 +216,13 @@
    "company": "NVIDIA",
    "title": "Senior Software Engineer, AI Storage Infrastructure",
    "tenant_site": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  },
+  {
+   "row": "93f840ec6e3c",
+   "company": "OneSource Virtual",
+   "title": "Director of Enterprise Architecture",
+   "tenant_site": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site",
+   "check": "posting date >= 2026-11-25 and not corporate IT"
   }
  ],
  "steps": [
