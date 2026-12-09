@@ -36035,19 +36035,16 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Teladoc Health",
   "title": "Director, Software Engineering, Healthcare Interoperability",
   "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Director--Software-Engineering--Healthcare-Interoperability_JR21317",
   "apply_url": "",
-  "note": "Posted 2026-11-26; builtin listing https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305; employer posting found via ext_links.json (research lane 2026-12-08 (high): Workday req JR21317 (USA any location remote) from General Catalyst Getro board apply link (exact title, $180K-$215K, Getro first seen Nov 4 2026); utm params stripped; not opened (Workday paused)). Posted 2026-11-26 (employer site); remote (US); $180,000 - $215,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "note": "Needs your answer: the Workday form asks how many years of hands-on healthcare interoperability work (FHIR / HL7) you have - the bot reached the question on 2026-12-09 and stopped. Posted 2026-11-26; builtin listing https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305; employer posting found via ext_links.json (research lane 2026-12-08 (high): Workday req JR21317 (USA any location remote) from General Catalyst Getro board apply link (exact title, $180K-$215K, Getro first seen Nov 4 2026); utm params stripped; not opened (Workday paused)). Posted 2026-11-26 (employer site); remote (US); $180,000 - $215,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
   "id": "3d823de77c3e",
   "added": "2026-12-08T08:35:27Z",
-  "sent": [
-   "2026-12-08T20:42:52Z",
-   "2026-12-09T05:02:57Z"
-  ]
+  "sent": []
  },
  {
   "route": "bot_hold",
