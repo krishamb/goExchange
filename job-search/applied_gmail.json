@@ -21659,7 +21659,8 @@
    "count": 2,
    "roles": [
     "Staff Data Engineer"
-   ]
+   ],
+   "status": null
   },
   "venn": {
    "name": "Venn",
@@ -29447,7 +29448,9 @@
    "count": 1,
    "roles": [
     "Inference Platform Lead"
-   ]
+   ],
+   "status": "rejected 2026-12-08 (Inference Platform Lead): Venice (Greenhouse) email 7:47 PM PT: not moving forward (the email names no role; Inference Platform Lead, applied 2026-12-02, is the open Venice application)",
+   "rejected": true
   },
   "palmettoclean": {
    "name": "Palmetto Clean Technology",

@@ -37901,5 +37901,43 @@
   "id": "b69a67c1739a",
   "added": "2026-12-09T02:44:26Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Microsoft",
+  "title": "Senior Software Engineer - AI Infrastructure, System Software",
+  "url": "https://builtin.com/job/senior-software-engineer-ai-infrastructure-system-software/13026449",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote or office, Remote (US); Redmond, WA; Mountain View, CA; $119,800 - $261,000. Maia AI-accelerator system software (AIFx NeST org: control plane between distributed cloud systems and low-level accelerator software). Built In card; Microsoft's own careers site applies (apply.careers.microsoft.com). Company total incl. this row: 4 of 10. Source: hourly Built In run bi1209ct. Source: hourly sweep 1209ct.",
+  "id": "4ec0c95e600d",
+  "added": "2026-12-09T04:45:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Microsoft",
+  "title": "Principal UX Engineering Lead",
+  "url": "https://builtin.com/job/principal-ux-engineering-lead/13026325",
+  "apply_url": "",
+  "note": "Source: hourly Built In run bi1209ct; remote US; $142,800-$304,200; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review (bi1209ct): UX engineering lead inside Microsoft's sales organization (MCAPS Customer & Commercial Success customer experience), not a software / AI engineering role",
+  "id": "6c1769df9ede",
+  "added": "2026-12-09T04:45:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Air InfoSec, LLC",
+  "title": "Senior Oracle Database Developer",
+  "url": "https://builtin.com/job/senior-oracle-database-developer/13024398",
+  "apply_url": "",
+  "note": "Source: hourly Built In run bi1209ct; remote; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review (bi1209ct): IT contractor placing an Oracle PL/SQL developer on a Texas Education Agency project (government contract / consulting work)",
+  "id": "940494484ea5",
+  "added": "2026-12-09T04:45:35Z",
+  "sent": []
  }
 ]
