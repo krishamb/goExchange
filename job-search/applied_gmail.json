@@ -12980,13 +12980,15 @@
    "first": "2026-10-06",
    "via": "greenhouse-cloud",
    "roles": [
-    "Senior Software Engineer: Assets"
+    "Senior Software Engineer: Assets",
+    "Engineering Manager, Rewards"
    ],
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-09"
    ],
    "status": "rejected 2026-10-09 (Senior Software Engineer - Predict): after careful consideration, decided not to move forward; rejected 2026-12-06 (Senior Software Engineer: Assets): after careful consideration, decided not to move forward",
-   "count": 1
+   "count": 2
   },
   "metlife": {
    "name": "MetLife",
@@ -15823,9 +15825,10 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-05",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ],
-   "count": 10,
+   "count": 12,
    "roles": [
     "Staff Machine Learning Engineer, Shopping Ads",
     "Director, Engineering-Agentic Ads Business Platform",
@@ -15835,7 +15838,9 @@
     "Staff Machine Learning Engineer, Ads Lightweight Ranking",
     "Staff Software Engineer, Delivery Infrastructure",
     "Staff Software Engineer",
-    "Sr Software Engineer, EPD Ads"
+    "Sr Software Engineer, EPD Ads",
+    "Sr. Staff Machine Learning Engineer, Growth Science",
+    "Sr. Software Engineer, Big Data, tvScientific"
    ],
    "status": "rejected 2026-11-06 (Staff Machine Learning Engineer, Shopping Ads): Pinterest email: won't be moving forward (decline)"
   },
@@ -20077,11 +20082,13 @@
   "tebra": {
    "name": "Tebra",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-09"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "AI Senior Forward Deployed Engineer"
    ]
   },
   "techagisolutionsllcdice": {

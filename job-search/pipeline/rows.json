@@ -38384,7 +38384,8 @@
   "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the cloverhealth board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 4 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause).",
   "id": "0bdf0094c663",
   "added": "2026-12-09T06:49:19Z",
-  "sent": []
+  "sent": [],
+  "dropped": "location: non-US (Remote - Canada) (checked on the employer's Greenhouse board 2026-12-09)"
  },
  {
   "route": "bot_hold",
@@ -38392,8 +38393,8 @@
   "company": "MetaMask",
   "title": "Engineering Manager, Rewards",
   "url": "https://weworkremotely.com/remote-jobs/metamask-engineering-manager-rewards",
-  "apply_url": "",
-  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the consensys board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 2 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause).",
+  "apply_url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the consensys board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 2 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause). Resolved 2026-12-09 08:36Z: https://job-boards.greenhouse.io/consensys/jobs/8440271 (employer posted 2026-12-08; remote (US)).",
   "id": "9747c0eead24",
   "added": "2026-12-09T06:49:19Z",
   "sent": []
@@ -38404,8 +38405,8 @@
   "company": "Pinterest",
   "title": "Sr. Staff Machine Learning Engineer, Growth Science",
   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-machine-learning-engineer-growth-science",
-  "apply_url": "",
-  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the pinterest board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 6 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause).",
+  "apply_url": "https://job-boards.greenhouse.io/pinterest/jobs/8464429",
+  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the pinterest board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 6 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause). Resolved 2026-12-09 08:36Z: https://job-boards.greenhouse.io/pinterest/jobs/8464429 (employer posted 2026-12-08; bay area).",
   "id": "65719c7cfdf2",
   "added": "2026-12-09T06:49:19Z",
   "sent": []
@@ -38416,8 +38417,8 @@
   "company": "Pinterest",
   "title": "Sr. Software Engineer, Big Data, tvScientific",
   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-software-engineer-big-data-tvscientific",
-  "apply_url": "",
-  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the pinterest board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 6 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause).",
+  "apply_url": "https://job-boards.greenhouse.io/pinterest/jobs/8402429",
+  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the pinterest board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 6 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause). Resolved 2026-12-09 08:36Z: https://job-boards.greenhouse.io/pinterest/jobs/8402429 (employer posted 2026-12-08; bay area).",
   "id": "8bdb881e4c15",
   "added": "2026-12-09T06:49:19Z",
   "sent": []
@@ -38428,8 +38429,8 @@
   "company": "Tebra",
   "title": "AI Senior Forward Deployed Engineer",
   "url": "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer",
-  "apply_url": "",
-  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the tebra board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 1 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause).",
+  "apply_url": "https://job-boards.greenhouse.io/tebra/jobs/4759321005",
+  "note": "Posting date not shown (greenhouse); Remote, Remote (US); pay not stated. Listed 2026-12-09 on We Work Remotely; not in the 2026-12-08 Greenhouse sweep of the tebra board, so probably newly posted. Greenhouse bot lane: resolve the job id on boards-api after its pause (2026-12-09 08:36Z), confirm the employer's publish date and US location, then apply. Company total incl. this row: 1 of 10. Source: feeds fd1209cv (wwr). Source: feeds fd1209cv (Greenhouse lane, resolve after the pause). Resolved 2026-12-09 08:36Z: https://job-boards.greenhouse.io/tebra/jobs/4759321005 (employer posted 2026-12-08; remote (US)).",
   "id": "101d5d183e4d",
   "added": "2026-12-09T06:49:19Z",
   "sent": []
@@ -38618,7 +38619,8 @@
   "note": "Found on jobicy 2026-12-09 (remote US, pay not stated). Greenhouse bot lane: resolve the job id on boards-api (board reddit) after the 08:36Z pause; check the employer's first_published is within 14 days and the location is remote US / Bay Area.",
   "id": "9fcd84ad699f",
   "added": "2026-12-09T08:08:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "employer posting first published 2026-08-11 (older than 14 days) (checked on the employer's Greenhouse board 2026-12-09)"
  },
  {
   "route": "bot_hold",
@@ -38630,7 +38632,8 @@
   "note": "Found on jobicy 2026-12-09 (remote US, pay not stated). Greenhouse bot lane: resolve the job id on boards-api (board veeamsoftware) after the 08:36Z pause; check the employer's first_published is within 14 days and the location is remote US / Bay Area.",
   "id": "cf57c09888cd",
   "added": "2026-12-09T08:08:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "employer posting first published 2026-11-03 (older than 14 days) (checked on the employer's Greenhouse board 2026-12-09)"
  },
  {
   "route": "bot_hold",
