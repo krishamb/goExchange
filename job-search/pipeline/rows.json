@@ -37839,5 +37839,67 @@
   "id": "29084f141e82",
   "added": "2026-12-09T01:44:25Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "OneSource Virtual",
+  "title": "Manager, Software Development",
+  "url": "https://builtin.com/job/manager-software-development/13015504",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); pay not stated. OneSource Virtual (payroll / tax / AP software for Workday customers): engineering manager over software development teams. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cr. Source: hourly sweep 1209cr.",
+  "id": "22b5010bdf13",
+  "added": "2026-12-09T02:44:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "DeleteMe",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/13014501",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); pay not stated. DeleteMe (personal-data removal / privacy service): senior IC. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cr. Source: hourly sweep 1209cr.",
+  "id": "6d9c0167a1cb",
+  "added": "2026-12-09T02:44:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Flipturn",
+  "title": "Senior Software Engineer, Full-Stack",
+  "url": "https://builtin.com/job/senior-software-engineer-full-stack/13013614",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $190,000 - $230,000. Flipturn: senior full-stack IC. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cr. Source: hourly sweep 1209cr.",
+  "id": "49b01ba2e417",
+  "added": "2026-12-09T02:44:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Snowflake",
+  "title": "Senio Software Engineer",
+  "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14/application",
+  "note": "Source: hourly sweep a1209cq/a1209cr; Menlo Park; $221,187-$300,000; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review: Snowflake is at the applicant's cap (10 applications / listed roles in 45 days); posted with the typo 'Senio Software Engineer' (frontend platform, labor-certification style posting)",
+  "id": "35105d68370b",
+  "added": "2026-12-09T02:44:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Second Front Systems",
+  "title": "Head of GRC and Information Technology",
+  "url": "https://jobs.ashbyhq.com/Second-Front-Systems/69205983-edfe-4c9d-ae37-c16ee8797832",
+  "apply_url": "https://jobs.ashbyhq.com/Second-Front-Systems/69205983-edfe-4c9d-ae37-c16ee8797832/application",
+  "note": "Source: hourly sweep a1209cr; $215K-$260K; posted 2026-12-04",
+  "dropped": "2026-12-09 hourly review (a1209cr): governance-risk-compliance and corporate IT head (IT-department role, excluded); also must reside in DC/MD/VA or Denver / Colorado Springs hubs and requires U.S. citizenship for DoD accreditation work",
+  "id": "b69a67c1739a",
+  "added": "2026-12-09T02:44:26Z",
+  "sent": []
  }
 ]
