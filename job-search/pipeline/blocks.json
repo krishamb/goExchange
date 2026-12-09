@@ -137,10 +137,9 @@
   "at": "2026-12-06T18:01:44Z"
  },
  "builtin.com": {
-  "until": 1796428078.1309984,
-  "code": 403,
-  "at": "2026-12-03T23:47:58Z",
-  "note": "Cloudflare JS challenge (403 'Just a moment...') on /company/pwc/jobs to the leadership lane agent (one request); host paused 24 h. 2026-12-08T00:27:37Z: the lead3 lane wrote a 'challenge' pause here by mistake: its pattern matched the robots.txt line 'Disallow: *challenge-platform' in a normal HTTP 200 response (normal Built In pages also carry Cloudflare's /cdn-cgi/challenge-platform/ beacon); builtin.com did not refuse; the same lane restored this entry at 2026-12-08T00:28:36Z."
+  "until": 1796905751.0508585,
+  "code": 429,
+  "at": "2026-12-09T12:29:11Z"
  },
  "lensa.com": {
   "until": 1796430926.7033303,

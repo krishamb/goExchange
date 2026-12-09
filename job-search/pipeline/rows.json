@@ -38902,5 +38902,29 @@
   "id": "120bdaf8e8d4",
   "added": "2026-12-09T11:29:56Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Senior Software Engineer, Nix Packaging and Release Automation",
+  "url": "https://builtin.com/job/senior-software-engineer-nix-packaging-and-release-automation/13056582",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (Built In); remote (USA / California); $232,500 - $442,000. Workday bot lane: find the req on https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite after the 2026-12-09T23:28Z pause. Source: hourly Built In run bi1209dc.",
+  "id": "58e4cfe7a136",
+  "added": "2026-12-09T12:30:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Senior Software Engineer, AI Storage Infrastructure",
+  "url": "https://builtin.com/job/senior-software-engineer-ai-storage-infrastructure/13056336",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (Built In); remote (USA; Santa Clara, CA); $157,500 - $364,000. Workday bot lane: find the req on https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite after the 2026-12-09T23:28Z pause. Source: hourly Built In run bi1209dc.",
+  "id": "3371b7fa7b0e",
+  "added": "2026-12-09T12:30:53Z",
+  "sent": []
  }
 ]

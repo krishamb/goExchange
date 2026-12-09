@@ -4791,7 +4791,9 @@
    "count": 2,
    "roles": [
     "Engineering Manager, Stablecoins"
-   ]
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-09 (Engineering Manager, Stablecoins): Gmail 'Cloudflare Application Update' 11:42Z"
   },
   "cloudsoftwaregroup": {
    "name": "Cloud Software Group",
