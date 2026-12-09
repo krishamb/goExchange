@@ -546,3 +546,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (pending_2026-12-08_workday.json: 12 ready jobs incl. Labcorp Senior Director 2639818, 8 searches left). The cloud
   egress looks rate-limited by Workday across tenants for a long time after a busy day: next time run the bot batch on
   the ready jobs FIRST (their URLs are known: no searches), then at most a few searches, never a sweep, on the same day.
+
+- 2026-12-09 Greenhouse boards-api budget: the full sweep h1209cy (996 boards, 2 workers, 08:50Z) plus a deep-tech research
+  agent (10 boards) plus yc_boards run8 (446 probes at 6 s, 10:28-11:12Z) drew a 429 at 11:12:49Z -> 24 h pause
+  (pending_2026-12-10_greenhouse.json). Roughly 1,400 requests in 2 h 20 min is too many: run yc_boards only when no
+  full sweep is due within 3 hours, at most ~250 probes per run, 10 s apart. yc_boards run7 also stopped silently at
+  09:32Z (no exit line); run it under a waiter that reports when the process ends.
