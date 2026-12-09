@@ -39732,5 +39732,44 @@
   "id": "2e044673caa7",
   "added": "2026-12-09T22:41:17Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/71f8e821-03ca-4740-94c6-85e38b063406/application",
+  "note": "Hourly sweep a1209dn.",
+  "dropped": "unleveled title; the posting asks for no seniority",
+  "id": "d6552da4ace1",
+  "added": "2026-12-09T23:53:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Synthego",
+  "title": "Director of Engineering, Facilities, and EHS",
+  "url": "https://jobs.lever.co/synthego/a695000b-75e8-42a3-826f-83421231af62",
+  "apply_url": "https://jobs.lever.co/synthego/a695000b-75e8-42a3-826f-83421231af62/apply",
+  "note": "Hourly sweep a1209dn.",
+  "dropped": "facilities / EHS engineering, not software",
+  "id": "d949b881eb2d",
+  "added": "2026-12-09T23:53:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Astera",
+  "title": "Open Software Community Lead",
+  "url": "https://jobs.ashbyhq.com/astera/8322b56f-63eb-4261-a426-af7bd575bdff",
+  "apply_url": "https://jobs.ashbyhq.com/astera/8322b56f-63eb-4261-a426-af7bd575bdff/application",
+  "note": "Hourly sweep a1209dn.",
+  "dropped": "developer community / relations, not engineering leadership",
+  "id": "2a7165c7a6c0",
+  "added": "2026-12-09T23:53:51Z",
+  "sent": []
  }
 ]
