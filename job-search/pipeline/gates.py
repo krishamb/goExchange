@@ -20,7 +20,8 @@ def norm(s):
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
     s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
-ALIAS = {"slashslash": "slash", "nicesystems": "nice", "niceltd": "nice", "hpdevelopmentlp": "hp", "hpinc": "hp",   # 2026-12-08: Dice company names (dice lane)
+ALIAS = {"kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "echo" now names the company Kaon (Echo Neurotechnologies)
+         "slashslash": "slash", "nicesystems": "nice", "niceltd": "nice", "hpdevelopmentlp": "hp", "hpinc": "hp",   # 2026-12-08: Dice company names (dice lane)
          "amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google",
          "sapitbusinesssysteme": "sap", "sapitbusinesssystems": "sap",
