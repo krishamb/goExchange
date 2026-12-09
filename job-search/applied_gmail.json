@@ -9497,11 +9497,13 @@
   "gyde": {
    "name": "Gyde",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-08"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AI Engineer"
+    "AI Engineer",
+    "Data Engineer, Ontologies"
    ]
   },
   "hackerrank": {

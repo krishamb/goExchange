@@ -322,5 +322,11 @@
   "code": 403,
   "at": "2026-12-09T05:25:07Z",
   "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+ },
+ "transcarent.darwinbox.com": {
+  "until": 1796887993.8494852,
+  "code": 403,
+  "at": "2026-12-09T07:33:13Z",
+  "note": "applicant-list research agent: 403 (Cloudflare), host paused 24 h"
  }
 }

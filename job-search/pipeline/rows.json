@@ -38559,5 +38559,53 @@
   "id": "ef9d0024c60c",
   "added": "2026-12-09T07:15:07Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Gyde",
+  "title": "Data Engineer, Ontologies",
+  "url": "https://job-boards.greenhouse.io/gyde/jobs/4530935009",
+  "apply_url": "https://job-boards.greenhouse.io/gyde/jobs/4530935009",
+  "note": "Posted 2026-12-03 (greenhouse); remote, or hybrid in Austin / NYC; $175K-$250K + equity. The posting calls it a senior IC role reporting to the CTO (AI-native brokerage platform). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board. Greenhouse bot.",
+  "id": "8197445491d1",
+  "added": "2026-12-09T07:33:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg ready",
+  "company": "Bold Penguin",
+  "title": "Staff Software Engineer, DeX Platform",
+  "url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=654810366",
+  "apply_url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=654810366",
+  "note": "Remote - United States; $150,000 - $185,000; first on the newest-first list. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
+  "id": "4905e461d85c",
+  "added": "2026-12-09T07:33:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg ready",
+  "company": "Bold Penguin",
+  "title": "Engineering Manager",
+  "url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=637998534",
+  "apply_url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=637998534",
+  "note": "Remote - United States; $150,000 - $195,000; older requisition id. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
+  "id": "aa3117917b3f",
+  "added": "2026-12-09T07:33:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg ready",
+  "company": "Bold Penguin",
+  "title": "Staff Software Engineer - Ruby on Rails",
+  "url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=638045401",
+  "apply_url": "https://secure7.saashr.com/ta/6207022.careers?ShowJob=638045401",
+  "note": "Remote - United States; $139,500 - $180,000; older requisition id. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
+  "id": "da1c9600f036",
+  "added": "2026-12-09T07:33:13Z",
+  "sent": []
  }
 ]
