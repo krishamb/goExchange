@@ -39606,5 +39606,54 @@
   "id": "7084905ddc53",
   "added": "2026-12-09T20:38:50Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rula",
+  "title": "Sr. Software Engineer - Patient Experience",
+  "url": "https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67",
+  "apply_url": "https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67/application",
+  "note": "Posted 2026-12-09 (ashby); Remote, Remote - United States; $166K \u2013 $203K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
+  "id": "20501423b5b2",
+  "added": "2026-12-09T21:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rula",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/rula/2e6e17f6-beb1-48ad-903b-27c6c274762a",
+  "apply_url": "https://jobs.ashbyhq.com/rula/2e6e17f6-beb1-48ad-903b-27c6c274762a/application",
+  "note": "Posted 2026-12-09 (ashby); Remote, Remote - United States; $192K \u2013 $240K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
+  "id": "2e50fe5264a1",
+  "added": "2026-12-09T21:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "vCluster Labs",
+  "title": "Senior Platform Engineer, Agentic Infrastructure",
+  "url": "https://jobs.ashbyhq.com/vClusterLabs/b43cacdc-341b-461f-b8cd-be5145222de4",
+  "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/b43cacdc-341b-461f-b8cd-be5145222de4/application",
+  "note": "Posted 2026-12-07 (ashby); Remote, United States / Canada; $130K \u2013 $180K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Multiple Ranges. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
+  "id": "13e48ec6775b",
+  "added": "2026-12-09T21:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Quadric",
+  "title": "AI Kernel Engineer (Customer Facing)",
+  "url": "https://jobs.ashbyhq.com/quadric/1d2b0717-058b-4da9-bb92-46ad9aed7561",
+  "apply_url": "https://jobs.ashbyhq.com/quadric/1d2b0717-058b-4da9-bb92-46ad9aed7561/application",
+  "note": "Hourly sweep a1209dl (remote (US)).",
+  "dropped": "customer-facing engineering (excluded)",
+  "id": "fdafddb62c2f",
+  "added": "2026-12-09T21:40:04Z",
+  "sent": []
  }
 ]
