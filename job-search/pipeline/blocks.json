@@ -327,5 +327,17 @@
   "code": 403,
   "at": "2026-12-09T07:33:13Z",
   "note": "applicant-list research agent: 403 (Cloudflare), host paused 24 h"
+ },
+ "fiercehealthcare.com": {
+  "until": 1796928671.5091927,
+  "code": 403,
+  "at": "2026-12-09T18:51:11Z",
+  "note": "ashlev lane 20261209: one funding-tracker page read (board discovery) refused"
+ },
+ "saasbrowser.com": {
+  "until": 1796928698.74922,
+  "code": 403,
+  "at": "2026-12-09T18:51:38Z",
+  "note": "ashlev lane 20261209: one funding-news page read (board discovery) refused"
  }
 }
