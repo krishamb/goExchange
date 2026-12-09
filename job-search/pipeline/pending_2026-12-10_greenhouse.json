@@ -4,7 +4,14 @@
  "why": "boards-api.greenhouse.io 429 at 2026-12-09T11:12:49Z (yc_boards.py run8, 446 probes at 6 s, about 2 h 20 min after the full sweep h1209cy read 996 boards); paused 24 h",
  "steps": [
   "full Greenhouse sweep (harvest.py <tag> 14 greenhouse, HARVEST_GH_WORKERS=2): it now includes 20 YC Greenhouse boards added by yc_boards (HackerRank, GOAT Group, Lob, PicnicAI, Ginkgo Bioworks, GiveCampus, Sendbird, Legalist, AON3D, Modern Health, Swayable, Nabis, Recidiviz, Ophelia, Haven, General Proximity, CarbonChain, Albedo, Prospa, Nira Energy)",
+  "resolve the WWR feed rows in 'rows' (GitLab EM Switchboard, Pinterest Staff SWE Ads Agent Infra, Upstart x2) with one boards-api request per board (gitlab, pinterest, upstart): title match, employer first_published within 14 days, US location; then the bot",
   "route kept roles: rows_ingest (GATES_NO_CAP=1) -> bot batch -> batchcheck -> tools/apply.py with the Gmail code relay",
   "yc_boards.py resume for the remaining 584 Greenhouse probes ONLY if no full sweep is planned in the next 3 hours; cap one run at about 250 probes (stop it by PID) and use a 10 s spacing"
+ ],
+ "rows": [
+  "f55477b99902",
+  "fe4313725423",
+  "95c1c6b31ec5",
+  "fe35700c04d8"
  ]
 }

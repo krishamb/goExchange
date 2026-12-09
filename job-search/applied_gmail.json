@@ -6414,7 +6414,11 @@
     "2026-09-30"
    ],
    "count": 1,
-   "status": "rejected 2026-10-18"
+   "status": "rejected 2026-12-09 (Senior Platform Engineer): Gmail 18:36Z",
+   "roles": [
+    "Senior Platform Engineer"
+   ],
+   "rejected": true
   },
   "domino": {
    "name": "Domino",
