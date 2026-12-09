@@ -3181,13 +3181,16 @@
   "bluesight": {
    "name": "Bluesight",
    "dates": [
-    "2026-10-21"
+    "2026-10-21",
+    "2026-12-09"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer - 340B Check"
+    "Staff Software Engineer - 340B Check",
+    "Software Engineering Manager - Prism"
    ],
-   "note": "Lever confirmation 2026-10-21 19:42Z (applicant's Oct 21 page A run); Lever confirmation 2026-10-21T19:42Z; already in ledger (role and date present)"
+   "note": "Lever confirmation 2026-10-21 19:42Z (applicant's Oct 21 page A run); Lever confirmation 2026-10-21T19:42Z; already in ledger (role and date present)",
+   "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 08:43Z"
   },
   "bluespacetechnologies": {
    "name": "Blue Space Technologies",
@@ -30636,6 +30639,17 @@
     "VP, Software Engineering, Quality and Developer Experience - 11981"
    ],
    "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 07:03Z ('Thank you for applying to a position at Coupa Software')"
+  },
+  "perrknight": {
+   "name": "Perr&Knight",
+   "dates": [
+    "2026-12-09"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Manager - Software Development"
+   ],
+   "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 08:52Z"
   }
  }
 }
