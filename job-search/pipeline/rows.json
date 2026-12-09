@@ -38852,5 +38852,55 @@
   "id": "8eabe14d82d7",
   "added": "2026-12-09T10:29:23Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Credit Acceptance Corporation",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/13054992",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote (USA; Fremont / Oakland, CA listed); pay not stated. Auto-finance lender: remote, so it qualifies under the financial-institution rule. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
+  "id": "8c18279388fa",
+  "added": "2026-12-09T11:29:56Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Bask Health",
+  "title": "Senior Backend Engineer, Care Platform & EMR",
+  "url": "https://builtin.com/job/senior-backend-engineer-care-platform-emr/13052329",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote (USA among several countries); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
+  "id": "6575611a632f",
+  "added": "2026-12-09T11:29:56Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "CoreWeave",
+  "title": "Senior Engineer I",
+  "url": "https://jobicy.com/jobs/159715-senior-engineer-i",
+  "apply_url": "",
+  "note": "jobicy 2026-12-09.",
+  "dropped": "numbered level (I): the applicant's rules exclude I / II / III / IV titles",
+  "id": "293268fb4878",
+  "added": "2026-12-09T11:29:56Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "UpBound",
+  "title": "Senior Software Engineer",
+  "url": "https://jobicy.com/jobs/152630-senior-software-engineer-7",
+  "apply_url": "",
+  "note": "jobicy 2026-12-09 (listing id 152630 is weeks older than the day's other listings).",
+  "dropped": "employer posting not found (company identity unclear: Upbound Group vs upbound.io); jobicy re-dated an older listing",
+  "id": "120bdaf8e8d4",
+  "added": "2026-12-09T11:29:56Z",
+  "sent": []
  }
 ]
