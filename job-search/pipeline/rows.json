@@ -38523,5 +38523,41 @@
   "id": "ec08fd821840",
   "added": "2026-12-09T06:49:37Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Abridge",
+  "title": "Member of Technical Staff, Developer Experience",
+  "url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+  "apply_url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5/application",
+  "note": "Posted 2026-12-07 (ashby); On-site, San Francisco (SF Office); $185K - $240K + equity. AI clinical documentation; developer-experience engineering in the SF office. Company total incl. this row: 2 of 10. Applicant-named list 2026-12-09 ('Keep applying .. AI healthcare / AI insurance companies'). Source: applicant lists 2026-12-09.",
+  "id": "6ccbbc2e1c91",
+  "added": "2026-12-09T07:15:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Indigo Insurance",
+  "title": "Software Engineer, Applied AI/Product",
+  "url": "https://jobs.ashbyhq.com/indigo/5f93a669-4826-4ade-8f1b-01fd9a816fa1",
+  "apply_url": "https://jobs.ashbyhq.com/indigo/5f93a669-4826-4ade-8f1b-01fd9a816fa1/application",
+  "note": "Posted 2026-12-01 (ashby); Hybrid, San Francisco, San Mateo; $150K - $250K + equity. AI-powered medical-liability underwriting; applied AI / product engineering (title has no level; the posting asks for seniority). Company total incl. this row: 1 of 10. Applicant-named list 2026-12-09 ('Keep applying .. AI healthcare / AI insurance companies'). Source: applicant lists 2026-12-09.",
+  "id": "a3bcd571fef3",
+  "added": "2026-12-09T07:15:07Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Komodo Health",
+  "title": "Senior Data Platform Engineer",
+  "url": "https://job-boards.greenhouse.io/komodohealth/jobs/8970672002",
+  "apply_url": "https://job-boards.greenhouse.io/komodohealth/jobs/8970672002",
+  "note": "Posted 2026-12-03 (greenhouse); San Francisco, CA; pay not stated. Re-posted under a new job id after the earlier posting (8912047002) closed; never applied. Applicant-named AI-healthcare list 2026-12-09. Greenhouse bot. Greenhouse bot 2026-12-09 07:23Z: NOT submitted, two required questions only you can answer: the largest dataset or table you have personally owned in production (under 100 GB / 100 GB-1 TB / 1-10 TB / over 10 TB) and your deepest hands-on pipeline-orchestration experience (operated Airflow itself / built reusable Airflow DAG frameworks / wrote Airflow DAGs / another orchestrator / none).",
+  "id": "ef9d0024c60c",
+  "added": "2026-12-09T07:15:07Z",
+  "sent": []
  }
 ]
