@@ -3963,13 +3963,15 @@
    "name": "Cariad",
    "dates": [
     "2026-09-30",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-09"
    ],
-   "count": 2,
+   "count": 3,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
-    "Senior Principal Engineer, NPU Compiler"
+    "Senior Principal Engineer, NPU Compiler",
+    "Sr Software Engineer, ADAS Integration"
    ],
    "status": "rejected 2026-10-03 (Staff Engineer, Autonomous Driving Data Platform & Curation): moving forward with other candidates; rejected 2026-12-07 (Senior Principal Engineer, NPU Compiler): CARIAD update email"
   },
@@ -6728,13 +6730,15 @@
    "dates": [
     "2026-10-15",
     "2026-10-16",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Full Stack Software Engineer",
     "Software Engineering Manager, Applications",
-    "Staff Software Full Stack Engineer"
+    "Staff Software Full Stack Engineer",
+    "Senior Machine Learning Engineer"
    ],
    "status": "rejected 2026-10-26 (the email names no role; applied: Senior Full Stack Software Engineer, Software Engineering Manager, Applications)"
   },
@@ -7680,12 +7684,14 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-09"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Software Engineer, Compute Platform",
-    "Senior Backend Software Engineer (APIs)"
+    "Senior Backend Software Engineer (APIs)",
+    "VP, Product Technology"
    ],
    "status": "rejected 2026-11-14 (Senior Engineering Manager - Containers at Edge): Not moving forward"
   },
@@ -9863,11 +9869,14 @@
    "first": "2026-10-06",
    "via": "cloud_greenhouse (ventureloop member feed)",
    "dates": [
-    "2026-12-03T03:29:12Z"
+    "2026-12-03T03:29:12Z",
+    "2026-12-09"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Principal Software Engineer"
+    "Principal Software Engineer",
+    "Principal Core Infrastructure Engineer",
+    "Senior Software Engineer"
    ]
   },
   "hightouch": {
@@ -14758,13 +14767,16 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-09"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Senior Staff Software Engineer - AI Governance",
     "Senior Manager, Software Engineering",
-    "Manager, Software Engineering"
+    "Manager, Software Engineering",
+    "Senior Staff Software Engineer - Agent Platform",
+    "Senior Staff Software Engineer - Agent Infrastructure"
    ],
    "status": "rejected 2026-10-15 (Senior Staff Software Engineer - AI Governance): not moving forward with application"
   },
@@ -19486,13 +19498,15 @@
     "2026-10-01",
     "2026-10-03",
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-09"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Solutions Architect, AI",
     "Engineering Manager, Stream Analytics",
-    "Engineering Manager, Self Serve Direct Onboarding"
+    "Engineering Manager, Self Serve Direct Onboarding",
+    "Software Engineer, Terminal Developer Productivity"
    ]
   },
   "strivacity": {
@@ -20263,13 +20277,15 @@
     "2026-09-29",
     "2026-10-16",
     "2026-11-17",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-09"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Datacenter & Agentic AI Workload Performance Analysis Engineer",
     "RISC-V AI / HPC & Agentic Software Engineering Lead",
-    "Sr. Engineer, Performance Infrastructure (RISC-V)"
+    "Sr. Engineer, Performance Infrastructure (RISC-V)",
+    "Staff Applied AI Engineer, Operations"
    ]
   },
   "tereina": {
@@ -29358,15 +29374,17 @@
    "dates": [
     "2026-12-03T03:32:06Z",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-09"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Applied AI Engineering Lead",
     "Staff Software Engineer, Platform",
     "Staff Software Engineer, Data Governance",
     "Staff Software Engineer, Applied AI",
-    "Staff Software Engineer, Traffic"
+    "Staff Software Engineer, Traffic",
+    "Staff Applied AI Engineer, Toolkit"
    ],
    "status": "rejected 2026-12-07 (Staff Applied AI Engineer, Assistant): Peregrine email 7:47 PM PT: no strong fit"
   },
