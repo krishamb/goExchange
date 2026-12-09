@@ -1772,9 +1772,11 @@
    "roles": [
     "Senior Staff Software Engineer, Developer Productivity",
     "Senior Staff Engineer, AI",
-    "Staff Software Engineer, Realtime Sync Infrastructure"
+    "Staff Software Engineer, Realtime Sync Infrastructure",
+    "Staff Software Engineer, Real-Time Sync Infrastructure"
    ],
-   "status": "rejected 2026-10-01 (Staff Software Engineer, AI Teammates): after careful review, decided not to move forward; rejected 2026-12-04 (Senior Staff Engineer, AI): after careful review, decided not to move forward"
+   "status": "rejected 2026-12-09 (Staff Software Engineer, Real-Time Sync Infrastructure): Gmail 16:50Z",
+   "rejected": true
   },
   "asapp": {
    "name": "ASAPP",
@@ -13685,7 +13687,7 @@
     "Sr. Forward Deployed Data Engineer",
     "Lead Data Engineer, Data Commons & Data Solutions"
    ],
-   "status": "rejected 2026-11-07 (Director, Data Product Engineering): Natera email: moving forward with other candidates (decline); rejected 2026-12-04 (Senior Director of AI Diagnostics): Natera email - moving forward with other candidates; rejected 2026-12-08 (Director of Bioinformatics and Machine Learning): Natera email 1:43 PM PT: moving forward with other candidates",
+   "status": "rejected 2026-12-09 (Senior Software Engineer): Gmail 16:54Z",
    "rejected": true
   },
   "nayya": {
@@ -15630,8 +15632,11 @@
    ],
    "count": 2,
    "roles": [
-    "Member of Biz Ops & Strategy"
-   ]
+    "Member of Biz Ops & Strategy",
+    "Staff Software Engineer, Traffic"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-09 (Staff Software Engineer, Traffic): Gmail 17:32Z"
   },
   "perfect": {
    "company": "perfect",
