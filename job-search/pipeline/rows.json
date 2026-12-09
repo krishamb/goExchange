@@ -39071,5 +39071,17 @@
   "id": "3934d3088198",
   "added": "2026-12-09T19:11:30Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "General Medicine",
+  "title": "Full-Stack Engineer (SF)",
+  "url": "https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684",
+  "apply_url": "https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco, CA (hybrid, 3 days a week at the Spear Street office); not stated. Senior-scope full-stack role at General Medicine (consumer 'healthcare store': upfront cash / insurance prices for visits, prescriptions, labs, imaging; payer integrations, pricing, eligibility, reconciliation). Title is unleveled but the posting asks 6+ years shipping production software as a full-stack engineer, leading large technical projects, driving architecture decisions across teams and mentoring engineers (stack: AWS, Ruby on Rails, Next.js, Postgres, TypeScript). Company raised a $120M Series B led by a16z (announced 2026-12-03). Board ashby:general-medicine found today (funding news -> slug probe) and added to boards.json. Only unleveled role kept at this company (the Boston copy of the role is on-site in Boston: dropped). Posted 2026-12-07T13:40Z (Ashby publishedAt). gates.allow: ok (0 prior). Source: ashby+lever discovery lane 2026-12-09.",
+  "id": "4d868b658bdf",
+  "added": "2026-12-09T19:13:53Z",
+  "sent": []
  }
 ]

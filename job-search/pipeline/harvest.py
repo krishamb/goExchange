@@ -171,7 +171,7 @@ for j in jobs:
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
     if not ENG.search(t) or NO.search(t): W("title"); continue
-    if re.search(r"\btechnical staff\b", t, re.I): W("title: member of technical staff"); continue   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
+    if re.search(r"\btechnical staff\b", t, re.I) and not re.search(r"\b(head|director|vp|vice president|chief|lead)\b[^,]*\btechnical staff\b", t, re.I): W("title: member of technical staff"); continue   # 2026-12-09: "Head of Technical Staff" (Inco AI) is leadership   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
     unlev = not LEVEL.search(t)
     if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue
     if unlev and not senior_signal(j): W("title: unleveled, no seniority in the posting"); continue
