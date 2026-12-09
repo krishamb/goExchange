@@ -39655,5 +39655,81 @@
   "id": "fdafddb62c2f",
   "added": "2026-12-09T21:40:04Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Decagon",
+  "title": "Staff Software Engineer, Computer Use Agents",
+  "url": "https://jobs.ashbyhq.com/decagon/da8a1da7-2b24-4678-8548-fd2985cd6a18",
+  "apply_url": "https://jobs.ashbyhq.com/decagon/da8a1da7-2b24-4678-8548-fd2985cd6a18/application",
+  "note": "Posted 2026-12-09 (ashby); Hybrid, San Francisco; $200K \u2013 $400K \u2022 Offers Equity. Hourly sweep a1209dm (bay area). Source: hourly sweep a1209dm.",
+  "id": "8b00ea9026ae",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Parasail",
+  "title": "Senior Forward Deploy Engineer",
+  "url": "https://jobs.ashbyhq.com/parasail/27beef13-21ec-4205-b12a-71771fd497b3",
+  "apply_url": "https://jobs.ashbyhq.com/parasail/27beef13-21ec-4205-b12a-71771fd497b3/application",
+  "note": "Posted 2026-12-09 (ashby); San Mateo; pay not stated. Hourly sweep a1209dm (bay area). Source: hourly sweep a1209dm.",
+  "id": "d9fa8a14f045",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "Senior IT Systems Engineer - IAM",
+  "url": "https://jobs.ashbyhq.com/Lambda/dbc33fe9-3461-4ab1-897f-6d01abbb5f5e",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/dbc33fe9-3461-4ab1-897f-6d01abbb5f5e/application",
+  "note": "Hourly sweep a1209dm (bay area).",
+  "dropped": "corporate IT (identity and access management)",
+  "id": "6ca153822e2b",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Socure",
+  "title": "Head of Data & Operational Intelligence",
+  "url": "https://jobs.ashbyhq.com/socure/15cc89c6-b103-401a-9ec7-2345e69b5e44",
+  "apply_url": "https://jobs.ashbyhq.com/socure/15cc89c6-b103-401a-9ec7-2345e69b5e44/application",
+  "note": "Hourly sweep a1209dm (bay area).",
+  "dropped": "business / investor intelligence and metrics (analytics leadership, not engineering)",
+  "id": "0745f08143a2",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "Senior IT Client Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/Lambda/7bd06812-2f1e-4438-985d-6101d17ca6f3",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/7bd06812-2f1e-4438-985d-6101d17ca6f3/application",
+  "note": "Hourly sweep a1209dm (bay area).",
+  "dropped": "corporate IT (client platform)",
+  "id": "c5df0ff49561",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Baseten",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
+  "apply_url": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7/application",
+  "note": "Hourly sweep a1209dm (bay area).",
+  "dropped": "unleveled title with no seniority asked; the text reads like a labor-certification posting",
+  "id": "2e044673caa7",
+  "added": "2026-12-09T22:41:17Z",
+  "sent": []
  }
 ]
