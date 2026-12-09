@@ -723,14 +723,16 @@
     "2026-09-29",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-09"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Forward Deployed Engineering Team Lead",
     "Engineering Director, AI Agents",
     "Forward Deployed Engineering (FDE) Lead, AMER",
-    "Director, Data Engineering"
+    "Director, Data Engineering",
+    "Director, Machine Learning (Applied Research)"
    ],
    "status": "rejected 2026-10-23 (Forward Deployed Engineering Team Lead)"
   },

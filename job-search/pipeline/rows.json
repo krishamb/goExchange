@@ -39059,5 +39059,17 @@
   "id": "47009257021e",
   "added": "2026-12-09T18:37:00Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Aircall",
+  "title": "Director, Machine Learning (Applied Research)",
+  "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4539800009",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (greenhouse); San Francisco Office (Bay Area); $285,000 - $325,000 base. Greenhouse first_published 2026-12-08T17:05Z (saved sweep h1209cy_raw, no request). harvest.py's title filter hid it on the team word 'Applied Research'; read by hand: hands-on Director of ML for Aircall Voice Agents - builds and leads a small team of ML engineers and researchers, trains / fine-tunes speech models (end-of-turn, ASR, TTS), post-trains open-weight LLMs and serves them in production with platform engineering, owns the eval standard and release gates; asks 8+ yrs ML incl. hands-on speech-model training. Applicant applied at Aircall before (Engineering Director, AI Agents; ML Engineer (Evals and Voice Models)); gates.allow OK (GATES_NO_CAP). Review flag: research-title rule (team name), routed by the 2026-12-08 team-word precedent. Source: leadership lane 2026-12-09.",
+  "id": "3934d3088198",
+  "added": "2026-12-09T19:11:30Z",
+  "sent": []
  }
 ]

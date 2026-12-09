@@ -339,5 +339,11 @@
   "code": 403,
   "at": "2026-12-09T18:51:38Z",
   "note": "ashlev lane 20261209: one funding-news page read (board discovery) refused"
+ },
+ "superscout.co": {
+  "until": 1796929580.2516499,
+  "code": 403,
+  "at": "2026-12-09T19:06:20Z",
+  "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  }
 }
