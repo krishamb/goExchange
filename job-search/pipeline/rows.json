@@ -38352,7 +38352,8 @@
   "added": "2026-12-09T05:25:07Z",
   "sent": [
    "2026-12-09T20:16:32Z"
-  ]
+  ],
+  "dropped": "robotics line: manipulation (robot control / learning) software management is excluded"
  },
  {
   "route": "apply_myself",
