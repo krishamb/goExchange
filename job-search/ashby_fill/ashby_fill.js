@@ -1975,7 +1975,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-08.1';
+const VERSION = '2026-12-09.1';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -2924,14 +2924,14 @@ async function acquireLock(q) {
   // only one window applies at a time: a second window waits while the first one's heartbeat is fresh
   for (let i = 0; i < 720; i++) {
     const l = S.get('lock', null);
-    if (!l || l.id === TAB_ID || Date.now() - l.ts > 150000) { S.set('lock', { id: TAB_ID, ts: Date.now() }); return true; }
+    if (!l || l.id === TAB_ID || (l.next && l.next === curJobId()) || Date.now() - l.ts > 150000) { S.set('lock', { id: TAB_ID, ts: Date.now() }); return true; }   // l.next: the run's previous page handed the lock to this job (2026-12-09)
     if (q && S.get(Q_KEY, q).stopped) return false;
     status(`Another window is applying right now; this one waits so Ashby is not hit twice at once... (${Math.round((150000 - (Date.now() - l.ts)) / 1000)} s)`);
     progress(); await sleep(5000);
   }
   return true;
 }
-function heartbeat() { progress(); const l = S.get('lock', null); if (!l || l.id === TAB_ID) S.set('lock', { id: TAB_ID, ts: Date.now() }); }
+function heartbeat() { progress(); if (advance.once) return; const l = S.get('lock', null); if (!l || l.id === TAB_ID) S.set('lock', { id: TAB_ID, ts: Date.now() }); }   // after advance() the lock belongs to the next job's page
 function releaseLock() { const l = S.get('lock', null); if (l && l.id === TAB_ID) S.set('lock', null); }
 async function paceWait(item, q, ms, label) {
   const t0 = Date.now();
@@ -2975,10 +2975,11 @@ async function whileThrottled(q, item, what) {
     const m = Math.round((Date.now() - t0) / 60000);
     banner(`⏸ Paused before ${what} ${item.c}: Chrome is slowing this hidden tab, so forms would come out half-filled. Bring this tab to the front (or run 'bash ~/ashby.sh fast') and it continues by itself.${m ? ' Paused ' + m + ' min.' : ''}`, false, 4000);
     status(`Batch "${q.name}": ${q.i + 1} of ${q.items.length}\n${item.c} - ${item.t}\nPAUSED: this tab is hidden and Chrome is slowing it.\nBring it to the front to continue.`);
-    if (!told) { notify(`Ashby run paused at ${item.c}: bring the run tab to the front to continue.`); told = true; }
+    if (!told) { notify(`Ashby run paused at ${item.c}: bring the run tab to the front to continue.`); told = true; try { whileThrottled.title = document.title; document.title = '⏸ Run paused - click this tab'; } catch (e) {} }
     await sleep(3000);
   }
   waitingForYou = false; progress();
+  if (told) { try { if (whileThrottled.title != null) document.title = whileThrottled.title; } catch (e) {} }
   if (told) watchdog(q, item);   // the stuck-job watchdog stood down while paused: start it again
   return true;
 }
@@ -3089,6 +3090,9 @@ function advance(q) {
   if (q.stopped) return finish(q);
   q.i += 1; S.set(Q_KEY, q);
   if (q.i >= q.items.length) return finish(q);
+  // hand the lock to the next job's page (2026-12-09): moving between Ashby and Lever can clear the tab's name in Chrome, and the
+  // next page then got a new tab id and waited out this page's lock (up to 150 s, "Another window is applying right now")
+  S.set('lock', { id: TAB_ID, ts: Date.now(), next: q.items[q.i].id });
   location.href = nextUrl(q.items[q.i]);
 }
 function finish(q) {
