@@ -38828,5 +38828,29 @@
   "id": "ab2906abace0",
   "added": "2026-12-09T09:02:35Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cadence Design Systems",
+  "title": "Director, Enterprise DevSecOps & Secure Software Strategy",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+  "apply_url": "",
+  "note": "Google job alert 2026-12-09 (posted 2026-12-08, San Jose, CA: SF Bay Area). Workday bot lane: find the req on cadence.wd1 after the 2026-12-09T23:28Z pause; before applying, check it is product / software-security engineering and not the corporate IT department (IT roles are excluded).",
+  "id": "31f37e277899",
+  "added": "2026-12-09T10:27:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Libra Solutions",
+  "title": "Director of Engineering",
+  "url": "https://builtin.com/job/director-engineering/13047263",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote (USA); pay not stated. Libra Solutions (legal-process financing technology). Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209da.",
+  "id": "8eabe14d82d7",
+  "added": "2026-12-09T10:29:23Z",
+  "sent": []
  }
 ]
