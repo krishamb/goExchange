@@ -18635,7 +18635,12 @@
    "dates": [
     "2026-10-08"
    ],
-   "count": 1
+   "count": 1,
+   "status": "rejected 2026-12-08 (Senior Azure ML Infrastructure Engineer): Simpson Thacher & Bartlett (Workday) email 9:27 PM PT: not moving forward",
+   "rejected": true,
+   "roles": [
+    "Senior Azure ML Infrastructure Engineer"
+   ]
   },
   "simspace": {
    "name": "SimSpace",
