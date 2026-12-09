@@ -8904,9 +8904,11 @@
    ],
    "count": 1,
    "roles": [
-    "Engineering Manager"
+    "Engineering Manager",
+    "Principal Game AI Engineer"
    ],
-   "status": "rejected 2026-10-16 (Engineering Manager): other candidates' credentials a better fit"
+   "status": "rejected 2026-10-16 (Engineering Manager): other candidates' credentials a better fit; rejected 2026-12-08 (Principal Game AI Engineer): Ghost Story Games email 4:51 PM PT: other candidates a better fit",
+   "rejected": true
   },
   "ghx": {
    "name": "GHX",
@@ -16333,7 +16335,7 @@
    "roles": [
     "Software Engineer, Machine Learning Platform"
    ],
-   "status": "interview invitation 2026-12-08 (Software Engineer, Machine Learning Platform; Emeryville): Profluent talent partner email 3:21 PM PT: 30-min interview, applicant to pick a time on the Greenhouse scheduling link"
+   "status": "interview invitation 2026-12-08 (Software Engineer, Machine Learning Platform; Emeryville): Profluent talent partner email 3:21 PM PT: 30-min interview, applicant to pick a time on the Greenhouse scheduling link; interview scheduled 2026-12-08: Thu Dec 17, 12:30-1:00 PM PT (Software Engineer, Machine Learning Platform; Greenhouse confirmation 4:54 PM PT)"
   },
   "prointegrate": {
    "name": "Pro Integrate",

@@ -37776,5 +37776,68 @@
   "id": "95f858d7d46a",
   "added": "2026-12-09T00:43:42Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Benchling",
+  "title": "Head of Admin Platform",
+  "url": "https://jobs.ashbyhq.com/benchling/1d4fdb83-de22-49b2-b275-2401e450232f",
+  "apply_url": "https://jobs.ashbyhq.com/benchling/1d4fdb83-de22-49b2-b275-2401e450232f/application",
+  "note": "Posted 2026-12-09 (ashby); Hybrid (3 days in SF office), San Francisco, CA; $226,223 - $306,066. Engineering leader for Benchling's Application Platform group (managers of managers: identity & access management, rules / notifications / configs, multi-tenant lifecycle). Company total incl. this row: 2 of 10. Source: hourly sweep 1209cq.",
+  "id": "21811fbea239",
+  "added": "2026-12-09T01:44:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Equivant",
+  "title": "Director of Software Development",
+  "url": "https://builtin.com/job/director-software-development/13009005",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); pay not stated. Leads the product, engineering and QA teams of equivant Court (justice / court case-management software); reports to the GM. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cq. Source: hourly sweep 1209cq.",
+  "id": "40bdec0cbdb6",
+  "added": "2026-12-09T01:44:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Effvision",
+  "title": "Senior WordPress Developer (Florida Based)",
+  "url": "https://builtin.com/job/senior-wordpress-developer-florida-based/13013104",
+  "apply_url": "",
+  "note": "Source: hourly Built In run bi1209cq; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review (bi1209cq): location: the title requires a Florida-based developer (not remote-anywhere US, not Bay Area)",
+  "id": "51cc4e6333e8",
+  "added": "2026-12-09T01:44:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Allwyn Corp",
+  "title": "Appian Developer (Lead/Architect)",
+  "url": "https://builtin.com/job/appian-developer-lead-architect/13013093",
+  "apply_url": "",
+  "note": "Source: hourly Built In run bi1209cq; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review (bi1209cq): IT services / government contractor leading Appian client engagements (consulting work)",
+  "id": "87706725aa7c",
+  "added": "2026-12-09T01:44:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Clario",
+  "title": "Senior Clinical Data Programmer",
+  "url": "https://builtin.com/job/senior-clinical-data-programmer/13011440",
+  "apply_url": "",
+  "note": "Source: hourly Built In run bi1209cq; posted 2026-12-09",
+  "dropped": "2026-12-09 hourly review (bi1209cq): clinical-trial data programming (SAS-to-Python clinical data delivery), a clinical data role rather than software engineering (harvest.py clinical precedent)",
+  "id": "29084f141e82",
+  "added": "2026-12-09T01:44:25Z",
+  "sent": []
  }
 ]
