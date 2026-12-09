@@ -35,6 +35,8 @@ REFUSED = set()
 def get(u):
     h = urllib.parse.urlsplit(u).hostname
     if h in REFUSED or time.time() < float(BLOCKS.get(h, {}).get("until", 0)): return None
+    # 2026-12-09: Built In's city sites (www.builtinsf.com ...) are the same service: a builtin.com pause covers them too
+    if re.search(r"(^|\.)builtin[a-z]*\.com$", h or "") and ("builtin.com" in REFUSED or time.time() < float(BLOCKS.get("builtin.com", {}).get("until", 0))): return None
     time.sleep(2)
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return r.read().decode("utf-8", "replace")
