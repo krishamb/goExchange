@@ -42380,5 +42380,42 @@
   "id": "9792323e9130",
   "added": "2026-12-10T20:56:11Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "freshpaint",
+  "title": "Director, Engineering",
+  "url": "https://jobs.ashbyhq.com/freshpaint/afe71912-aba5-492f-88a1-fb08d0f2a009",
+  "apply_url": "https://jobs.ashbyhq.com/freshpaint/afe71912-aba5-492f-88a1-fb08d0f2a009/application",
+  "note": "Posting date not shown (ashby); location as posted; $250K \u2013 $280K \u2022 Offers Equity.  Source: hourly 1210an.",
+  "id": "232097bbcd40",
+  "added": "2026-12-10T21:55:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "livekit",
+  "title": "Staff Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760",
+  "apply_url": "https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760/application",
+  "note": "Posting date not shown (ashby); location as posted; $135K \u2013 $250K \u2022 Offers Equity.  Source: hourly 1210an.",
+  "id": "3f7857560c3e",
+  "added": "2026-12-10T21:55:37Z",
+  "sent": []
+ },
+ {
+  "company": "Ivo",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/ivo-inc/8464ce4e-f72a-4776-99af-e84b40fe1c19",
+  "ats": "ashby",
+  "route": "apply_myself",
+  "dropped": "2026-12-10: unleveled title, no seniority or years in the posting, customer-embedded build work (Baseten 'Software Engineer' precedent)",
+  "note": "hourly 1210an; SF on-site, $170-250K, posted 2026-12-10",
+  "id": "c425ee13fed2",
+  "added": "2026-12-10T21:55:37Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
