@@ -356,5 +356,11 @@
   "code": 429,
   "at": "2026-12-10T00:17:57Z",
   "note": "exec lane 20261209 (executive-roles sweep): 429 on https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=director&location=United%20States&start=10&sort_by=timestamp"
+ },
+ "boldstart.vc": {
+  "until": 1797015596.2348745,
+  "code": 503,
+  "at": "2026-12-10T18:59:56Z",
+  "note": "ashlev lane 20261210: board-discovery list page refused (https://boldstart.vc/portfolio/)"
  }
 }
