@@ -39143,18 +39143,16 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Fiserv",
   "title": "Sr Fullstack Engineer",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sr-Fullstack-Engineer_R-10403886",
   "apply_url": "",
-  "note": "Posted 2026-12-07 (workday); Sunnyvale, CA (on-site Monday - Friday); $146,000 - $228,000 (Sunnyvale). Clover (Fiserv) Customer Engagement team: ~70% backend (Java / Spring Boot microservices and REST APIs for the customer-engagement, loyalty and rewards platform), ~30% merchant web dashboards; 10+ yrs. Fintech in the Bay Area, so the financial-institution rule is met. careers.fiserv.com also shows dateCreated 2026-10-02, but that is a bulk record date (R-10403905 carries the same timestamp and was posted 2026-11-23), so 2026-12-07 is the posting date. Dice's apply link goes to eFinancialCareers, whose page names this Workday URL (not opened: Workday paused until 23:28:52Z; Workday-bot candidate after the pause). Fiserv's Dice account is typed 'Recruiter' (in-house), so dice.py dropped it; restored by hand. A different req from the August 'Sr Full Stack Engineer' (Loyalty Program, R-10393014). Fiserv rows: 1 earlier (dropped). Source: dice lane 2026-12-09.",
+  "note": "Only you can finish this one: Fiserv's form ends with a required 'Yes, I have read and consent to the terms and conditions' box, and those terms say you certify the information is true, correct and complete and authorize background checks - the bot never ticks a certification. Everything else was filled on 2026-12-09; your Fiserv candidate account exists. Posted 2026-12-07 (workday); Sunnyvale, CA (on-site Monday - Friday); $146,000 - $228,000 (Sunnyvale). Clover (Fiserv) Customer Engagement team: ~70% backend (Java / Spring Boot microservices and REST APIs for the customer-engagement, loyalty and rewards platform), ~30% merchant web dashboards; 10+ yrs. Fintech in the Bay Area, so the financial-institution rule is met. careers.fiserv.com also shows dateCreated 2026-10-02, but that is a bulk record date (R-10403905 carries the same timestamp and was posted 2026-11-23), so 2026-12-07 is the posting date. Dice's apply link goes to eFinancialCareers, whose page names this Workday URL (not opened: Workday paused until 23:28:52Z; Workday-bot candidate after the pause). Fiserv's Dice account is typed 'Recruiter' (in-house), so dice.py dropped it; restored by hand. A different req from the August 'Sr Full Stack Engineer' (Loyalty Program, R-10393014). Fiserv rows: 1 earlier (dropped). Source: dice lane 2026-12-09.",
   "id": "e510ec8ab525",
   "added": "2026-12-09T19:15:18Z",
-  "sent": [
-   "2026-12-09T20:16:32Z"
-  ]
+  "sent": []
  },
  {
   "route": "apply_myself",
