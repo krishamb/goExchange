@@ -21,7 +21,8 @@ BLK = os.path.join(HERE, "blocks.json"); REFUSE = (401, 403, 406, 429, 503)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "https://api.lever.co/v0/postings/{}?mode=json",
        "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}"}
-GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": 6.0}
+GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": float(os.environ.get("YC_GH_GAP", "6.0"))}   # YC_GH_GAP=10 after a full Greenhouse sweep (2026-12-09 429)
+CAP = int(os.environ.get("YC_MAX_PROBES", "0"))   # 2026-12-10: stop each host after this many probes this run (0 = no cap); the rest stay for the next run
 ORDER = ["ashby", "lever", "greenhouse"]
 lock = threading.Lock()
 
@@ -102,6 +103,7 @@ def main():
                 if blocked(h): stats[a]["stopped"] = "paused (blocks.json)"
                 for slug in c["_cands"]:
                     if stats[a]["stopped"] is not None: break
+                    if CAP and stats[a]["probed"] >= CAP: stats[a]["stopped"] = f"cap {CAP} probes reached"; break
                     time.sleep(GAP[a]); stats[a]["probed"] += 1
                     n, ok, refused = probe(a, slug, c)
                     if refused: pause(h, refused); stats[a]["stopped"] = f"HTTP {refused}: host paused 24 h"; print(f"  {a}: {stats[a]['stopped']}", flush=True); break
