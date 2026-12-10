@@ -571,6 +571,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   it) and keeps New York HYBRID postings (the card's Hybrid label or 'hybrid schedule / N days a week in office' in the
   description; New Jersey and NY In-Office stay out). Found by the Built In lane: the sweep had dropped every non-remote
   role outside the Bay Area. Rows carry wp / ny_hybrid.
+- 2026-12-10 (leadership lane): harvest.py read a bare 'United States' location (no workplace type, common on Greenhouse)
+  as on-site and dropped remote roles; a posting whose text says '#LI-Remote', '100% remote', 'fully remote', 'remote-first',
+  'the role is remote' or 'remote within the US' (and no hybrid / N-days-in-office wording) now counts as remote, also when
+  the location field names a city. Re-screening the morning sweep with no requests (h1210r) found 10 more; 4 qualified and
+  went to the bot (Dragos x2, Stability AI, BILL); the rest were customer-site / pre-sales / consulting / GTM roles.
 - 2026-12-10 ~01:50Z (Dec 9 PT): after a busy Workday bot day (Labcorp, Cisco x7, Genentech x2, NVIDIA, Capital One, CVS,
   Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
   the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday

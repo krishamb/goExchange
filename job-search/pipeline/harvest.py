@@ -184,6 +184,11 @@ for j in jobs:
     if not _wp and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I):   # 2026-12-09: Greenhouse / Lever give no workplace type - a NYC role is hybrid when its description says so (2-4 office days)
         _jdt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))
         if re.search(r"\bhybrid\b|in[- ](?:the[- ])?office\s+(?:\w+\s+){0,3}?(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days|(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days\s+(?:a|per|each)\s+week\s+(?:in|at|from)\s+(?:the|our)\s+(?:office|nyc|new york|hq)", _jdt, re.I): _wp = "hybrid"
+    if not _wp:   # 2026-12-10 (leadership lane): no workplace type (Greenhouse / Lever) - a bare "United States" or a city whose posting says it is fully remote is a remote role (Dragos #LI-REMOTE, A Place for Mom "Position is 100% Remote")
+        _jdt2 = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))
+        if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
+           and not re.search(r"\bhybrid\b|\b(on[- ]?site|in[- ]office)\b[^.]{0,40}\b(\d|two|three|four|five) days\b", _jdt2, re.I):
+            _wp = "remote"
     if os.environ.get("HARVEST_NY_ONSITE") and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
         _wp = "hybrid"   # HARVEST_NY_ONSITE=1: count / keep New York on-site roles too (only if the applicant extends the rule to NY on-site)
     ok, lw = loc_ok(j["locs"], j["remote"], _wp)
