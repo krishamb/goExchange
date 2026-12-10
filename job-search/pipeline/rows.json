@@ -26567,7 +26567,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z"
-  ]
+  ],
+  "dropped": "2026-12-10: duplicate of e16f87697c77 (same WEX req R23394), which goes to tonight's Workday bot run"
  },
  {
   "route": "apply_myself",

@@ -3,10 +3,13 @@
  "run_after": "2026-12-11T01:48:15Z",
  "why": "myworkdayjobs.com paused 24 h after a 429 at 2026-12-10T01:48Z (snapchat.wd1 search after a bot-heavy day)",
  "steps": [
-  "READY jobs first, no searches: Equinix 'Staff Engineer, Product Software' (equinix.wd1 External JR-163994: confirm Equinix's own posting date is within 14 days on the job page before submitting), Visa 'Director, Enterprise Data Products & Analytics' (visa.wd5 REF091240W: read the description at review; drop it if it is analytics / corporate IT rather than engineering leadership)",
+  "run wd_batch_1210a.json first (applicant 2026-12-10: 'Aggressively keep applying all SF Roles, Senior Roles'): direct links only, so no wdfind searches; at each review step confirm the posting date is on or after 2026-11-27 (14-day rule) and the description matches the row (Visa: drop if analytics / corporate IT; Verily: platform team leadership, not an SRE IC role)",
+  "CVS Health (4 roles) are NOT in the batch: every CVS application ends at the 'I hereby acknowledge' attestation only the applicant can tick",
   "then at most 3 single-role lookups (wdfind): Capital One R1007367 'Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network' (expect the outside-employment / Code of Conduct questions: the draft goes to Apply Myself), Salesforce JR371363 'Software Engineering Architect' (remote; Salesforce's last slot under the 10 cap), OneSource Virtual 'Director of Enterprise Architecture' (undated: check the posting date)",
   "RTX 'Senior Agentic AI Engineer' (12-02): check yesterday's verification-email state before retrying",
   "Snap 'Staff Software Engineer, Spam and Abuse' (Wellfound lead, undated): only if a search slot is left",
   "NO Workday searches after the bot run (RULES.md 2026-12-10 lesson)"
- ]
+ ],
+ "updated": "2026-12-10T23:00Z",
+ "batch": "<SC>/wd_batch_1210a.json (17 direct job links, no searches): Equinix, Visa, WEX Inc Sr. Director, LPL, CareSource, Verily, Green Dot, General Motors, Adobe, Unity, ServiceTitan, WellSky, Revvity, Thermo Fisher, Empower, RTX, Snap (last: its tenant drew the 429)"
 }
