@@ -36356,19 +36356,16 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Staff full- Stack Engineer (Remote Eligible) - Director IC",
   "url": "https://himalayas.app/companies/capital-one/jobs/staff-full-stack-engineer-remote-eligible-director-ic",
   "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-  "note": "Posted 2026-12-08 (himalayas); remote (remote (US)); pay up to $335K; found on himalayas. Apply from the feed page (no employer link found). Capital One applies through Workday (capitalone.wd12, site Capital_One): the Workday bot searches the title after the pause. Financial institution: remote role, allowed. Capital One: 4 earlier applications (one turn-down for a different role).",
+  "note": "Please finish this one yourself (Workday draft saved in your Capital One candidate account; job link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1). Check these answers before you submit: 'Do you have a second job, outside business, or other employment that you will continue while employed by Capital One?' (the draft says No; you are currently CTO of Hyperion AI); the Code of Conduct outside-activity acknowledgement; 'meet all Basic Qualifications' (Yes) and 'Preferred Qualifications' (Yes, All). Posted 2026-12-07; San Francisco or US Remote; $244,700-$335,100 by location. Posted 2026-12-08 (himalayas); remote (remote (US)); pay up to $335K; found on himalayas. Apply from the feed page (no employer link found). Capital One applies through Workday (capitalone.wd12, site Capital_One): the Workday bot searches the title after the pause. Financial institution: remote role, allowed. Capital One: 4 earlier applications (one turn-down for a different role).",
   "id": "97af192d0c26",
   "added": "2026-12-08T15:39:27Z",
-  "sent": [
-   "2026-12-08T20:42:52Z",
-   "2026-12-09T05:02:57Z"
-  ]
+  "sent": []
  },
  {
   "route": "one_click",
