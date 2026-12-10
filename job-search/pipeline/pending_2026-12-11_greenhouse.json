@@ -8,6 +8,7 @@
   "NO yc_boards.py on Dec 11 (a full sweep day); its 505 remaining Greenhouse probes wait for a day without a sweep"
  ],
  "notes": [
-  "WWR 2026-12-10: Pinterest 'Staff Software Engineer, App Promotion' (remote US): resolve the job id on boards-api (board pinterest), check first_published within 14 days and Pinterest's 45-day count before the bot."
+  "WWR 2026-12-10: Pinterest 'Staff Software Engineer, App Promotion' (remote US): resolve the job id on boards-api (board pinterest), check first_published within 14 days and Pinterest's 45-day count before the bot.",
+  "Built In 2026-12-10: Toast 'Staff Software Engineer' (remote US, $193K-$309K, posted 2026-12-10): find the new job id on boards-api (board toast; the 11-24 'Staff Software Engineer' 8395666 is Remote - Canada, not this one), then the bot."
  ]
 }
