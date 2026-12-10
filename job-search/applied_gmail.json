@@ -4503,12 +4503,17 @@
     "2026-10-02",
     "2026-12-09"
    ],
-   "count": 3,
+   "count": 8,
    "rejected": "2026-10-02/04",
    "roles": [
     "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)",
     "Software Engineering Technical Leader - Cisco IQ",
-    "CX Leader, Machine Learning Engineering"
+    "CX Leader, Machine Learning Engineering",
+    "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)",
+    "AI Operations Engineering Technical Leader",
+    "Software Engineer Technical Leader, Tokenomics",
+    "Lead Backend Engineer,  Studio (Hybrid)",
+    "Lead Backend Engineer, AI Defense (Hybrid)"
    ],
    "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177)"
   },
