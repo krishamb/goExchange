@@ -2889,12 +2889,14 @@
    "dates": [
     "2026-09-30",
     "2026-10-15",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Staff AI Security Engineer",
-    "Staff Software Engineer - Card Issuing Platform"
+    "Staff Software Engineer - Card Issuing Platform",
+    "Senior Staff Engineer, BE -AI Rewards"
    ],
    "status": "rejected 2026-11-16 (Staff Software Engineer): BILL email Nov 16: decided not to move forward"
   },
@@ -6543,13 +6545,16 @@
    "name": "Dragos",
    "dates": [
     "2026-09-29",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-10"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Principal Data Engineer",
     "Senior AI/ML Engineer",
-    "Backend Engineering Manager"
+    "Backend Engineering Manager",
+    "Engineering Manager, Vulnerability Management",
+    "Principal Software Engineer"
    ],
    "status": "rejected 2026-10-16; rejected 2026-11-04 (Senior AI/ML Engineer): email: decided not to move forward; rejected 2026-11-20 (Principal Data Engineer): Dragos email: not moving forward to the next step"
   },
@@ -30709,11 +30714,13 @@
   "stability": {
    "name": "Stability AI",
    "dates": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-10"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Backend Engineer, Platform & API"
+    "Senior Backend Engineer, Platform & API",
+    "Senior Software Engineer, Audio"
    ]
   },
   "coupa": {
