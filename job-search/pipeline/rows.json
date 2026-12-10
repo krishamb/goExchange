@@ -42410,12 +42410,49 @@
   "title": "Forward Deployed Engineer",
   "url": "https://jobs.ashbyhq.com/ivo-inc/8464ce4e-f72a-4776-99af-e84b40fe1c19",
   "ats": "ashby",
-  "route": "apply_myself",
-  "dropped": "2026-12-10: unleveled title, no seniority or years in the posting, customer-embedded build work (Baseten 'Software Engineer' precedent)",
-  "note": "hourly 1210an; SF on-site, $170-250K, posted 2026-12-10",
+  "route": "one_click",
+  "note": "hourly 1210an; SF on-site, $170-250K, posted 2026-12-10 | 2026-12-10: reinstated under the applicant's 'Aggressively keep applying all SF Roles, Senior Roles' (SF on-site, pay up to $250K). Posted 2026-12-10 (ashby); San Francisco, CA.",
   "id": "c425ee13fed2",
   "added": "2026-12-10T21:55:37Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "lapel",
+  "title": "Product Engineer",
+  "url": "https://jobs.ashbyhq.com/lapel/b213d089-85db-422a-8c67-0116f619950a",
+  "apply_url": "https://jobs.ashbyhq.com/lapel/b213d089-85db-422a-8c67-0116f619950a/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated.  Source: SF aggressive re-screen 1210sf.",
+  "id": "60120a3b7183",
+  "added": "2026-12-10T22:57:07Z",
+  "sent": [],
+  "dropped": "2026-12-10: second unleveled role at this company (RULES.md: at most one unleveled role per company; kept Backend Engineer, Agents)"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "lapel",
+  "title": "Backend Engineer, Agents",
+  "url": "https://jobs.ashbyhq.com/lapel/6465f8a0-9b13-4027-9b96-ec6c86b29c10",
+  "apply_url": "https://jobs.ashbyhq.com/lapel/6465f8a0-9b13-4027-9b96-ec6c86b29c10/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated.  Source: SF aggressive re-screen 1210sf.",
+  "id": "69a14cdd4cac",
+  "added": "2026-12-10T22:57:07Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "lapel",
+  "title": "Backend Engineer, Primitives",
+  "url": "https://jobs.ashbyhq.com/lapel/27f7ad54-00cd-46d1-b6d3-21d3a1cd974e",
+  "apply_url": "https://jobs.ashbyhq.com/lapel/27f7ad54-00cd-46d1-b6d3-21d3a1cd974e/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated.  Source: SF aggressive re-screen 1210sf.",
+  "id": "8a5be26f5957",
+  "added": "2026-12-10T22:57:07Z",
+  "sent": [],
+  "dropped": "2026-12-10: second unleveled role at this company (RULES.md: at most one unleveled role per company; kept Backend Engineer, Agents)"
  }
 ]

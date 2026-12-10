@@ -200,6 +200,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   co-founder titles stay out. Rows carry "unleveled": true. At most ONE unleveled role per company (record the others as
   dropped "second unleveled role at this company"), reviewed by hand like every Click Run batch (IT, hardware, marketing,
   devrel, SRE / tools, science, language requirements and East-Coast-only remote dropped).
+- 2026-12-10 applicant ("Aggressively keep applying all SF Roles, Senior Roles"): `HARVEST_UNLEV_BAY=180000` (with
+  HARVEST_UNLEVELED=1; on in the hourly sweep) also keeps an unleveled engineering title in the SF Bay Area when its stated
+  pay maximum is >= $180K (the pay floor) or it asks for 5+ years. The one-unleveled-role-per-company limit and the hand
+  review above still apply. First re-screen of the day's saved data (h1210sf / a1210sf): 9 candidates, 2 kept (Ivo Forward
+  Deployed Engineer, Lapel Backend Engineer, Agents); the rest were hardware, events A/V, science or front-end roles.
 - Before ANY manual test request (curl / python) to a job site, check blocks.json for a pause on that host first: on
   2026-12-03 ~03:15Z two test fetches went to weworkremotely.com while it was paused (503 on 2026-12-02 05:31Z, until
   2026-12-03 05:31Z). feeds.py honours the pause; hand-made requests must too.

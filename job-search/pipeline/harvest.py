@@ -140,6 +140,18 @@ def senior_signal(j):
     if pm and pm >= 200000: return True
     ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
     return bool(ys) and max(ys) >= 6
+# 2026-12-10 applicant ("Aggressively keep applying all SF Roles, Senior Roles"): HARVEST_UNLEV_BAY=<pay> (with HARVEST_UNLEVELED=1)
+# also keeps an unleveled engineering title in the SF Bay Area when its stated pay maximum is at least <pay> (180000 = the
+# applicant's pay floor) or it asks for 5+ years. Junior / founding / MTS titles stay out; rows carry "unleveled": true.
+UNLEV_BAY = float(os.environ.get("HARVEST_UNLEV_BAY") or 0)
+def bay_signal(j):
+    if not UNLEV_BAY: return False
+    ok, lw = loc_ok(j["locs"], j["remote"], j["wp"])
+    if not ok or "bay" not in (lw or "").lower(): return False
+    pm = pay_max(j.get("pay"))
+    if pm and pm >= UNLEV_BAY: return True
+    ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
+    return bool(ys) and max(ys) >= 5
 FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.g. HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
 if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
@@ -178,7 +190,7 @@ for j in jobs:
     if re.search(r"\btechnical staff\b", t, re.I) and not re.search(r"\b(head|director|vp|vice president|chief|lead)\b[^,]*\btechnical staff\b", t, re.I): W("title: member of technical staff"); continue   # 2026-12-09: "Head of Technical Staff" (Inco AI) is leadership   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
     unlev = not LEVEL.search(t)
     if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue
-    if unlev and not senior_signal(j): W("title: unleveled, no seniority in the posting"); continue
+    if unlev and not senior_signal(j) and not bay_signal(j): W("title: unleveled, no seniority in the posting"); continue
     if re.search(r"part[- ]?time|intern|temporary|contract", j["emp"], re.I): W("not full-time"); continue
     _wp = j["wp"]
     if not _wp and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I):   # 2026-12-09: Greenhouse / Lever give no workplace type - a NYC role is hybrid when its description says so (2-4 office days)
