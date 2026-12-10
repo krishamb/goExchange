@@ -12,7 +12,7 @@ SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/s
 OUT = os.path.join(SC, "f", "out"); LEDGER = os.path.join(g.JS, "applied_gmail.json")
 hours = float(sys.argv[1]) if len(sys.argv) > 1 else 24
 meta = {}
-for f in glob.glob(os.path.join(SC, "gh_batch_*.json")):
+for f in glob.glob(os.path.join(SC, "gh_batch_*.json")) + glob.glob(os.path.join(SC, "wd_batch_*.json")):   # 2026-12-09: Workday bot batches too (<tag>_wd_report.json)
     try:
         for j in json.load(open(f)): meta[j["tag"]] = j
     except Exception: pass

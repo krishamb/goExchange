@@ -918,12 +918,14 @@
    "dates": [
     "2026-10-08",
     "2026-10-15",
-    "2026-10-26"
+    "2026-10-26",
+    "2026-12-09"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior AI Software Engineer",
-    "Principal Software Engineer"
+    "Principal Software Engineer",
+    "Vice President, Network, Storage & Database Platform Engineering"
    ]
   },
   "alltechconsultingservicesincdice": {
@@ -3332,7 +3334,7 @@
     "Senior Software Engineer, Omni"
    ],
    "count": 6,
-   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward",
+   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward",
    "rejected": true
   },
   "brainco": {
@@ -4498,12 +4500,15 @@
   "cisco": {
    "name": "Cisco",
    "dates": [
-    "2026-10-02"
+    "2026-10-02",
+    "2026-12-09"
    ],
-   "count": 1,
+   "count": 3,
    "rejected": "2026-10-02/04",
    "roles": [
-    "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)"
+    "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)",
+    "Software Engineering Technical Leader - Cisco IQ",
+    "CX Leader, Machine Learning Engineering"
    ],
    "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177)"
   },
@@ -11625,9 +11630,13 @@
   "labcorp": {
    "name": "Labcorp",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-09"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior Director - Software Engineering"
+   ]
   },
   "labelbox": {
    "name": "Labelbox",
@@ -22342,14 +22351,16 @@
    "dates": [
     "2026-10-08",
     "2026-10-15",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-09"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Database Architect",
     "Senior Software Engineer",
     "Senior Full-Stack Engineer (Java / Spring Boot)",
-    "Software Engineering Manager - Agentic AI & Backend Engineering"
+    "Software Engineering Manager - Agentic AI & Backend Engineering",
+    "Principal Software Engineer, Payments"
    ],
    "status": "rejected 2026-10-21 (Senior Full-Stack Engineer (Java / Spring Boot)); rejected 2026-10-27 (Database Architect)"
   },
