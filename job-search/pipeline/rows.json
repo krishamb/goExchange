@@ -41902,5 +41902,41 @@
   "id": "de4d8f319737",
   "added": "2026-12-10T18:55:55Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Capital One",
+  "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+  "url": "https://www.capitalonecareers.com/job/-/-/234/104401060448",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (Capital One's own capitalonecareers.com: 'R1007367 Posted 12/09/2026'; Dice 2026-12-10); Remote (US): 'Remote (Regardless of Location)'; Capital One hires remote or hybrid for this role (McLean / Richmond VA, Riverwoods IL, Plano TX offices also listed); $286,200 - $326,700 remote (McLean, VA $314,800 - $359,300). workday: Workday req R1007367; the job link on Capital One's page is https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1 (not opened: myworkdayjobs.com paused until 2026-12-11T01:48Z), so a Workday-bot candidate after the pause. Global Payment Network (GPN) Technology: technical people leader for the high-volume, low-latency, highly resilient money-movement platform (domestic and international rails): engineering strategy, architecture decisions, delivery, AWS; asks 7+ yrs people management and 9+ yrs each in software engineering / solution architecture, enterprise architecture and cloud. Bank, remote role: the financial-institution rule is met. Dice's apply link is a doubleclick ad wrapper; the employer URL was read from it, not followed. A different role from the listed 'Director, Full-stack Engineer - Shopping' (Capital One: 3 listed rows, earlier applications to other roles). Dice: https://www.dice.com/job-detail/9a872042-9078-4374-9892-818b426dbecd. Source: Dice lane 2026-12-10. Expect Capital One's outside-employment / Code of Conduct questions (only the applicant can answer; the last Capital One draft stopped there). Source: Dice lane 2026-12-10.",
+  "id": "6144f6457380",
+  "added": "2026-12-10T19:09:04Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "NetApp",
+  "title": "Mgr, Software Engineer",
+  "url": "https://jobs.netapp.com/job/San-Jose-Mgr,-Software-Engineer-CA-95128/1456572200/",
+  "apply_url": "",
+  "note": "Posting date not shown (successfactors); location as posted; pay not stated. Posted 2026-12-07 (NetApp's own jobs.netapp.com datePosted, requisition 137377; Dice 2026-12-10); San Jose, CA (on-site; Bay Area); $170,000 - $220,000. Engineering manager of ONTAP's Core Software team (the fundamental software that manages ONTAP, NetApp's storage OS; R&D): leads software development projects in C/C++ on Linux/UNIX with hands-on systems design (operating systems, file systems, networking); 8+ yrs, 2+ as a people manager. NetApp's own SAP SuccessFactors career site (apply there; no bot). dice.py's level rule does not read 'Mgr' as a manager title (card dropped as 'title'); restored by hand. A different team and requisition from the 2026-11-30 row 'Manager of Software Engineering' (ONTAP Data Resiliency). NetApp: 3 earlier rows, other roles. Dice: https://www.dice.com/job-detail/81b01297-a6dc-4504-9910-60048d147dcf. Source: Dice lane 2026-12-10. Source: Dice lane 2026-12-10.",
+  "id": "6bf86f67f096",
+  "added": "2026-12-10T19:09:04Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Equinix",
+  "title": "Staff Engineer, Product Software",
+  "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Staff-Engineer--Product-Software_JR-163994",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-10 (Dice; Equinix's own Workday posting date not checked: myworkdayjobs.com paused); Redwood City, CA (on-site, Equinix GHQ; Bay Area); $146,000 - $218,000. workday: Workday req JR-163994 (link from Dice's apply data, not opened: myworkdayjobs.com paused until 2026-12-11T01:48Z), so a Workday-bot candidate after the pause; confirm the posting date on Workday first. Senior IC on the small team that owns network provisioning end to end: designs and builds the provisioning / orchestration platform services (mostly Java and Python; APIs, NETCONF/YANG, REST, vendor automation frameworks) for physical and virtual network resources across Equinix's global network; 6+ yrs. Platform software, not network operations. Equinix: earlier applications to other roles. Dice: https://www.dice.com/job-detail/52aabe97-545b-404d-ba16-fb681afdf3df. Source: Dice lane 2026-12-10. Confirm Equinix's own Workday posting date (14-day rule) before the bot. Source: Dice lane 2026-12-10.",
+  "id": "ec3260a2ea32",
+  "added": "2026-12-10T19:09:04Z",
+  "sent": []
  }
 ]

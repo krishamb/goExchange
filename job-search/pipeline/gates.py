@@ -90,7 +90,7 @@ def add_queued(company, title, url, note=""):
 
 LEVELS = [("exec", r"\b(chief|cto|cio|cdo|caio|vp|svp|evp|vice president|head of|president)\b"),
           ("director", r"\b(director|sr\.? director|senior director)\b"),
-          ("manager", r"\b(manager|management|engineering lead|team lead|tech lead manager)\b"),
+          ("manager", r"\b(manager|mgr|management|engineering lead|team lead|tech lead manager)\b"),   # 2026-12-10: "Mgr," titles (NetApp)
           ("staff", r"\b(staff|principal|distinguished|fellow|architect)\b"),
           ("senior", r"\b(senior|sr\.?|lead)\b")]
 def level(title):
