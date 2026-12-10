@@ -38645,18 +38645,16 @@
   "dropped": "employer posting first published 2026-11-03 (older than 14 days) (checked on the employer's Greenhouse board 2026-12-09)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "CVS Health",
   "title": "Senior Full Stack Software Development Engineer",
   "url": "https://builtin.com/job/senior-full-stack-software-development-engineer/13039407",
   "apply_url": "",
-  "note": "Built In 2026-12-09 (remote, USA listed). Workday bot lane: find the req on https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers after the 2026-12-09T23:28Z pause; Posted 2026-12-09 (Built In).",
+  "note": "Please finish this one yourself (Workday draft saved in your CVS Health candidate account; job link: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Washington/Senior-Full-Stack-Software-Development-Engineer_R1118279). The only open item is the required 'I hereby acknowledge that I have read and understood the above notices, terms and conditions' box, which the bot never ticks. Posted 2026-12-07; remote (Work At Home, California included); $83,430-$222,480. Built In 2026-12-09 (remote, USA listed). Workday bot lane: find the req on https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers after the 2026-12-09T23:28Z pause; Posted 2026-12-09 (Built In).",
   "id": "498cc275441c",
   "added": "2026-12-09T08:08:41Z",
-  "sent": [
-   "2026-12-09T20:16:32Z"
-  ]
+  "sent": []
  },
  {
   "route": "apply_myself",
