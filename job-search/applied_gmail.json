@@ -388,7 +388,7 @@
     "Senior Software Engineer, Applications",
     "Senior Data and Analytics Manager"
    ],
-   "status": "rejected 2026-10-17: decided not to proceed with candidacy for current opening"
+   "status": "rejected 2026-10-17: decided not to proceed with candidacy for current opening | rejected 2026-12-10 (role not stated in the email): AcuityMD email 2:10 PM PT, not proceeding"
   },
   "adaptivebiotechnologies": {
    "name": "Adaptive Biotechnologies",
@@ -9062,12 +9062,14 @@
   "givedirectly": {
    "name": "GiveDirectly",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-10"
    ],
    "count": 1,
    "roles": [
     "Chief Technology Officer"
-   ]
+   ],
+   "via": "applicant, Greenhouse confirmation 2026-12-10 2:18 PM PT"
   },
   "glacier": {
    "name": "Glacier",
@@ -30819,7 +30821,7 @@
    "roles": [
     "Chief Technology Officer"
    ],
-   "via": "Indeed Apply (by the applicant, 2026-12-10 1:30 PM PT; from the Apply Myself list)"
+   "via": "Indeed Apply (by the applicant, 2026-12-10 1:30 PM PT); the Indeed confirmation mentions Sorwell (not GiveDirectly)"
   }
  }
 }
