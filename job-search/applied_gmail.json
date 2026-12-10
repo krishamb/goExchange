@@ -718,7 +718,7 @@
     "Engineering Manager, Marketing Technology",
     "Engineering Manager, Profile & Community"
    ],
-   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match; rejected 2026-12-08 (Engineering Manager, Marketing Technology): Airbnb Recruiting (Gem) email 4:24 PM PT: qualifications not a match",
+   "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match; rejected 2026-12-08 (Engineering Manager, Marketing Technology): Airbnb Recruiting (Gem) email 4:24 PM PT: qualifications not a match | rejected 2026-12-10 (Engineering Manager, Machine Learning): Airbnb email 8:43 AM PT, qualifications not a match at this time",
    "rejected": true
   },
   "aircall": {
@@ -20763,7 +20763,7 @@
     "Staff Software Engineer, Fullstack",
     "Principal Software Engineer, Web"
    ],
-   "status": "rejected 2026-10-01: after thorough review, moving forward with other candidates; rejected 2026-12-04 (Staff Software Engineer, Fullstack): Gem email - position filled"
+   "status": "rejected 2026-10-01: after thorough review, moving forward with other candidates; rejected 2026-12-04 (Staff Software Engineer, Fullstack): Gem email - position filled | rejected 2026-12-10 (Principal Software Engineer, Web): Thrive Market email 8:42 AM PT, position filled"
   },
   "thriventfinancialforlutherans": {
    "name": "Thrivent Financial for Lutherans",
@@ -23360,7 +23360,8 @@
    "count": 1,
    "roles": [
     "Staff Software Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-10 (Staff Software Engineer): Weave email 7:59 AM PT, role filled"
   },
   "treasuryprime": {
    "name": "Treasury Prime",
