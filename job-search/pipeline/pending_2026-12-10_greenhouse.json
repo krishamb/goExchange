@@ -13,5 +13,8 @@
   "fe4313725423",
   "95c1c6b31ec5",
   "fe35700c04d8"
+ ],
+ "notes": [
+  "Indeed alert 2026-12-10 07:00Z: Sonatus 'Senior Staff AI Engineer - Office of the CTO' (Sunnyvale, $227K-$313K; Built In shows a 'Senior/Staff' copy): board 'sonatus' added to boards.json; check its first_published date (14-day rule) and send it to the bot if it passes."
  ]
 }
