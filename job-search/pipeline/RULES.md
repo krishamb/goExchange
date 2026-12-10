@@ -560,3 +560,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
   the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday
   searches at all after the bot runs; resolve search-first roles the next morning, before the bot.
+- 2026-12-10 05:04Z (9 PM PT routine, Dec 9 PT): the one LinkedIn guest search allowed per 24 h (li.py li1209b, 24 h after
+  the 05:01Z Dec 9 request) drew 429 on its first request -> www.linkedin.com paused 24 h again. LinkedIn guest search has
+  now refused 3 of the last 5 daily attempts; treat LinkedIn as a bonus source, not a lane to count on.

@@ -15,9 +15,9 @@
   "note": "wdfind (search-first lookups): 429 on https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
  },
  "www.linkedin.com": {
-  "until": 1796706036.6859932,
+  "until": 1796965477.4960802,
   "code": 429,
-  "at": "2026-12-07T05:00:36Z"
+  "at": "2026-12-10T05:04:37Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -28,14 +28,14 @@
   "at_ts": 1796878356.3146334
  },
  "li_last": {
-  "t": 1796792465.0909781
+  "t": 1796879077.2291923
  },
  "li_rot": {
-  "i": 2
+  "i": 3
  },
  "li_hist": {
   "t": [
-   1796792465.092722
+   1796879077.2307506
   ]
  },
  "himalayas.app": {
