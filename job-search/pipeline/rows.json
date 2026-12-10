@@ -42256,5 +42256,69 @@
   "id": "d104282b0ff8",
   "added": "2026-12-10T19:43:30Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "JPMorganChase",
+  "title": "Director of Software Engineering",
+  "url": "https://builtin.com/job/director-software-engineering/13139366",
+  "apply_url": "",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US; Columbus, OH listed); pay not stated; 10+ years. JPMorganChase applies through Oracle Recruiting Cloud with a CAPTCHA: apply yourself (Built In shows the employer link when signed in). Source: hourly Built In run bi1210al. Source: hourly sweep 1210al.",
+  "id": "b33b9911f073",
+  "added": "2026-12-10T19:55:03Z",
+  "sent": []
+ },
+ {
+  "company": "1x",
+  "title": "Staff Engineer - Rope & Braid Structures",
+  "url": "https://jobs.ashbyhq.com/1x/4c2317ed-af6c-4158-8170-83b37fe64862",
+  "ats": "ashby",
+  "apply_url": "",
+  "route": "one_click",
+  "note": "Posted 2026-12-10 (ashby); San Carlos, CA; $176K \u2013 $230K \u2022 Offers Equity. Source: hourly sweep a1210al.",
+  "dropped": "mechanical / materials engineering for robots (rope and braid structures), not software (screened 2026-12-10)",
+  "id": "5906b22d8e57",
+  "added": "2026-12-10T19:55:04Z",
+  "sent": []
+ },
+ {
+  "company": "worldmechanics",
+  "title": "Applied Interpretability Engineer \u2014 Forward Deployed",
+  "url": "https://jobs.ashbyhq.com/worldmechanics/615bf548-2dd5-40fa-a81f-11dd6cb2eb8f",
+  "ats": "ashby",
+  "apply_url": "",
+  "route": "one_click",
+  "note": "Posted 2026-12-09 (ashby); San Francisco Bay Area; $200K \u2013 $400K. Source: hourly sweep a1210al.",
+  "dropped": "applied interpretability research at an AI research lab (research IC) (screened 2026-12-10)",
+  "id": "bbdb3fd97419",
+  "added": "2026-12-10T19:55:04Z",
+  "sent": []
+ },
+ {
+  "company": "coderabbit",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/coderabbit/b085e245-77be-46d5-a16d-8654d11aeaa8",
+  "ats": "ashby",
+  "apply_url": "",
+  "route": "one_click",
+  "note": "Posted 2026-12-01 (ashby); San Francisco; $215K \u2013 $270K \u2022 Offers Equity \u2022 Offers Bonus. Source: hourly sweep a1210al.",
+  "dropped": "mid-level: asks 4 years (the rule drops postings asking under ~5 years) (screened 2026-12-10)",
+  "id": "bca52ee6843a",
+  "added": "2026-12-10T19:55:04Z",
+  "sent": []
+ },
+ {
+  "company": "webai",
+  "title": "Principal Mission Integration Engineer, Autonomous Systems",
+  "url": "https://jobs.ashbyhq.com/webAI/c6b03dcd-fe6e-48d9-8913-47f03b7d885b",
+  "ats": "ashby",
+  "apply_url": "",
+  "route": "one_click",
+  "note": "Posted 2026-11-24 (ashby); Austin, TX; Washington D.C. Area; pay not stated. Source: hourly sweep a1210al.",
+  "dropped": "first posted 2026-11-24 (older than 14 days); autonomous-systems mission integration in Austin / DC (screened 2026-12-10)",
+  "id": "bc34292f43f5",
+  "added": "2026-12-10T19:55:04Z",
+  "sent": []
  }
 ]
