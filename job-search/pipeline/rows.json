@@ -35905,20 +35905,16 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Expedia Group",
   "title": "Vice President, Engineering \u2013 Fraud & Risk",
   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Vice-President--Engineering---Fraud---Risk_R-109483",
   "apply_url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Vice-President--Engineering---Fraud---Risk_R-109483",
-  "note": "Posted 2026-11-30 (workday); San Jose, CA (Bay Area; Built In lists it hybrid). Same requisition R-109483 is also posted for Seattle, WA; not stated on the posting. LinkedIn 2026-12-08 leadership search, OUTSIDE the 32 li.py rows: li.py's title filter dropped LinkedIn cards 4490277175 (San Jose) / 4490276209 (Seattle) on the team word 'Risk'. Employer posting (no Workday request): https://careers.expediagroup.com/job/vice-president-engineering-fraud-amp-risk/san-jose-ca/R-109483-1/ (JSON-LD datePosted 2026-11-30, Full-Time Regular, applicantLocationRequirements United States). The Workday link above was read from that page (its apply link is the Seattle-campus requisition R-109483; choose San Jose where asked). Leads a ~500-person Fraud & Risk org (engineering, ML, analytics, product, incident response, investigations); AI / LLM-driven modernization of fraud detection. Expedia rejected the applicant for two other roles (Senior SDE ML Platform; Principal ML Scientist) - a rejection blocks only those roles; gates OK. Workday paused until 2026-12-08T23:26Z.",
+  "note": "Please finish this one yourself: Expedia's form has a required question asking you to agree not to use AI tools during its assessment and interviews, which should be your own answer, not the bot's. Every other answer is saved as a draft in your Expedia candidate account (location preference San Jose; not open to relocation). Posted 2026-11-30 (workday); San Jose, CA (Bay Area; Built In lists it hybrid). Same requisition R-109483 is also posted for Seattle, WA; not stated on the posting. LinkedIn 2026-12-08 leadership search, OUTSIDE the 32 li.py rows: li.py's title filter dropped LinkedIn cards 4490277175 (San Jose) / 4490276209 (Seattle) on the team word 'Risk'. Employer posting (no Workday request): https://careers.expediagroup.com/job/vice-president-engineering-fraud-amp-risk/san-jose-ca/R-109483-1/ (JSON-LD datePosted 2026-11-30, Full-Time Regular, applicantLocationRequirements United States). The Workday link above was read from that page (its apply link is the Seattle-campus requisition R-109483; choose San Jose where asked). Leads a ~500-person Fraud & Risk org (engineering, ML, analytics, product, incident response, investigations); AI / LLM-driven modernization of fraud detection. Expedia rejected the applicant for two other roles (Senior SDE ML Platform; Principal ML Scientist) - a rejection blocks only those roles; gates OK. Workday paused until 2026-12-08T23:26Z.",
   "id": "51a92a1983cd",
   "added": "2026-12-08T05:23:36Z",
-  "sent": [
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z"
-  ]
+  "sent": []
  },
  {
   "route": "one_click",
@@ -36075,7 +36071,8 @@
   "sent": [
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z"
-  ]
+  ],
+  "dropped": "posting closed (Workday bot 2026-12-09: 'job closed')"
  },
  {
   "route": "bot_hold",
@@ -36090,7 +36087,8 @@
   "sent": [
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z"
-  ]
+  ],
+  "dropped": "posting closed (Workday bot 2026-12-09: 'job closed')"
  },
  {
   "route": "bot_hold",
@@ -36836,7 +36834,8 @@
   "sent": [
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z"
-  ]
+  ],
+  "dropped": "posting closed (Workday bot 2026-12-09: 'job closed')"
  },
  {
   "route": "bot_hold",
@@ -36896,7 +36895,8 @@
   "sent": [
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z"
-  ]
+  ],
+  "dropped": "posting closed (Workday bot 2026-12-09: 'job closed')"
  },
  {
   "route": "apply_myself",
@@ -38859,7 +38859,8 @@
   "added": "2026-12-09T10:27:21Z",
   "sent": [
    "2026-12-09T20:16:32Z"
-  ]
+  ],
+  "dropped": "DevSecOps / secure software supply chain: DevOps-security leadership (applicant excludes SRE / DevOps and security-only roles)"
  },
  {
   "route": "apply_myself",
