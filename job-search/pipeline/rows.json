@@ -5477,7 +5477,8 @@
    "2026-12-05T05:07:36Z",
    "2026-12-06T05:09:24Z",
    "2026-12-07T05:10:21Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-11-25); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "bot_hold",
@@ -16613,7 +16614,8 @@
    "2026-12-04T05:00:50Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-10-07); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "bot_hold",
@@ -17370,7 +17372,8 @@
    "2026-12-04T05:00:50Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-10-15); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "one_click",
@@ -35848,7 +35851,8 @@
   "sent": [
    "2026-12-08T00:55:38Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-11-20); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "one_click",
@@ -36179,7 +36183,8 @@
   "added": "2026-12-08T08:35:27Z",
   "sent": [
    "2026-12-08T20:42:52Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-11-24); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "bot_hold",
@@ -36237,7 +36242,8 @@
   "added": "2026-12-08T08:43:21Z",
   "sent": [
    "2026-12-08T20:42:52Z"
-  ]
+  ],
+  "dropped": "older than 14 days by the employer's date (2026-11-24); never reached the Workday bot before the window closed (screened 2026-12-10)"
  },
  {
   "route": "apply_myself",
