@@ -5700,7 +5700,7 @@
     "Lead Integrations Architect",
     "Senior Manager, Data Engineering"
    ],
-   "status": "rejected 2026-11-16 (Senior Engineer): Workday email Nov 16: offer made to another candidate, role closing"
+   "status": "rejected 2026-11-16 (Senior Engineer): Workday email Nov 16: offer made to another candidate, role closing | rejected 2026-12-10 (Lead Integrations Architect): Cushman & Wakefield email 1:44 PM PT, not moving forward"
   },
   "custom": {
    "company": "custom",
@@ -13744,7 +13744,7 @@
     "Sr. Forward Deployed Data Engineer",
     "Lead Data Engineer, Data Commons & Data Solutions"
    ],
-   "status": "rejected 2026-12-09 (Senior Software Engineer): Gmail 16:54Z",
+   "status": "rejected 2026-12-09 (Senior Software Engineer): Gmail 16:54Z | rejected 2026-12-10 (Sr. Forward Deployed Data Engineer): Natera email 1:09 PM PT, moving forward with other candidates",
    "rejected": true
   },
   "nayya": {
@@ -14742,7 +14742,7 @@
     "Staff Software Engineer",
     "Senior Engineering Manager, Co-Intelligent Coaching"
    ],
-   "status": "rejected 2026-10-09 (Engineering Manager, Infrastructure): thanked for consideration; not moving forward; rejected 2026-11-05 (Senior Engineering Manager - Member Experience): moving forward with different candidates; rejected 2026-12-05 (Senior Engineering Manager, Co-Intelligent Coaching): moving forward with different candidates"
+   "status": "rejected 2026-10-09 (Engineering Manager, Infrastructure): thanked for consideration; not moving forward; rejected 2026-11-05 (Senior Engineering Manager - Member Experience): moving forward with different candidates; rejected 2026-12-05 (Senior Engineering Manager, Co-Intelligent Coaching): moving forward with different candidates | rejected 2026-12-10 (Staff Software Engineer): Omada Health email 1:45 PM PT, found another candidate"
   },
   "omnicom": {
    "name": "Omnicom",
@@ -21971,7 +21971,7 @@
     "Senior Software Engineer - Remix",
     "Engineering Manager, Remix"
    ],
-   "status": "rejected 2026-10-04: skills impressive, but decided not to progress application; rejected 2026-11-25 ((role not named; Via's second application, Oct 16)): Via 'Your application to Via': not moving forward (role not named in the email)"
+   "status": "rejected 2026-10-04: skills impressive, but decided not to progress application; rejected 2026-11-25 ((role not named; Via's second application, Oct 16)): Via 'Your application to Via': not moving forward (role not named in the email) | rejected 2026-12-10 (role not stated in the email): Via email 1:20 PM PT, not moving forward"
   },
   "viaduct": {
    "company": "viaduct",
@@ -27646,7 +27646,8 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-10 (Senior Software Engineer): Jamf email 1:39 PM PT, not moving forward after resume review"
   },
   "aura": {
    "name": "Aura",
@@ -30808,6 +30809,17 @@
    "roles": [
     "Principal Software Engineer - AI Infrastructure"
    ]
+  },
+  "sorwellgroup": {
+   "name": "Sorwell Group",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer"
+   ],
+   "via": "Indeed Apply (by the applicant, 2026-12-10 1:30 PM PT; from the Apply Myself list)"
   }
  }
 }
