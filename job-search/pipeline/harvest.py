@@ -65,7 +65,11 @@ def loc_ok(locs, remote, wp):
     s = " / ".join(l for l in locs if l)
     if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
     w = (wp or "").lower().replace("-", "").replace(" ", "")
-    if w in ("hybrid", "onsite", "inoffice"): return False, "on-site / hybrid outside the Bay Area"   # Ashby sets isRemote on hybrid roles too; its workplaceType wins
+    # 2026-12-09 applicant: "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE ROLES NOW ON" (NY hybrid especially for
+    # Head of Eng / CTO / VP Eng / Director roles). New York on-site and New Jersey stay out.
+    if re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and (w == "hybrid" or re.search(r"\bhybrid\b", s, re.I)) and not re.search(r"new jersey|jersey city|hoboken|newark|(?-i:, ?NJ\b)", s, re.I):
+        return True, "new york hybrid"
+    if w in ("hybrid", "onsite", "inoffice"): return False, "on-site / hybrid outside the Bay Area and New York"   # Ashby sets isRemote on hybrid roles too; its workplaceType wins
     is_remote = w == "remote" or remote or re.search(r"remote|anywhere|distributed", s, re.I)
     if not is_remote:
         return False, ("non-US" if NONUS.search(s) and not USOK.search(s) else "on-site / hybrid outside the Bay Area")

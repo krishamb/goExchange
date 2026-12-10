@@ -28,8 +28,12 @@ here, in the repository, and are committed after each change. Personal data neve
   gates.allow uses both since 2026-11-30), plus every row already queued or listed.
 - Posting window: 7 days (LinkedIn / Indeed 24 h; applicant-named company lists: any open role). Use the employer
   ATS publish date; a LinkedIn or aggregator repost does not reset it.
-- Location: remote US, or SF Bay Area on-site / hybrid. No on-site / hybrid elsewhere, no NYC unless the applicant
-  allows it again. Financial institutions: remote or Bay Area only.
+- Location (applicant 2026-12-09 ~5:45 PM PT, "Big Change": "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE
+  ROLES NOW ON ... NY Hybrid Roles especially for all executive Roles, Head of Eng, CTO, VP Engineering Roles, Director
+  Role"): remote US; SF Bay Area on-site / hybrid; New York hybrid (every qualifying level, executive roles first).
+  New York on-site (no hybrid), New Jersey and on-site / hybrid elsewhere stay out. harvest.py loc_ok returns
+  "new york hybrid" for a NYC location with workplaceType Hybrid or "hybrid" in the location text. Financial
+  institutions (banks / investment banks): remote or Bay Area only, unchanged until the applicant says otherwise.
   No US-East-Coast-only remote: harvest.py drops "Remote - USA" roles whose listed states / cities (3 or more) are all
   eastern (2026-12-02, Chainalysis); "Remote United Kingdom" no longer reads as US (USOK needs "united states").
 - Titles: leadership first (CTO, VP / SVP Engineering, VP / Head of AI, Head of Engineering, Director / Sr Director
