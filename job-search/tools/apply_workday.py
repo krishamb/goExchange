@@ -1432,6 +1432,9 @@ async def run_one(ctx, item, s):
     job = Job(item); page = await ctx.new_page(); rp = f"{OUT}/{job.tag}_wd_report.json"
     set_email(job_email(job) or DEFAULT_EMAIL)   # 2026-11-03: a row may name its own applicant email ("[profile:<key>]"); others use the default
     global SOURCE_SITE; _src = str(item.get("src") or ""); CUR_RESUME["v"] = item.get("resume")
+    if not item.get("loc") and not item.get("where"):   # 2026-12-09 Genentech: a queue item with no location made every relocation question answer
+        try: item["loc"] = wd_remote_check(item.get("url") or "")[1]   # 'not willing to relocate, remote only' for a Bay Area role: read the posting's own locations
+        except Exception: pass
     SOURCE_SITE = "indeed" if re.search(r"indeed", _src, re.I) else ("dice" if re.search(r"\bdice\b", _src, re.I) else ("company" if re.search(r"site-careers|company-site|careers", _src, re.I) else "linkedin"))   # dice: R1 RCM 2026-10-30 (its list: Recruiting Boards > Dice, no LinkedIn)
     # per-job rules for the shared pick(): commutable distance / living near the office is Yes for Bay Area roles (he lives in
     # Santa Clara); elsewhere the rule says No and the COMMUTE_Q guard leaves it for the applicant
