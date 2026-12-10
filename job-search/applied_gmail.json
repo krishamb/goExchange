@@ -10681,16 +10681,18 @@
     "2026-10-16",
     "2026-12-03",
     "2026-12-05",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-10"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Senior Software Engineer II, Ads Data Solutions Engineering",
     "Director, AI Solutions Strategy & Planning",
     "Engineering Manager, Site Reliability",
     "Senior Staff Software Engineer, AI Productivity",
     "Staff Software Engineer, Ads Data Platform",
-    "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team"
+    "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+    "Applied AI Lead"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward; rejected 2026-12-08 (Staff Software Engineer, Ads Data Platform): Instacart email 6:32 AM PT: unable to move forward",
    "rejected": true
@@ -13532,12 +13534,14 @@
    "dates": [
     "2026-10-01",
     "2026-10-09",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Product Engineer, Enterprise AI",
-    "Software Engineering Manager, Cloud Engineering"
+    "Software Engineering Manager, Cloud Engineering",
+    "Senior Machine Learning Engineer"
    ],
    "status": "rejected 2026-10-09"
   },
@@ -21869,9 +21873,10 @@
     "2026-10-01",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 11,
+   "count": 12,
    "roles": [
     "Senior-Staff Software Engineer, Tooling",
     "Senior Backend Engineer - Intercom",
@@ -21882,7 +21887,8 @@
     "Software Engineering Manager - Alarms",
     "Senior Backend Engineer",
     "Senior Backend Engineer - Device Platform",
-    "Engineering Manager, Access Control"
+    "Engineering Manager, Access Control",
+    "Engineering Manager, Core Licensing & Devices"
    ]
   },
   "versana": {
