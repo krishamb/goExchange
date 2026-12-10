@@ -41704,5 +41704,93 @@
   "id": "fd1f3fca8e35",
   "added": "2026-12-10T15:55:34Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "harvey",
+  "title": "Engineering Manager, API Platform",
+  "url": "https://jobs.ashbyhq.com/harvey/77255e27-8439-4a3a-8338-b02fa929a617",
+  "apply_url": "https://jobs.ashbyhq.com/harvey/77255e27-8439-4a3a-8338-b02fa929a617/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
+  "id": "903934a40257",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "kira",
+  "title": "Staff Software Engineer (Infrastructure & Platform)",
+  "url": "https://jobs.ashbyhq.com/kira/fe146952-0f96-4ca4-8e36-37706f7bea2c",
+  "apply_url": "https://jobs.ashbyhq.com/kira/fe146952-0f96-4ca4-8e36-37706f7bea2c/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); New York or San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
+  "id": "88dd78ddcb3a",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "commure",
+  "title": "Staff Software Engineer, AI Integrations",
+  "url": "https://jobs.ashbyhq.com/Commure/12623528-dbce-490c-b2f5-2c4a1ffa6acb",
+  "apply_url": "https://jobs.ashbyhq.com/Commure/12623528-dbce-490c-b2f5-2c4a1ffa6acb/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); Mountain View, CA; Los Angeles, CA; New York City, NY; San Francisco, CA (bay area); $210K \u2013 $275K \u2022 Offers Equity. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
+  "id": "53e6efc47de8",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "company": "Umbra Space",
+  "title": "Senior Radar Systems Engineer",
+  "url": "https://builtin.com/job/senior-radar-systems-engineer/13125389",
+  "ats": "builtin",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (builtin). Source: hourly Built In run bi1210ai.",
+  "dropped": "radar systems hardware engineering, not software (Virginia) (screened 2026-12-10)",
+  "id": "6376ccf6d866",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "company": "Saama",
+  "title": ".NET Developer \u2013 Core C#-Senior - 2401",
+  "url": "https://builtin.com/job/net-developer-core-c-senior-2401/13122012",
+  "ats": "builtin",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (builtin). Source: hourly Built In run bi1210ai.",
+  "dropped": "IT-services / consulting requisition (.NET developer, req 2401) (screened 2026-12-10)",
+  "id": "3852bcf9c4c8",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "company": "Concept Plus",
+  "title": "Sr. Developer",
+  "url": "https://builtin.com/job/sr-developer/13121726",
+  "ats": "builtin",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (builtin). Source: hourly Built In run bi1210ai.",
+  "dropped": "federal government contractor (Dayton, OH) (screened 2026-12-10)",
+  "id": "4605371aa1a4",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
+ },
+ {
+  "company": "Stripe",
+  "title": "Staff Software Engineer, Radar",
+  "url": "https://www.builtinsf.com/job/staff-software-engineer-radar/13124562",
+  "ats": "builtin",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (builtin). Source: hourly Built In run bi1210ai.",
+  "dropped": "old repost: Stripe's own Greenhouse posting (gh_jid 8287912) was first published 2026-10-20 (screened 2026-12-10)",
+  "id": "78b18fe3ae9b",
+  "added": "2026-12-10T16:56:01Z",
+  "sent": []
  }
 ]
