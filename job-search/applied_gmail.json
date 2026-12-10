@@ -8780,11 +8780,14 @@
   "genentech": {
    "name": "Genentech",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-09"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Senior Director, Data Management & Analytical Data Science Solutions"
+    "Senior Director, Data Management & Analytical Data Science Solutions",
+    "Head of Applied AI",
+    "Director of Engineering - Commercial Pharma US Patient Insights, Targeting, Optimization and Measurement"
    ],
    "aliases": [
     "Genentech (Roche)"
