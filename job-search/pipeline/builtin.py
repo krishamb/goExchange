@@ -15,7 +15,8 @@ tag = sys.argv[1]
 PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
          ["https://builtin.com/jobs/remote/dev-engineering/expert-leader", "https://builtin.com/jobs/remote/data-analytics/expert-leader",
           "https://builtin.com/jobs/remote/dev-engineering/senior", "https://www.builtinsf.com/jobs/dev-engineering/expert-leader",
-          "https://www.builtinnyc.com/jobs/dev-engineering/expert-leader"])   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
+          "https://www.builtinnyc.com/jobs/dev-engineering/expert-leader",
+          "https://www.builtinsf.com/jobs/dev-engineering/senior"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
 DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
 LEAD = re.compile(r"\b(cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep

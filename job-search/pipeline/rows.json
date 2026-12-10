@@ -42455,5 +42455,42 @@
   "added": "2026-12-10T22:57:07Z",
   "sent": [],
   "dropped": "2026-12-10: second unleveled role at this company (RULES.md: at most one unleveled role per company; kept Backend Engineer, Agents)"
+ },
+ {
+  "company": "Kira Learning",
+  "title": "Staff Software Engineer (Infrastructure & Platform)",
+  "url": "https://www.builtinsf.com/job/staff-software-engineer-infrastructure-platform/13149313",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Built In); USA; San Francisco, California, USA; pay not stated. Source: Built In SF senior listing bisf1210 (applicant 2026-12-10: all SF roles, senior roles).",
+  "id": "5dd565c4bbda",
+  "added": "2026-12-10T23:01:33Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "Salesforce",
+  "title": "Senior Software Engineer - Management Plane Engineering",
+  "url": "https://www.builtinsf.com/job/senior-software-engineer-management-plane-engineering/13108218",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Built In); USA; San Francisco, California, USA; $148500-246000. Source: Built In SF senior listing bisf1210 (applicant 2026-12-10: all SF roles, senior roles).",
+  "dropped": "2026-12-10: Salesforce company cap (5 applied + listed rows; its last slot under 10 is the Software Engineering Architect role in tonight's Workday run)",
+  "id": "5bcaaed8f6bc",
+  "added": "2026-12-10T23:01:33Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "Uber",
+  "title": "Sr Software Engineer - Presto Team",
+  "url": "https://www.builtinsf.com/job/sr-software-engineer-presto-team/13087140",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Built In); USA; Sunnyvale, California, USA; San Francisco, California, USA; $202000-224000. Source: Built In SF senior listing bisf1210 (applicant 2026-12-10: all SF roles, senior roles).",
+  "id": "159912a56c85",
+  "added": "2026-12-10T23:01:33Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
