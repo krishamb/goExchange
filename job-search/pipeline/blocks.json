@@ -263,10 +263,10 @@
   "by": "research lane (ext_apply) 2026-12-08"
  },
  "apply.careers.microsoft.com": {
-  "until": 1796805323.347674,
-  "code": 403,
-  "at": "2026-12-08T08:35:23Z",
-  "by": "research lane (ext_apply) 2026-12-08"
+  "until": 1796947083.045108,
+  "code": 429,
+  "at": "2026-12-09T23:58:03Z",
+  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=United%20States&start=0&sort_by=timestamp&seniority=Director&seniority="
  },
  "search-careers.gm.com": {
   "until": 1796805323.3476744,
@@ -345,5 +345,11 @@
   "code": 403,
   "at": "2026-12-09T19:06:20Z",
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
+ },
+ "explore.jobs.netflix.net": {
+  "until": 1796947038.2088785,
+  "code": 429,
+  "at": "2026-12-09T23:57:18Z",
+  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=10&query=director&sort_by=timestamp"
  }
 }
