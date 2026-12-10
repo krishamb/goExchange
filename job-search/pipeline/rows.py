@@ -150,6 +150,7 @@ def main():
         cut = os.environ.get("ROWS_SINCE") or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))   # ROWS_SINCE=<UTC ISO>: rows added since then
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         if os.environ.get("ROWS_NO_ONECLICK"): pick = [x for x in pick if x["route"] != "one_click"]   # Ashby / Lever go out on Click Run pages (rows_clickrun.py), not as links
+        if os.environ.get("ROWS_NO_BOTHOLD"): pick = [x for x in pick if x["route"] != "bot_hold"]   # 2026-12-09: roles queued for a running bot stay off the applicant's file (no double applications)
         import glob, re
         def _bot_failed(tag):   # 2026-12-04: a role the bot tried and could not submit (cap, ZIP, a question only the applicant can answer) IS listed
             try: r = json.load(open(os.path.join(SC, "f", "out", f"{tag}_report.json")))

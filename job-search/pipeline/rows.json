@@ -36044,7 +36044,9 @@
   "note": "Needs your answer: the Workday form asks how many years of hands-on healthcare interoperability work (FHIR / HL7) you have - the bot reached the question on 2026-12-09 and stopped. Posted 2026-11-26; builtin listing https://builtin.com/job/director-software-engineering-healthcare-interoperability/12505305; employer posting found via ext_links.json (research lane 2026-12-08 (high): Workday req JR21317 (USA any location remote) from General Catalyst Getro board apply link (exact title, $180K-$215K, Getro first seen Nov 4 2026); utm params stripped; not opened (Workday paused)). Posted 2026-11-26 (employer site); remote (US); $180,000 - $215,000. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
   "id": "3d823de77c3e",
   "added": "2026-12-08T08:35:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -39113,17 +39115,17 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Comcast",
   "title": "Principal Architect, Generative & Agentic AI",
   "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/Principal-Architect--Generative---Agentic-AI_R450103",
   "apply_url": "",
-  "note": "Posted 2026-12-07 (workday); Remote (US) (jobs.comcast.com: 'Remote, US', IsTelecommute Yes; Pennsylvania / Chicago offices also listed; California pay range given); $129,801 - $304,220 national; California $146,026 - $270,418. FreeWheel (a Comcast company), Enterprise Architecture: sets FreeWheel's architecture strategy and roadmap for generative and agentic AI (secure model access, RAG, agent orchestration, evaluation, observability, governance, cost), prototypes high-value AI use cases and guides engineering teams into production; 10+ yrs software architecture / engineering on distributed, cloud-native, data-intensive systems; AdTech helpful, not required. Workday req R450103: link taken from Dice's apply data, not opened (myworkdayjobs.com paused until 2026-12-09T23:28:52Z), so a Workday-bot candidate after the pause. Comcast page: https://jobs.comcast.com/job/pennsylvania/principal-architect-generative-and-agentic-ai/45483/104329607152 Source: dice lane 2026-12-09.",
+  "note": "Needs your answers (the Workday bot stopped 2026-12-09): base salary expectations; total cash compensation expectations; 'Have you ever applied for employment with this company?' (no Comcast application in the ledger since October); 'In the last five years, were you involved in the award or administration of any contracts on behalf of the U.S. Department of Defense?'. Your Comcast candidate account is already created and verified. Posted 2026-12-07 (workday); Remote (US) (jobs.comcast.com: 'Remote, US', IsTelecommute Yes; Pennsylvania / Chicago offices also listed; California pay range given); $129,801 - $304,220 national; California $146,026 - $270,418. FreeWheel (a Comcast company), Enterprise Architecture: sets FreeWheel's architecture strategy and roadmap for generative and agentic AI (secure model access, RAG, agent orchestration, evaluation, observability, governance, cost), prototypes high-value AI use cases and guides engineering teams into production; 10+ yrs software architecture / engineering on distributed, cloud-native, data-intensive systems; AdTech helpful, not required. Workday req R450103: link taken from Dice's apply data, not opened (myworkdayjobs.com paused until 2026-12-09T23:28:52Z), so a Workday-bot candidate after the pause. Comcast page: https://jobs.comcast.com/job/pennsylvania/principal-architect-generative-and-agentic-ai/45483/104329607152 Source: dice lane 2026-12-09.",
   "id": "ac9b81f631c3",
   "added": "2026-12-09T19:15:18Z",
   "sent": [
-   "2026-12-09T20:16:32Z"
+   "2026-12-10T00:22:38Z"
   ]
  },
  {
@@ -39768,5 +39770,223 @@
   "id": "2a7165c7a6c0",
   "added": "2026-12-09T23:53:51Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Genentech",
+  "title": "Head of Applied AI",
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/Basel/Head-of-Applied-AI_202612-131766",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (workday); South San Francisco, CA (also Basel / Madrid; posting's primary location Basel); pay not stated. Genentech careers (Phenom) postedDate 2026-12-09 (created 2026-12-09T12:23Z); employer page https://careers.gene.com/us/en/job/202612-131766. Roche Pharma Commercial Global Digital, Data & Analytics (GDDA): sets the applied-AI direction from ideation to enterprise-scale production, accountable for technical excellence, commercial impact and regulatory compliance of all AI capabilities in GDDA offerings. Pick South San Francisco on the form. Roche Workday URL from Genentech's own careers data; myworkdayjobs.com not contacted. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "f7ce78fcc22e",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Fluidstack",
+  "title": "Director, IT",
+  "url": "https://jobs.ashbyhq.com/fluidstack/b79d8339-325d-46d5-aa98-7f0f57eec412",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/b79d8339-325d-46d5-aa98-7f0f57eec412/application",
+  "note": "Posted 2026-12-03 (ashby); San Francisco, CA / Austin / New York / Seattle / U.S. Remote (Ashby workplace: on-site); $344K - $405K. Ashby publishedAt 2026-12-03T23:17Z (saved sweep a1209dm_raw, no request). IT leadership in scope for this lane (applicant 2026-12-09 asked for CIO): owns corporate IT end to end (identity, endpoint fleet, SaaS estate, employee support), stands up IT at each new data-center site, builds and leads the IT org (hires engineers, directs contractors), runs internal systems as code. Asks 5-7 yrs building and running IT functions. Fluidstack is on the applicant's AI-infrastructure named list. Earlier lanes left it out as corporate IT. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "adae0caf5082",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Western Digital",
+  "title": "Senior Director, AI Platforms",
+  "url": "https://jobs.smartrecruiters.com/WesternDigital/744000166082889-senior-director-ai-platforms",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (smartrecruiters); San Jose, CA (hybrid); $242,900 - $323,800. SmartRecruiters releasedDate 2026-12-09T00:28Z (re-post of 744000165848217, held 12-08). Owns the enterprise AI platform strategy for WD's IT organization (department Information Technology). The leadership lane held it today as corporate IT; under this lane's IT-leadership scope (applicant's CIO request) it is routed here. Main session: route only if Senior Director IT leadership counts under the CIO request. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "defdfb2562ae",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "City and County of San Francisco",
+  "title": "Director, IT Operations (0941) - SFO - 168385",
+  "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017281346-director-it-operations-0941-sfo-168385",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (smartrecruiters); San Francisco International Airport (SFO), CA - on-site; $200,538 - $255,996. URGENT / probably closing: 'may close at any time after 5:00 p.m. PST on Wednesday, December 9, 2026' (still active at 2026-12-10T00:05Z). Released 2026-12-07T16:54Z. Reports to SFO's Chief Innovation and Technology Officer; directs Infrastructure Engineering (campus fiber, data center), Technology Engineering (network / systems / Wi-Fi) and Technology Services (ITIL service desk, ServiceNow). Director-level IT leadership (CIO request). Position-based test (CSC Rule 111A); the main session already listed CCSF 'Technology Director (0933) - Port of SF'. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "f1255d4a28b1",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "AMD",
+  "title": "Director, Responsible AI",
+  "url": "https://careers.amd.com/careers-home/jobs/106819?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (icims); San Jose, CA; pay not stated. AMD careers API posted_date 2026-12-07T16:29Z. Leads AMD's Responsible AI team for internal AI adoption: cross-functional reviews of internal and third-party AI tools, standard deployment paths and escalation criteria, safeguards built into shared AI platforms with Engineering and IT (model evals, access controls, human approval, audit trails), incident response; wants a hands-on technical leader with enterprise AI platform experience. Apply on iCIMS: https://careers-amd.icims.com/jobs/106819/login. AMD: 5 applied + 1 listed. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "84c6f0d96fd2",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Genentech",
+  "title": "Director of Engineering - Commercial Pharma US Patient Insights, Targeting, Optimization and Measurement",
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Director-of-Engineering---Commercial-Pharma-US-Patient-Insights--Targeting--Optimization-and-Measurement_202612-130872-2",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (workday); South San Francisco, CA; $173,200 - $321,600. Genentech careers (Phenom) postedDate 2026-12-01 (created 2026-12-02T00:56Z); https://careers.gene.com/us/en/job/202612-130872. Leads the engineering org that architects and delivers AI-driven commercial analytics platforms (HCP targeting, next-best-action, what-if optimization, attribution; patient-experience 360 insights); accountable for architecture and end-to-end delivery. 'Pharma' in the title is the business unit, not a pharma-science role. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "f03ec87f5eb7",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "CX Leader, Machine Learning Engineering",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/CX-Leader--Machine-Learning-Engineering_2031102-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (workday); San Jose, CA (hybrid); $256,900 - $333,400. Cisco careers (Phenom) postedDate 2026-12-07 (Workday req created 2026-11-13); employer page https://careers.cisco.com/global/en/job/2031102. People leader of the CX AI Foundations team (ML + software engineers) that owns model serving / inference, retrieval, agent runtime, guardrails and evaluation for Cisco IQ (SaaS, on-prem, air-gapped). Workday URL from Cisco's own careers data; myworkdayjobs.com not contacted. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "a37da56116e3",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Machine-Learning-Engineering-Technical-Leader_2026440",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (workday); San Jose, CA / San Francisco, CA (hybrid); $256,900 - $333,400. Phenom postedDate 2026-12-01 (req created 2026-09-25); https://careers.cisco.com/global/en/job/2026440. Senior Technical Lead owning architecture and cross-service execution of Cisco's distributed agentic-AI platform (agent orchestrators, API gateways, Go / Python), identity and multi-tenancy, zero-trust service identity; 12+ yrs. 'Security' is the platform's identity layer, not a security-only role (review flag). Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "7eef28083632",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "AI Operations Engineering Technical Leader",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/AI-Operations-Engineering-Technical-Leader_2031218",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (workday); San Jose, CA (on-site); $256,900 - $333,400. Phenom postedDate 2026-12-03 (req created 2026-11-12); https://careers.cisco.com/global/en/job/2031218. Senior AI Technical Leader in CX Platform: enterprise AI roadmap and reference architecture, multi-agent workflow automation with human-in-the-loop governance, AIOps (incident triage, RCA, anomaly detection). Team sits in CX quality / performance engineering (review flag). Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "1c950f7ac43b",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Software Engineer Technical Leader, Tokenomics",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Technical-Leader--Tokenomics_2032720",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (workday); San Jose, CA (in office 2-3 days/week); $186,900 - $267,700. Phenom postedDate 2026-12-07 (req created 2026-11-26); https://careers.cisco.com/global/en/job/2032720. Technical leader for Splunk Tokenomics (AI usage / cost analytics): sets multi-quarter technical direction, designs backend services, APIs, data models and ingestion on the shared data platform. Window closes 2026-12-30. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "13a5e5f5fab9",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Lead Backend Engineer,  Studio (Hybrid)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer---Studio--Hybrid-_2029193-1",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (workday); Milpitas / San Jose, CA (hybrid); $186,900 - $267,700. Phenom postedDate 2026-11-30 (req created 2026-10-21); https://careers.cisco.com/global/en/job/2029193. Technical lead for the backend of Studio (Cisco's prompt-to-production AI app-building platform, AISP group). Window closes 2027-01-03. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "cc738478e68b",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Lead Backend Engineer, AI Defense (Hybrid)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Lead-Backend-Engineer--AI-Defense--Hybrid-_2032802",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (workday); Milpitas / San Jose, CA (hybrid); $214,100 - $309,800. Phenom postedDate 2026-12-04 (req created 2026-11-29); https://careers.cisco.com/global/en/job/2032802. Technical leader for AI Defense platform infrastructure: Kubernetes foundation for real-time microservices across SaaS, customer VPC and air-gapped deployments, service identity / secrets. Platform engineering on a security product (review flag). Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "2b6d4b72fbdb",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Software Engineering Technical Leader - Cisco IQ",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Software-Engineering-Technical-Leader---Cisco-IQ_2019787",
+  "apply_url": "",
+  "note": "Posted 2026-11-25 (workday); San Jose, CA / RTP, NC / Austin or Richardson, TX (hybrid); $177,600 - $257,400. Phenom postedDate 2026-11-25 (req created 2026-08-27); https://careers.cisco.com/global/en/job/2019787. Architectural anchor for agentic capabilities in Cisco IQ enterprise applications (spec-driven app-layer architecture, MCP, LLM-backed apps); 12+ yrs. Choose San Jose on the form. Window closes 2026-12-25. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "4a816027e847",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "JPMorganChase",
+  "title": "Senior Lead Software Engineer - AI/ML Engineering, GPU ML Serving",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788451",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (oracle); Palo Alto, CA or Seattle, WA; pay not stated. Oracle CE ExternalPostedStartDate 2026-12-09T20:38Z. Commercial & Investment Bank; ML systems / GPU model serving; 5+ yrs. Pick Palo Alto (financial institution: Bay Area only). Pay not in the posting text. JPMorganChase: 2 applied + 4 listed before this lane. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "449c957bb02c",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "JPMorganChase",
+  "title": "Lead Software Developer - Python, AWS & AI Platform",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790612",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (oracle); Palo Alto, CA or Jersey City, NJ; pay not stated. Oracle CE ExternalPostedStartDate 2026-12-07T01:41Z. Machine Learning Center of Excellence (Corporate AI/ML Data Platforms): production Python services and APIs for ML platforms on AWS (EKS / ECS / MSK), IaC, observability, mentoring. Pick Palo Alto. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "72987ef9b2db",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "JPMorganChase",
+  "title": "Lead Software Engineer - Fullstack(Java/AWS/SRE)",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812529",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (oracle); Palo Alto, CA; pay not stated. Oracle CE ExternalPostedStartDate 2026-12-07T03:41Z. CIB Digital Platform full-stack lead (Java / AWS); 'SRE' is a skill in the title, the role is a software-engineering lead (review flag); 5+ yrs. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "c33631fcc5d5",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "Docusign",
+  "title": "Lead Software Architect, Commerce",
+  "url": "https://careers.docusign.com/jobs/32608?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (icims); San Francisco, CA (hybrid, 2+ days/week in office); $186,100 - $300,550 (California). Docusign careers API posted_date 2026-12-09T20:22Z. Hands-on IC architect for a new AI-based CPQ (quote-to-order) system integrated with Salesforce, billing and provisioning; reports to the Senior Director of Engineering; 12+ yrs. Internal commerce / business-systems domain (review flag). iCIMS apply (https://uscareers-docusign.icims.com/jobs/32608/login): invisible hCaptcha at sign-in, applicant has a Docusign Careers profile. Source: executive-roles sweep 2026-12-09 (CTO/CIO/Head of Eng/Sr Dir/Dir/Eng lead).",
+  "id": "d282275fd735",
+  "added": "2026-12-10T00:20:58Z",
+  "sent": [
+   "2026-12-10T00:22:38Z"
+  ]
  }
 ]

@@ -351,5 +351,11 @@
   "code": 429,
   "at": "2026-12-09T23:57:18Z",
   "note": "exec lane 20261209 (executive-roles sweep): 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=10&query=director&sort_by=timestamp"
+ },
+ "careers.qualcomm.com": {
+  "until": 1796948277.307322,
+  "code": 429,
+  "at": "2026-12-10T00:17:57Z",
+  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=director&location=United%20States&start=10&sort_by=timestamp"
  }
 }
