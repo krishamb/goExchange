@@ -41298,7 +41298,8 @@
   "note": "Posted 2026-12-09 (greenhouse); bay area, San Francisco, CA; $217,000.00 - $303,900.00. Greenhouse sweep h1210a (2026-12-10, New York hybrid rule). Source: Greenhouse sweep h1210a.",
   "id": "60c4fb54f131",
   "added": "2026-12-10T11:17:47Z",
-  "sent": []
+  "sent": [],
+  "dropped": "Reddit is at the 10-per-company cap (11 applications on record); the bot skipped it 2026-12-10"
  },
  {
   "route": "bot_hold",
