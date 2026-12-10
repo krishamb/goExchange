@@ -209,6 +209,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   shadowed rows.posted()'s "newest a*_raw.json / h*_raw.json" lookup, so rows routed from the full sweep lost their posting
   date and fell off the Click Run page. harvest.py now names a partial sweep only_<tag>_raw.json, and rows_ingest.py writes
   "Posted <date>" from the harvest row's posted_iso into the note, so a row no longer depends on the lookup.
+- 2026-12-10 lesson: the hourly sweep script writes harvest/hourly_<suffix>1.done, and the suffix (ae, af ... ap) repeats
+  across days, so a marker from an earlier day ended the wait at once (23:52Z, tag 1210ap). Before starting an hourly
+  sweep, delete stale markers: find <SC>/harvest -maxdepth 1 -name 'hourly_*1.done' -mmin +60 -delete (77 were removed).
 - 2026-12-10 SF boards lane: 19 Bay Area boards added (14 Ashby, 5 Lever); 6 had senior roles posted in the window
   (Triumph, Prudentia Sciences, Tamarind Bio, Frec, Quizlet, Zilliz). Web search shows ~85-90% of Bay Area Ashby / Lever
   slugs are already in boards.json; Zilliz republished all 12 Ashby postings on 2026-12-10 (Ashby publishedAt is still the
