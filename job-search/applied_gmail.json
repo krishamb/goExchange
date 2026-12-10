@@ -2078,11 +2078,13 @@
    "name": "Attentive",
    "dates": [
     "2026-10-08",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-09"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, AI Developer Experience"
+    "Director, AI Developer Experience",
+    "Engineering Manager, Data Centralization and Storage"
    ],
    "status": "rejected 2026-10-18"
   },
@@ -14324,9 +14326,10 @@
     "2026-10-01",
     "2026-11-22",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-09"
    ],
-   "count": 178,
+   "count": 179,
    "roles": [
     "Senior Developer Technology Engineer, High-Performance Databases (JR2003231)",
     "Senior Developer Technology Engineer, High-Performance Databases",
@@ -14505,7 +14508,8 @@
     "Senior Software Engineer - Autonomous Driving Simulation",
     "Senior Software Engineer - Cluster Networking",
     "Senior Software Engineer \u2014 MD Simulation Engineering",
-    "Senior System Software Engineer, Replay and Simulation"
+    "Senior System Software Engineer, Replay and Simulation",
+    "Senior Software Engineer, AI Storage Infrastructure"
    ],
    "note": "gmail history (pre-Sep 2026)",
    "status": "rejected 2026-11-26 (Principal Architect, System Software - Orbital Data Center): NVIDIA Workday: not moving forward (JR2019010); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Networking - DGX Cloud): NVIDIA Workday: not moving forward (JR2024724); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer and System Architect): NVIDIA Workday: not moving forward (JR2030252); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, CUDA Systems Software): NVIDIA Workday: not moving forward (JR2025632); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Scaled Out Inferencing): NVIDIA Workday: not moving forward (JR2023118); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, E2E Performance and Goodput \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020321); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - DGX Cloud): NVIDIA Workday: not moving forward (JR2028363); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Deep Learning Frameworks CUDA Software Engineer): NVIDIA Workday: not moving forward (JR2017369); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Developer Infrastructure and Build Engineering): NVIDIA Workday: not moving forward (JR2027687); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Data and Platform Engineer, DGX Cloud): NVIDIA Workday: not moving forward (JR2028938); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2030268); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Distributed Systems Engineering - DGX Cloud): NVIDIA Workday: not moving forward (JR2026619); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, Data and AI Engineering): NVIDIA Workday: not moving forward (JR2028501); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Engineering Manager, Object Storage - DGX Cloud): NVIDIA Workday: not moving forward (JR2029460); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Rack Scale Systems Infrastructure): NVIDIA Workday: not moving forward (JR2017966); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Software Engineer, Technical Lead \u2013 Performance Data Platform): NVIDIA Workday: not moving forward (JR2029009); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Power Analysis and Optimization Engineer): NVIDIA Workday: not moving forward (JR2011757); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Systems Architect - Datacenter): NVIDIA Workday: not moving forward (JR2019127); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, Rack-Scale System Software \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020316); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Systems Software Engineer): NVIDIA Workday: not moving forward (JR2021260); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Kubernetes Runtime Engineering): NVIDIA Workday: not moving forward (JR2025903); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Storage \u2013 AI Cloud): NVIDIA Workday: not moving forward (JR2018037); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, At-Scale Reliability and Fleet Intelligence \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020320); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior System Software Engineer - AI Factory Automation): NVIDIA Workday: not moving forward (JR2029917); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal System Software Engineer - CUDA Driver): NVIDIA Workday: not moving forward (JR2027584); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, AI and HPC Cluster Engineering Enablement): NVIDIA Workday: not moving forward (JR2028678); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Block and File Storage Software Engineer, Linux - DGX Cloud): NVIDIA Workday: not moving forward (JR2024421); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Release Management Platform): NVIDIA Workday: not moving forward (JR2028878); one of 28 sent 08:58Z Nov 26; rejected 2026-11-27 (Engineering Manager, AI Developer Technology (JR1995883)): NVIDIA Recruiting email (Workday): not moving forward with JR1995883 at this time; rejected 2026-11-30 (Senior System Software Engineer, Software-Defined Networking): NVIDIA Workday: not moving forward (JR2025345); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (GPU/SOC Low-Power Feature Architect): NVIDIA Workday: not moving forward (JR2013743); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Power and Performance Architect): NVIDIA Workday: not moving forward (JR2013000); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal System Power Management and Performance Architect): NVIDIA Workday: not moving forward (JR2022177); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Platform Performance Architect, GeForce Now): NVIDIA Workday: not moving forward (JR2015003); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Architect - Data Processing Systems, Analytics and Data Intelligence): NVIDIA Workday: not moving forward (JR2028088); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2029432); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Director, Software Engineering \u2013 Cloud Compute and Infrastructure): NVIDIA Workday: not moving forward (JR2027691); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering - Networking): NVIDIA Workday: not moving forward (JR2025294); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Architecture): NVIDIA Workday: not moving forward (JR2016110); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Architect, AI Networking): NVIDIA Workday: not moving forward (JR2016101); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Software Architect, AI Systems and Networking): NVIDIA Workday: not moving forward (JR2008501); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-12-01 (Senior Software Architect - Deep Learning and HPC Communications): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Software Engineering Manager - GPU Communications Libraries): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Principal Software Engineer \u2013 CSP Engagements): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Software Architect - Data Center Systems): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior HPC Architect, Automation and At-Scale Deployment): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Distinguished Engineer \u2013 Data Center System Software Architect): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Deep Learning Framework Communications Engineer): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-02 (Distinguished Engineer - Rack Scale Architecture): NVIDIA Workday 12:28 AM PT Dec 2: not moving forward (JR2012293); rejected 2026-12-04 (Senior SoC Architect, RAS): NVIDIA Workday: not moving forward (JR2029355); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior Director, Graphics Systems Software): NVIDIA Workday: not moving forward (JR2029216); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Power Management): NVIDIA Workday: not moving forward (JR2026256); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Performance): NVIDIA Workday: not moving forward (JR1997214); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Software Engineering Manager - Image and Data Compression Libraries): NVIDIA Workday: not moving forward (JR1990877); one of 7 sent 08:28-08:30Z Dec 4; closed 2026-12-04: NVIDIA Workday: no longer recruiting for JR2019187 Principal Developer, AI Networking and JR2015536 Senior Manager, Software Engineering - JAX (not a rejection); closed 2026-12-07 (Principal Software Engineer, JR2028458): NVIDIA no longer recruiting for the role; rejected 2026-12-07 (Principal Software Engineer \u2014 Agentic AI Applications and Foundations, JR2015726): decided not to move forward; rejected 2026-12-07 (Senior Data Application Engineer \u2013 Enterprise Data Management, JR2026148): decided not to move forward; rejected 2026-12-07 (Senior System Simulation Architect, JR2017744): decided not to move forward; rejected 2026-12-07 (Senior Architect, Camera ISP, JR2021178): decided not to move forward; rejected 2026-12-08 (Network Software Architect, JR2020771): Workday email 12:12 AM PT: not moving forward",
@@ -15049,11 +15053,13 @@
    "name": "Oscar Health",
    "dates": [
     "2026-09-29",
-    "2026-11-17"
+    "2026-11-17",
+    "2026-12-09"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, Data Science"
+    "Director, Data Science",
+    "Senior Engineering Manager, Lucie"
    ],
    "status": "rejected 2026-11-20 (Director, Data Science): Talent Acquisition email: proceeding with other candidates"
   },
