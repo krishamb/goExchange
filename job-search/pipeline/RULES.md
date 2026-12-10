@@ -31,7 +31,8 @@ here, in the repository, and are committed after each change. Personal data neve
 - Location (applicant 2026-12-09 ~5:45 PM PT, "Big Change": "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE
   ROLES NOW ON ... NY Hybrid Roles especially for all executive Roles, Head of Eng, CTO, VP Engineering Roles, Director
   Role"): remote US; SF Bay Area on-site / hybrid; New York hybrid (every qualifying level, executive roles first).
-  New York on-site (no hybrid), New Jersey and on-site / hybrid elsewhere stay out. harvest.py loc_ok returns
+  New York on-site (no hybrid), New Jersey and on-site / hybrid elsewhere stay out (applicant 2026-12-10 ~1:10 AM PT confirmed:
+  "No Full NY ONSITE Roles, Only Hybrid"). harvest.py loc_ok returns
   "new york hybrid" for a NYC location with workplaceType Hybrid or "hybrid" in the location text. Financial
   institutions (banks / investment banks): remote or Bay Area only, unchanged until the applicant says otherwise.
   No US-East-Coast-only remote: harvest.py drops "Remote - USA" roles whose listed states / cities (3 or more) are all
