@@ -41063,5 +41063,44 @@
   "id": "30502fab4562",
   "added": "2026-12-10T04:54:32Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Cresta",
+  "title": "Senior Product Engineer",
+  "url": "https://jobicy.com/jobs/168254-senior-product-engineer-4",
+  "apply_url": "",
+  "note": "Feed sweep fd1210ab (Jobicy).",
+  "dropped": "Jobicy re-dated an old posting: Cresta's own Greenhouse posting (5288477008) was first published 2026-07-01, outside the 14-day window",
+  "id": "e7e1d2c471e1",
+  "added": "2026-12-10T09:55:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Datadog",
+  "title": "Manager II, Developer Advocacy",
+  "url": "https://jobicy.com/jobs/160018-manager-ii-developer-advocacy",
+  "apply_url": "",
+  "note": "Feed sweep fd1210ab (Jobicy).",
+  "dropped": "developer advocacy (community / DevRel) and a numbered level (Manager II)",
+  "id": "08c8bc9e41ee",
+  "added": "2026-12-10T09:55:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Gremlin",
+  "title": "Senior Backend Engineer",
+  "url": "https://jobicy.com/jobs/152754-senior-backend-engineer-4",
+  "apply_url": "",
+  "note": "Feed sweep fd1210ab (Jobicy).",
+  "dropped": "employer posting not found (no Ashby / Lever board; Greenhouse lookups paused); Jobicy's older feed id suggests a re-dated posting - re-check in the Greenhouse lane",
+  "id": "0eeacb7e7093",
+  "added": "2026-12-10T09:55:28Z",
+  "sent": []
  }
 ]
