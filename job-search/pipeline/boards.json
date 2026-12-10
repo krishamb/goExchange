@@ -2991,7 +2991,15 @@
 "conduitai",
 "pramaana-labs",
 "engramme",
-"thorin"
+"thorin",
+"altana",
+"monaco",
+"narrative",
+"preql",
+"govsignals",
+"doppler",
+"worldmechanics",
+"vivun"
 ],
 "lever": [
 "1inch",
@@ -3376,6 +3384,7 @@
 "eliyan",
 "unlimit",
 "Coda",
-"sonatype"
+"sonatype",
+"agtonomy"
 ]
 }

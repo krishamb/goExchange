@@ -42088,5 +42088,41 @@
   "id": "ac973602bc33",
   "added": "2026-12-10T19:16:47Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Altana",
+  "title": "Senior Staff Software Engineer, Cloud FinOps",
+  "url": "https://jobs.ashbyhq.com/altana/dd1f83f7-0d95-4d74-843a-4d444ed26375",
+  "apply_url": "https://jobs.ashbyhq.com/altana/dd1f83f7-0d95-4d74-843a-4d444ed26375/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-07 (ashby); Brooklyn, NY (hybrid); not stated. Senior Staff IC leading Cloud FinOps inside Platform Engineering (reports to the Senior Director of Platform Engineering; the posting says 'an engineering role first'): cost pipelines over AWS / Azure / GCP billing (FOCUS model), allocation enforced as policy-as-code, Kubernetes / multi-tenant cost to serve, cost checks in CI, AI / GPU spend. Asks 8+ years in cloud infrastructure, platform engineering or SRE incl. 2+ years on cloud cost; Ashby department label 'DevSec Operations' (platform-adjacent, not an on-call SRE posting). New York hybrid rule: Brooklyn, workplaceType Hybrid. Posted 2026-12-07T15:17Z (Ashby publishedAt). Board ashby:altana found today (GV portfolio page -> slug probe), not yet in boards.json. Ledger history at Altana: Principal Platform Engineer, Senior Software Engineer (rejected), Senior Engineering Manager, Cloud Engineering - a different role, so the same-role rule does not block it. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 3 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
+  "id": "541c8cd04ee4",
+  "added": "2026-12-10T19:21:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Monaco",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/monaco/3e2ab0e7-db5f-4fa0-b467-a4fd0e0be508",
+  "apply_url": "https://jobs.ashbyhq.com/monaco/3e2ab0e7-db5f-4fa0-b467-a4fd0e0be508/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-07 (ashby); San Francisco, CA (on-site); $200K - $400K. Forward Deployed Engineer on Monaco's FDE team: a builder role writing production code (agents, MCP servers, API integrations, data pipelines) embedded with Sales / CX / customers ('the closest comparison is being a hands-on CTO for whichever customer or feature you're on'; 'a builder role, not an advisory one'). Monaco: AI-native revenue platform (CRM + sequencing), $85M Series B from Founders Fund / Benchmark. Unleveled title kept on the seniority signal of the stated pay maximum ($400K >= $200K); the only unleveled role kept at Monaco. Posted 2026-12-07T23:21Z (Ashby publishedAt). Board ashby:monaco found today (Founders Fund portfolio page -> slug probe). gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
+  "id": "41b0bd98732b",
+  "added": "2026-12-10T19:21:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Narrative",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/narrative/829905d1-4a8e-4d9a-87ac-01ca29430670",
+  "apply_url": "https://jobs.ashbyhq.com/narrative/829905d1-4a8e-4d9a-87ac-01ca29430670/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-02 (ashby); Remote (US); New York City office; $150K - $300K base + equity (stated in the description). Forward Deployed Engineer writing production code (TypeScript, React, Node, Postgres, LLM pipelines) to get regulated customers (fintech / banking, health, defense) live on Narrative's review / compliance platform. Customer-heavy: works on calls and on site with customers' risk / compliance teams, travels about once a month, gives demos and pilots - review before a Click Run if customer-facing FDE work is unwanted. 'Remote-first in the US, with an office in New York.' Pay appears only in the description text (Ashby compensation field empty, so harvest.py's unleveled check missed it); kept on the stated maximum ($300K >= $200K). Posted 2026-12-02T22:05Z (Ashby publishedAt). Narrative raised $30M (AlleyWatch NYC daily funding report, 2026-12-02); board ashby:narrative found today, this is its only posting. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
+  "id": "01427fc50073",
+  "added": "2026-12-10T19:21:30Z",
+  "sent": []
  }
 ]
