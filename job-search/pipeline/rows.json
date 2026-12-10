@@ -41853,5 +41853,54 @@
   "id": "d93c00271419",
   "added": "2026-12-10T17:56:34Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "plaid",
+  "title": "Engineering Manager - Experience",
+  "url": "https://jobs.ashbyhq.com/plaid/e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
+  "apply_url": "https://jobs.ashbyhq.com/plaid/e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco HQ (bay area); $216K \u2013 $291K. Source: hourly Ashby/Lever sweep a1210ak. Source: hourly sweep 1210ak.",
+  "id": "2755c4f3ae0f",
+  "added": "2026-12-10T18:55:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "weave",
+  "title": "Staff Platform Engineer - Data Infrastructure",
+  "url": "https://jobs.ashbyhq.com/weave/f1eceb03-6c64-41c8-b30a-e930b82c9e94",
+  "apply_url": "https://jobs.ashbyhq.com/weave/f1eceb03-6c64-41c8-b30a-e930b82c9e94/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); Weave - Headquarters (Lehi, UT) (remote (US city listed)); pay not stated. Source: hourly Ashby/Lever sweep a1210ak. Source: hourly sweep 1210ak.",
+  "id": "70ae4794f878",
+  "added": "2026-12-10T18:55:54Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Pinterest",
+  "title": "Staff Software Engineer, App Promotion",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. WWR feed 2026-12-10 (remote US). Pinterest's Greenhouse job id unknown (boards-api paused until 2026-12-11T12:15Z; its job-boards page redirects to pinterestcareers.com): resolve it on boards-api (board pinterest), keep only if the employer's first_published is within 14 days, then the bot (its cap check decides; Pinterest has 11 applications on record). Source: feeds fd1210ak. Source: hourly sweep 1210ak.",
+  "id": "cc095c606954",
+  "added": "2026-12-10T18:55:54Z",
+  "sent": []
+ },
+ {
+  "company": "Dropbox",
+  "title": "Senior Backend Product Software Engineer",
+  "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "ats": "",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "WWR feed 2026-12-10. Source: feeds fd1210ak.",
+  "dropped": "old evergreen posting: Dropbox's own Greenhouse listing (gh_jid 6330333) was first published 2024-11-26 (screened 2026-12-10)",
+  "id": "de4d8f319737",
+  "added": "2026-12-10T18:55:55Z",
+  "sent": []
  }
 ]

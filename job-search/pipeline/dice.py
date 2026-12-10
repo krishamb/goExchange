@@ -4,7 +4,8 @@
 robots.txt (www.dice.com; read once per run, cached 24 h) disallows /jobs?q*, /jobs/?q*, /job (but allows /jobs and
 /job-detail), /apply-redirect*, /jobs/dc-* and /jobs/djt-*. So this tool never sends a keyword search (no q parameter at
 all) and never follows an apply link: it reads the filter-only listing pages (/jobs?filters.postedDate=...; Dice links
-pages of this kind itself) for remote US and for the SF Bay Area (50 mi around San Francisco, remote left out), screens
+pages of this kind itself) for remote US, for the SF Bay Area (50 mi around San Francisco, remote left out) and for New York
+hybrid (10 mi around New York City, Hybrid only; since 2026-12-10), screens
 every card (posting age, full-time only, no third-party / contract, harvest.py title rules plus an IT-title rule,
 staffing names and recruiter-style summaries, location, pay floor, gates.allow), then reads each survivor's public
 /job-detail page: the JobPosting JSON-LD (date, location, pay, description) and the page data's applicationDetail (the
@@ -24,7 +25,8 @@ Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3
 the cards are then cut to the window), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
 DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
 dropped on hand review, DICE_KEEP '|'-separated job guids restored on hand review (they skip the title, staffing-name and
-recruiter-account card rules only), DICE_SEARCHES (default remote,bay), DICE_EASY (default false: Easy Apply listings left out; on
+recruiter-account card rules only), DICE_SEARCHES (default remote,bay,nyc; nyc = Hybrid listings within 10 mi of New York City,
+added 2026-12-10 for the applicant's New York hybrid rule), DICE_EASY (default false: Easy Apply listings left out; on
 2026-12-03 they were 300 of 575 remote full-time cards, nearly all staffing shops), DICE_GH_LOOKUP (default 1; 0 = no
 Greenhouse request at all: greenhouse_bot rows carry the board / id built from the employer link and boards.json, unconfirmed,
 for lanes whose Greenhouse checks the main session runs). Listing results are not sorted by
@@ -46,7 +48,7 @@ DETAIL = int(os.environ.get("DICE_DETAIL", "25"))
 CACHE_H = float(os.environ.get("DICE_CACHE_H", "8"))
 DROP = {x.strip().lower() for x in os.environ.get("DICE_DROP", "").split("|") if x.strip()}
 KEEP = {x.strip().lower() for x in os.environ.get("DICE_KEEP", "").split("|") if x.strip()}   # 2026-12-04: job guids restored on hand review (a title / name / account-type rule misfired: "Engineering Manager - Payroll", Ripple's "Recruiter" account)
-SEARCH_KINDS = [x for x in os.environ.get("DICE_SEARCHES", "remote,bay").split(",") if x]
+SEARCH_KINDS = [x for x in os.environ.get("DICE_SEARCHES", "remote,bay,nyc").split(",") if x]   # 2026-12-10: nyc = New York hybrid listings (10 mi around New York City, Hybrid only)
 GH_LOOKUP = os.environ.get("DICE_GH_LOOKUP", "1") != "0"   # 2026-12-04: "0" sends no Greenhouse request (lanes whose Greenhouse checks the main session runs)
 EASY = os.environ.get("DICE_EASY", "false")   # "false": leave out Dice Easy Apply listings (mostly staffing shops; applying needs the applicant's Dice login); "any": keep them; "only": Easy Apply listings alone (2026-12-04, to look for direct employers among them)
 CACHE = os.path.join(SC, "dice_cache"); os.makedirs(CACHE, exist_ok=True)
@@ -185,7 +187,10 @@ def pay_of(s):
 # ---------------------------------------------------------------- listing pages
 BAYLOC = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("longitude", "-122.4194155"), ("countryCode", "US"),
           ("locationPrecision", "City"), ("adminDistrictCode", "CA"), ("radius", "50"), ("radiusUnit", "mi"), ("includeRemote", "false")]
-SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC}
+NYCLOC = [("location", "New York, NY, USA"), ("latitude", "40.7127753"), ("longitude", "-74.0059728"), ("countryCode", "US"),
+          ("locationPrecision", "City"), ("adminDistrictCode", "NY"), ("radius", "10"), ("radiusUnit", "mi"), ("includeRemote", "false"),
+          ("filters.workplaceTypes", "Hybrid")]   # 2026-12-10: applicant 2026-12-09 "open to New York Hybrid"; NY on-site and New Jersey stay out (loc_ok decides each card)
+SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC, "nyc": NYCLOC}
 def list_url(kind, page):
     ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME")] + ([("filters.easyApply", "false")] if EASY == "false" else [("filters.easyApply", "true")] if EASY == "only" else []) + [("page", str(page)), ("pageSize", "100")]
     assert all(k != "q" for k, _ in ps)     # robots.txt: no keyword searches

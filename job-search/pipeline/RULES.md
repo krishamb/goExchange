@@ -567,6 +567,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ONE request to the public listing page https://job-boards.greenhouse.io/<board> (the bot's own host, not boards-api)
   shows each job's link, title, location and a 'New' tag; match the title, then batch it (StackAdapt Bidding and
   Inventory Experience, posted after the morning sweep: both submitted). Use it sparingly (a few boards a day).
+- 2026-12-10: builtin.py now also lists https://www.builtinnyc.com/jobs/dev-engineering/expert-leader (robots.txt allows
+  it) and keeps New York HYBRID postings (the card's Hybrid label or 'hybrid schedule / N days a week in office' in the
+  description; New Jersey and NY In-Office stay out). Found by the Built In lane: the sweep had dropped every non-remote
+  role outside the Bay Area. Rows carry wp / ny_hybrid.
 - 2026-12-10 ~01:50Z (Dec 9 PT): after a busy Workday bot day (Labcorp, Cisco x7, Genentech x2, NVIDIA, Capital One, CVS,
   Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
   the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday

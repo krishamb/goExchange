@@ -14,7 +14,8 @@ OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 tag = sys.argv[1]
 PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
          ["https://builtin.com/jobs/remote/dev-engineering/expert-leader", "https://builtin.com/jobs/remote/data-analytics/expert-leader",
-          "https://builtin.com/jobs/remote/dev-engineering/senior", "https://www.builtinsf.com/jobs/dev-engineering/expert-leader"])
+          "https://builtin.com/jobs/remote/dev-engineering/senior", "https://www.builtinsf.com/jobs/dev-engineering/expert-leader",
+          "https://www.builtinnyc.com/jobs/dev-engineering/expert-leader"])   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
 DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
 LEAD = re.compile(r"\b(cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
@@ -63,7 +64,8 @@ for base in PATHS:
             title = txt((re.search(r'data-id="job-card-title"[^>]*>(.*?)</a>', c, re.S) or re.search(r'<h2[^>]*>(.*?)</h2>', c, re.S) or [None, ""])[1])
             co = txt((re.search(r'data-id="company-title"[^>]*>(.*?)</a>', c, re.S) or re.search(r'<span[^>]*company[^>]*>(.*?)</span>', c, re.S) or [None, ""])[1])
             host = urllib.parse.urlsplit(base).scheme + "://" + urllib.parse.urlsplit(base).hostname
-            cards.setdefault(jid, {"id": jid, "title": title, "company": co, "url": host + link.group(1), "list": base})
+            wpm = re.search(r">\s*(Remote|Hybrid|In-Office)\s*<", c)   # 2026-12-10: the card's workplace label (Built In NYC: Remote / Hybrid / In-Office)
+            cards.setdefault(jid, {"id": jid, "title": title, "company": co, "url": host + link.group(1), "list": base, "wp": wpm.group(1) if wpm else ""})
         if len(cards) == n0: break
 print(f"cards {len(cards)} from {len(PATHS)} listings")
 rows = []
@@ -97,7 +99,10 @@ for c in cards.values():
     if pmax and float(pmax) < 1000: W("hourly / contract pay"); continue   # a bare 30-90 range is an hourly rate
     if pmax and str(val.get("unitText") or "YEAR").upper() == "YEAR" and float(pmax) < 180000: W("pay below floor"); continue
     s = " / ".join(l for l in locs if l)
-    if not remote and not ns["BAY"].search(s): W("location: on-site / hybrid outside the Bay Area"); continue
+    # 2026-12-10: New York HYBRID counts (applicant 2026-12-09 / 12-10: "No Full NY ONSITE Roles, Only Hybrid"); New Jersey and NY on-site stay out
+    ny_hybrid = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I)
+                     and (c.get("wp") == "Hybrid" or re.search(r"\bhybrid (schedule|work|model|role|position|environment|arrangement)\b|\b[1-4] days (a|per) week in (the |our )?office", txt(jp.get("description")), re.I)))
+    if not remote and not ns["BAY"].search(s) and not ny_hybrid: W("location: on-site / hybrid outside the Bay Area and New York hybrid"); continue
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue
@@ -109,7 +114,7 @@ for c in cards.values():
     if not ok: W("gate (in-run cap): " + gw.split("(")[0].strip()); continue
     rows.append({"id": c["id"], "company": org.get("name") or co, "title": jp.get("title") or t, "builtin_url": c["url"], "company_site": org.get("sameAs") or org.get("url") or "",
                  "posted": jp.get("datePosted") or "", "remote": remote, "locs": locs, "pay": f"{val.get('minValue')}-{pmax}" if pmax else "",
-                 "jd": txt(jp.get("description"))[:3000]})
+                 "wp": c.get("wp") or "", "ny_hybrid": ny_hybrid, "jd": txt(jp.get("description"))[:3000]})
 json.dump(sorted(seen), open(SEEN, "w"))
 json.dump(rows, open(os.path.join(OUTD, f"bi_{tag}.json"), "w"), indent=0)
 print(f"builtin {tag}: cards {len(cards)} | rows {len(rows)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
