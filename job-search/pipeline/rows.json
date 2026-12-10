@@ -41792,5 +41792,66 @@
   "id": "78b18fe3ae9b",
   "added": "2026-12-10T16:56:01Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "kira",
+  "title": "Senior Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/kira/6a983396-b071-41cb-9090-8e87f5690d3a",
+  "apply_url": "https://jobs.ashbyhq.com/kira/6a983396-b071-41cb-9090-8e87f5690d3a/application",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); New York; San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210aj. Source: hourly sweep 1210aj.",
+  "id": "3dbb27df6538",
+  "added": "2026-12-10T17:56:34Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "StackAdapt",
+  "title": "Senior Software Engineer, Bidding",
+  "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4546109009",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. Posted 2026-12-10 (Built In; marked New on StackAdapt's Greenhouse board); Remote (Canada; United States); pay not stated; 5+ years. Source: hourly Built In run bi1210aj, employer link from the public Greenhouse board. Source: hourly sweep 1210aj.",
+  "id": "049e57ce2126",
+  "added": "2026-12-10T17:56:34Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "StackAdapt",
+  "title": "Senior Software Engineer, Inventory Experience",
+  "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4546463009",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. Posted 2026-12-10 (Built In; marked New on StackAdapt's Greenhouse board); Remote (Canada; United States); pay not stated. Source: hourly Built In run bi1210aj, employer link from the public Greenhouse board. Source: hourly sweep 1210aj.",
+  "id": "f96b44bc7a9e",
+  "added": "2026-12-10T17:56:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Duck Creek Technologies",
+  "title": "Sr. Director, Engineering",
+  "url": "https://builtin.com/job/sr-director-engineering/13130164",
+  "apply_url": "",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj.",
+  "id": "66fb5325fb46",
+  "added": "2026-12-10T17:56:34Z",
+  "sent": []
+ },
+ {
+  "company": "F\u00e9lix (felixpago)",
+  "title": "Senior Software Engineer (Backend oriented) (Buenos Aires)",
+  "url": "https://builtin.com/job/senior-software-engineer-backend-oriented-buenos-aires/13131595",
+  "ats": "builtin",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (builtin). Source: hourly Built In run bi1210aj.",
+  "dropped": "Buenos Aires role (Latin America), not remote US (screened 2026-12-10)",
+  "id": "d93c00271419",
+  "added": "2026-12-10T17:56:34Z",
+  "sent": []
  }
 ]
