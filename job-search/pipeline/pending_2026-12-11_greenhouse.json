@@ -1,0 +1,11 @@
+{
+ "created": "2026-12-10T12:30Z",
+ "run_after": "2026-12-11T12:15:00Z",
+ "why": "boards-api.greenhouse.io 429 at 2026-12-10T12:14:56Z (yc_boards run9, 113 probes at 10 s, one hour after the full sweep h1210a); paused 24 h",
+ "steps": [
+  "full Greenhouse sweep (harvest.py <tag> 14 greenhouse, HARVEST_GH_WORKERS=2), New York hybrid rule on; it now includes the YC boards found on Dec 10 (Yuma AI and one more)",
+  "route kept roles: rows_ingest (GATES_NO_CAP=1) -> bot batch -> batchcheck -> tools/apply.py with the Gmail code relay (Pure Storage's emails come as 'Everpure')",
+  "NO yc_boards.py on Dec 11 (a full sweep day); its 505 remaining Greenhouse probes wait for a day without a sweep"
+ ],
+ "notes": []
+}

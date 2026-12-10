@@ -557,6 +557,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (pending_2026-12-10_greenhouse.json). Roughly 1,400 requests in 2 h 20 min is too many: run yc_boards only when no
   full sweep is due within 3 hours, at most ~250 probes per run, 10 s apart. yc_boards run7 also stopped silently at
   09:32Z (no exit line); run it under a waiter that reports when the process ends.
+- 2026-12-10: even a capped yc_boards run is too much on a sweep day: the full sweep h1210a (1,013 boards, 2 workers,
+  11:14Z) plus yc_boards run9 (113 probes at 10 s, 11:58-12:14Z) drew a 429 at 12:14:56Z -> boards-api paused 24 h
+  (until 2026-12-11T12:15Z; pending_2026-12-11_greenhouse.json). boards-api's budget spans several hours. yc_boards'
+  Greenhouse probing found 2 boards per ~110 probes (Yuma AI + 1): far less than the daily full sweep (19 roles -> 18
+  submissions on Dec 10), so NEVER probe boards-api on a day with a full sweep; the 505 remaining YC probes wait for a
+  day the sweep is skipped. The Greenhouse bot (job-boards.greenhouse.io) does not use boards-api and keeps applying.
 - 2026-12-10 ~01:50Z (Dec 9 PT): after a busy Workday bot day (Labcorp, Cisco x7, Genentech x2, NVIDIA, Capital One, CVS,
   Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
   the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday
