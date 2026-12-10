@@ -42124,5 +42124,93 @@
   "id": "01427fc50073",
   "added": "2026-12-10T19:21:30Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Visa",
+  "title": "Director, Enterprise Data Products & Analytics",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--Enterprise-Data-Products---Analytics_REF091240W",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Foster City, CA, USA / San Mateo County, CA, USA / California, USA (bay area); 203800-326100 USD. Listed under Pismo (a Visa company). Check on Workday: posting date, and that the role is engineering leadership (enterprise data products) rather than analytics / corporate IT. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10.",
+  "id": "df7e99455682",
+  "added": "2026-12-10T19:43:29Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Salesforce",
+  "title": "Software Engineering Architect",
+  "url": "https://www.salesforce.com/company/careers/jobs/JR371363/software-engineering-architect/",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Illinois, USA / United States / North America (remote (US)); pay not stated. Listed under Spindle AI (a Salesforce company); Salesforce JR371363. Salesforce is at 9 of 10 (3 confirmations + 6 listed): this is the last one under the cap. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10.",
+  "id": "4b437e1e1f54",
+  "added": "2026-12-10T19:43:29Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Rippling",
+  "title": "Engineering Manager, Platform",
+  "url": "https://ats.rippling.com/rippling/jobs/01c68db6-d1df-4305-aa9a-ee7c92bec0c7",
+  "apply_url": "",
+  "note": "Posting date not shown (rippling); location as posted; pay not stated. Getro VC board jobs.somacap.com (posted 2026-12-10); San Francisco, CA, USA / San Francisco County, CA, USA / California, USA (bay area); pay not stated. Rippling ATS (no bot). Source: VC lane 2026-12-10. Source: VC lane 2026-12-10.",
+  "id": "547bf043dcb0",
+  "added": "2026-12-10T19:43:29Z",
+  "sent": []
+ },
+ {
+  "company": "Capella Space",
+  "title": "Staff Flight Dynamics Engineer/GNC",
+  "url": "https://boards.greenhouse.io/ionq/jobs/6284224004",
+  "ats": "",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Getro VC board jobs.dcvc.com (posted 2026-12-10); Colorado, USA / United States / North America (bay area); 152000-190000 USD. Source: VC lane 2026-12-10.",
+  "dropped": "aerospace guidance / navigation / control (controls line) (screened 2026-12-10)",
+  "id": "11a8af3769e3",
+  "added": "2026-12-10T19:43:30Z",
+  "sent": []
+ },
+ {
+  "company": "OPOWER",
+  "title": "Lead Principal Data Systems Software Engineer",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353476",
+  "ats": "",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Getro VC board jobs.accel.com (posted 2026-12-10); Reston, VA, USA / Hunter Mill, VA, USA / Fairfax County, VA, USA (bay area); 122800-306400 USD. Source: VC lane 2026-12-10.",
+  "dropped": "Oracle is at the 10-per-company cap (held for the applicant) (screened 2026-12-10)",
+  "id": "eb2330b35612",
+  "added": "2026-12-10T19:43:30Z",
+  "sent": []
+ },
+ {
+  "company": "OPOWER",
+  "title": "Lead Principal Core Infrastructure Engineer",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/jobs/353232",
+  "ats": "",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Getro VC board jobs.accel.com (posted 2026-12-10); Santa Clara, CA, USA / Santa Clara County, CA, USA / California, USA (bay area); 146300-306400 USD. Source: VC lane 2026-12-10.",
+  "dropped": "Oracle is at the 10-per-company cap (held for the applicant) (screened 2026-12-10)",
+  "id": "87d99d8743da",
+  "added": "2026-12-10T19:43:30Z",
+  "sent": []
+ },
+ {
+  "company": "Neon",
+  "title": "Senior Engineering Manager - Managed Tables",
+  "url": "https://www.databricks.com/company/careers/executive-engineering---pipeline/senior-engineering-manager---managed-tables-8978977002",
+  "ats": "",
+  "apply_url": "",
+  "route": "apply_myself",
+  "note": "Getro VC board jobs.menlovc.com (posted 2026-12-10); Sunnyvale, CA, USA / Santa Clara County, CA, USA / California, USA (bay area); pay not stated. Source: VC lane 2026-12-10.",
+  "dropped": "same job as Databricks 8978977002, applied 2026-12-10 (screened 2026-12-10)",
+  "id": "d104282b0ff8",
+  "added": "2026-12-10T19:43:30Z",
+  "sent": []
  }
 ]
