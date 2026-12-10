@@ -41095,14 +41095,14 @@
   "sent": []
  },
  {
-  "route": "dropped",
+  "route": "apply_myself",
   "ats": "",
   "company": "Gremlin",
   "title": "Senior Backend Engineer",
   "url": "https://jobicy.com/jobs/152754-senior-backend-engineer-4",
   "apply_url": "",
   "note": "Feed sweep fd1210ab (Jobicy). | 2026-12-10: Gremlin's own Greenhouse board (gremlin/7934212002) shows it first posted 2025-03-28, so it fails the 14-day rule; Jobicy re-dated it.",
-  "dropped": "employer posting not found (no Ashby / Lever board; Greenhouse lookups paused); Jobicy's older feed id suggests a re-dated posting - re-check in the Greenhouse lane",
+  "dropped": "first posted 2025-03-28 on Gremlin's own Greenhouse board (gremlin/7934212002); Jobicy re-dated it (checked 2026-12-10)",
   "id": "0eeacb7e7093",
   "added": "2026-12-10T09:55:28Z",
   "sent": []
