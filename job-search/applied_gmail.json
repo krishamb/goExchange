@@ -18355,15 +18355,17 @@
     "2026-09-29",
     "2026-10-16",
     "2026-12-02",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-10"
    ],
-   "count": 5,
+   "count": 6,
    "note": "applied",
    "roles": [
     "Principal Software Engineer, AI SIEM",
     "Senior Backend Software Engineer, ObservoAI",
     "Director, Software Engineering, Agent Platform",
-    "Manager, Observability Engineering"
+    "Manager, Observability Engineering",
+    "Principal AI Architect"
    ]
   },
   "sentry": {
@@ -30822,6 +30824,16 @@
     "Chief Technology Officer"
    ],
    "via": "Indeed Apply (by the applicant, 2026-12-10 1:30 PM PT); the Indeed confirmation mentions Sorwell (not GiveDirectly)"
+  },
+  "leolabs": {
+   "name": "LeoLabs, Inc.",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Radar Containerization Software Engineer-Remote"
+   ]
   }
  }
 }
