@@ -27748,12 +27748,15 @@
   "stackadapt": {
    "name": "StackAdapt",
    "dates": [
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-10"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Data Solutions",
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Software Engineer, Bidding",
+    "Senior Software Engineer, Inventory Experience"
    ],
    "status": "rejected 2026-11-26 (Senior Software Engineer, Data Solutions): StackAdapt (Greenhouse): not moving forward; rejected 2026-11-26 (Staff Software Engineer): StackAdapt (Greenhouse): not moving forward"
   },
