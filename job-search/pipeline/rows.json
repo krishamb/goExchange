@@ -39986,5 +39986,18 @@
   "sent": [
    "2026-12-10T00:22:38Z"
   ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "TensorWave",
+  "title": "Senior Network Development Engineer, Edge",
+  "url": "https://jobs.ashbyhq.com/TensorWave/e018850e-457b-4890-9b96-005e7edff603",
+  "apply_url": "https://jobs.ashbyhq.com/TensorWave/e018850e-457b-4890-9b96-005e7edff603/application",
+  "note": "Hourly sweep a1209do.",
+  "dropped": "network engineering (edge routers / firewalls, Juniper, BGP), not software engineering",
+  "id": "0891df767305",
+  "added": "2026-12-10T00:55:15Z",
+  "sent": []
  }
 ]
