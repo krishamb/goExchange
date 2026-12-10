@@ -556,3 +556,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (pending_2026-12-10_greenhouse.json). Roughly 1,400 requests in 2 h 20 min is too many: run yc_boards only when no
   full sweep is due within 3 hours, at most ~250 probes per run, 10 s apart. yc_boards run7 also stopped silently at
   09:32Z (no exit line); run it under a waiter that reports when the process ends.
+- 2026-12-10 ~01:50Z (Dec 9 PT): after a busy Workday bot day (Labcorp, Cisco x7, Genentech x2, NVIDIA, Capital One, CVS,
+  Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
+  the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday
+  searches at all after the bot runs; resolve search-first roles the next morning, before the bot.

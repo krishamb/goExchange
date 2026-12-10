@@ -15168,7 +15168,8 @@
   "builtin_url": "https://www.builtinsf.com/job/senior-system-software-engineer-telemetry-scale/12440075",
   "employer_posted": "2026-11-24",
   "open_check": "unknown",
-  "fresh_note": "NVIDIA Workday search link; the exact title was not found by web search (closest: 'Senior System Software Engineer - Data Platform Observability' JR2012588). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. Remote US; $187.5K - $442K."
+  "fresh_note": "NVIDIA Workday search link; the exact title was not found by web search (closest: 'Senior System Software Engineer - Data Platform Observability' JR2012588). Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Posted is Built In's date. Remote US; $187.5K - $442K.",
+  "dropped": "posted 2026-11-24, outside the 14-day window"
  },
  {
   "route": "bot_hold",
@@ -38937,7 +38938,8 @@
   "added": "2026-12-09T12:30:53Z",
   "sent": [
    "2026-12-09T20:16:32Z"
-  ]
+  ],
+  "dropped": "build / release automation (Nix packaging, release pipelines): DevOps-type role the applicant excludes"
  },
  {
   "route": "bot_hold",
@@ -39994,6 +39996,165 @@
   "dropped": "network engineering (edge routers / firewalls, Juniper, BGP), not software engineering",
   "id": "0891df767305",
   "added": "2026-12-10T00:55:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "brigit",
+  "title": "Head of Engineering, VP",
+  "url": "https://jobs.ashbyhq.com/brigit/bc9795a6-a340-495b-9fbd-b1a5446a1b2a",
+  "apply_url": "https://jobs.ashbyhq.com/brigit/bc9795a6-a340-495b-9fbd-b1a5446a1b2a/application",
+  "note": "Posted 2026-12-09 (ashby); new york hybrid, New York City (Hybrid); pay not stated. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board brigit. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "d76690a0a800",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "savvy",
+  "title": "Senior Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
+  "apply_url": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb/application",
+  "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $240K \u2013 $265K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board savvy. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "4117dac47a3b",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "savvy",
+  "title": "Senior Developer Experience Engineer",
+  "url": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56",
+  "apply_url": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56/application",
+  "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $180K \u2013 $235K \u2022 Offers Equity \u2022 Competitive Relocation Package. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board savvy. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "aca519bd81ef",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "imprint",
+  "title": "Senior Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351",
+  "apply_url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351/application",
+  "note": "Posted 2026-12-09 (ashby); new york hybrid, New York City; $165K \u2013 $200K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board imprint. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "e4597cd87901",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "partiful",
+  "title": "Product Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/partiful/9458b769-73b6-46d1-be6b-f03d7787c111",
+  "apply_url": "https://jobs.ashbyhq.com/partiful/9458b769-73b6-46d1-be6b-f03d7787c111/application",
+  "note": "Posted 2026-12-07 (ashby); new york hybrid, New York, NY; pay not stated. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board partiful. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "d87142777803",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "secureframe",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/secureframe/81ccedff-6453-4e1e-bfe8-d25550cfbc78",
+  "apply_url": "https://jobs.ashbyhq.com/secureframe/81ccedff-6453-4e1e-bfe8-d25550cfbc78/application",
+  "note": "Posted 2026-12-02 (ashby); new york hybrid, New York, NY; $240K \u2013 $320K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board secureframe. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "6cb51b593315",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "flaglerhealth",
+  "title": "Technical Lead Manager",
+  "url": "https://jobs.ashbyhq.com/flaglerhealth/638114ec-8d97-4b5a-b0cf-9f49948f62f8",
+  "apply_url": "https://jobs.ashbyhq.com/flaglerhealth/638114ec-8d97-4b5a-b0cf-9f49948f62f8/application",
+  "note": "Posted 2026-12-02 (ashby); new york hybrid, NYC Office; $190K \u2013 $270K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board flaglerhealth. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "55dab83cf936",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Attentive",
+  "title": "Engineering Manager, Data Centralization and Storage",
+  "url": "https://job-boards.greenhouse.io/attentive/jobs/4539048009",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (greenhouse); new york hybrid, New York, NY (Hybrid); $228,000 - $342,000. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board attentive. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "335040f1c3a4",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Oscar Health",
+  "title": "Senior Engineering Manager, Lucie",
+  "url": "https://job-boards.greenhouse.io/oscar/jobs/8414706",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (greenhouse); new york hybrid, New York, New York, United States; $180,504 - $236,912. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board oscar. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
+  "id": "9d77eca4f74f",
+  "added": "2026-12-10T01:44:57Z",
+  "sent": []
+ },
+ {
+  "company": "veho-tech-inc",
+  "title": "Director, AI Products",
+  "url": "https://jobs.ashbyhq.com/veho-tech-inc/49b8f990-d897-4cf7-8eae-84db26efd859",
+  "ats": "ashby",
+  "location": "New York City Office",
+  "workplace": "new york hybrid",
+  "pay": "$250K \u2013 $300K \u2022 Offers Equity",
+  "posted": "2026-12-04",
+  "note": "New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board veho-tech-inc.",
+  "route": "one_click",
+  "apply_url": "https://jobs.ashbyhq.com/veho-tech-inc/49b8f990-d897-4cf7-8eae-84db26efd859/application",
+  "dropped": "AI product management (no reports, owns AI product scope), not engineering",
+  "id": "c3e41b2e0393",
+  "added": "2026-12-10T01:44:58Z",
+  "sent": []
+ },
+ {
+  "company": "WRITER",
+  "title": "Senior AI adoption lead (East)",
+  "url": "https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6",
+  "ats": "ashby",
+  "location": "New York City, NY",
+  "workplace": "new york hybrid",
+  "pay": "$186K \u2013 $219K \u2022 Offers Equity \u2022 Offers Commission",
+  "posted": "2026-12-04",
+  "note": "New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board WRITER.",
+  "route": "one_click",
+  "apply_url": "https://jobs.ashbyhq.com/WRITER/7a54d709-5f21-495e-ab8c-64aff82142e6/application",
+  "dropped": "customer success / AI adoption (customer-facing)",
+  "id": "0de58aa75551",
+  "added": "2026-12-10T01:44:58Z",
+  "sent": []
+ },
+ {
+  "company": "NICE",
+  "title": "Principal Voice Engineer",
+  "url": "https://boards.eu.greenhouse.io/nice/jobs/5072879101?gh_jid=5072879101",
+  "ats": "greenhouse",
+  "location": "USA - Remote",
+  "workplace": "remote (US)",
+  "pay": "$128,000 \u2013 $180,000",
+  "posted": "2026-12-08",
+  "note": "New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board nice.",
+  "route": "bot_hold",
+  "apply_url": "",
+  "dropped": "voice / telephony engineering (NICE CXone voice platform), not the applicant's software / AI leadership track; pay max $180K at the floor",
+  "id": "5e1184ded705",
+  "added": "2026-12-10T01:44:58Z",
   "sent": []
  }
 ]

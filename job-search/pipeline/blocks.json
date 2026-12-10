@@ -9,11 +9,10 @@
   "at_ts": 1796860303.7700145
  },
  "myworkdayjobs.com": {
-  "until": 1796858932.4864838,
+  "until": 1796953695.1253881,
   "code": 429,
-  "at": "2026-12-08T23:28:52Z",
-  "host": "kcura.wd1.myworkdayjobs.com",
-  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
+  "at": "2026-12-10T01:48:15Z",
+  "note": "wdfind (search-first lookups): 429 on https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
  },
  "www.linkedin.com": {
   "until": 1796706036.6859932,
