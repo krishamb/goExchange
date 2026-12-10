@@ -20,7 +20,8 @@ for c in cands:
     au = c.get("apply_url") or ""
     if not au and ats == "ashby": au = u.rstrip("/") + "/application"
     if not au and ats == "lever": au = u.rstrip("/") + "/apply"
-    bits = [f"Posted {c['posted']}" if c.get("posted") else "Posting date not shown", f"({ats or 'employer site'})"]
+    _pd = c.get("posted") or (c.get("posted_iso") or "")[:10]   # 2026-12-10: harvest rows carry posted_iso, not posted
+    bits = [f"Posted {_pd}" if _pd else "Posting date not shown", f"({ats or 'employer site'})"]
     where = ", ".join(x for x in (c.get("workplace") or "", c.get("location") or "") if x)
     note = f"{bits[0]} {bits[1]}; {where or 'location as posted'}; {c.get('pay') or 'pay not stated'}. {(c.get('note') or '').strip()} Source: {label}.".replace("..", ".")
     row = {"route": route, "ats": ats, "company": co, "title": ti, "url": u, "apply_url": au, "note": note}

@@ -169,7 +169,7 @@ for a in ([] if FROM else ATS):
         for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
 if FROM: jobs = json.load(open(FROM))
-else: json.dump(jobs, open(os.path.join(OUTD, f"{tag}_raw.json"), "w"))
+else: json.dump(jobs, open(os.path.join(OUTD, (f"only_{tag}_raw.json" if (os.environ.get("HARVEST_ONLY") or os.environ.get("HARVEST_ONLY_ADDED")) else f"{tag}_raw.json")), "w"))   # 2026-12-10: a partial (named-board) sweep must not shadow rows.posted()'s newest a*_raw.json / h*_raw.json lookup
 # 2026-11-28: the old scratchpad pipeline (lost in the reset) had already screened every Ashby / Lever posting published
 # before its last cycle (c627, ~03:43Z Nov 28) and every Greenhouse posting before its boards-api pause (04:19:36Z Nov 27);
 # those rows are already in the applicant's files, applied, or were dropped on closer reading -> only newer postings are new.

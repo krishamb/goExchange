@@ -205,6 +205,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   pay maximum is >= $180K (the pay floor) or it asks for 5+ years. The one-unleveled-role-per-company limit and the hand
   review above still apply. First re-screen of the day's saved data (h1210sf / a1210sf): 9 candidates, 2 kept (Ivo Forward
   Deployed Engineer, Lapel Backend Engineer, Agents); the rest were hardware, events A/V, science or front-end roles.
+- 2026-12-10 lesson: a named-board sweep (HARVEST_ONLY / HARVEST_ONLY_ADDED) used to write <tag>_raw.json, which then
+  shadowed rows.posted()'s "newest a*_raw.json / h*_raw.json" lookup, so rows routed from the full sweep lost their posting
+  date and fell off the Click Run page. harvest.py now names a partial sweep only_<tag>_raw.json, and rows_ingest.py writes
+  "Posted <date>" from the harvest row's posted_iso into the note, so a row no longer depends on the lookup.
+- 2026-12-10 SF boards lane: 19 Bay Area boards added (14 Ashby, 5 Lever); 6 had senior roles posted in the window
+  (Triumph, Prudentia Sciences, Tamarind Bio, Frec, Quizlet, Zilliz). Web search shows ~85-90% of Bay Area Ashby / Lever
+  slugs are already in boards.json; Zilliz republished all 12 Ashby postings on 2026-12-10 (Ashby publishedAt is still the
+  employer's own date we use).
 - Before ANY manual test request (curl / python) to a job site, check blocks.json for a pause on that host first: on
   2026-12-03 ~03:15Z two test fetches went to weworkremotely.com while it was paused (503 on 2026-12-02 05:31Z, until
   2026-12-03 05:31Z). feeds.py honours the pause; hand-made requests must too.
