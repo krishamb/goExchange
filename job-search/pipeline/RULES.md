@@ -563,6 +563,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Greenhouse probing found 2 boards per ~110 probes (Yuma AI + 1): far less than the daily full sweep (19 roles -> 18
   submissions on Dec 10), so NEVER probe boards-api on a day with a full sweep; the 505 remaining YC probes wait for a
   day the sweep is skipped. The Greenhouse bot (job-boards.greenhouse.io) does not use boards-api and keeps applying.
+- 2026-12-10: while boards-api is paused, a Built In row whose company has a Greenhouse board can still go to the bot:
+  ONE request to the public listing page https://job-boards.greenhouse.io/<board> (the bot's own host, not boards-api)
+  shows each job's link, title, location and a 'New' tag; match the title, then batch it (StackAdapt Bidding and
+  Inventory Experience, posted after the morning sweep: both submitted). Use it sparingly (a few boards a day).
 - 2026-12-10 ~01:50Z (Dec 9 PT): after a busy Workday bot day (Labcorp, Cisco x7, Genentech x2, NVIDIA, Capital One, CVS,
   Expedia ...) five single-role CXS lookups (wdfind: Capital One, CVS, NVIDIA answered; SailPoint not found) drew 429 on
   the FIFTH (snapchat.wd1 search): every Workday tenant is paused 24 h. Lesson: on a bot-heavy day do no Workday
