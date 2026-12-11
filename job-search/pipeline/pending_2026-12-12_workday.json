@@ -1,0 +1,12 @@
+{
+ "created": "2026-12-11T02:06Z",
+ "run_after": "2026-12-12T02:05:27Z",
+ "why": "myworkdayjobs.com paused 24 h after a 429 from wexinc.wd5 on a hand-made cxs posting-date lookup made during the bot run (2026-12-11T02:04:53Z)",
+ "batch": "<SC>/wd_batch_1211a.json (15 direct links, no searches): WEX Inc Sr. Director (draft at Review), LPL, CareSource, Verily, Green Dot, General Motors, Adobe, Unity, ServiceTitan, WellSky, Revvity, Thermo Fisher, Empower, RTX, Snap (last)",
+ "steps": [
+  "run wd_batch_1211a.json first: direct links only, NO hand-made API lookups while it runs (RULES.md 2026-12-11 lesson); judge the 14-day rule from the row notes' posting dates (all 2026-12-02..06: still inside 14 days until 2026-12-16)",
+  "Visa is out of the batch: its form needs the applicant's SMS and AI-review consents (Apply Myself)",
+  "CVS Health (4 roles) stay with the applicant (attestation)",
+  "then, only if no refusal: at most 3 single-role lookups (Capital One R1007367, Salesforce JR371363, OneSource Virtual)"
+ ]
+}

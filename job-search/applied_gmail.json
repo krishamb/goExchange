@@ -7265,12 +7265,14 @@
    "name": "Equinix",
    "dates": [
     "2026-10-09",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-10"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director, Product Software Architecture and Eng",
-    "Vice President, Product Architecture & Security Platforms"
+    "Vice President, Product Architecture & Security Platforms",
+    "Staff Engineer, Product Software"
    ],
    "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward"
   },

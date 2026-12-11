@@ -209,6 +209,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   shadowed rows.posted()'s "newest a*_raw.json / h*_raw.json" lookup, so rows routed from the full sweep lost their posting
   date and fell off the Click Run page. harvest.py now names a partial sweep only_<tag>_raw.json, and rows_ingest.py writes
   "Posted <date>" from the harvest row's posted_iso into the note, so a row no longer depends on the lookup.
+- 2026-12-11 02:04Z lesson: during the Workday bot run (wd_batch_1210a) two hand-made cxs posting-date lookups were made
+  (Equinix 200, then WEX 429): the second drew a 429 while the bot sat at WEX's Review. The run was stopped (Equinix
+  submitted, Visa not submitted: SMS + AI-review consents, WEX stopped at Review) and every Workday tenant is paused until
+  2026-12-12T02:05Z. Never make hand-made Workday requests while a Workday bot run is active: take posting dates from the
+  row notes before the run (or from a lookup at least 30 min before it).
 - 2026-12-10 lesson: the hourly sweep script writes harvest/hourly_<suffix>1.done, and the suffix (ae, af ... ap) repeats
   across days, so a marker from an earlier day ended the wait at once (23:52Z, tag 1210ap). Before starting an hourly
   sweep, delete stale markers: find <SC>/harvest -maxdepth 1 -name 'hourly_*1.done' -mmin +60 -delete (77 were removed).

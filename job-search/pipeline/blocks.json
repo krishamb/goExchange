@@ -9,10 +9,9 @@
   "at_ts": 1796950369.5488358
  },
  "myworkdayjobs.com": {
-  "until": 1796953695.1253881,
-  "code": 429,
-  "at": "2026-12-10T01:48:15Z",
-  "note": "wdfind (search-first lookups): 429 on https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs"
+  "until": 1797041127.6211004,
+  "why": "429 from wexinc.wd5 (hand-made cxs job lookup during the Workday bot run, 2026-12-11T02:04:53Z); batch stopped after Equinix (submitted), Visa (not submitted), WEX (stopped at review, not submitted)",
+  "t": 1796954727.6211004
  },
  "www.linkedin.com": {
   "until": 1796965477.4960802,

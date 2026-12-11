@@ -33814,7 +33814,7 @@
   "title": "Sr. Director, Engineering",
   "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Sr-Director-Engineering_R23394",
   "apply_url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Sr-Director-Engineering_R23394",
-  "note": "Posted 2026-12-06 (workday (wexinc.wd5)); Remote (US); $230,800 - $283,600. Leadership. Leads engineering for one of WEX's global Mobility organizations (fleet-management SaaS, closed-loop fuel cards and discounts, payment acceptance and job-scheduling SaaS for trades customers; teams in the US, Brazil, India and the UK): 15 years in software engineering with 7 managing managers and ICs, 10+ building customer-facing web and mobile systems. US remote (payments / fintech employer: remote is allowed). Company name kept as 'WEX Inc' so the gates match the ledger key 'wexinc' (3 earlier applications; one rejection, for a different role). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T15:57Z. Dice listing: https://www.dice.com/job-detail/17588b19-4957-47a3-8bb4-927c68e46aca Source: daily Dice lane 2026-12-06, hand-reviewed.",
+  "note": "Posted 2026-12-06 (workday (wexinc.wd5)); Remote (US); $230,800 - $283,600. Leadership. Leads engineering for one of WEX's global Mobility organizations (fleet-management SaaS, closed-loop fuel cards and discounts, payment acceptance and job-scheduling SaaS for trades customers; teams in the US, Brazil, India and the UK): 15 years in software engineering with 7 managing managers and ICs, 10+ building customer-facing web and mobile systems. US remote (payments / fintech employer: remote is allowed). Company name kept as 'WEX Inc' so the gates match the ledger key 'wexinc' (3 earlier applications; one rejection, for a different role). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T15:57Z. Dice listing: https://www.dice.com/job-detail/17588b19-4957-47a3-8bb4-927c68e46aca Source: daily Dice lane 2026-12-06, hand-reviewed. | Workday bot 2026-12-11 02:04Z: reached Review (every answer filled) but was stopped there by a Workday 429 pause; the draft is saved on WEX's Workday. The bot retries after 2026-12-12T02:05Z.",
   "id": "e16f87697c77",
   "added": "2026-12-06T19:23:14Z",
   "sent": [
@@ -42169,13 +42169,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Visa",
   "title": "Director, Enterprise Data Products & Analytics",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--Enterprise-Data-Products---Analytics_REF091240W",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Foster City, CA, USA / San Mateo County, CA, USA / California, USA (bay area); 203800-326100 USD. Listed under Pismo (a Visa company). Check on Workday: posting date, and that the role is engineering leadership (enterprise data products) rather than analytics / corporate IT. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Foster City, CA, USA / San Mateo County, CA, USA / California, USA (bay area); 203800-326100 USD. Listed under Pismo (a Visa company). Check on Workday: posting date, and that the role is engineering leadership (enterprise data products) rather than analytics / corporate IT. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10. | Workday bot 2026-12-11 01:58Z: the form requires two consents only you can give - 'I agree that Visa may reach out to me via SMS ...' and 'Visa may use automated tools such as AI to support review of your application ...'. Your answers so far are saved on Visa's Workday; open it, answer those two and submit.",
   "id": "df7e99455682",
   "added": "2026-12-10T19:43:29Z",
   "sent": []
