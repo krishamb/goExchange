@@ -44497,5 +44497,57 @@
   "id": "57b0e00d9ed1",
   "added": "2026-12-11T12:56:05Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Arcfront",
+  "title": "General Manager, Frontier AI Labs",
+  "url": "https://jobs.ashbyhq.com/Arcfront/2ddde0cb-c6de-476e-a73e-4604d2e960cf",
+  "dropped": "2026-12-11 hourly 1211af: business GM leading an industry line of the Enterprise team (not an engineering role); on-site SF",
+  "id": "77a01744b9d6",
+  "added": "2026-12-11T13:55:41Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "insitro",
+  "title": "Lead Automation Engineer",
+  "url": "https://jobs.ashbyhq.com/insitro/b58226ad-28b3-431f-816b-e9e2ad955b11",
+  "dropped": "2026-12-11 hourly 1211af: lab automation (liquid-handling methods, instrument IQ/OQ/PQ, device drivers) - outside the target software roles",
+  "id": "cce09b775a8e",
+  "added": "2026-12-11T13:55:41Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Salesforce",
+  "title": "VP, Head of Engineering, Listen Labs",
+  "url": "https://www.builtinsf.com/job/vp-head-engineering-listen-labs/13188667",
+  "pay": "$257,500-$496,400",
+  "location": "San Francisco, CA",
+  "dropped": "2026-12-11 hourly 1211af: held - Salesforce is at the 10-per-company limit (5 applied + 1 in the Workday run + 5 listed); swap in only if the applicant lifts the limit or drops a listed Salesforce role",
+  "id": "4cefa12595e5",
+  "added": "2026-12-11T13:55:41Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Salesforce",
+  "title": "Senior Software Engineer (Managed Releases Team)",
+  "url": "https://www.builtinsf.com/job/senior-software-engineer-managed-releases-team/13188632",
+  "pay": "$148,500-$246,000",
+  "location": "San Francisco, CA",
+  "dropped": "2026-12-11 hourly 1211af: held - Salesforce is at the 10-per-company limit",
+  "id": "32d1076278b0",
+  "added": "2026-12-11T13:55:41Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
