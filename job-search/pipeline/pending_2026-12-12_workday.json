@@ -2,9 +2,10 @@
  "created": "2026-12-11T02:06Z",
  "run_after": "2026-12-12T02:05:27Z",
  "why": "myworkdayjobs.com paused 24 h after a 429 from wexinc.wd5 on a hand-made cxs posting-date lookup made during the bot run (2026-12-11T02:04:53Z)",
- "batch": "<SC>/wd_batch_1211a.json (17 direct links, no searches): WEX Inc Sr. Director (draft at Review), LPL, CareSource, Verily, Green Dot, General Motors, Adobe, Unity, ServiceTitan, WellSky, Revvity, Thermo Fisher, Empower, RTX, Snap (last) + Credit Acceptance Director of Software Engineering (Bay Area) and Snap Director, ML & AI Platform Engineering (24-hour leadership lane)",
+ "batch": "<SC>/wd_batch_1211a.json (28 direct links, no searches; Snap last): the 15 parked Apply Myself roles, Credit Acceptance + Snap Director (leadership lane), 11 Dice-lane roles (GM x4, Cadence, Comcast, GSK x2, Qualys, Revvity, Unity)",
  "steps": [
   "run wd_batch_1211a.json first: direct links only, NO hand-made API lookups while it runs (RULES.md 2026-12-11 lesson); judge the 14-day rule from the row notes' posting dates (all 2026-12-02..06: still inside 14 days until 2026-12-16)",
+  "the batch is long (28): watch for the first 429 and stop there; split the rest into the next day if needed",
   "Visa is out of the batch: its form needs the applicant's SMS and AI-review consents (Apply Myself)",
   "CVS Health (4 roles) stay with the applicant (attestation)",
   "then, only if no refusal: at most 3 single-role lookups (Capital One R1007367, Salesforce JR371363, OneSource Virtual)",
