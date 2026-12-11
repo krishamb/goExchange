@@ -19994,14 +19994,16 @@
    "via": "cloud_greenhouse (ventureloop member feed)",
    "dates": [
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
    "roles": [
     "Forward Deployed Engineer",
     "Engineering Manager, Control Plane",
-    "Engineering Manager"
+    "Engineering Manager",
+    "Director, Production Engineering"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-10-19; rejected 2026-12-08 (Engineering Manager): Tailscale (Greenhouse) email 9:45 AM PT: moving forward with other candidates",
    "rejected": true
   },
@@ -30902,6 +30904,17 @@
     "Executive Director, Engineering - AA"
    ],
    "via": "applicant (Allergan Aesthetics, R00150612), confirmation 2026-12-10 10:46 PM PT"
+  },
+  "dashlane": {
+   "name": "Dashlane",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 2,
+   "roles": [
+    "Senior Fullstack AI Engineer",
+    "Staff Fullstack AI Engineer"
+   ]
   }
  }
 }
