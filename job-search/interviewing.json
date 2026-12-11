@@ -400,6 +400,15 @@
    "since": "2026-12-11",
    "evidence": "interview invitation (Senior Full Stack Software Engineer): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-11 10:51 AM PT; Kaon was Echo Neurotechnologies, applied by the bot 2026-12-08); the applicant picks the times.; 2026-12-11 ~11:4x AM PT: the applicant entered availability and asked the recruiter about remote/hybrid, compensation and leadership scope",
    "next": "recruiter to confirm a time"
+  },
+  {
+   "company": "NVIDIA",
+   "aliases": [
+    "nvidia"
+   ],
+   "since": "2026-12-11",
+   "evidence": "interview invitation (Principal Software Engineer - Employee Productivity, JR2021643): NVIDIA recruiting coordinator email 2026-12-11 1:43 PM PT with a self-scheduling link; the team wants the initial round done by 2026-12-15; the applicant picks the time.",
+   "next": "applicant to book via the scheduling link (by 2026-12-15)"
   }
  ]
 }
