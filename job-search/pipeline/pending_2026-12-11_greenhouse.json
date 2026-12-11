@@ -10,6 +10,7 @@
  "notes": [
   "WWR 2026-12-10: Pinterest 'Staff Software Engineer, App Promotion' (remote US): resolve the job id on boards-api (board pinterest), check first_published within 14 days and Pinterest's 45-day count before the bot.",
   "Built In 2026-12-10: Toast 'Staff Software Engineer' (remote US, $193K-$309K, posted 2026-12-10): find the new job id on boards-api (board toast; the 11-24 'Staff Software Engineer' 8395666 is Remote - Canada, not this one), then the bot.",
-  "GitLab 'Senior Backend Engineer' (Remote US, $139-235K, Built In 2026-12-11): find the US posting's job id on boards-api (board gitlab; not 8955472002 UK or 8955480002 Poland), then the bot (GitLab 6 of 10)"
+  "GitLab 'Senior Backend Engineer' (Remote US, $139-235K, Built In 2026-12-11): find the US posting's job id on boards-api (board gitlab; not 8955472002 UK or 8955480002 Poland), then the bot (GitLab 6 of 10)",
+  "Later 'Senior Engineer (Product)' (Built In 2026-12-11, remote): find the job id on boards-api (board later; the gate will refuse it in the sweep because the bot_hold row exists), confirm US remote, then the bot. Same for GitLab and Toast: resolve by hand from the new raw file, update the row url, then batch."
  ]
 }

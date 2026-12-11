@@ -43138,5 +43138,30 @@
   "added": "2026-12-11T01:56:25Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "company": "66degrees",
+  "title": "Application Development Architect",
+  "url": "https://builtin.com/job/application-development-architect/13169947",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "dropped": "2026-12-10 hourly 1210as: consulting firm (Google Cloud services partner)",
+  "note": "Posted 2026-12-11 (Built In)",
+  "id": "4cb123ff2cca",
+  "added": "2026-12-11T02:55:55Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "Later",
+  "title": "Senior Engineer (Product)",
+  "url": "",
+  "ats": "greenhouse",
+  "route": "bot_hold",
+  "note": "Posted 2026-12-11 (Built In); Remote; pay not stated. Later's Greenhouse board (later) did not have this posting in the morning sweep: resolve its job id on boards-api after 2026-12-11T12:15Z, check the location is US remote, then the bot. Built In: https://builtin.com/job/senior-engineer-product/13169138. Source: hourly Built In run bi1210as.",
+  "id": "6a0c59b9c944",
+  "added": "2026-12-11T02:55:55Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
