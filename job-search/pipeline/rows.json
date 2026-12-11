@@ -44813,7 +44813,9 @@
   "note": "Posted 2026-12-11 (Built In). Principal software engineer at a pet-health / pet-insurance holding company (insurer: remote only, which this is). Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ak.",
   "id": "05b7352ad6ae",
   "added": "2026-12-11T17:55:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44827,7 +44829,9 @@
   "note": "Posted 2026-12-11 (Built In SF). Leadership: hands-on director who drives the technology roadmap and builds the team (MEAN stack SaaS). In office in San Francisco (Bay Area). Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ak.",
   "id": "c2eb91152e4a",
   "added": "2026-12-11T17:55:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44891,7 +44895,9 @@
   "note": "Posted 2026-12-11 (Built In). Principal engineer, IRIS Software Group North America; remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211al.",
   "id": "c128a5f95ab2",
   "added": "2026-12-11T18:55:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44905,7 +44911,9 @@
   "note": "Posted 2026-12-11 (Built In). Lead full-stack developer building AI features for Leidos's commercial products; remote allowed (Reston HQ preferred, some travel); no clearance stated; 8+ years. Leidos applies through Workday (paused until 6:05 PM PT): apply via Built In's link. Hourly sweep 1211al.",
   "id": "b191cd42860b",
   "added": "2026-12-11T18:55:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44919,7 +44927,9 @@
   "note": "Posted 2026-12-11 (Built In SF). Senior backend engineer on Aladdin (VP is BlackRock's corporate rank). Financial firm in the Bay Area: allowed. BlackRock applies through Workday (paused until 6:05 PM PT): apply via Built In's link. Hourly sweep 1211al.",
   "id": "f422ef63a68e",
   "added": "2026-12-11T18:55:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44935,6 +44945,24 @@
   "note": "Posted 2026-12-10 (iCIMS datePosted). Director of Engineering, Search (people manager, reports to VP Engineering, AI; 12+ yrs). iCIMS: no bot. Found via the Accel Getro board, VC lane 2026-12-11.",
   "id": "bf291614a1ed",
   "added": "2026-12-11T19:05:40Z",
+  "sent": [
+   "2026-12-11T19:13:24Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Mapbox",
+  "title": "Director of Engineering, Platform Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Mapbox/b5d38a17-82ca-4fcd-b454-939709e3ec72",
+  "location": "Remote (US): Ashby location 'Mapbox US'; posting tagged #LI-Remote ('work comfortably from home or periodically from an office')",
+  "pay": "$290,000 - $330,000 base for most US locations (5-10% higher in high-cost US locations)",
+  "posted": "2026-12-09T20:04Z (Ashby publishedAt)",
+  "level": "director",
+  "note": "Posted 2026-12-09 (employer ATS: Ashby publishedAt). Posted 2026-12-09 (Ashby publishedAt 2026-12-09T20:04Z; in the saved sweeps a1211ak 17:54Z and a1211al 18:54Z, Ashby board read once ~19:06Z: open). Single-threaded owner of Mapbox's Platform Infrastructure org: cloud services / AWS architecture and cost, developer tools and CI/CD, data-platform tooling for AI/ML, identity + authentication, developer console and onboarding, billing and payments (metering, invoicing, pricing), app security, service SLAs and incident response; owns the platform P&L. Asks 10+ yrs software development and 8+ yrs management incl. cloud platform teams, plus experience leading security, billing and developer-tools functions. Broad platform leadership, not an SRE/DevOps-only or security-only role. Missed by the hourly sweeps: location 'Mapbox US' with no workplace type, and the #LI-Remote tag sits past the 6000-character text cut harvest.py keeps. gates.allow OK (GATES_NO_CAP=1); 1 prior Mapbox application (Senior AI Engineer, MapGPT). Leadership lane 2026-12-11. Source: leadership lane 2026-12-11.",
+  "apply_url": "",
+  "id": "370cbb6988dd",
+  "added": "2026-12-11T19:13:07Z",
   "sent": []
  }
 ]

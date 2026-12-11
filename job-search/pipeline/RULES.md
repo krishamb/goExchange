@@ -614,3 +614,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   bi_match, company_list, ext_apply), so keep only the newest 2 a1*_raw.json and h1*_raw.json (the hourly template now prunes
   after each run) and delete per-day lane caches (lanes/vc*_data) once the day's lane is routed. A raw cut short by a full disk
   is invalid JSON: delete it so an older valid raw becomes the newest.
+- 2026-12-11 leadership lane: harvest.py misses (a) "remote" stated only past the 6,000-character text cut (Mapbox Director of
+  Engineering, Platform Infrastructure: Ashby location "Mapbox US", #LI-Remote at the end) and (b) an on-site Bay Area option stated
+  only in the text (Snowflake EM Data Lake: location Bellevue, text offers Menlo Park). The title filter's "verification" word also
+  drops software teams such as Twilio Verify. Not fixed yet: the daily leadership lane re-reads these by hand.

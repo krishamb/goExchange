@@ -374,5 +374,11 @@
   "code": 406,
   "at": "2026-12-11T18:59:08Z",
   "note": "leadership lane 20261211: Align careers listing"
+ },
+ "www.workable.com": {
+  "until": 1797102724.1963346,
+  "code": 429,
+  "at": "2026-12-11T19:12:04Z",
+  "note": "builtin lane 20261211 employer posting lookup: 429 on https://www.workable.com/api/accounts/550255?details=true"
  }
 }
