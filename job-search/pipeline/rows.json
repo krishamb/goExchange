@@ -43024,5 +43024,67 @@
   "added": "2026-12-10T23:54:50Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "snaplogic",
+  "title": "Cloud Platform Architect",
+  "url": "https://jobs.lever.co/snaplogic/7e16d3cb-a3a2-46e5-9e88-4d92a1c8f11b",
+  "apply_url": "https://jobs.lever.co/snaplogic/7e16d3cb-a3a2-46e5-9e88-4d92a1c8f11b/apply",
+  "note": "Posted 2026-12-11 (lever); location as posted; pay not stated.  Source: hourly 1210aq.",
+  "id": "518e5d4afafd",
+  "added": "2026-12-11T00:56:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Overjet",
+  "title": "Staff Software Engineer, Agentic Platform",
+  "url": "https://jobs.ashbyhq.com/Overjet/fdd0379c-fd5a-4222-99ca-3fe827285c15",
+  "apply_url": "https://jobs.ashbyhq.com/Overjet/fdd0379c-fd5a-4222-99ca-3fe827285c15/application",
+  "note": "Posted 2026-12-10 (ashby); location as posted; pay not stated.  Source: hourly 1210aq.",
+  "id": "b8805ebf982d",
+  "added": "2026-12-11T00:56:27Z",
+  "sent": []
+ },
+ {
+  "company": "foundry-robotics",
+  "title": "Data Engine Lead",
+  "url": "https://jobs.ashbyhq.com/foundry-robotics/d30b35bc-8a75-4b2c-b47e-3bad50c6b545",
+  "ats": "ashby",
+  "route": "one_click",
+  "dropped": "2026-12-10 hourly 1210aq: robot data-collection operations (collection plans, operators, rigs), not software engineering",
+  "note": "Posted 2026-12-11 (ashby)",
+  "id": "a7b2d840d894",
+  "added": "2026-12-11T00:56:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "cerebras",
+  "title": "Metrology & Measurement Engineer",
+  "url": "https://jobs.ashbyhq.com/cerebras/8a1c924a-b838-45ee-8626-d594156e6852",
+  "ats": "ashby",
+  "route": "one_click",
+  "dropped": "2026-12-10 hourly 1210aq: hardware (metrology)",
+  "note": "Posted 2026-12-11 (ashby)",
+  "id": "e8f6d13a343a",
+  "added": "2026-12-11T00:56:27Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "GitLab",
+  "title": "Senior Backend Engineer",
+  "url": "",
+  "ats": "greenhouse",
+  "route": "bot_hold",
+  "note": "Posted 2026-12-11 (Built In); Remote (US); $139,200-$235,200. GitLab Greenhouse job id unknown: the morning sweep's two 'Senior Backend Engineer' postings are Remote UK (8955472002) and Remote Poland (8955480002); resolve the US one on boards-api after 2026-12-11T12:15Z (board gitlab), then the bot. Built In: https://builtin.com/job/senior-backend-engineer/13164475. Source: hourly Built In run bi1210aq.",
+  "id": "0fa82c1b782b",
+  "added": "2026-12-11T00:56:27Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
