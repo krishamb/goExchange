@@ -728,15 +728,17 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Forward Deployed Engineering Team Lead",
     "Engineering Director, AI Agents",
     "Forward Deployed Engineering (FDE) Lead, AMER",
     "Director, Data Engineering",
-    "Director, Machine Learning (Applied Research)"
+    "Director, Machine Learning (Applied Research)",
+    "Staff Software Engineer, AI Voice Agent"
    ],
    "status": "rejected 2026-10-23 (Forward Deployed Engineering Team Lead)"
   },
@@ -4097,12 +4099,14 @@
    "name": "Cedar",
    "dates": [
     "2026-10-09",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-10"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Sr. Software Engineer (Data & Integrations Engineering)",
-    "Engineering Manager - Kora"
+    "Engineering Manager - Kora",
+    "Staff Technical Lead - Agentic Dev"
    ],
    "status": "rejected 2026-12-07 (Engineering Manager - Kora): not moving forward"
   },
@@ -9034,7 +9038,7 @@
     "2026-12-03",
     "2026-12-10"
    ],
-   "count": 6,
+   "count": 7,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -9042,7 +9046,8 @@
     "Director of Engineering, Database Excellence",
     "Principal Engineer, Monetization Engineering",
     "Staff Backend Engineer, Database Automation (Go)",
-    "Staff Backend Engineer, Unified Search and Query API"
+    "Staff Backend Engineer, Unified Search and Query API",
+    "Senior Backend Engineer"
    ],
    "status": "rejected 2026-10-01 (Staff Enterprise Architect): reviewed application; decided not to move forward; rejected 2026-11-04 (Staff Backend Engineer, AMER): Greenhouse email: position no longer available, other applications chosen; closed 2026-11-17 (Distinguished Engineer, Core DevOps): position no longer available - GitLab closed the role (shifting hiring priorities); not a rejection; rejected 2026-11-21 (Principal Engineer, Duo Agent Platform): Greenhouse email 8:59 AM PT: role filled, no longer available"
   },
@@ -14739,12 +14744,14 @@
     "2026-09-29",
     "2026-09-30",
     "2026-10-15",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Software Engineer",
-    "Senior Engineering Manager, Co-Intelligent Coaching"
+    "Senior Engineering Manager, Co-Intelligent Coaching",
+    "Senior Engineering Manager, Data Engineering"
    ],
    "status": "rejected 2026-10-09 (Engineering Manager, Infrastructure): thanked for consideration; not moving forward; rejected 2026-11-05 (Senior Engineering Manager - Member Experience): moving forward with different candidates; rejected 2026-12-05 (Senior Engineering Manager, Co-Intelligent Coaching): moving forward with different candidates | rejected 2026-12-10 (Staff Software Engineer): Omada Health email 1:45 PM PT, found another candidate"
   },
@@ -15658,12 +15665,14 @@
   "pelago": {
    "name": "Pelago",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-10"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Engineering Manager",
-    "AI Product Engineer"
+    "AI Product Engineer",
+    "Senior Engineering Manager"
    ]
   },
   "peloton": {
@@ -17374,12 +17383,15 @@
   "ridgeline": {
    "name": "Ridgeline",
    "dates": [
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-10"
    ],
-   "count": 1,
+   "count": 2,
    "note": "rejected (do not re-apply)",
    "rejected": true,
-   "roles": [],
+   "roles": [
+    "Staff Software Engineer, Migrations Engineering"
+   ],
    "status": "rejected 2026-10-01 (Staff Engineer - Portfolio Management (Order Generation)): after discussion, decided to pursue other candidates"
   },
   "rightway": {
@@ -17947,14 +17959,16 @@
     "2026-09-30",
     "2026-10-03",
     "2026-12-03",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-10"
    ],
-   "count": 5,
+   "count": 6,
    "rejected": "2026-10-06",
    "roles": [
     "Senior Staff Performance Engineer",
     "Staff Engineer, Compiler",
-    "Senior Engineer, Compiler"
+    "Senior Engineer, Compiler",
+    "Senior Software Engineer"
    ],
    "status": "rejected 2026-10-06 (Technical Director, Large-Scale AI Model Inferencing): team decided to move forward with other candidates; rejected 2026-10-12 (Staff Engineer, ML Profiling Tools): team decided to move forward with other candidates; rejected 2026-12-07 (Staff Engineer, Compiler): Greenhouse email 2:12 PM PT: moving forward with other candidates"
   },
@@ -20882,16 +20896,18 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-10"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Principal Software Engineer, Tech Lead, Retail",
     "Principal Machine Learning Engineer, Vision AI",
     "Staff Software Engineer, IQ",
     "Staff Software Engineer, Application Infrastructure",
     "Senior Software Engineer, Vision AI",
-    "Senior Software Engineer, Business Map"
+    "Senior Software Engineer, Business Map",
+    "Staff Software Engineer"
    ],
    "status": "rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-22 (Senior Manager, Software Engineering - Toast IQ)"
   },
@@ -21253,13 +21269,17 @@
    "dates": [
     "2026-09-29",
     "2026-12-05",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-10"
    ],
-   "count": 3,
+   "count": 6,
    "roles": [
     "Software Architect - Enterprise AI",
     "Staff Software Engineer, Backend",
-    "Architect, Software Engineering"
+    "Architect, Software Engineering",
+    "Senior Manager, Software Engineering, Ola",
+    "Staff Platform Engineer",
+    "Senior Platform Engineer"
    ],
    "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.",
    "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline."
@@ -29662,12 +29682,14 @@
   "endor": {
    "name": "Endor Labs",
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Platform Engineer - Infrastructure / MongoDB",
-    "Senior / Staff Backend Software Engineer"
+    "Senior / Staff Backend Software Engineer",
+    "Sr Data Engineer / Analyst"
    ]
   },
   "together": {
