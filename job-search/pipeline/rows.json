@@ -45570,5 +45570,29 @@
   "added": "2026-12-11T20:55:34Z",
   "sent": [],
   "dropped": "2026-12-11 hourly 1211an: federal contractor; Oracle DBA"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Unlearn",
+  "title": "Senior ML Platform Engineer (Databricks)",
+  "url": "https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b",
+  "apply_url": "https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; $200K \u2013 $240K \u2022 Offers Equity.  Source: hourly 1211ao.",
+  "id": "af5034af1d02",
+  "added": "2026-12-11T21:56:41Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Cisco",
+  "title": "Sr. Software Engineer",
+  "url": "https://builtin.com/job/sr-software-engineer/13200608",
+  "apply_url": "https://builtin.com/job/sr-software-engineer/13200608",
+  "dropped": "2026-12-11 hourly 1211ao: Plano / Austin / North Carolina (no Bay Area or remote option shown), and Cisco is at the 10-per-company limit",
+  "id": "56cc586eab83",
+  "added": "2026-12-11T21:56:41Z",
+  "sent": []
  }
 ]
