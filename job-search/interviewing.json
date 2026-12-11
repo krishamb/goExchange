@@ -388,6 +388,18 @@
    "since": "2026-12-10",
    "evidence": "interview invitation (Head of Engineering): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-10 7:15 PM PT); the applicant picks the times.; 2026-12-10 ~10:5x PM PT: the applicant replied to the recruiter's availability email.; 2026-12-11 8:40 AM PT: interview CONFIRMED for Fri 2026-12-11 12:00-12:15 PM PT (Head of Engineering, 15-minute recruiter screen; calendar invite sent; the recruiter asked for a reply confirming receipt)",
    "next": "2026-12-11 12:00-12:15 PM PT recruiter screen"
+  },
+  {
+   "company": "Kaon",
+   "aliases": [
+    "kaon",
+    "Echo Neurotechnologies",
+    "echo neurotechnologies",
+    "echo.bio"
+   ],
+   "since": "2026-12-11",
+   "evidence": "interview invitation (Senior Full Stack Software Engineer): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-11 10:51 AM PT; Kaon was Echo Neurotechnologies, applied by the bot 2026-12-08); the applicant picks the times.",
+   "next": "applicant to enter availability"
   }
  ]
 }
