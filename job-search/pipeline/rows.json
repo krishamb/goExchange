@@ -44549,5 +44549,31 @@
   "added": "2026-12-11T13:55:41Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "amplitude",
+  "title": "Staff Software Engineer (Developer Experience)",
+  "url": "https://jobs.ashbyhq.com/amplitude/a3332f8c-ad59-4693-b517-697b5030d521",
+  "apply_url": "https://jobs.ashbyhq.com/amplitude/a3332f8c-ad59-4693-b517-697b5030d521/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211ag.",
+  "id": "8af177e882e0",
+  "added": "2026-12-11T14:55:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Mat3ra",
+  "title": "Lead Software Engineer (Node.js)",
+  "url": "https://www.builtinsf.com/job/lead-software-engineer-node-js/13189419",
+  "apply_url": "https://www.builtinsf.com/job/lead-software-engineer-node-js/13189419",
+  "location": "Walnut Creek, CA (East Bay, in office)",
+  "pay": "$120,000-$180,000",
+  "note": "Posted 2026-12-11 (Built In SF). Materials / chemistry design software (3D/2D design apps, data infrastructure); senior engineers who move into leadership as the team grows. In office in Walnut Creek (Bay Area). Pay max $180K = floor. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ag.",
+  "id": "7193c75bb868",
+  "added": "2026-12-11T14:55:39Z",
+  "sent": []
  }
 ]
