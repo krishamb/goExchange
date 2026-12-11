@@ -30847,6 +30847,39 @@
     "Head of AI"
    ],
    "via": "applicant (Axial Search executive-search posting; client not named), confirmation 2026-12-10 10:27 PM PT"
+  },
+  "zafin": {
+   "name": "Zafin",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Technical Consulting"
+   ],
+   "via": "applicant, confirmation 2026-12-10 10:42 PM PT"
+  },
+  "osanni": {
+   "name": "Osanni",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director, Information Technology"
+   ],
+   "via": "applicant (Greenhouse), confirmation 2026-12-10 10:49 PM PT"
+  },
+  "abbvie": {
+   "name": "AbbVie",
+   "dates": [
+    "2026-12-10"
+   ],
+   "count": 1,
+   "roles": [
+    "Executive Director, Engineering - AA"
+   ],
+   "via": "applicant (Allergan Aesthetics, R00150612), confirmation 2026-12-10 10:46 PM PT"
   }
  }
 }
