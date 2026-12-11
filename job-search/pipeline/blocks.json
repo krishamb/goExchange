@@ -64,10 +64,11 @@
   "at": "2026-11-30T08:18:13Z"
  },
  "boards-api.greenhouse.io": {
-  "until": 1796991296.653265,
+  "until": 1796971912.4075675,
   "code": 429,
   "at": "2026-12-10T12:14:56Z",
-  "by": "yc_boards.py"
+  "by": "yc_boards.py",
+  "cleared": "2026-12-11T06:51Z: the applicant asked to run Greenhouse now; one probe (gitlab board) returned 200"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -361,5 +362,11 @@
   "code": 503,
   "at": "2026-12-10T18:59:56Z",
   "note": "ashlev lane 20261210: board-discovery list page refused (https://boldstart.vc/portfolio/)"
+ },
+ "hiringcafe.com": {
+  "until": 1797058053.1625679,
+  "code": 403,
+  "at": "2026-12-11T06:47:33Z",
+  "note": "lead24 lane 20261211 (leadership roles of the last day): Cloudflare 'Attention Required' 403 on POST https://hiringcafe.com/api/search-jobs (hiring.cafe 308-redirects there); host paused 24 h"
  }
 }
