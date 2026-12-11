@@ -618,3 +618,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Engineering, Platform Infrastructure: Ashby location "Mapbox US", #LI-Remote at the end) and (b) an on-site Bay Area option stated
   only in the text (Snowflake EM Data Lake: location Bellevue, text offers Menlo Park). The title filter's "verification" word also
   drops software teams such as Twilio Verify. Not fixed yet: the daily leadership lane re-reads these by hand.
+- 2026-12-11 Built In lane: gates false positives to fix with the applicant's OK only (NEVER_APPLY edits need it): the "paypal"
+  word blocks Parachute Health's "Paypals" team (listed for the applicant instead of the bot), and "cohere" blocks Cohere Health
+  (question still open with the applicant). builtin.py's title rule drops real leadership titles ("R&D", "Verification",
+  "VP of Application Development", "Full Stack Engineer 5"); the lane re-reads them by hand. Built In's "Dispatch (dispatch.io)"
+  needs an alias to match the listed Dispatch row. Added Ashby boards coalesce and oneapp.

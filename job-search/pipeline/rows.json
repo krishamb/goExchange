@@ -44964,5 +44964,170 @@
   "id": "370cbb6988dd",
   "added": "2026-12-11T19:13:07Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Acumatica",
+  "title": "VP of Application Development",
+  "url": "https://jobs.smartrecruiters.com/Acumatica/744000166040089",
+  "builtin_url": "https://builtin.com/job/vp-application-development/13020803",
+  "location": "Remote (US); Bellevue, WA listed",
+  "pay": "$240,000 - $320,000",
+  "posted": "2026-12-08",
+  "level": "exec",
+  "note": "Posted 2026-12-08 (smartrecruiters). Leadership. Employer posting: SmartRecruiters 744000166040089 (released 2026-12-08T17:58Z, remote: true; Built In card 13020803 dated it 2026-12-09). Leads multiple engineering teams building Acumatica's cloud ERP applications (project accounting, construction, professional services, payroll, field service), develops managers, drives AI-assisted engineering; 15+ yrs asked. builtin.py's title rule dropped it ('Application Development' has no engineering word); recovered on hand review. Product engineering at an ERP vendor, not corporate IT. Ledger: one earlier Acumatica application (VP, Data Engineering and Data Science; a different role). SmartRecruiters has no bot: apply on the employer page. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "id": "2a31e1a1c1f6",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Agilent Technologies",
+  "title": "Director, Software R&D & Modernization",
+  "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
+  "builtin_url": "https://builtin.com/job/director-software-r-d-modernization/13018422",
+  "location": "Remote (US); Wilmington, DE listed",
+  "pay": "$181,200 - $339,750",
+  "posted": "2026-12-09",
+  "level": "director",
+  "note": "Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
+  "apply_url": "",
+  "id": "70e06d9b34f6",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Twilio",
+  "title": "Senior Engineering Manager, Verification and Agent Platform",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8405820",
+  "builtin_url": "https://builtin.com/job/senior-engineering-manager-verification-and-agent-platform/13167650",
+  "location": "Remote - US",
+  "pay": "$211,920 - $280,530",
+  "posted": "2026-12-10",
+  "level": "manager",
+  "note": "Posted 2026-12-10 (greenhouse). Leadership. Matched offline in the saved Greenhouse sweep h1211b (board twilio, first published 2026-12-10, 'Remote - US'); Built In card 13167650 (2026-12-11). Text: 'This role will be remote and based in the USA'; no California / Bay Area exclusion (NOT_HERE clean). Verify (identity verification / OTP product) and Agent platform engineering teams. builtin.py's title rule dropped it on 'Verification' (a chip-verification word); recovered on hand review. Twilio count: 6 applied + 1 listed (Architect) -> this is the 8th, under 10. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "dropped": "2026-12-11: Greenhouse job 8405820 returns 404 (closed); the leadership lane saw the same",
+  "id": "c5e7dbb61acb",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "U.S. Financial Technology",
+  "title": "Software Development Lead",
+  "url": "https://careers-usfintech.icims.com/jobs/2760/software-development-lead/job",
+  "builtin_url": "https://builtin.com/job/software-development-lead/13081971",
+  "location": "US-Remote",
+  "pay": "$181,000 - $200,000",
+  "posted": "2026-12-10",
+  "level": "senior",
+  "note": "Posted 2026-12-10 (icims). Employer posting: iCIMS job ID 2026-2760 (US-Remote, Regular Full-Time). The iCIMS page shows no date (2760 is the newest id on the board); the date is Built In's (card 13081971, never screened by the hourly sweeps: found on a deep listing page). Lead developer on the UMBS mortgage-securitization platform (Fannie Mae / Freddie Mac); minimum 8 yrs; Java, REST, Cucumber. Fully remote, so the financial-institution rule is met. rows.json has an earlier, closed U.S. FinTech row (Principal, Software Development); this is a different role. iCIMS: no bot, apply on the employer page. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "id": "32ecc3995f39",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Capital One",
+  "title": "Full Stack Engineer 5",
+  "url": "https://www.capitalonecareers.com/job/san-jose/full-stack-engineer-5/1732/104306378032",
+  "builtin_url": "https://www.builtinsf.com/job/full-stack-engineer-5/12995065",
+  "location": "San Jose, CA / San Francisco, CA (McLean, VA and New York, NY also listed)",
+  "pay": "$250,800 - $286,200 (San Francisco / San Jose)",
+  "posted": "2026-12-07",
+  "level": "senior",
+  "note": "Posted 2026-12-07 (workday). workday. Req R1007013; Capital One's own capitalonecareers.com posting says 'Posted 12/07/2026'. Workday job link (from that page, not opened: Workday paused): https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Full-Stack-Engineer-5_R1007013-1. Bank: pick San Jose or San Francisco on the form (Bay Area only). Leads a portfolio of technology projects and a team of developers; at least 6 yrs software engineering, 3 yrs public cloud. 'Engineer 5' is level 5 (applicant rule 2026-10-16: level 5 and above). Built In SF card 12995065; builtin.py's title rule dropped it (no level word). Capital One count: 5 applied + 3 listed -> 9th, under 10. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
+  "apply_url": "",
+  "id": "5a5a50dacf0a",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Coalesce",
+  "title": "Senior Software Engineer, Agent Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Coalesce/ad7db3b7-2633-46a4-b664-ce0d36dc59a2",
+  "builtin_url": "https://builtin.com/job/senior-software-engineer-agent-infrastructure/13070145",
+  "location": "Remote - US",
+  "pay": "$160,000 - $200,000",
+  "posted": "2026-12-09",
+  "level": "senior",
+  "note": "Posted 2026-12-09 (ashby). Ashby board 'coalesce' (linked from coalesce.io/careers; not in boards.json): published 2026-12-09T18:23Z, Remote - US, full time. Built In names the company 'Coalesce Automation, Inc.'. Builds and runs the agent infrastructure (sandboxes) for Coalesce's data platform; 'a remote and culture-first company'. Built In card 13070145, never screened by the hourly sweeps. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "id": "14d5fdb83858",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "CAMP Systems International",
+  "title": "Senior Software Engineer - AI Solutions",
+  "url": "https://builtin.com/job/senior-software-engineer-ai-solutions/13066409",
+  "builtin_url": "https://builtin.com/job/senior-software-engineer-ai-solutions/13066409",
+  "location": "Remote (US)",
+  "pay": "not stated",
+  "posted": "2026-12-09",
+  "level": "senior",
+  "note": "Posted 2026-12-09 (builtin). Employer posting not resolved: campsystems.com/careers (one request) shows no job-board link, so apply through Built In's Apply (signed in). Built In card 13066409 (TELECOMMUTE, USA), never screened by the hourly sweeps. Aircraft compliance / health-management software (business aviation); AI solutions engineering; 5+ / 8+ yrs asked. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "id": "8fe7c8c79503",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Checkmate",
+  "title": "Senior Full Stack Engineer - Python & React JS",
+  "url": "https://builtin.com/job/senior-full-stack-engineer-python-react-js/13074146",
+  "builtin_url": "https://builtin.com/job/senior-full-stack-engineer-python-react-js/13074146",
+  "location": "Remote (US)",
+  "pay": "not stated",
+  "posted": "2026-12-09",
+  "level": "senior",
+  "note": "Posted 2026-12-09 (builtin). Built In lists 'Checkmate (itsacheckmate.com)'. The employer uses Workable (account 550255 embedded on itsacheckmate.com/careers); the Workable job link was not resolved because www.workable.com answered 429 to the one lookup (paused 24 h in blocks.json). Restaurant-tech platform (ordering integrations, AI phone / drive-thru ordering); Python + React full stack; 6+ yrs. Built In card 13074146, never screened by the hourly sweeps. Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11.",
+  "apply_url": "",
+  "id": "926c10a2dacf",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Parachute Health",
+  "title": "Senior Engineering Manager, Paypals",
+  "url": "https://job-boards.greenhouse.io/parachutehealth/jobs/5322209007",
+  "apply_url": "https://job-boards.greenhouse.io/parachutehealth/jobs/5322209007",
+  "location": "Remote (US)",
+  "pay": "$260,000-$290,000",
+  "note": "Posted 2026-12-09 (Greenhouse first published). Senior engineering manager for Parachute Health's 'Paypals' team. Listed for you rather than sent to the bot: the never-apply list's 'paypal' word matches this team name and blocks the bot, but the employer is Parachute Health, not PayPal. One earlier Parachute Health application (Senior EM, Clinical; a different team). Source: Built In lane 2026-12-11.",
+  "id": "d0cad77b7a3a",
+  "added": "2026-12-11T19:18:01Z",
+  "sent": [
+   "2026-12-11T19:18:23Z"
+  ]
  }
 ]
