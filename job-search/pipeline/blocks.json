@@ -368,5 +368,11 @@
   "code": 403,
   "at": "2026-12-11T06:47:33Z",
   "note": "lead24 lane 20261211 (leadership roles of the last day): Cloudflare 'Attention Required' 403 on POST https://hiringcafe.com/api/search-jobs (hiring.cafe 308-redirects there); host paused 24 h"
+ },
+ "jobs.aligntech.com": {
+  "until": 1797101948.965493,
+  "code": 406,
+  "at": "2026-12-11T18:59:08Z",
+  "note": "leadership lane 20261211: Align careers listing"
  }
 }
