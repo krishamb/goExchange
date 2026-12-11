@@ -3397,7 +3397,7 @@
     "Staff Software Engineer, Canvas Logic & Execution",
     "Staff Software Engineer, Messaging Experience"
    ],
-   "status": "rejected 2026-10-05 (Staff Machine Learning Engineer, ML Platform): decided not to move forward with application; rejected 2026-12-08 (Senior Engineering Manager, Messaging Experience): Braze email 6:15 AM PT: position filled"
+   "status": "rejected 2026-10-05 (Staff Machine Learning Engineer, ML Platform): decided not to move forward with application; rejected 2026-12-08 (Senior Engineering Manager, Messaging Experience): Braze email 6:15 AM PT: position filled | rejected 2026-12-11 (Staff Software Engineer, Messaging Experience): Braze email 2:15 PM PT, not moving forward"
   },
   "brellium": {
    "name": "Brellium",
@@ -5499,7 +5499,8 @@
     "Senior Software Engineer, Backend (AI Agent)",
     "AI Growth Engineer",
     "Growth Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-11 (Growth Engineer): Cresta email 2:00 PM PT, position filled | rejected 2026-12-11 (AI Growth Engineer): Cresta email 2:00 PM PT, position filled"
   },
   "crexi": {
    "name": "Crexi",
@@ -26412,12 +26413,14 @@
    "name": "Raya",
    "dates": [
     "2026-11-05",
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-11"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Engineering Manager, Recommender Systems",
-    "Senior Server Engineer, Foundations"
+    "Senior Server Engineer, Foundations",
+    "Senior Backend Engineer, Core Engagement"
    ]
   },
   "prosper": {
