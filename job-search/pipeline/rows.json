@@ -44046,13 +44046,13 @@
   "apply_url": ""
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Stability AI",
   "title": "Senior Full Stack Engineer, Visual Research Product",
   "url": "https://job-boards.eu.greenhouse.io/stabilityai/jobs/5055166101",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (greenhouse); location as posted; $136,500 \u2013 $214,500.  Source: senior 30-hour re-screen (Greenhouse).",
+  "note": "Posted 2026-12-10 (greenhouse); location as posted; $136,500 \u2013 $214,500.  Source: senior 30-hour re-screen (Greenhouse). | Greenhouse bot 2026-12-11: the form requires answers only you can give - 'Which of these have you done in production? (select all)', 'What kinds of AI or ML models have you integrated into a production application? (select all)', and 2-3 sentence answers about an AI/ML model you integrated into a production app (image or video models especially welcome) and a prototype you turned into a daily-use product. Apply on Stability AI's Greenhouse page.",
   "id": "258214a1e53e",
   "added": "2026-12-11T06:55:29Z",
   "sent": []
