@@ -44675,5 +44675,32 @@
   "id": "21c2ddfe7802",
   "added": "2026-12-11T15:57:12Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "TRM Labs",
+  "title": "Engineering Manager, Product Engineering",
+  "url": "https://jobs.ashbyhq.com/trm-labs/adff00fa-00ab-4540-ab58-ba1ea017fff4",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (employer ATS); remote (remote (US)); pay not stated; found on wwr.",
+  "feed_page": "https://weworkremotely.com/remote-jobs/trm-labs-engineering-manager-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "id": "15b25ea5f00a",
+  "added": "2026-12-11T16:55:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Fetch",
+  "title": "Senior Engineering Manager, Surfaces",
+  "url": "https://builtin.com/job/senior-engineering-manager-surfaces/13192053",
+  "apply_url": "https://builtin.com/job/senior-engineering-manager-surfaces/13192053",
+  "location": "Remote (US)",
+  "pay": "$212,045-$249,465",
+  "note": "Posted 2026-12-11 (Built In). Leadership: engineering manager for Fetch's consumer surfaces (rewards app). Remote US. Fetch count: 1 prior (Oct 22). Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ai.",
+  "id": "53d0d2766424",
+  "added": "2026-12-11T16:56:20Z",
+  "sent": []
  }
 ]

@@ -609,3 +609,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   not in the applicant's never-apply list.
 - 2026-12-11: codewait.sh tracks served security codes per batch log ("<log basename>:<tag>" lines in gh_served.txt); a tag
   re-queued in a new batch is served again for that batch (Afresh missed two codes because the old list was keyed by tag only).
+- 2026-12-11 ~16:54Z: the session disk filled up (16 GB in the scratchpad): every hourly harvest wrote a ~260 MB Ashby/Lever
+  raw file and a ~310 MB Greenhouse raw, and nothing deleted them. All readers use only the newest raw per kind (rows.posted,
+  bi_match, company_list, ext_apply), so keep only the newest 2 a1*_raw.json and h1*_raw.json (the hourly template now prunes
+  after each run) and delete per-day lane caches (lanes/vc*_data) once the day's lane is routed. A raw cut short by a full disk
+  is invalid JSON: delete it so an older valid raw becomes the newest.
