@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-10T19:52:38Z",
+ "updated": "2026-12-11T03:52Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -378,6 +378,15 @@
    ],
    "since": "2026-12-08",
    "evidence": "interview invitation (Software Engineer, Machine Learning Platform; Emeryville, applied Oct 16): Profluent's talent partner asked for a 30-min interview (45 min on the calendar) via a Greenhouse self-scheduling link (email 2026-12-08 3:21 PM PT); the applicant picks the time.; 2026-12-08 4:54 PM PT: the applicant booked it - interview Thu Dec 17, 12:30-1:00 PM PT (calendar invitation from Profluent's talent partner)"
+  },
+  {
+   "company": "Sapience AI Corporation",
+   "aliases": [
+    "sapience",
+    "Sapience AI"
+   ],
+   "since": "2026-12-10",
+   "evidence": "interview invitation (Head of Engineering): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-10 7:15 PM PT); the applicant picks the times."
   }
  ]
 }
