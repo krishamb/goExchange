@@ -43163,5 +43163,29 @@
   "added": "2026-12-11T02:55:55Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "company": "SailPoint",
+  "title": "Manager, Engineering",
+  "url": "https://builtin.com/job/manager-engineering/13171388",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-11 (Built In); remote (US); $140500-236826. SailPoint applies through Workday (sailpoint.wd1): the Workday bot can take it after the 2026-12-12T02:05Z pause if its job link is found; the posting says interviews are in person. Source: hourly Built In run bi1210at.",
+  "id": "d844ab0417ee",
+  "added": "2026-12-11T03:55:24Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "company": "Kinomatic",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/13173331",
+  "ats": "builtin",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-11 (Built In); remote (US); $145000-196000. Source: hourly Built In run bi1210at.",
+  "id": "5d5df7e07c21",
+  "added": "2026-12-11T03:55:24Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
