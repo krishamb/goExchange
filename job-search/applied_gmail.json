@@ -573,13 +573,15 @@
     "2026-09-30",
     "2026-10-16",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-10"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Forward Deployed Engineer",
     "Founding Senior Manager, Forward Deployed Engineering",
-    "Sr. Backend Engineer, Ordering"
+    "Sr. Backend Engineer, Ordering",
+    "Director, Forward Deployed Engineering"
    ],
    "status": "closed 2026-10-30 (Staff Data Engineer, Analytics): position filled (not a rejection of the applicant)",
    "via": "gmail confirmations (Greenhouse) 2026-12-02 8:10 and 8:26 AM PT"
@@ -9801,11 +9803,13 @@
   "hearst": {
    "name": "Hearst (Zynx Health)",
    "dates": [
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Manager, Software Development"
+    "Senior Manager, Software Development",
+    "Staff Machine Learning Engineer"
    ],
    "status": "rejected 2026-12-08 (Principal Architect): Hearst careers email 8:16 AM PT: not moving forward",
    "rejected": true
