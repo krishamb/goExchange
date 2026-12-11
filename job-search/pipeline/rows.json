@@ -44455,5 +44455,47 @@
   "sent": [
    "2026-12-11T07:59:05Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Supplier.io",
+  "title": "Director of Data Architecture",
+  "url": "https://builtin.com/job/director-data-architecture/13187547",
+  "apply_url": "https://builtin.com/job/director-data-architecture/13187547",
+  "location": "Remote (US / Canada)",
+  "pay": "",
+  "note": "Posted 2026-12-11 (Built In). Leadership: owns the multi-year data architecture strategy (warehouses, operational data stores). Remote. Employer board not in the saved sweeps; apply through Built In's link to the employer. Hourly sweep 1211ae.",
+  "id": "dcaebd45da56",
+  "added": "2026-12-11T12:56:05Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Fabric Health",
+  "title": "Senior Software Engineer, Virtual Care Platform",
+  "url": "https://builtin.com/job/senior-software-engineer-virtual-care-platform/13187540",
+  "apply_url": "https://builtin.com/job/senior-software-engineer-virtual-care-platform/13187540",
+  "location": "Remote (US / Canada)",
+  "pay": "",
+  "note": "Posted 2026-12-11 (Built In). Senior IC on the virtual care platform; remote. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ae.",
+  "id": "0a3831d66e2a",
+  "added": "2026-12-11T12:56:05Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "NVIDIA",
+  "title": "Senior Software Engineer Data Ingestion - AV and Software Infrastucture",
+  "url": "https://builtin.com/job/senior-software-engineer-data-ingestion-av-and-software-infrastucture/13187087",
+  "apply_url": "",
+  "location": "Santa Clara, CA (hybrid; also Redmond / New York)",
+  "pay": "$232,500-$442,000",
+  "note": "Posted 2026-12-11 (Built In). AV and Software Infrastructure data-ingestion platform (infrastructure, not autonomy / perception). 12+ years asked. #LI-Hybrid: Santa Clara option = Bay Area hybrid. NVIDIA applies through Workday (nvidia.wd5): resolve the req on NVIDIA's Workday search AFTER the 12-12 Workday bot run exits (no hand Workday requests during a run), then queue it for the Workday bot. Hourly sweep 1211ae.",
+  "id": "57b0e00d9ed1",
+  "added": "2026-12-11T12:56:05Z",
+  "sent": []
  }
 ]
