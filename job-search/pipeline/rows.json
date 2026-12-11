@@ -45129,5 +45129,38 @@
   "sent": [
    "2026-12-11T19:18:23Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Vera Whole Health",
+  "title": "Claims Data & Business Intelligence Director",
+  "url": "https://verawholehealth.wd1.myworkdayjobs.com/External/job/US---Remote/Claims-Data---Business-Intelligence-Director_M105938-2",
+  "location": "Remote (US)",
+  "pay": "not stated",
+  "posted": "2026-12-10 (Getro jobs.venrock.com createdAt; Workday date not checked: myworkdayjobs.com paused until 2026-12-12T02:05Z)",
+  "level": "Director",
+  "note": "workday (req M105938-2). Claims-data and business-intelligence leadership at a health-benefits company; listed on Getro (Venrock) as Castlight Health, now part of Vera Whole Health. Getro carries no description: on Workday after the pause, confirm the posting date (on or after 2026-11-27), that the role leads data engineering / BI platform work rather than reporting-only analytics or corporate IT, and the pay. Source: VC lane 2026-12-11.",
+  "apply_url": "",
+  "dropped": "2026-12-11 VC lane: claims-data and business-intelligence director at a health-benefits company (BI / reporting leadership, no description on Getro) - BI role, not engineering; held unless the posting shows data-platform engineering",
+  "id": "08b6a4f3c5be",
+  "added": "2026-12-11T19:47:39Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Zoom",
+  "title": "Anti-Fraud Tech Lead",
+  "url": "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1",
+  "location": "San Jose, CA (Bay Area; Getro shows on-site)",
+  "pay": "not stated",
+  "posted": "2026-12-10 (Getro talent.emcap.com createdAt; Workday date not checked: myworkdayjobs.com paused until 2026-12-12T02:05Z)",
+  "level": "senior",
+  "note": "Posted 2026-12-10 (Getro createdAt; confirm the Workday date). workday (req R19890-1). Technical lead for Zoom's anti-fraud engineering (fraud engineering roles have been listed before, e.g. Plaid Staff ML Engineer - Fraud, Expedia VP Engineering - Fraud & Risk). Getro carries no description: on Workday after the pause, confirm the posting date (on or after 2026-11-27), that it is an engineering lead rather than a security-only or fraud-operations analyst role, the pay and the on-site / hybrid terms. Source: VC lane 2026-12-11. Before queueing for the Workday bot: read the posting once the 12-12 run exits (engineering lead, not security-only / fraud operations; pay; on-site terms). Source: VC lane 2026-12-11.",
+  "apply_url": "",
+  "id": "e758b005dfd9",
+  "added": "2026-12-11T19:47:39Z",
+  "sent": []
  }
 ]

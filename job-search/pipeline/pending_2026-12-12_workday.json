@@ -11,6 +11,7 @@
   "then, only if no refusal: at most 3 single-role lookups (Capital One R1007367, Salesforce JR371363, OneSource Virtual)",
   "optional single lookup if no refusal: SailPoint 'Manager, Engineering' (remote, $140.5K-$236.8K, Built In 2026-12-11; sailpoint.wd1) - it is on Apply Myself until then",
   "optional single lookup if no refusal: Equinix 'Senior Director Applied Machine Learning' (Redwood City; LinkedIn 2026-12-10; equinix.wd1, account exists)",
-  "optional single lookup if no refusal: NVIDIA 'Senior Software Engineer Data Ingestion - AV and Software Infrastucture' (Santa Clara hybrid, $232.5K-$442K, Built In 2026-12-11; nvidia.wd5; row bot_hold) - after the run exits, then queue it for the Workday bot"
+  "optional single lookup if no refusal: NVIDIA 'Senior Software Engineer Data Ingestion - AV and Software Infrastucture' (Santa Clara hybrid, $232.5K-$442K, Built In 2026-12-11; nvidia.wd5; row bot_hold) - after the run exits, then queue it for the Workday bot",
+  "optional single lookup if no refusal (after the run): Zoom 'Anti-Fraud Tech Lead' R19890-1 (San Jose; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1): confirm engineering lead + posting date >= 2026-11-27, then queue it for the Workday bot (row bot_hold)"
  ]
 }
