@@ -44702,5 +44702,43 @@
   "id": "53d0d2766424",
   "added": "2026-12-11T16:56:20Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "1password",
+  "title": "Senior Developer, Developer Ecosystems",
+  "url": "https://jobs.ashbyhq.com/1password/7cc29a43-a6ac-46f5-8cfd-c090f23b3289",
+  "apply_url": "https://jobs.ashbyhq.com/1password/7cc29a43-a6ac-46f5-8cfd-c090f23b3289/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211aj.",
+  "id": "76a511b58c17",
+  "added": "2026-12-11T16:58:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "temporal",
+  "title": "Manager, Platform Architecture",
+  "url": "https://jobs.ashbyhq.com/temporal/b69a5cca-fc99-40a0-92f8-6f8616369a8e",
+  "apply_url": "https://jobs.ashbyhq.com/temporal/b69a5cca-fc99-40a0-92f8-6f8616369a8e/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; $165,200 \u2013 $216,825 \u2022 Offers Equity \u2022 $70,800 \u2013 $92,925 Commission.  Source: hourly 1211aj.",
+  "id": "b14130eb0451",
+  "added": "2026-12-11T16:58:26Z",
+  "sent": [],
+  "dropped": "2026-12-11 hourly 1211aj: manager of the customer-facing Technical Services (platform architects for customers) team - customer-facing, excluded"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "modal",
+  "title": "Applied AI Architect",
+  "url": "https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa",
+  "apply_url": "https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa/application",
+  "note": "Posted 2026-12-07 (ashby); location as posted; $200K \u2013 $280K \u2022 Offers Equity.  Source: hourly 1211aj.",
+  "id": "0cdff6e16547",
+  "added": "2026-12-11T16:58:26Z",
+  "sent": [],
+  "dropped": "2026-12-11 hourly 1211aj: pre-sales technical counterpart to enterprise account executives (technical sales) - customer-facing, excluded"
  }
 ]
