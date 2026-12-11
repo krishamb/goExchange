@@ -1024,7 +1024,10 @@
 "nextroll",
 "pinwheelapi",
 "translucent",
-"trovohealth"
+"trovohealth",
+"hanwhadatacenters",
+"patientpoint",
+"ialtaholdings"
 ],
 "ashby": [
 "0g",
@@ -3037,7 +3040,9 @@
 "orbit",
 "freed",
 "windborne-systems",
-"wirescreen"
+"wirescreen",
+"epsilonasi",
+"taskray"
 ],
 "lever": [
 "1inch",
@@ -3433,6 +3438,9 @@
 "weride",
 "ltaresearch",
 "rapidai",
-"coalfire"
+"coalfire",
+"zeta",
+"serverfarm",
+"txse"
 ]
 }
