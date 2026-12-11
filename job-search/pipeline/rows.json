@@ -44764,5 +44764,83 @@
   "id": "ada415580edc",
   "added": "2026-12-11T17:53:35Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "temporal",
+  "title": "Senior Software Engineer, AI Foundations - Agent Optimization",
+  "url": "https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148",
+  "apply_url": "https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; $140.8K \u2013 $231K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly 1211ak.",
+  "id": "5460466e5683",
+  "added": "2026-12-11T17:55:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "handshake",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
+  "apply_url": "https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad/application",
+  "note": "Posted 2026-12-11 (ashby); location as posted; $180K \u2013 $210K \u2022 Offers Equity.  Source: hourly 1211ak.",
+  "id": "4726bebe8c0c",
+  "added": "2026-12-11T17:55:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "pivotal-health",
+  "title": "Staff Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
+  "apply_url": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8/application",
+  "note": "Posted 2026-12-08 (ashby); location as posted; $190K \u2013 $205K \u2022 Offers Equity.  Source: hourly 1211ak.",
+  "id": "12c68bdbabb5",
+  "added": "2026-12-11T17:55:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Independence Pet Holdings",
+  "title": "Software Engineer - Principal",
+  "url": "https://builtin.com/job/software-engineer-principal/13194558",
+  "apply_url": "https://builtin.com/job/software-engineer-principal/13194558",
+  "location": "Remote (US)",
+  "pay": "$173,127-$230,836",
+  "note": "Posted 2026-12-11 (Built In). Principal software engineer at a pet-health / pet-insurance holding company (insurer: remote only, which this is). Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ak.",
+  "id": "05b7352ad6ae",
+  "added": "2026-12-11T17:55:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "MakerSights",
+  "title": "Director of Engineering - SaaS and MEAN stack (hands-on)",
+  "url": "https://www.builtinsf.com/job/director-engineering-saas-and-mean-stack-hands-required/13194227",
+  "apply_url": "https://www.builtinsf.com/job/director-engineering-saas-and-mean-stack-hands-required/13194227",
+  "location": "San Francisco, CA (in office)",
+  "pay": "",
+  "note": "Posted 2026-12-11 (Built In SF). Leadership: hands-on director who drives the technology roadmap and builds the team (MEAN stack SaaS). In office in San Francisco (Bay Area). Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ak.",
+  "id": "c2eb91152e4a",
+  "added": "2026-12-11T17:55:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "City of Hope",
+  "title": "Senior Data Intelligence Developer - Remote",
+  "url": "https://himalayas.app/companies/city-of-hope/jobs/senior-data-intelligence-developer-remote",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (himalayas); remote (remote (US)); pay not stated; found on himalayas. Apply from the feed page (no employer link found).",
+  "feed_page": "https://himalayas.app/companies/city-of-hope/jobs/senior-data-intelligence-developer-remote",
+  "dropped": "2026-12-11 hourly 1211ak: hospital data-intelligence / BI developer in the health system's IT organisation - IT / BI role, excluded",
+  "id": "d78952619b88",
+  "added": "2026-12-11T17:55:28Z",
+  "sent": []
  }
 ]
