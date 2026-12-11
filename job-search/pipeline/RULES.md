@@ -623,3 +623,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (question still open with the applicant). builtin.py's title rule drops real leadership titles ("R&D", "Verification",
   "VP of Application Development", "Full Stack Engineer 5"); the lane re-reads them by hand. Built In's "Dispatch (dispatch.io)"
   needs an alias to match the listed Dispatch row. Added Ashby boards coalesce and oneapp.
+- 2026-12-11 ashlev lane: 45 tier-1 Ashby/Lever boards added (from LastRound AI's public ATS company directory, CC-BY,
+  datahub.io; 2,546 new boards answered, only boards with US engineering roles in the window were added to keep the hourly raw
+  file small). The same directory lists 4,156 Greenhouse boards not in boards.json: pipeline/gh_directory_leads_20261211.json.
+  Probe them in small batches (boards-api, one per 3 s, stop at the first 429) on a day without a full Greenhouse sweep, and add
+  only boards with US engineering roles. harvest.py gaps seen: a bare "United States" Ashby location with no workplace type is read
+  as on-site (Raptive is remote); pay stated only past the 6,000-character text cut is missed (Chief, KPA); "degree may be
+  substituted for 8 years" counts as seniority (PingWind).
