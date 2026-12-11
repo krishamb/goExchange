@@ -604,3 +604,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-10 05:04Z (9 PM PT routine, Dec 9 PT): the one LinkedIn guest search allowed per 24 h (li.py li1209b, 24 h after
   the 05:01Z Dec 9 request) drew 429 on its first request -> www.linkedin.com paused 24 h again. LinkedIn guest search has
   now refused 3 of the last 5 daily attempts; treat LinkedIn as a bonus source, not a lane to count on.
+- 2026-12-11: BILL limits engineering applications to 3 per 90 days per candidate (BILL email 8:00 AM PT, "you've reached that limit");
+  BILL is in gates.APP_LIMIT until 2027-03-11 (drop it from there after that date). Employer-side limits like this go in APP_LIMIT,
+  not in the applicant's never-apply list.
+- 2026-12-11: codewait.sh tracks served security codes per batch log ("<log basename>:<tag>" lines in gh_served.txt); a tag
+  re-queued in a new batch is served again for that batch (Afresh missed two codes because the old list was keyed by tag only).
