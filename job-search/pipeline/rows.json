@@ -47077,5 +47077,44 @@
   "added": "2026-12-12T16:54:33Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Pinterest",
+  "title": "Staff Software Engineer, Edge",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-edge",
+  "note": "We Work Remotely 2026-12-12 (remote US).",
+  "dropped": "Pinterest is at the applicant's 10-per-company limit (2026-12-12 hourly check-in)",
+  "id": "501be807c713",
+  "added": "2026-12-12T18:54:10Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Pinterest",
+  "title": "Staff Software Engineer, Big Data Storage",
+  "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-big-data-storage",
+  "note": "We Work Remotely 2026-12-12 (remote US).",
+  "dropped": "Pinterest is at the applicant's 10-per-company limit (2026-12-12 hourly check-in)",
+  "id": "906d835e1ccc",
+  "added": "2026-12-12T18:54:10Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Reddit",
+  "title": "Senior Software Engineer, Ads",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads",
+  "note": "We Work Remotely 2026-12-12 (remote US).",
+  "dropped": "Reddit is at the applicant's 10-per-company limit (2026-12-12 hourly check-in)",
+  "id": "62f45fa25dbf",
+  "added": "2026-12-12T18:54:10Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
