@@ -46611,5 +46611,53 @@
   "added": "2026-12-12T04:55:07Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Stuut",
+  "title": "Member of Technical Staff \u2014 Audio and Voice AI",
+  "url": "https://jobs.ashbyhq.com/stuut-ai/cd84db2e-d3b2-4e24-8e27-764b9a87db44",
+  "apply_url": "https://jobs.ashbyhq.com/stuut-ai/cd84db2e-d3b2-4e24-8e27-764b9a87db44/application",
+  "note": "Posted 2026-12-09 (ashby); Hybrid, San Francisco, New York City; $220K \u2013 $320K \u2022 Offers Equity. AI voice/audio engineering at an order-to-cash AI company; unleveled title kept by the Bay Area pay rule (max >= $180K). Applicant-named AI finance list (2026-12-11). Source: applicant lists 2026-12-11 (AI coding 15, AI finance 31).",
+  "id": "4758a42fd63d",
+  "added": "2026-12-12T05:55:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Sonar",
+  "title": "Staff Software Engineer - Agentic Code Review (Gitar)",
+  "url": "https://jobs.lever.co/sonarsource/aa7676e2-06ed-4708-9af7-d1aa5e65bc5f",
+  "apply_url": "https://jobs.lever.co/sonarsource/aa7676e2-06ed-4708-9af7-d1aa5e65bc5f/apply",
+  "note": "Posted 2026-12-09 (lever); On-site / hybrid, San Mateo, CA (Silicon Valley office; in office Mon / Tue / Thu); $145,000 - $190,000. Staff engineer on Gitar, Sonar's AI-native code review platform; 8+ years asked. Applicant-named AI coding list (2026-12-11); employer board lever:sonarsource (new). Source: applicant lists 2026-12-11 (AI coding 15, AI finance 31).",
+  "id": "2e5a17f262fd",
+  "added": "2026-12-12T05:55:41Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Uber",
+  "title": "Sr Software Engineer - Streaming Network",
+  "url": "https://www.builtinsf.com/job/sr-software-engineer-streaming-network/13214618",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (employer site); Sunnyvale or San Francisco, CA; $202,000 - $224,000. Streaming Platform team (data streaming network); 5+ years asked. Apply on Built In opens Uber's own careers page. Source: Built In sweep bi1211aw. Source: hourly sweep 1211aw.",
+  "id": "1cf0a4d50580",
+  "added": "2026-12-12T05:58:15Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Exec",
+  "title": "Senior Full-Stack Engineer",
+  "url": "https://builtin.com/job/senior-full-stack-engineer/13214935",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (employer site); Remote, Remote (US or Argentina); pay not stated. AI practice-and-feedback platform for teams (exec.com); no employer board found on Greenhouse / Ashby / Lever, so apply through Built In. Source: Built In sweep bi1211aw. Source: hourly sweep 1211aw.",
+  "id": "1e1411f6aa16",
+  "added": "2026-12-12T05:58:15Z",
+  "sent": []
  }
 ]
