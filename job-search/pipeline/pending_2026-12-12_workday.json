@@ -28,5 +28,8 @@
   "Then one Workday bot batch (wd_batch_1212a) on what resolved and fits; relay reviews with wdreview.py (per-log handled list); AI-use consents and certification boxes go to apply_myself.",
   "Skip: Capital One (needs the applicant's answers), Snap (account verification pending), NVIDIA (interviewing), Pinterest (11 applications, over the limit)."
  ],
- "greenhouse_note": "boards-api.greenhouse.io paused until 2026-12-13T08:47:51Z (429 on the directory probe after ~2,600 boards-api requests in 95 min: h1212a sweep 07:13Z + probe 1,410 + fintech lane 136). No Greenhouse sweep this morning; the Greenhouse bot (job-boards host) can still apply to roles with known job ids. 157 probed boards with clear senior US engineering titles were added to boards.json (1,243 Greenhouse boards); 2,746 directory slugs remain to probe (resume ghdir_probe.py after the pause, never within 2 h of a full sweep)."
+ "greenhouse_note": "boards-api.greenhouse.io paused until 2026-12-13T08:47:51Z (429 on the directory probe after ~2,600 boards-api requests in 95 min: h1212a sweep 07:13Z + probe 1,410 + fintech lane 136). No Greenhouse sweep this morning; the Greenhouse bot (job-boards host) can still apply to roles with known job ids. 157 probed boards with clear senior US engineering titles were added to boards.json (1,243 Greenhouse boards); 2,746 directory slugs remain to probe (resume ghdir_probe.py after the pause, never within 2 h of a full sweep).",
+ "ashby_after_pause": [
+  "1Password 'Senior Staff Cloud Platform Engineer' (remote US/Canada, base $230K-$334K, posted 2026-12-12T05:34Z per Jobicy; infrastructure-services technical strategy, not SRE): board 1password is in boards.json, so the first hourly Ashby sweep after api.ashbyhq.com's pause (2026-12-13T07:56Z) should keep it for the next Ashby page; check it did. 1password.com answered 403 (paused 24 h). CodePath 'Learning Architect' (Jobicy) dropped: learning design, not engineering."
+ ]
 }

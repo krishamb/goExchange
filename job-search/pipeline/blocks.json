@@ -3,10 +3,10 @@
   "t": 1797060052.5106366
  },
  "remotive.com_last": {
-  "at_ts": 1797045161.4812834
+  "at_ts": 1797069167.899486
  },
  "jobicy.com_last": {
-  "at_ts": 1797058358.2149246
+  "at_ts": 1797069169.57159
  },
  "myworkdayjobs.com": {
   "until": 1797041127.6211004,
@@ -415,5 +415,10 @@
   "code": 403,
   "at": "2026-12-12T08:23:42Z",
   "note": "fintech lane 20261212a: 403 on robots.txt (first request)"
+ },
+ "1password.com": {
+  "until": 1797155724.2436395,
+  "why": "403 on https://1password.com/careers (one request, looking for the Senior Staff Cloud Platform Engineer Ashby link), 2026-12-12T09:58Z",
+  "t": 1797069324.2436395
  }
 }
