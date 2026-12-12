@@ -702,3 +702,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   portfoliojobs.tcv.com; removed dead jobs.placeholder.vc, jobs.delphiventures.io, jobs.nascent.xyz. Not usable: jobs.coatue.com
   (closed), Greylock /jobs (talent signup), Bain Capital Ventures and Amplify (Consider boards), One Way Ventures (script-only).
   Index Ventures' custom board shows refresh dates, not posting dates (0 of 46 candidates inside the window by the employer date).
+- 2026-12-12 morning Workday run (wd_batch_1212a + retry 1212b, 15:32-16:11Z): 4 single-role lookups (Citi x3, Salesforce) with no
+  refusal; 2 SUBMITTED (Exelixis Director, Engineering - AI and Agentic; Omnissa Senior SWE Elara after a retry answering "Are you
+  currently contracting at Omnissa?" = No). Citi x3 (NY hybrid, fintech lane) were stopped by apply.py location_block's
+  investment-bank guard (IB_CO + a New York location, hybrid included), which dates from the applicant's 2026-10-01 rule "no
+  investment-bank roles on site in New York"; the guard is NOT changed without the applicant's OK (asked 2026-12-12), so the three
+  stay on Apply Myself. Salesforce JR371363 is "Illinois - Remote" only (remote limited to another state): dropped. FactSet sent no
+  verification email; Crate and Barrel (authorization statement), Datasite and A10 (terms box under attestation text) went to
+  apply_myself with drafts saved. Workday verification emails now come from <tenant>@otp.workday.com: search that sender too.
+  Rule gaps seen: "Are you currently contracting at <company>?" and "Are you related to any <company> employee?" (answered No
+  per row with an "answers" override, consistent with the existing never-worked-there / no-relatives rules).

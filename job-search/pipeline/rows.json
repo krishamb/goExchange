@@ -42656,7 +42656,8 @@
   "added": "2026-12-10T19:43:29Z",
   "sent": [
    "2026-12-12T05:06:33Z"
-  ]
+  ],
+  "dropped": "Workday posting is 'Illinois - Remote' only (remoteType Office Tech-Flexible): remote limited to a state other than California (Workday bot 2026-12-12 15:51Z)"
  },
  {
   "route": "apply_myself",
@@ -46727,13 +46728,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "FactSet",
   "title": "Director Engineering - Agent Platform",
   "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Director-Engineering---Agent-Platform_R33968",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); New York, NY (hybrid; the posting: 'United States or United Kingdom, hybrid'; Dice types it On-Site); $200,000 - $265,000. Posted 2026-12-09 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-09T16:05Z (the employer's own date is not visible without a request to workday); Director, Engineering (Agent Platform), reports to the Head of AI and ML: FactSet's agent platform (LangGraph-based orchestration, agent packaging / versioning, skills and tools) se Dice: https://www.dice.com/job-detail/dc489985-71a1-4303-a4e6-14c566221e71. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "note": "Posted 2026-12-09 (workday); New York, NY (hybrid; the posting: 'United States or United Kingdom, hybrid'; Dice types it On-Site); $200,000 - $265,000. Posted 2026-12-09 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-09T16:05Z (the employer's own date is not visible without a request to workday); Director, Engineering (Agent Platform), reports to the Head of AI and ML: FactSet's agent platform (LangGraph-based orchestration, agent packaging / versioning, skills and tools) se Dice: https://www.dice.com/job-detail/dc489985-71a1-4303-a4e6-14c566221e71. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: account created on FactSet's Workday but no verification email arrived (290 s wait); open FactSet's Workday, use 'Resend verification email' or sign in, then apply.",
   "id": "36841030e2cc",
   "added": "2026-12-12T08:11:14Z",
   "sent": []
@@ -46753,25 +46754,25 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Crate and Barrel",
   "title": "Senior Software Engineer, Developer Platform",
   "url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Senior-Software-Engineer--Developer-Platform_R26195",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (workday); Remote (US); listed at Illinois; not stated. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-11T22:08Z (the employer's own date is not visible without a request to workday); New Developer Platform team: Kubernetes runtime platform, Terraform IaC, Backstage self-service portal, GitOps (Argo CD / Rollouts), AI-enabled CI/CD; 5+ yrs; Dice listing: https:// Dice: https://www.dice.com/job-detail/284fb750-1cc1-44a6-b982-842af37d2118. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "note": "Posted 2026-12-11 (workday); Remote (US); listed at Illinois; not stated. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-11T22:08Z (the employer's own date is not visible without a request to workday); New Developer Platform team: Kubernetes runtime platform, Terraform IaC, Backstage self-service portal, GitOps (Argo CD / Rollouts), AI-enabled CI/CD; 5+ yrs; Dice listing: https:// Dice: https://www.dice.com/job-detail/284fb750-1cc1-44a6-b982-842af37d2118. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: account verified and the draft saved on Crate and Barrel's Workday; it stops at a required 'I agree to the statements of the authorization above' box (an authorization only the applicant can give).",
   "id": "17056c5b765f",
   "added": "2026-12-12T08:11:14Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Datasite",
   "title": "Senior AI Engineer, Production & Integrations (NY Hybrid)",
   "url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/Senior-AI-Engineer--Production---Integrations--NY-Hybrid-_R36487",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days a week in the office); $118,800 - $207,200. Posted 2026-12-10 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-10T21:52Z (the employer's own date is not visible without a request to workday); Production AI applications, agents and automations for Datasite's M&A platform (with Grata / Blueflame AI); 6+ yrs hands-on software engineering; Dice listing: https://www.dice.com/ Dice: https://www.dice.com/job-detail/88595178-0ee2-46aa-9886-ce1faf2536dc. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days a week in the office); $118,800 - $207,200. Posted 2026-12-10 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-10T21:52Z (the employer's own date is not visible without a request to workday); Production AI applications, agents and automations for Datasite's M&A platform (with Grata / Blueflame AI); 6+ yrs hands-on software engineering; Dice listing: https://www.dice.com/ Dice: https://www.dice.com/job-detail/88595178-0ee2-46aa-9886-ce1faf2536dc. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: the draft is saved on Datasite's Workday; it stops at 'Yes, I have read and acknowledge the above Terms and Conditions', which sits under attestation text (only the applicant can tick it).",
   "id": "496507d8a52a",
   "added": "2026-12-12T08:11:14Z",
   "sent": []
@@ -46861,7 +46862,7 @@
   "title": "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director",
   "url": "https://jobs.citi.com/job/new-york/head-of-experience-architecture-and-engineering-chief-architect-experience-platform-director/287/104179663504",
   "apply_url": "",
-  "note": "Posted 2026-12-04 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $170,000 - $300,000. workday. Posted 2026-12-04 (Citi's own posting page). Bank: NY hybrid allowed for this lane. Chief Architect / de facto CTO of Citi's Experience platform (Rise design system, MCP frameworks, UX agents on AgentFlow, developer experience); reports to Head of Design & UX - front-end / design-platform focus, so drop it if the front-end rule should appl Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a.",
+  "note": "Posted 2026-12-04 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $170,000 - $300,000. workday. Posted 2026-12-04 (Citi's own posting page). Bank: NY hybrid allowed for this lane. Chief Architect / de facto CTO of Citi's Experience platform (Rise design system, MCP frameworks, UX agents on AgentFlow, developer experience); reports to Head of Design & UX - front-end / design-platform focus, so drop it if the front-end rule should appl Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a. 2026-12-12 Workday bot stopped it before the form: its October guard blocks investment banks in New York even when hybrid (applicant's 2026-10-01 rule 'no investment-bank roles on site in New York'); kept on Apply Myself until the applicant says NY hybrid at banks is fine for the bot.",
   "id": "2ba6a8cce6df",
   "added": "2026-12-12T08:25:51Z",
   "sent": [
@@ -46875,7 +46876,7 @@
   "title": "Applications Development Senior Group Manager (C15)",
   "url": "https://jobs.citi.com/job/new-york/applications-development-senior-group-manager-c15/287/102161062048",
   "apply_url": "",
-  "note": "Posted 2026-12-04 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $170,000 - $300,000. workday. Posted 2026-12-04 (Citi's own posting page). Citi's Director-grade engineering management role (Enterprise Operations & Technology). Workday requisition 26998950 (apply: citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Applications-Development-Senior-Group-Manager--C15-_26998950). Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a.",
+  "note": "Posted 2026-12-04 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $170,000 - $300,000. workday. Posted 2026-12-04 (Citi's own posting page). Citi's Director-grade engineering management role (Enterprise Operations & Technology). Workday requisition 26998950 (apply: citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Applications-Development-Senior-Group-Manager--C15-_26998950). Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a. 2026-12-12 Workday bot stopped it before the form: its October guard blocks investment banks in New York even when hybrid (applicant's 2026-10-01 rule 'no investment-bank roles on site in New York'); kept on Apply Myself until the applicant says NY hybrid at banks is fine for the bot.",
   "id": "8eea02689756",
   "added": "2026-12-12T08:25:51Z",
   "sent": [
@@ -46889,7 +46890,7 @@
   "title": "Technology Lead, Financing and Securitization, Senior Vice President",
   "url": "https://jobs.citi.com/job/new-york/technology-lead-financing-and-securitization-senior-vice-president/287/104487424080",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $176,720 - $265,080. workday. Posted 2026-12-11 (Citi's own posting page). Markets (Spread Products Financing & Securitization) front-office technology lead: architecture for deal management, portfolio analytics and AI decision support (trading technology). Citi SVP sits below Director (C15). A VP-grade twin (104487424144) is the same role. Apply goes to citi.wd5.mywor Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a.",
+  "note": "Posted 2026-12-11 (employer site); Hybrid, New York, NY - hybrid (Citi posting: Job Type Hybrid); $176,720 - $265,080. workday. Posted 2026-12-11 (Citi's own posting page). Markets (Spread Products Financing & Securitization) front-office technology lead: architecture for deal management, portfolio analytics and AI decision support (trading technology). Citi SVP sits below Director (C15). A VP-grade twin (104487424144) is the same role. Apply goes to citi.wd5.mywor Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a. 2026-12-12 Workday bot stopped it before the form: its October guard blocks investment banks in New York even when hybrid (applicant's 2026-10-01 rule 'no investment-bank roles on site in New York'); kept on Apply Myself until the applicant says NY hybrid at banks is fine for the bot.",
   "id": "28684bae4948",
   "added": "2026-12-12T08:25:51Z",
   "sent": [
@@ -46925,13 +46926,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "A10 Networks",
   "title": "Senior Manager, ADC Engineering",
   "url": "https://osv-a10networks.wd503.myworkdayjobs.com/A10CareerSite/job/San-Jose-California/Senior-Manager--ADC-Engineering_R-101412",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (Getro jobs.406ventures.com postedAt; Workday date not checked: no Workday requests today) (employer site); San Jose, CA (on-site per Getro; Bay Area); not stated. workday (req R-101412). Engineering management for A10's ADC (application delivery controller) product; Getro lists it under ThreatX (acquired by A10) and carries no description. On Workday (after 15:30Z), confirm the posting date (on or after 2026-11-28), that it leads a software team (not hardware Workday req R-101412: confirm the posting date, team and pay on A10's Workday before applying. Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a.",
+  "note": "Posted 2026-12-11 (Getro jobs.406ventures.com postedAt; Workday date not checked: no Workday requests today) (employer site); San Jose, CA (on-site per Getro; Bay Area); not stated. workday (req R-101412). Engineering management for A10's ADC (application delivery controller) product; Getro lists it under ThreatX (acquired by A10) and carries no description. On Workday (after 15:30Z), confirm the posting date (on or after 2026-11-28), that it leads a software team (not hardware Workday req R-101412: confirm the posting date, team and pay on A10's Workday before applying. Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a. 2026-12-12 Workday bot: account verified and the draft saved on A10's Workday (answered: not related to any A10 employee); it stops at 'Yes, I have read and consent to the terms and conditions', which sits under attestation text (only the applicant can tick it).",
   "id": "3bc58c2f9f50",
   "added": "2026-12-12T08:50:46Z",
   "sent": []

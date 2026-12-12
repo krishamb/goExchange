@@ -7533,9 +7533,13 @@
   "exelixis": {
    "name": "Exelixis",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-12"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Director, Engineering - AI and Agentic (Drug Development)"
+   ]
   },
   "exiger": {
    "name": "Exiger",
@@ -26319,11 +26323,13 @@
   "omnissa": {
    "name": "Omnissa",
    "dates": [
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-12"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Senior Software Engineer, Backend / Distributed Systems \u2014 AI Agent Security and Control (Elara)"
    ]
   },
   "navan": {
