@@ -1,0 +1,14 @@
+{
+ "created": "2026-12-12T19:15Z",
+ "why": "Workday was used heavily on 2026-12-12 (4 lookups + 12-application bot run); no Workday requests until the next morning (RULES.md 2026-12-10 lesson).",
+ "morning_2026_12_13": [
+  "After 15:30Z Dec 13, BEFORE any other Workday use: at most 4 single-role lookups (wd_titles.py), 5 s apart, stop at the first 401/403/429/503:",
+  "  1. OneSource Virtual 'Director of Enterprise Architecture' (row 93f840ec6e3c; confirm posted >= 2026-11-29 and not corporate IT)",
+  "  2. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; confirm engineering lead, posted >= 2026-11-29)",
+  "  3. Equinix 'Senior Director Applied Machine Learning' (row 704906bdfe8b)",
+  "  4. Vizient 'Engineering Manager' (remote USA, ~$214K; TalentHop alert 2026-12-11; undated: confirm the posting date first)",
+  "  + direct link (no lookup): American Cancer Society 'Chief Technology Officer' JR4046 https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046 (remote US, $350K-$400K, posted 2026-12-10; enterprise CTO incl. IT: in scope under the applicant's 2026-12-09 CTO/CIO executive request); row bot_hold",
+  "  + Citi x3 (NY hybrid) only if the applicant has said the bots may apply to NY hybrid roles at investment banks (question asked 2026-12-12); otherwise they stay on Apply Myself",
+  "Then one Workday bot batch (wd_batch_1213a) on what resolved and fits; relay reviews with wdreview.py; search Gmail for <tenant>@otp.workday.com verification mails."
+ ]
+}

@@ -47116,5 +47116,17 @@
   "added": "2026-12-12T18:54:10Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "American Cancer Society",
+  "title": "Chief Technology Officer",
+  "url": "https://jobs.cancer.org/job/atlanta/chief-technology-officer/79/104444740000",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (employer careers site jobs.cancer.org first indexed 12/10/2026; Indeed alert 2026-12-12 07:53Z showed '1 day ago') (workday); Remote (US): 'This role is 100% remote with travel required. We welcome candidates from anywhere in the United States.' Posting lists Atlanta GA, Alameda CA, Memphis TN, Miami FL, Minneapolis-St. Paul MN, Philadelphia PA; travel up to 25%; $350,000 - $400,000 (starting rate). workday. Posted 2026-12-10. Apply on ACS's Workday: https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046/apply (req JR4046; link read from the jobs.cancer.org posting, no Workday request made today). Enterprise CTO reporting to the COO: owns technology strategy, architecture, cyber posture, data management and the AI transformation agenda (agentic AI, workflow redesign); leads the IT Lead, CISO, Transformation & Portfolio, AI & Intelligent Automation, and Data & Architecture leaders; day-to-day IT operations are delegated to the IT Lead. Non-profit, not a product-engineering CTO: the applicant may want to judge it against the corporate-IT exclusion. Found via the Indeed 'CTO in United States' alert (read in Gmail; the tracking link was not followed), resolved on the employer's own careers site (2 requests). gates.allow OK (GATES_NO_CAP=1, 0 prior). Leadership lane 2026-12-12b. Source: leadership lane 2026-12-12b.",
+  "id": "aebf536fc006",
+  "added": "2026-12-12T19:11:07Z",
+  "sent": []
  }
 ]

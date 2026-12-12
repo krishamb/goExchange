@@ -420,5 +420,11 @@
   "until": 1797155724.2436395,
   "why": "403 on https://1password.com/careers (one request, looking for the Senior Staff Cloud Platform Engineer Ashby link), 2026-12-12T09:58Z",
   "t": 1797069324.2436395
+ },
+ "careers.cfp.net": {
+  "until": 1797188513.1678886,
+  "code": 202,
+  "at": "2026-12-12T19:01:53Z",
+  "note": "leadership lane 20261212b: bot check (HTTP 202, empty body) on https://careers.cfp.net/jobs/ (CFP Board CTO from an Indeed alert); not retried, host paused 24 h"
  }
 }
