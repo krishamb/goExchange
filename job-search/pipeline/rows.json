@@ -46067,5 +46067,18 @@
   "added": "2026-12-12T03:19:57Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Microsoft",
+  "title": "Senior Software Engineer (Azure SmartNIC networking)",
+  "url": "https://builtin.com/job/senior-software-engineer/13213828",
+  "note": "Built In sweep bi1211av.",
+  "dropped": "Azure SmartNIC / RDMA / offload networking software with hardware, firmware and silicon teams (hardware line: firmware / drivers out); checked 2026-12-12",
+  "id": "3d8af31c74f4",
+  "added": "2026-12-12T04:55:07Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
