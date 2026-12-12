@@ -26569,7 +26569,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z"
-  ]
+  ],
+  "dropped": "the posting is Fort Mill / Charlotte, not remote (financial institution: remote or Bay Area only); found by the Workday bot 2026-12-11"
  },
  {
   "route": "bot_hold",
@@ -26907,7 +26908,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z"
-  ]
+  ],
+  "dropped": "closed on CareSource's Workday (2026-12-11 run)"
  },
  {
   "route": "apply_myself",
@@ -26931,23 +26933,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday (verily.wd1)",
   "company": "Verily",
   "title": "Engineering Manager, Cloud Platform",
   "url": "https://verily.wd1.myworkdayjobs.com/Verily_Careers/job/Engineering-Manager--Cloud-Platform_REQ-1052",
   "apply_url": "https://verily.wd1.myworkdayjobs.com/Verily_Careers/job/Engineering-Manager--Cloud-Platform_REQ-1052",
-  "note": "Posted 2026-12-05 (workday (verily.wd1)); San Bruno, CA (on-site; Bay Area); $184,500 - $277,000. Leadership. Leads the cloud infrastructure and site reliability engineers who build and operate the cloud environments behind Verily Pre (governed health-data platform). Listed on Dice as Verily Life Sciences. Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-05T15:58Z. Dice listing: https://www.dice.com/job-detail/3f07112c-f649-4a80-9ab6-b88a8e0054d2 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-05 (workday (verily.wd1)); San Bruno, CA (on-site; Bay Area); $184,500 - $277,000. Leadership. Leads the cloud infrastructure and site reliability engineers who build and operate the cloud environments behind Verily Pre (governed health-data platform). Listed on Dice as Verily Life Sciences. Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-05T15:58Z. Dice listing: https://www.dice.com/job-detail/3f07112c-f649-4a80-9ab6-b88a8e0054d2 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | The Workday bot made your candidate account on this employer's Workday site, but the verification email never arrived (checked Gmail 2026-12-11 evening). On the site's sign-in page use Forgot password or Resend verification with your email, then apply.",
   "id": "9d356391e9cc",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-05T19:44:38Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -27055,23 +27051,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday (generalmotors.wd5)",
   "company": "General Motors",
   "title": "Distinguished Engineer / Staff, SaaS & Cloud Platform",
   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Distinguished-Engineer---Staff--SaaS---Cloud-Platform_JR-202624910",
   "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Distinguished-Engineer---Staff--SaaS---Cloud-Platform_JR-202624910",
-  "note": "Posted 2026-12-04 (workday (generalmotors.wd5)); Mountain View, CA (hybrid, 3 days a week; Bay Area); $189,300 - $365,700. Distributed cloud control and data plane for GM's robotics platform (secure, observable robot / fleet operations across cloud and edge): cloud platform software, not autonomy. Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-04T22:12Z. Dice listing: https://www.dice.com/job-detail/97f2c7bc-4b1c-4290-9f1c-c0904040e082 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-04 (workday (generalmotors.wd5)); Mountain View, CA (hybrid, 3 days a week; Bay Area); $189,300 - $365,700. Distributed cloud control and data plane for GM's robotics platform (secure, observable robot / fleet operations across cloud and edge): cloud platform software, not autonomy. Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-04T22:12Z. Dice listing: https://www.dice.com/job-detail/97f2c7bc-4b1c-4290-9f1c-c0904040e082 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | Draft saved on GM's Workday (Voluntary Disclosures page). GM's Terms and Conditions ask you to certify that the application is accurate and to consent to GM's data transfer; only you can tick that box, then submit.",
   "id": "6bc0c51392c8",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-05T19:44:38Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -27241,23 +27231,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday (unitytech.wd1)",
   "company": "Unity",
   "title": "Sr. Data Engineer",
   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Sr-Data-Engineer_JOBREQ-2616841",
   "apply_url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Sr-Data-Engineer_JOBREQ-2616841",
-  "note": "Posted 2026-12-05 (workday (unitytech.wd1)); Mountain View, CA (Bay Area); $172,400 - $237,100. Unity Ads (Unified Ads Platform) Reporting & Finance Engineering: batch / streaming pipelines, OLAP layer, advertiser and publisher reporting. Listed on Dice as 'Unity Microelectronics Inc.'; the posting is Unity's (unitytech Workday). Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-05T16:04Z. Dice listing: https://www.dice.com/job-detail/fef974f6-1064-4fbc-83be-f74e94a0c779 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-05 (workday (unitytech.wd1)); Mountain View, CA (Bay Area); $172,400 - $237,100. Unity Ads (Unified Ads Platform) Reporting & Finance Engineering: batch / streaming pipelines, OLAP layer, advertiser and publisher reporting. Listed on Dice as 'Unity Microelectronics Inc.'; the posting is Unity's (unitytech Workday). Workday-hosted: employer posting date NOT checked - this lane's first Workday lookup (CareSource, 2026-12-05 19:40:25Z, 30 min after the leadership lane's pass) drew a 403, so every Workday tenant is paused until 2026-12-06T19:40Z (blocks.json); check the Workday 'Posted' line before applying; Dice listed it 2026-12-05T16:04Z. Dice listing: https://www.dice.com/job-detail/fef974f6-1064-4fbc-83be-f74e94a0c779 Source: Dice lane 2026-12-05 (hand-reviewed). Check the posting's 'Posted' line before applying (month-old rule). | Draft saved on Unity's Workday. The form asks you to consent to AI transcripts and summaries of your interviews; your call.",
   "id": "84b42104e13c",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-05T19:44:38Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -27299,7 +27283,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z"
-  ]
+  ],
+  "dropped": "closed on ServiceTitan's Workday (2026-12-11 run)"
  },
  {
   "route": "bot_hold",
@@ -27319,7 +27304,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z"
-  ]
+  ],
+  "dropped": "closed on WellSky's Workday (2026-12-11 run)"
  },
  {
   "route": "apply_myself",
@@ -27343,23 +27329,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday (adobe.wd5)",
   "company": "Adobe",
   "title": "Senior Engineer, Backend & AI Systems",
   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Senior-Engineer--Backend---AI-Systems_R173802-1",
   "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Senior-Engineer--Backend---AI-Systems_R173802-1",
-  "note": "Posted 2026-12-02 (workday (adobe.wd5)); San Jose, CA (Bay Area); $142,200 - $266,700. Small incubator team building an AI-native data-visualization app: backend and AI systems (the intelligence layer); 6+ years. Posted 2026-12-02 on careers.adobe.com (req R173802; Dice 2026-12-05T16:04Z). Dice listing: https://www.dice.com/job-detail/f83f533c-4e63-460a-9a49-b624cfdf92d8 Source: Dice lane 2026-12-05 (hand-reviewed). | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-02 (workday (adobe.wd5)); San Jose, CA (Bay Area); $142,200 - $266,700. Small incubator team building an AI-native data-visualization app: backend and AI systems (the intelligence layer); 6+ years. Posted 2026-12-02 on careers.adobe.com (req R173802; Dice 2026-12-05T16:04Z). Dice listing: https://www.dice.com/job-detail/f83f533c-4e63-460a-9a49-b624cfdf92d8 Source: Dice lane 2026-12-05 (hand-reviewed). | Draft saved on Adobe's Workday. A box asking you to confirm a statement (only you can tick it).",
   "id": "c41393fb5a00",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-05T19:44:38Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -27663,23 +27643,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Empower",
   "title": "Senior Manager Software Engineering",
   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Senior-Manager-Software-Engineering_R0063933",
   "apply_url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Senior-Manager-Software-Engineering_R0063933",
-  "note": "Posted 2026-12-04 (workday); Remote - Nationwide (US); $127,900-$185,500 base (bonus eligible). leadership; leads multiple software engineering teams and coaches engineering managers (strategy, budget, hiring, SDLC); Java / Spring Boot microservices on AWS (EKS, Lambda), Kubernetes, Postgres / MySQL, Redis; asks 8+ yrs; job R.0063933 posted 2026-12-04 on jobs.empower.com (https://jobs.empower.com/job/united-states/senior-manager-software-engineering/42743/104196369424), posting ends 2026-12-14; financial services employer, role is remote; Workday apply needs your own Workday sign-in; Getro listed it under Personal Capital; ledger: Empower Senior Data Engineer and Principal Software Engineer (2026-10). Getro board jobs.correlationvc.com Source: VC boards lane 2026-12-05. | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-04 (workday); Remote - Nationwide (US); $127,900-$185,500 base (bonus eligible). leadership; leads multiple software engineering teams and coaches engineering managers (strategy, budget, hiring, SDLC); Java / Spring Boot microservices on AWS (EKS, Lambda), Kubernetes, Postgres / MySQL, Redis; asks 8+ yrs; job R.0063933 posted 2026-12-04 on jobs.empower.com (https://jobs.empower.com/job/united-states/senior-manager-software-engineering/42743/104196369424), posting ends 2026-12-14; financial services employer, role is remote; Workday apply needs your own Workday sign-in; Getro listed it under Personal Capital; ledger: Empower Senior Data Engineer and Principal Software Engineer (2026-10). Getro board jobs.correlationvc.com Source: VC boards lane 2026-12-05. | Draft saved on Empower's Workday. Its terms box sits under wording only you can accept; tick it and submit.",
   "id": "77d0bc113035",
   "added": "2026-12-05T21:14:42Z",
   "sent": [
-   "2026-12-05T21:14:55Z",
-   "2026-12-06T05:09:24Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -33946,22 +33920,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday (snapchat.wd1)",
   "company": "Snap",
   "title": "Staff Machine Learning Engineer, Content Ranking Foundation, Level 6",
   "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Staff-Machine-Learning-Engineer--Content-Ranking-Foundation--Level-6_R0047678-1",
   "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Staff-Machine-Learning-Engineer--Content-Ranking-Foundation--Level-6_R0047678-1",
-  "note": "Posted 2026-12-06 (workday (snapchat.wd1)); Palo Alto, CA (in office 4+ days a week; Bay Area); $229,000 - $343,000. Sets technical direction for the ML behind core Snapchat content ranking: user foundation models over long interaction sequences, ranking and recommendation systems, cross-team ML initiatives (8+ years of post-BS ML experience). Snap's 'default together' policy: office 4+ days a week. Listed on Dice as Snapchat; company name 'Snap' matches the ledger (3 earlier applications, all other roles). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T16:03Z. Dice listing: https://www.dice.com/job-detail/df466572-fb6e-4af1-a110-6c2fa03aeb7a Source: daily Dice lane 2026-12-06, hand-reviewed. | 2026-12-11: in the Workday bot's batch for after 2026-12-12T02:05Z (kept off the Apply Myself file to avoid a double application).",
+  "note": "Posted 2026-12-06 (workday (snapchat.wd1)); Palo Alto, CA (in office 4+ days a week; Bay Area); $229,000 - $343,000. Sets technical direction for the ML behind core Snapchat content ranking: user foundation models over long interaction sequences, ranking and recommendation systems, cross-team ML initiatives (8+ years of post-BS ML experience). Snap's 'default together' policy: office 4+ days a week. Listed on Dice as Snapchat; company name 'Snap' matches the ledger (3 earlier applications, all other roles). Workday-hosted: employer posting date NOT checked (myworkdayjobs.com paused until 2026-12-06T19:40:35Z; this lane sent Workday nothing); check the Workday 'Posted' line before applying (month-old rule); Dice listed it 2026-12-06T16:03Z. Dice listing: https://www.dice.com/job-detail/df466572-fb6e-4af1-a110-6c2fa03aeb7a Source: daily Dice lane 2026-12-06, hand-reviewed. | The Workday bot made your candidate account on this employer's Workday site, but the verification email never arrived (checked Gmail 2026-12-11 evening). On the site's sign-in page use Forgot password or Resend verification with your email, then apply.",
   "id": "15b5b3fd65ad",
   "added": "2026-12-06T19:23:14Z",
   "sent": [
-   "2026-12-06T19:34:11Z",
-   "2026-12-07T05:10:21Z",
-   "2026-12-08T05:31:54Z",
-   "2026-12-08T07:58:57Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -37096,19 +37065,17 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "RTX",
   "title": "Senior Agentic AI Engineer",
   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Senior-Agentic-AI-Engineer_01889323",
   "apply_url": "",
-  "note": "Posted 2026-12-02 (RTX's own 'Date Posted' in the posting) (workday); Remote (US: must live and work in one of the 50 states; listed at Virginia); $132,400 - $251,600. Designs, builds and deploys agentic AI systems: multi-agent orchestration (LangGraph / LangChain / Semantic Kernel), LLM applications, RAG and vector search, MCP, evaluation and guardrails, enterprise integrations; mentors AI/ML developers. 10+ yrs (7+ with an advanced degree). Security clearance: none required. The interview may include an in-person step. Workday link from Dice, not opened. Company total incl. this row: 2 of 10. Source: daily lane dice 2026-12-08.",
+  "note": "Posted 2026-12-02 (RTX's own 'Date Posted' in the posting) (workday); Remote (US: must live and work in one of the 50 states; listed at Virginia); $132,400 - $251,600. Designs, builds and deploys agentic AI systems: multi-agent orchestration (LangGraph / LangChain / Semantic Kernel), LLM applications, RAG and vector search, MCP, evaluation and guardrails, enterprise integrations; mentors AI/ML developers. 10+ yrs (7+ with an advanced degree). Security clearance: none required. The interview may include an in-person step. Workday link from Dice, not opened. Company total incl. this row: 2 of 10. Source: daily lane dice 2026-12-08. | The Workday bot made your RTX candidate account on 2026-12-09 on this employer's Workday site, but the verification email never arrived (checked Gmail 2026-12-11 evening). On the site's sign-in page use Forgot password or Resend verification with your email, then apply.",
   "id": "d642d17e7bf4",
   "added": "2026-12-08T19:11:51Z",
   "sent": [
-   "2026-12-08T20:42:52Z",
-   "2026-12-09T05:02:57Z",
-   "2026-12-10T05:05:18Z"
+   "2026-12-12T03:56:01Z"
   ]
  },
  {
@@ -44142,11 +44109,13 @@
   "title": "Director, ML & AI Platform Engineering",
   "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/Director--ML---AI-Platform-Engineering_R0047688-1",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-10 (first seen by an aggregator; employer date unconfirmed); Sunnyvale, CA / Los Angeles, CA (Getro lists Sunnyvale first; Bay Area option); not on Getro. Leadership. Source: 24-hour leadership lane 2026-12-11. Workday bot after 2026-12-12T02:05Z (direct link).",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (first seen by an aggregator; employer date unconfirmed); Sunnyvale, CA / Los Angeles, CA (Getro lists Sunnyvale first; Bay Area option); not on Getro. Leadership. Source: 24-hour leadership lane 2026-12-11. Workday bot after 2026-12-12T02:05Z (direct link). | The Workday bot made your candidate account on this employer's Workday site, but the verification email never arrived (checked Gmail 2026-12-11 evening). On the site's sign-in page use Forgot password or Resend verification with your email, then apply.",
   "id": "56a4e3adc6c4",
   "added": "2026-12-11T07:03:02Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44185,7 +44154,8 @@
   "id": "eb8d5970e3a8",
   "added": "2026-12-11T07:03:02Z",
   "sent": [],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "already applied on Credit Acceptance's Workday site (found by the Workday bot 2026-12-11)"
  },
  {
   "company": "General Motors",
@@ -44197,7 +44167,8 @@
   "id": "c7ee3dc135cb",
   "added": "2026-12-11T07:09:24Z",
   "sent": [],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "robotics simulation (physics simulation for manufacturing robots): robotics line, same call as Atoms' simulation roles on 2026-12-11; taken out of wd_batch_1211a"
  },
  {
   "company": "Aerospike",
@@ -44237,18 +44208,21 @@
   "id": "35a894b86013",
   "added": "2026-12-11T07:09:24Z",
   "sent": [],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "closed on Cadence's Workday (2026-12-11 run)"
  },
  {
   "company": "Comcast",
   "title": "Principal Enterprise Architect, Data Platforms",
   "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/Principal-Enterprise-Architect--Data-Platforms_R450184",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); Remote (US); listed at Reston, Virginia; USD 158,125.75 - 237,188.62 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); FreeWheel (a Comcast company) Enterprise Architecture team: data-platform architecture for FreeWheel's ad platforms (product engineering, not corporate IT); 7+ yrs; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/7e18c4cf-49f8-40d4-bc64-89fa56df854c (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); Remote (US); listed at Reston, Virginia; USD 158,125.75 - 237,188.62 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); FreeWheel (a Comcast company) Enterprise Architecture team: data-platform architecture for FreeWheel's ad platforms (product engineering, not corporate IT); 7+ yrs; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/7e18c4cf-49f8-40d4-bc64-89fa56df854c (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on Comcast's Workday. Needs your base salary and total cash compensation expectations, whether you applied to Comcast before, and the question about government contracts in the last five years.",
   "id": "b02c7e744a4b",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44269,11 +44243,13 @@
   "title": "Staff Engineer, Developer Tools",
   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Staff-Engineer--Developer-Tools_JR-202625624-1",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); Mountain View, CA (on-site; Bay Area); USD 180,000.00 - 284,000.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); AV Developer Tools org: build / test / code tooling for GM's engineers (platform, not autonomy algorithms); 5+ yrs; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/5db42939-800a-4a61-b9b3-cef69c993732 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); Mountain View, CA (on-site; Bay Area); USD 180,000.00 - 284,000.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); AV Developer Tools org: build / test / code tooling for GM's engineers (platform, not autonomy algorithms); 5+ yrs; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/5db42939-800a-4a61-b9b3-cef69c993732 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GM's Workday. GM's last page asks you to certify that the application is accurate and to consent to GM's data transfer; tick it and submit.",
   "id": "b6a06a4f6714",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44281,11 +44257,13 @@
   "title": "Staff Engineer, Infrastructure / Robot Lifecycle",
   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Staff-Engineer--Infrastructure---Robot-Lifecycle_JR-202624915",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-05 (Dice; employer date checked only where noted); Mountain View, CA (hybrid; Bay Area); USD 189,300.00 - 290,700.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); robotics infrastructure / robot lifecycle platform (GM manufacturing robotics); Hybrid; posted 2026-12-05 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/b5583230-610a-47e3-8046-d579c75fd09f (Dice date 2026-12-05). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-05 (Dice; employer date checked only where noted); Mountain View, CA (hybrid; Bay Area); USD 189,300.00 - 290,700.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); robotics infrastructure / robot lifecycle platform (GM manufacturing robotics); Hybrid; posted 2026-12-05 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/b5583230-610a-47e3-8046-d579c75fd09f (Dice date 2026-12-05). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GM's Workday. GM's last page asks you to certify that the application is accurate and to consent to GM's data transfer; tick it and submit.",
   "id": "8bbfc12d7ab8",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44293,11 +44271,13 @@
   "title": "Staff Engineer, Platform Execution & Action Library",
   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Staff-Engineer--Platform-Execution---Action-Library_JR-202624908",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-04 (Dice; employer date checked only where noted); Mountain View, CA (hybrid; Bay Area); USD 189,300.00 - 290,700.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); robotics platform: durable execution engine, Action library, APIs / SDKs, orchestration (platform, not controls); Hybrid; posted 2026-12-04 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/dd6c9933-2a4e-483d-ab61-92e6b2687eb4 (Dice date 2026-12-04). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-04 (Dice; employer date checked only where noted); Mountain View, CA (hybrid; Bay Area); USD 189,300.00 - 290,700.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); robotics platform: durable execution engine, Action library, APIs / SDKs, orchestration (platform, not controls); Hybrid; posted 2026-12-04 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/dd6c9933-2a4e-483d-ab61-92e6b2687eb4 (Dice date 2026-12-04). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GM's Workday. GM's last page asks you to certify that the application is accurate and to consent to GM's data transfer; tick it and submit.",
   "id": "ed4fb11f3561",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44305,11 +44285,13 @@
   "title": "Staff AI/ML Engineer, Human Physiology Modeling",
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Staff-AI-ML-Engineer--Human-Physiology-Modeling_452357",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-08 (Dice; employer date checked only where noted); San Francisco, CA (hybrid, regular on-site collaboration; Bay Area); USD 200,475.00 - 334,125.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML (human physiology modeling), 8 yrs BS / 5 MS / 4 PhD; hybrid with regular on-site collaboration; posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/05251899-5d79-490d-9b55-9d1fb01870e1 (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-08 (Dice; employer date checked only where noted); San Francisco, CA (hybrid, regular on-site collaboration; Bay Area); USD 200,475.00 - 334,125.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML (human physiology modeling), 8 yrs BS / 5 MS / 4 PhD; hybrid with regular on-site collaboration; posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/05251899-5d79-490d-9b55-9d1fb01870e1 (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. Two short essays: why you chose to apply to a GSK Digital and Tech role, and what makes you a great candidate.",
   "id": "5380bde7900e",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44370,11 +44352,13 @@
   "title": "Senior AI/ML Engineer - World Models",
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Senior-AI-ML-Engineer---World-Models_452814",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); South San Francisco, CA (hybrid, 3 days/week on site; Bay Area); USD 160,050.00 - 266,750.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML world models for R&D (biology, not robotics); hybrid, 3 days on site in South San Francisco; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/3357dd8f-bde3-4585-b97c-144e40fc9a44 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); South San Francisco, CA (hybrid, 3 days/week on site; Bay Area); USD 160,050.00 - 266,750.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML world models for R&D (biology, not robotics); hybrid, 3 days on site in South San Francisco; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/3357dd8f-bde3-4585-b97c-144e40fc9a44 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. A confirmation tick box near the end that only you can tick.",
   "id": "f432de4cba9c",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44396,11 +44380,13 @@
   "title": "Lead Software Engineer",
   "url": "https://qualys.wd5.myworkdayjobs.com/Careers/job/Lead-Software-Engineer_R0005392",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-04 (Dice; employer date checked only where noted); Foster City, California (On-Site); USD 155,000.00 - 180,000.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); Sustenance & Tools Engineering team (Qualys ETM): sustaining engineering and tooling, 7+ yrs; pay max exactly $180K; posted 2026-12-04 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/306a6e81-996a-407a-8aed-81a39c7b728a (Dice date 2026-12-04). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-04 (Dice; employer date checked only where noted); Foster City, California (On-Site); USD 155,000.00 - 180,000.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); Sustenance & Tools Engineering team (Qualys ETM): sustaining engineering and tooling, 7+ yrs; pay max exactly $180K; posted 2026-12-04 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/306a6e81-996a-407a-8aed-81a39c7b728a (Dice date 2026-12-04). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on Qualys's Workday. The form asks you to consent to AI evaluation of your profile and automated ranking of your application; your call.",
   "id": "7794c292017e",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -44433,11 +44419,13 @@
   "title": "Senior Machine Learning Engineer, Game AI",
   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Senior-Machine-Learning-Engineer--Game-AI_JOBREQ-2616837",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "Posted 2026-12-08 (Dice; employer date checked only where noted); Mountain View, California (On-Site); USD 210,300.00 - 273,400.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); Dice names the company 'Unity Microelectronics Inc.'; the posting is Unity Technologies' (agentic game AI, unitytech Workday); posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/5d17d493-4917-4c5a-a9e8-8abd379861fd (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z.",
+  "route": "apply_myself",
+  "note": "Posted 2026-12-08 (Dice; employer date checked only where noted); Mountain View, California (On-Site); USD 210,300.00 - 273,400.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); Dice names the company 'Unity Microelectronics Inc.'; the posting is Unity Technologies' (agentic game AI, unitytech Workday); posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/5d17d493-4917-4c5a-a9e8-8abd379861fd (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on Unity's Workday. The form asks you to consent to AI transcripts and summaries of your interviews; your call.",
   "id": "171878cfd2b0",
   "added": "2026-12-11T07:09:24Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ],
   "apply_url": ""
  },
  {
@@ -45667,7 +45655,9 @@
   "note": "Posted 2026-12-11 (Built In). Staff full-stack engineer and engineering lead on CopilotIQ + Biofourmis's telehealth platform; remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ap.",
   "id": "0b6c1034b575",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -45727,7 +45717,9 @@
   "note": "Posted 2026-12-11 (smartrecruiters); Hybrid, 4 days a week in the office, New York, NY; $140,000 - $200,000. Leads the software and media engineers on the VOD media-processing platform (cloud-native media services). Apply on NBCUniversal's SmartRecruiters site. From the applicant's Himalayas alert. Source: hourly sweep 1211aq + Himalayas alert.",
   "id": "97edddb1be52",
   "added": "2026-12-11T23:57:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T03:56:01Z"
+  ]
  },
  {
   "route": "one_click",
@@ -46049,5 +46041,31 @@
   "id": "b4465d2d493c",
   "added": "2026-12-12T01:56:19Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sauna",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/sauna.ai/aa78d487-4a6d-4445-8a6c-380e1eca0aec",
+  "note": "Hourly sweep 1211at.",
+  "dropped": "unleveled, 2+ years asked, customer onboarding plus demos and pilots to close deals (pre-sales flavour); checked 2026-12-12",
+  "id": "7633a90f0e3f",
+  "added": "2026-12-12T03:19:57Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Ares Corporation",
+  "title": "KLXS III Senior Software & Platform Developer (Onsite or Remote)",
+  "url": "https://builtin.com/job/klxs-iii-senior-software-platform-developer-onsite-or-remote/13209969",
+  "note": "Built In sweep bi1211at.",
+  "dropped": "government-services contractor role on a NASA contract (KLXS III, Merritt Island FL); contract work is excluded; checked 2026-12-12",
+  "id": "0073487b5db0",
+  "added": "2026-12-12T03:19:57Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]

@@ -17353,12 +17353,15 @@
    "name": "revvity",
    "dates": [
     "2026-10-15",
-    "2026-10-21"
+    "2026-10-21",
+    "2026-12-11"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Director of Development, AI Native",
-    "Principal DevOps Engineer/Lead (AI/ML Infrastructure) - Remote US"
+    "Principal DevOps Engineer/Lead (AI/ML Infrastructure) - Remote US",
+    "Senior Full Stack Software Engineer - AI/ML & MaaS (Remote - US)",
+    "Senior Machine Learning Engineer - Federated & Distributed Learning (Remote - US)"
    ],
    "note": "Workday confirmation 2026-10-21T19:37Z; already in ledger (role and date present)"
   },
@@ -20683,11 +20686,13 @@
   "thermofisherscientific": {
    "name": "Thermo Fisher Scientific",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, Platform Integrations & Engineering"
+    "Manager, Platform Integrations & Engineering",
+    "Staff Software Architect"
    ],
    "status": "rejected 2026-10-21 (Manager, Platform Integrations & Engineering)"
   },
@@ -22464,15 +22469,17 @@
     "2026-10-08",
     "2026-10-15",
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-11"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Database Architect",
     "Senior Software Engineer",
     "Senior Full-Stack Engineer (Java / Spring Boot)",
     "Software Engineering Manager - Agentic AI & Backend Engineering",
-    "Principal Software Engineer, Payments"
+    "Principal Software Engineer, Payments",
+    "Sr. Director, Engineering"
    ],
    "status": "rejected 2026-10-21 (Senior Full-Stack Engineer (Java / Spring Boot)); rejected 2026-10-27 (Database Architect)"
   },
@@ -30951,6 +30958,16 @@
    "roles": [
     "Senior Fullstack AI Engineer",
     "Staff Fullstack AI Engineer"
+   ]
+  },
+  "greendot": {
+   "name": "Green Dot",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Engineer, Software Development"
    ]
   }
  }

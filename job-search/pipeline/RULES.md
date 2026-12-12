@@ -630,3 +630,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   only boards with US engineering roles. harvest.py gaps seen: a bare "United States" Ashby location with no workplace type is read
   as on-site (Raptive is remote); pay stated only past the 6,000-character text cut is missed (Chief, KPA); "degree may be
   substituted for 8 years" counts as seniority (PingWind).
+- 2026-12-12 Workday run (wd_batch_1211a, 27 jobs + 3 retries): 5 SUBMITTED (Green Dot, Thermo Fisher, Revvity x2, WEX
+  Sr. Director on retry). Lessons: (1) <scratchpad>/wdreview.py kept "handled" tags across runs, so WEX R23394 (handled
+  in the Dec 10 run) was skipped and its review expired; handled events are now "<log basename>|<tag>" lines and
+  `wait <log>` writes the current log to wd_current_log.txt (same fix as codewait.sh). (2) Workday rule tables answer
+  "Yes" to AI-use consents (Unity: AI interview transcripts; Qualys: AI evaluation and automated ranking): decline at
+  review and move the role to apply_myself (applicant's call). (3) GM, Empower, Adobe and GSK put a certification or
+  confirmation box on the last page; apply_workday's ATTEST guard leaves it, so those go to apply_myself with drafts
+  saved. (4) Verily, Snap (x2) and RTX accounts never got a verification email: apply_myself with a resend note.
+  (5) apply_workday's remote check caught LPL R-055327 (row said remote; posting is Fort Mill / Charlotte): dropped.
+  (6) GM "Robotics Simulation Engineering Lead" left out under the robotics line (same call as Atoms' simulation roles).
