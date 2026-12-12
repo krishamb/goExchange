@@ -262,7 +262,7 @@ TEXT_RULES=[
  (r"current (company|employer)|most recent (company|employer)|^company$|^employer$", P["org"]),
  (r"^(?!.*\b(how|describe|explain|tell us|ways?)\b).*(current (title|role)|job title|^title$)", "CTO & Technical Co-Founder / Principal Architect"),
  (r"^(current |your |home )?location\b|^city\b|where (are you|do you) (based|live|located)", P["location"]),
- (r"salary|compensation|pay expectation|desired (base|comp)|expected (base|salary|comp)", "$250,000 - $325,000"),   # applicant (2026-10-03): broad $220-350K
+ (r"^(?!.*\bdeferred\b)(?:.|\n)*(salary|compensation|pay expectation|desired (base|comp)|expected (base|salary|comp))", "$250,000 - $325,000"),   # 2026-12-12: never on "what deferred compensation do you currently have" (iCapital got the salary range there; the applicant answers that one)   # applicant (2026-10-03): broad $220-350K
  (r"today'?s date|date of application|application date|date \(mm/dd/yy", time.strftime("%m/%d/%y")),
  (r"^(?!.*\b(how|describe|explain|tell us|ways?)\b).*current (occupation|job title|title|role|position)|^occupation|your occupation|what do you (currently )?do for work", "CTO"),   # applicant's answer
  (r"earliest .{0,50}start|when .{0,40}(start|join|begin)|start date|available to start|availability", "Immediately (available to start right away)"),   # applicant: current role at Hyperion AI, two weeks' notice
