@@ -5366,15 +5366,17 @@
    "dates": [
     "2026-09-29",
     "2026-11-04",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-12"
    ],
-   "count": 3,
+   "count": 4,
    "aliases": [
     "Monolith AI"
    ],
    "roles": [
     "Senior Engineer, Kubernetes Infrastructure",
-    "Principal Software Engineer - Models"
+    "Principal Software Engineer - Models",
+    "Senior Software Engineer, ML Workflows - W&B"
    ],
    "status": "rejected 2026-11-05 (Senior Engineer, Kubernetes Infrastructure): Greenhouse email: not moving forward (decline)"
   },
@@ -5700,11 +5702,13 @@
    "name": "Current",
    "dates": [
     "2026-10-08",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-12"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, Analytics Engineering"
+    "Director, Analytics Engineering",
+    "Senior Software Engineer, Applied Machine Learning"
    ]
   },
   "curri": {
@@ -23157,16 +23161,18 @@
     "2026-09-29",
     "2026-10-16",
     "2026-12-03",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-12"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Senior Software Engineer, Provider Engagement",
     "Senior Platform Engineering Manager",
     "Staff Software Engineer, Marketplace Acquisition",
     "Staff Software Engineer, Care Access Network",
     "Staff Software Engineer, Appointment Management",
-    "Staff Software Engineer, Zo"
+    "Staff Software Engineer, Zo",
+    "Senior Staff Software Engineer, Practice Solutions"
    ],
    "status": "rejected 2026-10-23 (Zocdoc application)"
   },
@@ -31229,6 +31235,16 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Design for Manufacturing"
+   ]
+  },
+  "sage": {
+   "name": "Sage",
+   "dates": [
+    "2026-12-12"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer - Detect"
    ]
   }
  }
