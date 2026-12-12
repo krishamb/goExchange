@@ -24,7 +24,12 @@ sends it nothing more. Pages are cached in <scratchpad>/dice_cache for DICE_CACH
 Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3 Days / Last 7 Days is chosen to cover it and
 the cards are then cut to the window), DICE_LEAD_HOURS a longer window for leadership titles (exec / director / manager by
 gates.level; default DICE_HOURS; the facet covers the larger of the two; 2026-12-12), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
-DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
+DICE_DETAIL max detail pages (default 25; 0 = list and screen only), Search kinds (DICE_SEARCHES, 2026-12-12): remote, bay (50 mi around SF; Dice forces includeRemote, so it also returns every
+US-remote job and a 7-day query passes Dice's 25-page / 750-card cap), baysf + baysb (two On-Site circles, SF 30 mi and
+Sunnyvale 20 mi, each under the cap for 7 days: use them instead of bay for 7-day windows), nyc (Hybrid-typed jobs within
+10 mi of New York City) and nycon (On-Site-typed New York jobs: kept at the card stage, then only when the posting text states
+a hybrid schedule; New Jersey stays out). A 7-day remote,baysf,baysb,nyc,nycon pass is about 80 listing pages: set DICE_MAX.
+DICE_DROP '|'-separated company names or job guids
 dropped on hand review, DICE_KEEP '|'-separated job guids restored on hand review (they skip the title, staffing-name and
 recruiter-account card rules only), DICE_SEARCHES (default remote,bay,nyc; nyc = Hybrid listings within 10 mi of New York City,
 added 2026-12-10 for the applicant's New York hybrid rule), DICE_EASY (default false: Easy Apply listings left out; on

@@ -660,3 +660,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   build-vs-buy, vendor evaluations = corporate IT); Whatnot Staff SWE Discovery Platform (Built In first listed ~11-20, likely
   older than 14 days; Greenhouse slug whatnot not in the sweep). builtin.py gaps: the title rule drops "Security" even as a
   product / team name; builtinnyc.com /jobs/dev-engineering/senior and builtin.com /jobs/remote/data-analytics/senior are not read.
+- Dice lane 2026-12-12a (07:38-08:10Z, 162 www.dice.com requests at >= 3.5 s, no refusal): Dice's /jobs page forces
+  includeRemote=true on every location search (the old "bay" kind also returned all ~790 US-remote jobs) and serves at most 25
+  pages (750 cards) per query (pages past 25 repeat page 25), so a 7-day "bay" query (~1,540 results) was a relevance-ordered
+  sample. dice.py now caps listing at 25 pages and has kinds baysf / baysb (On-Site circles: SF 30 mi, Sunnyvale 20 mi; Bay
+  Area hybrid jobs are typed On-Site, a Hybrid filter returns 0) and nycon (On-Site-typed New York jobs, kept only when the
+  posting text states a hybrid schedule), plus DICE_LEAD_HOURS (longer window for exec / director / manager titles). Use
+  DICE_SEARCHES=remote,baysf,baysb,nyc,nycon for 7-day passes (about 80 listing pages; set DICE_MAX). gates.ALIAS
+  allstateinsurance -> allstate (Dice's "Allstate Insurance Company" had passed a same-role rejection). Dice re-dates old
+  postings: Pendo (Greenhouse first published 2026-05-05) and Justworks (2026-03-19) showed Dice dates of 12-09 / 12-06, so
+  check the employer's date in the saved sweeps whenever the ATS is known. Yield after the gates: 8 new rows from ~2,600
+  unique cards (most of the rest already listed / judged by the 12-11 lanes, staffing, or out of scope); Easy Apply listings
+  gave 0 (all staffing).

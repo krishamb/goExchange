@@ -398,5 +398,11 @@
   "code": 429,
   "at": "2026-12-12T07:56:42Z",
   "note": "fintech lane 20261212a board probe: 429 on https://api.ashbyhq.com/posting-api/job-board/swap?includeCompensation=true"
+ },
+ "cryptojobslist.com": {
+  "until": 1797148957.9625607,
+  "code": 403,
+  "at": "2026-12-12T08:02:37Z",
+  "note": "fintech lane 20261212a: 403 on the public /engineering listing (first request after robots.txt)"
  }
 }

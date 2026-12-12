@@ -46709,5 +46709,103 @@
   "id": "149c9c759171",
   "added": "2026-12-12T08:00:20Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Exelixis",
+  "title": "Director, Engineering - AI and Agentic (Drug Development)",
+  "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Director--Engineering---AI-and-Agentic--Drug-Development-_JR7266",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (workday); Alameda, CA (Bay Area; Dice: on-site); $241,000 - $306,000. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-11T21:51Z (the employer's own date is not visible without a request to workday); Leads Exelixis' enterprise AI platform and agentic / GenAI engineering (agent orchestration, RAG, evaluation, observability, AI-native engineering standards); BS + 13 yrs or MS + 11 Dice: https://www.dice.com/job-detail/01fee133-909a-46f2-b191-91edf3c630b6. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "3bf8fa4fec2b",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "FactSet",
+  "title": "Director Engineering - Agent Platform",
+  "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Director-Engineering---Agent-Platform_R33968",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (workday); New York, NY (hybrid; the posting: 'United States or United Kingdom, hybrid'; Dice types it On-Site); $200,000 - $265,000. Posted 2026-12-09 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-09T16:05Z (the employer's own date is not visible without a request to workday); Director, Engineering (Agent Platform), reports to the Head of AI and ML: FactSet's agent platform (LangGraph-based orchestration, agent packaging / versioning, skills and tools) se Dice: https://www.dice.com/job-detail/dc489985-71a1-4303-a4e6-14c566221e71. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "36841030e2cc",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site",
+  "company": "Ampere Computing",
+  "title": "Sr. Principal Machine Learning Software Engineer - Inference Serving Engine",
+  "url": "https://careers.amperecomputing.com/jobs/18557523-sr-principal-machine-learning-software-engineer-inference-serving-engine",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (employer site); Santa Clara, CA (Bay Area; Dice: on-site); $225,500 - $338,500 ($237,000 - $356,000 in the SF Bay Area). Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). posted = Dice's date 2026-12-11T22:07Z (the employer's own date is not visible without a request to the employer site); Architect of the AI inference-serving engine for Ampere accelerators (batching / scheduling, KV-cache, quantization, distributed inference; LLM serving); 12+ yrs (MS 8+); chip comp Dice: https://www.dice.com/job-detail/4b269ffa-1712-48dc-9769-a67c5c458671. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "305d05e2f6f2",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Crate and Barrel",
+  "title": "Senior Software Engineer, Developer Platform",
+  "url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Senior-Software-Engineer--Developer-Platform_R26195",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (workday); Remote (US); listed at Illinois; not stated. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-11T22:08Z (the employer's own date is not visible without a request to workday); New Developer Platform team: Kubernetes runtime platform, Terraform IaC, Backstage self-service portal, GitOps (Argo CD / Rollouts), AI-enabled CI/CD; 5+ yrs; Dice listing: https:// Dice: https://www.dice.com/job-detail/284fb750-1cc1-44a6-b982-842af37d2118. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "17056c5b765f",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Datasite",
+  "title": "Senior AI Engineer, Production & Integrations (NY Hybrid)",
+  "url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/Senior-AI-Engineer--Production---Integrations--NY-Hybrid-_R36487",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days a week in the office); $118,800 - $207,200. Posted 2026-12-10 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-10T21:52Z (the employer's own date is not visible without a request to workday); Production AI applications, agents and automations for Datasite's M&A platform (with Grata / Blueflame AI); 6+ yrs hands-on software engineering; Dice listing: https://www.dice.com/ Dice: https://www.dice.com/job-detail/88595178-0ee2-46aa-9886-ce1faf2536dc. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "496507d8a52a",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Netflix",
+  "title": "Machine Learning Engineer 5 - Content Enterprise",
+  "url": "https://explore.jobs.netflix.net/careers/job?pid=790319955593&domain=netflix.com&microsite=netflix.com",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (eightfold); Remote (US); $500,000 - $860,000. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). posted = Dice's date 2026-12-11T22:07Z (the employer's own date is not visible without a request to eightfold); Level 5 = Senior ML Engineer (the posting's own words): GenAI applications and agentic workflows for Netflix's Content and Studio business teams (Legal, Finance, Production); explore.jobs. Dice: https://www.dice.com/job-detail/ca5bc3bc-36bc-4ec3-9341-378e9cc279ed. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a.",
+  "id": "e500e3699078",
+  "added": "2026-12-12T08:11:14Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "McKesson",
+  "title": "Director, Platform & Integration Engineering",
+  "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Director--Platform---Integration-Engineering_JR0157850",
+  "note": "Dice lane 2026-12-12a.",
+  "dropped": "enterprise integration platform (Apigee / Kafka / managed file transfer): corporate IT / business-systems integration; Dice lane 2026-12-12a",
+  "id": "e6659ed65c53",
+  "added": "2026-12-12T08:11:15Z",
+  "sent": [],
+  "apply_url": ""
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Arctic Wolf",
+  "title": "Distinguished Engineer - Endpoint",
+  "url": "https://arcticwolf.wd1.myworkdayjobs.com/External/job/Distinguished-Engineer---Endpoint_R26_1273",
+  "note": "Dice lane 2026-12-12a.",
+  "dropped": "endpoint-agent engineering at a security vendor (security-only / low-level agent work, same call as Omnissa's Windows Elara role); Dice lane 2026-12-12a",
+  "id": "01992c41086f",
+  "added": "2026-12-12T08:11:15Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]

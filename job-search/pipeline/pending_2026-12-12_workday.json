@@ -22,6 +22,7 @@
   "  3. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1; confirm engineering lead, posted >= 2026-11-28)",
   "  4. Equinix 'Senior Director Applied Machine Learning' (row 704906bdfe8b; LinkedIn lead, find the employer posting)",
   "  + direct link (no lookup needed): Omnissa 'Senior Software Engineer, Backend / Distributed Systems - AI Agent Security and Control (Elara)' R-102521 (Built In lane 12-12a; bot_hold row)",
+  "  + direct links from the Dice lane 12-12a (bot_hold rows; employer dates not checked, Dice dates 12-09..12-11): Exelixis Director Engineering AI & Agentic JR7266, FactSet Director Engineering Agent Platform R33968 (NY hybrid; fintech rule), Crate and Barrel Senior SWE Developer Platform R26195, Datasite Senior AI Engineer Production & Integrations R36487 (NY hybrid)",
   "Then one Workday bot batch (wd_batch_1212a) on what resolved and fits; relay reviews with wdreview.py (per-log handled list); AI-use consents and certification boxes go to apply_myself.",
   "Skip: Capital One (needs the applicant's answers), Snap (account verification pending), NVIDIA (interviewing), Pinterest (11 applications, over the limit)."
  ]
