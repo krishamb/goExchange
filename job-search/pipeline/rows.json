@@ -47052,5 +47052,30 @@
   "id": "9b55266168d2",
   "added": "2026-12-12T16:14:00Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Bot Auto",
+  "title": "Senior Software Engineer, Fleet Mission Control",
+  "url": "https://builtin.com/job/senior-software-engineer-fleet-mission-control/13220638",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (builtin); Remote, US / Canada (also Bay Area cities, Houston); pay not stated. Operation-platforms engineering for autonomous trucking (scheduler, dispatcher, vehicle console, TMS, mission control): platform software, not autonomy / perception. Built In auto page (Bot Auto's Greenhouse board could not be checked while boards-api is paused). Source: hourly sweep 1212ak.",
+  "id": "63c16186e452",
+  "added": "2026-12-12T16:54:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Zoo",
+  "title": "Senior Software Engineer, CAD Interoperability",
+  "url": "https://builtin.com/job/senior-software-engineer-cad-interoperability/13220871",
+  "note": "Built In 2026-12-12 (remote / Los Angeles, $145K-$210K).",
+  "dropped": "first published 2026-07-15 on Zoo's Greenhouse board (gh_jid 4715373005); Built In shows a repost: older than 14 days (2026-12-12 hourly check-in)",
+  "id": "d705f2ad93d4",
+  "added": "2026-12-12T16:54:33Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
