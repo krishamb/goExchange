@@ -46977,5 +46977,42 @@
   "sent": [
    "2026-12-12T08:51:28Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Oscilar",
+  "title": "Staff Software Engineer - Analytics & Data Architecture",
+  "url": "https://builtin.com/job/staff-software-engineer-analytics-data-architecture/13219418",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (builtin); Remote, US / Canada / Brazil; pay not stated. Oscilar's own board is Ashby (oscilar); Ashby lookups are paused until 2026-12-13T07:56Z, so it goes on the Built In auto page. Source: hourly sweep 1212ag.",
+  "id": "819d91eb8f76",
+  "added": "2026-12-12T12:54:29Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "1Password",
+  "title": "Senior Staff Cloud Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/1password",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (employer site); Remote, US / Canada; base $230K-$334K (US). Infrastructure-services technical strategy (compute, network/edge, stateful platforms), not SRE. Open the 1Password Ashby board and pick this title; the job link could not be looked up while Ashby lookups are paused (until 2026-12-13T07:56Z). Found on Jobicy. Source: hourly sweep 1212ag.",
+  "id": "f95c60aed779",
+  "added": "2026-12-12T12:54:29Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "company": "CodePath",
+  "title": "Learning Architect",
+  "url": "https://jobicy.com/jobs/168550-learning-architect",
+  "note": "Jobicy feed 2026-12-12 (remote US).",
+  "dropped": "learning design / curriculum role, not engineering (2026-12-12 hourly check-in)",
+  "id": "53aa805eb625",
+  "added": "2026-12-12T12:54:46Z",
+  "sent": [],
+  "ats": "",
+  "apply_url": ""
  }
 ]
