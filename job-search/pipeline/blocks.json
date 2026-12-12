@@ -64,11 +64,10 @@
   "at": "2026-11-30T08:18:13Z"
  },
  "boards-api.greenhouse.io": {
-  "until": 1796971912.4075675,
+  "until": 1797151671.936863,
   "code": 429,
-  "at": "2026-12-10T12:14:56Z",
-  "by": "yc_boards.py",
-  "cleared": "2026-12-11T06:51Z: the applicant asked to run Greenhouse now; one probe (gitlab board) returned 200"
+  "at": "2026-12-12T08:47:51Z",
+  "why": "HTTP 429 on the directory-leads probe (ghdir_probe.py)"
  },
  "www.genesys.com": {
   "until": 1796158320,

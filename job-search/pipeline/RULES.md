@@ -691,3 +691,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   careers.bankofamerica.com 403 on robots.txt. cryptocurrencyjobs.co disallows ClaudeBot in robots.txt. jobs.baincapitalventures.com,
   jobs.panteracapital.com and jobs.fin.capital served no Getro data (likely Consider boards): treat as never-read like a16z's.
   tools/apply.py: the catch-all salary rule no longer answers "what deferred compensation do you currently have" (iCapital).
+- 2026-12-12 08:47:51Z: boards-api.greenhouse.io answered 429 to ghdir_probe.py after 1,410 probes (one per 3 s) -> paused until
+  2026-12-13T08:47Z. In the 95 minutes before it: the full h1212a sweep (~1,042 requests at 07:13Z) + the probe (1,410) + the
+  fintech lane (136). Lesson: keep boards-api under ~1,500 requests in any 2-hour window; start a directory probe no sooner than
+  2 h after a full sweep and stop it 2 h before the next; no lane Greenhouse requests while a probe runs. Probe results: 1,219
+  live boards, 157 with clear senior US engineering titles added to boards.json (Greenhouse 1,243 boards); the other 2,746 slugs
+  in gh_directory_leads_20261211.json are unprobed (ghdir_probe.py resumes from <scratchpad>/harvest/ghdir_probe.json).
+- VC lane 2026-12-12a: 4 rows (A10 Networks Sr Manager ADC Engineering -> Workday bot; Netflix EM Telemetry & Data Infra,
+  DTEX Systems Senior/Principal Engineer OpenSearch, GoodShip Senior SWE -> Apply Myself). Getro boards added: jobs.cervinventures.com,
+  portfoliojobs.tcv.com; removed dead jobs.placeholder.vc, jobs.delphiventures.io, jobs.nascent.xyz. Not usable: jobs.coatue.com
+  (closed), Greylock /jobs (talent signup), Bain Capital Ventures and Amplify (Consider boards), One Way Ventures (script-only).
+  Index Ventures' custom board shows refresh dates, not posting dates (0 of 46 candidates inside the window by the employer date).

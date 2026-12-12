@@ -46903,5 +46903,53 @@
   "id": "c0f36e950a2e",
   "added": "2026-12-12T08:28:47Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "A10 Networks",
+  "title": "Senior Manager, ADC Engineering",
+  "url": "https://osv-a10networks.wd503.myworkdayjobs.com/A10CareerSite/job/San-Jose-California/Senior-Manager--ADC-Engineering_R-101412",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (Getro jobs.406ventures.com postedAt; Workday date not checked: no Workday requests today) (employer site); San Jose, CA (on-site per Getro; Bay Area); not stated. workday (req R-101412). Engineering management for A10's ADC (application delivery controller) product; Getro lists it under ThreatX (acquired by A10) and carries no description. On Workday (after 15:30Z), confirm the posting date (on or after 2026-11-28), that it leads a software team (not hardware Workday req R-101412: confirm the posting date, team and pay on A10's Workday before applying. Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a.",
+  "id": "3bc58c2f9f50",
+  "added": "2026-12-12T08:50:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Netflix",
+  "title": "Engineering Manager - Telemetry and Data Infrastructure",
+  "url": "https://explore.jobs.netflix.net/careers/job/790320005409",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (employer site); Remote, United States; $436,000 - $735,000. Posted 2026-12-10 (Netflix's own job record, t_create; req JR44070); location 'Remote, United States'; $436,000-$735,000; 10+ years of software development and 5+ years of engineering management asked; leads telemetry and data infrastructure for Streaming. Netflix careers site (Eightfold front end;  Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a.",
+  "id": "d479da58aae6",
+  "added": "2026-12-12T08:50:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "DTEX Systems",
+  "title": "Senior/Principal Engineer \u2013 OpenSearch",
+  "url": "https://dtexsystems.applytojob.com/apply/PJEJijXkbI/SeniorPrincipal-Engineer-OpenSearch",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (employer site); Fremont, CA (hybrid; Bay Area); $170,000 - $220,000 (SF Bay Area base). Posted 2026-12-11 (JazzHR datePosted). Fremont, CA hybrid (the form asks whether hybrid in-office / remote from Fremont works). Leads large-scale OpenSearch cluster engineering for DTEX's insider-risk / DLP platform; minimum 10 years; also advises internal and external search practitioners. Product  Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a.",
+  "id": "bb6f5e2580d2",
+  "added": "2026-12-12T08:50:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "GoodShip",
+  "title": "Senior Software Engineer",
+  "url": "https://goodship.applytojob.com/apply/5hAVUvnstR/Senior-Software-Engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (employer site); Remote (United States; fully remote); not stated. Posted 2026-12-10 (JazzHR datePosted). Fully remote, applicants in the US (JSON-LD applicantLocationRequirements US). AI platform for freight / transportation networks; senior backend / full-stack product engineering (AWS, TypeScript, GraphQL, PostgreSQL). JazzHR form has a 'Human Check' step: apply Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a.",
+  "id": "e628bd77584d",
+  "added": "2026-12-12T08:50:46Z",
+  "sent": []
  }
 ]
