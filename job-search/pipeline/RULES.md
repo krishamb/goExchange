@@ -712,3 +712,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   apply_myself with drafts saved. Workday verification emails now come from <tenant>@otp.workday.com: search that sender too.
   Rule gaps seen: "Are you currently contracting at <company>?" and "Are you related to any <company> employee?" (answered No
   per row with an "answers" override, consistent with the existing never-worked-there / no-relatives rules).
+- 2026-12-12 day lanes (tag 20261212b, ~18:55-20:15Z; Greenhouse boards-api, Ashby and Workday all closed to lanes): leadership 1
+  (American Cancer Society CTO, remote, Workday -> tomorrow's Workday bot), Dice 2 (Clear Street Staff SWE SUBMITTED; Synchrony SVP
+  Head of AI Solutions -> tomorrow's Workday lookups), Built In 23 (Zocdoc, Current, Sage, CoreWeave SUBMITTED; 18 to a 21-role
+  Built In page; Farmer's Dog EM held: NY office 4-5 days), VC 8 (Mill SUBMITTED; Charta Health, Illumio, Town to the Ashby page;
+  Rippling, Microsoft FDE, Archer (your call: M.S./PhD) on Apply Myself; BigCommerce -> Workday bot), ashlev 0 (Lever saturated:
+  9 watch boards added; Ashby leads in lanes/ashlev_1212b_data/ashby_after_pause.json). Tool fixes: gates keeps job-id query
+  params (Netflix ?pid=); alias kiralearning -> kira; builtin.py reads Built In's AI & ML category (remote / SF / NYC hybrid) and
+  NYC hybrid dev-engineering. Reported, not yet fixed: harvest.py BAY lacks San Bruno and drops "Remote - California"; NY hybrid
+  stated only as "N days per week in office" is missed; getro.py reads only the 20 newest per query; Getro dates can be re-dated
+  boards (Cribl, Netflix): confirm employer dates; dice.py's hybrid check matches "hybrid cloud"; Genentech is not tied to Roche
+  in gates (Roche is interviewing).

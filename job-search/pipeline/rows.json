@@ -46737,7 +46737,9 @@
   "note": "Posted 2026-12-09 (workday); New York, NY (hybrid; the posting: 'United States or United Kingdom, hybrid'; Dice types it On-Site); $200,000 - $265,000. Posted 2026-12-09 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-09T16:05Z (the employer's own date is not visible without a request to workday); Director, Engineering (Agent Platform), reports to the Head of AI and ML: FactSet's agent platform (LangGraph-based orchestration, agent packaging / versioning, skills and tools) se Dice: https://www.dice.com/job-detail/dc489985-71a1-4303-a4e6-14c566221e71. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: account created on FactSet's Workday but no verification email arrived (290 s wait); open FactSet's Workday, use 'Resend verification email' or sign in, then apply.",
   "id": "36841030e2cc",
   "added": "2026-12-12T08:11:14Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -46763,7 +46765,9 @@
   "note": "Posted 2026-12-11 (workday); Remote (US); listed at Illinois; not stated. Posted 2026-12-11 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-11T22:08Z (the employer's own date is not visible without a request to workday); New Developer Platform team: Kubernetes runtime platform, Terraform IaC, Backstage self-service portal, GitOps (Argo CD / Rollouts), AI-enabled CI/CD; 5+ yrs; Dice listing: https:// Dice: https://www.dice.com/job-detail/284fb750-1cc1-44a6-b982-842af37d2118. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: account verified and the draft saved on Crate and Barrel's Workday; it stops at a required 'I agree to the statements of the authorization above' box (an authorization only the applicant can give).",
   "id": "17056c5b765f",
   "added": "2026-12-12T08:11:14Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -46775,7 +46779,9 @@
   "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days a week in the office); $118,800 - $207,200. Posted 2026-12-10 by Dice's date (employer date not checked; Dice re-dates reposts). workday; posted = Dice's date 2026-12-10T21:52Z (the employer's own date is not visible without a request to workday); Production AI applications, agents and automations for Datasite's M&A platform (with Grata / Blueflame AI); 6+ yrs hands-on software engineering; Dice listing: https://www.dice.com/ Dice: https://www.dice.com/job-detail/88595178-0ee2-46aa-9886-ce1faf2536dc. Source: Dice lane 2026-12-12a. Source: Dice lane 2026-12-12a. 2026-12-12 Workday bot: the draft is saved on Datasite's Workday; it stops at 'Yes, I have read and acknowledge the above Terms and Conditions', which sits under attestation text (only the applicant can tick it).",
   "id": "496507d8a52a",
   "added": "2026-12-12T08:11:14Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -46935,7 +46941,9 @@
   "note": "Posted 2026-12-11 (Getro jobs.406ventures.com postedAt; Workday date not checked: no Workday requests today) (employer site); San Jose, CA (on-site per Getro; Bay Area); not stated. workday (req R-101412). Engineering management for A10's ADC (application delivery controller) product; Getro lists it under ThreatX (acquired by A10) and carries no description. On Workday (after 15:30Z), confirm the posting date (on or after 2026-11-28), that it leads a software team (not hardware Workday req R-101412: confirm the posting date, team and pay on A10's Workday before applying. Source: VC lane 2026-12-12a. Source: VC lane 2026-12-12a. 2026-12-12 Workday bot: account verified and the draft saved on A10's Workday (answered: not related to any A10 employee); it stops at 'Yes, I have read and consent to the terms and conditions', which sits under attestation text (only the applicant can tick it).",
   "id": "3bc58c2f9f50",
   "added": "2026-12-12T08:50:46Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -46989,7 +46997,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote, US / Canada / Brazil; pay not stated. Oscilar's own board is Ashby (oscilar); Ashby lookups are paused until 2026-12-13T07:56Z, so it goes on the Built In auto page. Source: hourly sweep 1212ag.",
   "id": "819d91eb8f76",
   "added": "2026-12-12T12:54:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47001,7 +47011,9 @@
   "note": "Posted 2026-12-12 (employer site); Remote, US / Canada; base $230K-$334K (US). Infrastructure-services technical strategy (compute, network/edge, stateful platforms), not SRE. Open the 1Password Ashby board and pick this title; the job link could not be looked up while Ashby lookups are paused (until 2026-12-13T07:56Z). Found on Jobicy. Source: hourly sweep 1212ag.",
   "id": "f95c60aed779",
   "added": "2026-12-12T12:54:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47039,7 +47051,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote, US; pay not stated. Shared e-bike platform (Go / Python backend, 5-7+ years asked). Built In auto page. Source: hourly sweep 1212ai.",
   "id": "cb74585f5162",
   "added": "2026-12-12T14:54:10Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47051,7 +47065,9 @@
   "note": "Posted 2026-12-12 (employer site); Remote, US; $185K-$205K. Recommendation and search personalization ML (pipelines, ranking, serving) for iFIT's fitness platform. Found on Jobicy (posted 2026-12-12T11:58Z); apply on iFIT's own careers site (its board is not in our sweeps). Source: hourly sweep 1212aj.",
   "id": "9b55266168d2",
   "added": "2026-12-12T16:14:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47063,7 +47079,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote, US / Canada (also Bay Area cities, Houston); pay not stated. Operation-platforms engineering for autonomous trucking (scheduler, dispatcher, vehicle console, TMS, mission control): platform software, not autonomy / perception. Built In auto page (Bot Auto's Greenhouse board could not be checked while boards-api is paused). Source: hourly sweep 1212ak.",
   "id": "63c16186e452",
   "added": "2026-12-12T16:54:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47163,7 +47181,9 @@
   "note": "Posted 2026-12-08 (builtin); Remote (US) (#LI-Remote; Built In also shows hybrid, CA); $331,500 - $448,500. Built In card 12963129 (remote AI & ML senior listing; never read by the hourly sweep). Leads Rapid7's AI Engineering organization (engineers and applied scientists taking LLMs and autonomous agents to production for its security platform): AI engineering leadership, not a security-only role. Seen on LinkedIn 2026-12-08 and left unresolved then (careers.rapid7.com bot check); Built In is the apply path. Two earlier Rapid7 rows (Principal AI Engineer - Agent Memory & Context Engineering; Staff Software Engineer - Golang). Posted date is Built In's (employer posting not opened). Source: builtin lane 2026-12-12b.",
   "id": "67456a4d5532",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47175,7 +47195,9 @@
   "note": "Posted 2026-12-04 (builtin); San Francisco, CA (hybrid); $250,000 - $400,000. Built In card 12830900 (builtinsf.com DevOps / Platform expert-leader listing; never read by the hourly sweep). Player-coach manager of the platform team (2 engineers, growing) behind Lucid's compute-cluster software (AI verification startup); 10+ yrs, 1+ yr managing. No board in the saved sweeps. Source: builtin lane 2026-12-12b.",
   "id": "9c1470682387",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47187,7 +47209,9 @@
   "note": "Posted 2026-12-03 (employer site); Remote (US) / New York; pay not stated. Built In card 12780704 (remote AI & ML senior listing; never read by the hourly sweep). Seed-stage startup building an autonomous agent for commercial fleet maintenance; owns the agent's architecture and builds the team. Asks roughly 5-7 yrs (senior hands-on). The posting takes applications by email (address on the posting, not copied here); no ATS board found. Built In first listed it about 2026-12-02 (card id). Applications go by email (address in the posting): apply from the Built In page yourself. Source: builtin lane 2026-12-12b.",
   "id": "1dc794eed551",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47199,7 +47223,9 @@
   "note": "Posted 2026-12-11 (builtin); Remote (US) per Built In; pay not stated. Built In card 13192575 (remote AI & ML expert-leader listing; never read by the hourly sweep). Reports to the CTO; leads data engineering, data science, data management and the governed data / AI platform (MLOps, LLM and agent evaluations) at a benefits captive (insurance-adjacent, so remote is fine). Built In marks it TELECOMMUTE / USA, but the posting's perks mention a 'hybrid work environment': confirm remote on the employer page. Earlier ParetoHealth applications: Senior Data Engineer, Principal Data Architect. Source: builtin lane 2026-12-12b.",
   "id": "2ecc15068397",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47211,7 +47237,9 @@
   "note": "Posted 2026-12-05 (builtin); Remote (US); pay not stated. Built In card 12907858 (remote AI & ML expert-leader listing; never read by the hourly sweep). Builds and leads a new enterprise AI engineering team (Azure AI platform and gateway, retrieval, evaluation framework, agentic applications) and hires it; 10+ yrs. An internal enterprise AI platform at an aviation-services company: engineering work, but check it against the corporate-IT rule. Source: builtin lane 2026-12-12b.",
   "id": "e16ecdfc0a33",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47223,7 +47251,9 @@
   "note": "Posted 2026-12-08 (builtin); Remote (US; Patch is remote-first); $225,000 - $275,000. Built In card 12950409 (remote AI & ML expert-leader listing; never read by the hourly sweep). Patch (patch.com local news; not patch.io). Product-and-engineering VP: asks proven commercial results in self-serve SMB products plus 10+ yrs as an engineer or engineering manager and 5+ yrs leading leaders. Product-heavy. Source: builtin lane 2026-12-12b.",
   "id": "8ddb466df677",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47235,7 +47265,9 @@
   "note": "Posted 2026-12-04 (builtin); New York, NY (hybrid); $215,000 - $237,000. Built In card 12880447 (builtinnyc.com hybrid software-engineering senior listing; never read by the hourly sweep). Leads a small team of conversion engineers (bank and credit-union data migrations onto Narmi's digital-banking platform) while staying hands-on in Python backend; 7+ yrs, 2+ yrs leading; includes customer-facing project leadership. Narmi is a fintech software vendor, not a financial institution. Source: builtin lane 2026-12-12b.",
   "id": "4fcc2b2c2caf",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47247,7 +47279,9 @@
   "note": "Posted 2026-12-08 (builtin); Remote (US among many listed countries; US sites Nevada / New York / Collegeville, PA); $177,000 - $294,000. Built In card 12986150 (remote data-engineering senior listing; never read by the hourly sweep). Built In level Senior: a hands-on, Director-titled data engineer building the pipelines and integrations that feed Medical Affairs AI; 8+ yrs; occasional travel. Pfizer careers are on Workday (not opened today). Earlier Pfizer applications: Director Enterprise Architect (Patient Services Platforms), Director Applied AI (rejected; different role). Pay from the Built In card. Source: builtin lane 2026-12-12b.",
   "id": "303ecd098f18",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -47307,7 +47341,9 @@
   "note": "Posted 2026-12-08 (builtin); Remote (US) or hybrid (San Diego / Santa Clara ..); $201,000 - $352,000. Built In card 12978813 (remote ML-engineering senior listing; never read by the hourly sweep). 'Also open to fully remote work within the US'. Voice AI platform (distributed systems across regions, LLM applications, agents); 12+ yrs. Pay from the Built In card. Source: builtin lane 2026-12-12b.",
   "id": "0f092454ceba",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47319,7 +47355,9 @@
   "note": "Posted 2026-12-07 (builtin); Remote (US) or hybrid Chicago / New York / Redwood City; $200,000 - $260,000. Built In card 12940023 (remote and NYC-hybrid AI & ML senior listings; never read by the hourly sweep). Production LLM / NLP pipelines and platform tooling for ML scientists, with on-call: an engineering role (the Built In URL slug says 'scientist'; the title and duties do not). Earlier Tempus application: Senior Data Engineer. Source: builtin lane 2026-12-12b.",
   "id": "23a4cb8698bc",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47331,7 +47369,9 @@
   "note": "Posted 2026-12-10 (builtin); New York, NY (hybrid); $220,000 - $265,000. Built In card 13109960 (builtinnyc.com hybrid AI & ML senior listing; never read by the hourly sweep). Hands-on technical lead for a real-time ML fraud-detection platform; 8+ yrs. Source: builtin lane 2026-12-12b.",
   "id": "c160c7ae72b4",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47343,7 +47383,9 @@
   "note": "Posted 2026-12-06 (builtin); New York, NY (hybrid; FreeWheel); $150,567 - $225,850. Built In card 12922677 (builtinnyc.com hybrid software-engineering senior listing; never read by the hourly sweep). FreeWheel ad platform, C++ on Linux; 5+ yrs. Comcast careers are on Workday (not opened today). Source: builtin lane 2026-12-12b.",
   "id": "31bd615c4672",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47355,7 +47397,9 @@
   "note": "Posted 2026-12-04 (builtin); Remote (US; remote-first); $140,000 - $187,000. Built In card 12835600 (remote AI & ML expert-leader listing; never read by the hourly sweep). Production AI platform (agentic workflows, evaluation, data pipelines, cloud); 9+ yrs. Source: builtin lane 2026-12-12b.",
   "id": "da5a15125bbf",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47367,7 +47411,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote (US); pay not stated. Built In card 13206336 (remote DevOps / Platform expert-leader listing; never read by the hourly sweep). Platform group under the EVP Platform & Security: CI merge gates, test data, ephemeral sandboxes, agent compute, disaster recovery, with a share of infra on-call (ET evenings). Platform / developer-infrastructure work, not an SRE title. Earlier Reign application: Head of AI Developer Infrastructure. Source: builtin lane 2026-12-12b.",
   "id": "8d6dd9bdd541",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47379,7 +47425,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote (US); pay not stated. Built In card 13212245 (remote data-engineering senior listing; never read by the hourly sweep). Azure / Databricks enterprise data platform (Silver layer), SQL Server / SSIS ETL; 5-7+ yrs. Earlier Curana application: Director, Data Engineering (position filled). Source: builtin lane 2026-12-12b.",
   "id": "db79286335e5",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47391,7 +47439,9 @@
   "note": "Posted 2026-12-11 (builtin); Remote (US); $175,000 - $205,000. Built In card 13200647 (remote data-engineering senior listing; never read by the hourly sweep). Technical lead for divisional data engineering (#LI-REMOTE). Insurance broker: remote is fine under the financial-institution rule. Source: builtin lane 2026-12-12b.",
   "id": "97dd0b6abe84",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47403,7 +47453,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote (US) or hybrid New York; $180,000 - $250,000. Built In card 13214090 (remote AI & ML expert-leader listing; never read by the hourly sweep). Behavioral-AI startup: recommenders, personalization, online inference. Posting says 'Fully remote or hybrid from NYC' (Built In's 'Only, TN' location is a parsing artifact). Source: builtin lane 2026-12-12b.",
   "id": "e9af847ed615",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47415,7 +47467,9 @@
   "note": "Posted 2026-12-10 (builtin); Remote (US); pay not stated. Built In card 12763778 (remote data-engineering senior listing; never read by the hourly sweep). Snowflake / dbt performance, standards and CI; 6+ yrs. Built In first listed it about 2026-12-02 (card id) and reposted it 2026-12-10: inside the window either way. Earlier Kodiak application: Director - Software Engineering. Source: builtin lane 2026-12-12b.",
   "id": "4d1ef6af2769",
   "added": "2026-12-12T19:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47440,7 +47494,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote, USA; pay not stated. Applied AI engineering on agent inference (Go, Temporal, evaluation harness); posting location United States (remote). Built In auto page. Source: hourly sweep 1212an (Built In).",
   "id": "03416da28d1e",
   "added": "2026-12-12T19:55:03Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47452,7 +47508,9 @@
   "note": "Posted 2026-12-11 (builtin); Remote, BRA, MEX, ARG, USA, San Francisco, California, USA; pay not stated. Agentic AI systems for a US remittance / fintech app (remote US or San Francisco listed). Built In auto page. Source: hourly sweep 1212an (Built In).",
   "id": "b25b2a13babc",
   "added": "2026-12-12T19:55:03Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47464,7 +47522,9 @@
   "note": "Posted 2026-12-12 (builtin); Remote, USA, New York, New York, USA; 210000-285000. Remote-first behavioral-health company; $210K-$285K. Built In auto page. Source: hourly sweep 1212an (Built In).",
   "id": "e5fd6d4ed880",
   "added": "2026-12-12T19:55:03Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -47530,5 +47590,107 @@
   "added": "2026-12-12T19:55:03Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Archer",
+  "title": "Senior Director, AI Research",
+  "url": "https://job-boards.greenhouse.io/archer56/jobs/8009003003",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (employer site); San Jose, CA (Bay Area; on-site / hybrid terms not stated); $273,000 - $410,000. Your call: Archer Aviation's Senior Director, AI Research (San Jose, $273K-$410K) asks for an M.S. / PhD with publications and lists robot-manipulation models as a plus; apply on its Greenhouse page if you want it (the bot holds it). Posted 2026-12-01 (Greenhouse first_published, saved sweep h1212a; board archer56, job 8009003003). Archer Aviation (eVTOL air taxis, unmanned aircraft, aviation AI): leads AI research and model development into production for airlines, airports and pilots (data, pre / post-training, evals, deployment; scaling training and inference) and hires / grows the AI research team. HAND-REVIEW BEFORE THE BOT: asks an M.S. / PhD and a research track record (publications, deployed systems), and the bonus qualifications mention VLA models for robotic manipulation / mobility and imitation learning - confirm it is aviation AI product work, not robot learning (robotics line). Getro lists it as Archer Technologies (AlleyCorp's board) and only the relaxed re-screen surfaced it (title word 'Research'). Gate ok (1 earlier Archer application: Senior AI Research Engineer). Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "f6d0677760a7",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Rippling",
+  "title": "Staff Software Engineer - Payroll AI Experience",
+  "url": "https://ats.rippling.com/rippling/jobs/0b554730-7b85-4313-958e-66dc743a10b0",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (rippling); San Francisco, CA (hybrid: office-based staff work in office at least 3 days a week; also listed: Seattle, New York, Toronto); $189,000 - $315,000 (US Tier 1). Posted 2026-12-11 (Rippling's own ATS, createdOn 2026-12-11T11:35 PT). Engineering / Finance Products / Payments - Run AI Experience team: hands-on Staff backend role building the backend foundations shared by payroll UIs and AI experiences, AI-assisted payroll review / approval and a payroll analyst agent. Pick San Francisco (New York hybrid is also allowed). Found on Soma Capital's board (jobs.somacap.com) by the team-word re-screen ('Payroll'). Gate ok (no earlier Rippling applications). Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "2cb04eba6e8e",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Charta Health",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d",
+  "apply_url": "https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d/application",
+  "note": "Posted 2026-12-11 (ashby); San Francisco, CA (in person at the SF headquarters; the NYC office is also listed - NY on-site is out, pick SF); $149,000 - $305,000. Posted 2026-12-11 per Getro (Madrona's board; created on its own, not in a batch); Ashby publishedAt not checked (Ashby paused until 2026-12-13T07:56Z) and the posting is not in any saved Ashby sweep. Unleveled title kept under the brief's Bay Area rule (stated pay max $305K >= $180K). Review before the Click Run: all-levels posting ('We are hiring SWEs of ALL levels including Senior and Staff'; the text describes the Senior Software Engineer role; asks 0-10+ years). AI platform for healthcare operations (revenue cycle, clinical and administrative workflows); backend Python / Node.js / Java, microservices. Gate ok (1 earlier Charta application: Tech Lead Manager); the only unleveled Charta role. Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "c0081622fab7",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Illumio",
+  "title": "Staff Engineer, Cloud Security",
+  "url": "https://jobs.ashbyhq.com/illumio/54bbaee2-3751-4e02-9913-9b61621308fa",
+  "apply_url": "https://jobs.ashbyhq.com/illumio/54bbaee2-3751-4e02-9913-9b61621308fa/application",
+  "note": "Posted 2026-12-10 (ashby); Sunnyvale, CA (on-site 5 days a week at headquarters; Bay Area); $196,000 - $235,000. Posted 2026-12-10 (Ashby publishedAt 2026-12-10T00:47Z, from the saved Ashby sweep a1210av as recorded in lanes/senior30h_tools/s30_al.json; Getro created 2026-12-10). Product engineering on Illumio's cloud security product: containerized Go microservices on Kubernetes for a distributed multi-tenant system processing public-cloud telemetry and events; designs and owns services; 8+ years; mentors juniors. Not a security-only role (the hourly sweep hid it for the team word 'Security'). Software subject to U.S. export controls (offer contingent on compliance; no clearance). Illumio: 5 applications on the ledger and 9 listed rows - check the 10-per-company cap at ingest. Found on General Catalyst's board. Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "7e3a1c5e11b5",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "microsoft careers (eightfold)",
+  "company": "Microsoft",
+  "title": "Principal Forward Deployed Engineer",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557131934",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (microsoft careers (eightfold)); Mountain View, CA (Bay Area; also listed: Redmond, WA and Hillsboro, OR; no remote / hybrid terms stated); $142,800 - $274,800 (US typical base, IC5; the Bay Area range differs). Posted 2026-12-09 (Microsoft's own job record, t_create; job 200070588, Software Engineering IC5, Cloud + AI). Microsoft SCHIE (Azure cloud hardware / infrastructure org): embeds with the infrastructure engineering teams (validation, diagnostics, reliability, fleet operations) to build and deploy production AI-powered systems from fleet telemetry and cloud services, then turn them into reusable capabilities; internal forward-deployed role, not customer-facing. 6+ years of coding experience required (8+ preferred); Microsoft Cloud Background Check (not an active clearance). Pick Mountain View on the form. Getro lists it under SwiftKey (a Microsoft company) on Accel's board jobs.accel.com. Gate ok on Microsoft (1 earlier application: Principal Software Engineer, Xbox Media). Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "ca4f11c8b781",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": [
+   "2026-12-12T20:15:30Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "BigCommerce",
+  "title": "Senior Software Engineer (Scala)",
+  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (workday); Remote (United States; remote-first company, #LI-REMOTE); $116,000 - $195,000. workday (req JR102798; no Workday request today). Posted 2026-12-09 per Getro only (GGV's board jobs.ggvc.com, created with two other BigCommerce jobs at 12:32Z): the Workday posting date was not checked - confirm it is on or after 2026-11-28 before applying (Getro re-dates some boards: Netflix JR43291 and Cribl showed December Getro dates for postings from June-October). Commerce (BigCommerce / Feedonomics / Makeswift) API Platform team: public API gateway and Storefront GraphQL API, Scala services on the JVM (Pekko HTTP, gRPC) plus some Go; 5+ years backend incl. 3+ in Scala; on-call. Gate ok (earlier BigCommerce applications: Lead Software Engineer-Backend (PHP), Lead Software Engineer - AI). Source: VC lane 2026-12-12b. For the Workday bot: confirm the Workday posting date (>= 2026-11-29) first. Source: vc lane 2026-12-12b.",
+  "id": "1a2903b9fff3",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Mill",
+  "title": "Data/Cloud Software Engineer",
+  "url": "https://job-boards.greenhouse.io/Mill/jobs/4761939005",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (greenhouse); San Bruno, CA (on-site; Bay Area, San Mateo County); $220,000 - $260,000. Posted 2026-12-09 (Greenhouse first_published, saved sweep h1212a; board Mill, job 4761939005). Unleveled title kept under the brief's rule (stated pay max $260K; 5+ years asked); the text calls the role 'Senior Data Engineer on Mill's Cloud team': pipelines and cloud infrastructure for commercial deployments, device-fleet health, MLOps pipelines for computer-vision models, the cloud side of OTA updates, data governance for AI. San Bruno is in the Bay Area (harvest.py's Bay Area list lacks it, so the Greenhouse sweep read it as on-site elsewhere). Gate ok (1 earlier Mill application: Full Stack Tech Lead - Senior); the only unleveled Mill role. Found on Energy Impact Partners' board. Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "9f99c6a580d8",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Town",
+  "title": "Software Engineer, Payments",
+  "url": "https://jobs.ashbyhq.com/town/2cd53b06-1a4c-4e40-86ff-e952b65dc10c",
+  "apply_url": "https://jobs.ashbyhq.com/town/2cd53b06-1a4c-4e40-86ff-e952b65dc10c/application",
+  "note": "Posted 2026-12-09 (ashby); San Francisco, CA (in person 4 days a week in the Financial District; the NYC office is also listed); not stated. Posted 2026-12-09 per Getro (Menlo Ventures' board; created on its own, Town's other postings were created 12-04); Ashby publishedAt not checked (Ashby paused until 2026-12-13T07:56Z) and the posting is not in any saved Ashby sweep. Unleveled title kept under the brief's Bay Area rule: asks 8+ years building and running backend / distributed systems and owning the technical direction of large cross-team systems. Owns payments and billing end to end on the Growth team (checkout, subscriptions / credits, usage-based billing, Stripe integrations), reports to the Head of Engineering. Town (town.com) applications on the ledger: Backend Engineer. Gate ok; the only unleveled Town role. Source: VC lane 2026-12-12b. Source: vc lane 2026-12-12b.",
+  "id": "94d4b89c2dd0",
+  "added": "2026-12-12T20:12:12Z",
+  "sent": []
  }
 ]
