@@ -22,7 +22,8 @@ The first 401/403/406/429/503 (or a bot-check page) pauses that host 24 h in blo
 sends it nothing more. Pages are cached in <scratchpad>/dice_cache for DICE_CACHE_H hours (default 8), so a re-run
 (for example after a hand review with DICE_DROP) costs no new listing requests.
 Env: DICE_HOURS posting window in hours (default 48; Dice's facet Today / Last 3 Days / Last 7 Days is chosen to cover it and
-the cards are then cut to the window), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
+the cards are then cut to the window), DICE_LEAD_HOURS a longer window for leadership titles (exec / director / manager by
+gates.level; default DICE_HOURS; the facet covers the larger of the two; 2026-12-12), DICE_PAGES listing pages per search (default 6, 30 cards each; Dice ignores pageSize),
 DICE_DETAIL max detail pages (default 25; 0 = list and screen only), DICE_DROP '|'-separated company names or job guids
 dropped on hand review, DICE_KEEP '|'-separated job guids restored on hand review (they skip the title, staffing-name and
 recruiter-account card rules only), DICE_SEARCHES (default remote,bay,nyc; nyc = Hybrid listings within 10 mi of New York City,
@@ -40,7 +41,9 @@ import gates as g
 SC = os.environ.get("SC", "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad")
 TAG = sys.argv[1] if len(sys.argv) > 1 else time.strftime("%Y%m%d")
 HOURS = float(os.environ.get("DICE_HOURS", "48"))
-POSTED = "ONE" if HOURS <= 24 else "THREE" if HOURS <= 72 else "SEVEN"   # Dice's posting-date facet: Today / Last 3 Days / Last 7 Days
+LEAD_HOURS = float(os.environ.get("DICE_LEAD_HOURS") or HOURS)   # 2026-12-12: leadership titles (gates.level exec / director / manager) may get a longer window than IC titles (lane brief: IC 3 days, leadership 7 days)
+_WIN = max(HOURS, LEAD_HOURS)
+POSTED = "ONE" if _WIN <= 24 else "THREE" if _WIN <= 72 else "SEVEN"   # Dice's posting-date facet: Today / Last 3 Days / Last 7 Days
 PAGES = int(os.environ.get("DICE_PAGES", "6"))
 GAP = max(3.0, float(os.environ.get("DICE_GAP", "3.5")))
 MAXREQ = int(os.environ.get("DICE_MAX", "40"))
@@ -190,7 +193,18 @@ BAYLOC = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("
 NYCLOC = [("location", "New York, NY, USA"), ("latitude", "40.7127753"), ("longitude", "-74.0059728"), ("countryCode", "US"),
           ("locationPrecision", "City"), ("adminDistrictCode", "NY"), ("radius", "10"), ("radiusUnit", "mi"), ("includeRemote", "false"),
           ("filters.workplaceTypes", "Hybrid")]   # 2026-12-10: applicant 2026-12-09 "open to New York Hybrid"; NY on-site and New Jersey stay out (loc_ok decides each card)
-SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC, "nyc": NYCLOC}
+# 2026-12-12 (dice lane): Dice's page forces includeRemote=true on every location search (the "bay" query above also returns all
+# ~790 US-remote jobs) and serves at most 25 pages (750 cards) per query; pages past 25 repeat page 25. A 7-day "bay" query
+# (~1,540 results) was therefore truncated to a relevance-ordered sample. baysf / baysb split the Bay Area into two On-Site
+# circles (San Francisco 30 mi, Sunnyvale 20 mi; ~360 + ~580 results for 7 days) that stay under the cap. Bay Area jobs are
+# typed On-Site on Dice (a Hybrid filter returned 0 results).
+_SF = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("longitude", "-122.4194155"), ("countryCode", "US"), ("locationPrecision", "City"),
+       ("adminDistrictCode", "CA"), ("radius", "30"), ("radiusUnit", "mi"), ("includeRemote", "false"), ("filters.workplaceTypes", "On-Site")]
+_SV = [("location", "Sunnyvale, CA, USA"), ("latitude", "37.36883"), ("longitude", "-122.0363496"), ("countryCode", "US"), ("locationPrecision", "City"),
+       ("adminDistrictCode", "CA"), ("radius", "20"), ("radiusUnit", "mi"), ("includeRemote", "false"), ("filters.workplaceTypes", "On-Site")]
+SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC, "baysf": _SF, "baysb": _SV, "nyc": NYCLOC}
+MAXPAGE = 25   # Dice serves at most 25 pages per query
+def is_bay(c): return any(k.startswith("bay") for k in c.get("_kind", [])) and not c.get("isRemote")   # a remote-flagged job reaches every location search (forced includeRemote): its own location decides
 def list_url(kind, page):
     ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME")] + ([("filters.easyApply", "false")] if EASY == "false" else [("filters.easyApply", "true")] if EASY == "only" else []) + [("page", str(page)), ("pageSize", "100")]
     assert all(k != "q" for k, _ in ps)     # robots.txt: no keyword searches
@@ -198,12 +212,13 @@ def list_url(kind, page):
 
 cards, meta = {}, {}
 for kind in SEARCH_KINDS:
-    for p in range(1, PAGES + 1):
+    for p in range(1, min(PAGES, MAXPAGE) + 1):
         h = get(list_url(kind, p))
         if not h: break
         s = rsc(h); jl = obj_after(s, '{"jobList":') or obj_after(s, '"jobList":')
         if not isinstance(jl, dict): print(f"  {kind} page {p}: no job list in the page"); break
         m = jl.get("meta") or {}
+        if str(m.get("currentPage") or p) != str(p): print(f"  {kind} page {p}: Dice served page {m.get('currentPage')} (end of what it serves)"); break
         if p == 1:
             meta[kind] = {"total": m.get("totalResults"), "pageSize": m.get("pageSize"), "pageCount": m.get("pageCount"),
                           "facets": {f.get("facetName"): {str(x.get("value")): x.get("count") for x in f.get("facetResults") or []} for f in m.get("facetQueryResults") or []}}
@@ -224,7 +239,8 @@ def screen(c, kept):
     if not t or not co: return "unparsed card"
     if (c.get("guid") or "").lower() in DROP or co.lower() in DROP or g.norm(co) in {g.norm(x) for x in DROP} or (g.key(co), t.lower()) in DROP_PAIRS: return "dropped on hand review"
     pt = ts(c.get("postedDate"))
-    if not pt or NOW - pt > HOURS * 3600: return f"posted more than {HOURS:g} h ago"
+    lim = LEAD_HOURS if g.level(t) in ("exec", "director", "manager") else HOURS
+    if not pt or NOW - pt > lim * 3600: return f"posted more than {lim:g} h ago"
     et = c.get("employmentType") or ""
     if re.search(r"third party|contract|part-time|temporary", et, re.I) or not re.search(r"full-time", et, re.I): return f"employment type ({et})"
     if (c.get("guid") or "").lower() not in KEEP:   # DICE_KEEP: restored on hand review; posting age, terms, location, pay and gates still apply
@@ -240,7 +256,7 @@ def screen(c, kept):
     locs = [jl.get("displayName") or ""] if isinstance(jl, dict) else []
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
     wp = "remote" if "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if wps else ""))
-    if "bay" in c.get("_kind", []) and wp != "remote": locs = [l + " (Bay Area: within 50 mi of San Francisco)" for l in locs] or ["Bay Area"]   # Dice's own geo filter
+    if is_bay(c) and wp != "remote": locs = [l + " (Bay Area: Dice geo search)" for l in locs] or ["Bay Area"]   # Dice's own geo filter
     ok, lw = ns["loc_ok"](locs, bool(c.get("isRemote")) and wp in ("", "remote"), wp)
     if not ok: return "location: " + lw
     pm, hourly = pay_of(c.get("salary"))
@@ -335,7 +351,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     where = ((c.get("jobLocation") or {}).get("displayName") or next((l for l in locs[::-1] if l), "")).replace(", USA", "")
     remote = (jp.get("jobLocationType") or "") == "TELECOMMUTE" or "Remote" in (c.get("workplaceTypes") or [])
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
-    if "bay" in c.get("_kind", []) and "remote" not in wps: locs = [l + " (Bay Area: within 50 mi of San Francisco)" for l in locs if l] or ["Bay Area"]
+    if is_bay(c) and "remote" not in wps: locs = [l + " (Bay Area: Dice geo search)" for l in locs if l] or ["Bay Area"]
     ok, lw = ns["loc_ok"](locs, remote and "hybrid" not in wps and "on-site" not in wps, "remote" if remote and "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if "on-site" in wps else "")))
     if not ok: c["_screen"] = "detail: location " + lw; continue
     route, ats, post, rn = resolve(co, (ad.get("url") or "") if ad.get("type") == "APPLY_TO_URL" else "")

@@ -46685,5 +46685,17 @@
   "added": "2026-12-12T07:23:18Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "XDOF",
+  "title": "Member of Technical Staff, Robotics Data",
+  "url": "https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d",
+  "apply_url": "https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d/application",
+  "note": "Posted 2026-12-03 (ashby); On-site, San Mateo, CA; $180,000 - $250,000 + equity. Robotics training-data platform (data collection systems, exabyte-scale data warehouse); unleveled title kept by the Bay Area pay rule; XDOF's one unleveled slot (its other 14 roles are robotics autonomy / perception / controls / embedded / research, or product). Applicant-named AI infrastructure list (2026-12-11). Source: applicant list 2026-12-11 (AI infrastructure 33).",
+  "id": "3e0c4f880403",
+  "added": "2026-12-12T07:51:35Z",
+  "sent": []
  }
 ]

@@ -380,5 +380,17 @@
   "code": 429,
   "at": "2026-12-11T19:12:04Z",
   "note": "builtin lane 20261211 employer posting lookup: 429 on https://www.workable.com/api/accounts/550255?details=true"
+ },
+ "careers.nea.com": {
+  "until": 1797147802.3541617,
+  "code": 403,
+  "at": "2026-12-12T07:43:22Z",
+  "note": "refused the VC lane agent 20261212a (non-Getro VC boards / employer posting checks)"
+ },
+ "www.finsmes.com": {
+  "until": 1797147839.9831946,
+  "code": 403,
+  "at": "2026-12-12T07:43:59Z",
+  "note": "startups lane 20261212a: 403 on robots.txt (bot wall); not fetched further"
  }
 }

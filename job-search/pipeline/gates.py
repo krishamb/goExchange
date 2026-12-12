@@ -31,6 +31,7 @@ ALIAS = {"kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "
          "kobie": "kobiemarketing", "beyondtrustsoftware": "beyondtrust",
          "snapchat": "snap", "wex": "wexinc", "empowerannuityinsurancecompanyofamerica": "empower",
          "fordmotor": "ford",
+         "allstateinsurance": "allstate",   # 2026-12-12 dice lane: Dice's "Allstate Insurance Company" missed the ledger's Allstate entry (a same-role rejection)
          "rulahealth": "rula",   # 2026-12-09 dice lane: Dice lists Rula as "Rula Health"; its Ashby rows are keyed rula (a listed MarTech role came back as new)
          "everpureformerlypurestorage": "everpure", "purestorage": "everpure",
          "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
