@@ -31,16 +31,19 @@
     "2026-10-05",
     "2026-11-05",
     "2026-12-06",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Developer, Trust Platforms",
     "Engineering Manager, Infrastructure (Device Trust)",
     "Senior Developer, Device Trust",
-    "Senior Developer, Billing Platform"
+    "Senior Developer, Billing Platform",
+    "Director of Engineering, Agentic Engineering"
    ],
-   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
+   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "23andme": {
    "name": "23andMe",
@@ -2003,7 +2006,15 @@
   "atomic": {
    "company": "atomic",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "VP of Engineering"
+   ],
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "atomicmachines": {
    "company": "Atomic Machines",
@@ -2612,14 +2623,17 @@
    "dates": [
     "2026-10-08",
     "2026-11-22",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
    ],
-   "count": 3,
+   "count": 4,
    "via": "ashby browser run (part 1)",
    "roles": [
     "Engineering Manager, Inference Performance",
-    "Engineering Manager, Cloud Platform"
-   ]
+    "Engineering Manager, Cloud Platform",
+    "Engineering Manager, Forward Deployed Engineering (LLM)"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "basil": {
    "company": "basil",
@@ -3472,25 +3486,31 @@
   "brightwheel": {
    "name": "brightwheel",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
-    "Senior Engineering Manager, Product"
+    "Senior Engineering Manager, Product",
+    "Senior Engineering Manager, Data Platform"
    ],
-   "status": "rejected 2026-11-13 (Senior Engineering Manager, Product): Selected another candidate"
+   "status": "rejected 2026-11-13 (Senior Engineering Manager, Product): Selected another candidate",
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "brigit": {
    "name": "Brigit",
    "dates": [
-    "2026-10-09"
+    "2026-10-09",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
-    "Engineering Manager"
-   ]
+    "Engineering Manager",
+    "Head of Engineering, VP"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "broadcastwell": {
    "company": "broadcastwell",
@@ -12587,12 +12607,15 @@
   },
   "mapbox": {
    "name": "Mapbox",
-   "dates": [],
-   "count": 1,
-   "roles": [
-    "Senior AI Engineer, MapGPT"
+   "dates": [
+    "2026-12-11"
    ],
-   "note": "applied from the Oct 10-11 Ashby one-click page (ash8/oct10b_queue.json); no confirmation email was recorded, so the date is unknown; known from the 2026-10-27 rejection email",
+   "count": 2,
+   "roles": [
+    "Senior AI Engineer, MapGPT",
+    "Director of Engineering, Platform Infrastructure"
+   ],
+   "note": "applied from the Oct 10-11 Ashby one-click page (ash8/oct10b_queue.json); no confirmation email was recorded, so the date is unknown; known from the 2026-10-27 rejection email; applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)",
    "status": "rejected 2026-10-27 (Senior AI Engineer, MapGPT)"
   },
   "mariadbplc": {
@@ -15416,13 +15439,16 @@
    "name": "Paraform",
    "dates": [
     "2026-10-08",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-11"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Technical Lead Manager, AI Platform",
-    "Senior Product Engineer"
-   ]
+    "Senior Product Engineer",
+    "Director of Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "parakeethealth": {
    "name": "Parakeet Health",
@@ -26158,9 +26184,10 @@
     "2026-10-08",
     "2026-11-03",
     "2026-11-23",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-11"
    ],
-   "count": 11,
+   "count": 12,
    "roles": [
     "Senior Software Engineer \u2013 Developer Studio",
     "Engineering Manager - Autonomy Data",
@@ -26171,19 +26198,24 @@
     "Senior Software Engineer - Simulation Orchestration",
     "Senior Software Engineer - Neural Simulation",
     "Senior Software Engineer \u2013 Maps Infrastructure",
-    "Senior Software Engineer - Data Engine"
+    "Senior Software Engineer - Data Engine",
+    "Head of Platform"
    ],
-   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
+   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "poesis": {
    "name": "Poesis",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Member of Technical Staff | Data Engineering, Finance"
-   ]
+    "Member of Technical Staff | Data Engineering, Finance",
+    "Member of Technical Staff | Head of Production & Trading Platform"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "fasanaracapital": {
    "name": "Fasanara Capital",
@@ -28457,12 +28489,15 @@
   "render": {
    "name": "render",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-11"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior/Staff Analytics Engineer "
-   ]
+    "Senior/Staff Analytics Engineer ",
+    "Senior Director of Engineering, Runtime"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   },
   "geniusai": {
    "name": "geniusai",
@@ -30971,6 +31006,205 @@
    "roles": [
     "Principal Engineer, Software Development"
    ]
+  },
+  "1uphealth": {
+   "name": "1upHealth",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President, Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "dispatch": {
+   "name": "Dispatch",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "benchling": {
+   "name": "Benchling",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Admin Platform"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "databook": {
+   "name": "Databook",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Applied AI"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "inco": {
+   "name": "Inco AI",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Technical Staff"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "ironsite": {
+   "name": "Ironsite",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 2,
+   "roles": [
+    "Head of Platform",
+    "Head of Machine Learning Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "trm": {
+   "name": "TRM Labs",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Engineering, Ardence"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "aplaceformom": {
+   "name": "A Place for Mom",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director of Engineering - Web Platform"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "horizon3": {
+   "name": "Horizon3.ai",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director, Data Platform & Analytics"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "overjet": {
+   "name": "Overjet",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director of Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "freshpaint": {
+   "name": "freshpaint",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Engineering"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "g2": {
+   "name": "G2",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of AI/ML Platform"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "auroraoperations": {
+   "name": "aurora-operations-inc",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Staff Tech Lead Manager - Core Cloud Services"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "cloudzero": {
+   "name": "CloudZero",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Engineering Manager, Application Platform"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "commodityai": {
+   "name": "CommodityAI",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "cooper": {
+   "name": "Cooper AI",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "envoy": {
+   "name": "Envoy",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Engineering Manager"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "flaglerhealth": {
+   "name": "flaglerhealth",
+   "dates": [
+    "2026-12-11"
+   ],
+   "count": 1,
+   "roles": [
+    "Technical Lead Manager"
+   ],
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
   }
  }
 }
