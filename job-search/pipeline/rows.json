@@ -46807,5 +46807,41 @@
   "added": "2026-12-12T08:11:15Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Handshake",
+  "title": "Staff Software Engineer, Pay, Trust and Safety",
+  "url": "https://jobs.ashbyhq.com/handshake/cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb",
+  "apply_url": "https://jobs.ashbyhq.com/handshake/cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb/application",
+  "note": "Posted 2026-12-11 (ashby); San Francisco, CA (on-site; New York on-site also listed - SF only); $254K - $317.5K. Posted 2026-12-11 (Ashby publishedAt). Payments + Trust and Safety squad, Staff IC (no reports), reports to the EM for Pay. Board already swept hourly; harvest's title filter drops the team word 'Safety' (startups lane team-word re-screen of the saved sweep a1212ab_raw). Source: startups lane 2026-12-12a. Source: startups lane 2026-12-12a.",
+  "id": "7f4ccd374d8e",
+  "added": "2026-12-12T08:18:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Multifactor",
+  "title": "Senior Full-Stack Engineer",
+  "url": "https://www.ycombinator.com/companies/multifactor/jobs/W6L9MWA-senior-full-stack-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (yc); San Francisco, CA (on-site); $160K - $230K + 0.25% - 0.50% equity. YC F25 (account sharing for people and AI agents). Created '2 days' ago on its public YC jobs page (read 2026-12-12) and posted on HN 2026-12-10; 6+ years. No Ashby / Lever board (both 404): apply with the applicant's YC account. Its sibling 'Senior Software Engineer, Agent Infrastructure' asks 3+ y Source: startups lane 2026-12-12a. Source: startups lane 2026-12-12a.",
+  "id": "856aba9624c3",
+  "added": "2026-12-12T08:18:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "The Zebra",
+  "title": "Senior Software Engineer, Growth + Partnerships",
+  "url": "https://jobs.ashbyhq.com/The%20Zebra/64b168ab-bcda-4ace-a0d2-a58910daadb1",
+  "apply_url": "https://jobs.ashbyhq.com/The%20Zebra/64b168ab-bcda-4ace-a0d2-a58910daadb1/application",
+  "note": "Posted 2026-12-03 (ashby); United States (remote; HQ Austin; not hiring in Massachusetts); not stated. Posted 2026-12-03 (Ashby publishedAt). 5+ years; full-stack (Python/Django, React, Node) on the growth / partnerships team of an insurance-comparison marketplace. Harvest's title filter drops the team word 'Partnerships' (team-word re-screen of a1212ab_raw). Source: startups lane 2026-12-12a. Source: startups lane 2026-12-12a.",
+  "id": "528589854aef",
+  "added": "2026-12-12T08:18:27Z",
+  "sent": []
  }
 ]

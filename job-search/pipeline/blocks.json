@@ -404,5 +404,17 @@
   "code": 403,
   "at": "2026-12-12T08:02:37Z",
   "note": "fintech lane 20261212a: 403 on the public /engineering listing (first request after robots.txt)"
+ },
+ "paypal.eightfold.ai": {
+  "until": 1797149897.4239063,
+  "code": 403,
+  "at": "2026-12-12T08:18:17Z",
+  "note": "fintech lane 20261212a: 403 on /api/apply/v2/jobs (robots allows /api/apply); a shell loop sent 2 more queries after the first 403 before stopping"
+ },
+ "careers.bankofamerica.com": {
+  "until": 1797150222.22131,
+  "code": 403,
+  "at": "2026-12-12T08:23:42Z",
+  "note": "fintech lane 20261212a: 403 on robots.txt (first request)"
  }
 }

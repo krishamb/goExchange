@@ -3356,7 +3356,8 @@
     "2026-10-07",
     "2026-10-15",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-12"
    ],
    "roles": [
     "Senior Software Engineer, FinOps",
@@ -3364,9 +3365,10 @@
     "Senior Software Engineer, Desktop",
     "Senior Software Engineer, Query Platform",
     "Senior Software Engineer, Metadata Orchestration",
-    "Senior Software Engineer, Omni"
+    "Senior Software Engineer, Omni",
+    "Senior Software Engineer, Partner Integrations"
    ],
-   "count": 6,
+   "count": 7,
    "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward",
    "rejected": true
   },
@@ -15209,15 +15211,18 @@
     "Senior Director of Engineering - Women's Health",
     "Staff AI Engineer - Developer Productivity",
     "Staff Full Stack Engineer",
-    "Staff AI Data Transformation Architect"
+    "Staff AI Data Transformation Architect",
+    "Senior Data Engineer \u2013 Supply Chain",
+    "Senior Data Engineer, Marketing"
    ],
    "dates": [
     "2026-11-05",
     "2026-12-03T02:39:16Z",
     "2026-12-03T03:24:14Z",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-12"
    ],
-   "count": 6,
+   "count": 8,
    "aliases": [
     "\u014cURA",
     "OURA"
@@ -31205,6 +31210,16 @@
     "Technical Lead Manager"
    ],
    "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29)"
+  },
+  "zoo": {
+   "name": "Zoo",
+   "dates": [
+    "2026-12-12"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, Design for Manufacturing"
+   ]
   }
  }
 }

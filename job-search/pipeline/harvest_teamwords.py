@@ -1,0 +1,237 @@
+"""harvest_teamwords.py <tag> [days=7] (HARVEST_FROM=<saved raw sweep> required: a no-request re-screen of a saved sweep that lets team words such as Marketing / Partnerships / Supply Chain / Safety / Design stand after a clear Senior / Staff engineering title; hand-review every kept row; added 2026-12-12 from the startups lane)
+Original harvest.py docstring: harvest.py <tag> [days=7] [ats=ashby,lever,greenhouse] -> one sweep of the public board APIs (rebuilt 2026-11-28).
+
+Reads boards.json ({"ashby": [...], "lever": [...], "greenhouse": [...]}), lists every board's jobs, keeps postings
+published inside the window that pass the title / location / pay rules and gates.allow, and writes
+<scratchpad>/harvest/<tag>.json (rows) plus a one-line summary. Refusal-aware: the FIRST 401 / 403 / 406 / 429 / 503
+from a host stops all requests to that host and writes a 24 h pause to blocks.json (kept in the repo, so a container
+reset does not forget it). Greenhouse boards-api is read at most every other hour (blocks.json 'gh_last')."""
+import json, os, re, sys, time, html, datetime, threading, urllib.request, urllib.error, concurrent.futures as cf
+if not os.environ.get("HARVEST_FROM"): raise SystemExit("harvest_teamwords.py re-screens saved sweeps only: set HARVEST_FROM (no requests are ever made)")
+HERE = "/home/user/goExchange/job-search/pipeline"; sys.path.insert(0, HERE)   # startups lane 2026-12-12 copy (team-word re-screen; HARVEST_FROM only)
+import gates as g
+SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
+OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
+tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
+ATS = (sys.argv[3] if len(sys.argv) > 3 else "ashby,lever,greenhouse").split(",")
+NOW = time.time(); CUT = NOW - DAYS * 86400
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json"}
+BLK = os.path.join(HERE, "blocks.json"); LOCK = threading.Lock()
+try: BLOCKS = json.load(open(BLK))
+except Exception: BLOCKS = {}
+def save_block(key, val):   # merge-on-write: other sweeps may have written blocks.json since this one started
+    try: cur = json.load(open(BLK))
+    except Exception: cur = {}
+    cur[key] = val; BLOCKS[key] = val; json.dump(cur, open(BLK, "w"), indent=1)
+def paused(host): return NOW < float(BLOCKS.get(host, {}).get("until", 0))
+def pause(host, code):
+    with LOCK:
+        save_block(host, {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+REFUSED = set()
+def get(u, t=30):
+    h = urllib.parse.urlsplit(u).hostname
+    if h in REFUSED or paused(h): return None
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t) as r: return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 406, 429, 503):
+            with LOCK:
+                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 24 h", flush=True)
+        return None
+    except Exception: return None
+import urllib.parse
+
+# 2026-12-04: "Tech Lead Manager" titles (Glean, Scale AI) are engineering (\btech lead)
+ENG = re.compile(r"engineer|engineering|software|platform|infrastructure|\bdata\b|\bai\b|\bml\b|machine learning|architect|\btechnology\b|\btechnical\b|developer|backend|back-end|full[- ]?stack|\bsystems\b|\bcto\b|chief technology|forward deployed|\btech lead", re.I)
+LEVEL = re.compile(r"\b(cto|chief|vp|svp|vice president|head of|director|manager|mgr|principal|staff|senior|sr\.?|lead|architect|distinguished|fellow)\b", re.I)   # 2026-12-10: "Mgr, Software Engineer" (NetApp, Dice lane)
+NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (manager|management|owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|marketing|legal|counsel|intern\b|internship|junior|associate|founding|member of (the )?technical staff|vc[- ]backed startups|civil engineer\w*|\bmts\b|co-?founder|contract\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|accounting|risk\b|compliance|business development|partnerships?|creative|advertising|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|governance|payroll|partner\b|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))", re.I)
+if os.environ.get("HARVEST_RELAX"):   # 2026-11-30: re-screen pass (use with HARVEST_FROM=<raw>): finance / risk / compliance / accounting / payroll / governance / people /
+    # data-quality team names allowed (e.g. "Senior Software Engineer, Finance", "Technical Lead - Norm Compliance"); every extra row is reviewed by hand
+    _p = NO.pattern
+    for _w in (r"|finance\b", r"|risk\b", r"|compliance", r"|accounting", r"|payroll", r"|governance", r"|asset management", r"|people"): _p = _p.replace(_w, "", 1)
+    NO = re.compile(_p.replace("|quality", "|(?<!data )quality", 1), re.I)
+if os.environ.get("HARVEST_TEAMWORDS"):   # startups lane 2026-12-12: also allow team words (security / marketing / advertising / operations / supply chain / partner / safety / R&D / verification / data center / medical / creative); every kept row is reviewed by hand
+    _p = NO.pattern
+    for _w in (r"|security", r"|creative", r"|advertising", r"|operations\b", r"|supply chain", r"|partnerships?", r"|partner\b", r"|safety", r"|r&d", r"|verification", r"|data center", r"|medical"):
+        assert _w in _p, _w
+        _p = _p.replace(_w, "", 1)
+    assert "|marketing|legal" in _p; _p = _p.replace("|marketing|legal", "|legal", 1)
+    if os.environ.get("HARVEST_TEAMWORDS2"):   # also research / test / design team words (platform roles such as "Research Infrastructure", "Test Infrastructure", "Design Tools"); reviewed by hand
+        for _w in (r"|design\w*", r"|\btest\w*", r"|research\w*"):
+            assert _w in _p, _w
+            _p = _p.replace(_w, "", 1)
+    NO = re.compile(_p, re.I)
+FRONTIER = re.compile(r"^(openai|xai|x\.ai|spacex ?si|anthropic|meta|thinking machines|thinkingmachines|ssi|safe superintelligence|mistral|cohere|deepmind|google deepmind)$", re.I)
+FIN = re.compile(r"financ|payment|billing|fintech|revenue|treasury|accounting|commerce|monetiz|trading|risk", re.I)
+NONUS = re.compile(r"\b(malaysia|kuala lumpur|china|beijing|shanghai|shenzhen|hong kong|taiwan|taipei|thailand|bangkok|new zealand|nz|wellington|auckland|pakistan|bangladesh|egypt|cairo|morocco|saudi|qatar|costa rica|uruguay|guatemala|canada|toronto|vancouver|montreal|mexico|brazil|argentina|colombia|chile|peru|uk|united kingdom|london|england|ireland|dublin|europe|emea|apac|germany|berlin|munich|france|paris|spain|madrid|barcelona|portugal|lisbon|netherlands|amsterdam|poland|warsaw|india|bengaluru|bangalore|hyderabad|pune|singapore|australia|sydney|japan|tokyo|korea|israel|tel aviv|switzerland|zurich|sweden|stockholm|denmark|norway|finland|italy|romania|ukraine|philippines|vietnam|indonesia|uae|dubai|south africa|nigeria|kenya|turkey|czech|hungary|austria|belgium|greece|estonia|latvia|lithuania|serbia|croatia)\b", re.I)
+# 2026-12-04: AMER / NAMER / NORAM (Supabase, ClickHouse) are US-inclusive regions
+# 2026-12-09: "Anywhere in France, Belgium, Spain" (Alan) is not US: "anywhere" counts only alone or as "anywhere in the world"
+# 2026-12-08: USOK also takes "U.S." written with periods (Tessera Labs "Remote in the U.S." had been dropped as outside the US)
+USOK = re.compile(r"united states|\busa?\b|\bu\.\s?s\.|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere(?!\s+in\s+(?!the\s+world\b))|\b(n?amer|noram|nam)\b", re.I)
+BAY = re.compile(r"san francisco|bay area|silicon valley|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
+# 2026-12-06: state codes match in capitals only ("BC, or NS Only" read "or" as Oregon and passed a Canada-only role)
+US_CITY = re.compile(r"(?-i:, ?(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
+
+EAST = re.compile(r"^\s*(maine|new hampshire|vermont|massachusetts|rhode island|connecticut|new york|new jersey|pennsylvania|delaware|maryland|d\.?\s?c\.?|washington,? d\.?c\.?|district of columbia|virginia|west virginia|north carolina|south carolina|georgia|florida|ohio|michigan|indiana|kentucky|tennessee|boston|philadelphia|pittsburgh|baltimore|atlanta|miami|charlotte|raleigh|columbus|cleveland|detroit|(me|nh|vt|ma|ri|ct|ny|nj|pa|de|md|dc|va|wv|nc|sc|ga|fl|oh|mi|in|ky|tn))\s*(,.*)?$", re.I)   # eastern-time states and cities (US-East-Coast-only remote is excluded)
+
+def loc_ok(locs, remote, wp):
+    s = " / ".join(l for l in locs if l)
+    if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
+    w = (wp or "").lower().replace("-", "").replace(" ", "")
+    # 2026-12-09 applicant: "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE ROLES NOW ON" (NY hybrid especially for
+    # Head of Eng / CTO / VP Eng / Director roles). New York on-site and New Jersey stay out.
+    if re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and (w == "hybrid" or re.search(r"\bhybrid\b", s, re.I)) and not re.search(r"new jersey|jersey city|hoboken|newark|(?-i:, ?NJ\b)", s, re.I):
+        return True, "new york hybrid"
+    if w in ("hybrid", "onsite", "inoffice"): return False, "on-site / hybrid outside the Bay Area and New York"   # Ashby sets isRemote on hybrid roles too; its workplaceType wins
+    is_remote = w == "remote" or remote or re.search(r"remote|anywhere|distributed", s, re.I)
+    if not is_remote:
+        return False, ("non-US" if NONUS.search(s) and not USOK.search(s) else "on-site / hybrid outside the Bay Area")
+    rest = [l for l in locs if l and not re.search(r"remote|united states|\busa?\b|\bu\.\s?s\.|anywhere|north america|americas", l, re.I)]   # the states / cities a "Remote - USA" role is limited to
+    if len(rest) >= 3 and all(EAST.search(l) for l in rest): return False, "remote limited to East Coast / Eastern-time states"   # 2026-12-02 (Chainalysis: 18 eastern states, no West)
+    if USOK.search(s): return True, "remote (US)"
+    if NONUS.search(s) and not US_CITY.search(s): return False, "non-US"   # 2026-12-04: "New York / Toronto (Remote)" lists a US city too
+    if re.fullmatch(r"\s*((remote|anywhere|distributed|global|globally|worldwide|work from home|wfh)\s*)*", re.sub(r"[^a-z ]", " ", s.lower())): return True, "remote (region unstated)"   # 2026-12-04: "Remote, Global" (Supabase)
+    if US_CITY.search(s): return True, "remote (US city listed)"
+    return False, "remote outside the US"
+
+# 2026-12-04: Bay Area names with no non-US namesake (San Jose / San Carlos / Dublin still need the guard); defined here so the
+# tools that exec the loc_ok() slice of this file (feeds, builtin, dice, getro, li, oracle, sr, workday, yc) get it too
+BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|walnut creek|pleasanton|livermore", re.I)
+
+STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly", re.I)
+def pay_max(s):
+    v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
+    v = [x for x in v if x >= 1000]
+    return max(v) if v else None
+
+def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+def iso(ts): return datetime.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%dT%H:%MZ") if ts else ""
+def pts(s):
+    if not s: return None
+    if isinstance(s, (int, float)): return s / (1000 if s > 1e12 else 1)
+    try: return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
+    except Exception: return None
+
+def ashby(slug):
+    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(urllib.parse.unquote(slug))}?includeCompensation=true")
+    out = []
+    for j in (d or {}).get("jobs", []) or []:
+        locs = [j.get("location") or ""] + [x.get("location") or "" for x in j.get("secondaryLocations") or []]
+        out.append(dict(ats="ashby", board=slug, company=j.get("organizationName") or slug, title=j.get("title") or "", url=j.get("jobUrl") or "",
+                        ts=pts(j.get("publishedAt")), locs=locs, remote=bool(j.get("isRemote")), wp=j.get("workplaceType") or "",
+                        emp=j.get("employmentType") or "", pay=(j.get("compensation") or {}).get("compensationTierSummary") or "", jd=txt(j.get("descriptionHtml"))[:6000]))
+    return out
+def lever(slug):
+    d = get(f"https://api.lever.co/v0/postings/{urllib.parse.quote(urllib.parse.unquote(slug))}?mode=json")
+    out = []
+    for j in d or []:
+        c = j.get("categories") or {}; sr = j.get("salaryRange") or {}
+        pay = f"${sr.get('min')} - ${sr.get('max')}" if sr.get("max") else ""
+        out.append(dict(ats="lever", board=slug, company=slug, title=j.get("text") or "", url=j.get("hostedUrl") or "", ts=pts(j.get("createdAt")),
+                        locs=[c.get("location") or ""] + list(c.get("allLocations") or []), remote=(j.get("workplaceType") == "remote"), wp=j.get("workplaceType") or "",
+                        emp=c.get("commitment") or "", pay=pay, jd=txt(j.get("descriptionPlain") or j.get("description"))[:6000]))
+    return out
+def greenhouse(slug):
+    d = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(slug))}/jobs?content=true", 60)
+    out = []
+    for j in (d or {}).get("jobs", []) or []:
+        jd = txt(j.get("content"))
+        out.append(dict(ats="greenhouse", board=slug, company=j.get("company_name") or slug, title=j.get("title") or "", url=j.get("absolute_url") or "",
+                        ts=pts(j.get("first_published") or j.get("updated_at")), locs=[(j.get("location") or {}).get("name") or ""], remote=False, wp="",
+                        emp="", pay=" ".join(re.findall(r"\$[\d,]+(?:\.\d+)?[kK]?\s*(?:-|–|to)\s*\$[\d,]+(?:\.\d+)?[kK]?", jd))[:80], jd=jd[:6000]))
+    return out
+
+# 2026-12-03 applicant ("Go crazy and Aggressive ... I want to hit the number 100 Today"): HARVEST_UNLEVELED=1 also keeps
+# unleveled engineering titles ("Software Engineer, Infrastructure") when the posting itself shows seniority: stated pay
+# maximum >= $200K, or 6+ years of experience asked. Junior, founding, MTS and co-founder titles stay out; rows carry
+# "unleveled": true and are reviewed by hand before they are routed.
+UNLEV = bool(os.environ.get("HARVEST_UNLEVELED"))
+JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern\w*|apprentice\w*|associate|trainee|student|founding|co-?founder|member of (the )?technical staff|mts|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
+YRS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?(?:\s+of)?(?:\s+[\w/&.-]+){0,6}?\s+(?:experience|exp\b)", re.I)
+def senior_signal(j):
+    pm = pay_max(j.get("pay"))
+    if pm and pm >= 200000: return True
+    ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
+    return bool(ys) and max(ys) >= 6
+# 2026-12-10 applicant ("Aggressively keep applying all SF Roles, Senior Roles"): HARVEST_UNLEV_BAY=<pay> (with HARVEST_UNLEVELED=1)
+# also keeps an unleveled engineering title in the SF Bay Area when its stated pay maximum is at least <pay> (180000 = the
+# applicant's pay floor) or it asks for 5+ years. Junior / founding / MTS titles stay out; rows carry "unleveled": true.
+UNLEV_BAY = float(os.environ.get("HARVEST_UNLEV_BAY") or 0)
+def bay_signal(j):
+    if not UNLEV_BAY: return False
+    ok, lw = loc_ok(j["locs"], j["remote"], j["wp"])
+    if not ok or "bay" not in (lw or "").lower(): return False
+    pm = pay_max(j.get("pay"))
+    if pm and pm >= UNLEV_BAY: return True
+    ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
+    return bool(ys) and max(ys) >= 5
+FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.g. HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
+if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
+    print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
+B = json.load(open(os.path.join(HERE, "boards.json")))
+try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
+except Exception: ADDED = {}
+if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}
+if os.environ.get("HARVEST_ONLY"): _only = {x.strip().lower() for x in os.environ["HARVEST_ONLY"].split(",")}; B = {a: [x for x in v if x.lower() in _only] for a, v in B.items()}   # one-off re-sweep of named boards
+B = {a: [x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}] for a, v in B.items()}   # never-read boards (RULES.md)
+FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
+jobs, why = [], {}
+def W(k): why[k] = why.get(k, 0) + 1
+for a in ([] if FROM else ATS):
+    with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
+        for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
+    if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
+if FROM: jobs = json.load(open(FROM))
+else: json.dump(jobs, open(os.path.join(OUTD, (f"only_{tag}_raw.json" if (os.environ.get("HARVEST_ONLY") or os.environ.get("HARVEST_ONLY_ADDED")) else f"{tag}_raw.json")), "w"))   # 2026-12-10: a partial (named-board) sweep must not shadow rows.posted()'s newest a*_raw.json / h*_raw.json lookup
+# 2026-11-28: the old scratchpad pipeline (lost in the reset) had already screened every Ashby / Lever posting published
+# before its last cycle (c627, ~03:43Z Nov 28) and every Greenhouse posting before its boards-api pause (04:19:36Z Nov 27);
+# those rows are already in the applicant's files, applied, or were dropped on closer reading -> only newer postings are new.
+OLD_SCREENED = {"ashby": "2026-11-28T03:40:00", "lever": "2026-11-28T03:40:00", "greenhouse": "2026-11-27T04:19:36"}
+OLD_CUT = {a: datetime.datetime.fromisoformat(v).replace(tzinfo=datetime.timezone.utc).timestamp() for a, v in OLD_SCREENED.items()}
+RANK = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4}
+jobs.sort(key=lambda j: (RANK.get(g.level(j.get("title")), 9), -(j.get("ts") or 0)))   # leadership first, so the 3-role cap keeps the senior-most roles
+# 2026-12-05: a remote posting that excludes the applicant's area (Twilio: "remote, but is not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA")
+NOT_HERE = re.compile(r"(?i)\b(?:not|isn['’]t)\s+(?:be\s+)?eligible\s+(?:to\s+be\s+hired\s+|for\s+hire\s+|for\s+candidates\s+)?(?:in|from)\b[^.;]{0,140}?(?:san francisco|bay area|san jose|oakland|santa clara|california)|\b(?:unable|not able|cannot|can['’]t)\s+(?:to\s+)?(?:hire|employ|consider)\b[^.;]{0,60}\b(?:in|from)\b[^.;]{0,80}?(?:california|san francisco|bay area|san jose)|\b(?:excluding|except(?:\s+for)?)\s+(?:the\s+)?(?:state\s+of\s+)?(?:california|san francisco|the bay area)\b|\bnot\s+open\s+to\s+(?:candidates|applicants|residents|individuals)\b[^.;]{0,40}?\b(?:in|from)\b[^.;]{0,120}?(?:california|san francisco|bay area|san jose)")
+# 2026-12-05: the applicant's "Level 5 and above" rule (tools/apply.py JUNIOR_LEVEL skips these titles at run time; screen them out here)
+JUNIOR_LV = re.compile(r"(?<![A-Za-z0-9&'/.])(?:I|II|III|IV)(?![A-Za-z0-9&'/.+])|(?i:\blevel\s*(?:[1-4]|iv|i{1,3})\b)|(?:^|[\s(\[,/–-])(?:L|IC|E|P|T|SDE|SWE|SE|MTS)[ -]?[1-4](?=\s*(?:[)\],/–-]|$))|(?i:\b(?:engineer|developer|scientist|analyst|architect|programmer|sde|swe)\s*[–-]?\s*[1-4]\b(?!\s*(?:\+|years?|yrs)))")
+keep, seen = [], set()
+for j in jobs:
+    if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
+    if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
+    t = j["title"]
+    if not ENG.search(t) or NO.search(t): W("title"); continue
+    if re.search(r"\btechnical staff\b", t, re.I) and not re.search(r"\b(head|director|vp|vice president|chief|lead)\b[^,]*\btechnical staff\b", t, re.I): W("title: member of technical staff"); continue   # 2026-12-09: "Head of Technical Staff" (Inco AI) is leadership   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
+    unlev = not LEVEL.search(t)
+    if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue
+    if unlev and not senior_signal(j) and not bay_signal(j): W("title: unleveled, no seniority in the posting"); continue
+    if re.search(r"part[- ]?time|intern|temporary|contract", j["emp"], re.I): W("not full-time"); continue
+    _wp = j["wp"]
+    if not _wp and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I):   # 2026-12-09: Greenhouse / Lever give no workplace type - a NYC role is hybrid when its description says so (2-4 office days)
+        _jdt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))
+        if re.search(r"\bhybrid\b|in[- ](?:the[- ])?office\s+(?:\w+\s+){0,3}?(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days|(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days\s+(?:a|per|each)\s+week\s+(?:in|at|from)\s+(?:the|our)\s+(?:office|nyc|new york|hq)", _jdt, re.I): _wp = "hybrid"
+    if not _wp:   # 2026-12-10 (leadership lane): no workplace type (Greenhouse / Lever) - a bare "United States" or a city whose posting says it is fully remote is a remote role (Dragos #LI-REMOTE, A Place for Mom "Position is 100% Remote")
+        _jdt2 = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))
+        if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
+           and not re.search(r"\bhybrid\b|\b(on[- ]?site|in[- ]office)\b[^.]{0,40}\b(\d|two|three|four|five) days\b", _jdt2, re.I):
+            _wp = "remote"
+    if os.environ.get("HARVEST_NY_ONSITE") and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
+        _wp = "hybrid"   # HARVEST_NY_ONSITE=1: count / keep New York on-site roles too (only if the applicant extends the rule to NY on-site)
+    ok, lw = loc_ok(j["locs"], j["remote"], _wp)
+    if not ok: W("location: " + lw); continue
+    if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
+    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
+    pm = pay_max(j["pay"])
+    if pm is not None and pm < 180000: W("pay below floor"); continue
+    if STAFF.search(j["company"] + " " + j["board"]): W("staffing / aggregator"); continue
+    if (FRONTIER.search(j["company"].strip()) or FRONTIER.search(j["board"].strip())) and not FIN.search(t): W("frontier lab: finance roles only"); continue
+    ok, gw = g.allow(j["company"], t, j["url"], extra=keep)
+    if not ok: W("gate: " + gw.split("(")[0].strip()); continue
+    k = (g.key(j["company"]), t.lower())
+    if k in seen: W("duplicate"); continue
+    seen.add(k); j["posted_iso"] = iso(j["ts"]); j["why_loc"] = lw
+    if unlev: j["unleveled"] = True
+    keep.append(j)
+keep.sort(key=lambda j: -j["ts"])
+out = os.path.join(OUTD, f"{tag}.json"); json.dump(keep, open(out, "w"), indent=0)
+print(f"harvest {tag}: ats {ATS} | boards { {a: len(B.get(a, [])) for a in ATS} } | postings {len(jobs)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
+for j in keep: print(f"  {j['posted_iso']} | {j['ats']:10} | {j['company'][:24]:24} | {j['title'][:60]:60} | {' / '.join(x for x in j['locs'] if x)[:40]:40} | {j['pay'][:28]:28} | {j['url']}")

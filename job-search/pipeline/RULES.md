@@ -672,3 +672,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   check the employer's date in the saved sweeps whenever the ATS is known. Yield after the gates: 8 new rows from ~2,600
   unique cards (most of the rest already listed / judged by the 12-11 lanes, staffing, or out of scope); Easy Apply listings
   gave 0 (all staffing).
+- Startups lane 2026-12-12a: 7 roles (Greenhouse bot 4/4 submitted: OURA Senior Data Engineer x2, Box Senior SWE Partner
+  Integrations, Zoo Senior SWE Design for Manufacturing; one_click Handshake Staff SWE Pay / Trust & Safety, The Zebra Senior SWE
+  Growth + Partnerships; apply_myself Multifactor Senior Full-Stack). Six of the seven were on swept boards but dropped by the hourly
+  title rule's team words (Marketing, Partnerships, Supply Chain, Safety, Partner, Design / Manufacturing): pipeline/
+  harvest_teamwords.py (HARVEST_FROM only, no requests) re-screens a saved sweep with team words allowed after a clear Senior /
+  Staff engineering title; run it daily on the newest a1*/h1* raw files and hand-review every kept row. HN "Who is hiring" posts
+  often re-advertise months-old openings (always use the employer's own date). StrictlyVC's RSS is stale; techcrunch.com and
+  jobs.autodesk.com job pages are robots-disallowed. 223 Ashby / Lever boards outside boards.json answered: none had qualifying
+  roles. 78 Ashby leads + 424 directory re-checks wait for the Ashby pause to end (lanes/startups_1212_data/ashby_unchecked.json).
+  Held for the applicant: SentiLink "Director of Infrastructure & SRE" (remote US, base from $290K, reports to the CTO; title
+  includes SRE, which the rules exclude).
