@@ -13,5 +13,15 @@
   "optional single lookup if no refusal: Equinix 'Senior Director Applied Machine Learning' (Redwood City; LinkedIn 2026-12-10; equinix.wd1, account exists)",
   "optional single lookup if no refusal: NVIDIA 'Senior Software Engineer Data Ingestion - AV and Software Infrastucture' (Santa Clara hybrid, $232.5K-$442K, Built In 2026-12-11; nvidia.wd5; row bot_hold) - after the run exits, then queue it for the Workday bot [ON HOLD 2026-12-11: NVIDIA is interviewing the applicant (JR2021643), so gates block new NVIDIA applications]",
   "optional single lookup if no refusal (after the run): Zoom 'Anti-Fraud Tech Lead' R19890-1 (San Jose; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1): confirm engineering lead + posting date >= 2026-11-27, then queue it for the Workday bot (row bot_hold)"
+ ],
+ "done": "2026-12-12 02:07-03:55Z: wd_batch_1211a (27) + wd_batch_1211b (3 retries) ran with no 429: 5 SUBMITTED (Green Dot, Thermo Fisher, Revvity x2, WEX Sr. Director); 16 to apply_myself; 6 dropped (RULES.md 2026-12-12 note)",
+ "morning_2026_12_12": [
+  "After 15:30Z Dec 12 (7:30 AM PT), BEFORE any other Workday use: at most 4 single-role lookups, 1 request each, 2 s apart, stop at the first 401/403/429/503 (pause myworkdayjobs.com 24 h):",
+  "  1. Salesforce 'Software Engineering Architect' (JR371363; row 4b437e1e1f54; last Salesforce slot under the 10-per-company limit)",
+  "  2. OneSource Virtual 'Director of Enterprise Architecture' (row 93f840ec6e3c; confirm posted >= 2026-11-28 and not corporate IT)",
+  "  3. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1; confirm engineering lead, posted >= 2026-11-28)",
+  "  4. Equinix 'Senior Director Applied Machine Learning' (row 704906bdfe8b; LinkedIn lead, find the employer posting)",
+  "Then one Workday bot batch (wd_batch_1212a) on what resolved and fits; relay reviews with wdreview.py (per-log handled list); AI-use consents and certification boxes go to apply_myself.",
+  "Skip: Capital One (needs the applicant's answers), Snap (account verification pending), NVIDIA (interviewing), Pinterest (11 applications, over the limit)."
  ]
 }
