@@ -202,9 +202,12 @@ _SF = [("location", "San Francisco, CA, USA"), ("latitude", "37.7749295"), ("lon
        ("adminDistrictCode", "CA"), ("radius", "30"), ("radiusUnit", "mi"), ("includeRemote", "false"), ("filters.workplaceTypes", "On-Site")]
 _SV = [("location", "Sunnyvale, CA, USA"), ("latitude", "37.36883"), ("longitude", "-122.0363496"), ("countryCode", "US"), ("locationPrecision", "City"),
        ("adminDistrictCode", "CA"), ("radius", "20"), ("radiusUnit", "mi"), ("includeRemote", "false"), ("filters.workplaceTypes", "On-Site")]
-SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC, "baysf": _SF, "baysb": _SV, "nyc": NYCLOC}
+SEARCHES = {"remote": [("filters.workplaceTypes", "Remote")], "bay": BAYLOC, "baysf": _SF, "baysb": _SV, "nyc": NYCLOC,
+            "nycon": [x for x in NYCLOC if x[0] != "filters.workplaceTypes"] + [("filters.workplaceTypes", "On-Site")]}   # 2026-12-12: New York jobs typed On-Site on Dice whose posting text states a hybrid schedule (the "nyc" Hybrid filter misses them)
 MAXPAGE = 25   # Dice serves at most 25 pages per query
+HYB = re.compile(r"\bhybrid\b|\b(?:[1-4]|one|two|three|four)\s*(?:\(\d\)\s*)?(?:days?|x)\s*(?:a|per|each|/)\s*week\b[^.]{0,40}\b(?:office|on[- ]?site|in[- ]person)|\b(?:in[- ]office|on[- ]?site|in[- ]person)\b[^.]{0,30}\b(?:[1-4]|one|two|three|four)\s*(?:days?|x)\s*(?:a|per|each|/)\s*week", re.I)   # a stated hybrid schedule
 def is_bay(c): return any(k.startswith("bay") for k in c.get("_kind", [])) and not c.get("isRemote")   # a remote-flagged job reaches every location search (forced includeRemote): its own location decides
+def is_nycon(c): return "nycon" in c.get("_kind", []) and "nyc" not in c.get("_kind", []) and not c.get("isRemote")   # typed On-Site: kept at the card stage, hybrid confirmed from the posting text
 def list_url(kind, page):
     ps = SEARCHES[kind] + [("filters.postedDate", POSTED), ("filters.employmentType", "FULLTIME")] + ([("filters.easyApply", "false")] if EASY == "false" else [("filters.easyApply", "true")] if EASY == "only" else []) + [("page", str(page)), ("pageSize", "100")]
     assert all(k != "q" for k, _ in ps)     # robots.txt: no keyword searches
@@ -257,6 +260,7 @@ def screen(c, kept):
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
     wp = "remote" if "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if wps else ""))
     if is_bay(c) and wp != "remote": locs = [l + " (Bay Area: Dice geo search)" for l in locs] or ["Bay Area"]   # Dice's own geo filter
+    if is_nycon(c) and wp != "remote": locs = [l + " (hybrid to confirm on the posting)" for l in locs]; wp = "hybrid"   # loc_ok still refuses New Jersey
     ok, lw = ns["loc_ok"](locs, bool(c.get("isRemote")) and wp in ("", "remote"), wp)
     if not ok: return "location: " + lw
     pm, hourly = pay_of(c.get("salary"))
@@ -352,6 +356,9 @@ for x in kept[:DETAIL] if DETAIL else []:
     remote = (jp.get("jobLocationType") or "") == "TELECOMMUTE" or "Remote" in (c.get("workplaceTypes") or [])
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
     if is_bay(c) and "remote" not in wps: locs = [l + " (Bay Area: Dice geo search)" for l in locs if l] or ["Bay Area"]
+    if is_nycon(c) and "remote" not in wps:
+        if not HYB.search(desc): c["_screen"] = "detail: New York on-site (the posting states no hybrid schedule)"; continue
+        locs = [l + " (hybrid per the posting)" for l in locs if l] or ["New York, NY (hybrid per the posting)"]; wps = ["hybrid"]
     ok, lw = ns["loc_ok"](locs, remote and "hybrid" not in wps and "on-site" not in wps, "remote" if remote and "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if "on-site" in wps else "")))
     if not ok: c["_screen"] = "detail: location " + lw; continue
     route, ats, post, rn = resolve(co, (ad.get("url") or "") if ad.get("type") == "APPLY_TO_URL" else "")

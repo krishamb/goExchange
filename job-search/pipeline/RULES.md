@@ -651,3 +651,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (filler in the applicant's Chrome; Ashby flags cloud submissions as spam).
 - Greenhouse directory leads (4,156 slugs) probed 2026-12-12 from 07:33Z by <scratchpad>/ghdir_probe.py, one request per 3 s,
   stop at the first refusal; lane agents stay off boards-api while it runs (2026-11-30 lesson).
+- 2026-12-12 07:56Z: api.ashbyhq.com answered 429 to the fintech lane's board probes, two minutes after the hourly Ashby sweep
+  (2,039 boards) finished: Ashby is paused until 2026-12-13T07:56Z, so the hourly Ashby sweeps pause too (Lever, feeds and
+  Built In continue; the applicant's Chrome filler is unaffected). Lesson: lane agents never probe the Ashby API within 15
+  minutes after an hourly sweep, and at most one Ashby request per 3 s; prefer the saved sweep for known boards.
+- Built In lane 2026-12-12a: 1 role (Omnissa Senior SWE Elara, Workday R-102521 -> morning Workday bot; tenant omnissa.wd501
+  added to wd_tenants.json). Dropped: CUNA Mutual / TruStage "Technology R&D Lead Engineer" (enterprise innovation: pilots,
+  build-vs-buy, vendor evaluations = corporate IT); Whatnot Staff SWE Discovery Platform (Built In first listed ~11-20, likely
+  older than 14 days; Greenhouse slug whatnot not in the sweep). builtin.py gaps: the title rule drops "Security" even as a
+  product / team name; builtinnyc.com /jobs/dev-engineering/senior and builtin.com /jobs/remote/data-analytics/senior are not read.

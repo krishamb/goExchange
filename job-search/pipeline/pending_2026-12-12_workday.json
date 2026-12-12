@@ -21,6 +21,7 @@
   "  2. OneSource Virtual 'Director of Enterprise Architecture' (row 93f840ec6e3c; confirm posted >= 2026-11-28 and not corporate IT)",
   "  3. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1; confirm engineering lead, posted >= 2026-11-28)",
   "  4. Equinix 'Senior Director Applied Machine Learning' (row 704906bdfe8b; LinkedIn lead, find the employer posting)",
+  "  + direct link (no lookup needed): Omnissa 'Senior Software Engineer, Backend / Distributed Systems - AI Agent Security and Control (Elara)' R-102521 (Built In lane 12-12a; bot_hold row)",
   "Then one Workday bot batch (wd_batch_1212a) on what resolved and fits; relay reviews with wdreview.py (per-log handled list); AI-use consents and certification boxes go to apply_myself.",
   "Skip: Capital One (needs the applicant's answers), Snap (account verification pending), NVIDIA (interviewing), Pinterest (11 applications, over the limit)."
  ]

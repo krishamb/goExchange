@@ -392,5 +392,11 @@
   "code": 403,
   "at": "2026-12-12T07:43:59Z",
   "note": "startups lane 20261212a: 403 on robots.txt (bot wall); not fetched further"
+ },
+ "api.ashbyhq.com": {
+  "until": 1797148602.465877,
+  "code": 429,
+  "at": "2026-12-12T07:56:42Z",
+  "note": "fintech lane 20261212a board probe: 429 on https://api.ashbyhq.com/posting-api/job-board/swap?includeCompensation=true"
  }
 }

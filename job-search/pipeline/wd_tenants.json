@@ -93,5 +93,6 @@
 {"url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers", "tenant": "vetsource", "site": "vetsource_careers", "company": "Vetsource"},
 {"url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site", "tenant": "vhr-osvhr", "site": "OSV_External_Career_Site", "company": "OneSource Virtual"},
 {"url": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint", "tenant": "sailpoint", "site": "SailPoint", "company": "SailPoint"},
-{"url": "https://guidewire.wd5.myworkdayjobs.com/external", "tenant": "guidewire", "site": "external", "company": "Guidewire Software"}
+{"url": "https://guidewire.wd5.myworkdayjobs.com/external", "tenant": "guidewire", "site": "external", "company": "Guidewire Software"},
+{"url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site", "tenant": "omnissa", "site": "Omnissa_External_Career_Site", "company": "Omnissa"}
 ]
