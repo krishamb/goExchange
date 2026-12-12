@@ -17,6 +17,7 @@
  "done": "2026-12-12 02:07-03:55Z: wd_batch_1211a (27) + wd_batch_1211b (3 retries) ran with no 429: 5 SUBMITTED (Green Dot, Thermo Fisher, Revvity x2, WEX Sr. Director); 16 to apply_myself; 6 dropped (RULES.md 2026-12-12 note)",
  "morning_2026_12_12": [
   "After 15:30Z Dec 12 (7:30 AM PT), BEFORE any other Workday use: at most 4 single-role lookups, 1 request each, 2 s apart, stop at the first 401/403/429/503 (pause myworkdayjobs.com 24 h):",
+  "  0. FIRST (fintech lane, applicant's NY-hybrid finance leadership request): Citi's Workday (citi.wd5.myworkdayjobs.com, site '2'): find the direct links for 'Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director' (jobs.citi.com 104179663504), 'Applications Development Senior Group Manager (C15)' (req 26998950) and 'Technology Lead, Financing and Securitization, SVP' (jobs.citi.com 104487424080); these count toward the 4-lookup limit, so then do Salesforce and stop unless all answered cleanly",
   "  1. Salesforce 'Software Engineering Architect' (JR371363; row 4b437e1e1f54; last Salesforce slot under the 10-per-company limit)",
   "  2. OneSource Virtual 'Director of Enterprise Architecture' (row 93f840ec6e3c; confirm posted >= 2026-11-28 and not corporate IT)",
   "  3. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Anti-Fraud-Tech-Lead_R19890-1; confirm engineering lead, posted >= 2026-11-28)",

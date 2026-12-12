@@ -683,3 +683,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   roles. 78 Ashby leads + 424 directory re-checks wait for the Ashby pause to end (lanes/startups_1212_data/ashby_unchecked.json).
   Held for the applicant: SentiLink "Director of Infrastructure & SRE" (remote US, base from $290K, reports to the CTO; title
   includes SRE, which the rules exclude).
+- Fintech lane 2026-12-12a (applicant's 50-role finance-leadership target): only 5 roles passed (Citi x3 NY hybrid, Capital One
+  Director-IC SF hybrid, iCapital SVP NY hybrid; all Apply Myself or Workday). Most finance leadership roles in the window are NY
+  fully on-site by the employer's own system (JPMC, BNY, Fidelity, Fiserv, Barclays), Workday-only, or posted before 11-28; 55
+  finance / trading / crypto boards with US engineering roles were added to boards.json (44 Greenhouse, 4 Ashby, 7 Lever).
+  Refusals: cryptojobslist.com 403, paypal.eightfold.ai 403 (two extra queries were sent after the first 403: stop at the first),
+  careers.bankofamerica.com 403 on robots.txt. cryptocurrencyjobs.co disallows ClaudeBot in robots.txt. jobs.baincapitalventures.com,
+  jobs.panteracapital.com and jobs.fin.capital served no Getro data (likely Consider boards): treat as never-read like a16z's.
+  tools/apply.py: the catch-all salary rule no longer answers "what deferred compensation do you currently have" (iCapital).
