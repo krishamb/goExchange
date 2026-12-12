@@ -11,5 +11,10 @@
   "  + direct link (no lookup): American Cancer Society 'Chief Technology Officer' JR4046 https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046 (remote US, $350K-$400K, posted 2026-12-10; enterprise CTO incl. IT: in scope under the applicant's 2026-12-09 CTO/CIO executive request); row bot_hold",
   "  + Citi x3 (NY hybrid) only if the applicant has said the bots may apply to NY hybrid roles at investment banks (question asked 2026-12-12); otherwise they stay on Apply Myself",
   "Then one Workday bot batch (wd_batch_1213a) on what resolved and fits; relay reviews with wdreview.py; search Gmail for <tenant>@otp.workday.com verification mails."
+ ],
+ "ashby_after_pause_files": [
+  "<scratchpad>/lanes/ashlev_1212b_data/ashby_after_pause.json (GDI Head of Engineering / Head of Applied AI; payward Staff SWE AI Infrastructure; ProximaAI Senior SWE https://jobs.ashbyhq.com/ProximaAI/923dffaa-88dd-4b6f-a5f0-9923f17b1821 - check posting date; curated, aurorasolar, tryalma, claryo, melius, arthur-ai, hive.co, workweave ...)",
+  "<scratchpad>/lanes/startups_1212_data/ashby_unchecked.json (78 Ashby leads + 424 re-checks)",
+  "probe after api.ashbyhq.com's pause ends (2026-12-13T07:56Z), one request per 2 s, and add boards with qualifying roles to boards.json"
  ]
 }
