@@ -4689,11 +4689,13 @@
    "name": "Clear Street",
    "dates": [
     "2026-09-30",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-12"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior / Staff Software Engineer, Low Latency"
+    "Senior / Staff Software Engineer, Low Latency",
+    "Staff Software Engineer, Developer Experience"
    ]
   },
   "cleartelligence": {

@@ -47128,5 +47128,29 @@
   "id": "aebf536fc006",
   "added": "2026-12-12T19:11:07Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Synchrony Financial",
+  "title": "SVP, Head of AI Solutions Technology",
+  "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
+  "apply_url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
+  "note": "Posted 2026-12-12 (workday); New York, NY (hybrid / remote near a Synchrony hub: 'the option to work from home near one of our Hubs or come into one of our offices'; also listed for Stamford, CT); $200,000 - $330,000. workday; Synchrony's Workday site (from wd_tenants.json; the job link is not resolved because no Workday request is allowed today: search the title there, and resolve it before any Workday bot run); posted = Dice's date 2026-12-12T13:21Z (eFinancialCareers feed, listed there 11:04Z; the employer's own date is not visible without a Workday request); reports to the Chief AI Officer; leads the AI technical leads and delivery teams that turn business-unit AI use cases into agentic AI solutions (solution architecture, model integration, APIs, evaluation, observability); 12+ yrs software / data / ML engineering; base $200K-$330K plus 25% bonus and 25% equity targets; financial institution (Synchrony Bank) in New York, hybrid / remote per the posting (NY-hybrid rule for financial institutions, applicant 2026-12-11); the Dice / eFinancialCareers apply button is an Appcast tracking link (not followed); Dice listing: https://www.dice.com/job-detail/e04cd5d7-c4ac-4634-90c0-471fec70e5b5 Source: dice lane 2026-12-12b.",
+  "id": "e8936e029898",
+  "added": "2026-12-12T19:13:32Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Clear Street",
+  "title": "Staff Software Engineer, Developer Experience",
+  "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8430951",
+  "apply_url": "",
+  "note": "Posted 2026-11-30 (greenhouse); New York, NY (hybrid: the posting says the role is based in the New York office four days per week); $250,000 base. Greenhouse clearstreet/8430951 from the saved sweep h1212a_raw.json (first published 2026-11-30T22:04Z; not looked up live: boards-api paused); Dice re-listed it 2026-12-12T13:37Z (eFinancialCareers feed); leads the Developer Experience team in Infrastructure Engineering: deployment tooling, CI/CD on GitHub (artifact signing, self-hosted runners, ephemeral test environments), service-to-service auth, API gateway and entitlements (Go, gRPC, PostgreSQL, Redis); 6 yrs; broker-dealer / clearing firm in New York: hybrid per the posting (NY-hybrid rule for financial institutions; Clear Street is not on apply.py's investment-bank list); the text reads like a labor-certification ad ('6 years of experience in the position offered or related', a single base salary); the hourly Greenhouse sweep had left it out as New York on-site (no workplace type; the 4-day office schedule is only in the text); Dice listing: https://www.dice.com/job-detail/961cf7e5-81c8-44a4-b41a-8c4553fedfbd Source: dice lane 2026-12-12b.",
+  "id": "34dd7483cf92",
+  "added": "2026-12-12T19:13:32Z",
+  "sent": []
  }
 ]

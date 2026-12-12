@@ -129,6 +129,16 @@ def same_company(x, k1, k2, slug=""):
     s = slug_of(x.get("url")) or slug_of(x.get("apply_url"))
     return bool(s) and (s == slug or norm(s) in (k1, k2))
 
+# 2026-12-12 (Dice lane report): a posting URL is compared without tracking parameters but WITH the query parameters that
+# identify the job, so explore.jobs.netflix.net/careers/job?pid=... links (and ?gh_jid= / ?jobId= ones) are not all one posting.
+_JOBQ = re.compile(r"(?:^|&)((?:pid|gh_jid|jobid|job_id|jid|jk|reqid|req_id|requisitionid)=[^&#]+)", re.I)
+def _ukey(u, strip_app=False):
+    base, _, q = (u or "").strip().partition("?")
+    base = base.rstrip("/").lower()
+    if strip_app: base = base.removesuffix("/application")
+    keep = "&".join(sorted(m.group(1).lower() for m in _JOBQ.finditer(q)))
+    return base + ("?" + keep if keep else "")
+
 def allow(company, title, url="", extra=()):
     """extra: rows the calling sweep already kept in this run (dicts with company / title), counted like queued rows."""
     k1, k2 = norm(company), key(company)
@@ -136,8 +146,8 @@ def allow(company, title, url="", extra=()):
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
     if APP_LIMIT.search(blob): return False, "company application limit reached"
-    u0 = (url or "").split("?")[0].rstrip("/").lower()
-    if u0 and any(u0 in ((x.get("url") or "").split("?")[0].rstrip("/").lower(), (x.get("apply_url") or "").split("?")[0].rstrip("/").lower().removesuffix("/application"))
+    u0 = _ukey(url)
+    if u0 and any(u0 in (_ukey(x.get("url")), _ukey(x.get("apply_url"), True))
                   for x in list(queued()) + list(extra)):
         return False, "same role already queued / listed (same posting URL)"   # catches company-name aliases (e.g. an ATS slug)
     if k1 in INTERVIEWING or k2 in INTERVIEWING: return False, "interviewing with the applicant"
