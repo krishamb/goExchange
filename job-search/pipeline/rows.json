@@ -47014,5 +47014,18 @@
   "sent": [],
   "ats": "",
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Zipdev",
+  "title": "Staff Backend Engineer",
+  "url": "https://builtin.com/job/staff-backend-engineer/13219961",
+  "note": "Built In 2026-12-12 (remote US).",
+  "dropped": "staffing / agency posting for an unnamed client (\"Our client is building...\"); rules exclude staffing (2026-12-12 hourly check-in)",
+  "id": "8a1ab1b299d2",
+  "added": "2026-12-12T13:54:02Z",
+  "sent": [],
+  "apply_url": ""
  }
 ]
