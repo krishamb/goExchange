@@ -26395,7 +26395,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26430,7 +26431,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26452,7 +26454,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26532,7 +26535,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "aliases": [
    "Decentral Holding Corporation",
@@ -26549,7 +26553,9 @@
   "note": "Posted 2026-12-05 (ashby); Remote US (Remote); $160K \u2013 $200K \u2022 $10K Bonus. Hourly Ashby / Lever sweep a1205o (30-day window), hand-reviewed.",
   "id": "025bbd7242f6",
   "added": "2026-12-05T15:10:16Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -26624,7 +26630,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26756,7 +26763,8 @@
   "note": "Posted 2026-12-04 (ashby); Menlo Park - Base Building (bay area); not stated. Board found and added today (ashbylever lane board discovery). Senior IC on BillionToOne's (Nasdaq-listed diagnostics) patient / provider web products and core platform; requirements lean front-end (component libraries, Playwright, Storybook). Hybrid, on-site 2-3 days/week in Menlo Park. Pay not stated. The 10-27 rejection was for a different role (Senior Director, Software Product Management). Source: Ashby / Lever board-discovery lane 2026-12-05 (hand-reviewed).",
   "id": "9739b516714a",
   "added": "2026-12-05T19:27:58Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed on the employer ashby board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "one_click",
@@ -26768,7 +26776,9 @@
   "note": "Posted 2026-12-03 (ashby); Sunnyvale, CA (bay area); $200K \u2013 $400K \u2022 Offers Equity. Board found and added today (ashbylever lane board discovery). Senior IC: simulation / RL evaluation infrastructure at scale (thousands of nodes) for Scout AI's defense robotics foundation model (ML infra: inside the robotics line). Sunnyvale hybrid. APPLICANT CHECK: posting requires U.S. Person status (export control) and says the hire may be expected to obtain a Top Secret clearance (not an active-clearance requirement). Scout AI has 2 earlier applications with no role recorded. Source: Ashby / Lever board-discovery lane 2026-12-05 (hand-reviewed).",
   "id": "501b0151a5cc",
   "added": "2026-12-05T19:27:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -26852,7 +26862,9 @@
   "note": "Posted 2026-12-03 (ashby); Remote (US) (remote (US)); $170K \u2013 $200K \u2022 Offers Equity. Board found and added today (ashbylever lane board discovery). UNLEVELED (kept on pay: max $200K; the only Lunon row). FDE: remote within the US with client travel. Source: Ashby / Lever board-discovery lane 2026-12-05 (hand-reviewed).",
   "id": "7d45d7d2b5c7",
   "added": "2026-12-05T19:27:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -26929,7 +26941,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26943,7 +26956,8 @@
   "id": "9d356391e9cc",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26964,7 +26978,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -26985,7 +27000,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27006,7 +27022,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27027,7 +27044,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27061,7 +27079,8 @@
   "id": "6bc0c51392c8",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27102,7 +27121,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27123,7 +27143,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27144,7 +27165,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27165,7 +27187,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27186,7 +27209,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27207,7 +27231,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27241,7 +27266,8 @@
   "id": "84b42104e13c",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27262,7 +27288,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27325,7 +27352,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27339,7 +27367,8 @@
   "id": "c41393fb5a00",
   "added": "2026-12-05T19:44:04Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27360,7 +27389,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27381,7 +27411,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27508,7 +27539,8 @@
   "sent": [
    "2026-12-05T21:14:55Z",
    "2026-12-06T05:09:24Z"
-  ]
+  ],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "apply_myself",
@@ -27523,7 +27555,8 @@
   "sent": [
    "2026-12-05T21:14:55Z",
    "2026-12-06T05:09:24Z"
-  ]
+  ],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "apply_myself",
@@ -27538,7 +27571,8 @@
   "sent": [
    "2026-12-05T21:14:55Z",
    "2026-12-06T05:09:24Z"
-  ]
+  ],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "apply_myself",
@@ -27639,7 +27673,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27653,7 +27688,8 @@
   "id": "77d0bc113035",
   "added": "2026-12-05T21:14:42Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27686,7 +27722,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27740,7 +27777,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -27760,7 +27798,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -29001,7 +29040,8 @@
   "sent": [
    "2026-12-06T02:35:44Z",
    "2026-12-06T05:09:24Z"
-  ]
+  ],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "apply_myself",
@@ -32201,7 +32241,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33693,7 +33734,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33837,7 +33879,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33876,7 +33919,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33896,7 +33940,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33916,7 +33961,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33930,7 +33976,8 @@
   "id": "15b5b3fd65ad",
   "added": "2026-12-06T19:23:14Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33950,7 +33997,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33970,7 +34018,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -33990,7 +34039,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34026,7 +34076,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34046,7 +34097,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34082,7 +34134,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34120,7 +34173,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34140,7 +34194,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34178,7 +34233,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34198,7 +34254,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34218,7 +34275,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34834,7 +34892,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34870,7 +34929,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -34890,7 +34950,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35029,7 +35090,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35133,7 +35195,9 @@
   "note": "Posted 2026-12-01 (ashby); United States, remote; $150K-$224K plus equity. Fintech: remote qualifies. Source: hourly Ashby sweep a1207bi.",
   "id": "4cd7257b3507",
   "added": "2026-12-07T15:26:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -35151,7 +35215,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35164,7 +35229,9 @@
   "note": "Posted 2026-12-07 (ashby); Sunnyvale, CA; $209.7K-$311.4K. Evaluation tooling for Wayve's driving models (full stack). Source: hourly Ashby sweep a1207bj.",
   "id": "4e580ae123b6",
   "added": "2026-12-07T16:26:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35176,7 +35243,9 @@
   "note": "Posted 2026-11-30 (ashby); Sunnyvale, CA (hybrid; also Toronto / Finland); $185K-$235K plus equity. Data-center network development: provisioning and validating network infrastructure with Python automation. Source: hourly Ashby sweep a1207bj.",
   "id": "6abed8da862e",
   "added": "2026-12-07T16:26:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35227,7 +35296,9 @@
   "note": "Posted 2026-12-07 (ashby); Boston, MA / San Francisco, CA; $200K-$260K plus equity. Source: hourly Ashby sweep a1207bk.",
   "id": "ad1adf3eaf10",
   "added": "2026-12-07T17:27:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35239,7 +35310,9 @@
   "note": "Posted 2026-12-07 (ashby); Boston, MA / San Francisco, CA; $170K-$195K plus equity. Source: hourly Ashby sweep a1207bk.",
   "id": "50c08f0dee78",
   "added": "2026-12-07T17:27:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35359,7 +35432,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35378,7 +35452,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35397,7 +35472,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35416,7 +35492,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35435,7 +35512,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35448,7 +35526,9 @@
   "note": "Posted 2026-12-07 (ashby); San Francisco; $225K-$275K plus equity (senior pay band; title unleveled). Source: hourly Ashby sweep a1207bm.",
   "id": "8cde31aab516",
   "added": "2026-12-07T19:28:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35460,7 +35540,9 @@
   "note": "Posted 2026-12-07 (ashby); San Francisco; pay not stated. Source: hourly Ashby sweep a1207bm.",
   "id": "4881450d7e6f",
   "added": "2026-12-07T19:28:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35498,7 +35580,9 @@
   "note": "Posted 2026-12-07 (ashby); US remote; pay not stated. ML platform for an autonomous security-testing product (6 earlier Horizon3 applications, all other roles). Source: hourly Ashby sweep a1207bn.",
   "id": "70b377819605",
   "added": "2026-12-07T20:47:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35536,7 +35620,9 @@
   "note": "Posted 2026-12-07 (ashby); San Francisco, CA (on-site; also Austin / New York); $224K-$344K plus equity (senior pay band; title unleveled). Source: hourly Ashby sweep a1207bn.",
   "id": "12fe40db629c",
   "added": "2026-12-07T20:47:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35548,7 +35634,9 @@
   "note": "Posted 2026-12-07 (ashby); San Francisco, CA (hybrid; also Boston); $180K-$240K plus equity. Source: hourly Ashby sweep a1207bn.",
   "id": "761a89c9a2ef",
   "added": "2026-12-07T20:47:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -35569,7 +35657,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -35592,7 +35681,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -35615,7 +35705,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -35638,7 +35729,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -35652,7 +35744,9 @@
   "note": "Posted 2026-12-07 (ashby); remote (US); $250K-$270K. Leadership: AI/ML platform. Source: hourly Ashby sweep a1207bp.",
   "id": "a9de43607a83",
   "added": "2026-12-07T22:30:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35664,7 +35758,9 @@
   "note": "Posted 2026-12-07 (ashby); US remote; $126K-$195K. Source: hourly Ashby sweep a1207bp.",
   "id": "d4a34fa94a1d",
   "added": "2026-12-07T22:30:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35676,7 +35772,9 @@
   "note": "Posted 2026-12-07 (ashby); US remote; pay not stated. Source: hourly Ashby sweep a1207bp.",
   "id": "0dbab38ba4c5",
   "added": "2026-12-07T22:30:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35688,7 +35786,9 @@
   "note": "Posted 2026-12-07 (ashby); remote (US); $180K-$221K plus equity. Source: hourly Ashby sweep a1207bp.",
   "id": "f1a3dee71a70",
   "added": "2026-12-07T22:30:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35700,7 +35800,9 @@
   "note": "Posted 2026-12-07 (ashby); remote (US); $166K-$203K plus equity. Source: hourly Ashby sweep a1207bp.",
   "id": "ea7022eaf8ec",
   "added": "2026-12-07T22:30:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -35821,7 +35923,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35864,7 +35967,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35883,7 +35987,8 @@
    "2026-12-08T07:58:57Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -35896,7 +36001,9 @@
   "note": "Posted 2026-12-02 (ashby); Hybrid: San Francisco, CA (Bay Area; the posting also lists New York City and Seattle); $225K - $300K + equity. Leadership. Leads Partnerships engineering: two backend / full-stack teams (~8 engineers) building partner integrations, scheduling / booking APIs, eligibility-file ingestion at millions of records, LLM-based referral / authorization intake. 'Partnerships' is the team's name: the business-development title rule had hidden it (RULES 2026-11-30 relaxed re-screen). Source: Built In SF card 12755222 (builtinsf.com/jobs/dev-engineering/senior, a listing builtin.py does not read); Ashby posting open in the 00:26Z sweep a1208br (publishedAt 2026-12-02, Hybrid). Gates OK; Grow Therapy: 0 applications + 1 open row (Senior Manager, Data). Source: leadership sweep 2026-12-08.",
   "id": "7688e9660661",
   "added": "2026-12-08T00:49:12Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -35988,7 +36095,9 @@
   "note": "Posted 2026-12-08 (ashby); San Francisco office (on-site; also Lehi / Los Angeles); pay not stated. AI-native higher-education startup (Khosla, Lightspeed). Source: hourly Ashby sweep a1208bt.",
   "id": "49dbdd2181b9",
   "added": "2026-12-08T02:28:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36000,7 +36109,9 @@
   "note": "Posted 2026-12-08 (ashby); San Francisco, CA; $250K-$275K plus equity. Leadership (engineering manager). Source: hourly Ashby sweep a1208bu.",
   "id": "028749915b28",
   "added": "2026-12-08T03:28:21Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -36025,7 +36136,9 @@
   "note": "Posted 2026-12-08 (ashby); Redwood City, CA (Bay Area); $190K-$300K plus equity (senior pay band; title unleveled). Robot API / SDK platform software (inside the robotics line: platform, not autonomy / controls). Source: hourly Ashby sweep a1208bv.",
   "id": "8531c2895873",
   "added": "2026-12-08T04:28:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36050,7 +36163,9 @@
   "note": "Posted 2026-12-07 (ashby); Remote (US): workplace Remote, 'a remote-first U.S. company'; secondary location Boston, MA; not stated. LinkedIn 2026-12-08 leadership search (card 4499458462, 'United States'). Ashby publishedAt 2026-12-07T20:18Z, full time. Owns how 1upHealth builds and ships: leads platform, data, front-end and quality engineering (managers of managers), reports to the Chief Product & Technology Officer; FHIR / healthcare-interoperability data platform on AWS/GCP, hands-on technical leadership. 10+ yrs, 5+ leading EMs. 1upHealth left Greenhouse (board '1uphealth' answers 'no longer active'); its careers page embeds Ashby board '1uphealth'. Gates OK (0 prior).",
   "id": "e4bf3be186fa",
   "added": "2026-12-08T05:23:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36062,7 +36177,9 @@
   "note": "Posted 2026-12-07 (ashby); Palo Alto, CA (hybrid; Bay Area); $250K - $350K + equity + bonus. LinkedIn 2026-12-08 leadership search (card 4499450424). Ashby publishedAt 2026-12-07T19:01Z, full time. Leads execution and delivery of customer-facing applied-AI functionality in Databook's enterprise GTM / guided-selling platform: scalable AI systems on AWS / Databricks, ML models, LLM / GenAI, mentoring engineers. 10+ yrs with 3-5 in ML/AI leadership. Databook's Greenhouse board is inactive; its Ashby board 'databook' was found by slug and confirmed by this exact title. Gates OK (0 prior).",
   "id": "264455d3507d",
   "added": "2026-12-08T05:23:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36074,7 +36191,9 @@
   "note": "Posted 2026-12-03 (ashby); San Francisco, CA (on-site; 118 King St); $300K - $375K + equity. LinkedIn 2026-12-08 leadership search (card 4499432297). Ashby publishedAt 2026-12-03T05:15Z (all Ironsite postings were published at 05:1xZ that day; Built In showed earlier copies). First Head of Platform: leads platform engineering (customer dashboards, labor-management tools, craft-worker mobile app, integrations, ground-truth tooling), partners with the CTO, hires EMs, codes weekly. Software platform role at a construction-AI company (wearable cameras + vision models); not hardware. Gates OK.",
   "id": "c4171b4eb159",
   "added": "2026-12-08T05:23:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36086,7 +36205,9 @@
   "note": "Posted 2026-12-03 (ashby); San Francisco, CA (on-site; 118 King St); $200K - $330K + equity. LinkedIn 2026-12-08 leadership search (card 4499434260). Ashby publishedAt 2026-12-03T05:14Z. ML-infrastructure leadership (not perception research): production A/B experimentation for research models, labeling tools, dataset tooling, MLOps / orchestration / GPU inference for the nightly report pipeline; starts as hands-on tech lead and grows the team. 7+ yrs SWE incl. 3+ production ML. Second Ironsite role (different function from Head of Platform). Gates OK.",
   "id": "ba924bc450de",
   "added": "2026-12-08T05:23:36Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -36100,7 +36221,8 @@
   "added": "2026-12-08T05:23:36Z",
   "sent": [
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36113,7 +36235,9 @@
   "note": "Posted 2026-12-08 (ashby); on-site, Redwood City, CA; $210K \u2013 $320K \u2022 Offers Equity.  Source: hourly sweep 1208bw (Ashby).",
   "id": "605a77f9b698",
   "added": "2026-12-08T05:35:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36125,7 +36249,9 @@
   "note": "Posted 2026-12-03 (ashby); on-site, San Francisco; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1208bw (Ashby).",
   "id": "b655dda21243",
   "added": "2026-12-08T05:35:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -36152,7 +36278,9 @@
   "note": "Posted 2026-12-08 (ashby); San Francisco-HQ; $158K \u2013 $217K \u2022 Offers Equity.  Source: hourly sweeps 1208bw / 1208bx. Re-checked 2026-12-08 06:40 AM PT: the 3-per-company gate that dropped it is outdated (applicant cap: 10 in 45 days; Hinge Health has 3 applications + 3 listed roles).",
   "id": "8547cc502dec",
   "added": "2026-12-08T06:33:35Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -36437,7 +36565,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36467,7 +36596,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36533,7 +36663,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36550,7 +36681,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36565,7 +36697,8 @@
   "added": "2026-12-08T15:39:27Z",
   "sent": [
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36590,7 +36723,9 @@
   "note": "Posted 2026-12-07 (ashby); New York / San Francisco / Remote; pay not stated. Leadership. Employer posting lists New York / San Francisco / Remote (SF or remote US qualifies; an earlier LinkedIn copy read NYC on-site). Source: hourly sweep 1208cg.",
   "id": "df73093927c6",
   "added": "2026-12-08T15:39:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36653,7 +36788,9 @@
   "note": "Posted 2026-12-08 (ashby); Remote, United States; $133K \u2013 $189K \u2022 Offers Equity. Senior AI engineer on the product team (early-education software). Source: hourly sweep 1208ci (Ashby).",
   "id": "485064969043",
   "added": "2026-12-08T17:40:21Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36734,7 +36871,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36751,7 +36889,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36764,7 +36903,9 @@
   "note": "Posted 2026-12-08 (ashby); Remote, United States; $194K \u2013 $263K \u2022 Offers Equity. Leadership: senior engineering manager, data platform. Source: hourly sweep 1208cj (Ashby).",
   "id": "336cedb1a804",
   "added": "2026-12-08T18:41:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36776,7 +36917,9 @@
   "note": "Posted 2026-12-08T18:43Z (ashby); Remote (United States | Canada) (remote (US)); $246,000 - $369,000 USD base (US; stated in the posting text) + equity. Director of Engineering leading 1Password's Agentic Engineering teams (AI-native software delivery: developer platforms, agent workflows, evaluation / CI / release controls) with company-wide scope over ~400 developers; 10+ yrs incl. 4+ leading managers; remote US or Canada (travel for offsites); posted 18:43Z today, after the 18:40Z hourly sweep; 1Password has 4 applied + 3 listed roles (incl. VP, Engineering), so this is the 8th, under the 10 cap Source: daily lane ashby+lever 2026-12-08.",
   "id": "4c5fa1139c96",
   "added": "2026-12-08T19:00:55Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36788,7 +36931,9 @@
   "note": "Posted 2026-12-03T22:26Z (ashby); Remote in the U.S. (remote (US)); $200K \u2013 $290K \u2022 Offers Equity. Senior IC on Tessera Labs' AI Infrastructure team (product infrastructure, not its SAP / Oracle delivery roles): owns multi-cloud AI-agent infrastructure with Kubernetes, Terraform and CI/CD / GitOps, primary owner of the Azure or Oracle Cloud variant; 10-15+ yrs; Remote in the U.S.; hidden from every sweep because harvest.py loc_ok reads 'Remote in the U.S.' as non-US; the work leans DevOps (pipelines, automation) Source: daily lane ashby+lever 2026-12-08.",
   "id": "68682d93e852",
   "added": "2026-12-08T19:00:55Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -36947,7 +37092,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36964,7 +37110,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36981,7 +37128,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -36998,7 +37146,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37015,7 +37164,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37075,7 +37225,8 @@
   "id": "d642d17e7bf4",
   "added": "2026-12-08T19:11:51Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37092,7 +37243,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37125,7 +37277,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37142,7 +37295,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37159,7 +37313,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37176,7 +37331,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37189,7 +37345,9 @@
   "note": "Posted 2026-12-01 (ashby, new posting id); Remote US (13 listed states incl. California); pay not stated. Leadership: team lead of the US forward-deployed engineering team. n8n re-posted the role after the earlier listing (added 2026-11-30, sent to you, later marked closed); the gate counted that old row, so this one is added by hand. No n8n application in the ledger. Source: daily lane builtin 2026-12-08.",
   "id": "421db119c57f",
   "added": "2026-12-08T19:20:22Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -37816,7 +37974,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37829,7 +37988,9 @@
   "note": "Posted 2026-12-08 (ashby); OnSite, San Francisco; $160K \u2013 $240K \u2022 Offers Equity. Senior IC (backend / full-stack) at an early-stage SF startup. Source: hourly sweep 1208ck (Ashby).",
   "id": "cbdd96557305",
   "added": "2026-12-08T19:41:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -37841,7 +38002,9 @@
   "note": "Posted 2026-12-08 (ashby); OnSite, San Francisco; $180K \u2013 $260K \u2022 Offers Equity. Senior IC (backend / full-stack) at an early-stage SF startup. Source: hourly sweep 1208ck (Ashby).",
   "id": "6047ad36b147",
   "added": "2026-12-08T19:41:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -37853,7 +38016,9 @@
   "note": "Posted 2026-12-08 (ashby); OnSite, Los Angeles, CA, San Francisco Bay Area, CA; $299K \u2013 $359K \u2022 Offers Equity. Leadership: senior EM for agentic AI (factory automation / aerospace manufacturing). ITAR: US citizen, national, permanent resident or protected individual required (no clearance). Source: hourly sweep 1208ck (Ashby).",
   "id": "59e7f9ffd3df",
   "added": "2026-12-08T19:41:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -37865,7 +38030,9 @@
   "note": "Posted 2026-12-08 (ashby); Hybrid, San Francisco, CA; pay not stated. Technical lead for the GPU compute exchange (AI cloud marketplace). Source: hourly sweep 1208ck (Ashby).",
   "id": "f36ff18ecaff",
   "added": "2026-12-08T19:41:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -37881,7 +38048,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37898,7 +38066,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -37915,7 +38084,8 @@
    "2026-12-08T20:42:52Z",
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38058,7 +38228,9 @@
   "note": "Posted 2026-12-08 (ashby); Remote, Remote - United States; $179.5K \u2013 $201.6K \u2022 Offers Equity \u2022 Offers Bonus. Openly (insurance technology; remote role). Engineering manager; $179.5K-$201.6K plus equity and bonus. Company total incl. this row: 1 of 10. Source: hourly sweep a1208cm.",
   "id": "869fbc7b1510",
   "added": "2026-12-08T21:42:52Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38070,7 +38242,9 @@
   "note": "Posted 2026-12-08 (ashby); Hybrid, San Francisco, California; pay not stated. Head of Engineering for Ardence (TRM's investigations product): owns technical strategy across AI, product engineering and infrastructure, hires and leads the team; base $250,000-$400,000. The posting says U.S. citizenship is required (customer and government requirements; not a security clearance) and asks for in-person R&D work weeks 1-2 times per quarter. Company total incl. this row: 10 of 10 (7 applied in 45 days + 2 listed). Source: hourly sweep a1208cm.",
   "id": "29aab75f2110",
   "added": "2026-12-08T21:42:52Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38082,7 +38256,9 @@
   "note": "Posted 2026-12-08 (ashby); Hybrid, New York City Office, Seattle Office, San Francisco HQ; $207.6K \u2013 $306.6K. Plaid KYA & Agent Intelligence team (Know Your Agent products); San Francisco HQ hybrid (also NYC / Seattle offices); $207.6K-$306.6K. Company total incl. this row: 10 of 10 (4 applied in 45 days + 5 listed). Source: hourly sweep a1208cm.",
   "id": "fdd9648c5938",
   "added": "2026-12-08T21:42:52Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38110,7 +38286,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38126,7 +38303,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38139,7 +38317,9 @@
   "note": "Posted 2026-12-08 (ashby); On-site, Sunnyvale, CA; $300K - $364K. The posting is a Head of Engineering for a new, confidential AI initiative at Applied Intuition (physical AI); Sunnyvale in office. Company total incl. this row: 6 of 10. Source: hourly sweep 1209cp.",
   "id": "770ac04f11da",
   "added": "2026-12-09T00:43:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38154,7 +38334,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38193,7 +38374,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid (3 days in SF office), San Francisco, CA; $226,223 - $306,066. Engineering leader for Benchling's Application Platform group (managers of managers: identity & access management, rules / notifications / configs, multi-tenant lifecycle). Company total incl. this row: 2 of 10. Source: hourly sweep 1209cq.",
   "id": "21811fbea239",
   "added": "2026-12-09T01:44:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38208,7 +38391,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38263,7 +38447,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38279,7 +38464,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38295,7 +38481,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38337,7 +38524,8 @@
   "sent": [
    "2026-12-09T05:02:57Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38428,7 +38616,9 @@
   "note": "Posted 2026-12-08 (ashby); On-site, Palo Alto, CA (Bay Area HQ); $300K - $400K + equity. First head of the technical staff, reports to the CEO, leads a research-heavy technical team (PhD strongly preferred); $45M seed. Company total incl. this row: 1 of 10. Source: LinkedIn search li1209a (9 PM routine 2026-12-08 PT), resolved on the employer's site 2026-12-09. Source: LinkedIn li1209a resolved.",
   "id": "f783d09fa508",
   "added": "2026-12-09T05:24:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38456,7 +38646,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38616,7 +38807,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38632,7 +38824,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38787,7 +38980,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38800,7 +38994,9 @@
   "note": "Posted 2026-12-07 (ashby); On-site, San Francisco (SF Office); $185K - $240K + equity. AI clinical documentation; developer-experience engineering in the SF office. Company total incl. this row: 2 of 10. Applicant-named list 2026-12-09 ('Keep applying .. AI healthcare / AI insurance companies'). Source: applicant lists 2026-12-09.",
   "id": "6ccbbc2e1c91",
   "added": "2026-12-09T07:15:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -38812,7 +39008,9 @@
   "note": "Posted 2026-12-01 (ashby); Hybrid, San Francisco, San Mateo; $150K - $250K + equity. AI-powered medical-liability underwriting; applied AI / product engineering (title has no level; the posting asks for seniority). Company total incl. this row: 1 of 10. Applicant-named list 2026-12-09 ('Keep applying .. AI healthcare / AI insurance companies'). Source: applicant lists 2026-12-09.",
   "id": "a3bcd571fef3",
   "added": "2026-12-09T07:15:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -38827,7 +39025,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -38916,7 +39115,8 @@
   "added": "2026-12-09T08:08:41Z",
   "sent": [
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39093,7 +39293,9 @@
   "note": "Posted 2026-11-30 (ashby); hybrid, San Francisco HQ; $347K-$445K + equity. Monetization org (business onboarding, merchant profiles, Business Agent): counts under the frontier-lab finance / commerce rule. Unleveled title; the posting asks for 7+ years. Source: deep-tech AI list (applicant 2026-12-09).",
   "id": "41d0489a12c9",
   "added": "2026-12-09T09:02:35Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -39105,7 +39307,8 @@
   "note": "Posted 2026-12-07 (greenhouse); hybrid, Santa Clara, CA (or Austin / Boston / Toronto); $100K-$500K.  Source: deep-tech AI list (applicant 2026-12-09).",
   "id": "ab2906abace0",
   "added": "2026-12-09T09:02:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "bot_hold",
@@ -39135,7 +39338,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39151,7 +39355,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39167,7 +39372,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39235,7 +39441,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Francisco Office (Fremont St) / San Jose Office (First St) / Bellevue Office; $266K \u2013 $395K \u2022 Multiple Ranges. Hourly sweep a1209dd (bay area). Source: hourly sweep a1209dd.",
   "id": "d1f22b879da4",
   "added": "2026-12-09T13:32:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39247,7 +39455,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, US, Remote; pay not stated. Hourly sweep a1209df (remote (US)). Source: hourly sweep a1209df.",
   "id": "6df2acb5d8ba",
   "added": "2026-12-09T15:34:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39259,7 +39469,8 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Mateo, CA; pay not stated. Hourly sweep a1209df (bay area). Source: hourly sweep a1209df.",
   "id": "e2d2e59ab438",
   "added": "2026-12-09T15:34:05Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed on the employer ashby board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "one_click",
@@ -39271,7 +39482,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Mateo, CA; pay not stated. Hourly sweep a1209df (bay area). Source: hourly sweep a1209df.",
   "id": "c4efec476733",
   "added": "2026-12-09T15:34:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39283,7 +39496,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Mateo, CA; pay not stated. Hourly sweep a1209df (bay area). Source: hourly sweep a1209df.",
   "id": "9fd591aae2a1",
   "added": "2026-12-09T15:34:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39295,7 +39510,9 @@
   "note": "Posted 2026-11-30 (ashby); Remote, US, Remote; pay not stated. Hourly sweep a1209df (remote (US)). Source: hourly sweep a1209df.",
   "id": "bbf90681552d",
   "added": "2026-12-09T15:34:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39320,7 +39537,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, US, Remote; pay not stated. Hourly sweep a1209dg (remote (US)). Source: hourly sweep a1209dg.",
   "id": "fd4efff301f5",
   "added": "2026-12-09T16:35:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39332,7 +39551,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, United States | Remote; $180K \u2013 $290K \u2022 Offers Equity \u2022 Multiple Ranges. Hourly sweep a1209dh (remote (US)). Asks for 5+ years and the ability to obtain a SECRET clearance (an active clearance is only nice to have). Source: hourly sweep a1209dh.",
   "id": "af79a1021551",
   "added": "2026-12-09T17:36:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39344,7 +39565,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, United States / Canada; $170K \u2013 $250K \u2022 Offers Equity \u2022 Multiple Ranges. Hourly sweep a1209di (remote (US)). Source: hourly sweep a1209di.",
   "id": "4818cfcf52d8",
   "added": "2026-12-09T18:37:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39356,7 +39579,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote - US; $200K \u2013 $280K \u2022 Offers Equity. Hourly sweep a1209di (remote (US)). Source: hourly sweep a1209di.",
   "id": "47009257021e",
   "added": "2026-12-09T18:37:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -39380,7 +39605,9 @@
   "note": "Posted 2026-12-07 (ashby); San Francisco, CA (hybrid, 3 days a week at the Spear Street office); not stated. Senior-scope full-stack role at General Medicine (consumer 'healthcare store': upfront cash / insurance prices for visits, prescriptions, labs, imaging; payer integrations, pricing, eligibility, reconciliation). Title is unleveled but the posting asks 6+ years shipping production software as a full-stack engineer, leading large technical projects, driving architecture decisions across teams and mentoring engineers (stack: AWS, Ruby on Rails, Next.js, Postgres, TypeScript). Company raised a $120M Series B led by a16z (announced 2026-12-03). Board ashby:general-medicine found today (funding news -> slug probe) and added to boards.json. Only unleveled role kept at this company (the Boston copy of the role is on-site in Boston: dropped). Posted 2026-12-07T13:40Z (Ashby publishedAt). gates.allow: ok (0 prior). Source: ashby+lever discovery lane 2026-12-09.",
   "id": "4d868b658bdf",
   "added": "2026-12-09T19:13:53Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39395,7 +39622,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39411,7 +39639,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39426,7 +39655,8 @@
   "added": "2026-12-09T19:15:18Z",
   "sent": [
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39442,7 +39672,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39480,7 +39711,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Francisco / Austin / New York / Seattle; $152K \u2013 $271K \u2022 Offers Equity \u2022 Offers Bonus. Hourly sweep a1209dj (bay area). Source: hourly sweep a1209dj.",
   "id": "b40d6a5bc4e9",
   "added": "2026-12-09T19:38:32Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39599,7 +39832,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39615,7 +39849,8 @@
   "sent": [
    "2026-12-09T20:16:32Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -39900,7 +40135,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, Remote - United States; $166K \u2013 $203K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
   "id": "20501423b5b2",
   "added": "2026-12-09T21:40:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39912,7 +40149,9 @@
   "note": "Posted 2026-12-09 (ashby); Remote, Remote - United States; $192K \u2013 $240K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
   "id": "2e50fe5264a1",
   "added": "2026-12-09T21:40:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39924,7 +40163,9 @@
   "note": "Posted 2026-12-07 (ashby); Remote, United States / Canada; $130K \u2013 $180K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Multiple Ranges. Hourly sweep a1209dl (remote (US)). Source: hourly sweep a1209dl.",
   "id": "13e48ec6775b",
   "added": "2026-12-09T21:40:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39949,7 +40190,9 @@
   "note": "Posted 2026-12-09 (ashby); Hybrid, San Francisco; $200K \u2013 $400K \u2022 Offers Equity. Hourly sweep a1209dm (bay area). Source: hourly sweep a1209dm.",
   "id": "8b00ea9026ae",
   "added": "2026-12-09T22:41:17Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39961,7 +40204,9 @@
   "note": "Posted 2026-12-09 (ashby); San Mateo; pay not stated. Hourly sweep a1209dm (bay area). Source: hourly sweep a1209dm.",
   "id": "d9fa8a14f045",
   "added": "2026-12-09T22:41:17Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40092,7 +40337,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40108,7 +40354,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40124,7 +40371,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40236,7 +40484,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40252,7 +40501,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40268,7 +40518,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40284,7 +40535,8 @@
   "sent": [
    "2026-12-10T00:22:38Z",
    "2026-12-10T05:05:18Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -40310,7 +40562,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, New York City (Hybrid); pay not stated. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board brigit. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "d76690a0a800",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40322,7 +40576,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $240K \u2013 $265K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board savvy. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "4117dac47a3b",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40334,7 +40590,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $180K \u2013 $235K \u2022 Offers Equity \u2022 Competitive Relocation Package. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board savvy. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "aca519bd81ef",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40346,7 +40604,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, New York City; $165K \u2013 $200K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board imprint. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "e4597cd87901",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40358,7 +40618,9 @@
   "note": "Posted 2026-12-07 (ashby); new york hybrid, New York, NY; pay not stated. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board partiful. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "d87142777803",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40370,7 +40632,9 @@
   "note": "Posted 2026-12-02 (ashby); new york hybrid, New York, NY; $240K \u2013 $320K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board secureframe. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "6cb51b593315",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40382,7 +40646,9 @@
   "note": "Posted 2026-12-02 (ashby); new york hybrid, NYC Office; $190K \u2013 $270K \u2022 Offers Equity. New York hybrid rule (applicant 2026-12-09 ~5:45 PM PT). Board flaglerhealth. Source: New York hybrid re-screen 2026-12-09 (saved Ashby/Lever 30-day and Greenhouse data).",
   "id": "55dab83cf936",
   "added": "2026-12-10T01:44:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -40469,7 +40735,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $180K \u2013 $235K \u2022 Offers Equity \u2022 Competitive Relocation Package. Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). Source: hourly sweep a1209dp.",
   "id": "c4258b9fb3e9",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40481,7 +40749,9 @@
   "note": "Posted 2026-12-09 (ashby); new york hybrid, NYC Office; $235K \u2013 $265K \u2022 Offers Equity. Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). Source: hourly sweep a1209dp.",
   "id": "a33b2b2340ba",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40493,7 +40763,9 @@
   "note": "Posted 2026-12-04 (ashby); new york hybrid, New York, New York; $260K \u2013 $380K \u2022 Offers Equity. Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). Source: hourly sweep a1209dp.",
   "id": "c247ed688c72",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40505,7 +40777,9 @@
   "note": "Posted 2026-12-02 (ashby); new york hybrid, New York, NY, Washington D.C., Austin, TX; pay not stated. Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). Source: hourly sweep a1209dp.",
   "id": "bd31d7747096",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40517,7 +40791,9 @@
   "note": "Posted 2026-11-29 (ashby); new york hybrid, New York; pay not stated. Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). Source: hourly sweep a1209dp.",
   "id": "2ba12fb7a7c3",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40557,7 +40833,9 @@
   "apply_url": "https://jobs.ashbyhq.com/illumio/53c8aaaa-8198-4fcd-9f49-31a265469ec5/application",
   "id": "8c3a40d83201",
   "added": "2026-12-10T01:55:37Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "dropped_was": "mid-level: the posting asks 3 years"
  },
  {
@@ -40983,7 +41261,9 @@
   "note": "Posted 2026-12-09 (ashby); bay-onsite, San Francisco, CA; $180K \u2013 $220K \u2022 Offers Equity. Applicant-named founding / early PM list 2026-12-09 ('Apply to All Hybrid'): PM titles in scope for this list only; applied regardless of posting date at the applicant's request. Location: workplaceType OnSite, location \"San Francisco, CA\"; \"Company sponsored lunch 5x per week\" Source: applicant founding-PM list 2026-12-09.",
   "id": "8118fe3aa585",
   "added": "2026-12-10T03:17:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -40995,7 +41275,9 @@
   "note": "Posted 2026-12-06 (ashby); bay-onsite, San Francisco, CA; $150K \u2013 $250K \u2022 0.2% \u2013 0.4% equity. Applicant-named founding / early PM list 2026-12-09 ('Apply to All Hybrid'): PM titles in scope for this list only; applied regardless of posting date at the applicant's request. Location: \"San Francisco \u00b7 On-site \u00b7 Full-time\" Source: applicant founding-PM list 2026-12-09.",
   "id": "6b98d747142b",
   "added": "2026-12-10T03:17:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41007,7 +41289,9 @@
   "note": "Posted 2026-11-28 (ashby); remote, Remote - USA; $170K \u2013 $200K \u2022 Offers Equity. Applicant-named founding / early PM list 2026-12-09 ('Apply to All Hybrid'): PM titles in scope for this list only; applied regardless of posting date at the applicant's request. Location: location \"Remote - USA\", workplaceType Remote (the description's boilerplate also mentions the New York hub) Source: applicant founding-PM list 2026-12-09.",
   "id": "794f343cbbcb",
   "added": "2026-12-10T03:17:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41518,7 +41802,8 @@
   "added": "2026-12-10T11:17:48Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41533,7 +41818,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41548,7 +41834,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41563,7 +41850,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41578,7 +41866,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41593,7 +41882,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41608,7 +41898,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41623,7 +41914,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41638,7 +41930,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41653,7 +41946,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41668,7 +41962,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41683,7 +41978,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41698,7 +41994,8 @@
   "added": "2026-12-10T12:56:37Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41765,7 +42062,8 @@
   "added": "2026-12-10T13:55:40Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -41818,7 +42116,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); Canada; United States (remote (US)); CA$159K \u2013 CA$263K \u2022 Multiple Ranges. Source: hourly Ashby/Lever sweep a1210ah. Source: hourly Ashby/Lever sweep a1210ah.",
   "id": "7e5bf322a535",
   "added": "2026-12-10T15:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41830,7 +42130,9 @@
   "note": "Posting date not shown (lever); location as posted; pay not stated. Posted 2026-12-10 (lever); United States (remote (US)); pay not stated. Source: hourly Ashby/Lever sweep a1210ah. Source: hourly Ashby/Lever sweep a1210ah.",
   "id": "f6ac8b8e4db6",
   "added": "2026-12-10T15:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41842,7 +42144,9 @@
   "note": "Posting date not shown (lever); location as posted; pay not stated. Posted 2026-12-10 (lever); United States (remote (US)); pay not stated. Source: hourly Ashby/Lever sweep a1210ah. Source: hourly Ashby/Lever sweep a1210ah.",
   "id": "906537fb8336",
   "added": "2026-12-10T15:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41854,7 +42158,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco; New York (bay area); $180K \u2013 $250K \u2022 Offers Equity. Source: hourly Ashby/Lever sweep a1210ah. Source: hourly Ashby/Lever sweep a1210ah.",
   "id": "fc7c4f24d919",
   "added": "2026-12-10T15:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41866,7 +42172,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco HQ; Seattle Office (bay area); $190.8K \u2013 $238.8K. Source: hourly Ashby/Lever sweep a1210ah. Source: hourly Ashby/Lever sweep a1210ah.",
   "id": "fd1f3fca8e35",
   "added": "2026-12-10T15:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41878,7 +42186,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
   "id": "903934a40257",
   "added": "2026-12-10T16:56:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41890,7 +42200,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); New York or San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
   "id": "88dd78ddcb3a",
   "added": "2026-12-10T16:56:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -41902,7 +42214,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); Mountain View, CA; Los Angeles, CA; New York City, NY; San Francisco, CA (bay area); $210K \u2013 $275K \u2022 Offers Equity. Source: hourly Ashby/Lever sweep a1210ai. Source: hourly Ashby/Lever sweep a1210ai.",
   "id": "53e6efc47de8",
   "added": "2026-12-10T16:56:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "company": "Umbra Space",
@@ -41966,7 +42280,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); New York; San Francisco (bay area); pay not stated. Source: hourly Ashby/Lever sweep a1210aj. Source: hourly sweep 1210aj.",
   "id": "3dbb27df6538",
   "added": "2026-12-10T17:56:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -42004,7 +42320,8 @@
   "added": "2026-12-10T17:56:34Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42030,7 +42347,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco HQ (bay area); $216K \u2013 $291K. Source: hourly Ashby/Lever sweep a1210ak. Source: hourly sweep 1210ak.",
   "id": "2755c4f3ae0f",
   "added": "2026-12-10T18:55:54Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42042,7 +42361,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); Weave - Headquarters (Lehi, UT) (remote (US city listed)); pay not stated. Source: hourly Ashby/Lever sweep a1210ak. Source: hourly sweep 1210ak.",
   "id": "70ae4794f878",
   "added": "2026-12-10T18:55:54Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -42079,7 +42400,9 @@
   "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (Capital One's own capitalonecareers.com: 'R1007367 Posted 12/09/2026'; Dice 2026-12-10); Remote (US): 'Remote (Regardless of Location)'; Capital One hires remote or hybrid for this role (McLean / Richmond VA, Riverwoods IL, Plano TX offices also listed); $286,200 - $326,700 remote (McLean, VA $314,800 - $359,300). workday: Workday req R1007367; the job link on Capital One's page is https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1 (not opened: myworkdayjobs.com paused until 2026-12-11T01:48Z), so a Workday-bot candidate after the pause. Global Payment Network (GPN) Technology: technical people leader for the high-volume, low-latency, highly resilient money-movement platform (domestic and international rails): engineering strategy, architecture decisions, delivery, AWS; asks 7+ yrs people management and 9+ yrs each in software engineering / solution architecture, enterprise architecture and cloud. Bank, remote role: the financial-institution rule is met. Dice's apply link is a doubleclick ad wrapper; the employer URL was read from it, not followed. A different role from the listed 'Director, Full-stack Engineer - Shopping' (Capital One: 3 listed rows, earlier applications to other roles). Dice: https://www.dice.com/job-detail/9a872042-9078-4374-9892-818b426dbecd. Source: Dice lane 2026-12-10. Expect Capital One's outside-employment / Code of Conduct questions (only the applicant can answer; the last Capital One draft stopped there). Source: Dice lane 2026-12-10.",
   "id": "6144f6457380",
   "added": "2026-12-10T19:09:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -42093,7 +42416,8 @@
   "added": "2026-12-10T19:09:04Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42244,7 +42568,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-09 (ashby); 'Position is 100% Remote' (location field New York); $240,000 - $245,000 + bonus. Leadership lane 2026-12-10: the text reads like a PERM labor-certification ad (may have a sponsored incumbent) and the web platform is React / Next.js heavy; included because it is a remote Senior Director role. Source: leadership lane 2026-12-10 (held rows).",
   "id": "76fc32cdfca7",
   "added": "2026-12-10T19:16:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -42258,7 +42584,8 @@
   "added": "2026-12-10T19:16:47Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42271,7 +42598,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-07 (ashby); Brooklyn, NY (hybrid); not stated. Senior Staff IC leading Cloud FinOps inside Platform Engineering (reports to the Senior Director of Platform Engineering; the posting says 'an engineering role first'): cost pipelines over AWS / Azure / GCP billing (FOCUS model), allocation enforced as policy-as-code, Kubernetes / multi-tenant cost to serve, cost checks in CI, AI / GPU spend. Asks 8+ years in cloud infrastructure, platform engineering or SRE incl. 2+ years on cloud cost; Ashby department label 'DevSec Operations' (platform-adjacent, not an on-call SRE posting). New York hybrid rule: Brooklyn, workplaceType Hybrid. Posted 2026-12-07T15:17Z (Ashby publishedAt). Board ashby:altana found today (GV portfolio page -> slug probe), not yet in boards.json. Ledger history at Altana: Principal Platform Engineer, Senior Software Engineer (rejected), Senior Engineering Manager, Cloud Engineering - a different role, so the same-role rule does not block it. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 3 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
   "id": "541c8cd04ee4",
   "added": "2026-12-10T19:21:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42283,7 +42612,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-07 (ashby); San Francisco, CA (on-site); $200K - $400K. Forward Deployed Engineer on Monaco's FDE team: a builder role writing production code (agents, MCP servers, API integrations, data pipelines) embedded with Sales / CX / customers ('the closest comparison is being a hands-on CTO for whichever customer or feature you're on'; 'a builder role, not an advisory one'). Monaco: AI-native revenue platform (CRM + sequencing), $85M Series B from Founders Fund / Benchmark. Unleveled title kept on the seniority signal of the stated pay maximum ($400K >= $200K); the only unleveled role kept at Monaco. Posted 2026-12-07T23:21Z (Ashby publishedAt). Board ashby:monaco found today (Founders Fund portfolio page -> slug probe). gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
   "id": "41b0bd98732b",
   "added": "2026-12-10T19:21:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42295,7 +42626,8 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-02 (ashby); Remote (US); New York City office; $150K - $300K base + equity (stated in the description). Forward Deployed Engineer writing production code (TypeScript, React, Node, Postgres, LLM pipelines) to get regulated customers (fintech / banking, health, defense) live on Narrative's review / compliance platform. Customer-heavy: works on calls and on site with customers' risk / compliance teams, travels about once a month, gives demos and pilots - review before a Click Run if customer-facing FDE work is unwanted. 'Remote-first in the US, with an office in New York.' Pay appears only in the description text (Ashby compensation field empty, so harvest.py's unleveled check missed it); kept on the stated maximum ($300K >= $200K). Posted 2026-12-02T22:05Z (Ashby publishedAt). Narrative raised $30M (AlleyWatch NYC daily funding report, 2026-12-02); board ashby:narrative found today, this is its only posting. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
   "id": "01427fc50073",
   "added": "2026-12-10T19:21:30Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed on the employer ashby board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "apply_myself",
@@ -42308,7 +42640,8 @@
   "id": "df7e99455682",
   "added": "2026-12-10T19:43:29Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42321,7 +42654,9 @@
   "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Illinois, USA / United States / North America (remote (US)); pay not stated. Listed under Spindle AI (a Salesforce company); Salesforce JR371363. Salesforce is at 9 of 10 (3 confirmations + 6 listed): this is the last one under the cap. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10.",
   "id": "4b437e1e1f54",
   "added": "2026-12-10T19:43:29Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -42335,7 +42670,8 @@
   "added": "2026-12-10T19:43:29Z",
   "sent": [
    "2026-12-10T19:44:05Z",
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42401,7 +42737,8 @@
   "id": "b33b9911f073",
   "added": "2026-12-10T19:55:03Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -42466,7 +42803,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco; Seattle (bay area); $180K \u2013 $250K \u2022 Offers Bonus. Source: hourly Ashby/Lever sweep a1210am. Source: hourly sweep 1210am.",
   "id": "6fc01ade2bd5",
   "added": "2026-12-10T20:56:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42478,7 +42817,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); SF or Remote (US/Canada) (bay area); $325K \u2013 $375K \u2022 Offers Equity. Source: hourly Ashby/Lever sweep a1210am. Source: hourly sweep 1210am.",
   "id": "03ba2ecc324c",
   "added": "2026-12-10T20:56:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42490,7 +42831,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco - Hybrid (bay area); $175K \u2013 $250K. Source: hourly Ashby/Lever sweep a1210am. Source: hourly sweep 1210am.",
   "id": "cb7279228da6",
   "added": "2026-12-10T20:56:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42502,7 +42845,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-10 (ashby); San Francisco (bay area); $250K \u2013 $300K \u2022 Offers Equity. Source: hourly Ashby/Lever sweep a1210am. Source: hourly sweep 1210am.",
   "id": "43d11d0fdd7a",
   "added": "2026-12-10T20:56:11Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -42526,7 +42871,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; $250K \u2013 $280K \u2022 Offers Equity.  Source: hourly 1210an.",
   "id": "232097bbcd40",
   "added": "2026-12-10T21:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42538,7 +42885,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; $135K \u2013 $250K \u2022 Offers Equity.  Source: hourly 1210an.",
   "id": "3f7857560c3e",
   "added": "2026-12-10T21:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "company": "Ivo",
@@ -42549,7 +42898,9 @@
   "note": "hourly 1210an; SF on-site, $170-250K, posted 2026-12-10 | 2026-12-10: reinstated under the applicant's 'Aggressively keep applying all SF Roles, Senior Roles' (SF on-site, pay up to $250K). Posted 2026-12-10 (ashby); San Francisco, CA.",
   "id": "c425ee13fed2",
   "added": "2026-12-10T21:55:37Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -42575,7 +42926,9 @@
   "note": "Posted 2026-12-03 (ashby); location as posted; pay not stated.  Source: SF aggressive re-screen 1210sf.",
   "id": "69a14cdd4cac",
   "added": "2026-12-10T22:57:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42600,7 +42953,8 @@
   "id": "5dd565c4bbda",
   "added": "2026-12-10T23:01:33Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -42627,7 +42981,8 @@
   "id": "159912a56c85",
   "added": "2026-12-10T23:01:33Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -42641,7 +42996,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; $192K \u2013 $288K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly 1210ao.",
   "id": "70d068e9a897",
   "added": "2026-12-10T23:05:45Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "company": "ambiencehealthcare",
@@ -42926,7 +43283,8 @@
   "id": "423731539dd5",
   "added": "2026-12-10T23:06:06Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -42940,7 +43298,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; pay not stated.  Source: SF boards lane 2026-12-10.",
   "id": "dfc447963d27",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42952,7 +43312,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; pay not stated.  Source: SF boards lane 2026-12-10.",
   "id": "b0a02aba9caf",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42964,7 +43326,9 @@
   "note": "Posted 2026-12-08 (ashby); location as posted; $167K \u2013 $209K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "d2ab094ba2ca",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42976,7 +43340,9 @@
   "note": "Posted 2026-12-07 (ashby); location as posted; $200K \u2013 $300K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "cb5f2e527de4",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -42988,7 +43354,9 @@
   "note": "Posted 2026-12-07 (ashby); location as posted; $200K \u2013 $300K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "b2a012cfa951",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43000,7 +43368,9 @@
   "note": "Posted 2026-12-07 (ashby); location as posted; $200K \u2013 $300K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "cc9944d8b428",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43012,7 +43382,9 @@
   "note": "Posted 2026-12-07 (ashby); location as posted; pay not stated.  Source: SF boards lane 2026-12-10.",
   "id": "4283ccecbc79",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43024,7 +43396,9 @@
   "note": "Posted 2026-12-07 (ashby); location as posted; $275K \u2013 $400K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "3f756166db1e",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43036,7 +43410,9 @@
   "note": "Posted 2026-12-01 (ashby); location as posted; $180K \u2013 $225K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "9eb005f3599d",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43048,7 +43424,9 @@
   "note": "Posted 2026-12-01 (ashby); location as posted; $180K \u2013 $225K \u2022 Offers Equity.  Source: SF boards lane 2026-12-10.",
   "id": "f615c1dcf44c",
   "added": "2026-12-10T23:25:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43085,7 +43463,9 @@
   "note": "Posted 2026-12-09 (ashby); location as posted; pay not stated.  Source: hourly 1210ap.",
   "id": "d5bb4e61b5cc",
   "added": "2026-12-10T23:54:50Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "company": "amperos",
@@ -43175,7 +43555,9 @@
   "note": "Posted 2026-12-11 (lever); location as posted; pay not stated.  Source: hourly 1210aq.",
   "id": "518e5d4afafd",
   "added": "2026-12-11T00:56:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -43187,7 +43569,9 @@
   "note": "Posted 2026-12-10 (ashby); location as posted; pay not stated.  Source: hourly 1210aq.",
   "id": "b8805ebf982d",
   "added": "2026-12-11T00:56:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "company": "foundry-robotics",
@@ -43315,7 +43699,8 @@
   "id": "d844ab0417ee",
   "added": "2026-12-11T03:55:24Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43329,7 +43714,8 @@
   "id": "5d5df7e07c21",
   "added": "2026-12-11T03:55:24Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43357,7 +43743,8 @@
   "id": "de233b1f5c56",
   "added": "2026-12-11T04:55:13Z",
   "sent": [
-   "2026-12-11T05:05:00Z"
+   "2026-12-11T05:05:00Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43371,7 +43758,8 @@
   "id": "42a73e210d0c",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43385,7 +43773,8 @@
   "id": "c7f861838f3b",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43489,7 +43878,9 @@
   "note": "Posted 2026-12-10 (LinkedIn); Senior Director, Applied Machine Learning (Redwood City, Bay Area). Equinix applies through Workday (equinix.wd1, account exists after today's application): the Workday bot can take it after 2026-12-12T02:05Z if its job link is found. LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
   "id": "704906bdfe8b",
   "added": "2026-12-11T05:06:01Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43515,7 +43906,8 @@
   "id": "40e98831c521",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43529,7 +43921,8 @@
   "id": "389870608086",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43712,7 +44105,8 @@
   "id": "58055d83d688",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43726,7 +44120,8 @@
   "id": "9002cde7bfdb",
   "added": "2026-12-11T05:54:57Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -43739,7 +44134,9 @@
   "note": "Posted 2026-12-11 (ashby); Redwood City, CA; pay not stated. Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "78bbb30f9e73",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43751,7 +44148,9 @@
   "note": "Posted 2026-12-11 (ashby); San Carlos  - Hybrid; $215K \u2013 $235K \u2022 Offers Equity \u2022 The base salary range listed reflects the full scope of this position at L6. It is informed and defined through professional-grade salary surveys and compensation data sources. The actual offer will be determined based on the candidate's experience, background, and the level at which they are hired.. Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "f2e4991c6c7d",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43763,7 +44162,9 @@
   "note": "Posted 2026-12-10 (ashby); San Francisco, CA; $180K \u2013 $260K \u2022 Offers Equity. Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "3f219802b2c3",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43775,7 +44176,9 @@
   "note": "Posted 2026-12-10 (ashby); Remote; pay not stated. Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "aef6e8c5f01f",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43787,7 +44190,9 @@
   "note": "Posted 2026-12-10 (ashby); San Francisco / New York / Boston; $200K \u2013 $350K \u2022 Offers Equity. Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "3f2a0b7f9beb",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43799,7 +44204,9 @@
   "note": "Posted 2026-12-10 (ashby); Menlo Park / New York; $200K \u2013 $300K \u2022 Offers Equity & Carry (share of fund profits). Source: senior 30-hour re-screen 2026-12-11 (applicant: every senior role).",
   "id": "f4f5d3a0226d",
   "added": "2026-12-11T06:54:19Z",
-  "sent": [],
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ],
   "apply_url": ""
  },
  {
@@ -43896,7 +44303,8 @@
   "note": "Posted 2026-12-10 (greenhouse); location as posted; pay not stated.  Source: Greenhouse sweep h1211a.",
   "id": "16eb803483d4",
   "added": "2026-12-11T06:55:17Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed on the employer greenhouse board (checked 2026-12-12T05:00:04Z)"
  },
  {
   "route": "bot_hold",
@@ -44035,7 +44443,8 @@
   "id": "258214a1e53e",
   "added": "2026-12-11T06:55:29Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44086,7 +44495,8 @@
   "id": "3d9c447d07c2",
   "added": "2026-12-11T07:03:02Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44100,7 +44510,8 @@
   "id": "c1f1847ef567",
   "added": "2026-12-11T07:03:02Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44114,7 +44525,8 @@
   "id": "56a4e3adc6c4",
   "added": "2026-12-11T07:03:02Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44140,7 +44552,8 @@
   "id": "5141fee02eb1",
   "added": "2026-12-11T07:03:02Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44181,7 +44594,8 @@
   "id": "c0b2f59bc9c6",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44195,7 +44609,8 @@
   "id": "260d8e2ccdd9",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44221,7 +44636,8 @@
   "id": "b02c7e744a4b",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44248,7 +44664,8 @@
   "id": "b6a06a4f6714",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44262,7 +44679,8 @@
   "id": "8bbfc12d7ab8",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44276,7 +44694,8 @@
   "id": "ed4fb11f3561",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44290,7 +44709,8 @@
   "id": "5380bde7900e",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44317,7 +44737,8 @@
   "id": "81c56bcc3815",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44344,7 +44765,8 @@
   "id": "2a5fedee03eb",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44357,7 +44779,8 @@
   "id": "f432de4cba9c",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44372,7 +44795,8 @@
   "id": "b0b459caa5cf",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44385,7 +44809,8 @@
   "id": "7794c292017e",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44424,7 +44849,8 @@
   "id": "171878cfd2b0",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ],
   "apply_url": ""
  },
@@ -44441,7 +44867,8 @@
   "id": "983cc1423e94",
   "added": "2026-12-11T07:57:38Z",
   "sent": [
-   "2026-12-11T07:59:05Z"
+   "2026-12-11T07:59:05Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44457,7 +44884,8 @@
   "id": "dcaebd45da56",
   "added": "2026-12-11T12:56:05Z",
   "sent": [
-   "2026-12-11T16:58:48Z"
+   "2026-12-11T16:58:48Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44473,7 +44901,8 @@
   "id": "0a3831d66e2a",
   "added": "2026-12-11T12:56:05Z",
   "sent": [
-   "2026-12-11T16:58:48Z"
+   "2026-12-11T16:58:48Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44488,7 +44917,9 @@
   "note": "Posted 2026-12-11 (Built In). AV and Software Infrastructure data-ingestion platform (infrastructure, not autonomy / perception). 12+ years asked. #LI-Hybrid: Santa Clara option = Bay Area hybrid. NVIDIA applies through Workday (nvidia.wd5): resolve the req on NVIDIA's Workday search AFTER the 12-12 Workday bot run exits (no hand Workday requests during a run), then queue it for the Workday bot. Hourly sweep 1211ae.",
   "id": "57b0e00d9ed1",
   "added": "2026-12-11T12:56:05Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44552,7 +44983,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211ag.",
   "id": "8af177e882e0",
   "added": "2026-12-11T14:55:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44567,7 +45000,8 @@
   "id": "7193c75bb868",
   "added": "2026-12-11T14:55:39Z",
   "sent": [
-   "2026-12-11T16:58:48Z"
+   "2026-12-11T16:58:48Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44580,7 +45014,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $160K \u2013 $225K \u2022 Offers Equity.  Source: hourly 1211ah.",
   "id": "5d1fa7629161",
   "added": "2026-12-11T15:56:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44605,7 +45041,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $225K \u2013 $310K \u2022 Offers Bonus.  Source: hourly 1211ah.",
   "id": "394779e52289",
   "added": "2026-12-11T15:56:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44617,7 +45055,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $225K \u2013 $255K \u2022 Offers Bonus.  Source: hourly 1211ah.",
   "id": "6eb7863c67de",
   "added": "2026-12-11T15:56:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44629,7 +45069,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $200K \u2013 $250K \u2022 Offers Equity.  Source: hourly 1211ah.",
   "id": "0e04a461ca01",
   "added": "2026-12-11T15:56:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44657,7 +45099,8 @@
   "id": "a160522df18b",
   "added": "2026-12-11T15:57:12Z",
   "sent": [
-   "2026-12-11T16:58:48Z"
+   "2026-12-11T16:58:48Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44683,7 +45126,9 @@
   "feed_page": "https://weworkremotely.com/remote-jobs/trm-labs-engineering-manager-product-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
   "id": "15b25ea5f00a",
   "added": "2026-12-11T16:55:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44698,7 +45143,8 @@
   "id": "53d0d2766424",
   "added": "2026-12-11T16:56:20Z",
   "sent": [
-   "2026-12-11T16:58:48Z"
+   "2026-12-11T16:58:48Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44711,7 +45157,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211aj.",
   "id": "76a511b58c17",
   "added": "2026-12-11T16:58:26Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44751,7 +45199,9 @@
   "note": "Posted 2026-12-09 (employer ATS: Ashby publish date); San Francisco; $200K-$400K + equity. Unleveled title, pay max >= $200K. Found in the a16z jobs newsletter of 2026-12-11 (company board looked up directly; the newsletter's links were not followed).",
   "id": "ada415580edc",
   "added": "2026-12-11T17:53:35Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44763,7 +45213,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $140.8K \u2013 $231K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly 1211ak.",
   "id": "5460466e5683",
   "added": "2026-12-11T17:55:12Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44775,7 +45227,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $180K \u2013 $210K \u2022 Offers Equity.  Source: hourly 1211ak.",
   "id": "4726bebe8c0c",
   "added": "2026-12-11T17:55:12Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44787,7 +45241,9 @@
   "note": "Posted 2026-12-08 (ashby); location as posted; $190K \u2013 $205K \u2022 Offers Equity.  Source: hourly 1211ak.",
   "id": "12c68bdbabb5",
   "added": "2026-12-11T17:55:12Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44802,7 +45258,8 @@
   "id": "05b7352ad6ae",
   "added": "2026-12-11T17:55:28Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44818,7 +45275,8 @@
   "id": "c2eb91152e4a",
   "added": "2026-12-11T17:55:28Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44845,7 +45303,9 @@
   "note": "Posted 2026-12-11 (lever); location as posted; $190000 - $250000.  Source: hourly 1211al.",
   "id": "4d6e13d672b8",
   "added": "2026-12-11T18:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44857,7 +45317,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $200K \u2013 $288.7K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly 1211al.",
   "id": "b3a2db7ec8fc",
   "added": "2026-12-11T18:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -44869,7 +45331,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $335K \u2013 $380K \u2022 Offers Equity.  Source: hourly 1211al.",
   "id": "1e6b515b22d1",
   "added": "2026-12-11T18:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44884,7 +45348,8 @@
   "id": "c128a5f95ab2",
   "added": "2026-12-11T18:55:59Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44900,7 +45365,8 @@
   "id": "b191cd42860b",
   "added": "2026-12-11T18:55:59Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44916,7 +45382,8 @@
   "id": "f422ef63a68e",
   "added": "2026-12-11T18:55:59Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44934,7 +45401,8 @@
   "id": "bf291614a1ed",
   "added": "2026-12-11T19:05:40Z",
   "sent": [
-   "2026-12-11T19:13:24Z"
+   "2026-12-11T19:13:24Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44951,7 +45419,9 @@
   "apply_url": "",
   "id": "370cbb6988dd",
   "added": "2026-12-11T19:13:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -44969,7 +45439,8 @@
   "id": "2a31e1a1c1f6",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -44988,7 +45459,8 @@
   "id": "70e06d9b34f6",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45025,7 +45497,8 @@
   "id": "32ecc3995f39",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45044,7 +45517,8 @@
   "id": "5a5a50dacf0a",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45062,7 +45536,9 @@
   "apply_url": "",
   "id": "14d5fdb83858",
   "added": "2026-12-11T19:18:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -45080,7 +45556,8 @@
   "id": "8fe7c8c79503",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45099,7 +45576,8 @@
   "id": "926c10a2dacf",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45115,7 +45593,8 @@
   "id": "d0cad77b7a3a",
   "added": "2026-12-11T19:18:01Z",
   "sent": [
-   "2026-12-11T19:18:23Z"
+   "2026-12-11T19:18:23Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45149,7 +45628,9 @@
   "apply_url": "",
   "id": "e758b005dfd9",
   "added": "2026-12-11T19:47:39Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45161,7 +45642,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $180K \u2013 $350K.  Source: hourly 1211am.",
   "id": "4777fa9fa07d",
   "added": "2026-12-11T19:54:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45173,7 +45656,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $220K \u2013 $240K \u2022 Offers Equity.  Source: hourly 1211am.",
   "id": "99939c748e5b",
   "added": "2026-12-11T19:54:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45185,7 +45670,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $160K \u2013 $190K.  Source: hourly 1211am.",
   "id": "ddf995872d9b",
   "added": "2026-12-11T19:54:47Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45201,7 +45688,9 @@
   "apply_url": "",
   "id": "46448220dce6",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45217,7 +45706,9 @@
   "apply_url": "",
   "id": "de035b75b244",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45233,7 +45724,9 @@
   "apply_url": "",
   "id": "7c4826e76e18",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45249,7 +45742,9 @@
   "apply_url": "",
   "id": "891b1c2b81ec",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45265,7 +45760,9 @@
   "apply_url": "",
   "id": "ebd11759d1f4",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45297,7 +45794,9 @@
   "apply_url": "",
   "id": "4c1c28c8cf14",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45313,7 +45812,9 @@
   "apply_url": "",
   "id": "9ebd79c443de",
   "added": "2026-12-11T20:09:28Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45325,7 +45826,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $290K \u2013 $395K \u2022 Offers Bonus.  Source: hourly 1211an.",
   "id": "d445ee280296",
   "added": "2026-12-11T20:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45337,7 +45840,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $230K \u2013 $300K \u2022 Offers Equity.  Source: hourly 1211an.",
   "id": "d61bef2fe316",
   "added": "2026-12-11T20:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45349,7 +45854,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211an.",
   "id": "72ccfa3e9731",
   "added": "2026-12-11T20:55:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45569,7 +46076,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $200K \u2013 $240K \u2022 Offers Equity.  Source: hourly 1211ao.",
   "id": "af5034af1d02",
   "added": "2026-12-11T21:56:41Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -45593,7 +46102,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211ap.",
   "id": "e64b5323a2bc",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45605,7 +46116,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $139K \u2013 $252K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly 1211ap.",
   "id": "fb4aa8a0f236",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45617,7 +46130,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; pay not stated.  Source: hourly 1211ap.",
   "id": "a7475d14ca1c",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45629,7 +46144,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $180K \u2013 $230K \u2022 Offers Equity.  Source: hourly 1211ap.",
   "id": "98e2722c502e",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -45641,7 +46158,9 @@
   "note": "Posted 2026-12-11 (ashby); location as posted; $240,000 \u2013 $274,950 \u2022 Offers Equity \u2022 Offers Bonus \u2022 15% Annual Salary.  Source: hourly 1211ap.",
   "id": "b3ee39077e7b",
   "added": "2026-12-11T22:56:06Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -45656,7 +46175,8 @@
   "id": "0b6c1034b575",
   "added": "2026-12-11T22:56:06Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -45705,7 +46225,9 @@
   "note": "Posted 2026-12-11 (ashby); Remote (US), New York City, Boston, or Remote; $165,000 - $200,000. Senior backend engineer on a value-based-care platform; 8+ years asked. Source: hourly sweep 1211aq + Himalayas alert.",
   "id": "8c771ab5a1c2",
   "added": "2026-12-11T23:57:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -45718,7 +46240,8 @@
   "id": "97edddb1be52",
   "added": "2026-12-11T23:57:04Z",
   "sent": [
-   "2026-12-12T03:56:01Z"
+   "2026-12-12T03:56:01Z",
+   "2026-12-12T05:06:33Z"
   ]
  },
  {
@@ -46004,7 +46527,9 @@
   "note": "Posted 2026-12-12 (ashby); Remote, Remote (the posting names no country); pay not stated. Platform engineering manager (backend / distributed systems, Node.js / TypeScript); 8+ years asked. Source: hourly sweep 1211ar.",
   "id": "7a40c4378a41",
   "added": "2026-12-12T00:55:22Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -46016,7 +46541,9 @@
   "note": "Posted 2026-12-12 (ashby); Hybrid, Palo Alto, CA; $215,000 - $250,000 + equity. Leads the financial platform engineering team (trucking fintech). Source: hourly sweep 1211as.",
   "id": "9977a8857377",
   "added": "2026-12-12T01:56:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -46028,7 +46555,9 @@
   "note": "Posted 2026-12-12 (ashby); Hybrid, San Francisco or New York City; $160,000 - $210,000 + equity. Unleveled title, kept by the Bay Area pay rule (max >= $180K); mostly backend services, database design and infrastructure. Source: hourly sweep 1211as.",
   "id": "4f7770709f4b",
   "added": "2026-12-12T01:56:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
@@ -46040,7 +46569,9 @@
   "note": "Posted 2026-12-11 (ashby); Hybrid / remote, San Mateo, CA (hybrid) or remote US; $200,000 - $220,000. Senior IC owning technical direction of the agentic Care OS platform. Found on Built In; employer board salma-health (Ashby). Source: hourly sweep 1211as.",
   "id": "b4465d2d493c",
   "added": "2026-12-12T01:56:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-12T05:06:33Z"
+  ]
  },
  {
   "route": "one_click",
