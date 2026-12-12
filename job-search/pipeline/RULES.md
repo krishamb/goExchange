@@ -640,3 +640,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   saved. (4) Verily, Snap (x2) and RTX accounts never got a verification email: apply_myself with a resend note.
   (5) apply_workday's remote check caught LPL R-055327 (row said remote; posting is Fort Mill / Charlotte): dropped.
   (6) GM "Robotics Simulation Engineering Lead" left out under the robotics line (same call as Atoms' simulation roles).
+- 2026-12-12 ~07:40Z (applicant, 11:4x PM PT Dec 11): "Apply to atleast 100 Jobs today"; "automatically greenhouse, dice, all
+  VC Boards, All Start-ups, All Built-in, YC Combinator ... apply very aggressively"; and a separate FINTECH lane: "Apply to all
+  fintech, finance, Tech finance Companies. Target Director, Executive, Managing Director, VP level Senior Roles only, NY Hybrid
+  only and not NY ONSITE, SF Hybrid, SF Onsite ... purely Crypto companies, Equity, fintech, trading, OMS, asset management,
+  Payment company ... I need this count to be 50". For that lane, financial institutions in New York HYBRID are in (the older
+  "financial institutions only remote or Bay Area" rule is relaxed for NY hybrid); NY fully on-site stays out.
+- The applicant's own Ashby applications are only countable when they say so: 2026-12-11 they applied to rows 1-29 of the
+  9 PM list (through Flagler Health); the ALL_ROLES file is a plain link list, the ASHBY_AUTO page is what applies automatically
+  (filler in the applicant's Chrome; Ashby flags cloud submissions as spam).
+- Greenhouse directory leads (4,156 slugs) probed 2026-12-12 from 07:33Z by <scratchpad>/ghdir_probe.py, one request per 3 s,
+  stop at the first refusal; lane agents stay off boards-api while it runs (2026-11-30 lesson).
