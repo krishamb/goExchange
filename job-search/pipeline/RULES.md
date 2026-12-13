@@ -755,3 +755,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (12:53Z: a container restart killed the scheduled launch; relaunched 12:56Z. Each check-in: if `pgrep -f "^python3 /tmp/.*ghdir_probe"`
   is empty, the log has no "done"/"STOP" line and boards-api is not paused, relaunch it with PROBE_PACE=6; it resumes from
   ghdir_probe.json, saved every 50 probes. The probe also counts product-manager titles now.)
+- 2026-12-13 18:27Z: the directory probe finished (4,075 of 4,156 leads probed in all, no refusal; ~2,665 today at one per 6 s).
+  ghdir_pick.py (scratchpad) kept boards whose titles are clearly senior software / engineering / product roles in the US:
+  252 boards added to boards.json (Greenhouse 1,587). Their first sweep is a HARVEST_ONLY run at ~18:50Z (tag h1213n), then the
+  next FULL Greenhouse sweep (now ~1,590 requests) no sooner than ~21:00Z, so no 2-hour window passes ~1,500 boards-api requests.
