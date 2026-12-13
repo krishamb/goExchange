@@ -759,3 +759,20 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ghdir_pick.py (scratchpad) kept boards whose titles are clearly senior software / engineering / product roles in the US:
   252 boards added to boards.json (Greenhouse 1,587). Their first sweep is a HARVEST_ONLY run at ~18:50Z (tag h1213n), then the
   next FULL Greenhouse sweep (now ~1,590 requests) no sooner than ~21:00Z, so no 2-hour window passes ~1,500 boards-api requests.
+
+- 2026-12-13 ~21:04-23:31Z (no new applicant message; day at 106): bi_match.py run OFFLINE on the Apply Myself rows
+  (315 Built In rows, then 456 LinkedIn / feed / no-site rows) against the day's saved sweeps (h1213c_raw = 1,612
+  Greenhouse boards incl. the 252 probe boards; a1213at_raw = Ashby / Lever) matched 44 + 75 rows to employer postings.
+  After the rule review (employer date within 14 days, location, level, pay, role type) 7 went to the Greenhouse bot and
+  were submitted (s106: Sidecar Health, ParetoHealth, InMobi, Outside, Sprout Social, ExtraHop; s108: Maven Clinic) and 7
+  Ashby / Lever rows became one_click. Re-run bi_match on the Apply Myself rows after every large board addition.
+  Built In dates are often re-posts: about half the matches had employer dates weeks or months old.
+- Same window: a Greenhouse probe of 534 slugs guessed from the names of Apply Myself companies with no known board
+  (<scratchpad>/slug_probe_gh.py, PROBE_PACE=3, started 23:01Z after the 21:00Z full sweep's budget window) found only
+  4 boards (copilotiq, brainlabs (EU host), ecp, 1 empty); CopilotIQ Staff Full Stack Engineer was submitted (s109).
+  Yield 0.7%: do not repeat name-guess probes at scale.
+- The Greenhouse bot's level guard skips "Senior ... II" titles (Housecall Pro Senior Product Manager II) and
+  rows_clickrun.py leaves them off the auto page (Bestow Senior Software Engineer II): they stay on Apply Myself.
+- The session's permission check refused a retry batch carrying per-row "answers" overrides (ngrok "do you live in one
+  of these hiring states" = Yes for California; Juul "21+" = Yes); both rows are on Apply Myself and the applicant was
+  asked whether to retry. Do not re-run that retry without the applicant's answer.

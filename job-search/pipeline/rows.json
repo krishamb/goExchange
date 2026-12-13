@@ -46613,15 +46613,15 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "CopilotIQ",
   "title": "Staff Full Stack Engineer, Engineering Lead",
-  "url": "https://builtin.com/job/staff-full-stack-engineer-engineering-lead/13203073",
+  "url": "https://job-boards.greenhouse.io/copilotiq/jobs/5324699007",
   "apply_url": "https://builtin.com/job/staff-full-stack-engineer-engineering-lead/13203073",
   "location": "Remote (US; Bay Area a plus)",
   "pay": "",
-  "note": "Posted 2026-12-11 (Built In). Staff full-stack engineer and engineering lead on CopilotIQ + Biofourmis's telehealth platform; remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ap.",
+  "note": "Posted 2026-12-11 (Built In). Staff full-stack engineer and engineering lead on CopilotIQ + Biofourmis's telehealth platform; remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ap. | 2026-12-13 23:29Z: employer board found by the slug probe (greenhouse copilotiq), posted 2026-12-11, remote; to the Greenhouse bot (s109).",
   "id": "0b6c1034b575",
   "added": "2026-12-11T22:56:06Z",
   "sent": [
