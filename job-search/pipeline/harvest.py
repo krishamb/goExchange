@@ -210,7 +210,9 @@ for j in jobs:
     pm = pay_max(j["pay"])
     if pm is not None and pm < 180000: W("pay below floor"); continue
     if STAFF.search(j["company"] + " " + j["board"]): W("staffing / aggregator"); continue
-    if (FRONTIER.search(j["company"].strip()) or FRONTIER.search(j["board"].strip())) and not FIN.search(t): W("frontier lab: finance roles only"); continue
+    # HARVEST_FRONTIER_ALL=1 (applicant 2026-12-13, "apply to Open AI or put it in separate Ashby list"): a named-board run (HARVEST_ONLY=openai)
+    # keeps every fitting role at the lab, not only finance roles; the other rules (title, level, location, pay, 14 days, ledger) still apply
+    if (FRONTIER.search(j["company"].strip()) or FRONTIER.search(j["board"].strip())) and not FIN.search(t) and not os.environ.get("HARVEST_FRONTIER_ALL"): W("frontier lab: finance roles only"); continue
     ok, gw = g.allow(j["company"], t, j["url"], extra=keep)
     if not ok: W("gate: " + gw.split("(")[0].strip()); continue
     k = (g.key(j["company"]), t.lower())

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Ashby filler (Ambarish)
 // @namespace    https://github.com/krishamb/goExchange
-// @version      2026.12.09.1
+// @version      2026.12.13.1
 // @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); on Built In it opens each Apply link and applies on Ashby / Lever (Built In Click Run); on Greenhouse it submits complete forms in a run (Greenhouse Click Run) and reads Greenhouse security codes from your Gmail tab; batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
 // @match        https://jobs.ashbyhq.com/*
 // @match        https://jobs.lever.co/*
@@ -2023,7 +2023,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-09.1';
+const VERSION = '2026-12-13.1';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -2309,6 +2309,30 @@ async function attach(input, f, entry) {
 // ---------------- answering one question ----------------
 const AI_TEXT = /ai policy|use of ai|ai assistance|ai tools? (in|during)|without (the use of )?ai|ai agent|are you an ai|automated (agent|applicant|submission)|(did|have) you use(d)? (any )?ai|(prepared|submitted|written|generated|completed).{0,40}\b(ai|artificial intelligence)\b/i;
 const AI_YES = /^Yes\. I used AI tools/;   // the applicant's own AI-use disclosure (TEXT_RULES); nothing else answers an AI question
+// Open "why / tell me / describe" questions in their many wordings (applicant 2026-12-13: "fill up any Why questions in the box
+// ... Why this job, Tell me about, Describe"; Filevine asked "In 2-3 sentences, why does this specific role at Filevine interest
+// you?" and the run stopped there). normQ drops a length instruction ("In 2-3 sentences,", "Briefly,") and reads "tell me" as
+// "tell us", so the rules get a second look; what is still open falls to WHY_Q (-> this job's why text) or BRING_Q (-> the
+// what-I-bring paragraph). Questions about leaving, pay, visas or relocation never take these answers.
+function normQ(q) {
+  let s = (q || '').replace(/[\s*✱:]+$/, '');
+  for (let i = 0; i < 2; i++) s = s
+    .replace(/^\s*(?:(?:in|using|with|within)\s+)?(?:a few|a couple of|one|two|three|four|five|\d+)(?:\s*(?:-|–|to|or)\s*(?:\d+|two|three|four|five|six))?\s+(?:short\s+)?(?:sentences?|words?|lines?|paragraphs?)(?:\s+or\s+(?:less|fewer))?\s*(?:max(?:imum)?)?\s*[,:.\-–]?\s*/i, '')
+    .replace(/^\s*(?:briefly|please|kindly|in your own words|in brief|in short|optional)\s*[,:\-–]?\s*/i, '');
+  return s.replace(/\btell me\b/ig, 'tell us').trim();
+}
+const WHY_NOT = /\b(?:leav(?:e|ing)|left|quit|resign|laid off|let go|terminat|fired|gaps?|salary|compensation|pay|visa|sponsor|relocat|commut|why not)\b/i;
+const WHY_Q = /^why\b|\bwhy\b.{0,80}\b(?:interest|excit|appeal|attract|draw|want|apply|join|work (?:at|for|with|here)|this (?:role|position|job|opportunit|team|company))|\bwhat (?:about|excites|interests|attracts|draws|appeals to|motivates|inspires)\b.{0,60}\b(?:you|role|position|company|team|opportunit|mission|product)|\bwhat (?:makes|made|led|drew|draws|attracted|attracts|brought|brings) you\b.{0,40}\b(?:apply|interest|excit|want|join|consider|here|us|this)|\b(?:interest|excite|appeal)s? you (?:about|in|most|the most)\b|\breasons? (?:for|why) (?:you(?:'re| are) )?(?:apply|interest)|\bmotivat\w* (?:you )?to (?:apply|join)|\bdrawn to\b/i;
+const BRING_Q = /\bwhat (?:would|will|do|can) you (?:bring|contribute|add)\b|\bwhy (?:should|would) we hire\b|\bmakes? you (?:a |an )?(?:good|great|strong|ideal|right|qualified) (?:fit|candidate|match)\b|\bqualif(?:y|ies|ied) you\b|\bhow (?:does|do|will|would) your (?:experience|background|skills) (?:fit|match|align|prepare|make)\b/i;
+function openAnswer(q) {
+  const qn = normQ(q); if (!qn) return null;
+  let v = qn !== q ? pick(qn, 'text') : null;
+  if (v != null) return v;
+  if (WHY_NOT.test(qn) || PERSONAL_Q.test(qn.toLowerCase())) return null;
+  if (BRING_Q.test(qn)) return sub(R.WHY_US);
+  if (WHY_Q.test(qn)) return JOB.why || whyFor(JOB.company, JOB.title, JOB.desc);
+  return null;
+}
 // a question the employer asks bots NOT to answer (Apollo GraphQL: "If you're a human, please answer - if you're a bot, don't"):
 // a human check, so the filler never answers it and never auto-submits that form; the run page shows the answer for the applicant to paste
 const BOT_ASK = /\bif you(?:['’]re| are) (?:a |an )?(?:bot|robot|ai\b|a\.i\.|llm|(?:large )?language model|automated|machine|chatgpt|gpt)|\bbots?(?: (?:and|or) ai)?,? (?:please )?(?:do not|don['’]?t|should not|shouldn['’]?t|must not|need not) (?:answer|respond|reply|fill|complete)|\b(?:ai|llm)s?(?: agents?)? (?:should|must) (?:not answer|leave)|\bhumans? only\b|\bonly (?:a )?humans? (?:should|can|may|will) (?:answer|respond)/i;
@@ -2338,6 +2362,7 @@ async function answerText(e, q, input, rep) {
     if (v == null && /cover letter/i.test(q)) v = coverText(JOB.company, JOB.title, JOB.desc);
     if (v == null) v = pick(q, 'text');
     if (v == null && input.placeholder && !/type here/i.test(input.placeholder)) v = pick(input.placeholder, 'text');
+    if (v == null && !cur.trim()) v = openAnswer(q);   // 2026-12-13: why / tell me / describe in other wordings
     if (v == null && !cur.trim()) {
       const req = isRequired(e);
       if (req || !/\b(link|url|website|github|portfolio|profile|handle|twitter|linkedin)\b|^\s*if (yes|so|applicable|other)\b|anything else|additional (info|comments?|notes?|details)|cover letter|message (to|for)|note (to|for)/i.test(q)) {

@@ -129,7 +129,7 @@ tr = "\n".join(_hdr(j, rows[i-1] if i else None) +
     f'<tr><td><input type="checkbox" data-k="{H.escape(j.get("tag") or j["url"])}"></td><td class="a">{age(j)}</td>'
     f'<td class="c">{H.escape(j["company"])}</td><td>{H.escape(j["title"])}</td>'
     f'<td class="l">{H.escape((j.get("loc") or "")[:40])}</td>'
-    f'<td><a class="go1" href="{H.escape(one_href(j))}" target="_blank" rel="noopener" data-k="{H.escape(j.get("tag") or j["url"])}">Apply ▸</a></td></tr>'
+    f'<td><a class="go1" href="{H.escape(one_href(j))}" target="_blank" rel="noopener" data-k="{H.escape(j.get("tag") or j["url"])}">Apply from here ▸</a></td></tr>'
     for i, j in enumerate(rows))
 
 us_path = os.path.join(HERE, "ashby_fill", "ashby_fill.user.js")
@@ -173,6 +173,10 @@ links.forEach(a=>a.addEventListener('click',()=>{{setTimeout(()=>mark(a.dataset.
 const ITEMS={ITEMS_JS};
 const ME={json.dumps(ME)};const PACE={json.dumps(PACE)};
 function akfHash(items){{let pad='';for(;;){{const js=JSON.stringify({{name:'Ashby queue',auto:true,pad:pad,pace:PACE,me:ME,items:items.map(x=>(x.a?{{u:x.u,t:x.t,c:x.c,a:x.a}}:{{u:x.u,t:x.t,c:x.c}}))}});const b=btoa(unescape(encodeURIComponent(js)));if(!b.includes('='))return b.replace(/\+/g,'-').replace(/\//g,'_');pad+=' ';}}}}
+// applicant 2026-12-13 ("one Ashby file that ... keeps going till the whole list is done"): a row's link starts the run at that row
+// and keeps going down the list to the end (rows ticked done are left out); the plain href stays the one-job link
+const IDX={{}};ITEMS.forEach((x,i)=>IDX[x.k]=i);
+links.forEach(a=>{{if(!(a.dataset.k in IDX))return;a.title='Opens this job and keeps going down the list to the end';a.addEventListener('click',()=>{{const i=IDX[a.dataset.k];const rest=ITEMS.slice(i).filter((x,j)=>j===0||!st[x.k]);a.href=rest[0].u+'#akf='+akfHash(rest);}},true);}});
 document.querySelectorAll('button.cp').forEach(b=>b.addEventListener('click',()=>{{const t=b.previousElementSibling;t.select();try{{navigator.clipboard.writeText(t.value)}}catch(e){{document.execCommand('copy')}}b.textContent='Copied ✓';}}));
 document.getElementById('start').addEventListener('click',function(){{const left=ITEMS.filter(x=>!st[x.k]);if(!left.length){{alert('Every row is ticked as done.');return;}}this.href=left[0].u+'#akf='+akfHash(left);this.textContent='▶ Start — apply to '+left.length+' not yet done';}});
 paint();
