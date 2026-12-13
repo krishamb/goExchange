@@ -42704,7 +42704,8 @@
   "note": "Posting date not shown (greenhouse); location as posted; pay not stated. WWR feed 2026-12-10 (remote US). Pinterest's Greenhouse job id unknown (boards-api paused until 2026-12-11T12:15Z; its job-boards page redirects to pinterestcareers.com): resolve it on boards-api (board pinterest), keep only if the employer's first_published is within 14 days, then the bot (its cap check decides; Pinterest has 11 applications on record). Source: feeds fd1210ak. Source: hourly sweep 1210ak.",
   "id": "cc095c606954",
   "added": "2026-12-10T18:55:54Z",
-  "sent": []
+  "sent": [],
+  "dropped": "Pinterest over the 10-per-company limit"
  },
  {
   "company": "Dropbox",
@@ -50982,13 +50983,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Submittable",
   "title": "Principal Product Manager",
   "url": "https://job-boards.greenhouse.io/submittable/jobs/6281424004",
   "apply_url": "",
-  "note": "Posted 2026-12-04 (greenhouse); Remote - US; $175,000 - $200,000. Posted 2026-12-04. 8+ years of digital PM asked. Found in the saved Greenhouse snapshot h1212a (07:13Z 12-12) re-screened for product titles (no requests); employer date = Greenhouse first_published. Product lane 2026-12-13a. Source: product+leadership lane 20261213a.",
+  "note": "Posted 2026-12-04 (greenhouse); Remote - US; $175,000 - $200,000. Posted 2026-12-04. 8+ years of digital PM asked. Found in the saved Greenhouse snapshot h1212a (07:13Z 12-12) re-screened for product titles (no requests); employer date = Greenhouse first_published. Product lane 2026-12-13a. Source: product+leadership lane 20261213a. | bot 2026-12-13: salary-expectation questions ($175-200K band; desired salary) only you can answer",
   "id": "9c9c7a41b001",
   "added": "2026-12-13T08:17:13Z",
   "sent": []
@@ -51150,13 +51151,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Branch",
   "title": "Senior Product Manager (Tax)",
   "url": "https://job-boards.greenhouse.io/branch/jobs/8225846003",
   "apply_url": "",
-  "note": "Posted 2026-12-04 (greenhouse); Remote within the United States; not stated in the saved text. Posted 2026-12-04. 8 years of PM asked. Found in the saved Greenhouse snapshot h1212a (07:13Z 12-12) re-screened for product titles (no requests); employer date = Greenhouse first_published. Product lane 2026-12-13a. Source: product+leadership lane 20261213a.",
+  "note": "Posted 2026-12-04 (greenhouse); Remote within the United States; not stated in the saved text. Posted 2026-12-04. 8 years of PM asked. Found in the saved Greenhouse snapshot h1212a (07:13Z 12-12) re-screened for product titles (no requests); employer date = Greenhouse first_published. Product lane 2026-12-13a. Source: product+leadership lane 20261213a. | bot 2026-12-13: blocked as a duplicate of Branch Senior PM (PayAdmin), applied today; Tax is a different team, apply yourself if you want both",
   "id": "f3169526dbe6",
   "added": "2026-12-13T08:17:13Z",
   "sent": []
@@ -51627,7 +51628,8 @@
   "note": "Posted 2026-12-11 (greenhouse); San Francisco, CA (on-site; Chicago also listed - SF); not in the saved text. Posted 2026-12-11 (Greenhouse first_published, saved sweep h1212a_raw). 10+ years; #LI-Onsite, in-office four days a week, Fridays from home. Seen on the Mind the Product job board. Board 'chime' is in boards.json (the main sweep sees it too). Gates count 11 prior Chime roles in the ledger: the bot's 10-per-company / 45-day cap may hold it (applicant's call). Source: startups lane 20261213a.",
   "id": "37656fb864b1",
   "added": "2026-12-13T08:22:14Z",
-  "sent": []
+  "sent": [],
+  "dropped": "Chime over the 10-per-company limit"
  },
  {
   "route": "apply_myself",
@@ -53216,13 +53218,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Dutchie",
   "title": "Product Manager, Connect",
   "url": "https://job-boards.greenhouse.io/thedutchie/jobs/8949721002",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (greenhouse); Remote; $149,000 - $201,000. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed).",
+  "note": "Posted 2026-12-10 (greenhouse); Remote; $149,000 - $201,000. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed). | bot 2026-12-13: form has a 'select the word' human check",
   "id": "7fe2edd1f4e3",
   "added": "2026-12-13T08:57:22Z",
   "sent": []
@@ -53240,13 +53242,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "ServiceTrade",
   "title": "Senior Product Manager, AI",
   "url": "https://servicetrade.com/company/careers/careers-posting/8231704003?gh_jid=8231704003",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (greenhouse); Remote; pay not stated. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed).",
+  "note": "Posted 2026-12-10 (greenhouse); Remote; pay not stated. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed). | bot 2026-12-13: asks your desired compensation, which only you can answer",
   "id": "5cfed035f934",
   "added": "2026-12-13T08:57:22Z",
   "sent": []
@@ -53489,7 +53491,8 @@
   "note": "Posted 2026-12-01 (greenhouse); United States - Central (Remote); United States - East (Remote); $215,000 - $230,000. Greenhouse sweep h1213a; remote (US) Source: greenhouse sweep h1213a (reviewed).",
   "id": "4dab42a19ab9",
   "added": "2026-12-13T08:57:22Z",
-  "sent": []
+  "sent": [],
+  "dropped": "Tines: Eastern/Central time zone required (bot 2026-12-13)"
  },
  {
   "route": "bot_hold",
@@ -54712,7 +54715,8 @@
   "note": "Posted 2026-12-03 (greenhouse); Sunnyvale, CA (bay area); $207,000 to $275,000. Posted 2026-12-03 (employer's own date, saved greenhouse sweep). CoreWeave (Getro: Weights & Biases) security products: Staff Engineer leading cryptography / key management products (CoreWeave KMS backed by HSMs, remote key encryption, confidential computing); product engineering on a security product (same call as Illumio's Staff Engineer, Cloud Security on 2026-12-12), not a security-operations role; 8+ years; Sunnyvale; $207,000-$275,000. Found on jobs.insightpartners.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "e26322471435",
   "added": "2026-12-13T09:45:28Z",
-  "sent": []
+  "sent": [],
+  "dropped": "security-only (cryptography specialist), 2026-12-13"
  },
  {
   "route": "bot_hold",
@@ -55006,6 +55010,18 @@
   "note": "Posted 2026-12-13 (builtin); USA / USA; pay not stated. Built In hourly 1213ak Source: cands_bi1213ak.",
   "id": "f21686f351b4",
   "added": "2026-12-13T10:56:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Midstream Health",
+  "title": "Forward Deployed Product Manager New Verticals",
+  "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-10 (remoteok); remote (remote (region unstated)); pay not stated; found on remoteok. Apply from the feed page (no employer link found). Source: hourly sweep 1213al (feeds).",
+  "id": "b055fb06e21a",
+  "added": "2026-12-13T12:07:31Z",
   "sent": []
  }
 ]

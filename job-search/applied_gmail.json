@@ -110,14 +110,17 @@
     "Sr. ML Ops Engineer, Forward-Deployed",
     "Sr. AI Engineer",
     "Sr. Machine Learning Engineer",
-    "Staff Software Engineer - Data Platform & Entity Resolution"
+    "Staff Software Engineer - Data Platform & Entity Resolution",
+    "Staff Product Manager - Agentic Activation",
+    "VP, Product Management - Data"
    ],
    "dates": [
     "2026-12-02",
     "2026-12-03",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-13"
    ],
-   "count": 4,
+   "count": 6,
    "status": "rejected 2026-12-12 (Staff Software Engineer - Data Platform & Entity Resolution): 6sense email 8:00 AM PT, moving forward with other candidates"
   },
   "8thlight": {
@@ -5385,7 +5388,7 @@
     "2026-12-12",
     "2026-12-13"
    ],
-   "count": 5,
+   "count": 8,
    "aliases": [
     "Monolith AI"
    ],
@@ -5393,7 +5396,10 @@
     "Senior Engineer, Kubernetes Infrastructure",
     "Principal Software Engineer - Models",
     "Senior Software Engineer, ML Workflows - W&B",
-    "Director of Product Management - Security & Enterprise"
+    "Director of Product Management - Security & Enterprise",
+    "Principal Product Manager - AI Platform and Services",
+    "Senior Product Manager, Billing Platform",
+    "Staff Software Engineer, Full-Stack (Security Products)"
    ],
    "status": "rejected 2026-11-05 (Senior Engineer, Kubernetes Infrastructure): Greenhouse email: not moving forward (decline)"
   },
@@ -5447,12 +5453,15 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Sr.Director, Data Science & Data Engineering",
-    "Sr. Staff ML Infra Engineer - Offline Infra & Training"
+    "Sr. Staff ML Infra Engineer - Offline Infra & Training",
+    "Sr. Staff Software Engineer",
+    "Group Product Manager"
    ]
   },
   "courtyardinc": {
@@ -6742,11 +6751,13 @@
   "duolingo": {
    "name": "Duolingo",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Director of Engineering, New Subjects"
+    "Senior Director of Engineering, New Subjects",
+    "Staff Product Manager, Conversational AI"
    ]
   },
   "dynamiclifecycleinnovations": {
@@ -7966,14 +7977,16 @@
     "2026-09-29",
     "2026-10-16",
     "2026-11-04",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-13"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Forward Deployed Engineer",
     "Manager, Software Engineering - Design Systems Adherence",
     "Manager, Software Engineering - UX Platform",
-    "Manager, Software Engineering - AI Infrastructure"
+    "Manager, Software Engineering - AI Infrastructure",
+    "Product Manager, Wayfinding"
    ],
    "status": "rejected 2026-12-07 (Manager, Software Engineering - UX Platform): Figma email 6:17 PM PT: not moving forward"
   },
@@ -15230,12 +15243,15 @@
    "dates": [
     "2026-09-29",
     "2026-11-17",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Director, Data Science",
-    "Senior Engineering Manager, Lucie"
+    "Senior Engineering Manager, Lucie",
+    "Senior Product Manager, Member Coverage & Support",
+    "Group Product Manager, Lucie Platform"
    ],
    "status": "rejected 2026-11-20 (Director, Data Science): Talent Acquisition email: proceeding with other candidates"
   },
@@ -17236,10 +17252,13 @@
   "redventures": {
    "name": "Red Ventures",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-13"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "AI Product Management & Delivery Leader"
+   ],
    "status": "rejected 2026-10-08 (Engineering Manager): after careful consideration, pursuing other candidates"
   },
   "redwagon": {
@@ -19581,9 +19600,13 @@
   "stash": {
    "name": "Stash",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-13"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior Data Engineering Manager"
+   ]
   },
   "statecraft": {
    "company": "statecraft",
@@ -19752,14 +19775,15 @@
     "2026-12-11",
     "2026-12-13"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Solutions Architect, AI",
     "Engineering Manager, Stream Analytics",
     "Engineering Manager, Self Serve Direct Onboarding",
     "Software Engineer, Terminal Developer Productivity",
     "Staff Software Engineer, Core Infrastructure",
-    "Product Lead, Authorization Boost"
+    "Product Lead, Authorization Boost",
+    "Staff Product Manager, Experimental Projects"
    ],
    "status": "rejected 2026-12-10 (Android Engineer, Terminal, US): Stripe email 5:07 AM PT, going in a direction that better fits their needs"
   },
@@ -26424,12 +26448,14 @@
    "name": "Navan",
    "dates": [
     "2026-11-04",
-    "2026-11-12"
+    "2026-11-12",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "AI Architect",
-    "Sr. Software Engineer, Core AI"
+    "Sr. Software Engineer, Core AI",
+    "Staff Product Manager, Navan Events"
    ]
   },
   "privacylithic": {
@@ -29957,12 +29983,14 @@
   "lightning": {
    "name": "Lightning AI",
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Software Engineer, Agents",
-    "Senior Software Engineer, Training & Experimentation"
+    "Senior Software Engineer, Training & Experimentation",
+    "Product Manager, AI Infrastructure (Managed Services)"
    ]
   },
   "8am": {
@@ -31434,6 +31462,27 @@
    "roles": [
     "Software Engineer - RMS"
    ]
+  },
+  "edb": {
+   "name": "EDB",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr. Staff Product Manager-Cloud"
+   ]
+  },
+  "hhaexchange": {
+   "name": "HHAeXchange",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Software AI Engineer - Integrations"
+   ],
+   "note": "Lever confirmation 2026-12-13 08:01Z (applied from the applicant's Chrome page)"
   }
  }
 }
