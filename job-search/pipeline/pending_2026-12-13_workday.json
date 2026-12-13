@@ -7,7 +7,8 @@
   "  1. OneSource Virtual 'Director of Enterprise Architecture' (row 93f840ec6e3c; confirm posted >= 2026-11-29 and not corporate IT)",
   "  2. Zoom 'Anti-Fraud Tech Lead' R19890-1 (row e758b005dfd9; confirm engineering lead, posted >= 2026-11-29)",
   "  3. Equinix 'Senior Director Applied Machine Learning' (row 704906bdfe8b)",
-  "  4. (only if Synchrony + the three above answered cleanly; otherwise next day) Vizient 'Engineering Manager' (remote USA, ~$214K; TalentHop alert 2026-12-11; undated: confirm the posting date first)",
+  "  4a. (only if 1a-3 answered cleanly; else next day) RTX 'AI Architect (Hybrid)' San Jose, CA (LinkedIn listed 2026-12-12; tenant globalhr.wd5, site REC_RTX_Ext_Gateway): find the job link, confirm posted >= 2026-11-29, engineering architect (not customer-facing / IT), and no clearance or citizenship requirement the applicant's facts can't meet; then bot_hold row + batch",
+  "  4b. (only if Synchrony + the three above answered cleanly; otherwise next day) Vizient 'Engineering Manager' (remote USA, ~$214K; TalentHop alert 2026-12-11; undated: confirm the posting date first)",
   "  + direct link (no lookup): American Cancer Society 'Chief Technology Officer' JR4046 https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046 (remote US, $350K-$400K, posted 2026-12-10; enterprise CTO incl. IT: in scope under the applicant's 2026-12-09 CTO/CIO executive request); row bot_hold",
   "  + Citi x3 (NY hybrid) only if the applicant has said the bots may apply to NY hybrid roles at investment banks (question asked 2026-12-12); otherwise they stay on Apply Myself",
   "Then one Workday bot batch (wd_batch_1213a) on what resolved and fits; relay reviews with wdreview.py; search Gmail for <tenant>@otp.workday.com verification mails."

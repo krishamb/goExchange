@@ -48227,5 +48227,33 @@
   "added": "2026-12-13T01:54:10Z",
   "sent": [],
   "apply_url": ""
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Alvarez & Marsal",
+  "title": "Director, PEPI - Technology Services CIO Domain",
+  "url": "",
+  "apply_url": "",
+  "note": "LinkedIn 2026-12-12 (San Francisco, CA; bay area); find the employer's own posting",
+  "li_id": "4440983875",
+  "dropped": "consulting firm (PE performance-improvement practice, CIO / technology-services domain): consulting and IT excluded",
+  "id": "9f00d93fd70a",
+  "added": "2026-12-13T05:08:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Second Harvest of Silicon Valley",
+  "title": "DIRECTOR, DATA ENGINEERING & ANALYTICS",
+  "url": "",
+  "apply_url": "",
+  "note": "LinkedIn 2026-12-12 (San Jose, CA; bay area); find the employer's own posting",
+  "li_id": "4485263842",
+  "dropped": "nonprofit food bank's internal data & analytics function (business systems); its data roles pay $81-132K, below the floor",
+  "id": "c318dfe6398f",
+  "added": "2026-12-13T05:08:25Z",
+  "sent": []
  }
 ]
