@@ -743,3 +743,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Filler v2026.12.13.1: open "why / what draws you / what would you bring" questions in any wording are answered (normQ +
     WHY_Q / BRING_Q; Filevine's "In 2-3 sentences, why does this specific role at Filevine interest you?" had stopped the run).
     make_click_run.py: a row's "Apply from here" link runs from that row to the end of the list (was a one-job link).
+
+- 2026-12-13 ~12:20Z: the remaining 2,665 Greenhouse directory leads (gh_directory_leads_20261211.json) are probed from 12:56Z
+  by <scratchpad>/ghdir_probe.py at one request per 6 s (PROBE_PACE=6, ~600/h, ends ~17:25Z; it stops itself and pauses
+  boards-api 24 h at the first 401/403/406/429/503). While it runs (`pgrep -f ghdir_probe`): NO full Greenhouse sweep, no
+  single-board boards-api fetches and no lane Greenhouse requests (the 2-hour budget rule above). Skipping sweeps loses no
+  roles (the next sweep's 14-day window catches them). When it ends: keep boards whose titles are senior US engineering or
+  product (PM in scope since 2026-12-13), add them to boards.json, run a HARVEST_ONLY sweep of just those boards (~2 h after
+  the probe's last request is not needed for a few hundred requests, but stay under ~1,500 requests per 2 h), route, and
+  send the Greenhouse rows to the bot. The next full sweep comes no sooner than 2 h after the probe ends.
