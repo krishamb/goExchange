@@ -752,3 +752,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   product (PM in scope since 2026-12-13), add them to boards.json, run a HARVEST_ONLY sweep of just those boards (~2 h after
   the probe's last request is not needed for a few hundred requests, but stay under ~1,500 requests per 2 h), route, and
   send the Greenhouse rows to the bot. The next full sweep comes no sooner than 2 h after the probe ends.
+  (12:53Z: a container restart killed the scheduled launch; relaunched 12:56Z. Each check-in: if `pgrep -f "^python3 /tmp/.*ghdir_probe"`
+  is empty, the log has no "done"/"STOP" line and boards-api is not paused, relaunch it with PROBE_PACE=6; it resumes from
+  ghdir_probe.json, saved every 50 probes. The probe also counts product-manager titles now.)
