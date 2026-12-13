@@ -21428,12 +21428,14 @@
   "turo": {
    "name": "Turo",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Software Engineer, Platform Engineering",
-    "Staff Software Engineer, Search Platform - Backend"
+    "Staff Software Engineer, Search Platform - Backend",
+    "Senior Product Manager, Host"
    ],
    "status": "rejected 2026-10-18 (both roles)"
   },
@@ -23187,13 +23189,17 @@
    "name": "Zillow",
    "dates": [
     "2026-10-20",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 6,
    "roles": [
     "Principal Machine Learning Engineer, Agentic AI",
     "Senior Fullstack Engineer, Mortgage Fulfillment AI",
-    "Director, Software Engineering, Big Data"
+    "Director, Software Engineering, Big Data",
+    "Principal Product Manager, Quote-to-Cash",
+    "Senior Software Development Engineer",
+    "Senior Software Development Engineer, Agentic Evals Team"
    ],
    "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
   },
@@ -31486,6 +31492,17 @@
     "Principal Software AI Engineer - Integrations"
    ],
    "note": "Lever confirmation 2026-12-13 08:01Z (applied from the applicant's Chrome page)"
+  },
+  "merative": {
+   "name": "Merative",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 2,
+   "roles": [
+    "Principal Product Manager- Radiology",
+    "Senior OLAP Performance Engineer"
+   ]
   }
  }
 }

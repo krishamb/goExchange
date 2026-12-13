@@ -54478,13 +54478,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Veradigm",
   "title": "Principal Product Manager - Clinical",
   "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Remote---US/Principal-Product-Manager---Clinical_JR11071",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Remote (Getro: remote; remote (US)); $130,241 - $189,502. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-09 (Getro created; the employer's own date was not readable today). Veradigm (Getro lists it under Allscripts, Veradigm's former name): Principal PM, Clinical; remote US; $130,241-$189,502 per Getro. Found on careers.franciscopartners.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-09 (workday); Remote (Getro: remote; remote (US)); $130,241 - $189,502. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-09 (Getro created; the employer's own date was not readable today). Veradigm (Getro lists it under Allscripts, Veradigm's former name): Principal PM, Clinical; remote US; $130,241-$189,502 per Getro. Found on careers.franciscopartners.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: Veradigm created your account but its verification email never arrived; apply yourself (sign in with your email)",
   "id": "ad17b0973129",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
@@ -54824,7 +54824,8 @@
   "note": "Posted 2026-12-05 (workday); Remote (Getro: remote; remote (US)); $132,400 - $222,600. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-05 (Getro created; the employer's own date was not readable today). Zillow: Software Development Engineer, Big Data (no level word); Workday location Remote-USA; up to $222,600 per Getro: kept under the unleveled rule (stated pay max >= $200K), the only unleveled Zillow row. Confirm the level on Workday. Found on portfoliojobs.tcv.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "3645faf971ca",
   "added": "2026-12-13T09:45:28Z",
-  "sent": []
+  "sent": [],
+  "dropped": "Workday bot 2026-12-13: unleveled 'Software Development Engineer' title below your minimum level (bot level guard)"
  },
  {
   "route": "one_click",
