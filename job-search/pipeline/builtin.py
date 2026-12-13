@@ -20,10 +20,14 @@ PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
           # 2026-12-12 Built In lane: AI & ML is its own category (not under dev-engineering); NYC through /jobs/hybrid/ only
           "https://builtin.com/jobs/remote/ai-machine-learning/senior", "https://builtin.com/jobs/remote/ai-machine-learning/expert-leader",
           "https://www.builtinsf.com/jobs/ai-machine-learning/senior", "https://www.builtinsf.com/jobs/ai-machine-learning/expert-leader",
-          "https://www.builtinnyc.com/jobs/hybrid/ai-machine-learning/senior", "https://www.builtinnyc.com/jobs/hybrid/dev-engineering/senior"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
+          "https://www.builtinnyc.com/jobs/hybrid/ai-machine-learning/senior", "https://www.builtinnyc.com/jobs/hybrid/dev-engineering/senior",
+          # 2026-12-13 applicant: product management is in scope (Built In lane: product listings)
+          "https://builtin.com/jobs/remote/product-management/senior", "https://builtin.com/jobs/remote/product-management/expert-leader",
+          "https://www.builtinsf.com/jobs/product-management/senior", "https://www.builtinsf.com/jobs/product-management/expert-leader",
+          "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/hybrid/product-management/expert-leader"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
 DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
-LEAD = re.compile(r"\b(cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
+LEAD = re.compile(r"\b(chief product|cpo|cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 BLK = os.path.join(HERE, "blocks.json"); SEEN = os.path.join(HERE, "bi_seen.json")
 try: BLOCKS = json.load(open(BLK))

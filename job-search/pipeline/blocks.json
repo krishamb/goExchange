@@ -438,5 +438,11 @@
   "code": 429,
   "at": "2026-12-13T08:05:06Z",
   "note": "refused the CHIPS lane agent 20261213a (https://xsightlabs.com/careers)"
+ },
+ "careers.ibm.com": {
+  "until": 1797237988.0834115,
+  "code": 202,
+  "at": "2026-12-13T08:46:28Z",
+  "note": "refused the VC lane agent 20261213a: bot check (HTTP 202, empty body) on https://careers.ibm.com/careers/JobDetail?jobId=148737"
  }
 }
