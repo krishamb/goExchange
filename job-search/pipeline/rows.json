@@ -23520,15 +23520,16 @@
  {
   "company": "Temporal Technologies",
   "title": "Staff Software Engineer, Benchmarking",
-  "url": "https://temporal.io/careers/ccdfac80-07eb-4796-8442-dd9639e3d415",
+  "url": "https://jobs.ashbyhq.com/temporal/ccdfac80-07eb-4796-8442-dd9639e3d415",
   "board": "jobs.sapphireventures.com",
   "dropped": "2026-12-03 vc lane review: already in rows.json, dropped by the ashlev lane as devrel (Developer Relations benchmarks)",
-  "route": "apply_myself",
+  "route": "one_click",
   "id": "bbed58428c2b",
   "added": "2026-12-04T01:03:39Z",
   "sent": [],
-  "ats": "",
-  "apply_url": ""
+  "ats": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/temporal/ccdfac80-07eb-4796-8442-dd9639e3d415/application",
+  "note": " | 2026-12-13 22:06Z bi_match: employer posting on ashby (2026-12-02); to the next auto page."
  },
  {
   "company": "Temporal Technologies",
@@ -23572,15 +23573,16 @@
  {
   "company": "Hightouch",
   "title": "Engineering Manager, Customer Studio",
-  "url": "https://hightouch.com/careers/75bd036e-025e-4efe-9247-470bdb5c6ad1",
+  "url": "https://jobs.ashbyhq.com/hightouch-inc/5512c70a-a9f4-401e-a284-08d662c50cbd",
   "board": "jobs.sapphireventures.com",
   "dropped": "2026-12-03 vc lane review: already queued / listed (same role)",
-  "route": "apply_myself",
+  "route": "one_click",
   "id": "05b6b932ef6f",
   "added": "2026-12-04T01:03:39Z",
   "sent": [],
-  "ats": "",
-  "apply_url": ""
+  "ats": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hightouch-inc/5512c70a-a9f4-401e-a284-08d662c50cbd/application",
+  "note": " | 2026-12-13 22:06Z bi_match: employer posting on ashby (2026-12-03); to the next auto page."
  },
  {
   "company": "Optivolt Labs",
@@ -26507,13 +26509,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Maven Clinic",
   "title": "Senior Engineering Manager, Infrastructure",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8973329002",
   "apply_url": "",
-  "note": "Posted 2026-12-05 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Leadership. Maven Clinic has a known greenhouse board (mavenclinic): once the Greenhouse pause ends (2026-12-05 19:44Z) this role can go to the bot.",
+  "note": "Posted 2026-12-05 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Leadership. Maven Clinic has a known greenhouse board (mavenclinic): once the Greenhouse pause ends (2026-12-05 19:44Z) this role can go to the bot. | 2026-12-13 22:06Z bi_match: employer posting on Greenhouse (2026-12-04); NY hybrid 3 days or remote US hub city; to the Greenhouse bot (s108).",
   "feed_page": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-engineering-manager-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
   "id": "e13815fc9400",
   "added": "2026-12-05T06:57:27Z",
