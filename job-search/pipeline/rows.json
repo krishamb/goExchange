@@ -54971,5 +54971,41 @@
   "added": "2026-12-13T09:56:42Z",
   "sent": [],
   "dropped": "bank: NY hybrid below Director"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Mark43",
+  "title": "Software Engineer - RMS",
+  "url": "https://job-boards.greenhouse.io/mark43/jobs/8474593",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (greenhouse); Remote ; pay not stated. Greenhouse sweep h1213b; remote (region unstated) Source: cands_h1213b.",
+  "id": "7fc217af7962",
+  "added": "2026-12-13T10:56:16Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Nimble Robotics",
+  "title": "Senior Infrastructure Engineer",
+  "url": "https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (employer site); San Francisco, CA; pay not stated. Greenhouse sweep h1213b; bay area; the posting asks for resumes by email to its recruiters Source: cands_h1213b.",
+  "id": "6d0cb383cdc8",
+  "added": "2026-12-13T10:56:16Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Logz.io",
+  "title": "Senior Backend Engineer: Product Application Team",
+  "url": "https://builtin.com/job/senior-backend-engineer-product-application-team/13225013",
+  "apply_url": "https://builtin.com/job/senior-backend-engineer-product-application-team/13225013",
+  "note": "Posted 2026-12-13 (builtin); USA / USA; pay not stated. Built In hourly 1213ak Source: cands_bi1213ak.",
+  "id": "f21686f351b4",
+  "added": "2026-12-13T10:56:17Z",
+  "sent": []
  }
 ]
