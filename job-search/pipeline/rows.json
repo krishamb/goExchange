@@ -5835,12 +5835,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "ngrok",
   "title": "Product Engineer III/Senior, Gateway",
-  "url": "https://builtin.com/job/product-engineer-iii-senior-gateway/12617033",
+  "url": "https://job-boards.greenhouse.io/ngrokinc/jobs/6262814004",
   "apply_url": "",
-  "note": "Posted 2026-11-30 (builtin); remote, USA; $165.6K-$247.5K. Developer-infrastructure company (API / AI traffic gateway); senior product (full-stack) engineer on the Gateway team. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to ngrok's site). Source: Built In b1201a / feeds f1201a.",
+  "note": "Posted 2026-11-30 (builtin); remote, USA; $165.6K-$247.5K. Developer-infrastructure company (API / AI traffic gateway); senior product (full-stack) engineer on the Gateway team. No Ashby / Lever / Greenhouse board found: use Built In's Apply button (it goes to ngrok's site). Source: Built In b1201a / feeds f1201a. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board ngrokinc, employer date 2026-11-30; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106): form asks whether you live in one of its hiring states (AZ, CA, CO, GA, IL, KS, KY, MA, MI, MO, NC, NY, OR, TX, WA, WV); California is on the list. A bot retry with that answer was not run.",
   "id": "6a05159064d3",
   "added": "2026-12-01T00:49:00Z",
   "sent": [
@@ -38723,13 +38723,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Flipturn",
   "title": "Senior Software Engineer, Full-Stack",
-  "url": "https://builtin.com/job/senior-software-engineer-full-stack/13013614",
-  "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $190,000 - $230,000. Flipturn: senior full-stack IC. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cr. Source: hourly sweep 1209cr.",
+  "url": "https://jobs.ashbyhq.com/flipturn/31ee0349-599f-4ff6-869c-16cb9df9c30b",
+  "apply_url": "https://jobs.ashbyhq.com/flipturn/31ee0349-599f-4ff6-869c-16cb9df9c30b/application",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $190,000 - $230,000. Flipturn: senior full-stack IC. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cr. Source: hourly sweep 1209cr. | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-08); to the next auto page.",
   "id": "49b01ba2e417",
   "added": "2026-12-09T02:44:26Z",
   "sent": [
@@ -39227,13 +39227,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Sidecar Health",
   "title": "Staff Software Engineer - Money",
-  "url": "https://builtin.com/job/staff-software-engineer-money/13035916",
+  "url": "https://job-boards.greenhouse.io/sidecarhealth/jobs/6284394004",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $200,000 - $240,000. Sidecar Health (health insurance; remote role): staff IC on the Money (payments / financial systems) team. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cv. Source: hourly sweep 1209cv.",
+  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $200,000 - $240,000. Sidecar Health (health insurance; remote role): staff IC on the Money (payments / financial systems) team. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cv. Source: hourly sweep 1209cv. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board sidecarhealth, employer date 2026-12-09; to the Greenhouse bot (s106).",
   "id": "ec08fd821840",
   "added": "2026-12-09T06:49:37Z",
   "sent": [
@@ -42282,12 +42282,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "Crunchyroll",
   "title": "Staff Software Engineer, Emerging Experiences",
-  "url": "https://www.builtinsf.com/job/staff-software-engineer-emerging-experiences/13079435",
+  "url": "https://job-boards.greenhouse.io/crunchyroll/jobs/8463425",
   "apply_url": "",
-  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); San Francisco, California, USA; $233400 - $280000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae.",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); San Francisco, California, USA; $233400 - $280000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board crunchyroll, employer date 2026-12-09; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106) stopped: form asks whether you are in San Francisco itself (options: in SF and can work hybrid / not in SF but open to relocating / not open). You live in the South Bay, so this is your answer to give.",
   "id": "2ded80f759a2",
   "added": "2026-12-10T12:56:37Z",
   "sent": [
@@ -42299,12 +42299,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "Crunchyroll",
   "title": "Staff Software Engineer, Studio & Experimentation",
-  "url": "https://www.builtinsf.com/job/staff-software-engineer-studio-experimentation/13079411",
+  "url": "https://job-boards.greenhouse.io/crunchyroll/jobs/8463375",
   "apply_url": "",
-  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); San Francisco, California, USA; $233400 - $280000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae.",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); San Francisco, California, USA; $233400 - $280000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board crunchyroll, employer date 2026-12-09; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106) stopped: form asks whether you are in San Francisco itself (options: in SF and can work hybrid / not in SF but open to relocating / not open). You live in the South Bay, so this is your answer to give.",
   "id": "ad62fdcba749",
   "added": "2026-12-10T12:56:37Z",
   "sent": [
@@ -42330,12 +42330,12 @@
  {
   "company": "Bestow",
   "title": "Senior Software Engineer II",
-  "url": "https://builtin.com/job/senior-software-engineer-ii/13073274",
-  "ats": "builtin",
-  "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote (US); $175000 - $200000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae.",
+  "url": "https://jobs.ashbyhq.com/bestow/5704c7ca-5191-4c9c-a3f8-a65305304690",
+  "ats": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bestow/5704c7ca-5191-4c9c-a3f8-a65305304690/application",
+  "note": "Posted 2026-12-09 (builtin); Remote (US); $175000 - $200000. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-09); to the next auto page.",
   "dropped": "numbered level (Senior Software Engineer II) (screened 2026-12-10)",
-  "route": "apply_myself",
+  "route": "one_click",
   "id": "b5325f4b6e12",
   "added": "2026-12-10T12:56:38Z",
   "sent": []
@@ -42356,12 +42356,12 @@
  {
   "company": "OpenAI",
   "title": "Principal Software Engineer, Model Serving Platform (Performance)",
-  "url": "https://www.builtinsf.com/job/principal-software-engineer-model-serving-platform-performance/13088865",
-  "ats": "builtin",
-  "apply_url": "",
-  "note": "Posted 2026-12-10 (builtin); San Francisco, California, USA; pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae.",
+  "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+  "ats": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09/application",
+  "note": "Posted 2026-12-10 (builtin); San Francisco, California, USA; pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-09); to the next auto page.",
   "dropped": "frontier lab: only finance / payments / monetization engineering roles qualify (Model Serving Platform) (screened 2026-12-10)",
-  "route": "apply_myself",
+  "route": "one_click",
   "id": "d73740c5d5ff",
   "added": "2026-12-10T12:56:38Z",
   "sent": []
@@ -43291,10 +43291,10 @@
  {
   "company": "Kira Learning",
   "title": "Staff Software Engineer (Infrastructure & Platform)",
-  "url": "https://www.builtinsf.com/job/staff-software-engineer-infrastructure-platform/13149313",
-  "ats": "builtin",
-  "route": "apply_myself",
-  "note": "Posted 2026-12-10 (Built In); USA; San Francisco, California, USA; pay not stated. Source: Built In SF senior listing bisf1210 (applicant 2026-12-10: all SF roles, senior roles).",
+  "url": "https://jobs.ashbyhq.com/kira/fe146952-0f96-4ca4-8e36-37706f7bea2c",
+  "ats": "ashby",
+  "route": "one_click",
+  "note": "Posted 2026-12-10 (Built In); USA; San Francisco, California, USA; pay not stated. Source: Built In SF senior listing bisf1210 (applicant 2026-12-10: all SF roles, senior roles). | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-10); to the next auto page.",
   "id": "5dd565c4bbda",
   "added": "2026-12-10T23:01:33Z",
   "sent": [
@@ -43302,7 +43302,7 @@
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://jobs.ashbyhq.com/kira/fe146952-0f96-4ca4-8e36-37706f7bea2c/application"
  },
  {
   "company": "Salesforce",
@@ -45492,15 +45492,15 @@
   "dropped": "2026-12-11 hourly 1211ah: climate-finance transactions / advisory role, not engineering"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "lever",
   "company": "BriteCore",
   "title": "Senior Director of Forward Deployed Engineering",
-  "url": "https://builtin.com/job/senior-director-forward-deployed-engineering/13191078",
-  "apply_url": "https://builtin.com/job/senior-director-forward-deployed-engineering/13191078",
+  "url": "https://jobs.lever.co/britecore/e0d8bcde-7831-4231-b745-275c96431616",
+  "apply_url": "https://jobs.lever.co/britecore/e0d8bcde-7831-4231-b745-275c96431616/apply",
   "location": "Remote (US; San Mateo listed)",
   "pay": "",
-  "note": "Posted 2026-12-11 (Built In). Leadership: forward deployed engineering for BriteCore's cloud core-insurance platform (P&C carriers). Remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ah.",
+  "note": "Posted 2026-12-11 (Built In). Leadership: forward deployed engineering for BriteCore's cloud core-insurance platform (P&C carriers). Remote US. Employer board not in the saved sweeps; apply through Built In's link. Hourly sweep 1211ah. | 2026-12-13 21:04Z bi_match: employer posting on lever (2026-12-11); to the next auto page.",
   "id": "a160522df18b",
   "added": "2026-12-11T15:57:12Z",
   "sent": [
@@ -47708,13 +47708,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "ParetoHealth",
   "title": "Vice President, Data & Science",
-  "url": "https://builtin.com/job/vice-president-data-science/13192575",
+  "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4734245006",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (builtin); Remote (US) per Built In; pay not stated. Built In card 13192575 (remote AI & ML expert-leader listing; never read by the hourly sweep). Reports to the CTO; leads data engineering, data science, data management and the governed data / AI platform (MLOps, LLM and agent evaluations) at a benefits captive (insurance-adjacent, so remote is fine). Built In marks it TELECOMMUTE / USA, but the posting's perks mention a 'hybrid work environment': confirm remote on the employer page. Earlier ParetoHealth applications: Senior Data Engineer, Principal Data Architect. Source: builtin lane 2026-12-12b.",
+  "note": "Posted 2026-12-11 (builtin); Remote (US) per Built In; pay not stated. Built In card 13192575 (remote AI & ML expert-leader listing; never read by the hourly sweep). Reports to the CTO; leads data engineering, data science, data management and the governed data / AI platform (MLOps, LLM and agent evaluations) at a benefits captive (insurance-adjacent, so remote is fine). Built In marks it TELECOMMUTE / USA, but the posting's perks mention a 'hybrid work environment': confirm remote on the employer page. Earlier ParetoHealth applications: Senior Data Engineer, Principal Data Architect. Source: builtin lane 2026-12-12b. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board paretocaptiveservicesllc, employer date 2026-12-11; to the Greenhouse bot (s106).",
   "id": "2ecc15068397",
   "added": "2026-12-12T19:28:01Z",
   "sent": [
@@ -51741,12 +51741,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "Cofertility",
   "title": "Head of Product",
-  "url": "https://builtin.com/job/head-product/13090281",
+  "url": "https://job-boards.greenhouse.io/cofertility/jobs/4545597009",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (builtin); Remote (US); $150,000 - $200,000. Posted 2026-12-10 (Built In). Built In card 13090281 (remote product-management senior listing (14-day)). Head of Product at a Series A fertility / egg-donation platform; remote US; 8+ yrs, 3+ managing. Employer board known in boards.json: greenhouse cofertility (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-10 (builtin); Remote (US); $150,000 - $200,000. Posted 2026-12-10 (Built In). Built In card 13090281 (remote product-management senior listing (14-day)). Head of Product at a Series A fertility / egg-donation platform; remote US; 8+ yrs, 3+ managing. Employer board known in boards.json: greenhouse cofertility (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board cofertility, employer date 2026-12-09; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106) stopped: required essay: 'Tell me about the product you built that you're most proud of and why? What was the core problem it solved?' (your own words).",
   "id": "344cbf94859d",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -51884,13 +51884,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "InMobi",
   "title": "Director Product Management",
-  "url": "https://www.builtinsf.com/job/director-product-management/13057257",
+  "url": "https://job-boards.greenhouse.io/inmobi/jobs/8418619",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); San Mateo, CA (on-site; New York office also offered); pay not stated. Posted 2026-12-09 (Built In). Built In card 13057257 (builtinsf.com product-management expert-leader listing (30-day)). Director PM (ads / agentic commerce); on-site role in San Mateo or New York - San Mateo on-site qualifies; 11+ yrs incl. 8+ PM. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-09 (builtin); San Mateo, CA (on-site; New York office also offered); pay not stated. Posted 2026-12-09 (Built In). Built In card 13057257 (builtinsf.com product-management expert-leader listing (30-day)). Director PM (ads / agentic commerce); on-site role in San Mateo or New York - San Mateo on-site qualifies; 11+ yrs incl. 8+ PM. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board inmobi, employer date 2026-12-09; to the Greenhouse bot (s106).",
   "id": "2dd7f455a195",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52199,12 +52199,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "BetterHelp",
   "title": "Principal Product Manager, Network Economics",
-  "url": "https://builtin.com/job/principal-product-manager-network-economics/12757655",
+  "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5499844008",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (builtin); Remote (US); $210,000 - $250,000. Posted 2026-12-03 (Built In). Built In card 12757655 (remote product-management expert-leader listing (14-day)). Principal PM, network economics (therapist / client marketplace) at BetterHelp; remote US (PST hours, travel to San Jose); 10+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-03 (builtin); Remote (US); $210,000 - $250,000. Posted 2026-12-03 (Built In). Built In card 12757655 (remote product-management expert-leader listing (14-day)). Principal PM, network economics (therapist / client marketplace) at BetterHelp; remote US (PST hours, travel to San Jose); 10+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board betterhelpcom, employer date 2026-12-02; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106) stopped: required self-assessments: depth of owning supply-side economics in a two-sided marketplace, and of designing pricing / compensation / incentive models (multiple choice; only you can say).",
   "id": "0931c0c506f3",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52390,13 +52390,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Hashgraph",
   "title": "Principal Technical Product Manager",
-  "url": "https://builtin.com/job/principal-technical-product-manager/13206692",
-  "apply_url": "",
-  "note": "Posted 2026-12-12 (builtin); Remote (US / Canada / UK); pay not stated. Posted 2026-12-12 (Built In). Built In card 13206692 (remote product-management expert-leader listing (14-day)). Principal technical PM at Hashgraph (Hedera DLT software); remote (US / Canada / UK); 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "url": "https://jobs.ashbyhq.com/hashgraph/997d4ccc-accc-4859-a3d5-9f153c483f68",
+  "apply_url": "https://jobs.ashbyhq.com/hashgraph/997d4ccc-accc-4859-a3d5-9f153c483f68/application",
+  "note": "Posted 2026-12-12 (builtin); Remote (US / Canada / UK); pay not stated. Posted 2026-12-12 (Built In). Built In card 13206692 (remote product-management expert-leader listing (14-day)). Principal technical PM at Hashgraph (Hedera DLT software); remote (US / Canada / UK); 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-11); to the next auto page.",
   "id": "c0ee64b2992b",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52439,24 +52439,24 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "JustAnswer",
   "title": "Senior Product Manager",
-  "url": "https://builtin.com/job/senior-product-manager/12900817",
+  "url": "https://job-boards.greenhouse.io/justanswer/jobs/8972126002",
   "apply_url": "",
-  "note": "Posted 2026-12-05 (builtin); Remote (US); pay not stated. Posted 2026-12-05 (Built In). Built In card 12900817 (remote product-management senior listing (14-day)). Senior PM at JustAnswer / Pearl (AI + verified experts for professional services); remote US; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-05 (builtin); Remote (US); pay not stated. Posted 2026-12-05 (Built In). Built In card 12900817 (remote product-management senior listing (14-day)). Senior PM at JustAnswer / Pearl (AI + verified experts for professional services); remote US; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board justanswer, employer date 2026-12-04; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106) stopped: required self-assessments: highest level of product ownership, 0-to-1 product experience, how often you use AI tools in product work, fit with async remote work (multiple choice; only you can say).",
   "id": "257d5f027037",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "Juul Labs",
   "title": "Senior Product Manager",
-  "url": "https://www.builtinsf.com/job/senior-product-manager/13166194",
+  "url": "https://job-boards.greenhouse.io/juullabs/jobs/8473283",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (builtin); San Francisco, California (on-site); $165,000 - $206,000. Posted 2026-12-11 (Built In). Built In card 13166194 (builtinsf.com product-management senior listing (3-day)). Senior PM for the JUUL companion app (age verification, connected features) and internal software tools at Juul Labs; San Francisco on-site; $165K-$206K; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-11 (builtin); San Francisco, California (on-site); $165,000 - $206,000. Posted 2026-12-11 (Built In). Built In card 13166194 (builtinsf.com product-management senior listing (3-day)). Senior PM for the JUUL companion app (age verification, connected features) and internal software tools at Juul Labs; San Francisco on-site; $165K-$206K; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board juullabs, employer date 2026-12-10; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106): form asks you to confirm you are 21 or older. A bot retry with that answer was not run.",
   "id": "516d5498a7b8",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52558,13 +52558,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Nebulock, Inc.",
   "title": "Principal Product Manager",
-  "url": "https://builtin.com/job/principal-product-manager/13063037",
-  "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote (US); $200,000 - $230,000. Posted 2026-12-09 (Built In). Built In card 13063037 (remote product-management expert-leader listing (14-day)). Principal PM at Nebulock (behavior-first security-operations product); remote US; $200K-$230K - a product role on a security product. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "url": "https://jobs.ashbyhq.com/nebulock/08954963-0caf-424a-b391-8cbc4e6ab1c8",
+  "apply_url": "https://jobs.ashbyhq.com/nebulock/08954963-0caf-424a-b391-8cbc4e6ab1c8/application",
+  "note": "Posted 2026-12-09 (builtin); Remote (US); $200,000 - $230,000. Posted 2026-12-09 (Built In). Built In card 13063037 (remote product-management expert-leader listing (14-day)). Principal PM at Nebulock (behavior-first security-operations product); remote US; $200K-$230K - a product role on a security product. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on ashby (2026-12-09); to the next auto page.",
   "id": "051f444c6f6e",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52607,12 +52607,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "OKX",
   "title": "Sr Product Manager, Risk Platform",
-  "url": "https://builtin.com/job/sr-product-manager-risk-platform/12762005",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8221905003",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (builtin); San Jose, California (hybrid); $223,333 - $268,333. Posted 2026-12-03 (Built In). Built In card 12762005 (hybrid product-management senior listing (14-day)). Sr PM for the risk platform at the OKX crypto exchange; San Jose hybrid; 7+ yrs; 'Risk' is the product area. Employer board known in boards.json: greenhouse okx (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-03 (builtin); San Jose, California (hybrid); $223,333 - $268,333. Posted 2026-12-03 (Built In). Built In card 12762005 (hybrid product-management senior listing (14-day)). Sr PM for the risk platform at the OKX crypto exchange; San Jose hybrid; 7+ yrs; 'Risk' is the product area. Employer board known in boards.json: greenhouse okx (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board okx, employer date 2026-12-02; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106): form requires professional Mandarin (business communication with Mandarin-speaking partners and Mandarin documents); only you can answer.",
   "id": "f2bc25a5b458",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52630,13 +52630,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Outside",
   "title": "Senior Product Manager, Outside Experience Platform (OXP)",
-  "url": "https://builtin.com/job/senior-product-manager-outside-experience-platform-oxp/13097195",
+  "url": "https://job-boards.greenhouse.io/outside/jobs/5500373008",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (builtin); Remote (US); $130,000 - $180,000. Posted 2026-12-10 (Built In). Built In card 13097195 (remote product-management senior listing (14-day)). Senior PM, Outside Experience Platform at Outside Interactive; remote (US or Canada); pay max $180K; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-10 (builtin); Remote (US); $130,000 - $180,000. Posted 2026-12-10 (Built In). Built In card 13097195 (remote product-management senior listing (14-day)). Senior PM, Outside Experience Platform at Outside Interactive; remote (US or Canada); pay max $180K; 5+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board outside, employer date 2026-12-10; to the Greenhouse bot (s106).",
   "id": "a430fa18fa6c",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52774,13 +52774,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Sprout Social",
   "title": "Staff Product Manager, Growth",
-  "url": "https://builtin.com/job/staff-product-manager-growth/12609944",
+  "url": "https://job-boards.greenhouse.io/sproutsocial/jobs/8412013",
   "apply_url": "",
-  "note": "Posted 2026-11-30 (builtin); Remote (US); $164,800 - $271,900. Posted 2026-11-30 (Built In). Built In card 12609944 (hybrid product-management expert-leader listing (14-day)). Staff PM leading a build-from-zero product-led-growth (self-serve) journey; remote US; 10+ yrs; the clearance flag is EEO boilerplate ('federal contractor'). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-11-30 (builtin); Remote (US); $164,800 - $271,900. Posted 2026-11-30 (Built In). Built In card 12609944 (hybrid product-management expert-leader listing (14-day)). Staff PM leading a build-from-zero product-led-growth (self-serve) journey; remote US; 10+ yrs; the clearance flag is EEO boilerplate ('federal contractor'). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board sproutsocial, employer date 2026-11-30; to the Greenhouse bot (s106).",
   "id": "cc92cb6a60a7",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52968,13 +52968,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "ExtraHop",
   "title": "Principal Software Engineer | MLI",
-  "url": "https://builtin.com/job/principal-software-engineer-mli/12952549",
+  "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6280156004",
   "apply_url": "",
-  "note": "Posted 2026-12-12 (builtin); Remote (US); $185,000 - $198,000. Posted 2026-12-12 (Built In). Built In card 12952549 (hybrid ai-machine-learning senior listing (7-day)). Principal SWE, ML infrastructure (MLI) at ExtraHop (network detection & response); remote US; $185K-$198K; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-12 (builtin); Remote (US); $185,000 - $198,000. Posted 2026-12-12 (Built In). Built In card 12952549 (hybrid ai-machine-learning senior listing (7-day)). Principal SWE, ML infrastructure (MLI) at ExtraHop (network detection & response); remote US; $185K-$198K; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board extrahopnetworks, employer date 2026-12-07; to the Greenhouse bot (s106).",
   "id": "3e6504027867",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -54942,12 +54942,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "greenhouse",
   "company": "Housecall Pro",
   "title": "Senior Product Manager II (Payments)",
-  "url": "https://builtin.com/job/senior-product-manager-ii-payments/13205976",
+  "url": "https://job-boards.greenhouse.io/housecall/jobs/6290635004",
   "apply_url": "https://builtin.com/job/senior-product-manager-ii-payments/13205976",
-  "note": "Posted 2026-12-12 (builtin); Remote, USA / USA; 156024-228362. Built In hourly 1213ai (product listings) Source: builtin hourly 1213ai.",
+  "note": "Posted 2026-12-12 (builtin); Remote, USA / USA; 156024-228362. Built In hourly 1213ai (product listings) Source: builtin hourly 1213ai. | 2026-12-13 21:04Z bi_match: employer posting on Greenhouse board housecall, employer date 2026-12-11; to the Greenhouse bot (s106). | 2026-12-13 Greenhouse bot (s106): the bot skips titles with a level number (Senior Product Manager II); apply yourself if you want it.",
   "id": "bd1636d47dcc",
   "added": "2026-12-13T09:56:42Z",
   "sent": [],

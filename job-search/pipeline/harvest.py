@@ -58,7 +58,7 @@ NONUS = re.compile(r"\b(malaysia|kuala lumpur|china|beijing|shanghai|shenzhen|ho
 # 2026-12-09: "Anywhere in France, Belgium, Spain" (Alan) is not US: "anywhere" counts only alone or as "anywhere in the world"
 # 2026-12-08: USOK also takes "U.S." written with periods (Tessera Labs "Remote in the U.S." had been dropped as outside the US)
 USOK = re.compile(r"united states|\busa?\b|\bu\.\s?s\.|us remote|remote.{0,4}(us\b|usa\b|united states)|\bamericas\b|north america|anywhere(?!\s+in\s+(?!the\s+world\b))|\b(n?amer|noram|nam)\b", re.I)
-BAY = re.compile(r"san francisco|bay area|silicon valley|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
+BAY = re.compile(r"san francisco|bay area|silicon valley|palo alto|mountain view|sunnyvale|san jose|santa clara|oakland|menlo park|redwood city|berkeley(?!\s*heights)|emeryville|san mateo|foster city|burlingame|cupertino|fremont|milpitas|south san francisco|san carlos|los gatos|los altos|campbell|san rafael|walnut creek|pleasanton|dublin, ca|hayward|newark, ca|union city|livermore", re.I)
 # 2026-12-06: state codes match in capitals only ("BC, or NS Only" read "or" as Oregon and passed a Canada-only role)
 US_CITY = re.compile(r"(?-i:, ?(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b)|new york|seattle|austin|boston|chicago|denver|atlanta|los angeles|washington|miami|dallas|houston", re.I)
 
@@ -86,7 +86,7 @@ def loc_ok(locs, remote, wp):
 
 # 2026-12-04: Bay Area names with no non-US namesake (San Jose / San Carlos / Dublin still need the guard); defined here so the
 # tools that exec the loc_ok() slice of this file (feeds, builtin, dice, getro, li, oracle, sr, workday, yc) get it too
-BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|walnut creek|pleasanton|livermore", re.I)
+BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|los altos|walnut creek|pleasanton|livermore", re.I)   # 2026-12-13: Los Altos (Cheiron) added
 
 STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly", re.I)
 def pay_max(s):
@@ -201,7 +201,7 @@ for j in jobs:
         if re.search(r"\bhybrid\b|in[- ](?:the[- ])?office\s+(?:\w+\s+){0,3}?(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days|(?:2|3|4|two|three|four)(?:\s*(?:-|to|–)\s*(?:3|4|three|four))?\s+days\s+(?:a|per|each)\s+week\s+(?:in|at|from)\s+(?:the|our)\s+(?:office|nyc|new york|hq)", _jdt, re.I): _wp = "hybrid"
     if not _wp:   # 2026-12-10 (leadership lane): no workplace type (Greenhouse / Lever) - a bare "United States" or a city whose posting says it is fully remote is a remote role (Dragos #LI-REMOTE, A Place for Mom "Position is 100% Remote")
         _jdt2 = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))
-        if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
+        if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bthis is a (fully |100% )?remote (role|position|job)\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
            and not re.search(r"\bhybrid\b|\b(on[- ]?site|in[- ]office)\b[^.]{0,40}\b(\d|two|three|four|five) days\b", _jdt2, re.I):
             _wp = "remote"
     if os.environ.get("HARVEST_NY_ONSITE") and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
