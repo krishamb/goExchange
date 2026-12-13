@@ -345,10 +345,10 @@
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  },
  "explore.jobs.netflix.net": {
-  "until": 1796947038.2088785,
+  "until": 1797274978.6365006,
   "code": 429,
-  "at": "2026-12-09T23:57:18Z",
-  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=10&query=director&sort_by=timestamp"
+  "at": "2026-12-13T19:02:58Z",
+  "note": "leadership lane 20261213b: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=10&num=10&query=engineering%20manager&sort_by=new"
  },
  "careers.qualcomm.com": {
   "until": 1796948277.307322,
@@ -381,10 +381,10 @@
   "note": "builtin lane 20261211 employer posting lookup: 429 on https://www.workable.com/api/accounts/550255?details=true"
  },
  "careers.nea.com": {
-  "until": 1797147802.3541617,
+  "until": 1797276874.314139,
   "code": 403,
-  "at": "2026-12-12T07:43:22Z",
-  "note": "refused the VC lane agent 20261212a (non-Getro VC boards / employer posting checks)"
+  "at": "2026-12-13T19:34:34Z",
+  "note": "refused the VC lane agent 20261213b (https://careers.nea.com/jobs)"
  },
  "www.finsmes.com": {
   "until": 1797147839.9831946,
@@ -444,5 +444,215 @@
   "code": 202,
   "at": "2026-12-13T08:46:28Z",
   "note": "refused the VC lane agent 20261213a: bot check (HTTP 202, empty body) on https://careers.ibm.com/careers/JobDetail?jobId=148737"
+ },
+ "employbl.com": {
+  "until": 1797275696.2066104,
+  "code": 429,
+  "at": "2026-12-13T19:14:56Z",
+  "note": "product lane 20261213b (PM roles): 429 on https://employbl.com/robots.txt"
+ },
+ "www.welcometothejungle.com": {
+  "until": 1797275911.356866,
+  "code": 202,
+  "at": "2026-12-13T19:18:31Z",
+  "note": "product lane 20261213b (PM roles): bot check (HTTP 202, empty body) on https://www.welcometothejungle.com/robots.txt"
+ },
+ "abbvie.com": {
+  "until": 1797276061.074575,
+  "code": 403,
+  "at": "2026-12-13T19:21:01Z",
+  "note": "refused the VC lane agent 20261213b (https://abbvie.com/careers)"
+ },
+ "alkira.com": {
+  "until": 1797276071.1375134,
+  "code": 403,
+  "at": "2026-12-13T19:21:11Z",
+  "note": "refused the VC lane agent 20261213b (https://alkira.com/careers)"
+ },
+ "apartments.com": {
+  "until": 1797276076.085436,
+  "code": 403,
+  "at": "2026-12-13T19:21:16Z",
+  "note": "refused the VC lane agent 20261213b (https://apartments.com/careers)"
+ },
+ "astrix.security": {
+  "until": 1797276080.3552604,
+  "code": 403,
+  "at": "2026-12-13T19:21:20Z",
+  "note": "refused the VC lane agent 20261213b (https://astrix.security/careers)"
+ },
+ "autolus.com": {
+  "until": 1797276082.2127116,
+  "code": 403,
+  "at": "2026-12-13T19:21:22Z",
+  "note": "refused the VC lane agent 20261213b (https://autolus.com/careers)"
+ },
+ "ciena.com": {
+  "until": 1797276100.158686,
+  "code": 403,
+  "at": "2026-12-13T19:21:40Z",
+  "note": "refused the VC lane agent 20261213b (https://ciena.com/careers)"
+ },
+ "classpass.com": {
+  "until": 1797276113.9828823,
+  "code": 403,
+  "at": "2026-12-13T19:21:53Z",
+  "note": "refused the VC lane agent 20261213b (https://classpass.com/careers)"
+ },
+ "cohesity.com": {
+  "until": 1797276117.5134945,
+  "code": 403,
+  "at": "2026-12-13T19:21:57Z",
+  "note": "refused the VC lane agent 20261213b (https://cohesity.com/careers)"
+ },
+ "cymbal.xyz": {
+  "until": 1797276146.7421048,
+  "code": 403,
+  "at": "2026-12-13T19:22:26Z",
+  "note": "refused the VC lane agent 20261213b (https://cymbal.xyz/careers)"
+ },
+ "datanyze.com": {
+  "until": 1797276147.8524053,
+  "code": 403,
+  "at": "2026-12-13T19:22:27Z",
+  "note": "refused the VC lane agent 20261213b (https://datanyze.com/careers)"
+ },
+ "launchkit.io": {
+  "until": 1797276259.9304166,
+  "code": 403,
+  "at": "2026-12-13T19:24:19Z",
+  "note": "refused the VC lane agent 20261213b (https://launchkit.io/careers)"
+ },
+ "li.me": {
+  "until": 1797276264.4560938,
+  "code": 403,
+  "at": "2026-12-13T19:24:24Z",
+  "note": "refused the VC lane agent 20261213b (https://li.me/careers)"
+ },
+ "metsera.com": {
+  "until": 1797276300.1226928,
+  "code": 403,
+  "at": "2026-12-13T19:25:00Z",
+  "note": "refused the VC lane agent 20261213b (https://metsera.com/careers)"
+ },
+ "observo.ai": {
+  "until": 1797276328.6425455,
+  "code": 429,
+  "at": "2026-12-13T19:25:28Z",
+  "note": "refused the VC lane agent 20261213b (https://observo.ai/careers)"
+ },
+ "orolabs.ai": {
+  "until": 1797276341.773555,
+  "code": 401,
+  "at": "2026-12-13T19:25:41Z",
+  "note": "refused the VC lane agent 20261213b (https://orolabs.ai/careers)"
+ },
+ "osmosis.org": {
+  "until": 1797276342.3417733,
+  "code": 403,
+  "at": "2026-12-13T19:25:42Z",
+  "note": "refused the VC lane agent 20261213b (https://osmosis.org/careers)"
+ },
+ "peerspace.com": {
+  "until": 1797276365.4339683,
+  "code": 403,
+  "at": "2026-12-13T19:26:05Z",
+  "note": "refused the VC lane agent 20261213b (https://peerspace.com/careers)"
+ },
+ "plangrid.com": {
+  "until": 1797276375.0268476,
+  "code": 403,
+  "at": "2026-12-13T19:26:15Z",
+  "note": "refused the VC lane agent 20261213b (https://plangrid.com/careers)"
+ },
+ "plexium.com": {
+  "until": 1797276375.434675,
+  "code": 403,
+  "at": "2026-12-13T19:26:15Z",
+  "note": "refused the VC lane agent 20261213b (https://plexium.com/careers)"
+ },
+ "producthunt.com": {
+  "until": 1797276380.6406689,
+  "code": 403,
+  "at": "2026-12-13T19:26:20Z",
+  "note": "refused the VC lane agent 20261213b (https://producthunt.com/careers)"
+ },
+ "retailmenot.com": {
+  "until": 1797276400.5427225,
+  "code": 403,
+  "at": "2026-12-13T19:26:40Z",
+  "note": "refused the VC lane agent 20261213b (https://retailmenot.com/careers)"
+ },
+ "scalyr.com": {
+  "until": 1797276412.2063043,
+  "code": 429,
+  "at": "2026-12-13T19:26:52Z",
+  "note": "refused the VC lane agent 20261213b (https://scalyr.com/careers)"
+ },
+ "theheaviside.com": {
+  "until": 1797276471.4092937,
+  "code": 403,
+  "at": "2026-12-13T19:27:51Z",
+  "note": "refused the VC lane agent 20261213b (https://theheaviside.com/careers)"
+ },
+ "thousandeyes.com": {
+  "until": 1797276476.5734785,
+  "code": 403,
+  "at": "2026-12-13T19:27:56Z",
+  "note": "refused the VC lane agent 20261213b (https://thousandeyes.com/careers)"
+ },
+ "twyla.com": {
+  "until": 1797276487.9337308,
+  "code": 403,
+  "at": "2026-12-13T19:28:07Z",
+  "note": "refused the VC lane agent 20261213b (https://twyla.com/careers)"
+ },
+ "upthere.com": {
+  "until": 1797276508.3283458,
+  "code": 401,
+  "at": "2026-12-13T19:28:28Z",
+  "note": "refused the VC lane agent 20261213b (https://upthere.com/careers)"
+ },
+ "veem.com": {
+  "until": 1797276512.151802,
+  "code": 403,
+  "at": "2026-12-13T19:28:32Z",
+  "note": "refused the VC lane agent 20261213b (https://veem.com/careers)"
+ },
+ "veza.com": {
+  "until": 1797276514.1932077,
+  "code": 403,
+  "at": "2026-12-13T19:28:34Z",
+  "note": "refused the VC lane agent 20261213b (https://veza.com/careers)"
+ },
+ "virtusa.com": {
+  "until": 1797276516.742787,
+  "code": 403,
+  "at": "2026-12-13T19:28:36Z",
+  "note": "refused the VC lane agent 20261213b (https://virtusa.com/careers)"
+ },
+ "vocode.dev": {
+  "until": 1797276518.642923,
+  "code": 403,
+  "at": "2026-12-13T19:28:38Z",
+  "note": "refused the VC lane agent 20261213b (https://vocode.dev/careers)"
+ },
+ "wherobots.com": {
+  "until": 1797276544.4276242,
+  "code": 403,
+  "at": "2026-12-13T19:29:04Z",
+  "note": "refused the VC lane agent 20261213b (https://wherobots.com/careers)"
+ },
+ "wonder.com": {
+  "until": 1797276548.5298853,
+  "code": 403,
+  "at": "2026-12-13T19:29:08Z",
+  "note": "refused the VC lane agent 20261213b (https://wonder.com/careers)"
+ },
+ "yesware.com": {
+  "until": 1797276551.8503864,
+  "code": 403,
+  "at": "2026-12-13T19:29:11Z",
+  "note": "refused the VC lane agent 20261213b (https://yesware.com/careers)"
  }
 }
