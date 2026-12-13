@@ -24,7 +24,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797126777.944316
+  "at_ts": 1797148676.9163458
  },
  "li_last": {
   "t": 1797138394.9399128
@@ -426,5 +426,11 @@
   "code": 202,
   "at": "2026-12-12T19:01:53Z",
   "note": "leadership lane 20261212b: bot check (HTTP 202, empty body) on https://careers.cfp.net/jobs/ (CFP Board CTO from an Indeed alert); not retried, host paused 24 h"
+ },
+ "cdn.getro.com": {
+  "until": 1797234872.5395327,
+  "code": 403,
+  "at": "2026-12-13T07:54:32Z",
+  "note": "startups lane 20261213a: refused https://cdn.getro.com/robots.txt"
  }
 }
