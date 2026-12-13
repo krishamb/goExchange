@@ -3,7 +3,7 @@
   "t": 1797159293.8617759
  },
  "remotive.com_last": {
-  "at_ts": 1797162793.5225587
+  "at_ts": 1797191589.767971
  },
  "jobicy.com_last": {
   "at_ts": 1797184375.3635156
@@ -48,10 +48,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1796805323.3476696,
+  "until": 1797277289.9479203,
   "code": 429,
-  "at": "2026-12-08T08:35:23Z",
-  "by": "research lane (ext_apply) 2026-12-08"
+  "at": "2026-12-13T19:41:29Z",
+  "note": "builtin lane 20261213b: 429 on https://apply.workable.com/api/v1/widget/accounts/funnel-leasing"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -654,5 +654,11 @@
   "code": 403,
   "at": "2026-12-13T19:29:11Z",
   "note": "refused the VC lane agent 20261213b (https://yesware.com/careers)"
+ },
+ "www.finalstrikegames.com": {
+  "until": 1797277246.3597531,
+  "code": 202,
+  "at": "2026-12-13T19:40:46Z",
+  "note": "builtin lane 20261213b: 202 on https://www.finalstrikegames.com/careers"
  }
 }

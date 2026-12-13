@@ -6985,10 +6985,13 @@
    "name": "Elastic",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-13"
    ],
-   "count": 2,
-   "roles": [],
+   "count": 3,
+   "roles": [
+    "Senior Platform Engineer - Developer Productivity"
+   ],
    "status": "rejected 2026-10-30 (Sr. Director, Enterprise Data): not moving forward"
   },
   "elasticdash": {
@@ -16533,9 +16536,13 @@
   "privacy": {
    "name": "Privacy",
    "dates": [
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-13"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Senior Product Manager, Privacy"
+   ]
   },
   "privateidentity": {
    "name": "Private Identity",
@@ -21400,12 +21407,14 @@
    "dates": [
     "2026-09-29",
     "2026-11-09",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Research Engineering Manager, STEM",
-    "Head of Platform Engineering, Enterprise AI"
+    "Head of Platform Engineering, Enterprise AI",
+    "Research Platform Engineer, Phoenix"
    ]
   },
   "turnblockio": {
@@ -29196,11 +29205,13 @@
   "corelight": {
    "name": "Corelight",
    "dates": [
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Director, Technical Support"
+    "Sr. Director, Technical Support",
+    "Principal Product Manager - Threat Detection"
    ],
    "rejected": true,
    "status": "rejected 2026-11-30 (Sr. Director, Technical Support): Corelight via Greenhouse: profile not selected to move forward"
