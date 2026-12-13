@@ -6,7 +6,7 @@
   "at_ts": 1797191589.767971
  },
  "jobicy.com_last": {
-  "at_ts": 1797184375.3635156
+  "at_ts": 1797195258.2074912
  },
  "myworkdayjobs.com": {
   "until": 1797041127.6211004,
@@ -24,7 +24,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797173574.5826616
+  "at_ts": 1797195300.6119163
  },
  "li_last": {
   "t": 1797138394.9399128
@@ -38,9 +38,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797098006.1946685,
+  "until": 1797281704.0048661,
   "code": 403,
-  "at": "2026-12-11T17:53:26Z"
+  "at": "2026-12-13T20:55:03Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
