@@ -48255,5 +48255,57 @@
   "id": "c318dfe6398f",
   "added": "2026-12-13T05:08:25Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Progressive Leasing",
+  "title": "Lead Software Engineer",
+  "url": "https://builtin.com/job/lead-software-engineer/13223679",
+  "apply_url": "https://builtin.com/job/lead-software-engineer/13223679",
+  "note": "Posted 2026-12-13 (builtin); remote, USA (remote); pay not stated. Built In; Four Technologies (Progressive Leasing's BNPL unit), distributed, Eastern-time aligned Source: builtin hourly 1213ag.",
+  "id": "ec4eb5047696",
+  "added": "2026-12-13T06:55:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Progressive Leasing",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/13223676",
+  "apply_url": "https://builtin.com/job/senior-software-engineer/13223676",
+  "note": "Posted 2026-12-13 (builtin); remote, USA (remote); pay not stated. Built In; Four Technologies (Progressive Leasing's BNPL unit), distributed, Eastern-time aligned Source: builtin hourly 1213ag.",
+  "id": "706c925ef20c",
+  "added": "2026-12-13T06:55:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "6sense",
+  "title": "Product Lead, Predictive Platform",
+  "url": "https://jobicy.com/jobs/161577-product-lead-predictive-platform",
+  "apply_url": "",
+  "note": "Posted 2026-12-13 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "feed_page": "https://jobicy.com/jobs/161577-product-lead-predictive-platform",
+  "dropped": "product management (Product Lead): PM excluded",
+  "id": "784d5150fa68",
+  "added": "2026-12-13T06:55:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Cresta",
+  "title": "AI Success Manager",
+  "url": "https://jobicy.com/jobs/155130-ai-success-manager",
+  "apply_url": "",
+  "note": "Posted 2026-12-13 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found).",
+  "feed_page": "https://jobicy.com/jobs/155130-ai-success-manager",
+  "dropped": "customer success (AI Success Manager): customer-facing excluded",
+  "id": "c3faa139ec25",
+  "added": "2026-12-13T06:55:03Z",
+  "sent": []
  }
 ]
