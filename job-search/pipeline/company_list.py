@@ -30,7 +30,7 @@ LEAD = re.compile(r"\b(cto|chief technology|vp|vice president|head of|director|e
 ENGW = re.compile(r"engineer|engineering|architect|developer|machine learning|\bml\b|\bai\b|software|platform|infrastructure|data scien|"
                   r"technical staff|\bcto\b|chief technology", re.I)
 NOT = re.compile(r"sales engineer|solutions? engineer|support engineer|customer success|account|recruit|marketing|designer|"
-                 r"product manager|program manager|\bit\b|information technology|security operations|clinical|medical director|"
+                 r"program manager|\bit\b|information technology|security operations|clinical|medical director|"
                  r"therapist|nurse|actuar|underwrit(er|ing) (assistant|analyst)|claims (adjuster|specialist)|intern\b|contract\b", re.I)
 JUNIOR = re.compile(r"\b(junior|jr\.?|associate|entry|new grad|graduate)\b|\b(engineer|developer) (i|ii|iii|iv)\b|\b[1-4]\b$", re.I)
 

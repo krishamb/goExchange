@@ -723,3 +723,23 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   stated only as "N days per week in office" is missed; getro.py reads only the 20 newest per query; Getro dates can be re-dated
   boards (Cribl, Netflix): confirm employer dates; dice.py's hybrid check matches "hybrid cloud"; Genentech is not tied to Roche
   in gates (Roche is interviewing).
+
+- 2026-12-13 (applicant, Dec 12 ~11:30-11:50 PM PT):
+  * "You can apply to Product Manager, CTO, VP Product as well apart from engineering" -> PRODUCT MANAGEMENT IS IN: Product Manager
+    (plain title fine), Senior / Staff / Principal / Group / Lead / Technical PM, Director / Senior Director / Head / VP of Product
+    (Management), Chief Product Officer. Still OUT: product marketing, product owner, product design / designer, product operations,
+    associate PM / APM, program / project managers, TPM. harvest.py ENG / NO / LEVEL carry it (builtin, feeds, dice, getro, yc, li,
+    sr read those lines from harvest.py); company_list.py no longer drops "product manager". Pay floor, 14-day window, location and
+    level rules apply as before.
+  * "I need you to apply 300 jobs today including Ashby, Greenhouse, Dice, VC boards, Start ups" -> goal for Dec 13 PT: 300.
+  * "Slack and Discord communities can have jobs as well, you have to sweep through it" -> their channels need an account (never join
+    or sign in from the cloud); only the PUBLIC web job boards those communities run (Pallet / Getro community boards, Lenny's job
+    board, the Pragmatic Engineer board, community jobs pages) are swept (startups lane).
+  * OpenAI: "On a separate Agent apply to Open AI or put it in separate Ashby list" -> a separate OpenAI Click Run page from a named
+    run (HARVEST_ONLY=openai HARVEST_FRONTIER_ALL=1: every fitting role, not only finance; the 187 OpenAI applications of Nov 22-24
+    stay excluded by the ledger). "Add the Product Manager, Financial Services role to OpenAI list" -> added by name.
+  * Filevine (VP, Engineering) was applied by the applicant 10:50 PM PT Dec 12 (Lever confirmation); "Remove FileVine ... generate me
+    fresh Ashby list which includes 187 Jobs (188 minus 1) Plus new ones".
+  * Filler v2026.12.13.1: open "why / what draws you / what would you bring" questions in any wording are answered (normQ +
+    WHY_Q / BRING_Q; Filevine's "In 2-3 sentences, why does this specific role at Filevine interest you?" had stopped the run).
+    make_click_run.py: a row's "Apply from here" link runs from that row to the end of the list (was a one-job link).
