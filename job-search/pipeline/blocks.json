@@ -261,10 +261,10 @@
   "by": "research lane (ext_apply) 2026-12-08"
  },
  "apply.careers.microsoft.com": {
-  "until": 1796947083.045108,
+  "until": 1797235582.4949543,
   "code": 429,
-  "at": "2026-12-09T23:58:03Z",
-  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=United%20States&start=0&sort_by=timestamp&seniority=Director&seniority="
+  "at": "2026-12-13T08:06:22Z",
+  "note": "product lane 20261213a (product / leadership roles): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=product%20manager&location=San%20Francisco%2C%20California%2C%20United%20States&s"
  },
  "search-careers.gm.com": {
   "until": 1796805323.3476744,
@@ -432,5 +432,11 @@
   "code": 403,
   "at": "2026-12-13T07:54:32Z",
   "note": "startups lane 20261213a: refused https://cdn.getro.com/robots.txt"
+ },
+ "xsightlabs.com": {
+  "until": 1797235506.793853,
+  "code": 429,
+  "at": "2026-12-13T08:05:06Z",
+  "note": "refused the CHIPS lane agent 20261213a (https://xsightlabs.com/careers)"
  }
 }
