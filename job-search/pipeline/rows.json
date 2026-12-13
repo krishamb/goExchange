@@ -40370,13 +40370,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "OneSource Virtual",
   "title": "Director of Enterprise Architecture",
   "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
   "apply_url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
-  "note": "VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT).",
+  "note": "VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT). | Workday search 2026-12-13 could not date this posting (HTTP 422 on the site search); apply yourself if it is recent",
   "id": "93f840ec6e3c",
   "added": "2026-12-09T20:15:50Z",
   "sent": []
@@ -44239,17 +44239,17 @@
  {
   "company": "Equinix",
   "title": "Senior Director Applied Machine Learning",
-  "url": "",
+  "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Senior-Director-AI--Chief-Revenue-Organization_JR-164181",
   "ats": "workday",
   "route": "bot_hold",
-  "note": "Posted 2026-12-10 (LinkedIn); Senior Director, Applied Machine Learning (Redwood City, Bay Area). Equinix applies through Workday (equinix.wd1, account exists after today's application): the Workday bot can take it after 2026-12-12T02:05Z if its job link is found. LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
+  "note": "Posted 2026-12-10 (LinkedIn); Senior Director, Applied Machine Learning (Redwood City, Bay Area). Equinix applies through Workday (equinix.wd1, account exists after today's application): the Workday bot can take it after 2026-12-12T02:05Z if its job link is found. LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a. | Workday JR-164181 found 2026-12-13: posted 12 days ago (2026-12-01), 3 locations incl. Redwood City",
   "id": "704906bdfe8b",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
   ],
-  "apply_url": ""
+  "apply_url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Senior-Director-AI--Chief-Revenue-Organization_JR-164181"
  },
  {
   "company": "Vita Global Sciences, a Kelly Company",
@@ -46044,7 +46044,7 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Zoom",
   "title": "Anti-Fraud Tech Lead",
@@ -46053,7 +46053,7 @@
   "pay": "not stated",
   "posted": "2026-12-10 (Getro talent.emcap.com createdAt; Workday date not checked: myworkdayjobs.com paused until 2026-12-12T02:05Z)",
   "level": "senior",
-  "note": "Posted 2026-12-10 (Getro createdAt; confirm the Workday date). workday (req R19890-1). Technical lead for Zoom's anti-fraud engineering (fraud engineering roles have been listed before, e.g. Plaid Staff ML Engineer - Fraud, Expedia VP Engineering - Fraud & Risk). Getro carries no description: on Workday after the pause, confirm the posting date (on or after 2026-11-27), that it is an engineering lead rather than a security-only or fraud-operations analyst role, the pay and the on-site / hybrid terms. Source: VC lane 2026-12-11. Before queueing for the Workday bot: read the posting once the 12-12 run exits (engineering lead, not security-only / fraud operations; pay; on-site terms). Source: VC lane 2026-12-11.",
+  "note": "Posted 2026-12-10 (Getro createdAt; confirm the Workday date). workday (req R19890-1). Technical lead for Zoom's anti-fraud engineering (fraud engineering roles have been listed before, e.g. Plaid Staff ML Engineer - Fraud, Expedia VP Engineering - Fraud & Risk). Getro carries no description: on Workday after the pause, confirm the posting date (on or after 2026-11-27), that it is an engineering lead rather than a security-only or fraud-operations analyst role, the pay and the on-site / hybrid terms. Source: VC lane 2026-12-11. Before queueing for the Workday bot: read the posting once the 12-12 run exits (engineering lead, not security-only / fraud operations; pay; on-site terms). Source: VC lane 2026-12-11. | Workday search 2026-12-13 ('Anti-Fraud', 30 days) found no posting: older than 30 days or closed; check before applying",
   "apply_url": "",
   "id": "e758b005dfd9",
   "added": "2026-12-11T19:47:39Z",
@@ -47623,13 +47623,13 @@
   "apply_url": ""
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "American Cancer Society",
   "title": "Chief Technology Officer",
   "url": "https://jobs.cancer.org/job/atlanta/chief-technology-officer/79/104444740000",
-  "apply_url": "",
-  "note": "Posted 2026-12-10 (employer careers site jobs.cancer.org first indexed 12/10/2026; Indeed alert 2026-12-12 07:53Z showed '1 day ago') (workday); Remote (US): 'This role is 100% remote with travel required. We welcome candidates from anywhere in the United States.' Posting lists Atlanta GA, Alameda CA, Memphis TN, Miami FL, Minneapolis-St. Paul MN, Philadelphia PA; travel up to 25%; $350,000 - $400,000 (starting rate). workday. Posted 2026-12-10. Apply on ACS's Workday: https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046/apply (req JR4046; link read from the jobs.cancer.org posting, no Workday request made today). Enterprise CTO reporting to the COO: owns technology strategy, architecture, cyber posture, data management and the AI transformation agenda (agentic AI, workflow redesign); leads the IT Lead, CISO, Transformation & Portfolio, AI & Intelligent Automation, and Data & Architecture leaders; day-to-day IT operations are delegated to the IT Lead. Non-profit, not a product-engineering CTO: the applicant may want to judge it against the corporate-IT exclusion. Found via the Indeed 'CTO in United States' alert (read in Gmail; the tracking link was not followed), resolved on the employer's own careers site (2 requests). gates.allow OK (GATES_NO_CAP=1, 0 prior). Leadership lane 2026-12-12b. Source: leadership lane 2026-12-12b.",
+  "apply_url": "https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046",
+  "note": "Posted 2026-12-10 (employer careers site jobs.cancer.org first indexed 12/10/2026; Indeed alert 2026-12-12 07:53Z showed '1 day ago') (workday); Remote (US): 'This role is 100% remote with travel required. We welcome candidates from anywhere in the United States.' Posting lists Atlanta GA, Alameda CA, Memphis TN, Miami FL, Minneapolis-St. Paul MN, Philadelphia PA; travel up to 25%; $350,000 - $400,000 (starting rate). workday. Posted 2026-12-10. Apply on ACS's Workday: https://acs.wd5.myworkdayjobs.com/ACSCareers/job/GA-Atlanta/Chief-Technology-Officer_JR4046/apply (req JR4046; link read from the jobs.cancer.org posting, no Workday request made today). Enterprise CTO reporting to the COO: owns technology strategy, architecture, cyber posture, data management and the AI transformation agenda (agentic AI, workflow redesign); leads the IT Lead, CISO, Transformation & Portfolio, AI & Intelligent Automation, and Data & Architecture leaders; day-to-day IT operations are delegated to the IT Lead. Non-profit, not a product-engineering CTO: the applicant may want to judge it against the corporate-IT exclusion. Found via the Indeed 'CTO in United States' alert (read in Gmail; the tracking link was not followed), resolved on the employer's own careers site (2 requests). gates.allow OK (GATES_NO_CAP=1, 0 prior). Leadership lane 2026-12-12b. Source: leadership lane 2026-12-12b. | Workday bot 2026-12-13: asks your expected annual compensation and whether you volunteered at ACS - only you can answer",
   "id": "aebf536fc006",
   "added": "2026-12-12T19:11:07Z",
   "sent": [
@@ -47637,13 +47637,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Synchrony Financial",
   "title": "SVP, Head of AI Solutions Technology",
   "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
   "apply_url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
-  "note": "Posted 2026-12-12 (workday); New York, NY (hybrid / remote near a Synchrony hub: 'the option to work from home near one of our Hubs or come into one of our offices'; also listed for Stamford, CT); $200,000 - $330,000. workday; Synchrony's Workday site (from wd_tenants.json; the job link is not resolved because no Workday request is allowed today: search the title there, and resolve it before any Workday bot run); posted = Dice's date 2026-12-12T13:21Z (eFinancialCareers feed, listed there 11:04Z; the employer's own date is not visible without a Workday request); reports to the Chief AI Officer; leads the AI technical leads and delivery teams that turn business-unit AI use cases into agentic AI solutions (solution architecture, model integration, APIs, evaluation, observability); 12+ yrs software / data / ML engineering; base $200K-$330K plus 25% bonus and 25% equity targets; financial institution (Synchrony Bank) in New York, hybrid / remote per the posting (NY-hybrid rule for financial institutions, applicant 2026-12-11); the Dice / eFinancialCareers apply button is an Appcast tracking link (not followed); Dice listing: https://www.dice.com/job-detail/e04cd5d7-c4ac-4634-90c0-471fec70e5b5 Source: dice lane 2026-12-12b.",
+  "note": "Posted 2026-12-12 (workday); New York, NY (hybrid / remote near a Synchrony hub: 'the option to work from home near one of our Hubs or come into one of our offices'; also listed for Stamford, CT); $200,000 - $330,000. workday; Synchrony's Workday site (from wd_tenants.json; the job link is not resolved because no Workday request is allowed today: search the title there, and resolve it before any Workday bot run); posted = Dice's date 2026-12-12T13:21Z (eFinancialCareers feed, listed there 11:04Z; the employer's own date is not visible without a Workday request); reports to the Chief AI Officer; leads the AI technical leads and delivery teams that turn business-unit AI use cases into agentic AI solutions (solution architecture, model integration, APIs, evaluation, observability); 12+ yrs software / data / ML engineering; base $200K-$330K plus 25% bonus and 25% equity targets; financial institution (Synchrony Bank) in New York, hybrid / remote per the posting (NY-hybrid rule for financial institutions, applicant 2026-12-11); the Dice / eFinancialCareers apply button is an Appcast tracking link (not followed); Dice listing: https://www.dice.com/job-detail/e04cd5d7-c4ac-4634-90c0-471fec70e5b5 Source: dice lane 2026-12-12b. | Workday search 2026-12-13 ('Head of AI Solutions', 30 days) did not find this role on Synchrony's site; apply from the Dice link if it is still open",
   "id": "e8936e029898",
   "added": "2026-12-12T19:13:32Z",
   "sent": [
@@ -48177,13 +48177,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "BigCommerce",
   "title": "Senior Software Engineer (Scala)",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Remote (United States; remote-first company, #LI-REMOTE); $116,000 - $195,000. workday (req JR102798; no Workday request today). Posted 2026-12-09 per Getro only (GGV's board jobs.ggvc.com, created with two other BigCommerce jobs at 12:32Z): the Workday posting date was not checked - confirm it is on or after 2026-11-28 before applying (Getro re-dates some boards: Netflix JR43291 and Cribl showed December Getro dates for postings from June-October). Commerce (BigCommerce / Feedonomics / Makeswift) API Platform team: public API gateway and Storefront GraphQL API, Scala services on the JVM (Pekko HTTP, gRPC) plus some Go; 5+ years backend incl. 3+ in Scala; on-call. Gate ok (earlier BigCommerce applications: Lead Software Engineer-Backend (PHP), Lead Software Engineer - AI). Source: VC lane 2026-12-12b. For the Workday bot: confirm the Workday posting date (>= 2026-11-29) first. Source: vc lane 2026-12-12b.",
+  "note": "Posted 2026-12-09 (workday); Remote (United States; remote-first company, #LI-REMOTE); $116,000 - $195,000. workday (req JR102798; no Workday request today). Posted 2026-12-09 per Getro only (GGV's board jobs.ggvc.com, created with two other BigCommerce jobs at 12:32Z): the Workday posting date was not checked - confirm it is on or after 2026-11-28 before applying (Getro re-dates some boards: Netflix JR43291 and Cribl showed December Getro dates for postings from June-October). Commerce (BigCommerce / Feedonomics / Makeswift) API Platform team: public API gateway and Storefront GraphQL API, Scala services on the JVM (Pekko HTTP, gRPC) plus some Go; 5+ years backend incl. 3+ in Scala; on-call. Gate ok (earlier BigCommerce applications: Lead Software Engineer-Backend (PHP), Lead Software Engineer - AI). Source: VC lane 2026-12-12b. For the Workday bot: confirm the Workday posting date (>= 2026-11-29) first. Source: vc lane 2026-12-12b. | Workday search 2026-12-13: posted 2 days ago (United States - Remote) | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
   "id": "1a2903b9fff3",
   "added": "2026-12-12T20:12:12Z",
   "sent": [
@@ -51463,13 +51463,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Visa Inc.",
   "title": "Director, Data Product Management",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Director--Enterprise-Data-Products---Analytics_REF091240W",
   "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Director--Enterprise-Data-Products---Analytics_REF091240W",
-  "note": "Posted 2026-12-12 (workday); Foster City, CA (Bay Area; Visa requires at least 3 days a week in office); $203,800 - $326,100. workday; Visa Workday req REF091240W (Workday title 'Director, Enterprise Data Products & Analytics'); posted = Dice's date 2026-12-12 (Workday date not checked: no Workday requests tonight). Director of data product management (enterprise data products and analytics); 10+ yrs, 5+ leading data management functions and large global teams. Visa before tonight: 3 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/52cf3f25-4161-4f02-8ad3-9216c35d3648 Source: dice lane 20261213a.",
+  "note": "Posted 2026-12-12 (workday); Foster City, CA (Bay Area; Visa requires at least 3 days a week in office); $203,800 - $326,100. workday; Visa Workday req REF091240W (Workday title 'Director, Enterprise Data Products & Analytics'); posted = Dice's date 2026-12-12 (Workday date not checked: no Workday requests tonight). Director of data product management (enterprise data products and analytics); 10+ yrs, 5+ leading data management functions and large global teams. Visa before tonight: 3 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/52cf3f25-4161-4f02-8ad3-9216c35d3648 Source: dice lane 20261213a. | Workday bot 2026-12-13: Visa asks you to opt in or out of AI review of your application and SMS contact - your choice",
   "id": "ae05cdd7de01",
   "added": "2026-12-13T08:22:13Z",
   "sent": []
@@ -51559,25 +51559,25 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Cadence Design Systems Inc",
   "title": "Principal Software Engineer, ML",
   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Principal-Software-Engineer--ML_R57621",
   "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Principal-Software-Engineer--ML_R57621",
-  "note": "Posted 2026-12-12 (workday); San Jose, CA (on-site; Bay Area); $140,000 - $260,000. workday; Cadence Workday req R57621; posted = Dice's date 2026-12-12 (Workday not checked). LLM / ML / big-data architecture and development (LangChain, Spark; Python, C++), 8+ yrs (BS) or 6+ (MS); an EDA background is only a plus (an ML software role, not EDA tool infrastructure). dice.py's staffing-name rule had dropped the card ('Design Systems Inc'). Dice listing: https://www.dice.com/job-detail/692d29c4-629b-45ea-97a1-814a324fb233 Source: dice lane 20261213a.",
+  "note": "Posted 2026-12-12 (workday); San Jose, CA (on-site; Bay Area); $140,000 - $260,000. workday; Cadence Workday req R57621; posted = Dice's date 2026-12-12 (Workday not checked). LLM / ML / big-data architecture and development (LangChain, Spark; Python, C++), 8+ yrs (BS) or 6+ (MS); an EDA background is only a plus (an ML software role, not EDA tool infrastructure). dice.py's staffing-name rule had dropped the card ('Design Systems Inc'). Dice listing: https://www.dice.com/job-detail/692d29c4-629b-45ea-97a1-814a324fb233 Source: dice lane 20261213a. | Workday bot 2026-12-13: asks about commitments to another organization (your outside business) - only you can answer",
   "id": "beb5aadf502b",
   "added": "2026-12-13T08:22:13Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Datasite",
   "title": "Staff Software Engineer",
   "url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/Staff-Software-Engineer_R36457",
   "apply_url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/Staff-Software-Engineer_R36457",
-  "note": "Posted 2026-12-13 (workday); New York, NY (hybrid: in office Mondays, Tuesdays and Thursdays); $170,000 - $297,200. workday; Datasite Workday req R36457; posted = Dice's date 2026-12-13 (Workday not checked). Staff SWE shaping multi-quarter technical plans with Product, Design, ML and engineering leadership; years not stated. Datasite before tonight: 2 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/926ee1bc-39e5-4d73-92a2-c9c3e4e5b8e8 Source: dice lane 20261213a.",
+  "note": "Posted 2026-12-13 (workday); New York, NY (hybrid: in office Mondays, Tuesdays and Thursdays); $170,000 - $297,200. workday; Datasite Workday req R36457; posted = Dice's date 2026-12-13 (Workday not checked). Staff SWE shaping multi-quarter technical plans with Product, Design, ML and engineering leadership; years not stated. Datasite before tonight: 2 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/926ee1bc-39e5-4d73-92a2-c9c3e4e5b8e8 Source: dice lane 20261213a. | Workday bot 2026-12-13: terms box needs your acknowledgement (attestation language)",
   "id": "9ab5f7002514",
   "added": "2026-12-13T08:22:13Z",
   "sent": []
@@ -54358,13 +54358,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Visa",
   "title": "Director, FX and Cross-Border Product and Platform Architecture",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--FX-and-Cross-Border-Product-and-Platform-Architecture_REF091538W",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); Foster City, CA, USA (Getro: onsite; bay area); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Visa (Getro lists it under Pismo, a Visa company): director for FX / cross-border product and platform architecture; Foster City, CA; pay not stated on Getro. Visa's Workday form had SMS + AI-review consents on 2026-12-11 (RULES): review before the bot. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-10 (workday); Foster City, CA, USA (Getro: onsite; bay area); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Visa (Getro lists it under Pismo, a Visa company): director for FX / cross-border product and platform architecture; Foster City, CA; pay not stated on Getro. Visa's Workday form had SMS + AI-review consents on 2026-12-11 (RULES): review before the bot. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: Visa asks you to opt in or out of AI review of your application and SMS contact - your choice",
   "id": "151429e2fea3",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
@@ -54382,37 +54382,37 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "F5",
   "title": "Director of Product Management - Big IP Software",
   "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Director-of-Product-Management---Big-IP-Software_RP1039431",
   "apply_url": "",
-  "note": "Posted 2026-12-01 (workday); San Jose, CA, USA / Seattle, WA, USA (Getro: onsite; bay area); $227,900 - $341,900. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-01 (Getro created; the employer's own date was not readable today). F5 (Getro lists it under Lilac Cloud, an F5 company): Director of Product Management for BIG-IP software; San Jose or Seattle; $227,900-$341,900. Earlier F5 application: Director of Product Management, AI Security (a different role). Found on jobs.8vc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-01 (workday); San Jose, CA, USA / Seattle, WA, USA (Getro: onsite; bay area); $227,900 - $341,900. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-01 (Getro created; the employer's own date was not readable today). F5 (Getro lists it under Lilac Cloud, an F5 company): Director of Product Management for BIG-IP software; San Jose or Seattle; $227,900-$341,900. Earlier F5 application: Director of Product Management, AI Security (a different role). Found on jobs.8vc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: final terms box contains certification / release language and a 'by entering today's date I certify' field - only you can sign",
   "id": "66dbdd4da2f8",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Snap",
   "title": "Product Manager, Signals & Measurement",
   "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Los-Angeles-California/Product-Manager--Signals---Measurement_R0047659-1",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); San Francisco, CA, USA / Sunnyvale, CA, USA / New York, NY, USA / Bellevue, WA, USA (Getro: onsite; bay area); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Plain Product Manager title (years not visible: no Workday request today) on Snap's ads Signals & Measurement team; Getro lists San Francisco and Sunnyvale (the Workday link names Los Angeles first: pick a Bay Area location). Earlier Snap application: Staff Software Engineer, Ads Signals and Measurement (a different role). Found on jobs.generalcatalyst.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-10 (workday); San Francisco, CA, USA / Sunnyvale, CA, USA / New York, NY, USA / Bellevue, WA, USA (Getro: onsite; bay area); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Plain Product Manager title (years not visible: no Workday request today) on Snap's ads Signals & Measurement team; Getro lists San Francisco and Sunnyvale (the Workday link names Los Angeles first: pick a Bay Area location). Earlier Snap application: Staff Software Engineer, Ads Signals and Measurement (a different role). Found on jobs.generalcatalyst.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: could not sign in to or create Snap's Workday account (an account may already exist under your email) - apply yourself",
   "id": "486e47d4ed11",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Computer Services, Inc.",
   "title": "Product Manager",
   "url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Product-Manager_R-100776",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); Remote (United States) per Getro; Workday link names Paducah, KY; not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Computer Services, Inc. (CSI: core banking / fintech software provider, not a bank): plain Product Manager title; Getro marks it remote (US) and lists several US cities, while the Workday link names Paducah, KY Corporate: confirm remote, years asked (5+) and pay on Workday before applying. Found on careers.ta.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-10 (workday); Remote (United States) per Getro; Workday link names Paducah, KY; not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Computer Services, Inc. (CSI: core banking / fintech software provider, not a bank): plain Product Manager title; Getro marks it remote (US) and lists several US cities, while the Workday link names Paducah, KY Corporate: confirm remote, years asked (5+) and pay on Workday before applying. Found on careers.ta.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: asks for an essay on how you used AI and a CSI-customer waiver question - only you can answer",
   "id": "762630f87651",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
@@ -54574,13 +54574,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "ServiceTitan",
   "title": "Principal Product Manager, Consumer Marketplace (Homh)",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Principal-Product-Manager_JR116658",
   "apply_url": "",
-  "note": "Posted 2026-12-04 (workday); Remote (Getro: remote; remote (US)); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-04 (Getro created; the employer's own date was not readable today). ServiceTitan (Getro lists it under Convex, a ServiceTitan company): Principal Product Manager, consumer marketplace; remote US; pay not stated on Getro. Found on jobs.ggvc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-04 (workday); Remote (Getro: remote; remote (US)); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-04 (Getro created; the employer's own date was not readable today). ServiceTitan (Getro lists it under Convex, a ServiceTitan company): Principal Product Manager, consumer marketplace; remote US; pay not stated on Getro. Found on jobs.ggvc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: asks 'Do you have experience in the Trade Service Industry?' - not in your facts, so I did not answer for you",
   "id": "aef6ea581ff7",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
@@ -54634,13 +54634,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "ServiceTitan",
   "title": "Staff Product Manager, Accounting",
   "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Staff-Product-Manager--Accounting_JR116645",
   "apply_url": "",
-  "note": "Posted 2026-12-01 (workday); Remote (Getro: remote; remote (US)); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-01 (Getro created; the employer's own date was not readable today). ServiceTitan (Getro lists it under Convex, a ServiceTitan company): Staff Product Manager, Accounting; remote US; pay not stated on Getro. Found on jobs.ggvc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-01 (workday); Remote (Getro: remote; remote (US)); not stated. workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-01 (Getro created; the employer's own date was not readable today). ServiceTitan (Getro lists it under Convex, a ServiceTitan company): Staff Product Manager, Accounting; remote US; pay not stated on Getro. Found on jobs.ggvc.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | Workday bot 2026-12-13: asks 'Do you have experience in the Trade Service Industry?' - not in your facts, so I did not answer for you",
   "id": "196d3d939592",
   "added": "2026-12-13T09:45:28Z",
   "sent": []
@@ -55022,6 +55022,42 @@
   "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-10 (remoteok); remote (remote (region unstated)); pay not stated; found on remoteok. Apply from the feed page (no employer link found). Source: hourly sweep 1213al (feeds).",
   "id": "b055fb06e21a",
   "added": "2026-12-13T12:07:31Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "BigCommerce",
+  "title": "Senior Software Engineer - Storefront Services Team",
+  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer---Storefront-Services-Team_JR102799",
+  "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer---Storefront-Services-Team_JR102799",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-11 (workday; Workday search Posted 2 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: the posting showed no Apply button (closed or sign-in only)",
+  "id": "7866a4391612",
+  "added": "2026-12-13T15:35:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "BigCommerce",
+  "title": "SVP, Product Management",
+  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896",
+  "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (workday; Workday search Posted 4 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
+  "id": "ac8f08e5cd81",
+  "added": "2026-12-13T15:35:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "BigCommerce",
+  "title": "Manager, Software Engineering",
+  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Manager--Software-Engineering_JR102884",
+  "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Manager--Software-Engineering_JR102884",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-11 (workday; Workday search Posted 2 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
+  "id": "f8be98545d84",
+  "added": "2026-12-13T15:35:26Z",
   "sent": []
  }
 ]
