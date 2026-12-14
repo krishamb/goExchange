@@ -872,3 +872,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     challenge (403); challenges and CAPTCHAs are never bypassed, those roles go to the applicant.
   * Workday CXS answered 429 to two posting reads at ~20:27Z: myworkdayjobs.com backs off until 21:28Z (1 hour).
   * LinkedIn keeps its own once-a-day budget (li.py HIST): more often was refused every time (2026-11-29).
+
+- 2026-12-14 ~12:57 PM PT (applicant, answering "May the bots tick plain 'I agree to the terms and conditions' boxes on
+  your applications?"): "Yes tick terms boxes".
+  * Bots may tick PLAIN terms / terms-of-use / privacy-notice consent boxes ("I agree to the terms and conditions",
+    "I have read and consent to the terms and conditions", "I acknowledge the terms of use").
+  * Still the applicant's (never ticked by a bot): certification / attestation that the information is true, e-signatures
+    (typed full name), AI-use declarations, authorization / background-check consents, outside-business questions.
+  * Workday: at review, approve (wdreview ok) a draft whose only bot-ticked item is such a plain terms box (ACK_TC);
+    keep declining any whose box is under certification / authorization text (ATTEST guard).
