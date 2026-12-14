@@ -4447,11 +4447,13 @@
    "name": "Charlie Health",
    "dates": [
     "2026-10-03",
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer, Full Stack (Practice Management Team)"
+    "Staff Software Engineer, Full Stack (Practice Management Team)",
+    "Staff Software Engineer"
    ],
    "status": "rejected 2026-10-08"
   },
@@ -13836,11 +13838,13 @@
   "mrbeast": {
    "name": "MrBeast",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Data Engineer, App"
+    "Sr. Data Engineer, App",
+    "Principal Software Engineer"
    ]
   },
   "mufg": {
@@ -32836,6 +32840,16 @@
    "count": 1,
    "roles": [
     "Staff Product Manager"
+   ]
+  },
+  "prendio": {
+   "name": "Prendio",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior / Principal Product Manager"
    ]
   }
  }
