@@ -59040,5 +59040,53 @@
   "id": "60e4e3da6e83",
   "added": "2026-12-14T19:25:21Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Crux AI",
+  "title": "Senior Product Manager - Networking",
+  "url": "https://jobs.ashbyhq.com/crux/48b68898-78c5-41e4-af23-561ee35c4346",
+  "apply_url": "https://jobs.ashbyhq.com/crux/48b68898-78c5-41e4-af23-561ee35c4346/application",
+  "note": "Posted 2026-12-02 (ashby); Palo Alto, CA (on-site); pay not stated. Posted 2026-12-02 (employer Ashby date). Owns the network product (customer connectivity, TPU-cluster fabric, observability) at Crux AI, a new integrated AI-infrastructure company (power, data centers, TPU silicon, orchestration); 8+ yrs PM or technical incl. 5+ yrs PM on networking / cloud infra. New Ashby board 'crux' (28 jobs; found via web search). Pay not stated. Ledger: one earlier application at Crux AI (Principal AI Ops Engineer, a different role). Source: ashby+lever lane 20261214c.",
+  "id": "6ae8c480b28c",
+  "added": "2026-12-14T19:27:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Crux AI",
+  "title": "Senior Product Manager - Compute",
+  "url": "https://jobs.ashbyhq.com/crux/9caf22ea-fcaf-4097-9aa9-8a92ce0474b4",
+  "apply_url": "https://jobs.ashbyhq.com/crux/9caf22ea-fcaf-4097-9aa9-8a92ce0474b4/application",
+  "note": "Posted 2026-12-02 (ashby); Palo Alto, CA (on-site); pay not stated. Posted 2026-12-02 (employer Ashby date). Owns the compute product (dedicated TPU capacity: cluster offerings, access, APIs, observability); 8+ yrs PM or technical incl. 5+ yrs PM on cloud infra / compute / AI. New Ashby board 'crux'. Different product area from the Networking PM row. Pay not stated. Ledger: one earlier application at Crux AI (Principal AI Ops Engineer, a different role). Source: ashby+lever lane 20261214c.",
+  "id": "4831ce3803a1",
+  "added": "2026-12-14T19:27:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Vera Health",
+  "title": "Member of Technical Staff \u2013 Software Engineer",
+  "url": "https://jobs.ashbyhq.com/verahealth/0c757778-482b-4647-885b-22eccf8dbabf",
+  "apply_url": "https://jobs.ashbyhq.com/verahealth/0c757778-482b-4647-885b-22eccf8dbabf/application",
+  "note": "Posted 2026-12-14 (ashby); San Francisco, CA (on-site; remote / relocation support mentioned); pay not stated. Posted 2026-12-14 (employer Ashby date). Clinical app for healthcare professionals (8 engineers, $30M Series A); MTS titles are in scope (applicant 2026-12-14). CHECK: the posting asks only '2+ years of experience building and shipping software products' (the brief's under-5-years = mid-level rule vs the applicant's 'do not leave any MTS role in SF'); comp not stated (competitive salary + equity). Ashby board 'verahealth' not in boards.json (read 12-07 by an earlier lane, MTS was out then). Source: ashby+lever lane 20261214c.",
+  "id": "6a2f6e340c77",
+  "added": "2026-12-14T19:27:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Yobi",
+  "title": "Data Engineer - Platform",
+  "url": "https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d",
+  "apply_url": "https://jobs.ashbyhq.com/yobi/0408cc5b-56ba-4cc2-beaf-ed65bc13753d/application",
+  "note": "Posted 2026-12-11 (ashby); Remote (US + Canada only); hybrid from NYC also offered; $150K \u2013 $200K + equity. Posted 2026-12-11 (employer Ashby date; still open at 19:20Z). Behavioral-AI company (data and model infrastructure). Unleveled title kept on the stated pay maximum of $200K (rule: >= $200K); Yobi's only unleveled row (its 'ML Engineer - Applied / Product (Lead / Staff+)' is already in rows.json). Ashby board 'yobi' not in boards.json (seen in the resolver lane 1214b's saved response). Source: ashby+lever lane 20261214c.",
+  "id": "94c571e3f6e1",
+  "added": "2026-12-14T19:27:49Z",
+  "sent": []
  }
 ]
