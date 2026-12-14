@@ -8,7 +8,7 @@ directors (Senior Director / Director / Managing Director), crypto / blockchain 
 roles. Contact-free (public posting facts only). Output in the scratchpad."""
 import os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import rows as R
+import rows as R, gates as g
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 14
 cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - days * 86400))
 EXEC = re.compile(r"(?i)\b(cto|chief|svp|evp|vp|vice president|head of|head,)\b|chief technology|chief product")
@@ -20,6 +20,8 @@ LEAD = re.compile(r"(?i)\b(tech(nical)? lead|team lead|ai lead|lead (software|ai
 pick = []
 for x in R.load():
     if x.get("dropped") or x.get("route") not in ("apply_myself", "bot_hold") or R.applied(x): continue
+    blob = " ".join([x.get("company") or "", x.get("title") or "", x.get("url") or ""])   # 2026-12-14: never-apply and companies at the
+    if g.NEVER.search(blob) or g.EXTRA_NEVER.search(blob) or g.APP_LIMIT.search(blob): continue   # 10-per-45-days limit stay off the list
     d, _ = R.posted(x)
     if not d or d < cut: continue
     pick.append(dict(x, _posted=d))
