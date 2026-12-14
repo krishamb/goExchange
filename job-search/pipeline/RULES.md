@@ -881,3 +881,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     (typed full name), AI-use declarations, authorization / background-check consents, outside-business questions.
   * Workday: at review, approve (wdreview ok) a draft whose only bot-ticked item is such a plain terms box (ACK_TC);
     keep declining any whose box is under certification / authorization text (ATTEST guard).
+
+- 2026-12-14 ~3:45 PM PT (applicant): "you should be running everything yourself" (after asking why permission prompts appeared).
+  * Run every lane, bot, code relay and review without asking the applicant. Items that need the applicant's own legal act
+    (certification, e-signature, AI-use declaration, background-check authorization) or a fact not in the saved answers go
+    to the Apply Myself list with the exact question, never as a question to the applicant.
+  * Citizenship follow-ups of the form "If no, identify your most recent country of citizenship ... If yes, select N/A"
+    are answered N/A by the Greenhouse bot (US citizen, the applicant's standing answer; the applicant approved this exact
+    answer for CoreWeave the same afternoon).
+  * Permission prompts the applicant sees come from Claude Code's own safety check on a command, not from this pipeline.
