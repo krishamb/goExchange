@@ -787,3 +787,18 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   distributed company"); "distributed teams / systems" do not count. Re-running the 01:30Z sweep's saved data with the fix
   found Elastic Senior Product Manager - Self service cloud (US, $159.9K-$252.9K), submitted with JazzX AI Staff Forward
   Deployment Engineer (Los Altos) in s110. Day total 108.
+- 2026-12-14 ~01:55Z applicant (Dec 13 ~6:00-6:30 PM PT):
+  * "I have finished applying to all the job in Ashby attached" (pages 2026-12-13_0718Z (187), _1939Z (18), _2202Z (5)):
+    207 recorded in applied_gmail.json for 2026-12-13 (3 were already counted from confirmation emails). Day total 315.
+  * "There are so many Member of technical staff position in SF Hybrid, Do not leave any of them": Member of Technical
+    Staff / MTS titles are IN (any number per company), in every allowed location. harvest.py no longer drops them (the
+    2026-12-03 MTS drop, and "member of technical staff" / "mts" in the NO and JUNIOR lists, are removed; "mts" counts as a
+    level word). Still out by the other rules: research / scientist titles, numbered MTS levels (MTS 1-4 / MTS-2),
+    lab-science, robotics control / humanoid / embodied, chip design. The offline re-screen of a1213ax_raw found 48 MTS
+    roles; 32 kept + longrun (new Ashby board) MTS Supercomputing = 33 on the 189-role page (ASHBY_AUTO_2026-12-14_0158Z).
+  * "give me fresh new ashby list across 5000 Websites. Do not leave one careersite": the 189-role page holds every
+    unapplied Ashby / Lever row with an employer date in the last 14 days (CLICKRUN_EXCLUDE=none, so roles from pages the
+    applicant did not report running are back on it). Board discovery continues in the lanes.
+  * "on separate agents look at system software engineer posted in last 24 hours, Blockchain lead, C++ Manager mid-senior
+    level or director level, Web3 related jobs, Head of software, head of engineering, VP of Eng, VP of AI": lanes systems,
+    web3, cpp, headvp (SC/lanes/*_20261214a.json) launched ~01:55Z with BRIEF_20261214a.md.

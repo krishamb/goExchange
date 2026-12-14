@@ -3,7 +3,7 @@
   "t": 1797211889.7262542
  },
  "remotive.com_last": {
-  "at_ts": 1797191589.767971
+  "at_ts": 1797213301.2541637
  },
  "jobicy.com_last": {
   "at_ts": 1797206220.0374444
@@ -660,5 +660,29 @@
   "code": 202,
   "at": "2026-12-13T19:40:46Z",
   "note": "builtin lane 20261213b: 202 on https://www.finalstrikegames.com/careers"
+ },
+ "www.axios.com": {
+  "until": 1797299686.9907005,
+  "code": 403,
+  "at": "2026-12-14T01:54:46Z",
+  "note": "startups lane 20261214a: refused https://www.axios.com/newsletters/axios-pro-rata"
+ },
+ "wefunder.com": {
+  "until": 1797299835.418452,
+  "code": 403,
+  "at": "2026-12-14T01:57:15Z",
+  "note": "startups lane 20261214a: refused http://wefunder.com/careers"
+ },
+ "www.vectorshift.ai": {
+  "until": 1797299838.120757,
+  "code": 403,
+  "at": "2026-12-14T01:57:18Z",
+  "note": "startups lane 20261214a: refused https://www.vectorshift.ai/careers"
+ },
+ "www.womenwhocode.com": {
+  "until": 1797299839.9755745,
+  "code": 503,
+  "at": "2026-12-14T01:57:19Z",
+  "note": "startups lane 20261214a: refused https://www.womenwhocode.com/jobs"
  }
 }
