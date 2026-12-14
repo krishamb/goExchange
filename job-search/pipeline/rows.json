@@ -5553,12 +5553,12 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Relativity",
   "title": "Staff Software Engineer",
-  "url": "https://builtin.com/job/staff-software-engineer/12611909",
-  "note": "Posted 2026-11-30 (Built In); remote / hybrid (US; Illinois office); $174K-$262K. Legal data intelligence platform (RelativityOne, AI-powered). Apply through Built In or Relativity's careers site.",
+  "url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Staff-Software-Engineer_26-0533",
+  "note": "Posted 2026-11-30 (Built In 12611909 'Posted 14 Days Ago' as of 2026-12-14 (matches the Built In date we had); agent wdres 2026-12-14); Illinois, USA (Built In: 'Hiring Remotely in Illinois, USA'); remote; $174,000-$262,000. Queued for the morning Workday bot run. Workday link built from an indexed listing (req 26-0533); the bot reports it if the page does not open | Posted 2026-11-30 (Built In); remote / hybrid (US; Illinois office); $174K-$262K. Legal data intelligence platform (RelativityOne, AI-powered). Apply through Built In or Relativity's careers site.",
   "id": "2737f685b4c4",
   "added": "2026-11-30T21:38:01Z",
   "sent": [
@@ -5574,7 +5574,8 @@
   ],
   "apply_url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site",
   "builtin_url": "https://builtin.com/job/staff-software-engineer/12611909",
-  "bi_note": "Relativity (legal data intelligence; Workday tenant kcura) career site - search the title (exact requisition not captured; Relativity Space's Greenhouse board is a different company). Earlier Relativity application was a different role (Senior Director). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Relativity (legal data intelligence; Workday tenant kcura) career site - search the title (exact requisition not captured; Relativity Space's Greenhouse board is a different company). Earlier Relativity application was a different role (Senior Director). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "listing_url": "https://builtin.com/job/staff-software-engineer/12611909"
  },
  {
   "route": "one_click",
@@ -6009,13 +6010,13 @@
   "dropped": "older than 2 weeks: employer posting (Workable) dated 2026-03-06 (applicant 2026-12-08: only positions posted in the last 2 weeks)"
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "OneSource Virtual",
   "title": "Sr. Software Developer",
-  "url": "https://builtin.com/job/sr-software-developer/12621140",
+  "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Sr-Software-Developer_REQ-2026-421",
   "apply_url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site",
-  "note": "Posted 2026-12-01 (builtin); remote, USA; pay not stated. Builds OSV's payroll / tax / AP software for Workday customers (C# / .NET). Use Built In's Apply button. Source: Built In b1201c.",
+  "note": "Posted 2026-11-30 (Remote Rocketship 'Posted: November 30' (marked 'Posted again'); Built In 12621140 'Posted 13 Days Ago' (12-01); agent wdres 2026-12-14); US Remote; remote; pay not stated. Queued for the morning Workday bot run.  | Posted 2026-12-01 (builtin); remote, USA; pay not stated. Builds OSV's payroll / tax / AP software for Workday customers (C# / .NET). Use Built In's Apply button. Source: Built In b1201c.",
   "id": "54b8391c5f90",
   "added": "2026-12-01T02:47:04Z",
   "sent": [
@@ -6030,7 +6031,8 @@
    "2026-12-13T05:03:57Z"
   ],
   "builtin_url": "https://builtin.com/job/sr-software-developer/12621140",
-  "bi_note": "OneSource Virtual Workday career site, requisition REQ-2026-421 (search the title). C# / .NET, SQL Server, AWS for OSV's payroll / tax / AP software. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "OneSource Virtual Workday career site, requisition REQ-2026-421 (search the title). C# / .NET, SQL Server, AWS for OSV's payroll / tax / AP software. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "listing_url": "https://builtin.com/job/sr-software-developer/12621140"
  },
  {
   "route": "apply_myself",
@@ -6069,13 +6071,13 @@
   "dropped": "2026-12-04: explicit level in the title (applicant 2026-10-16)"
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Relativity",
   "title": "Senior Software Engineer",
-  "url": "https://builtin.com/job/senior-software-engineer/12628899",
+  "url": "https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Senior-Software-Engineer_26-0548",
   "apply_url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site",
-  "note": "Posted 2026-12-01 (builtin); remote, USA; $126K-$190K. Legal data intelligence platform (RelativityOne). Relativity's Staff Software Engineer role is already on your list (different level). Apply through Built In or Relativity's careers site. Source: Built In b1201j.",
+  "note": "Posted 2026-12-01 (Built In 12628899 'Posted 13 Days Ago' as of 2026-12-14; agent wdres 2026-12-14); Illinois, USA (remote); remote; $126,000-$190,000. Queued for the morning Workday bot run.  | Posted 2026-12-01 (builtin); remote, USA; $126K-$190K. Legal data intelligence platform (RelativityOne). Relativity's Staff Software Engineer role is already on your list (different level). Apply through Built In or Relativity's careers site. Source: Built In b1201j.",
   "id": "f87228c0f427",
   "added": "2026-12-01T09:58:45Z",
   "sent": [
@@ -6091,7 +6093,8 @@
    "2026-12-13T05:03:57Z"
   ],
   "builtin_url": "https://builtin.com/job/senior-software-engineer/12628899",
-  "bi_note": "Relativity (Workday tenant kcura) career site - search the title (exact requisition not captured). Second Relativity IC row (Staff Software Engineer above; different level). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Relativity (Workday tenant kcura) career site - search the title (exact requisition not captured). Second Relativity IC row (Staff Software Engineer above; different level). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "listing_url": "https://builtin.com/job/senior-software-engineer/12628899"
  },
  {
   "route": "one_click",
@@ -14744,7 +14747,7 @@
   "bi_note": "BambooHR opening 120, status Open. Sets technical direction for the C#/.NET fund-accounting platform (about 75% backend, 25% WPF / React). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "SailPoint",
   "title": "Staff Java Software Engineer",
@@ -14766,7 +14769,8 @@
    "2026-12-13T05:03:57Z"
   ],
   "builtin_url": "https://builtin.com/job/staff-java-software-engineer/12041894",
-  "bi_note": "SailPoint Workday career site, requisition R014192 (search the title). Java microservices, AWS, IAM / IGA. Earlier SailPoint applications were different roles. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "SailPoint Workday career site, requisition R014192 (search the title). Java microservices, AWS, IAM / IGA. Earlier SailPoint applications were different roles. Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "closed (Built In removed it 2026-12-09)"
  },
  {
   "route": "apply_myself",
@@ -21382,17 +21386,17 @@
   "dropped": "fresh-list check 2026-12-04: likely already applied (same role): Cyera 'Platform Architect - US' was applied 2026-10-13, and this Comeet posting (EC.937, mail alias 'SA-US') looks like the same position retitled"
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Exelixis",
   "title": "Senior Staff Engineer - AI and Agentic",
-  "url": "https://www.dice.com/job-detail/12cf931c-0461-4a86-9933-e6a50a9f5b97",
+  "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Senior-Staff-Engineer---AI-and-Agentic_JR7235",
   "apply_url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Senior-Staff-Engineer---AI-and-Agentic_JR7235",
   "location": "Alameda, California (On-Site)",
   "pay": "USD 213,000.00 - 270,000.00 per year",
   "posted": "2026-12-03",
   "level": "staff",
-  "note": "Workday req JR7235 (exelixis.wd1); on-site Alameda, CA; $213,000 - $270,000; enterprise AI / agentic platform engineering.",
+  "note": "Posted 2026-12-02 (Built In 12737741 and 12737739 (the two 'Senior Staff Engineer - AI and Agentic' posts) both say 'Posted 12 Days Ago' as of 2026-12-14. An indexed Exelixis Workday listing page showed JR7233 and JR7235 as 'Posted 2 Days Ago' at the time it was crawled.; agent wdres 2026-12-14); Alameda, CA; on-site; $213,000-$270,000. Queued for the morning Workday bot run. twin req JR7233 has the same title (apply once) | Workday req JR7235 (exelixis.wd1); on-site Alameda, CA; $213,000 - $270,000; enterprise AI / agentic platform engineering.",
   "dice_url": "https://www.dice.com/job-detail/12cf931c-0461-4a86-9933-e6a50a9f5b97",
   "id": "9c0a5d8c22d8",
   "added": "2026-12-04T00:07:46Z",
@@ -21406,7 +21410,8 @@
   ],
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "Workday JR7235; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Alameda on-site; $213K - $270K; Dice showed 2026-12-03. Ledger: one Exelixis application 2026-10-08, role not recorded."
+  "fresh_note": "Workday JR7235; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Alameda on-site; $213K - $270K; Dice showed 2026-12-03. Ledger: one Exelixis application 2026-10-08, role not recorded.",
+  "listing_url": "https://www.dice.com/job-detail/12cf931c-0461-4a86-9933-e6a50a9f5b97"
  },
  {
   "route": "bot_hold",
@@ -21527,7 +21532,7 @@
   "pay": "not stated",
   "posted": "2026-12-02",
   "level": "senior",
-  "note": "Workday req R2026-1721 (elekta.wd3); remote US (listed Georgia); cloud medical-image management software; pay not stated.",
+  "note": "Posted 2026-12-01 (agent wdres 2026-12-14). Location reads 'Georgia - Home Based': if Elekta takes applicants from any US state, apply yourself; a Georgia-only home-based role is outside your areas. | Workday req R2026-1721 (elekta.wd3); remote US (listed Georgia); cloud medical-image management software; pay not stated.",
   "dice_url": "https://www.dice.com/job-detail/df50e68b-8989-4129-9de4-440866908d56",
   "id": "00fcbd8225c9",
   "added": "2026-12-04T00:07:46Z",
@@ -23224,7 +23229,7 @@
   "apply_url": ""
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "A10 Networks",
   "title": "Senior Staff Engineer - AI ADC",
@@ -23247,7 +23252,8 @@
   "apply_url": "",
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-15 (aggregator date, so probably more than a month old). San Jose on-site; $180K - $195K; the main session already sent A10's Principal SWE - AI ADC."
+  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-15 (aggregator date, so probably more than a month old). San Jose on-site; $180K - $195K; the main session already sent A10's Principal SWE - AI ADC.",
+  "dropped": "older than 14 days (req R-101284, about 2026-07-24)"
  },
  {
   "route": "apply_myself",
@@ -23566,7 +23572,7 @@
   "dropped": "fresh-list check 2026-12-04: closed (SmartRecruiters posting no longer active)"
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "ServiceTitan",
   "title": "Principal Engineer",
@@ -23589,7 +23595,8 @@
   "apply_url": "",
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-30 (aggregator date, so probably more than a month old; the '-1' suffix marks a reposted req). Remote US. Ledger: ServiceTitan Staff SWE and Senior Staff SWE applied (Senior Staff and a Senior Manager role rejected) - different titles."
+  "fresh_note": "Workday; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Getro listed it 2026-10-30 (aggregator date, so probably more than a month old; the '-1' suffix marks a reposted req). Remote US. Ledger: ServiceTitan Staff SWE and Senior Staff SWE applied (Senior Staff and a Senior Manager role rejected) - different titles.",
+  "dropped": "older than 14 days (Built In: one month ago)"
  },
  {
   "route": "apply_myself",
@@ -24660,7 +24667,7 @@
   "apply_url": ""
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "PwC",
   "title": "AI Engineering Lead- Director- Commercial Technology & Innovation",
@@ -24680,7 +24687,8 @@
   "apply_url": "",
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "Workday row (not requested). PwC's own site lists it as jobs.us.pwc.com/job/new-york/ai-engineering-lead-director-commercial-technology-and-innovation/932/99364543248 under 'Multiple Locations' (snippets name New York, Tampa, Atlanta, Chicago, Washington DC, Dallas): no San Francisco / San Jose or remote location confirmed - check before applying, otherwise it fails the location rule. A third-party copy is dated 2026-08-18 (possibly an earlier requisition). Applicant asked for PwC Director / MD roles; PwC Workday needs the applicant's own Workday account."
+  "fresh_note": "Workday row (not requested). PwC's own site lists it as jobs.us.pwc.com/job/new-york/ai-engineering-lead-director-commercial-technology-and-innovation/932/99364543248 under 'Multiple Locations' (snippets name New York, Tampa, Atlanta, Chicago, Washington DC, Dallas): no San Francisco / San Jose or remote location confirmed - check before applying, otherwise it fails the location rule. A third-party copy is dated 2026-08-18 (possibly an earlier requisition). Applicant asked for PwC Director / MD roles; PwC Workday needs the applicant's own Workday account.",
+  "dropped": "older than 14 days (posted Aug/Sep; Built In removed its copy 2026-11-23)"
  },
  {
   "route": "apply_myself",
@@ -24942,7 +24950,7 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "Cadence Design Systems",
   "title": "Senior Principal Infra Software Engineer: Scale & Automation",
@@ -24962,7 +24970,8 @@
    "2026-12-10T05:05:18Z",
    "2026-12-11T05:05:00Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "dropped": "older than 14 days (first posted 2026-09-11)"
  },
  {
   "route": "apply_myself",
@@ -34358,13 +34367,13 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Alkami",
   "title": "Manager, Software Engineering- Enhancements/ Account Maintenance (MANTL)",
-  "url": "https://builtin.com/job/manager-software-engineering-enhancements-account-maintenance-mantl/12842159",
+  "url": "https://alkami.wd12.myworkdayjobs.com/en-US/Alkami/job/Manager--Software-Engineering--Enhancements--Account-Maintenance--MANTL-_JR-000525-1",
   "apply_url": "https://builtin.com/job/manager-software-engineering-enhancements-account-maintenance-mantl/12842159",
-  "note": "Posted 2026-12-04 (workday); Remote (US); $168,000 - $210,000. Engineering manager for the MANTL (digital account opening) enhancements / account-maintenance team at Alkami (digital banking platform for US banks and credit unions); 8+ yrs hands-on software engineering and 2+ yrs leading a team. Remote-first, US. Workday (alkami.wd12.myworkdayjobs.com/Alkami): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). CHECK FIRST: prior Alkami applications were Technical Engineering Manager and Staff Software Engineer (MANTL); this is a separate posting. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
+  "note": "Posted 2026-12-04 (Built In 12842159 'Posted 10 Days Ago' as of 2026-12-14. This is a refresh date; the Workday date may be older.; agent wdres 2026-12-14); US Remote; remote; $168,000-$210,000. Queued for the morning Workday bot run. long-running req reposted; Built In's date 2026-12-04 | Posted 2026-12-04 (workday); Remote (US); $168,000 - $210,000. Engineering manager for the MANTL (digital account opening) enhancements / account-maintenance team at Alkami (digital banking platform for US banks and credit unions); 8+ yrs hands-on software engineering and 2+ yrs leading a team. Remote-first, US. Workday (alkami.wd12.myworkdayjobs.com/Alkami): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). CHECK FIRST: prior Alkami applications were Technical Engineering Manager and Staff Software Engineer (MANTL); this is a separate posting. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "d7e5800a25d5",
   "added": "2026-12-06T19:33:18Z",
   "sent": [
@@ -34377,7 +34386,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/manager-software-engineering-enhancements-account-maintenance-mantl/12842159"
  },
  {
   "route": "apply_myself",
@@ -34458,13 +34468,13 @@
   "dropped": "employer posting found 2026-12-08 (workday): https://workday.wd5.myworkdayjobs.com/Workday/job/USA-NY-Remote/Principal-Software-Development-Engineer_JR-0112177 - listed as its own row"
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Alkami",
   "title": "Principal Software Engineer, Data",
-  "url": "https://builtin.com/job/principal-software-engineer-data/12907489",
+  "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/principal-software-engineer--data_jr-000960",
   "apply_url": "https://builtin.com/job/principal-software-engineer-data/12907489",
-  "note": "Posted 2026-12-05 (workday); Remote (US); $170,000 - $196,000. Owns the application architecture of Segmint (Alkami's data / marketing-analytics product), leads agentic development practices, APIs and MCP servers; 10+ yrs incl. staff / principal ownership of a customer-facing application. Remote-first, US. Workday (alkami.wd12.myworkdayjobs.com/Alkami): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). Second Alkami row (IC; the Manager row above is the other). Built In lane 2026-12-06 (re-screen of the 30-day listings; the hourly sweep had marked this card seen and dropped it on the old 3-role company cap or level rule (volume mode allows it now)). Source: daily Built In lane 2026-12-06, hand-reviewed.",
+  "note": "Posted 2026-12-04 (Himalayas 'Posted 2026-12-04' (apply before 2027-02-04); Remote Rocketship 'Posted: December 4'; Built In 'Posted 9 Days Ago' (12-05); agent wdres 2026-12-14); US Remote (US-based only); remote; $170,000-$196,000. Queued for the morning Workday bot run.  | Posted 2026-12-05 (workday); Remote (US); $170,000 - $196,000. Owns the application architecture of Segmint (Alkami's data / marketing-analytics product), leads agentic development practices, APIs and MCP servers; 10+ yrs incl. staff / principal ownership of a customer-facing application. Remote-first, US. Workday (alkami.wd12.myworkdayjobs.com/Alkami): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). Second Alkami row (IC; the Manager row above is the other). Built In lane 2026-12-06 (re-screen of the 30-day listings; the hourly sweep had marked this card seen and dropped it on the old 3-role company cap or level rule (volume mode allows it now)). Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "eef5b8262f56",
   "added": "2026-12-06T19:33:18Z",
   "sent": [
@@ -34477,7 +34487,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/principal-software-engineer-data/12907489"
  },
  {
   "route": "apply_myself",
@@ -34520,7 +34531,7 @@
   "dropped": "applied 2026-12-08 by the cloud Jobvite bot (employer posting jobs.jobvite.com/veson/job/oz69Bfw9)"
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "workday",
   "company": "Healogics",
   "title": "Staff Engineer, Technical Lead (Remote or Hybrid)",
@@ -34539,7 +34550,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "dropped": "older than 14 days (about 2026-11-14 to 11-17 per two sources)"
  },
  {
   "route": "apply_myself",
@@ -40509,13 +40521,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "OneSource Virtual",
   "title": "Director of Enterprise Architecture",
   "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
   "apply_url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
-  "note": "VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT). | Workday search 2026-12-13 could not date this posting (HTTP 422 on the site search); apply yourself if it is recent",
+  "note": "Posted 2026-12-08 (Remote Rocketship 'Posted 6 days ago' (~12-08); Built In 13015492 'Posted 5 Days Ago' (12-09); agent wdres 2026-12-14); US Remote (USA only); remote; pay not stated. Queued for the morning Workday bot run. software / platform architecture for the Payment and Tax platforms, not corporate IT | VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT). | Workday search 2026-12-13 could not date this posting (HTTP 422 on the site search); apply yourself if it is recent",
   "id": "93f840ec6e3c",
   "added": "2026-12-09T20:15:50Z",
   "sent": []
@@ -46032,17 +46044,17 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Agilent Technologies",
   "title": "Director, Software R&D & Modernization",
-  "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
+  "url": "https://agilent.wd5.myworkdayjobs.com/agilent_careers/job/us-de-wilmington/director--software-r-d---modernization_4040154",
   "builtin_url": "https://builtin.com/job/director-software-r-d-modernization/13018422",
   "location": "Remote (US); Wilmington, DE listed",
   "pay": "$181,200 - $339,750",
   "posted": "2026-12-09",
   "level": "director",
-  "note": "Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
+  "note": "Posted 2026-12-09 (Our record (12-09); Remote Rocketship 'Posted 5 days ago' (~12-09); JobPilot 'first found Dec 10, 2026'; Himalayas Dec 10; agent wdres 2026-12-14); US-DE-Wilmington, remote (US); remote; $181,200-$339,750 per year plus bonus/stock eligibility. Queued for the morning Workday bot run.  | Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
   "apply_url": "",
   "id": "70e06d9b34f6",
   "added": "2026-12-11T19:18:01Z",
@@ -46050,7 +46062,8 @@
    "2026-12-11T19:18:23Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "listing_url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers"
  },
  {
   "route": "apply_myself",
