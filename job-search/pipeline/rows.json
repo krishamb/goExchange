@@ -55530,13 +55530,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "CoreWeave",
   "title": "Staff Engineer, Security Products - Cryptography, RKE & Confidential Computing",
   "url": "https://job-boards.greenhouse.io/coreweave/jobs/4732325006",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (greenhouse); Sunnyvale, CA (bay area); $207,000 to $275,000. Posted 2026-12-03 (employer's own date, saved greenhouse sweep). CoreWeave (Getro: Weights & Biases) security products: Staff Engineer leading cryptography / key management products (CoreWeave KMS backed by HSMs, remote key encryption, confidential computing); product engineering on a security product (same call as Illumio's Staff Engineer, Cloud Security on 2026-12-12), not a security-operations role; 8+ years; Sunnyvale; $207,000-$275,000. Found on jobs.insightpartners.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Posted 2026-12-03 (greenhouse); Sunnyvale, CA (bay area); $207,000 to $275,000. Posted 2026-12-03 (employer's own date, saved greenhouse sweep). CoreWeave (Getro: Weights & Biases) security products: Staff Engineer leading cryptography / key management products (CoreWeave KMS backed by HSMs, remote key encryption, confidential computing); product engineering on a security product (same call as Illumio's Staff Engineer, Cloud Security on 2026-12-12), not a security-operations role; 8+ years; Sunnyvale; $207,000-$275,000. Found on jobs.insightpartners.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. 2026-12-14: Greenhouse bot filled the form but stopped at 'most recent country of citizenship or permanent residency (N/A if yes)', which only the applicant can answer.",
   "id": "e26322471435",
   "added": "2026-12-13T09:45:28Z",
   "sent": [],

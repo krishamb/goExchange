@@ -653,5 +653,40 @@
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce",
   "company": "BigCommerce",
   "site": "Commerce"
+ },
+ {
+  "url": "https://akamai.wd1.myworkdayjobs.com/akamai_careers",
+  "tenant": "akamai",
+  "site": "akamai_careers",
+  "company": "Akamai Technologies",
+  "added": "2026-12-14 (Built In / Dice leads)"
+ },
+ {
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+  "tenant": "motorolasolutions",
+  "site": "Careers",
+  "company": "Motorola Solutions",
+  "added": "2026-12-14 (Built In / Dice leads)"
+ },
+ {
+  "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
+  "tenant": "highmarkhealth",
+  "site": "highmark",
+  "company": "Highmark Health",
+  "added": "2026-12-14 (Built In / Dice leads)"
+ },
+ {
+  "url": "https://arcticwolf.wd1.myworkdayjobs.com/External",
+  "tenant": "arcticwolf",
+  "site": "External",
+  "company": "Arctic Wolf",
+  "added": "2026-12-14 (Built In / Dice leads)"
+ },
+ {
+  "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers",
+  "tenant": "mckesson",
+  "site": "External_Careers",
+  "company": "McKesson",
+  "added": "2026-12-14 (Built In / Dice leads)"
  }
 ]
