@@ -802,3 +802,20 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * "on separate agents look at system software engineer posted in last 24 hours, Blockchain lead, C++ Manager mid-senior
     level or director level, Web3 related jobs, Head of software, head of engineering, VP of Eng, VP of AI": lanes systems,
     web3, cpp, headvp (SC/lanes/*_20261214a.json) launched ~01:55Z with BRIEF_20261214a.md.
+- 2026-12-14 ~02:45Z evening lanes (BRIEF_20261214a; dice, vc, builtin, leadership, product, startups, fintech, systems,
+  web3, cpp, headvp) all reported. Bot submissions from them: MongoDB Staff Data PM Finance, NewsBreak Founding Product
+  Director, Atoms MTS, Unconventional AI MTS Accelerator Runtime (MTS needs level_rule "relaxed (...)" or apply.py's
+  MIN_LEVEL_BELOW skips it). Day total 319. Stopped on questions only the applicant can answer (moved to Apply Myself):
+  Roofr (PM-experience questions), Nex (US state of residence), Pallet (willing to work from the SF / NYC office), Fin /
+  Intercom (export-control: country of FIRST citizenship), Nutanix via Jobvite (form did not open after Data Consent).
+  Held at the 10-per-company limit (not listed): Google (systems / cpp / vc lanes, ~18 roles), Oracle (6), Walmart (2).
+  Workday rows for the 2026-12-14 morning run: Premier VP Data Platform, Snap Sr Manager ML Data Infra, FIS Engineer
+  Principal, Crate and Barrel Lead SWE, Bio-Techne SWE AI/ML, Guardant CX PM, Vialto Sr PM, OneDigital Group PM,
+  BlackRock x3, Barclays x2 (Citi x8 kept on Apply Myself: investment-bank guard, applicant's call pending).
+  harvest.py: "Smart Contract" titles are no longer dropped by the contract\w* exclusion ((?<!smart )(?<!smart-)contract).
+  New boards: Greenhouse nex, netbrain, orcristtechnologies, jobsatphamily, roofr, rxsense, iovancebiotherapeutics, geotab,
+  sonyinteractiveentertainmentglobal, nutrafol, stairwell, changedotorgsourcing, litmus46; Ashby longrun, dimensional,
+  rational-dynamics, stedi, reactor, macroscope, laminar-jobs, discern, hone, emberai, ployai, sfdata, zoomlogi,
+  openstandard, vocca, moonlake, output, valthos, ravenna, Spectral Labs, point-one-navigation, mosaicintelligence,
+  tomo.ai, tensec, harmonic-ai, philo, plotly, yendo, firststreet. Lane notes worth a tool: Gem (api.gem.com job_board)
+  and Rippling ATS boards have public JSON APIs no sweep reads (both of the startups lane's rows came from Gem).
