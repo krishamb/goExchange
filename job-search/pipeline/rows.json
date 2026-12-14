@@ -52686,13 +52686,13 @@
   "dropped": "2026-12-14T04:32Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://jobs.ashbyhq.com/join9am/55fe8325-3fa8-4894-b4fe-9a989ae598ec)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "oracle",
   "company": "ACI Worldwide",
   "title": "Principal Product Manager",
   "url": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20245",
   "apply_url": "",
-  "note": "Employer posting: https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20245 (Posted 2026-11-30 (employer); United States (Remote); remote; not stated). Listing that led here: https://builtin.com/job/principal-product-manager/12618671. | Posted 2026-12-01 (builtin); Remote (US); pay not stated. Posted 2026-12-01 (Built In). Built In card 12618671 (remote product-management senior listing (14-day)). Principal platform PM for payment processing (ACI Worldwide); remote US (#LI-Remote); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Oracle bot 2026-12-14 13:03Z: everything filled except a required typed 'Full Name' field at the end of the form (an e-signature, which the bots never sign); finish and submit it on the employer page. | Employer posting: https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20245 (Posted 2026-11-30 (employer); United States (Remote); remote; not stated). Listing that led here: https://builtin.com/job/principal-product-manager/12618671. | Posted 2026-12-01 (builtin); Remote (US); pay not stated. Posted 2026-12-01 (Built In). Built In card 12618671 (remote product-management senior listing (14-day)). Principal platform PM for payment processing (ACI Worldwide); remote US (#LI-Remote); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "63693ca9c6f7",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -53018,7 +53018,7 @@
   "title": "Staff Product Manager, Observability Platform",
   "url": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8440",
   "apply_url": "",
-  "note": "Employer posting: https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8440 (Posted 2026-12-11 (employer); United States (#LI-Remote); remote; $153,400 - $220,000 plus bonus). Listing that led here: https://builtin.com/job/staff-product-manager-observability-platform/13193440. | Posted 2026-12-11 (builtin); Remote (US) - Built In lists Olympia, Washington; $153,400 - $220,000. Posted 2026-12-11 (Built In). Built In card 13193440 (remote product-management expert-leader listing (14-day)). Staff PM, observability platform at Infoblox; remote US; pay max $220K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Oracle bot 2026-12-14 13:03Z: form reached the email step but Infoblox's one-time code email never arrived (not in the inbox or spam after 5 minutes); one more try with the morning Workday/Oracle run, then Apply Myself. | Employer posting: https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8440 (Posted 2026-12-11 (employer); United States (#LI-Remote); remote; $153,400 - $220,000 plus bonus). Listing that led here: https://builtin.com/job/staff-product-manager-observability-platform/13193440. | Posted 2026-12-11 (builtin); Remote (US) - Built In lists Olympia, Washington; $153,400 - $220,000. Posted 2026-12-11 (Built In). Built In card 13193440 (remote product-management expert-leader listing (14-day)). Staff PM, observability platform at Infoblox; remote US; pay max $220K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "f301236dd243",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
