@@ -1641,11 +1641,13 @@
   "archer": {
    "name": "Archer",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior AI Research Engineer - (SJ2026NZ)"
+    "Senior AI Research Engineer - (SJ2026NZ)",
+    "Senior Director, AI Research"
    ]
   },
   "arcinstitute": {
