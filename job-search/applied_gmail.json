@@ -9075,12 +9075,15 @@
   "geniussports": {
    "name": "Genius Sports",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Infrastructure Platform",
-    "Staff Software Engineer, Fan Engagement"
+    "Staff Software Engineer, Fan Engagement",
+    "Staff Product Manager, Story Engine",
+    "Staff Product Manager, Positional Tracking"
    ],
    "status": "rejected 2026-10-21 (Staff Software Engineer, Fan Engagement)"
   },

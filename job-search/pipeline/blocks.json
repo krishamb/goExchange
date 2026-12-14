@@ -751,5 +751,41 @@
   "code": 403,
   "at": "2026-12-14T04:13:12Z",
   "note": "resolver lane 5 20261214b: 403 on https://www.igrafx.com/careers/"
+ },
+ "careers.dpr.com": {
+  "until": 1797307995,
+  "code": 403,
+  "at": "2026-12-14T04:13:15Z",
+  "note": "resolver lane 3 20261214b: 403 on https://careers.dpr.com/api/apply/v2/jobs?domain=dpr.com&query=Leader%20Engineering&start=0&num=10"
+ },
+ "manychat.com": {
+  "until": 1797308213.6050825,
+  "code": 403,
+  "at": "2026-12-14T04:16:53Z",
+  "note": "resolver lane 5 20261214b: 403 on https://manychat.com/careers"
+ },
+ "www.tempus.com": {
+  "until": 1797308213.6973758,
+  "code": 429,
+  "at": "2026-12-14T04:16:53Z",
+  "note": "resolver lane 5 20261214b: 429 on https://www.tempus.com/careers/"
+ },
+ "www.r1rcm.com": {
+  "until": 1797308213.7016566,
+  "code": 403,
+  "at": "2026-12-14T04:16:53Z",
+  "note": "resolver lane 5 20261214b: 403 on https://www.r1rcm.com/careers/"
+ },
+ "www.felixpago.com": {
+  "until": 1797308215.0351229,
+  "code": 401,
+  "at": "2026-12-14T04:16:55Z",
+  "note": "resolver lane 5 20261214b: 401 on https://www.felixpago.com/careers"
+ },
+ "www.homeaglow.com": {
+  "until": 1797308218,
+  "code": 403,
+  "at": "2026-12-14T04:16:58Z",
+  "note": "resolver lane 2 20261214b: 403 on https://www.homeaglow.com/careers"
  }
 }

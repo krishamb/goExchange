@@ -52482,13 +52482,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "builtin",
   "company": "Learning Commons",
   "title": "Senior Product Manager, Developer Experience",
   "url": "https://builtin.com/job/senior-product-manager-developer-experience/12671025",
   "apply_url": "",
-  "note": "Posted 2026-12-01 (builtin); Redwood City, CA (hybrid, ~3 days/week); $214,000 - $294,800. Posted 2026-12-01 (Built In). Built In card 12671025 (hybrid product-management senior listing (14-day)). Senior PM, developer experience for education AI infrastructure; Redwood City hybrid ~3 days/week (Built In 'Redwood, California'); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-14T04:06Z: employer's Greenhouse posting (date in window) -> Greenhouse bot s114.",
+  "note": "Posted 2026-12-01 (builtin); Redwood City, CA (hybrid, ~3 days/week); $214,000 - $294,800. Posted 2026-12-01 (Built In). Built In card 12671025 (hybrid product-management senior listing (14-day)). Senior PM, developer experience for education AI infrastructure; Redwood City hybrid ~3 days/week (Built In 'Redwood, California'); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-14T04:06Z: employer's Greenhouse posting (date in window) -> Greenhouse bot s114. | Greenhouse bot 2026-12-14 (s114): stopped on a required question only you can answer: 'Do you have at least eight years of professional product management experience, including developer-facing products?' Everything else is filled; apply on Learning Commons' Greenhouse page.",
   "id": "7767af433d68",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
