@@ -5451,9 +5451,10 @@
     "2026-11-04",
     "2026-12-03",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 8,
+   "count": 9,
    "aliases": [
     "Monolith AI"
    ],
@@ -5464,7 +5465,8 @@
     "Director of Product Management - Security & Enterprise",
     "Principal Product Manager - AI Platform and Services",
     "Senior Product Manager, Billing Platform",
-    "Staff Software Engineer, Full-Stack (Security Products)"
+    "Staff Software Engineer, Full-Stack (Security Products)",
+    "Staff Engineer, Security Products \u2013 Cryptography, RKE & Confidential Computing"
    ],
    "status": "rejected 2026-11-05 (Senior Engineer, Kubernetes Infrastructure): Greenhouse email: not moving forward (decline)"
   },
