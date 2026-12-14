@@ -56444,5 +56444,29 @@
   "id": "ac61ae80d317",
   "added": "2026-12-13T22:59:30Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Elastic",
+  "title": "Senior Product Manager - Self service cloud",
+  "url": "https://job-boards.greenhouse.io/elastic/jobs/8464080",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. Posted 2026-12-08 (greenhouse); United States, Elastic is a distributed company (remote); $159,900-$252,900. Greenhouse sweep h1213d2 (distributed-company remote fix); Built In listed it 2026-12-14. Source: greenhouse sweep h1213d.",
+  "id": "5b75b03f53bb",
+  "added": "2026-12-14T01:33:31Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "JazzX AI",
+  "title": "Staff Forward Deployment Engineer",
+  "url": "https://job-boards.greenhouse.io/jazzx-ai/jobs/5507532008",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. Posted 2026-12-10 (greenhouse); Los Altos, CA (Bay Area); pay not stated. Greenhouse sweep h1213d (Los Altos added to the Bay Area list 2026-12-13). Source: greenhouse sweep h1213d.",
+  "id": "8eaef3228553",
+  "added": "2026-12-14T01:33:31Z",
+  "sent": []
  }
 ]

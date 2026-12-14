@@ -6988,9 +6988,10 @@
     "2026-09-30",
     "2026-12-13"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Senior Platform Engineer - Developer Productivity"
+    "Senior Platform Engineer - Developer Productivity",
+    "Senior Product Manager - Self service cloud"
    ],
    "status": "rejected 2026-10-30 (Sr. Director, Enterprise Data): not moving forward"
   },
@@ -31612,6 +31613,16 @@
    "count": 1,
    "roles": [
     "Staff Product Manager, Growth"
+   ]
+  },
+  "jazzx": {
+   "name": "JazzX AI",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Forward Deployment Engineer"
    ]
   }
  }

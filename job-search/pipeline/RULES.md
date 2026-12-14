@@ -782,3 +782,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   large board addition): harvest.py drops a Greenhouse posting as "same role already queued / listed" when the role is
   already on the Apply Myself list from Built In, so without this pass those roles never reach the bot. Rows already
   reviewed and left on Apply Myself reappear in its output; check the row note before routing.
+- 2026-12-14 01:35Z: harvest.py's remote-phrase check now also reads "as a distributed company" / "we're a (fully)
+  distributed company" / "distributed-first" as remote (Elastic's US postings say only "United States" plus "As a
+  distributed company"); "distributed teams / systems" do not count. Re-running the 01:30Z sweep's saved data with the fix
+  found Elastic Senior Product Manager - Self service cloud (US, $159.9K-$252.9K), submitted with JazzX AI Staff Forward
+  Deployment Engineer (Los Altos) in s110. Day total 108.
