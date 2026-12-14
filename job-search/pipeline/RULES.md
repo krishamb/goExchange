@@ -834,3 +834,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   tastylive/ ..." hid an applied role). closed_offline.py marks rows closed from the saved sweeps (no requests): 25 tonight.
   lead_list.py keeps never-apply and at-limit companies off the leadership list. builtin.com paused to 2026-12-15 04:26Z (a lane
   hit a Cloudflare 403); LinkedIn search: the 24 h window opens after ~05:05Z; retry at the 05:58Z check-in.
+
+- 2026-12-14 13:15Z: harvest.py / harvest_teamwords.py froze on the first refused request: get() held LOCK while pause()
+  took it again (plain threading.Lock). Full Greenhouse sweeps h1214b and h1214c both hung with no output (no refusal logged).
+  LOCK is now threading.RLock(). boards-api.greenhouse.io is paused to 2026-12-15T13:13Z (24 h stop rule; a single request at
+  13:13Z answered 200). The Greenhouse bot (job-boards.greenhouse.io) is unaffected.
+  Also: gates.name_variants now splits " + " (merged companies) and drops a trailing domain (".io") or " AI", which had hidden
+  four applied roles (Coursera + Udemy, Aircall.io, Unconventional AI, ZoomInfo Technologies LLC).

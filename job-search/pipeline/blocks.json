@@ -65,10 +65,10 @@
   "note": "resolver lane 5 20261214b: 403 on https://jobs.sap.com/job/Palo-Alto-Principal-Product-Manager-CA-94304/1404061733/"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797151671.936863,
-  "code": 429,
-  "at": "2026-12-12T08:47:51Z",
-  "why": "HTTP 429 on the directory-leads probe (ghdir_probe.py)"
+  "until": 1797340380,
+  "code": "refused (code not captured)",
+  "at": "2026-12-14T12:40Z",
+  "why": "boards-api refused requests during full sweeps h1214b (~12:00-12:40Z) and h1214c (12:42-12:55Z); a lock bug froze both sweeps before the code was logged; a single request at 13:13Z answered 200; paused 24 h per the stop rule (the bot's job-boards host is separate)"
  },
  "www.genesys.com": {
   "until": 1796158320,

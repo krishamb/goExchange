@@ -14,7 +14,7 @@ tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
 ATS = (sys.argv[3] if len(sys.argv) > 3 else "ashby,lever,greenhouse").split(",")
 NOW = time.time(); CUT = NOW - DAYS * 86400
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json"}
-BLK = os.path.join(HERE, "blocks.json"); LOCK = threading.Lock()
+BLK = os.path.join(HERE, "blocks.json"); LOCK = threading.RLock()   # 2026-12-14: get() holds LOCK while pause() takes it again; a plain Lock deadlocked every thread on the first refusal (h1214b and h1214c hung)
 try: BLOCKS = json.load(open(BLK))
 except Exception: BLOCKS = {}
 def save_block(key, val):   # merge-on-write: other sweeps may have written blocks.json since this one started
