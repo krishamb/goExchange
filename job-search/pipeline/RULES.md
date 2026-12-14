@@ -823,3 +823,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   tech lead roles is. New `lead_list.py [days]` builds LEADERSHIP_LIST_<stamp>.html from apply_myself + bot_hold rows
   (not dropped, not applied, posted within 14 days). First copy sent 03:47Z (63 exec, 86 director, 5 crypto, 48 lead).
   EVENING ROUTINE: run `python3 lead_list.py 14`, PII-grep, chmod 600 and send it alongside the full list each night.
+- 2026-12-14 ~04:00-05:05Z (applicant: "what is stopping you from applying directly? ... do not include any previously applied
+  Role. Go aggressive on applying yourself"): 5 resolver lanes (SC/lanes/RESOLVE_SPEC_20261214b.md) looked for the employer's own
+  posting behind 265 Built In / LinkedIn / aggregator rows: 135 found; resolve_apply.py dropped 39 (Built In re-dated old postings,
+  closed, out of area, low pay) and routed the rest (34 Workday -> bot_hold for the morning run, Ashby -> auto page, others ->
+  apply_myself with the direct employer link). Bots tonight: Genius Sports x2, Archer Sr Director AI Research, Cisco Principal SWE
+  AI Defense submitted. Stoppers that need the applicant (never ticked / answered by the bots): terms-and-conditions consent boxes
+  (Premier, BlackRock x4: drafts saved), e-signatures (Grant Thornton, Oracle), PM-years / AI-use / compensation questions.
+  gates.name_variants / applied_any: the already-applied check now matches every company-name variant (Built In's "tastytrade/
+  tastylive/ ..." hid an applied role). closed_offline.py marks rows closed from the saved sweeps (no requests): 25 tonight.
+  lead_list.py keeps never-apply and at-limit companies off the leadership list. builtin.com paused to 2026-12-15 04:26Z (a lane
+  hit a Cloudflare 403); LinkedIn search: the 24 h window opens after ~05:05Z; retry at the 05:58Z check-in.
