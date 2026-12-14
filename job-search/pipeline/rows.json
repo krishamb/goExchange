@@ -56864,5 +56864,101 @@
   "id": "1c12c54f705b",
   "added": "2026-12-14T01:56:47Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Premier, Inc.",
+  "title": "Vice President, Data Platform Engineering",
+  "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Vice-President--Data-Platform-Engineering_R0008656",
+  "apply_url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Vice-President--Data-Platform-Engineering_R0008656",
+  "note": "Posted 2026-12-13 (workday); Remote (US) ('Working Conditions: Remote'; travel 21-40% within the US); $205,000 - $380,000. VP of data platform engineering at Premier (healthcare data / group purchasing; Charlotte NC HQ): enterprise data platform strategy, data architecture and engineering; 12+ yrs. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req R0008656. Dice listing: https://www.dice.com/job-detail/6a8568f6-ce62-4380-92be-828ca496280c Premier, Inc. before this file: 0 applied + 0 listed. Source: dice lane 20261214a.",
+  "id": "3a016363cd47",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Snap",
+  "title": "Senior Manager, Software Engineering, ML Data Infrastructure",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Software-Engineering--ML-Data-Infrastructure_R0047762-1",
+  "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Software-Engineering--ML-Data-Infrastructure_R0047762-1",
+  "note": "Posted 2026-12-13 (workday); Sunnyvale, CA (on-site: 'default together', in office 4+ days a week; Bay Area); $276,000 - $414,000 (Zone A: CA, WA, NYC). Senior engineering manager for Snap's ML data infrastructure (streaming and batch: Flink, Kafka); 10+ yrs engineering + 4+ yrs management. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). The Workday id ends in '-1' (a copy of req R0047762), so it may be a re-post. Dice lists the employer as 'Snapchat'. Dice listing: https://www.dice.com/job-detail/1730623d-bcf2-4bfd-bffa-c37eadebec98 Snap before this file: 3 applied + 6 listed. Source: dice lane 20261214a.",
+  "id": "7ed80e7fcab6",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site",
+  "company": "AMD",
+  "title": "Principal Software Engineer - GPU Performance Optimization and Reliability",
+  "url": "https://careers.amd.com/careers-home/jobs/111280",
+  "apply_url": "https://careers.amd.com/careers-home/jobs/111280",
+  "note": "Posted 2026-12-11 (employer site); San Jose, CA (on-site; Bay Area); $210,000/yr (single figure on AMD's page). Posted 2026-12-11 by AMD's own careers site (job 111280; Dice 2026-12-13). Principal IC for ML inference / training performance on AMD GPUs (DirectML, TensorFlow, PyTorch optimization with library, compiler and driver teams): software, not chip design. rows.json already holds AMD's Senior Software Engineer of the same team title (2026-12-13); this is the Principal requisition. Not eligible for visa sponsorship. Dice listing: https://www.dice.com/job-detail/6eae6d46-7c00-444a-b719-9c1e27dcd0f7 AMD before this file: 5 applied + 2 listed. Source: dice lane 20261214a.",
+  "id": "301c908b230f",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "FIS",
+  "title": "Engineer Principal, Software",
+  "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/Engineer-Principal--Software_JR0311059",
+  "apply_url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/Engineer-Principal--Software_JR0311059",
+  "note": "Posted 2026-12-13 (workday); New York, NY (hybrid: 'This is a hybrid role in New York - 3 days in office'); $206,000 - $350,200. Principal software engineer (hands-on technical leadership) for an AI-enabled banking platform in a small senior team: architecture, APIs, events, data contracts. FIS is a financial-technology vendor, not a bank (the bank-level rule does not apply). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req JR0311059. Dice listing: https://www.dice.com/job-detail/793caf39-688a-4129-b635-dfd82949b8f1 FIS before this file: 1 applied + 0 listed. Source: dice lane 20261214a.",
+  "id": "ff0887475374",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jobvite",
+  "company": "Nutanix",
+  "title": "Full Stack Engineer, Certification Platforms (MTS 5)",
+  "url": "https://jobs.jobvite.com/nutanix/job/oyk6Afwi",
+  "apply_url": "https://jobs.jobvite.com/nutanix/job/oyk6Afwi",
+  "note": "Posted 2026-12-08 (jobvite); San Jose, CA (hybrid: on site at least 3 days a week; Bay Area); $160,000 - $320,000. MTS titles are IN since the applicant's 2026-12-14 ~01:55Z message (RULES.md); only numbered MTS 1-4 stay out, and MTS 5 is Nutanix's staff-level band (8+ yrs asked). Full-stack (React plus backend contracts and workflows) on Nutanix's certification platforms. Posted 2026-12-08 by Dice's date; Nutanix's Jobvite page shows no posting date (employer date not confirmed). The 13a Dice lane had dropped this card under the old MTS title rule. Dice listing: https://www.dice.com/job-detail/1dd26359-1586-4ff3-9962-38aa9165416d Nutanix before this file: 2 applied + 0 listed. Source: dice lane 20261214a.",
+  "id": "84a567d501d4",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Crate and Barrel",
+  "title": "Lead Software Engineer, Customer Identity & 360",
+  "url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Lead-Software-Engineer--Customer-Identity---360_R26745",
+  "apply_url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Lead-Software-Engineer--Customer-Identity---360_R26745",
+  "note": "Posted 2026-12-13 (workday); Remote (US) ('This position is fully remote'; listed in Illinois); not stated. Lead (IC) backend engineer for Omni Identity / Customer 360 / audience and profile services, APIs and event-driven integrations; 6+ yrs software + 2+ yrs as a lead (customer identity resolution, not a security role; dice.py's title rule had dropped it on the word 'Identity'). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req R26745. The 2026-12-12 Workday run moved an earlier Crate and Barrel application to Apply Myself (authorization statement on the last page). Dice listing: https://www.dice.com/job-detail/ed3b33d5-2861-41ff-b639-65a40bb3665d Crate and Barrel before this file: 0 applied + 1 listed. Source: dice lane 20261214a.",
+  "id": "a809edc41709",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Bio-Techne",
+  "title": "Software Engineer, AI & ML Platforms",
+  "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Software-Engineer--AI---ML-Platforms_JR102356",
+  "apply_url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Software-Engineer--AI---ML-Platforms_JR102356",
+  "note": "Posted 2026-12-13 (workday); San Jose, CA (hybrid; Bay Area); $152,400 - $250,350. Unleveled title kept under the Bay Area rule (pay max $250K >= $180K; one unleveled role for Bio-Techne): cloud-native backend and AI services (LLM assistants, recommendations) for Bio-Techne's scientific software products; asks 3+ yrs (B.S.). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req JR102356. Dice listing: https://www.dice.com/job-detail/698bb987-9d4b-4865-bd5f-0aa980b6a4c9 Bio-Techne before this file: 0 applied + 0 listed. Source: dice lane 20261214a.",
+  "id": "062da478af9b",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer site",
+  "company": "Rivian",
+  "title": "ML Infrastructure Engineer, Data Pipeline (All Levels)",
+  "url": "https://careers.rivian.com/careers-home/jobs/35222",
+  "apply_url": "https://careers.rivian.com/careers-home/jobs/35222",
+  "note": "Posted 2026-12-12 (employer site); Palo Alto, CA (on-site per Dice; Bay Area); $179,000 - $223,800. Posted 2026-12-12 by Rivian's own careers site (job 35222, datePosted 2026-12-12T00:02Z; Dice 2026-12-13). Unleveled title ('All Levels'; the text says 'Senior Software Engineer', 4+ yrs) kept under the Bay Area rule (pay max $223.8K >= $180K). Distributed data pipeline for Rivian Autonomy's training datasets (Ray / Spark, storage and caching, lineage, observability): ML-infrastructure software, which the robotics line allows (RULES.md 'Robotics line'); Rivian's perception pre-training role was dropped. Dice listing: https://www.dice.com/job-detail/8cfdd692-419f-4f13-ae13-01bbc7b8b29c Rivian before this file: 0 applied + 1 listed. Source: dice lane 20261214a.",
+  "id": "087490b70eac",
+  "added": "2026-12-14T02:17:45Z",
+  "sent": []
  }
 ]

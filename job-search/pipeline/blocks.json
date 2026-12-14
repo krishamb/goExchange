@@ -176,10 +176,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1796880307.2451522,
+  "until": 1797300447.0624743,
   "code": 403,
-  "at": "2026-12-09T05:25:07Z",
-  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+  "at": "2026-12-14T02:07:27Z",
+  "note": "headvp lane 20261214a: Cloudflare challenge (403) on https://startup.jobs/?q=vp+of+engineering"
  },
  "careers.amperecomputing.com": {
   "until": 1796584185.6981063,
@@ -684,5 +684,35 @@
   "code": 503,
   "at": "2026-12-14T01:57:19Z",
   "note": "startups lane 20261214a: refused https://www.womenwhocode.com/jobs"
+ },
+ "minomonsters.com": {
+  "until": 1797300246.6608713,
+  "code": 403,
+  "at": "2026-12-14T02:04:06Z",
+  "note": "startups lane 20261214a: refused http://minomonsters.com/careers"
+ },
+ "renthop.com": {
+  "until": 1797300246.6890097,
+  "code": 403,
+  "at": "2026-12-14T02:04:06Z",
+  "note": "startups lane 20261214a: refused http://renthop.com/careers"
+ },
+ "www.simbie.ai": {
+  "until": 1797300263.145455,
+  "code": 403,
+  "at": "2026-12-14T02:04:23Z",
+  "note": "startups lane 20261214a: refused http://www.simbie.ai/careers"
+ },
+ "www.drafttherecord.com": {
+  "until": 1797300269.862251,
+  "code": 429,
+  "at": "2026-12-14T02:04:29Z",
+  "note": "startups lane 20261214a: refused https://www.drafttherecord.com/careers"
+ },
+ "www.citadel.com": {
+  "until": 1797300866.4453871,
+  "code": 403,
+  "at": "2026-12-14T02:14:26Z",
+  "note": "cpp lane 20261214a: 403 on https://www.citadel.com/careers/open-opportunities/?experience-filter=experienced-professionals&sort_order=DESC&per_page"
  }
 }
