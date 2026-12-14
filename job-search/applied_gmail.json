@@ -5505,14 +5505,16 @@
     "2026-09-29",
     "2026-10-16",
     "2026-11-04",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Sr.Director, Data Science & Data Engineering",
     "Sr. Staff ML Infra Engineer - Offline Infra & Training",
     "Sr. Staff Software Engineer",
-    "Group Product Manager"
+    "Group Product Manager",
+    "Staff Backend Engineer"
    ]
   },
   "courtyardinc": {
