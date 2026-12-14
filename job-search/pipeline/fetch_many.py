@@ -58,7 +58,7 @@ def pause(h, code, note):
     try:
         if time.time() < float(old.get("until", 0) or 0): return
     except Exception: pass
-    b[k] = {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+    b[k] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "note": note + (f" (host {h})" if k != h else "")}
     json.dump(b, open(BLK, "w"), indent=1)
 

@@ -862,3 +862,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   same API for Docusign / AMD / Rivian) lists every job with date, US-Remote tag and pay; no sweep reads it yet (iCIMS apply needs an
   account, so rows are apply_myself). Redesign Health's Ashby location field is just "Redesign Health", so the hourly sweep drops
   its roles on location (NY-based, hybrid). jobs.workable.com 429 (paused 24 h by the lane).
+
+- 2026-12-14 ~12:25 PM PT (applicant): "Do not pause anything" / "keep applying".
+  * Host pauses after a refusal are now 1 hour, not 24 h (every tool that writes blocks.json: harvest, harvest_teamwords,
+    builtin, feeds, dice, getro, oracle, sr, yc, yc_boards, li, workday, wd_titles, fetch_many, board_probe, bi_resolve).
+    Each run still stops at the first 401/403/406/429/503 (one refused request, then the next hourly run retries).
+  * At 20:24Z every paused host was re-tested with one request: boards-api / job-boards.greenhouse.io, builtin.com,
+    jobs.workable.com and himalayas.app answered 200, so 40 pauses were cleared. jobs.gusto.com still showed a Cloudflare
+    challenge (403); challenges and CAPTCHAs are never bypassed, those roles go to the applicant.
+  * Workday CXS answered 429 to two posting reads at ~20:27Z: myworkdayjobs.com backs off until 21:28Z (1 hour).
+  * LinkedIn keeps its own once-a-day budget (li.py HIST): more often was refused every time (2026-11-29).

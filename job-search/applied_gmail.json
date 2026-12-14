@@ -3423,8 +3423,11 @@
     "Staff Product Manager, Threat Detection"
    ],
    "count": 8,
-   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward",
-   "rejected": true
+   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward | 2026-12-14: Box turned down Staff Product Manager, Threat Detection.",
+   "rejected": true,
+   "rejected_roles": [
+    "Staff Product Manager, Threat Detection"
+   ]
   },
   "brainco": {
    "name": "Brainco",

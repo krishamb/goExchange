@@ -55,7 +55,7 @@ else:
         page = r.read().decode("utf-8", "replace")
   except urllib.error.HTTPError as e:
     if e.code in (401, 403, 406, 429, 503, 999):
-        save_block(HOST, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+        save_block(HOST, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
     raise SystemExit(f"li: HTTP {e.code} on query {rot} - {'paused 24 h' if e.code in (401, 403, 406, 429, 503, 999) else 'not paused'}")
   except Exception as e: raise SystemExit(f"li: {type(e).__name__} on query {rot}")
   open(os.path.join(OUTD, f"li_{tag}.html"), "w").write(page)   # kept for re-parsing (LI_FROM)

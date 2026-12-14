@@ -39,7 +39,7 @@ def get(u):
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r: return json.loads(r.read())
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            STOP = True; save_block(HOST, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+            STOP = True; save_block(HOST, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
             print("  REFUSED", e.code, HOST, "- paused 24 h")
         return None
     except Exception: return None

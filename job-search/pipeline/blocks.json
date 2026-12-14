@@ -1,22 +1,24 @@
 {
  "gh_last": {
-  "t": 1797238988.752358
+  "t": 1797280043.9461384
  },
  "remotive.com_last": {
-  "at_ts": 1797256744.1406183
+  "at_ts": 1797279952.5702572
  },
  "jobicy.com_last": {
-  "at_ts": 1797267607.3379111
+  "at_ts": 1797279954.2682562
  },
  "myworkdayjobs.com": {
-  "until": 1797041127.6211004,
-  "why": "429 from wexinc.wd5 (hand-made cxs job lookup during the Workday bot run, 2026-12-11T02:04:53Z); batch stopped after Equinix (submitted), Visa (not submitted), WEX (stopped at review, not submitted)",
-  "t": 1796954727.6211004
+  "until": 1797283674.6892526,
+  "code": 429,
+  "at": "2026-12-14T20:27:54Z",
+  "note": "2 posting reads (arcticwolf, mckesson) got 429 at 20:3xZ; 1-hour back-off under the applicant's 'do not pause anything' rule"
  },
  "www.linkedin.com": {
-  "until": 1797314340.7078512,
+  "until": 1797279933.0055718,
   "code": 429,
-  "at": "2026-12-14T05:59:00Z"
+  "at": "2026-12-14T05:59:00Z",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -24,7 +26,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797195300.6119163
+  "at_ts": 1797279994.1803975
  },
  "li_last": {
   "t": 1797227940.2900465
@@ -38,9 +40,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797281704.0048661,
+  "until": 1797283597.6265485,
   "code": 403,
-  "at": "2026-12-13T20:55:03Z"
+  "at": "2026-12-14T20:26:37Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -59,16 +61,18 @@
   "at": "2026-11-30T08:17:47Z"
  },
  "jobs.sap.com": {
-  "until": 1797307876.4720645,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:11:16Z",
-  "note": "resolver lane 5 20261214b: 403 on https://jobs.sap.com/job/Palo-Alto-Principal-Product-Manager-CA-94304/1404061733/"
+  "note": "resolver lane 5 20261214b: 403 on https://jobs.sap.com/job/Palo-Alto-Principal-Product-Manager-CA-94304/1404061733/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797340380,
+  "until": 1797279933.0055718,
   "code": "refused (code not captured)",
   "at": "2026-12-14T12:40Z",
-  "why": "boards-api refused requests during full sweeps h1214b (~12:00-12:40Z) and h1214c (12:42-12:55Z); a lock bug froze both sweeps before the code was logged; a single request at 13:13Z answered 200; paused 24 h per the stop rule (the bot's job-boards host is separate)"
+  "why": "boards-api refused requests during full sweeps h1214b (~12:00-12:40Z) and h1214c (12:42-12:55Z); a lock bug froze both sweeps before the code was logged; a single request at 13:13Z answered 200; paused 24 h per the stop rule (the bot's job-boards host is separate)",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -136,10 +140,11 @@
   "at": "2026-12-06T18:01:44Z"
  },
  "builtin.com": {
-  "until": 1797308764.2604175,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:26:04Z",
-  "note": "resolve lane 4 20261214b: Cloudflare \"Just a moment\" challenge (403) on https://builtin.com/company/swiftly (company profile path); a /job/ page answered 200 one minute earlier. Main session: decide whether its Built In sweeps honour this pause."
+  "note": "resolve lane 4 20261214b: Cloudflare \"Just a moment\" challenge (403) on https://builtin.com/company/swiftly (company profile path); a /job/ page answered 200 one minute earlier. Main session: decide whether its Built In sweeps honour this pause.",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "lensa.com": {
   "until": 1796430926.7033303,
@@ -178,10 +183,11 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1797300447.0624743,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T02:07:27Z",
-  "note": "headvp lane 20261214a: Cloudflare challenge (403) on https://startup.jobs/?q=vp+of+engineering"
+  "note": "headvp lane 20261214a: Cloudflare challenge (403) on https://startup.jobs/?q=vp+of+engineering",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.amperecomputing.com": {
   "until": 1796584185.6981063,
@@ -245,16 +251,18 @@
   "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://jobs.marathonpetroleum.com/search/?createNewAlert=false&q=Product+Engineering+Director (MPC careers search)"
  },
  "www.guidewire.com": {
-  "until": 1797308386.268998,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T04:19:46Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://careers.guidewire.com/jobs?keywords=HazardHub"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://careers.guidewire.com/jobs?keywords=HazardHub",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.therealreal.com": {
-  "until": 1797308603.078526,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:23:23Z",
-  "note": "resolve lane 4 20261214b (Built In rows -> employer postings): 403 on https://www.therealreal.com/careers"
+  "note": "resolve lane 4 20261214b (Built In rows -> employer postings): 403 on https://www.therealreal.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "therealreal.com": {
   "until": 1796805323.3476737,
@@ -269,10 +277,11 @@
   "note": "product lane 20261213a (product / leadership roles): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=product%20manager&location=San%20Francisco%2C%20California%2C%20United%20States&s"
  },
  "search-careers.gm.com": {
-  "until": 1797308467,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:21:07Z",
-  "note": "resolver lane 3 20261214b: 403 on https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/"
+  "note": "resolver lane 3 20261214b: 403 on https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "purpose.jobs": {
   "until": 1796805323.3476758,
@@ -293,10 +302,11 @@
   "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  },
  "careers.servicenow.com": {
-  "until": 1797307730.0078318,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:08:50Z",
-  "note": "resolver lane 5 20261214b: 403 on https://careers.servicenow.com/jobs/?search=Staff+Machine+Learning+Engineer"
+  "note": "resolver lane 5 20261214b: 403 on https://careers.servicenow.com/jobs/?search=Staff+Machine+Learning+Engineer",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.coupang.jobs": {
   "until": 1796880307.2451522,
@@ -664,184 +674,214 @@
   "note": "builtin lane 20261213b: 202 on https://www.finalstrikegames.com/careers"
  },
  "www.axios.com": {
-  "until": 1797299686.9907005,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T01:54:46Z",
-  "note": "startups lane 20261214a: refused https://www.axios.com/newsletters/axios-pro-rata"
+  "note": "startups lane 20261214a: refused https://www.axios.com/newsletters/axios-pro-rata",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "wefunder.com": {
-  "until": 1797299835.418452,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T01:57:15Z",
-  "note": "startups lane 20261214a: refused http://wefunder.com/careers"
+  "note": "startups lane 20261214a: refused http://wefunder.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.vectorshift.ai": {
-  "until": 1797299838.120757,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T01:57:18Z",
-  "note": "startups lane 20261214a: refused https://www.vectorshift.ai/careers"
+  "note": "startups lane 20261214a: refused https://www.vectorshift.ai/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.womenwhocode.com": {
-  "until": 1797299839.9755745,
+  "until": 1797279933.0055718,
   "code": 503,
   "at": "2026-12-14T01:57:19Z",
-  "note": "startups lane 20261214a: refused https://www.womenwhocode.com/jobs"
+  "note": "startups lane 20261214a: refused https://www.womenwhocode.com/jobs",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "minomonsters.com": {
-  "until": 1797300246.6608713,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T02:04:06Z",
-  "note": "startups lane 20261214a: refused http://minomonsters.com/careers"
+  "note": "startups lane 20261214a: refused http://minomonsters.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "renthop.com": {
-  "until": 1797300246.6890097,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T02:04:06Z",
-  "note": "startups lane 20261214a: refused http://renthop.com/careers"
+  "note": "startups lane 20261214a: refused http://renthop.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.simbie.ai": {
-  "until": 1797300263.145455,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T02:04:23Z",
-  "note": "startups lane 20261214a: refused http://www.simbie.ai/careers"
+  "note": "startups lane 20261214a: refused http://www.simbie.ai/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.drafttherecord.com": {
-  "until": 1797300269.862251,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T02:04:29Z",
-  "note": "startups lane 20261214a: refused https://www.drafttherecord.com/careers"
+  "note": "startups lane 20261214a: refused https://www.drafttherecord.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.citadel.com": {
-  "until": 1797300866.4453871,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T02:14:26Z",
-  "note": "cpp lane 20261214a: 403 on https://www.citadel.com/careers/open-opportunities/?experience-filter=experienced-professionals&sort_order=DESC&per_page"
+  "note": "cpp lane 20261214a: 403 on https://www.citadel.com/careers/open-opportunities/?experience-filter=experienced-professionals&sort_order=DESC&per_page",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.centene.com": {
-  "until": 1797307813.5583992,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:10:13Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://jobs.centene.com/us/en/search-results?keywords=Vice%20President%20Engineering%20Member%20Management"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://jobs.centene.com/us/en/search-results?keywords=Vice%20President%20Engineering%20Member%20Management",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.uber.com": {
-  "until": 1797307876.0837164,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:11:16Z",
-  "note": "resolver lane 5 20261214b: 403 on https://www.uber.com/global/en/careers/list/155149/"
+  "note": "resolver lane 5 20261214b: 403 on https://www.uber.com/global/en/careers/list/155149/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.thomsonreuters.com": {
-  "until": 1797307950,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T04:12:30Z",
-  "note": "resolver lane 3 20261214b: redirects to the thomsonreuters Workday tenant (which answered 429); paused with it"
+  "note": "resolver lane 3 20261214b: redirects to the thomsonreuters Workday tenant (which answered 429); paused with it",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "thomsonreuters.wd5.myworkdayjobs.com": {
-  "until": 1797307966,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T04:12:46Z",
-  "note": "resolver lane 3 20261214b: careers.thomsonreuters.com/us/en/search-results now 302-redirects to https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site; that single redirected request got 429 (curl followed the redirect). Pause this Workday tenant 24 h."
+  "note": "resolver lane 3 20261214b: careers.thomsonreuters.com/us/en/search-results now 302-redirects to https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site; that single redirected request got 429 (curl followed the redirect). Pause this Workday tenant 24 h.",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.uber.com": {
-  "until": 1797307990.6291347,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:13:10Z",
-  "note": "resolver lane 5 20261214b: 403 on https://jobs.uber.com/en/jobs/157200/"
+  "note": "resolver lane 5 20261214b: 403 on https://jobs.uber.com/en/jobs/157200/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.igrafx.com": {
-  "until": 1797307992.3537524,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:13:12Z",
-  "note": "resolver lane 5 20261214b: 403 on https://www.igrafx.com/careers/"
+  "note": "resolver lane 5 20261214b: 403 on https://www.igrafx.com/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.dpr.com": {
-  "until": 1797307995,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:13:15Z",
-  "note": "resolver lane 3 20261214b: 403 on https://careers.dpr.com/api/apply/v2/jobs?domain=dpr.com&query=Leader%20Engineering&start=0&num=10"
+  "note": "resolver lane 3 20261214b: 403 on https://careers.dpr.com/api/apply/v2/jobs?domain=dpr.com&query=Leader%20Engineering&start=0&num=10",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "manychat.com": {
-  "until": 1797308213.6050825,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:16:53Z",
-  "note": "resolver lane 5 20261214b: 403 on https://manychat.com/careers"
+  "note": "resolver lane 5 20261214b: 403 on https://manychat.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797308213.6973758,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T04:16:53Z",
-  "note": "resolver lane 5 20261214b: 429 on https://www.tempus.com/careers/"
+  "note": "resolver lane 5 20261214b: 429 on https://www.tempus.com/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.r1rcm.com": {
-  "until": 1797308213.7016566,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:16:53Z",
-  "note": "resolver lane 5 20261214b: 403 on https://www.r1rcm.com/careers/"
+  "note": "resolver lane 5 20261214b: 403 on https://www.r1rcm.com/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.felixpago.com": {
-  "until": 1797308215.0351229,
+  "until": 1797279933.0055718,
   "code": 401,
   "at": "2026-12-14T04:16:55Z",
-  "note": "resolver lane 5 20261214b: 401 on https://www.felixpago.com/careers"
+  "note": "resolver lane 5 20261214b: 401 on https://www.felixpago.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.homeaglow.com": {
-  "until": 1797308218,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:16:58Z",
-  "note": "resolver lane 2 20261214b: 403 on https://www.homeaglow.com/careers"
+  "note": "resolver lane 2 20261214b: 403 on https://www.homeaglow.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.circana.com": {
-  "until": 1797308303,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:18:23Z",
-  "note": "resolver lane 2 20261214b: 403 on https://jobs.circana.com/api/apply/v2/jobs?domain=circana.com&query=Senior%20Director%20Software%20Engineering"
+  "note": "resolver lane 2 20261214b: 403 on https://jobs.circana.com/api/apply/v2/jobs?domain=circana.com&query=Senior%20Director%20Software%20Engineering",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.niche.com": {
-  "until": 1797308320.7659395,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:18:40Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.niche.com/about/careers/"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.niche.com/about/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.modmed.com": {
-  "until": 1797308324.711069,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:18:44Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.modmed.com/careers/"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.modmed.com/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "newfold.com": {
-  "until": 1797308364,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:19:24Z",
-  "note": "resolver lane 3 20261214b: 403 on https://newfold.com/careers"
+  "note": "resolver lane 3 20261214b: 403 on https://newfold.com/careers",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.thryv.com": {
-  "until": 1797308364,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:19:24Z",
-  "note": "resolver lane 3 20261214b: 403 on https://www.thryv.com/careers/"
+  "note": "resolver lane 3 20261214b: 403 on https://www.thryv.com/careers/",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.micron.com": {
-  "until": 1797308385.6575263,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:19:45Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.micron.com/api/apply/v2/jobs?domain=micron.com&query=ITP%20AI%20Data%20Platform&num=10"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.micron.com/api/apply/v2/jobs?domain=micron.com&query=ITP%20AI%20Data%20Platform&num=10",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.leidos.com": {
-  "until": 1797308461.09911,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T04:21:01Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.leidos.com/search-jobs/Lead%20Full%20Stack%20Software%20Developer"
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.leidos.com/search-jobs/Lead%20Full%20Stack%20Software%20Developer",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "job-boards.greenhouse.io": {
-  "until": 1797343500,
+  "until": 1797279933.0055718,
   "code": 403,
   "at": "2026-12-14T14:05Z",
-  "why": "Cloudflare 'Just a moment...' challenge (HTTP 403) on a plain page fetch of job-boards.greenhouse.io/pinterest; the Greenhouse bot submits through this host, so no Greenhouse bot runs until the pause ends (apply.py does not read blocks.json: check by hand)"
+  "why": "Cloudflare 'Just a moment...' challenge (HTTP 403) on a plain page fetch of job-boards.greenhouse.io/pinterest; the Greenhouse bot submits through this host, so no Greenhouse bot runs until the pause ends (apply.py does not read blocks.json: check by hand)",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.workable.com": {
-  "until": 1797361433.6963902,
+  "until": 1797279933.0055718,
   "code": 429,
   "at": "2026-12-14T19:03:53Z",
-  "note": "leadership lane 20261214c: 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20engineering&location=United%20States"
+  "note": "leadership lane 20261214c: 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20engineering&location=United%20States",
+  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.gusto.com": {
   "until": 1797363257.725276,

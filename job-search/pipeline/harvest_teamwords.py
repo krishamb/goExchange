@@ -26,7 +26,7 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
 def paused(host): return NOW < float(BLOCKS.get(host, {}).get("until", 0))
 def pause(host, code):
     with LOCK:
-        save_block(host, {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+        save_block(host, {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
 REFUSED = set()
 def get(u, t=30):
     h = urllib.parse.urlsplit(u).hostname

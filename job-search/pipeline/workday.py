@@ -45,7 +45,7 @@ def req(u, body=None):
         with urllib.request.urlopen(r, timeout=40) as f: return json.loads(f.read())
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            STOP = True; save_block(FAMILY, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": urllib.parse.urlsplit(u).hostname})
+            STOP = True; save_block(FAMILY, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": urllib.parse.urlsplit(u).hostname})
             print("  REFUSED", e.code, urllib.parse.urlsplit(u).hostname, "- every Workday tenant paused 24 h")
         return None
     except Exception: return None

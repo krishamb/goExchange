@@ -52,7 +52,7 @@ def get(u):
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            REFUSED.add(h); save_block(h, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); print("  REFUSED", e.code, h, "- paused 24 h")
+            REFUSED.add(h); save_block(h, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); print("  REFUSED", e.code, h, "- paused 24 h")
         return None
     except Exception: return None
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()

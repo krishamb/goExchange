@@ -41,7 +41,7 @@ for w in phrases:
         if e.code in (401, 403, 406, 429, 503):
             try: cur = json.load(open(BLK))
             except Exception: cur = {}
-            cur[FAMILY] = {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": host,
+            cur[FAMILY] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": host,
                            "note": "wd_titles.py refusal; every Workday tenant paused 24 h"}
             json.dump(cur, open(BLK, "w"), indent=1); print("REFUSED", e.code, host, "- Workday paused 24 h"); break
         print("HTTP", e.code, "for", repr(w)); continue

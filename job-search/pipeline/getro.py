@@ -53,7 +53,7 @@ def fetch(u):
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r: return r.read().decode("utf-8", "replace"), 200
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            save_block(h, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+            save_block(h, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
         return None, e.code
     except Exception as e: return None, type(e).__name__
 

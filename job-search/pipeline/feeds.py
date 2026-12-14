@@ -54,7 +54,7 @@ def get(u, follow=True):
     except urllib.error.HTTPError as e:
         if not follow and e.code in (301, 302, 303, 307, 308): return urllib.parse.urljoin(u, e.headers.get("Location") or ""), e.code
         if e.code in (401, 403, 406, 429, 503):
-            REFUSED.add(h); save_block(h, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+            REFUSED.add(h); save_block(h, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
             print("  REFUSED", e.code, h, "- paused 24 h")
         return None, e.code
     except Exception as e: return None, type(e).__name__

@@ -45,7 +45,7 @@ for p in PAGES:
         b = urllib.request.urlopen(urllib.request.Request("https://" + HOST + p, headers=UA), timeout=40).read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            save_block(HOST, {"until": time.time() + 86400, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); refused = True; print("  REFUSED", e.code); break
+            save_block(HOST, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); refused = True; print("  REFUSED", e.code); break
         continue
     except Exception: continue
     m = re.search(r'data-page="([^"]+)"', b)

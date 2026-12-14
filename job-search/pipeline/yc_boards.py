@@ -33,7 +33,7 @@ def pause(h, code):
     with lock:
         try: cur = json.load(open(BLK))
         except Exception: cur = {}
-        cur[h] = {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "by": "yc_boards.py"}
+        cur[h] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "by": "yc_boards.py"}
         json.dump(cur, open(BLK, "w"), indent=1)
 def get(url):
     return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read())

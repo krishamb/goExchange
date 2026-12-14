@@ -34,7 +34,7 @@ def paused(host):
     return any(now < float((b.get(k) or {}).get("until", 0) or 0) for k in (host, ".".join(host.split(".")[-2:])) if isinstance(b.get(k), dict))
 def pause(host, code, note):
     b = _blocks()   # merge into the file as it is on disk (other agents write it too)
-    b[host] = {"until": time.time() + 86400, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": note}
+    b[host] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": note}
     json.dump(b, open(BLK, "w"), indent=1)
 
 LAST, REFUSED = {}, set()
