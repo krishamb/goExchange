@@ -842,5 +842,11 @@
   "code": 429,
   "at": "2026-12-14T19:03:53Z",
   "note": "leadership lane 20261214c: 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20engineering&location=United%20States"
+ },
+ "jobs.gusto.com": {
+  "until": 1797363257.725276,
+  "code": 403,
+  "at": "2026-12-14T19:34:17Z",
+  "note": "refused the VC lane agent 20261214c (https://jobs.gusto.com/postings/anyware-robotics-sr-robotics-infrastructure-engineer-1ff7443f-978b-496e-acc6-be43f5194f1)"
  }
 }

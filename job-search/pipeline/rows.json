@@ -59088,5 +59088,17 @@
   "id": "94c571e3f6e1",
   "added": "2026-12-14T19:27:49Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "San Francisco Compute Company",
+  "title": "Forward Deployed Engineer - Infrastructure",
+  "url": "https://jobs.ashbyhq.com/sfcompute/5c6fdd76-c0cc-426b-9fd1-4d143f0eb3bd",
+  "apply_url": "https://jobs.ashbyhq.com/sfcompute/5c6fdd76-c0cc-426b-9fd1-4d143f0eb3bd/application",
+  "note": "Posted 2026-12-09 (ashby); San Francisco, CA (on-site per Getro; Bay Area); not stated. Posted 2026-12-09 (employer's own date, saved ashby sweep). Unleveled FDE title kept under the Bay Area rule: asks 5+ years on a core engineering team. Technical integrations with enterprise customers on SF Compute's bare-metal and VM GPU platforms; GPU cluster health (XID errors, thermals, NVSwitch); a systems language (C / C++ / Go / Rust); Kubernetes operators a plus. San Francisco, on-site per Getro; pay not stated. SF Compute's only unleveled role here (the applicant's earlier SF Compute application was the leveled Senior Software Engineer - Billing). Its Full Stack FDE sibling asks 3+ years and was left out. Found on jobs.electriccapital.com (Getro). Source: VC lane 2026-12-14c. Source: vc lane 20261214c.",
+  "id": "541d753dc105",
+  "added": "2026-12-14T19:46:52Z",
+  "sent": []
  }
 ]
