@@ -8856,8 +8856,10 @@
    ],
    "count": 3,
    "roles": [
-    "VP, Forward Deployed Lead"
-   ]
+    "VP, Forward Deployed Lead",
+    "Director, Product Manager - Institutional Platform"
+   ],
+   "status": "rejected 2026-12-14 (Director, Product Manager - Institutional Platform): Galaxy via Greenhouse, moving forward with other candidates"
   },
   "gallop": {
    "company": "gallop",
@@ -17750,7 +17752,7 @@
     "Senior Manager, Infrastructure",
     "Senior Software Engineer, Fullstack (Ruby on Rails)"
    ],
-   "status": "rejected 2026-11-18 (Sr. Software Engineer): Greenhouse email: not moving forward"
+   "status": "rejected 2026-11-18 (Sr. Software Engineer): Greenhouse email: not moving forward; rejected 2026-12-14 (Senior Manager, Infrastructure): Rightway via Greenhouse, not moving forward"
   },
   "rightwayhealthcare": {
    "company": "rightwayhealthcare",
