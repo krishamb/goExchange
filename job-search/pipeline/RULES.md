@@ -819,3 +819,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   openstandard, vocca, moonlake, output, valthos, ravenna, Spectral Labs, point-one-navigation, mosaicintelligence,
   tomo.ai, tensec, harmonic-ai, philo, plotly, yendo, firststreet. Lane notes worth a tool: Gem (api.gem.com job_board)
   and Rippling ATS boards have public JSON APIs no sweep reads (both of the startups lane's rows came from Gem).
+- 2026-12-14 ~03:50Z: the applicant asked where the list of CTO / Head of / VP / Director / crypto / blockchain / AI lead /
+  tech lead roles is. New `lead_list.py [days]` builds LEADERSHIP_LIST_<stamp>.html from apply_myself + bot_hold rows
+  (not dropped, not applied, posted within 14 days). First copy sent 03:47Z (63 exec, 86 director, 5 crypto, 48 lead).
+  EVENING ROUTINE: run `python3 lead_list.py 14`, PII-grep, chmod 600 and send it alongside the full list each night.
