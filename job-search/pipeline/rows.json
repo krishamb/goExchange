@@ -5553,7 +5553,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Relativity",
   "title": "Staff Software Engineer",
@@ -5575,7 +5575,8 @@
   "apply_url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site",
   "builtin_url": "https://builtin.com/job/staff-software-engineer/12611909",
   "bi_note": "Relativity (legal data intelligence; Workday tenant kcura) career site - search the title (exact requisition not captured; Relativity Space's Greenhouse board is a different company). Earlier Relativity application was a different role (Senior Director). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
-  "listing_url": "https://builtin.com/job/staff-software-engineer/12611909"
+  "listing_url": "https://builtin.com/job/staff-software-engineer/12611909",
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "one_click",
@@ -6010,13 +6011,13 @@
   "dropped": "older than 2 weeks: employer posting (Workable) dated 2026-03-06 (applicant 2026-12-08: only positions posted in the last 2 weeks)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "OneSource Virtual",
   "title": "Sr. Software Developer",
   "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Sr-Software-Developer_REQ-2026-421",
   "apply_url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site",
-  "note": "Posted 2026-11-30 (Remote Rocketship 'Posted: November 30' (marked 'Posted again'); Built In 12621140 'Posted 13 Days Ago' (12-01); agent wdres 2026-12-14); US Remote; remote; pay not stated. Queued for the morning Workday bot run.  | Posted 2026-12-01 (builtin); remote, USA; pay not stated. Builds OSV's payroll / tax / AP software for Workday customers (C# / .NET). Use Built In's Apply button. Source: Built In b1201c.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-11-30 (Remote Rocketship 'Posted: November 30' (marked 'Posted again'); Built In 12621140 'Posted 13 Days Ago' (12-01); agent wdres 2026-12-14); US Remote; remote; pay not stated. Queued for the morning Workday bot run.  | Posted 2026-12-01 (builtin); remote, USA; pay not stated. Builds OSV's payroll / tax / AP software for Workday customers (C# / .NET). Use Built In's Apply button. Source: Built In b1201c.",
   "id": "54b8391c5f90",
   "added": "2026-12-01T02:47:04Z",
   "sent": [
@@ -6071,7 +6072,7 @@
   "dropped": "2026-12-04: explicit level in the title (applicant 2026-10-16)"
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Relativity",
   "title": "Senior Software Engineer",
@@ -6094,7 +6095,8 @@
   ],
   "builtin_url": "https://builtin.com/job/senior-software-engineer/12628899",
   "bi_note": "Relativity (Workday tenant kcura) career site - search the title (exact requisition not captured). Second Relativity IC row (Staff Software Engineer above; different level). Open status not re-checked: Workday answered 429 at 06:42Z and every myworkdayjobs.com tenant is paused until 2026-12-05 06:42Z. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
-  "listing_url": "https://builtin.com/job/senior-software-engineer/12628899"
+  "listing_url": "https://builtin.com/job/senior-software-engineer/12628899",
+  "dropped": "outside your areas: the Workday posting is Illinois, not remote (bot 2026-12-14)"
  },
  {
   "route": "one_click",
@@ -18225,13 +18227,13 @@
   "fresh_note": "LinkedIn row (not requested). MrBeast's Greenhouse board (79 open jobs via boards-api 07:18Z) lists no Senior Engineering Manager (closest past title: Quality & Reliability Engineering Manager). May be LinkedIn-only, unlisted or closed. URL is the employer board; date unknown."
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Guidewire Software",
   "title": "Engineering Manager/Technical Lead - Application Platform",
   "url": "https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352",
   "apply_url": "https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352",
-  "note": "Employer posting: https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352 (employer date not shown; San Mateo, CA; hybrid; $173,000 - $259,000). Listing that led here: https://www.linkedin.com/jobs/view/4414636130. | LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
+  "note": "2026-12-14: Guidewire's careers host is paused for the bots; apply on Guidewire's site | Employer posting: https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352 (employer date not shown; San Mateo, CA; hybrid; $173,000 - $259,000). Listing that led here: https://www.linkedin.com/jobs/view/4414636130. | LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
   "id": "f958e6ad9caf",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
@@ -21386,7 +21388,7 @@
   "dropped": "fresh-list check 2026-12-04: likely already applied (same role): Cyera 'Platform Architect - US' was applied 2026-10-13, and this Comeet posting (EC.937, mail alias 'SA-US') looks like the same position retitled"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Exelixis",
   "title": "Senior Staff Engineer - AI and Agentic",
@@ -21396,7 +21398,7 @@
   "pay": "USD 213,000.00 - 270,000.00 per year",
   "posted": "2026-12-03",
   "level": "staff",
-  "note": "Posted 2026-12-02 (Built In 12737741 and 12737739 (the two 'Senior Staff Engineer - AI and Agentic' posts) both say 'Posted 12 Days Ago' as of 2026-12-14. An indexed Exelixis Workday listing page showed JR7233 and JR7235 as 'Posted 2 Days Ago' at the time it was crawled.; agent wdres 2026-12-14); Alameda, CA; on-site; $213,000-$270,000. Queued for the morning Workday bot run. twin req JR7233 has the same title (apply once) | Workday req JR7235 (exelixis.wd1); on-site Alameda, CA; $213,000 - $270,000; enterprise AI / agentic platform engineering.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-02 (Built In 12737741 and 12737739 (the two 'Senior Staff Engineer - AI and Agentic' posts) both say 'Posted 12 Days Ago' as of 2026-12-14. An indexed Exelixis Workday listing page showed JR7233 and JR7235 as 'Posted 2 Days Ago' at the time it was crawled.; agent wdres 2026-12-14); Alameda, CA; on-site; $213,000-$270,000. Queued for the morning Workday bot run. twin req JR7233 has the same title (apply once) | Workday req JR7235 (exelixis.wd1); on-site Alameda, CA; $213,000 - $270,000; enterprise AI / agentic platform engineering.",
   "dice_url": "https://www.dice.com/job-detail/12cf931c-0461-4a86-9933-e6a50a9f5b97",
   "id": "9c0a5d8c22d8",
   "added": "2026-12-04T00:07:46Z",
@@ -31781,7 +31783,7 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Uniphore",
   "title": "Principal/Staff Forward Deployed Engineer",
@@ -31794,16 +31796,17 @@
    "2026-12-06T06:26:09Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Uniphore",
   "title": "Sr. AI Engineer",
   "url": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/Sr-AI-Engineer_JR100462",
   "apply_url": "https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/Sr-AI-Engineer_JR100462",
-  "note": "2026-12-14 13:15Z: direct Workday link, nothing only the applicant must answer on record -> queued for the morning Workday bot run; Uniphore (applicant-named list of 33 AI companies, any posting age). | Posted date not shown (workday); Palo Alto, CA; $169,800 - $233,500 (per search snippet). Applicant-named list of 33 AI companies (2026-12-04, any posting age); Workday (uniphore wd503 / wd1, site 'Uniphore'): found by web search, not re-checked (myworkdayjobs.com paused until 2026-12-05 06:42Z); gates ok (GATES_NO_CAP); company already has 3 application(s) in the ledger, 0 in the last 45 days. The ledger's Uniphore roles are Staff / Senior Inference Engineer (2026-10). Older than a month; included at the applicant's request (2026-12-06: include older roles at named companies). Source: AI-33 company list (2026-12-04), Workday posting not checked (Workday paused): confirm it is still open.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | 2026-12-14 13:15Z: direct Workday link, nothing only the applicant must answer on record -> queued for the morning Workday bot run; Uniphore (applicant-named list of 33 AI companies, any posting age). | Posted date not shown (workday); Palo Alto, CA; $169,800 - $233,500 (per search snippet). Applicant-named list of 33 AI companies (2026-12-04, any posting age); Workday (uniphore wd503 / wd1, site 'Uniphore'): found by web search, not re-checked (myworkdayjobs.com paused until 2026-12-05 06:42Z); gates ok (GATES_NO_CAP); company already has 3 application(s) in the ledger, 0 in the last 45 days. The ledger's Uniphore roles are Staff / Senior Inference Engineer (2026-10). Older than a month; included at the applicant's request (2026-12-06: include older roles at named companies). Source: AI-33 company list (2026-12-04), Workday posting not checked (Workday paused): confirm it is still open.",
   "id": "d05032298183",
   "added": "2026-12-06T06:24:33Z",
   "sent": [
@@ -31813,7 +31816,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Uniphore",
   "title": "Senior Forward Deployment Engineer",
@@ -31826,10 +31829,11 @@
    "2026-12-06T06:26:09Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Uniphore",
   "title": "Senior Software Engineer - Fullstack",
@@ -31842,10 +31846,11 @@
    "2026-12-06T06:26:09Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Uniphore",
   "title": "Senior Software Engineer - Backend",
@@ -31858,7 +31863,8 @@
    "2026-12-06T06:26:09Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "one_click",
@@ -34576,13 +34582,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "General Motors",
   "title": "Senior Software Engineer - Virtual Cloud Platform",
   "url": "https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/",
   "apply_url": "https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/",
-  "note": "Employer posting: https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/ (Posted 2026-12-01 (employer); Austin TX / Milford MI / Mountain View CA / Warren MI; hybrid; $129,400 - $198,400). Listing that led here: https://builtin.com/job/senior-software-engineer-virtual-cloud-platform/12628027. | Posted 2026-12-01 (workday); Hybrid; Mountain View, CA among the listed sites (also Austin, TX; Warren / Milford, MI); $129,400 - $198,400. VEST team (Virtualization & Embedded Software Development Tools): cloud / virtualization platform and co-simulation tooling that speeds vehicle software development (platform side, not on-vehicle code); 10+ yrs. Hybrid; Mountain View qualifies. Workday (generalmotors.wd5.myworkdayjobs.com/Careers_GM): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). 3 prior GM applications (other roles). Built In lane 2026-12-06 (re-screen of the 30-day listings; the hourly sweep had marked this card seen and dropped it on the old 3-role company cap or level rule (volume mode allows it now)). Source: daily Built In lane 2026-12-06, hand-reviewed.",
+  "note": "2026-12-14: GM's Workday form ends with a certification box (an attestation), so apply on GM's site | Employer posting: https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/ (Posted 2026-12-01 (employer); Austin TX / Milford MI / Mountain View CA / Warren MI; hybrid; $129,400 - $198,400). Listing that led here: https://builtin.com/job/senior-software-engineer-virtual-cloud-platform/12628027. | Posted 2026-12-01 (workday); Hybrid; Mountain View, CA among the listed sites (also Austin, TX; Warren / Milford, MI); $129,400 - $198,400. VEST team (Virtualization & Embedded Software Development Tools): cloud / virtualization platform and co-simulation tooling that speeds vehicle software development (platform side, not on-vehicle code); 10+ yrs. Hybrid; Mountain View qualifies. Workday (generalmotors.wd5.myworkdayjobs.com/Careers_GM): myworkdayjobs.com is paused here until 19:40Z, so the exact posting link was not looked up; search the title there (Built In's Apply also leads to it). 3 prior GM applications (other roles). Built In lane 2026-12-06 (re-screen of the 30-day listings; the hourly sweep had marked this card seen and dropped it on the old 3-role company cap or level rule (volume mode allows it now)). Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "c60ca74d1248",
   "added": "2026-12-06T19:33:18Z",
   "sent": [
@@ -37052,13 +37058,13 @@
   "dropped": "2026-12-14T04:27Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Staff full- Stack Engineer (Remote Eligible) - Director IC",
   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1",
   "apply_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-  "note": "Employer posting: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1 (employer date not shown; San Francisco, CA (Remote Eligible); remote; not checked). Listing that led here: https://himalayas.app/companies/capital-one/jobs/staff-full-stack-engineer-remote-eligible-director-ic. | Please finish this one yourself (Workday draft saved in your Capital One candidate account; job link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1). Check these answers before you submit: 'Do you have a second job, outside business, or other employment that you will continue while employed by Capital One?' (the draft says No; you are currently CTO of Hyperion AI); the Code of Conduct outside-activity acknowledgement; 'meet all Basic Qualifications' (Yes) and 'Preferred Qualifications' (Yes, All). Posted 2026-12-07; San Francisco or US Remote; $244,700-$335,100 by location. Posted 2026-12-08 (himalayas); remote (remote (US)); pay up to $335K; found on himalayas. Apply from the feed page (no employer link found). Capital One applies through Workday (capitalone.wd12, site Capital_One): the Workday bot searches the title after the pause. Financial institution: remote role, allowed. Capital One: 4 earlier applications (one turn-down for a different role).",
+  "note": "Workday bot 2026-12-14: draft saved; Capital One asks whether you would keep an outside business (Hyperion AI) while employed there, and has a terms consent box - both yours to answer | Employer posting: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1 (employer date not shown; San Francisco, CA (Remote Eligible); remote; not checked). Listing that led here: https://himalayas.app/companies/capital-one/jobs/staff-full-stack-engineer-remote-eligible-director-ic. | Please finish this one yourself (Workday draft saved in your Capital One candidate account; job link: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Staff-full--Stack-Engineer--Remote-Eligible----Director-IC_R1007042-1). Check these answers before you submit: 'Do you have a second job, outside business, or other employment that you will continue while employed by Capital One?' (the draft says No; you are currently CTO of Hyperion AI); the Code of Conduct outside-activity acknowledgement; 'meet all Basic Qualifications' (Yes) and 'Preferred Qualifications' (Yes, All). Posted 2026-12-07; San Francisco or US Remote; $244,700-$335,100 by location. Posted 2026-12-08 (himalayas); remote (remote (US)); pay up to $335K; found on himalayas. Apply from the feed page (no employer link found). Capital One applies through Workday (capitalone.wd12, site Capital_One): the Workday bot searches the title after the pause. Financial institution: remote role, allowed. Capital One: 4 earlier applications (one turn-down for a different role).",
   "id": "97af192d0c26",
   "added": "2026-12-08T15:39:27Z",
   "sent": [
@@ -40521,13 +40527,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "OneSource Virtual",
   "title": "Director of Enterprise Architecture",
   "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
   "apply_url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site/job/US-Remote/Director-of-Enterprise-Architecture_REQ-2026-425",
-  "note": "Posted 2026-12-08 (Remote Rocketship 'Posted 6 days ago' (~12-08); Built In 13015492 'Posted 5 Days Ago' (12-09); agent wdres 2026-12-14); US Remote (USA only); remote; pay not stated. Queued for the morning Workday bot run. software / platform architecture for the Payment and Tax platforms, not corporate IT | VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT). | Workday search 2026-12-13 could not date this posting (HTTP 422 on the site search); apply yourself if it is recent",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-08 (Remote Rocketship 'Posted 6 days ago' (~12-08); Built In 13015492 'Posted 5 Days Ago' (12-09); agent wdres 2026-12-14); US Remote (USA only); remote; pay not stated. Queued for the morning Workday bot run. software / platform architecture for the Payment and Tax platforms, not corporate IT | VC lane 2026-12-09 (Getro; US Remote; pay not stated). Undated on Getro: before the Workday bot applies, confirm the employer's posting date is 2026-11-25 or later and that the role is not corporate IT (enterprise architecture can sit in IT). | Workday search 2026-12-13 could not date this posting (HTTP 422 on the site search); apply yourself if it is recent",
   "id": "93f840ec6e3c",
   "added": "2026-12-09T20:15:50Z",
   "sent": []
@@ -42390,13 +42396,13 @@
   "posted": "2026-12-09"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Nike",
   "title": "Sr. Software Engineer - AI Platforms",
   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Albany-New-York/Sr-Software-Engineer---AI-Platforms_R-97709",
   "apply_url": "",
-  "note": "Employer posting: https://nike.wd1.myworkdayjobs.com/nke/job/Albany-New-York/Sr-Software-Engineer---AI-Platforms_R-97709 (Posted 2026-12-10 (employer); Remote US (Workday location: New York Field Office, Albany, NY); remote; $107,700 - $212,600). Listing that led here: https://builtin.com/job/sr-software-engineer-ai-platforms/13099444. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US); $107700 - $212600. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae.",
+  "note": "Workday bot 2026-12-14: draft saved; questions only you can answer: What is your current immigration status? | Employer posting: https://nike.wd1.myworkdayjobs.com/nke/job/Albany-New-York/Sr-Software-Engineer---AI-Platforms_R-97709 (Posted 2026-12-10 (employer); Remote US (Workday location: New York Field Office, Albany, NY); remote; $107,700 - $212,600). Listing that led here: https://builtin.com/job/sr-software-engineer-ai-platforms/13099444. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US); $107700 - $212600. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210ae. Source: hourly Built In run bi1210ae.",
   "id": "aa9aa8c9ce85",
   "added": "2026-12-10T12:56:37Z",
   "sent": [
@@ -42801,13 +42807,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Duck Creek Technologies",
   "title": "Sr. Director, Engineering",
   "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290",
   "apply_url": "",
-  "note": "Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj.",
+  "note": "Workday bot 2026-12-14: the posting is Bay Area (in your areas) but the batch said remote, so the bot stopped; Duck Creek's Workday also wants the new account's email verified and that email never arrived - apply on Duck Creek's site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj.",
   "id": "66fb5325fb46",
   "added": "2026-12-10T17:56:34Z",
   "sent": [
@@ -42888,13 +42894,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
   "url": "https://www.capitalonecareers.com/job/-/-/234/104401060448",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (Capital One's own capitalonecareers.com: 'R1007367 Posted 12/09/2026'; Dice 2026-12-10); Remote (US): 'Remote (Regardless of Location)'; Capital One hires remote or hybrid for this role (McLean / Richmond VA, Riverwoods IL, Plano TX offices also listed); $286,200 - $326,700 remote (McLean, VA $314,800 - $359,300). workday: Workday req R1007367; the job link on Capital One's page is https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1 (not opened: myworkdayjobs.com paused until 2026-12-11T01:48Z), so a Workday-bot candidate after the pause. Global Payment Network (GPN) Technology: technical people leader for the high-volume, low-latency, highly resilient money-movement platform (domestic and international rails): engineering strategy, architecture decisions, delivery, AWS; asks 7+ yrs people management and 9+ yrs each in software engineering / solution architecture, enterprise architecture and cloud. Bank, remote role: the financial-institution rule is met. Dice's apply link is a doubleclick ad wrapper; the employer URL was read from it, not followed. A different role from the listed 'Director, Full-stack Engineer - Shopping' (Capital One: 3 listed rows, earlier applications to other roles). Dice: https://www.dice.com/job-detail/9a872042-9078-4374-9892-818b426dbecd. Source: Dice lane 2026-12-10. Expect Capital One's outside-employment / Code of Conduct questions (only the applicant can answer; the last Capital One draft stopped there). Source: Dice lane 2026-12-10.",
+  "note": "2026-12-14: Capital One's form asks whether you would keep an outside business (Hyperion AI) while employed there; your answer | Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (Capital One's own capitalonecareers.com: 'R1007367 Posted 12/09/2026'; Dice 2026-12-10); Remote (US): 'Remote (Regardless of Location)'; Capital One hires remote or hybrid for this role (McLean / Richmond VA, Riverwoods IL, Plano TX offices also listed); $286,200 - $326,700 remote (McLean, VA $314,800 - $359,300). workday: Workday req R1007367; the job link on Capital One's page is https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Director--Full-stack-Engineer--Remote-Eligible----Global-Payment-Network_R1007367-1 (not opened: myworkdayjobs.com paused until 2026-12-11T01:48Z), so a Workday-bot candidate after the pause. Global Payment Network (GPN) Technology: technical people leader for the high-volume, low-latency, highly resilient money-movement platform (domestic and international rails): engineering strategy, architecture decisions, delivery, AWS; asks 7+ yrs people management and 9+ yrs each in software engineering / solution architecture, enterprise architecture and cloud. Bank, remote role: the financial-institution rule is met. Dice's apply link is a doubleclick ad wrapper; the employer URL was read from it, not followed. A different role from the listed 'Director, Full-stack Engineer - Shopping' (Capital One: 3 listed rows, earlier applications to other roles). Dice: https://www.dice.com/job-detail/9a872042-9078-4374-9892-818b426dbecd. Source: Dice lane 2026-12-10. Expect Capital One's outside-employment / Code of Conduct questions (only the applicant can answer; the last Capital One draft stopped there). Source: Dice lane 2026-12-10.",
   "id": "6144f6457380",
   "added": "2026-12-10T19:09:04Z",
   "sent": [
@@ -45265,8 +45271,8 @@
   "title": "Staff AI/ML Engineer, Human Physiology Modeling",
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Staff-AI-ML-Engineer--Human-Physiology-Modeling_452357",
   "ats": "workday",
-  "route": "bot_hold",
-  "note": "2026-12-14 13:15Z: direct Workday link, nothing only the applicant must answer on record -> queued for the morning Workday bot run; GSK (posted 2026-12-08, SF hybrid, $200K+; meant for the 2026-12-12 Workday run but left on the list). | Posted 2026-12-08 (Dice; employer date checked only where noted); San Francisco, CA (hybrid, regular on-site collaboration; Bay Area); USD 200,475.00 - 334,125.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML (human physiology modeling), 8 yrs BS / 5 MS / 4 PhD; hybrid with regular on-site collaboration; posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/05251899-5d79-490d-9b55-9d1fb01870e1 (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. Two short essays: why you chose to apply to a GSK Digital and Tech role, and what makes you a great candidate.",
+  "route": "apply_myself",
+  "note": "Workday bot 2026-12-14: draft saved; questions only you can answer: Why did you choose to apply to GSK Digital and Tech role?; What makes you a great candidate for this role? | 2026-12-14 13:15Z: direct Workday link, nothing only the applicant must answer on record -> queued for the morning Workday bot run; GSK (posted 2026-12-08, SF hybrid, $200K+; meant for the 2026-12-12 Workday run but left on the list). | Posted 2026-12-08 (Dice; employer date checked only where noted); San Francisco, CA (hybrid, regular on-site collaboration; Bay Area); USD 200,475.00 - 334,125.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML (human physiology modeling), 8 yrs BS / 5 MS / 4 PhD; hybrid with regular on-site collaboration; posted 2026-12-08 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/05251899-5d79-490d-9b55-9d1fb01870e1 (Dice date 2026-12-08). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. Two short essays: why you chose to apply to a GSK Digital and Tech role, and what makes you a great candidate.",
   "id": "5380bde7900e",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
@@ -46044,7 +46050,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Agilent Technologies",
   "title": "Director, Software R&D & Modernization",
@@ -46054,7 +46060,7 @@
   "pay": "$181,200 - $339,750",
   "posted": "2026-12-09",
   "level": "director",
-  "note": "Posted 2026-12-09 (Our record (12-09); Remote Rocketship 'Posted 5 days ago' (~12-09); JobPilot 'first found Dec 10, 2026'; Himalayas Dec 10; agent wdres 2026-12-14); US-DE-Wilmington, remote (US); remote; $181,200-$339,750 per year plus bonus/stock eligibility. Queued for the morning Workday bot run.  | Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-09 (Our record (12-09); Remote Rocketship 'Posted 5 days ago' (~12-09); JobPilot 'first found Dec 10, 2026'; Himalayas Dec 10; agent wdres 2026-12-14); US-DE-Wilmington, remote (US); remote; $181,200-$339,750 per year plus bonus/stock eligibility. Queued for the morning Workday bot run.  | Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
   "apply_url": "",
   "id": "70e06d9b34f6",
   "added": "2026-12-11T19:18:01Z",
@@ -47560,13 +47566,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Staff Full-Stack Engineer (Director, IC) - Payments Intelligence & AI Platforms",
   "url": "https://www.capitalonecareers.com/job/san-francisco/staff-full-stack-engineer-director-ic-payments-intelligence-and-ai-platforms/1732/104306377936",
   "apply_url": "",
-  "note": "Employer posting: https://www.capitalonecareers.com/job/san-francisco/staff-full-stack-engineer-director-ic-payments-intelligence-and-ai-platforms/1732/104306377936 (Posted 2026-12-07 (employer); San Francisco, CA / San Jose, CA (+ other Capital One hubs); hybrid; $244,700 - $279,200). Listing that led here: https://www.capitalonecareers.com/job/san-francisco/staff-full-stack-engineer-director-ic-payments-intelligence-and-ai-platforms/1732/104306377936. | Posted 2026-12-07 (employer site); Hybrid, San Francisco, CA / San Jose, CA (+ other Capital One hubs) - hybrid; $244,700 - $279,200. workday. Posted 2026-12-07 (Capital One's own posting page). Director-grade INDIVIDUAL CONTRIBUTOR (Capital One Staff Engineer = Director IC), payments platform - list only if Director-grade IC roles count. Apply goes to Capital One's Workday. Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a.",
+  "note": "2026-12-14: Capital One's form asks whether you would keep an outside business (Hyperion AI) while employed there; your answer | Employer posting: https://www.capitalonecareers.com/job/san-francisco/staff-full-stack-engineer-director-ic-payments-intelligence-and-ai-platforms/1732/104306377936 (Posted 2026-12-07 (employer); San Francisco, CA / San Jose, CA (+ other Capital One hubs); hybrid; $244,700 - $279,200). Listing that led here: https://www.capitalonecareers.com/job/san-francisco/staff-full-stack-engineer-director-ic-payments-intelligence-and-ai-platforms/1732/104306377936. | Posted 2026-12-07 (employer site); Hybrid, San Francisco, CA / San Jose, CA (+ other Capital One hubs) - hybrid; $244,700 - $279,200. workday. Posted 2026-12-07 (Capital One's own posting page). Director-grade INDIVIDUAL CONTRIBUTOR (Capital One Staff Engineer = Director IC), payments platform - list only if Director-grade IC roles count. Apply goes to Capital One's Workday. Apply on the employer's own careers site (Workday behind it). Source: fintech lane 2026-12-12a (applicant's fintech leadership request). Source: fintech lane 2026-12-12a.",
   "id": "b331ecce603d",
   "added": "2026-12-12T08:25:51Z",
   "sent": [
@@ -48071,13 +48077,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Comcast",
   "title": "C++ Sr. Software Engineer",
   "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/C---Sr-Software-Engineer_R450164",
   "apply_url": "",
-  "note": "Employer posting: https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/C---Sr-Software-Engineer_R450164 (Posted 2026-12-04 (employer); New York, NY (1407 Broadway); unknown; $150,567.28 - $225,850.92). Listing that led here: https://www.builtinnyc.com/job/c-sr-software-engineer/12922677. | Posted 2026-12-06 (builtin); New York, NY (hybrid; FreeWheel); $150,567 - $225,850. Built In card 12922677 (builtinnyc.com hybrid software-engineering senior listing; never read by the hourly sweep). FreeWheel ad platform, C++ on Linux; 5+ yrs. Comcast careers are on Workday (not opened today). Source: builtin lane 2026-12-12b.",
+  "note": "Workday bot 2026-12-14: draft saved; questions only you can answer: What are your base salary expectations?; What are your total cash compensation expectations? (includes base pay, bonus, commission, etc.); Have you ever applied for employment with this company?; In the last five (5) years, were you involved in the award or administration of any contracts on behalf  | Employer posting: https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/C---Sr-Software-Engineer_R450164 (Posted 2026-12-04 (employer); New York, NY (1407 Broadway); unknown; $150,567.28 - $225,850.92). Listing that led here: https://www.builtinnyc.com/job/c-sr-software-engineer/12922677. | Posted 2026-12-06 (builtin); New York, NY (hybrid; FreeWheel); $150,567 - $225,850. Built In card 12922677 (builtinnyc.com hybrid software-engineering senior listing; never read by the hourly sweep). FreeWheel ad platform, C++ on Linux; 5+ yrs. Comcast careers are on Workday (not opened today). Source: builtin lane 2026-12-12b.",
   "id": "31bd615c4672",
   "added": "2026-12-12T19:28:01Z",
   "sent": [
@@ -52245,13 +52251,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Commerce",
   "title": "SVP, Product Management",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896",
   "apply_url": "",
-  "note": "Employer posting: https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896 (employer date not shown; United States - Remote (Getro also lists Austin / Atlanta); remote; not stated). Listing that led here: https://builtin.com/job/svp-product-management/13064980. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Austin, Texas / Atlanta, Georgia; pay not stated. Posted 2026-12-09 (Built In). Built In card 13064980 (remote product-management senior listing (14-day)). SVP leading product management for Commerce (BigCommerce, Feedonomics, Makeswift); remote US; 15+ yrs PM, 5+ leading multi-layer teams. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: could not create a Workday account or sign in on this employer's site; apply there yourself | Employer posting: https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896 (employer date not shown; United States - Remote (Getro also lists Austin / Atlanta); remote; not stated). Listing that led here: https://builtin.com/job/svp-product-management/13064980. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Austin, Texas / Atlanta, Georgia; pay not stated. Posted 2026-12-09 (Built In). Built In card 13064980 (remote product-management senior listing (14-day)). SVP leading product management for Commerce (BigCommerce, Feedonomics, Makeswift); remote US; 15+ yrs PM, 5+ leading multi-layer teams. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "f1372f17e423",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -52463,13 +52469,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Mastercard",
   "title": "Vice President, Product Development, Digital Commerce Services",
   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/San-Francisco-California/Vice-President--Product-Development--Digital-Commerce-Services_R-294031",
   "apply_url": "",
-  "note": "Employer posting: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/San-Francisco-California/Vice-President--Product-Development--Digital-Commerce-Services_R-294031 (Posted 2026-12-10 (employer); San Francisco, CA (123 Mission St); New York, NY; unknown; $259,000 - $414,000 (San Francisco and New York)). Listing that led here: https://builtin.com/job/vice-president-product-development-digital-commerce-services/13202155. | Posted 2026-12-11 (builtin); San Francisco, CA (hybrid; also listed for New York hybrid); $259,000 - $414,000. Posted 2026-12-11 (Built In). Built In card 13202155 (hybrid product-management expert-leader listing (14-day)). VP Product Development (product management), Digital Commerce Services at Mastercard; San Francisco hybrid (the same role is also listed for New York hybrid, Built In card 13202119). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/San-Francisco-California/Vice-President--Product-Development--Digital-Commerce-Services_R-294031 (Posted 2026-12-10 (employer); San Francisco, CA (123 Mission St); New York, NY; unknown; $259,000 - $414,000 (San Francisco and New York)). Listing that led here: https://builtin.com/job/vice-president-product-development-digital-commerce-services/13202155. | Posted 2026-12-11 (builtin); San Francisco, CA (hybrid; also listed for New York hybrid); $259,000 - $414,000. Posted 2026-12-11 (Built In). Built In card 13202155 (hybrid product-management expert-leader listing (14-day)). VP Product Development (product management), Digital Commerce Services at Mastercard; San Francisco hybrid (the same role is also listed for New York hybrid, Built In card 13202119). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "1503cb97e9a2",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -52619,13 +52625,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "ZOLL Medical Corporation",
   "title": "Director, Product Management, EMS Patient Charting Solutions",
   "url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646",
   "apply_url": "",
-  "note": "Employer posting: https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646 (employer date not shown; US WI / OH / WA / CO Remote; remote; $174,900 - $200,000 + annual bonus). Listing that led here: https://builtin.com/job/director-product-management-ems-patient-charting-solutions/13037403. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Ohio / Colorado / Wisconsin / Washington; $174,900 - $200,000. Posted 2026-12-09 (Built In). Built In card 13037403 (remote product-management senior listing (14-day)). Director PM for EMS patient charting software; remote (#LI-REMOTE); 7+ yrs R&D in software, 3+ leading teams; travel up to 25%. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646 (employer date not shown; US WI / OH / WA / CO Remote; remote; $174,900 - $200,000 + annual bonus). Listing that led here: https://builtin.com/job/director-product-management-ems-patient-charting-solutions/13037403. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Ohio / Colorado / Wisconsin / Washington; $174,900 - $200,000. Posted 2026-12-09 (Built In). Built In card 13037403 (remote product-management senior listing (14-day)). Director PM for EMS patient charting software; remote (#LI-REMOTE); 7+ yrs R&D in software, 3+ leading teams; travel up to 25%. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "49f3cd7912cb",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -52842,13 +52848,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Clearwater Analytics (CWAN)",
   "title": "Senior Technical Product Manager - ALM for Insurance",
   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Senior-Technical-Product-Manager---ALM-for-Insurance_R12688",
   "apply_url": "",
-  "note": "Employer posting: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Senior-Technical-Product-Manager---ALM-for-Insurance_R12688 (Posted 2026-12-02 (employer); New York Office; unknown; $156,400 - $210,841 (Built In)). Listing that led here: https://www.builtinnyc.com/job/senior-technical-product-manager-alm-insurance/12745906. | Posted 2026-12-02 (builtin); New York, New York (hybrid); $156,400 - $210,841. Posted 2026-12-02 (Built In). Built In card 12745906 (builtinnyc.com hybrid product-management senior listing (30-day)). Senior technical PM for asset-liability management (insurance investment accounting SaaS); New York hybrid; 7+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Senior-Technical-Product-Manager---ALM-for-Insurance_R12688 (Posted 2026-12-02 (employer); New York Office; unknown; $156,400 - $210,841 (Built In)). Listing that led here: https://www.builtinnyc.com/job/senior-technical-product-manager-alm-insurance/12745906. | Posted 2026-12-02 (builtin); New York, New York (hybrid); $156,400 - $210,841. Posted 2026-12-02 (Built In). Built In card 12745906 (builtinnyc.com hybrid product-management senior listing (30-day)). Senior technical PM for asset-liability management (insurance investment accounting SaaS); New York hybrid; 7+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "4872112c3982",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -52858,13 +52864,13 @@
   "posted": "2026-12-02"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Clearwater Analytics (CWAN)",
   "title": "Principal Product Manager - Derivatives (Front & Middle Office)",
   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Principal-Product-Manager---Derivatives--Front---Middle-Office-_R12653",
   "apply_url": "",
-  "note": "Employer posting: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Principal-Product-Manager---Derivatives--Front---Middle-Office-_R12653 (Posted 2026-12-07 (employer); New York Office; unknown; $207,000 - $295,550). Listing that led here: https://builtin.com/job/principal-product-manager-derivatives-front-middle-office/13004843. | Posted 2026-12-09 (builtin); New York, New York (hybrid); $207,000 - $295,550. Posted 2026-12-09 (Built In). Built In card 13004843 (hybrid product-management expert-leader listing (14-day)). Principal PM, derivatives (front & middle office) at Clearwater Analytics; New York hybrid; $207K-$296K; 10+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Principal-Product-Manager---Derivatives--Front---Middle-Office-_R12653 (Posted 2026-12-07 (employer); New York Office; unknown; $207,000 - $295,550). Listing that led here: https://builtin.com/job/principal-product-manager-derivatives-front-middle-office/13004843. | Posted 2026-12-09 (builtin); New York, New York (hybrid); $207,000 - $295,550. Posted 2026-12-09 (Built In). Built In card 13004843 (hybrid product-management expert-leader listing (14-day)). Principal PM, derivatives (front & middle office) at Clearwater Analytics; New York hybrid; $207K-$296K; 10+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "d4ff9af54db5",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -52933,13 +52939,13 @@
   "listing_url": "https://builtin.com/job/staff-product-manager-monetization/13146214"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "CoverMyMeds",
   "title": "Sr Product Manager, Pharmacy Network",
   "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Sr-Product-Manager--Pharmacy-Network_JR0158537-1",
   "apply_url": "",
-  "note": "Employer posting: https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Sr-Product-Manager--Pharmacy-Network_JR0158537-1 (Posted 2026-12-07 (employer); Columbus, OH / Remote; remote; $119,300 - $198,800). Listing that led here: https://builtin.com/job/sr-product-manager-pharmacy-network/13052025. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Columbus, Ohio; $119,300 - $198,800. Posted 2026-12-09 (Built In). Built In card 13052025 (remote product-management senior listing (14-day)). Sr PM, pharmacy network at CoverMyMeds (McKesson health-tech); remote US (Columbus, OH listed); pay max $198,800; 7+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Sr-Product-Manager--Pharmacy-Network_JR0158537-1 (Posted 2026-12-07 (employer); Columbus, OH / Remote; remote; $119,300 - $198,800). Listing that led here: https://builtin.com/job/sr-product-manager-pharmacy-network/13052025. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Columbus, Ohio; $119,300 - $198,800. Posted 2026-12-09 (Built In). Built In card 13052025 (remote product-management senior listing (14-day)). Sr PM, pharmacy network at CoverMyMeds (McKesson health-tech); remote US (Columbus, OH listed); pay max $198,800; 7+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "2a646f7a5bc6",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -53306,13 +53312,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "PwC",
   "title": "Tax Innovation - Product Management - Senior Manager",
   "url": "https://jobs.us.pwc.com/job/dallas/tax-innovation-product-management-senior-manager/932/94464275472",
   "apply_url": "",
-  "note": "Employer posting: https://jobs.us.pwc.com/job/dallas/tax-innovation-product-management-senior-manager/932/94464275472 (employer date not shown; Dallas / Chicago / Washington DC / New York; hybrid; $124,000 - $335,000 (Built In)). Listing that led here: https://builtin.com/job/tax-innovation-product-management-senior-manager/13085141. | Posted 2026-12-10 (builtin); New York, NY / Chicago / Dallas (hybrid; PwC offices); $124,000 - $335,000. Posted 2026-12-10 (Built In). Built In card 13085141 (hybrid product-management senior listing (14-day)). Senior Manager, product management for PwC Tax Innovation's internal software products; hybrid (Dallas / Chicago / New York among the listed offices); $124K-$335K; 7+ yrs - a product role, not client delivery. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "2026-12-14: New York hybrid is one of the listed locations; PwC's posting has no direct Workday link for the bot, so apply on PwC's site | Employer posting: https://jobs.us.pwc.com/job/dallas/tax-innovation-product-management-senior-manager/932/94464275472 (employer date not shown; Dallas / Chicago / Washington DC / New York; hybrid; $124,000 - $335,000 (Built In)). Listing that led here: https://builtin.com/job/tax-innovation-product-management-senior-manager/13085141. | Posted 2026-12-10 (builtin); New York, NY / Chicago / Dallas (hybrid; PwC offices); $124,000 - $335,000. Posted 2026-12-10 (Built In). Built In card 13085141 (hybrid product-management senior listing (14-day)). Senior Manager, product management for PwC Tax Innovation's internal software products; hybrid (Dallas / Chicago / New York among the listed offices); $124K-$335K; 7+ yrs - a product role, not client delivery. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "7753719e8aa2",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -53377,7 +53383,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Rocket",
   "title": "Senior Product Manager, Next Best Action",
@@ -53390,7 +53396,8 @@
    "2026-12-14T05:03:28Z"
   ],
   "listing_url": "https://builtin.com/job/senior-product-manager-next-best-action/12776564",
-  "posted": "2026-12-10"
+  "posted": "2026-12-10",
+  "dropped": "outside your areas: remote limited to Michigan (Workday posting, bot 2026-12-14)"
  },
  {
   "route": "apply_myself",
@@ -53533,13 +53540,13 @@
   "dropped": "2026-12-14T04:33Z: already applied: the same PingCAP role is in the ledger under the company name 'TiDB' (Greenhouse pingcap/jobs/4546054009)"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Unity",
   "title": "Senior Technical Product Manager, XR Graphics",
   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-Washington-USA/Senior-Technical-Product-Manager--XR-Graphics_JOBREQ-2616786",
   "apply_url": "",
-  "note": "Employer posting: https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-Washington-USA/Senior-Technical-Product-Manager--XR-Graphics_JOBREQ-2616786 (employer date not shown; Remote, Washington, USA; Remote, California, USA; remote; $153,400 - $211,000 (Built In; not on the careers list)). Listing that led here: https://builtin.com/job/senior-technical-product-manager-xr-graphics/13206630. | Posted 2026-12-12 (builtin); Remote (US) - Built In lists California / Washington, District of Columbia; $153,400 - $211,000. Posted 2026-12-12 (Built In). Built In card 13206630 (hybrid product-management senior listing (14-day)). Senior technical PM owning XR graphics on Unity's Platforms team; remote US; pay max $211K. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved; Unity asks you to consent to AI transcripts and summaries of your interviews - your call | Employer posting: https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-Washington-USA/Senior-Technical-Product-Manager--XR-Graphics_JOBREQ-2616786 (employer date not shown; Remote, Washington, USA; Remote, California, USA; remote; $153,400 - $211,000 (Built In; not on the careers list)). Listing that led here: https://builtin.com/job/senior-technical-product-manager-xr-graphics/13206630. | Posted 2026-12-12 (builtin); Remote (US) - Built In lists California / Washington, District of Columbia; $153,400 - $211,000. Posted 2026-12-12 (Built In). Built In card 13206630 (hybrid product-management senior listing (14-day)). Senior technical PM owning XR graphics on Unity's Platforms team; remote US; pay max $211K. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "2b5096604976",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -53578,7 +53585,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "WEX Inc.",
   "title": "Senior Manager, Product Management, Accounts & Services Products",
@@ -53591,7 +53598,8 @@
    "2026-12-14T05:03:28Z"
   ],
   "listing_url": "https://builtin.com/job/senior-manager-product-management-accounts-services-products/13205567",
-  "posted": "2026-12-11"
+  "posted": "2026-12-11",
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "apply_myself",
@@ -53772,13 +53780,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Snap Inc.",
   "title": "Staff Software Engineer, Core Infrastructure",
   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Staff-Software-Engineer--Core-Infrastructure_R0047764-1",
   "apply_url": "",
-  "note": "Employer posting: https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Staff-Software-Engineer--Core-Infrastructure_R0047764-1 (employer date not shown; Bellevue, WA / Los Angeles, CA / Sunnyvale, CA; unknown; $195,000 - $343,000 (Built In; not on the Snap feed)). Listing that led here: https://builtin.com/job/staff-software-engineer-core-infrastructure/13202032. | Posted 2026-12-11 (builtin); Sunnyvale, CA (hybrid; also Bellevue and other offices); $195,000 - $343,000. Posted 2026-12-11 (Built In). Built In card 13202032 (hybrid dev-engineering expert-leader listing (7-day)). Staff SWE, core infrastructure at Snap; Sunnyvale hybrid (also Bellevue and other offices); $195K-$343K; 9+ yrs (Snap hires through Workday). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "2026-12-14: pick Sunnyvale (Bay Area); Snap's Workday would not let the bot create an account or sign in today, so apply on Snap's site | Employer posting: https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Staff-Software-Engineer--Core-Infrastructure_R0047764-1 (employer date not shown; Bellevue, WA / Los Angeles, CA / Sunnyvale, CA; unknown; $195,000 - $343,000 (Built In; not on the Snap feed)). Listing that led here: https://builtin.com/job/staff-software-engineer-core-infrastructure/13202032. | Posted 2026-12-11 (builtin); Sunnyvale, CA (hybrid; also Bellevue and other offices); $195,000 - $343,000. Posted 2026-12-11 (Built In). Built In card 13202032 (hybrid dev-engineering expert-leader listing (7-day)). Staff SWE, core infrastructure at Snap; Sunnyvale hybrid (also Bellevue and other offices); $195K-$343K; 9+ yrs (Snap hires through Workday). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "c1dd472a2efa",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -55048,13 +55056,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "Group Director, Product Management - Global Fraud, Identity & Account Protection",
   "url": "https://careers.walmart.com/us/en/jobs/R-2525208",
   "apply_url": "",
-  "note": "Employer posting: https://careers.walmart.com/us/en/jobs/R-2525208 (employer date not shown; San Bruno, CA; Sunnyvale, CA; unknown; $254,000 - $481,000 (both locations)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2525208. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / San Bruno, CA, USA (Getro: onsite; bay area); $254,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2525208 (employer date not shown; San Bruno, CA; Sunnyvale, CA; unknown; $254,000 - $481,000 (both locations)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2525208. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / San Bruno, CA, USA (Getro: onsite; bay area); $254,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "8a5db79c9d71",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -55063,13 +55071,13 @@
   "listing_url": "https://careers.walmart.com/us/en/jobs/R-2525208"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "(USA) Senior Director, Product Management",
   "url": "https://careers.walmart.com/us/en/jobs/R-2634382",
   "apply_url": "",
-  "note": "Employer posting: https://careers.walmart.com/us/en/jobs/R-2634382 (employer date not shown; 809 11th Ave, Sunnyvale, CA 94089; unknown; $208,000 - $416,000). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2634382. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA (Getro: onsite; bay area); $208,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2634382 (employer date not shown; 809 11th Ave, Sunnyvale, CA 94089; unknown; $208,000 - $416,000). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2634382. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA (Getro: onsite; bay area); $208,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "e3d0380c1eeb",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -55078,13 +55086,13 @@
   "listing_url": "https://careers.walmart.com/us/en/jobs/R-2634382"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "Group Director, Product Management - Search & Discovery Experiences",
   "url": "https://careers.walmart.com/us/en/jobs/R-2684282",
   "apply_url": "",
-  "note": "Employer posting: https://careers.walmart.com/us/en/jobs/R-2684282 (employer date not shown; 809 11th Ave, Sunnyvale, CA 94089; unknown; $254,000 - $481,000). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2684282. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA (Getro: onsite; bay area); $254,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2684282 (employer date not shown; 809 11th Ave, Sunnyvale, CA 94089; unknown; $254,000 - $481,000). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2684282. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA (Getro: onsite; bay area); $254,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "e711542ce210",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -55093,13 +55101,13 @@
   "listing_url": "https://careers.walmart.com/us/en/jobs/R-2684282"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "(USA) Senior Director, Product Management - Offsite Ads",
   "url": "https://careers.walmart.com/us/en/jobs/R-2579054",
   "apply_url": "",
-  "note": "Employer posting: https://careers.walmart.com/us/en/jobs/R-2579054 (employer date not shown; Hoboken, NJ; Sunnyvale, CA; unknown; Sunnyvale $208,000 - $416,000 (Hoboken $192,000 - $384,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2579054. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / Hoboken, NJ, USA (Getro: onsite; bay area); $192,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2579054 (employer date not shown; Hoboken, NJ; Sunnyvale, CA; unknown; Sunnyvale $208,000 - $416,000 (Hoboken $192,000 - $384,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2579054. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / Hoboken, NJ, USA (Getro: onsite; bay area); $192,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "af477ad46288",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -55108,13 +55116,13 @@
   "listing_url": "https://careers.walmart.com/us/en/jobs/R-2579054"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Walmart",
   "title": "Group Director, Product Management - Last Mile Optimization & AI",
   "url": "https://careers.walmart.com/us/en/jobs/R-2511657",
   "apply_url": "",
-  "note": "Employer posting: https://careers.walmart.com/us/en/jobs/R-2511657 (employer date not shown; Sunnyvale, CA; San Bruno, CA; Bentonville, AR; unknown; San Bruno $254,000 - $481,000 (Bentonville $195,000 - $370,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2511657. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / San Bruno, CA, USA / Bentonville, AR, USA (Getro: onsite; bay area); $195,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2511657 (employer date not shown; Sunnyvale, CA; San Bruno, CA; Bentonville, AR; unknown; San Bruno $254,000 - $481,000 (Bentonville $195,000 - $370,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2511657. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / San Bruno, CA, USA / Bentonville, AR, USA (Getro: onsite; bay area); $195,000 - $481,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "25133658d4bd",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -56395,13 +56403,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Fiserv",
   "title": "VP, Product Management, Retail",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278",
-  "note": "Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461 (Posted 2026-11-30 (employer); 415 N Mathilda Ave, Sunnyvale, CA 94085; unknown; $220,000 - $330,000 (Sunnyvale)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $220,000 - $330,000. Posted 2026-12-02 (Dice / eFinancialCareers date; Fiserv's Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP of product management for Fiserv's retail commerce products (Clover); 12+ yrs PM. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Product leadership is in scope since 2026-12-13; dice.py's recruiter-account rule hid it. Dice listing: https://www.dice.com/job-detail/b53d6d19-caa5-430a-af1b-adbc88e487aa Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461 (Posted 2026-11-30 (employer); 415 N Mathilda Ave, Sunnyvale, CA 94085; unknown; $220,000 - $330,000 (Sunnyvale)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $220,000 - $330,000. Posted 2026-12-02 (Dice / eFinancialCareers date; Fiserv's Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP of product management for Fiserv's retail commerce products (Clover); 12+ yrs PM. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Product leadership is in scope since 2026-12-13; dice.py's recruiter-account rule hid it. Dice listing: https://www.dice.com/job-detail/b53d6d19-caa5-430a-af1b-adbc88e487aa Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
   "id": "5fafc61ce5ee",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -56411,13 +56419,13 @@
   "posted": "2026-11-30"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Fiserv",
   "title": "Director, Product Management, Card Not Present Payments",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346",
-  "note": "Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088 (Posted 2026-11-30 (employer); Sunnyvale, CA (415 N Mathilda Ave); unknown; $163,200 - $244,800). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $163,200 - $244,800. Posted 2026-12-02 (Dice / eFinancialCareers date; Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Director of PM for card-not-present / e-commerce payments (developer APIs, gateway); 8+ yrs PM incl. 5+ in CNP payments, 5+ yrs people management. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/5b52af84-51c8-40ef-8d10-daf150873e3f Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088 (Posted 2026-11-30 (employer); Sunnyvale, CA (415 N Mathilda Ave); unknown; $163,200 - $244,800). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $163,200 - $244,800. Posted 2026-12-02 (Dice / eFinancialCareers date; Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Director of PM for card-not-present / e-commerce payments (developer APIs, gateway); 8+ yrs PM incl. 5+ in CNP payments, 5+ yrs people management. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/5b52af84-51c8-40ef-8d10-daf150873e3f Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
   "id": "ef729be8260f",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -56514,13 +56522,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Duck Creek Technologies",
   "title": "Senior Manager, Agentic Operations Platform Engineering",
   "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Manager--Agentic-Operations-Platform-Engineering_REQID55255-1",
   "apply_url": "",
-  "note": "Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Manager--Agentic-Operations-Platform-Engineering_REQID55255-1 (employer date not shown; Bay Area, CA; hybrid; $162,000 - $231,000 (Built In card; not on the careers page)). Listing that led here: https://builtin.com/job/senior-manager-agentic-operations-platform-engineering/13194374. | Posted 2026-12-11 (builtin); San Francisco Bay Area, CA (hybrid; Built In lists Fremont / Oakland / Berkeley); $162,000 - $231,000 (Built In card). Posted 2026-12-11 (Built In). Built In card 13194374. Senior-manager-titled senior IC architect (no direct reports) for Duck Creek's agentic-AI operations platform (agent orchestration, APIs, connectors, reusable components); Duck Creek is P&C-insurance SaaS (software vendor, not an insurer); Bay Area hybrid; 6+ yrs + 3+ yrs senior technical leadership. Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b.",
+  "note": "Workday bot 2026-12-14: the employer's Workday account needs email verification and the verification email never arrived; sign in or create the account on their site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Manager--Agentic-Operations-Platform-Engineering_REQID55255-1 (employer date not shown; Bay Area, CA; hybrid; $162,000 - $231,000 (Built In card; not on the careers page)). Listing that led here: https://builtin.com/job/senior-manager-agentic-operations-platform-engineering/13194374. | Posted 2026-12-11 (builtin); San Francisco Bay Area, CA (hybrid; Built In lists Fremont / Oakland / Berkeley); $162,000 - $231,000 (Built In card). Posted 2026-12-11 (Built In). Built In card 13194374. Senior-manager-titled senior IC architect (no direct reports) for Duck Creek's agentic-AI operations platform (agent orchestration, APIs, connectors, reusable components); Duck Creek is P&C-insurance SaaS (software vendor, not an insurer); Bay Area hybrid; 6+ yrs + 3+ yrs senior technical leadership. Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b.",
   "id": "bfc30cd17b5b",
   "added": "2026-12-13T19:53:20Z",
   "sent": [
@@ -56928,13 +56936,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Comscore",
   "title": "Principal Product Manager - Creator & Social",
   "url": "https://comscore.wd5.myworkdayjobs.com/External/job/NY---NYC-Penn/Principal-Product-Manager---Creator---Social_REQ1778",
   "apply_url": "",
-  "note": "Posted 2026-12-07 (workday); New York, NY (hybrid: min 2 days in office); $170,000 - $190,000. workday. Req REQ1778. Posted 2026-12-07 per Teal. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-07 (workday); New York, NY (hybrid: min 2 days in office); $170,000 - $190,000. workday. Req REQ1778. Posted 2026-12-07 per Teal. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "4a60b69e17e7",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -56956,13 +56964,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Comscore",
   "title": "Principal Product Manager - Digital Audience Measurement",
   "url": "https://comscore.wd5.myworkdayjobs.com/External/job/NY---NYC-Penn/Principal-Product-Manager---Digital-Audience-Measurement_REQ1781",
   "apply_url": "",
-  "note": "Posted 2026-12-02 (workday); New York, NY (hybrid: min 2 days in office); $170,000 - $220,000. workday. Req REQ1781. Posted 2026-12-02 per Teal. Media measurement / data company. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-02 (workday); New York, NY (hybrid: min 2 days in office); $170,000 - $220,000. workday. Req REQ1781. Posted 2026-12-02 per Teal. Media measurement / data company. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "00c5a8a3ae28",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -56998,7 +57006,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "JLL",
   "title": "Staff Product Manager, AI Developer Platform",
@@ -57009,7 +57017,8 @@
   "added": "2026-12-13T19:55:22Z",
   "sent": [
    "2026-12-14T05:03:28Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "one_click",
@@ -57054,13 +57063,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Zillow",
   "title": "Senior Product Manager, Onboarding & Activation (Follow Up Boss)",
   "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager--Agent-CRM_P751746-2",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Remote (US, any of 50 states with limited exceptions); $144,100 - $242,300 (by location). workday. Req P751746-2 (URL slug says 'Agent CRM'; current title per Teal). Posted 2026-12-09 per Teal. 5+ years. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-09 (workday); Remote (US, any of 50 states with limited exceptions); $144,100 - $242,300 (by location). workday. Req P751746-2 (URL slug says 'Agent CRM'; current title per Teal). Posted 2026-12-09 per Teal. 5+ years. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "dd5526e5edbd",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -57068,13 +57077,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Samsung Electronics America",
   "title": "Sr Growth Product Manager, Digital Health",
   "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Sr-Growth-Product-Manager--Digital-Health_R122867",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Mountain View, CA; $180,000 - $215,000. workday. Req R122867. Posted 2026-12-09 per Teal. Growth PM for Samsung digital health software / subscriptions (not a device-marketing role); 8-10+ years. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-09 (workday); Mountain View, CA; $180,000 - $215,000. workday. Req R122867. Posted 2026-12-09 per Teal. Growth PM for Samsung digital health software / subscriptions (not a device-marketing role); 8-10+ years. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "71c13a1153da",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -57180,13 +57189,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Etsy",
   "title": "Senior Product Manager, Buyer Experience",
   "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Senior-Product-Manager--Buyer-Experience_JR6195-1",
   "apply_url": "",
-  "note": "Posted 2026-12-07 (workday); Brooklyn, NY (hybrid; commutable to Brooklyn office); $149,000 - $223,000. workday. Req JR6195-1 (different from the VC lane's Staff PM, Buyer Experience). Posted 2026-12-07 per Teal. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-07 (workday); Brooklyn, NY (hybrid; commutable to Brooklyn office); $149,000 - $223,000. workday. Req JR6195-1 (different from the VC lane's Staff PM, Buyer Experience). Posted 2026-12-07 per Teal. Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "e641e8d06d69",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -57304,13 +57313,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Workday",
   "title": "Product Manager, Technical",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Product-Manager--Technical_JR-0111213",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); Pleasanton, CA (Flex Work: ~50% in office); $140,000 - $210,000 (Pleasanton). workday. Req JR-0111213. Posted 2026-12-10 per Teal. Minimum 5 years of PM experience (plain PM title). Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
+  "note": "Workday bot 2026-12-14: the employer's Workday account needs email verification and the verification email never arrived; sign in or create the account on their site | Posted 2026-12-10 (workday); Pleasanton, CA (Flex Work: ~50% in office); $140,000 - $210,000 (Pleasanton). workday. Req JR-0111213. Posted 2026-12-10 per Teal. Minimum 5 years of PM experience (plain PM title). Source: product lane 20261213b. | Workday date is Teal's listing date: confirm the employer's posting date in the next morning Workday run (lookups) before the bot applies",
   "id": "8d24309f5ca5",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -57959,13 +57968,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Snap",
   "title": "Senior Manager, Software Engineering, ML Data Infrastructure",
   "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Software-Engineering--ML-Data-Infrastructure_R0047762-1",
   "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Software-Engineering--ML-Data-Infrastructure_R0047762-1",
-  "note": "Posted 2026-12-13 (workday); Sunnyvale, CA (on-site: 'default together', in office 4+ days a week; Bay Area); $276,000 - $414,000 (Zone A: CA, WA, NYC). Senior engineering manager for Snap's ML data infrastructure (streaming and batch: Flink, Kafka); 10+ yrs engineering + 4+ yrs management. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). The Workday id ends in '-1' (a copy of req R0047762), so it may be a re-post. Dice lists the employer as 'Snapchat'. Dice listing: https://www.dice.com/job-detail/1730623d-bcf2-4bfd-bffa-c37eadebec98 Snap before this file: 3 applied + 6 listed. Source: dice lane 20261214a.",
+  "note": "Workday bot 2026-12-14: could not create a Workday account or sign in on this employer's site; apply there yourself | Posted 2026-12-13 (workday); Sunnyvale, CA (on-site: 'default together', in office 4+ days a week; Bay Area); $276,000 - $414,000 (Zone A: CA, WA, NYC). Senior engineering manager for Snap's ML data infrastructure (streaming and batch: Flink, Kafka); 10+ yrs engineering + 4+ yrs management. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). The Workday id ends in '-1' (a copy of req R0047762), so it may be a re-post. Dice lists the employer as 'Snapchat'. Dice listing: https://www.dice.com/job-detail/1730623d-bcf2-4bfd-bffa-c37eadebec98 Snap before this file: 3 applied + 6 listed. Source: dice lane 20261214a.",
   "id": "7ed80e7fcab6",
   "added": "2026-12-14T02:17:45Z",
   "sent": [
@@ -57987,7 +57996,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "FIS",
   "title": "Engineer Principal, Software",
@@ -57998,7 +58007,8 @@
   "added": "2026-12-14T02:17:45Z",
   "sent": [
    "2026-12-14T05:03:28Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "apply_myself",
@@ -58028,13 +58038,13 @@
   "dropped": "2026-12-14T04:12Z: Workday posting is 'Remote - Illinois' (remote limited to one state), not remote US"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Bio-Techne",
   "title": "Software Engineer, AI & ML Platforms",
   "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Software-Engineer--AI---ML-Platforms_JR102356",
   "apply_url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Software-Engineer--AI---ML-Platforms_JR102356",
-  "note": "Posted 2026-12-13 (workday); San Jose, CA (hybrid; Bay Area); $152,400 - $250,350. Unleveled title kept under the Bay Area rule (pay max $250K >= $180K; one unleveled role for Bio-Techne): cloud-native backend and AI services (LLM assistants, recommendations) for Bio-Techne's scientific software products; asks 3+ yrs (B.S.). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req JR102356. Dice listing: https://www.dice.com/job-detail/698bb987-9d4b-4865-bd5f-0aa980b6a4c9 Bio-Techne before this file: 0 applied + 0 listed. Source: dice lane 20261214a.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-13 (workday); San Jose, CA (hybrid; Bay Area); $152,400 - $250,350. Unleveled title kept under the Bay Area rule (pay max $250K >= $180K; one unleveled role for Bio-Techne): cloud-native backend and AI services (LLM assistants, recommendations) for Bio-Techne's scientific software products; asks 3+ yrs (B.S.). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req JR102356. Dice listing: https://www.dice.com/job-detail/698bb987-9d4b-4865-bd5f-0aa980b6a4c9 Bio-Techne before this file: 0 applied + 0 listed. Source: dice lane 20261214a.",
   "id": "062da478af9b",
   "added": "2026-12-14T02:17:45Z",
   "sent": [
@@ -58305,7 +58315,7 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Guardant Health",
   "title": "Senior Customer Experience (CX) Product Manager",
@@ -58316,7 +58326,8 @@
   "added": "2026-12-14T02:26:17Z",
   "sent": [
    "2026-12-14T05:03:28Z"
-  ]
+  ],
+  "dropped": "closed (Workday bot 2026-12-14: job closed / no Apply button)"
  },
  {
   "route": "apply_myself",
@@ -58403,13 +58414,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "OneDigital",
   "title": "Group Product Manager - Remote",
   "url": "https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Remote/Group-Product-Manager---Remote_R9753",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (workday); Remote (US); $160,000 - $190,000. Req R9753. OneDigital (employee benefits, HR and retirement services; a brokerage, not an insurer). Found on Teal (tealhq.com product-manager listings), resolved to the employer's posting; the date is the one Teal shows from the employer's feed (day precision), not re-checked on Workday (no Workday requests this run). Product lane 2026-12-14a. Source: product lane 20261214a.",
+  "note": "Workday bot 2026-12-14: draft saved; questions only you can answer: Why are you interested in this opportunity?; Please indicate which license(s) you currently hold. | Posted 2026-12-03 (workday); Remote (US); $160,000 - $190,000. Req R9753. OneDigital (employee benefits, HR and retirement services; a brokerage, not an insurer). Found on Teal (tealhq.com product-manager listings), resolved to the employer's posting; the date is the one Teal shows from the employer's feed (day precision), not re-checked on Workday (no Workday requests this run). Product lane 2026-12-14a. Source: product lane 20261214a.",
   "id": "b3548c115e76",
   "added": "2026-12-14T02:26:17Z",
   "sent": [

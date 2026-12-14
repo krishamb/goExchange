@@ -845,3 +845,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   challenge (HTTP 403). Paused to 2026-12-15T14:05Z (24 h stop rule). The Greenhouse bot submits through this host and apply.py
   does not read blocks.json, so do not launch Greenhouse bot runs before then; Greenhouse finds wait in bot_hold. Never try
   to get past the challenge. Use boards-api (paused to 2026-12-15T13:13Z) for listings, not board-page scraping.
+- 2026-12-14 Monday Workday run (wd_batch_1214c, 43 roles, 15:33-17:54Z): 3 submitted (Vialto Senior PM, Alkami x2); 19 stopped
+  only at a terms / consent box: 7 left unanswered by the ATTEST guard (OneSource Virtual x2, Fiserv x2, CoverMyMeds/McKesson, ZOLL,
+  Mastercard) and 12 where the bot's ACK_TC rule ticked a plain terms box but I declined at review, because the applicant was told
+  on Dec 13 that the bots do not tick consent boxes and has not answered whether they may (Exelixis, Clearwater x2, Comscore x2,
+  Etsy, Agilent, Zillow, Samsung, Uniphore, Bio-Techne; Capital One also had the outside-business question). Unity declined (AI
+  interview-transcript consent). Applicant-only questions: Comcast (salary, ever applied), GSK (two why questions), OneDigital
+  (why + licenses), Nike (immigration status list). 9 closed; Relativity Senior (Illinois) and Rocket (Michigan) out of area;
+  Duck Creek Sr Director is Bay Area but its account verification email never arrived (also Workday Inc.); Commerce and Snap:
+  account creation failed. Vialto's privacy-policy acknowledgement was approved (a privacy notice, not a terms consent).
+  No Workday lookups today: the 14 held rows without direct links all end at applicant-only steps (Walmart attestation x5,
+  Capital One outside-business x2, GM certification, Barclays IB-NY x2, Snap account, PwC no Workday link, Guidewire paused).
+- apply.py: questions asking whether the applicant would CONTINUE an outside business / second job while employed are left
+  for the applicant (None rule before the outside-business rules); Hyperion AI is the applicant's current company.
