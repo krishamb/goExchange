@@ -58944,5 +58944,101 @@
   "id": "2dc8564079fd",
   "added": "2026-12-14T19:18:22Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Distyl",
+  "title": "Head of AI Platform Engineering",
+  "url": "https://jobs.ashbyhq.com/Distyl/271310ae-d4b9-47af-b4ef-7705895237f4",
+  "apply_url": "https://jobs.ashbyhq.com/Distyl/271310ae-d4b9-47af-b4ef-7705895237f4/application",
+  "note": "Posted 2026-12-14 (Ashby publishedAt 2026-12-14T14:28Z, a1214q sweep) (ashby); San Francisco / New York (Hybrid); $300K - $400K + equity. Posted 2026-12-14. Head of Platform & Infra: builds and leads the team behind Distyl's agentic platform and developer tooling. Known Ashby board (distyl); not yet in rows.json (posted after the morning sweeps). Distyl: 3 prior applications + 2 listed. Source: leadership lane 20261214c.",
+  "id": "44ab54802050",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Redesign Health",
+  "title": "VP of Embedded Transformation Engineering",
+  "url": "https://jobs.ashbyhq.com/Redesign%20Health/e02ed015-eeca-47d9-b967-1ad26521e792",
+  "apply_url": "https://jobs.ashbyhq.com/Redesign%20Health/e02ed015-eeca-47d9-b967-1ad26521e792/application",
+  "note": "Posted 2026-12-01 (Ashby publishedAt, a1214q sweep) (ashby); New York (Hybrid; Redesign Health is based in New York); not stated. Posted 2026-12-01. VP leading the engineers who build production systems inside partner health-system organizations (forward-deployed style engineering leadership; works with the Transformation org that owns the customer relationship). Location field is just 'Redesign Health' with workplace Hybrid, which is why the hourly sweep dropped it; the posting says the company is based in New York. Sibling 'VP of Product and Engineering' is already listed. Source: leadership lane 20261214c.",
+  "id": "3577c1504a32",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "NetApp",
+  "title": "Sr Director, Product Mgmt",
+  "url": "https://careers.netapp.com/job/san-jose/sr-director-product-mgmt/27600/104504761488",
+  "apply_url": "",
+  "note": "Posted 2026-12-12 (NetApp careers JSON-LD datePosted) (successfactors); San Jose, CA (Hybrid); $345,000 - $370,000. Posted 2026-12-12. Senior Director of Product Management, San Jose; NetApp describes its roles as hybrid. Apply link: jobs.netapp.com/job/San-Jose-Sr-Director%2C-Product-Mgmt-CA-95128/1458086900/ (SAP SuccessFactors, ReqID 137345). NetApp: 3 applied + 4 listed = 7 before this row. Source: leadership lane 20261214c.",
+  "id": "59be51dc24e8",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "GitHub",
+  "title": "Principal Engineering Manager, Git Systems",
+  "url": "https://githubinc.jibeapply.com/jobs/9516?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-11 (GitHub careers posted_date 2026-12-11T23:25Z) (icims); Remote, United States; $165,000 - $437,700. Posted 2026-12-11. Git Systems Engineering team (runs github.com's Git storage), Platform and Enterprise org; 11+ years asked. Apply link: careers-githubinc.icims.com/jobs/9516 (iCIMS, needs an account; no bot). GitHub: 1 prior application. Source: leadership lane 20261214c.",
+  "id": "522119c41896",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "GitHub",
+  "title": "Principal Engineering Manager",
+  "url": "https://githubinc.jibeapply.com/jobs/8625?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (GitHub careers posted_date 2026-12-03T17:40Z) (icims); Remote, United States; $165,000 - $437,700. Posted 2026-12-03. US-Remote; 11+ years asked. Apply link: careers-githubinc.icims.com/jobs/8625 (iCIMS). Source: leadership lane 20261214c.",
+  "id": "52730b941b21",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Mindbody",
+  "title": "Manager, Software Engineering",
+  "url": "https://co.mindbodyonline.com/careers/opportunities/0cc83319-5cf6-4fb3-9fdb-3877df43c950",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (employer page JSON-LD datePosted) (other); United States - Remote; $164,250 - $219,000. Posted 2026-12-10. Mindbody / ClassPass (Playlist); engineering manager, 3+ years managing a team of 6+; apply on the employer page. Found via a Getro VC board (listed there as ClassPass). Source: leadership lane 20261214c.",
+  "id": "6ab212aa7552",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "GitHub",
+  "title": "Staff Product Manager, Copilot Agents",
+  "url": "https://githubinc.jibeapply.com/jobs/8955?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (GitHub careers posted_date 2026-12-07T20:57Z) (icims); Remote, United States; $144,600 - $383,500. Posted 2026-12-07. Product management (in scope since 2026-12-13); 8+ years asked. Apply link: careers-githubinc.icims.com/jobs/8955 (iCIMS). Source: leadership lane 20261214c.",
+  "id": "7c129dcd265a",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "GitHub",
+  "title": "Staff Product Manager, Metrics & Insights",
+  "url": "https://githubinc.jibeapply.com/jobs/8823?lang=en-us",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (GitHub careers posted_date 2026-12-03T18:55Z) (icims); Remote, United States; $144,600 - $383,500. Posted 2026-12-03. Product management; 8+ years asked. Apply link: careers-githubinc.icims.com/jobs/8823 (iCIMS). Source: leadership lane 20261214c.",
+  "id": "60e4e3da6e83",
+  "added": "2026-12-14T19:25:21Z",
+  "sent": []
  }
 ]

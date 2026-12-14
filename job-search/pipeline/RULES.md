@@ -858,3 +858,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Capital One outside-business x2, GM certification, Barclays IB-NY x2, Snap account, PwC no Workday link, Guidewire paused).
 - apply.py: questions asking whether the applicant would CONTINUE an outside business / second job while employed are left
   for the applicant (None rule before the outside-business rules); Hyperion AI is the applicant's current company.
+- 2026-12-14 leadership lane notes: GitHub's careers API (githubinc.jibeapply.com/api/jobs?sortBy=posted_date&descending=true&limit=100,
+  same API for Docusign / AMD / Rivian) lists every job with date, US-Remote tag and pay; no sweep reads it yet (iCIMS apply needs an
+  account, so rows are apply_myself). Redesign Health's Ashby location field is just "Redesign Health", so the hourly sweep drops
+  its roles on location (NY-based, hybrid). jobs.workable.com 429 (paused 24 h by the lane).
