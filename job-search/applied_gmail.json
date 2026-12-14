@@ -31815,10 +31815,11 @@
    "dates": [
     "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Principal Software AI Engineer - Integrations",
-    "Principal Software AI Engineer - Identity Access Management"
+    "Principal Software AI Engineer - Identity Access Management",
+    "Product Manager"
    ],
    "note": "Lever confirmation 2026-12-13 08:01Z (applied from the applicant's Chrome page); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -32814,6 +32815,16 @@
     "Python AI Tools Engineer with Generative AI & Telehealth Video Experience"
    ],
    "note": "applied by the applicant (confirmation email 2026-12-14 ~04:00Z UTC = Dec 13 PT)"
+  },
+  "chownow": {
+   "name": "ChowNow",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager, Platform"
+   ]
   }
  }
 }
