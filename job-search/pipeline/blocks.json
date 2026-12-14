@@ -250,10 +250,10 @@
   "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://careers.guidewire.com/jobs?keywords=HazardHub"
  },
  "www.therealreal.com": {
-  "until": 1796805323.3476732,
+  "until": 1797308603.078526,
   "code": 403,
-  "at": "2026-12-08T08:35:23Z",
-  "by": "research lane (ext_apply) 2026-12-08"
+  "at": "2026-12-14T04:23:23Z",
+  "note": "resolve lane 4 20261214b (Built In rows -> employer postings): 403 on https://www.therealreal.com/careers"
  },
  "therealreal.com": {
   "until": 1796805323.3476737,
@@ -268,10 +268,10 @@
   "note": "product lane 20261213a (product / leadership roles): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=product%20manager&location=San%20Francisco%2C%20California%2C%20United%20States&s"
  },
  "search-careers.gm.com": {
-  "until": 1796805323.3476744,
+  "until": 1797308467,
   "code": 403,
-  "at": "2026-12-08T08:35:23Z",
-  "by": "research lane (ext_apply) 2026-12-08"
+  "at": "2026-12-14T04:21:07Z",
+  "note": "resolver lane 3 20261214b: 403 on https://search-careers.gm.com/en/jobs/jr-202612480/senior-software-engineer-virtual-cloud-platform/"
  },
  "purpose.jobs": {
   "until": 1796805323.3476758,
@@ -823,5 +823,11 @@
   "code": 403,
   "at": "2026-12-14T04:19:45Z",
   "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.micron.com/api/apply/v2/jobs?domain=micron.com&query=ITP%20AI%20Data%20Platform&num=10"
+ },
+ "careers.leidos.com": {
+  "until": 1797308461.09911,
+  "code": 403,
+  "at": "2026-12-14T04:21:01Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.leidos.com/search-jobs/Lead%20Full%20Stack%20Software%20Developer"
  }
 }
