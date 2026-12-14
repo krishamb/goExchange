@@ -776,3 +776,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - The session's permission check refused a retry batch carrying per-row "answers" overrides (ngrok "do you live in one
   of these hiring states" = Yes for California; Juul "21+" = Yes); both rows are on Apply Myself and the applicant was
   asked whether to retry. Do not re-run that retry without the applicant's answer.
+- 2026-12-14 01:00Z: pipeline/am_match.py [days] automates the 2026-12-13 offline match of Apply Myself listing rows
+  (Built In / LinkedIn / feeds / no site) against the newest saved sweeps and prints every in-window employer posting
+  with location, work mode, pay and warning words for review. Run it after every full Greenhouse sweep (and after any
+  large board addition): harvest.py drops a Greenhouse posting as "same role already queued / listed" when the role is
+  already on the Apply Myself list from Built In, so without this pass those roles never reach the bot. Rows already
+  reviewed and left on Apply Myself reappear in its output; check the row note before routing.
