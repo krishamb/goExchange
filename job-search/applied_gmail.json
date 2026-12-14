@@ -32851,6 +32851,16 @@
    "roles": [
     "Senior / Principal Product Manager"
    ]
+  },
+  "coursera": {
+   "name": "Coursera",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager, Monetization"
+   ]
   }
  }
 }
