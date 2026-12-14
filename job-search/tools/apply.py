@@ -143,6 +143,7 @@ TEXT_RULES=[
  (r"highest (level of )?(education|schooling|school|degree)|level of education|education (level )?(you )?(completed|attained|achieved)|highest (degree|qualification)", "Bachelor of Engineering, Computer Science and Engineering (University of Madras)"),   # same facts as the 'degree / field of study' rule
  (r"earliest (date )?(that )?you (can|could) (begin|start|join)|earliest you can (begin|start)|how much notice do you need", "Immediately (available to start right away)"),   # the applicant's start answer; placed before the current-employer rule, which 'if you're currently working' would otherwise hit
  (r"(current |your )?work authori[sz]ation( status)?|(what is your )?(employment|work) eligibility( status)?", "Authorized to work in the United States; no visa sponsorship required now or in the future"),
+ (r"legally (authori[sz]ed|eligible) to work( for any employer)?( in (this|the) country| in the (u\.?s\.?|united states))?\??$", "Yes - authorized to work in the United States for any employer; no visa sponsorship needed"),   # 2026-12-14 Coursera: the same fact as the work-authorization rules, asked as a free-text field
  (r"preferred (work )?shifts?|shift preference|which shifts?", "Standard business hours, Pacific time (flexible for global teams)"),
  (r"(additional|other) languages?|languages? (other than|besides|in addition to) english", "Tamil, Hindi"),   # applicant (commit 96d1bfc): English, Tamil and Hindi; Baldwin (Oct 23) "Please list any additional languages you speak." had got "English (fluent)" from the rule below
  (r"languages? (that )?you speak|spoken languages|languages? spoken|what languages do you speak", "English (fluent)"),
@@ -788,6 +789,7 @@ CHOICE_RULES=[
  (r"cpa license", ["No","no"]),
  (r"(related to|friends employed by) .{0,80}(blue cross|subsidiar)|related to a .{0,40}(partner or employee)|relatives have direct or indirect interests", ["No","no"]),
  (r"currently authorized for employment in the united states|legally (authorized|eligible) to work", ["Yes","yes","I am authorized to work in the United States for any employer","Authorized to work in the United States for any employer","Yes, I am authorized"]),
+ (r"(currently |presently )?(resid(e|ing)|liv(e|ing)) in (this|the) country|resident of (this|the) country", ["Yes","yes"]),   # 2026-12-14 Coursera: US resident (country of residence = United States, rule above); bots apply only to US roles
  (r"willing to travel", ["Yes","yes"]),
  (r"comply with federal law to provide proof of (your )?(ability|eligibility)", ["Yes","yes"]),
  (r"how many years of (work |professional |relevant )?experience do you have (related|relevant) to this (position|role|job)", ["More than 5 years","More than 10 years","10+ years","5+ years","Over 5 years"]),   # Mayo: 20+ years in software / data platforms
