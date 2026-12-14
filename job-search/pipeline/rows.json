@@ -58932,5 +58932,17 @@
   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering",
   "note": "Posted 2026-12-13 (wwr); remote (US); pay not stated. Pinterest already has 11 applications in the last 45 days and the bot stops at 10 per company, so this one is yours to send if you want it (pinterestcareers.com). Source: hourly feeds 2026-12-14 14:04Z.",
   "id": "5d5567542c83"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Leidos",
+  "title": "Lead Forward Deployed Engineer",
+  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
+  "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
+  "note": "Leidos requires US citizenship (no clearance stated): only you can confirm that, so apply yourself; Dice's date 2026-12-14, req R-00199016-1 may be a re-post. | Posted 2026-12-14 (workday); Remote (US) ('We are fully remote and distributed'; prefers candidates near Reston, VA; must be able to travel); $111,150 - $200,925. Lead forward deployed engineer deploying AI / LLM solutions with Leidos's customers (8+ yrs software / solutions engineering incl. 3+ yrs deploying AI or LLM solutions); US citizenship required, no clearance stated. FDE titles are in (RULES.md titles). Workday-hosted: no Workday requests today (lane brief), so the Workday posting date is not checked; the date is Dice's (Dice imports run 1-2 days behind employer dates and sometimes re-date older postings). Workday req R-00199016-1 (the '-1' suffix marks a copied requisition, so it may be a re-post). careers.leidos.com is paused in blocks.json; the link above is Leidos's own Workday posting read from the Dice page. Dice listing: https://www.dice.com/job-detail/944124c8-3b0c-4194-98d5-a83277f02485 Leidos before this file: 2 applied + 2 listed. Source: dice lane 20261214c.",
+  "id": "2dc8564079fd",
+  "added": "2026-12-14T19:18:22Z",
+  "sent": []
  }
 ]

@@ -836,5 +836,11 @@
   "code": 403,
   "at": "2026-12-14T14:05Z",
   "why": "Cloudflare 'Just a moment...' challenge (HTTP 403) on a plain page fetch of job-boards.greenhouse.io/pinterest; the Greenhouse bot submits through this host, so no Greenhouse bot runs until the pause ends (apply.py does not read blocks.json: check by hand)"
+ },
+ "jobs.workable.com": {
+  "until": 1797361433.6963902,
+  "code": 429,
+  "at": "2026-12-14T19:03:53Z",
+  "note": "leadership lane 20261214c: 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20engineering&location=United%20States"
  }
 }
