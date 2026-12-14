@@ -1,6 +1,6 @@
 {
  "note": "Companies the applicant is interviewing with (or interviewed with): never apply to them again. Applicant 2026-10-31: 'Do not apply to payjoy, openteams, any other company I am interviewing.' Read by the scratchpad gates (gates.allow) that every sweep, bot queue and applicant file passes through. Built from the applicant's Gmail calendar invitations, reminders and interview-scheduling emails (last 60 days); add new interviews at every check-in.",
- "updated": "2026-12-14T11:58Z",
+ "updated": "2026-12-14T16:00Z",
  "companies": [
   {
    "company": "PayJoy",
@@ -386,7 +386,7 @@
     "Sapience AI"
    ],
    "since": "2026-12-10",
-   "evidence": "interview invitation (Head of Engineering): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-10 7:15 PM PT); the applicant picks the times.; 2026-12-10 ~10:5x PM PT: the applicant replied to the recruiter's availability email.; 2026-12-11 8:40 AM PT: interview CONFIRMED for Fri 2026-12-11 12:00-12:15 PM PT (Head of Engineering, 15-minute recruiter screen; calendar invite sent; the recruiter asked for a reply confirming receipt)",
+   "evidence": "interview invitation (Head of Engineering): the recruiter asked for interview availability via a Greenhouse availability link (email 2026-12-10 7:15 PM PT); the applicant picks the times.; 2026-12-10 ~10:5x PM PT: the applicant replied to the recruiter's availability email.; 2026-12-11 8:40 AM PT: interview CONFIRMED for Fri 2026-12-11 12:00-12:15 PM PT (Head of Engineering, 15-minute recruiter screen; calendar invite sent; the recruiter asked for a reply confirming receipt); Dec 14 (7:29 AM PT): the recruiter apologized for the delay (family emergency) and asked for availability Mon-Wed, 11 AM-4 PM CST (9 AM-2 PM PT); the applicant needs to reply",
    "next": "2026-12-11 12:00-12:15 PM PT recruiter screen"
   },
   {
