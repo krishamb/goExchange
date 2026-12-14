@@ -24,7 +24,7 @@ API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "ht
 GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": float(os.environ.get("YC_GH_GAP", "6.0"))}   # YC_GH_GAP=10 after a full Greenhouse sweep (2026-12-09 429)
 CAP = int(os.environ.get("YC_MAX_PROBES", "0"))   # 2026-12-10: stop each host after this many probes this run (0 = no cap); the rest stay for the next run
 ORDER = ["ashby", "lever", "greenhouse"]
-lock = threading.Lock()
+lock = threading.RLock()   # 2026-12-14: reentrant, like harvest.py (a nested pause() under the lock must not freeze the run)
 
 def blocked(h):
     try: return time.time() < float((json.load(open(BLK)).get(h) or {}).get("until") or 0)
