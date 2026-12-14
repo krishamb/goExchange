@@ -24596,13 +24596,15 @@
    "dates": [
     "2026-10-29",
     "2026-11-04",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Director, Software Engineering - Contract Intelligence",
     "Staff Software Engineer - Cloud Services",
-    "Staff Data Engineer"
+    "Staff Data Engineer",
+    "Product Manager, Procurement Integrations"
    ]
   },
   "payjoy": {
@@ -32824,6 +32826,16 @@
    "count": 1,
    "roles": [
     "Senior Product Manager, Platform"
+   ]
+  },
+  "bellese": {
+   "name": "Bellese",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Product Manager"
    ]
   }
  }

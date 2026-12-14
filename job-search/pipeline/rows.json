@@ -18165,7 +18165,8 @@
   "employer_posted": "",
   "open_check": "unknown",
   "fresh_note": "LinkedIn row (LinkedIn not requested). MrBeast's Greenhouse board (mrbeastyoutube, 79 open jobs via boards-api 07:18Z) lists no Director of Engineering; earlier Director of Engineering postings (e.g. job 5841363004, Bay Area, $275K - $350K) are gone. It may be LinkedIn-only, unlisted or closed. URL is the employer board; date unknown.",
-  "listing_url": "https://www.linkedin.com/jobs/view/4497833238"
+  "listing_url": "https://www.linkedin.com/jobs/view/4497833238",
+  "dropped": "2026-12-14T05:59Z: closed (job 5841363004 is not on MrBeast's Greenhouse board mrbeastyoutube in the 05:59Z read; its Principal Software Engineer role is queued instead)"
  },
  {
   "route": "apply_myself",
