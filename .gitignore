@@ -1,2 +1,3 @@
 job-search/tools/out/
 __pycache__/
+job-search/pipeline/*.lock
