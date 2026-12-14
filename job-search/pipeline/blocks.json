@@ -727,5 +727,11 @@
   "code": 403,
   "at": "2026-12-14T04:11:16Z",
   "note": "resolver lane 5 20261214b: 403 on https://www.uber.com/global/en/careers/list/155149/"
+ },
+ "careers.thomsonreuters.com": {
+  "until": 1797307950,
+  "code": 429,
+  "at": "2026-12-14T04:12:30Z",
+  "note": "resolver lane 3 20261214b: 429 on https://careers.thomsonreuters.com/us/en/search-results?keywords=Model%20Inference%20Engineering"
  }
 }

@@ -56875,13 +56875,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Premier, Inc.",
   "title": "Vice President, Data Platform Engineering",
   "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Vice-President--Data-Platform-Engineering_R0008656",
   "apply_url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Vice-President--Data-Platform-Engineering_R0008656",
-  "note": "Posted 2026-12-13 (workday); Remote (US) ('Working Conditions: Remote'; travel 21-40% within the US); $205,000 - $380,000. VP of data platform engineering at Premier (healthcare data / group purchasing; Charlotte NC HQ): enterprise data platform strategy, data architecture and engineering; 12+ yrs. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req R0008656. Dice listing: https://www.dice.com/job-detail/6a8568f6-ce62-4380-92be-828ca496280c Premier, Inc. before this file: 0 applied + 0 listed. Source: dice lane 20261214a.",
+  "note": "Posted 2026-12-13 (workday); Remote (US) ('Working Conditions: Remote'; travel 21-40% within the US); $205,000 - $380,000. VP of data platform engineering at Premier (healthcare data / group purchasing; Charlotte NC HQ): enterprise data platform strategy, data architecture and engineering; 12+ yrs. Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req R0008656. Dice listing: https://www.dice.com/job-detail/6a8568f6-ce62-4380-92be-828ca496280c Premier, Inc. before this file: 0 applied + 0 listed. Source: dice lane 20261214a. | Workday bot 2026-12-14: every answer filled and saved; the last page has a required 'Yes, I have read and consent to the terms and conditions' box, which the bot never ticks for you: open Premier's Workday, tick it and submit.",
   "id": "3a016363cd47",
   "added": "2026-12-14T02:17:45Z",
   "sent": []
@@ -56944,7 +56944,8 @@
   "note": "Posted 2026-12-13 (workday); Remote (US) ('This position is fully remote'; listed in Illinois); not stated. Lead (IC) backend engineer for Omni Identity / Customer 360 / audience and profile services, APIs and event-driven integrations; 6+ yrs software + 2+ yrs as a lead (customer identity resolution, not a security role; dice.py's title rule had dropped it on the word 'Identity'). Workday-hosted: no Workday requests tonight (lane brief), so the Workday posting date is not checked; the date is Dice's (its ~22:00Z 2026-12-13 feed import, which ran 1-2 days behind the employer date for the AMD and Rivian roles checked in this lane). Workday req R26745. The 2026-12-12 Workday run moved an earlier Crate and Barrel application to Apply Myself (authorization statement on the last page). Dice listing: https://www.dice.com/job-detail/ed3b33d5-2861-41ff-b639-65a40bb3665d Crate and Barrel before this file: 0 applied + 1 listed. Source: dice lane 20261214a.",
   "id": "a809edc41709",
   "added": "2026-12-14T02:17:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:12Z: Workday posting is 'Remote - Illinois' (remote limited to one state), not remote US"
  },
  {
   "route": "bot_hold",
