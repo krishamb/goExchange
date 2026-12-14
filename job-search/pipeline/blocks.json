@@ -244,10 +244,10 @@
   "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://jobs.marathonpetroleum.com/search/?createNewAlert=false&q=Product+Engineering+Director (MPC careers search)"
  },
  "www.guidewire.com": {
-  "until": 1797307724.7973099,
+  "until": 1797308386.268998,
   "code": 429,
-  "at": "2026-12-14T04:08:44Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352"
+  "at": "2026-12-14T04:19:46Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://careers.guidewire.com/jobs?keywords=HazardHub"
  },
  "www.therealreal.com": {
   "until": 1796805323.3476732,
@@ -787,5 +787,41 @@
   "code": 403,
   "at": "2026-12-14T04:16:58Z",
   "note": "resolver lane 2 20261214b: 403 on https://www.homeaglow.com/careers"
+ },
+ "jobs.circana.com": {
+  "until": 1797308303,
+  "code": 403,
+  "at": "2026-12-14T04:18:23Z",
+  "note": "resolver lane 2 20261214b: 403 on https://jobs.circana.com/api/apply/v2/jobs?domain=circana.com&query=Senior%20Director%20Software%20Engineering"
+ },
+ "www.niche.com": {
+  "until": 1797308320.7659395,
+  "code": 403,
+  "at": "2026-12-14T04:18:40Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.niche.com/about/careers/"
+ },
+ "www.modmed.com": {
+  "until": 1797308324.711069,
+  "code": 403,
+  "at": "2026-12-14T04:18:44Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://www.modmed.com/careers/"
+ },
+ "newfold.com": {
+  "until": 1797308364,
+  "code": 403,
+  "at": "2026-12-14T04:19:24Z",
+  "note": "resolver lane 3 20261214b: 403 on https://newfold.com/careers"
+ },
+ "www.thryv.com": {
+  "until": 1797308364,
+  "code": 403,
+  "at": "2026-12-14T04:19:24Z",
+  "note": "resolver lane 3 20261214b: 403 on https://www.thryv.com/careers/"
+ },
+ "careers.micron.com": {
+  "until": 1797308385.6575263,
+  "code": 403,
+  "at": "2026-12-14T04:19:45Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.micron.com/api/apply/v2/jobs?domain=micron.com&query=ITP%20AI%20Data%20Platform&num=10"
  }
 }

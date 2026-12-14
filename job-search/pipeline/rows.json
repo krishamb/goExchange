@@ -57731,5 +57731,17 @@
   "added": "2026-12-14T03:02:09Z",
   "sent": [],
   "dropped": "frontier lab (finance roles only)"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cisco",
+  "title": "Principal Software Engineer, AI Defense (Hybrid)",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Principal-Software-Engineer--AI-Defense--Hybrid-_2027946",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (careers.cisco.com postedDate; requisition created 2026-10-21) (workday); Milpitas / San Jose, CA (hybrid, Bay Area; 'Hybrid role based out of Cisco's San Jose office'); $250,600 - $362,600 starting base (full range up to $416,900, Cisco's NYC-metro band). workday. Robust Intelligence (now Cisco AI Defense): the single best-fitting Cisco AI-security role (Cisco is at 9 of 10). Principal engineer and technical authority for AI Defense control / data planes, policy engines, runtime guardrails and MCP policy enforcement (Go / Python microservices on AWS / GCP, Kubernetes, Kafka); builds the security product, not a security-ops role. Min: BS + 15 yrs (MS + 12, PhD + 8), 5+ yrs in cybersecurity domains, LLM / agent production experience. No clearance language. Application window closes 2027-01-04. Req 2027946; Cisco job page https://careers.cisco.com/global/en/job/2027946. Alternatives NOT listed: Lead Backend Engineer, AI Defense (Hybrid) (req 2032802, posted 2026-12-04, $214.1K-$309.8K) is already a bot_hold row; Product Manager, AI Defense - Federal Classified Cloud (Remote/SF, req 2033552, posted 2026-12-11, $171.6K-$245K) needs U.S. citizenship and clearance eligibility for a classified program. gates.allow: ok (9 prior). Source: aiqs lane 20261214b (AI quality & security list).",
+  "id": "0a43c647d9b5",
+  "added": "2026-12-14T04:19:06Z",
+  "sent": []
  }
 ]
