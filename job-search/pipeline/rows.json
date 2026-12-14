@@ -37515,7 +37515,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-09-23 (Built In re-dated it): older than 14 days"
  },
  {
   "route": "apply_myself",
@@ -47570,7 +47571,8 @@
   "sent": [
    "2026-12-12T20:15:30Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-06-05: older than 14 days"
  },
  {
   "route": "apply_myself",
@@ -47980,7 +47982,8 @@
   "sent": [
    "2026-12-12T20:15:30Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-11-02: older than 14 days"
  },
  {
   "route": "apply_myself",
@@ -51991,7 +51994,8 @@
   "note": "Posted 2026-12-08 (builtin); Remote (US); $220,000 - $320,000. Posted 2026-12-08 (Built In). Built In card 12961018 (hybrid product-management expert-leader listing (14-day)). Head of Product for Payoneer's digital bank / stablecoin product; remote US; 10+ yrs PM incl. 5+ in payments / banking / digital assets. Employer board known in boards.json: greenhouse payoneer (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "623255137680",
   "added": "2026-12-13T08:50:09Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: not on Payoneer's Greenhouse board in the 2026-12-14 03:30Z sweep: closed"
  },
  {
   "route": "apply_myself",
@@ -52185,7 +52189,8 @@
   "note": "Posted 2026-12-09 (builtin); Remote (US); $242,300 - $290,700. Posted 2026-12-09 (Built In). Built In card 13004912 (hybrid product-management senior listing (14-day)). Staff PM leading Addie (AI assistant) and its agent platform at Babylist; remote-first (US / Canada); $242K-$291K. Employer board known in boards.json: greenhouse babylist (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "bf55e246358d",
   "added": "2026-12-13T08:50:09Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: employer's posting is Canada-only"
  },
  {
   "route": "apply_myself",
@@ -52356,25 +52361,25 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "builtin",
   "company": "Genius Sports",
   "title": "Staff Product Manager, Story Engine",
   "url": "https://builtin.com/job/staff-product-manager-story-engine/13003114",
   "apply_url": "",
-  "note": "Posted 2026-12-08 (builtin); New York, New York (hybrid); $200,000 - $270,000. Posted 2026-12-08 (Built In). Built In card 13003114 (hybrid product-management expert-leader listing (14-day)). Staff PM, Story Engine (live sports data / fan experiences) at Genius Sports; New York hybrid; $200K-$270K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-08 (builtin); New York, New York (hybrid); $200,000 - $270,000. Posted 2026-12-08 (Built In). Built In card 13003114 (hybrid product-management expert-leader listing (14-day)). Staff PM, Story Engine (live sports data / fan experiences) at Genius Sports; New York hybrid; $200K-$270K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-14T04:06Z: employer's Greenhouse posting (date in window) -> Greenhouse bot s114.",
   "id": "cc35f88ada74",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "builtin",
   "company": "Genius Sports",
   "title": "Staff Product Manager, Positional Tracking",
   "url": "https://builtin.com/job/staff-product-manager-positional-tracking/13003118",
   "apply_url": "",
-  "note": "Posted 2026-12-08 (builtin); New York, New York (hybrid); $200,000 - $270,000. Posted 2026-12-08 (Built In). Built In card 13003118 (hybrid product-management senior listing (14-day)). Staff PM, positional tracking (sports tracking data products) at Genius Sports; New York hybrid; $200K-$270K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-08 (builtin); New York, New York (hybrid); $200,000 - $270,000. Posted 2026-12-08 (Built In). Built In card 13003118 (hybrid product-management senior listing (14-day)). Staff PM, positional tracking (sports tracking data products) at Genius Sports; New York hybrid; $200K-$270K; 12+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-14T04:06Z: employer's Greenhouse posting (date in window) -> Greenhouse bot s114.",
   "id": "a7b0a55b95e7",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -52389,7 +52394,8 @@
   "note": "Posted 2026-12-04 (builtin); Remote (US) - Built In lists Atlanta, Georgia / Detroit, Michigan / Las Vegas, Nevada; pay not stated. Posted 2026-12-04 (Built In). Built In card 12827655 (remote product-management senior listing (14-day)). Senior PM, indoor location (RTLS) at Geotab (IoT / telematics); remote (flexible hybrid model, virtual work supported); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "0788fca3386f",
   "added": "2026-12-13T08:50:09Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-10-07 and Atlanta / Detroit / Las Vegas locations"
  },
  {
   "route": "one_click",
@@ -52476,13 +52482,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "builtin",
   "company": "Learning Commons",
   "title": "Senior Product Manager, Developer Experience",
   "url": "https://builtin.com/job/senior-product-manager-developer-experience/12671025",
   "apply_url": "",
-  "note": "Posted 2026-12-01 (builtin); Redwood City, CA (hybrid, ~3 days/week); $214,000 - $294,800. Posted 2026-12-01 (Built In). Built In card 12671025 (hybrid product-management senior listing (14-day)). Senior PM, developer experience for education AI infrastructure; Redwood City hybrid ~3 days/week (Built In 'Redwood, California'); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-01 (builtin); Redwood City, CA (hybrid, ~3 days/week); $214,000 - $294,800. Posted 2026-12-01 (Built In). Built In card 12671025 (hybrid product-management senior listing (14-day)). Senior PM, developer experience for education AI infrastructure; Redwood City hybrid ~3 days/week (Built In 'Redwood, California'); 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-14T04:06Z: employer's Greenhouse posting (date in window) -> Greenhouse bot s114.",
   "id": "7767af433d68",
   "added": "2026-12-13T08:50:09Z",
   "sent": []
@@ -54903,7 +54909,8 @@
   "note": "Posted 2026-12-12 (builtin); Remote, USA / USA; 160000-185000. Built In hourly 1213ai (product listings) Source: builtin hourly 1213ai.",
   "id": "30481f7e6508",
   "added": "2026-12-13T09:56:42Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-09-24: older than 14 days"
  },
  {
   "route": "apply_myself",
@@ -55099,7 +55106,8 @@
   "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-13 (builtin); USA; Fremont, California, USA (remote); pay 160000-211750; Built In hourly sweep 1213ar Source: hourly sweep 1213ar (Built In).",
   "id": "27c78b3c78f1",
   "added": "2026-12-13T17:56:09Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-09-25: older than 14 days"
  },
  {
   "route": "bot_hold",
@@ -55699,7 +55707,8 @@
   "note": "Posted 2026-11-30 (builtin); Foster City, CA (on-site); $265,000 - $300,000. Posted 2026-11-30 (Built In). Built In card 12600194. Principal AI PM (agent experience insights) at Conviva, the experience-analytics platform; in-office at the Foster City, CA HQ; 8+ yrs PM; the employer posts on Greenhouse (board conviva, not in boards.json; careers page conviva.com/careers) - exact job link not seen, so routed with the Built In link. Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b.",
   "id": "15fc31f53384",
   "added": "2026-12-13T19:53:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-14T04:06Z: employer's Greenhouse date 2026-11-23: older than 14 days"
  },
  {
   "route": "apply_myself",

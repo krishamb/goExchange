@@ -243,10 +243,10 @@
   "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://jobs.marathonpetroleum.com/search/?createNewAlert=false&q=Product+Engineering+Director (MPC careers search)"
  },
  "www.guidewire.com": {
-  "until": 1796805323.3476725,
+  "until": 1797307724.7973099,
   "code": 429,
-  "at": "2026-12-08T08:35:23Z",
-  "by": "research lane (ext_apply) 2026-12-08"
+  "at": "2026-12-14T04:08:44Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352"
  },
  "www.therealreal.com": {
   "until": 1796805323.3476732,
@@ -291,10 +291,10 @@
   "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  },
  "careers.servicenow.com": {
-  "until": 1796880307.2451522,
+  "until": 1797307730.0078318,
   "code": 403,
-  "at": "2026-12-09T05:25:07Z",
-  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+  "at": "2026-12-14T04:08:50Z",
+  "note": "resolver lane 5 20261214b: 403 on https://careers.servicenow.com/jobs/?search=Staff+Machine+Learning+Engineer"
  },
  "www.coupang.jobs": {
   "until": 1796880307.2451522,
@@ -714,5 +714,11 @@
   "code": 403,
   "at": "2026-12-14T02:14:26Z",
   "note": "cpp lane 20261214a: 403 on https://www.citadel.com/careers/open-opportunities/?experience-filter=experienced-professionals&sort_order=DESC&per_page"
+ },
+ "jobs.centene.com": {
+  "until": 1797307813.5583992,
+  "code": 403,
+  "at": "2026-12-14T04:10:13Z",
+  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://jobs.centene.com/us/en/search-results?keywords=Vice%20President%20Engineering%20Member%20Management"
  }
 }
