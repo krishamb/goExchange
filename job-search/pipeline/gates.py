@@ -71,9 +71,11 @@ def _never():
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca", re.I)   # applicant 2026-11-25
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
-APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b", re.I)
+APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex", re.I)
 # 2026-12-14: Dropbox (max 3 applications per 30 days; its email declined Principal PM, Tigris Agent Cloud as over the limit).
-#   Remove dropbox from APP_LIMIT after 2027-01-02, when the oldest December application leaves Dropbox's 30-day window.   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit; 2026-12-04: SmithRx (max 4 applications per 30 days, 6-month wait per position; drop it from here after 2027-01-03); 2026-12-11: BILL limits engineering applications to 3 per 90 days and the applicant reached it (BILL email 8:00 AM PT) - drop BILL from here after 2027-03-11
+#   Remove dropbox from APP_LIMIT after 2027-01-02, when the oldest December application leaves Dropbox's 30-day window.
+# 2026-12-14: Flex (getflex.com; rent payments): max applications per role (50 days) / per company (90 days); its email declined
+#   Lead Product Manager, Risk (applied 2026-12-13). Applications to Flex since 2026-12-05; remove after 2027-03-06. Not Flex Ltd.   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit; 2026-12-04: SmithRx (max 4 applications per 30 days, 6-month wait per position; drop it from here after 2027-01-03); 2026-12-11: BILL limits engineering applications to 3 per 90 days and the applicant reached it (BILL email 8:00 AM PT) - drop BILL from here after 2027-03-11
 
 ROWS = os.path.join(HERE, "rows.json")
 def queued():
