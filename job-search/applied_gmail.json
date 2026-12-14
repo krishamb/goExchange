@@ -26904,11 +26904,13 @@
   "veevasystems": {
    "name": "Veeva Systems",
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-13"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer - Fullstack with Rust"
+    "Senior Software Engineer - Fullstack with Rust",
+    "Senior Product Manager - Medical Grants Management"
    ]
   },
   "xentegra": {
@@ -32860,6 +32862,16 @@
    "count": 1,
    "roles": [
     "Senior Product Manager, Monetization"
+   ]
+  },
+  "cfpboard": {
+   "name": "CFP Board",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology Officer"
    ]
   }
  }
