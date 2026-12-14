@@ -59,9 +59,10 @@
   "at": "2026-11-30T08:17:47Z"
  },
  "jobs.sap.com": {
-  "until": 1796113093.4421086,
+  "until": 1797307876.4720645,
   "code": 403,
-  "at": "2026-11-30T08:18:13Z"
+  "at": "2026-12-14T04:11:16Z",
+  "note": "resolver lane 5 20261214b: 403 on https://jobs.sap.com/job/Palo-Alto-Principal-Product-Manager-CA-94304/1404061733/"
  },
  "boards-api.greenhouse.io": {
   "until": 1797151671.936863,
@@ -720,5 +721,11 @@
   "code": 403,
   "at": "2026-12-14T04:10:13Z",
   "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://jobs.centene.com/us/en/search-results?keywords=Vice%20President%20Engineering%20Member%20Management"
+ },
+ "www.uber.com": {
+  "until": 1797307876.0837164,
+  "code": 403,
+  "at": "2026-12-14T04:11:16Z",
+  "note": "resolver lane 5 20261214b: 403 on https://www.uber.com/global/en/careers/list/155149/"
  }
 }
