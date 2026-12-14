@@ -59454,5 +59454,29 @@
   "note": "Remote US (Built In, 2026-12-14); no Greenhouse / Ashby / Lever board found: use Built In's Apply button and confirm the employer's posting date.",
   "source": "Built In bi1214u",
   "added": "2026-12-14"
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "reign",
+  "title": "Staff Engineer: AI-Native Commerce",
+  "url": "https://jobs.lever.co/reign/29a0d475-5d9c-48dd-a26a-7d2eef59f93e",
+  "apply_url": "https://jobs.lever.co/reign/29a0d475-5d9c-48dd-a26a-7d2eef59f93e/apply",
+  "note": "Posted 2026-12-14 (lever); remote, Remote (U.S.), Remote (U.S.); pay not stated. Hourly sweep a1214v (remote (US)). Source: hourly sweep a1214v.",
+  "id": "0355fcc22723",
+  "added": "2026-12-14T22:33:03Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "imprint",
+  "title": "Staff Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/imprint/6d5c6df3-fa72-4daf-92b0-ac469e82af88",
+  "apply_url": "https://jobs.ashbyhq.com/imprint/6d5c6df3-fa72-4daf-92b0-ac469e82af88/application",
+  "note": "Posted 2026-12-14 (ashby); San Francisco, New York City; $200K \u2013 $235K \u2022 Offers Equity. Hourly sweep a1214v (bay area). Source: hourly sweep a1214v.",
+  "id": "b6d936691d6e",
+  "added": "2026-12-14T22:33:03Z",
+  "sent": []
  }
 ]

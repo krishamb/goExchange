@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797280043.9461384
+  "t": 1797287457.078643
  },
  "remotive.com_last": {
   "at_ts": 1797279952.5702572
@@ -68,11 +68,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797279933.0055718,
-  "code": "refused (code not captured)",
-  "at": "2026-12-14T12:40Z",
-  "why": "boards-api refused requests during full sweeps h1214b (~12:00-12:40Z) and h1214c (12:42-12:55Z); a lock bug froze both sweeps before the code was logged; a single request at 13:13Z answered 200; paused 24 h per the stop rule (the bot's job-boards host is separate)",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "until": 1797291056.9557629,
+  "code": 429,
+  "at": "2026-12-14T22:30:56Z"
  },
  "www.genesys.com": {
   "until": 1796158320,

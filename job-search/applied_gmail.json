@@ -10529,7 +10529,11 @@
     "Principal Data Architect"
    ],
    "status": "rejected 2026-10-21 (Director, Engineering - Platform: role filled); closed 2026-10-30 (Staff Platform Engineer): Job Filled (not a rejection of the applicant); rejected 2026-12-02 (Senior Software Engineer- Agentic SOC): moving forward with other candidates",
-   "rejected": true
+   "rejected": true,
+   "aliases": [
+    "Huntress Labs",
+    "Huntress Labs Inc."
+   ]
   },
   "huron": {
    "name": "Huron",
@@ -23793,11 +23797,13 @@
   "gong": {
    "name": "Gong",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-14"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AI Enterprise Architect"
+    "AI Enterprise Architect",
+    "Lead Data Engineer"
    ],
    "status": "rejected 2026-12-08 (AI Enterprise Architect): Gong email 1:22 PM PT: moving forward with other candidates",
    "rejected": true
@@ -30084,7 +30090,10 @@
     "Sr. Forward Deployed Engineer",
     "Director \u2013 Forward Deployed Engineering"
    ],
-   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward"
+   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.",
+   "rejected_roles": [
+    "Enterprise Architect"
+   ]
   },
   "peregrine": {
    "name": "Peregrine Technologies",
