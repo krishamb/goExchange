@@ -12973,7 +12973,11 @@
   "maven": {
    "company": "maven",
    "first": "2026-10-05",
-   "via": "cloud"
+   "via": "cloud",
+   "status": "rejected 2026-12-14 (Senior Engineering Manager, Infrastructure): Maven Clinic via Gem, other candidates",
+   "roles": [
+    "Senior Engineering Manager, Infrastructure"
+   ]
   },
   "mavenagi": {
    "name": "Maven Agi",
@@ -16030,10 +16034,11 @@
    "count": 2,
    "roles": [
     "Member of Biz Ops & Strategy",
-    "Staff Software Engineer, Traffic"
+    "Staff Software Engineer, Traffic",
+    "Staff Applied AI Engineer, Toolkit"
    ],
    "rejected": true,
-   "status": "rejected 2026-12-09 (Staff Software Engineer, Traffic): Gmail 17:32Z"
+   "status": "rejected 2026-12-09 (Staff Software Engineer, Traffic): Gmail 17:32Z; rejected 2026-12-14 (Staff Applied AI Engineer, Toolkit): Peregrine, not a strong fit"
   },
   "perfect": {
    "company": "perfect",
@@ -24030,7 +24035,8 @@
    "count": 1,
    "roles": [
     "Principal Software Architect"
-   ]
+   ],
+   "status": "rejected 2026-12-14 (Principal Software Architect): Testlio: role put on hold, not moving forward"
   },
   "theweathercompany": {
    "name": "The Weather Company",
