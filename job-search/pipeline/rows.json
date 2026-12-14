@@ -53462,13 +53462,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Teads",
   "title": "Senior Product Lead",
   "url": "https://job-boards.eu.greenhouse.io/teads1/jobs/5058311101",
   "apply_url": "",
-  "note": "Waiting for a Greenhouse API check of the posting date (board not swept yet) before the bot applies. | Employer posting: https://job-boards.eu.greenhouse.io/teads1/jobs/5058311101 (employer date not shown; New York (per search snippet of the Greenhouse page); unknown; not read (Built In: $275,000 - $350,000, NY hybrid)). Listing that led here: https://builtin.com/job/senior-product-lead/12789786. | Posted 2026-12-03 (builtin); New York, New York (hybrid); $275,000 - $350,000. Posted 2026-12-03 (Built In). Built In card 12789786 (hybrid product-management senior listing (14-day)). Senior Product Lead at Teads (omnichannel ad platform); New York hybrid; $275K-$350K. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Greenhouse EU board (job-boards.eu.greenhouse.io): the cloud bot only supports the US board host, so apply on the employer page. | Employer posting: https://job-boards.eu.greenhouse.io/teads1/jobs/5058311101 (employer date not shown; New York (per search snippet of the Greenhouse page); unknown; not read (Built In: $275,000 - $350,000, NY hybrid)). Listing that led here: https://builtin.com/job/senior-product-lead/12789786. | Posted 2026-12-03 (builtin); New York, New York (hybrid); $275,000 - $350,000. Posted 2026-12-03 (Built In). Built In card 12789786 (hybrid product-management senior listing (14-day)). Senior Product Lead at Teads (omnichannel ad platform); New York hybrid; $275K-$350K. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
   "id": "3a783ad3e884",
   "added": "2026-12-13T08:50:09Z",
   "sent": [

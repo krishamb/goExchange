@@ -125,8 +125,13 @@ def name_variants(company):
     tastycrypto", "Acme, Inc. (Acme Health)"), which hid roles the applicant had already applied to (ledger key "tastytrade").
     Returns the name itself plus each part split on / | , ( ) and " - ", with legal suffixes trimmed."""
     co = (company or "").strip(); out = []
-    for v in [co] + [q.strip() for q in re.split(r"[/|,()]| - | \u2013 ", co)]:
-        for w in (v, _SUFFIX.sub("", v).strip(" ,.-")):
+    # later on 2026-12-14: also " + " (merged companies: "Coursera + Udemy" -> "Coursera"), a trailing domain
+    # ("Aircall.io" -> "Aircall") and a trailing " AI" ("Unconventional AI" -> "Unconventional"); each hid an applied role.
+    for v in [co] + [q.strip() for q in re.split(r"[/|,()]| - | \u2013 | \+ ", co)]:
+        b = _SUFFIX.sub("", v).strip(" ,.-")
+        for w in (v, b, re.sub(r"(?i)\.(io|com|ai|co|net|org|app|dev|so|xyz|tech)$", "", b), re.sub(r"(?i)\s+ai$", "", b)):
+            w = w.strip(" ,.-")
+            if re.fullmatch(r"(?i)(inc|llc|ltd|corp|corporation|co|company|plc|gmbh|s\.?a)", w): continue   # a bare legal suffix
             if len(w) >= 3 and w not in out: out.append(w)
     return out
 
