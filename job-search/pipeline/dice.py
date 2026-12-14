@@ -67,7 +67,7 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 # title / location / staffing rules shared with harvest.py (read from its source, as builtin.py does)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re, "os": os}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "BAY_SURE", "US_CITY", "STAFF", "EAST"):   # 2026-12-05: loc_ok() uses BAY_SURE since 2026-12-04 20:41Z; this file copies only the def body, so without it every card raised NameError
-    exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
+    exec(re.search(rf"^{nm} = re\.compile\(.*\)(?=\s*(?:#.*)?$)", src, re.M).group(0), ns)   # 2026-12-14: a trailing comment after the closing parenthesis (harvest.py BAY_SURE "# ... Los Altos (Cheiron) added") had stopped every run
 for fn in ("loc_ok", "pay_max"):
     exec(re.search(rf"^def {fn}\(.*?(?=^\S)", src, re.M | re.S).group(0), ns)
 ITX = re.compile(r"(?-i:(?<![A-Za-z])(IT|I\.T\.)(?![A-Za-z]))|information technology|information systems|\bcio\b|chief information officer|help ?desk|desktop (?:support|technician|engineer|administrator|services)|service ?now|\bm365\b|office 365|sharepoint|dynamics 365|mainframe|cobol|\bas/?400\b|peoplesoft|workday (developer|engineer|integration)|guidewire|duck ?creek|pega\b|\bmulesoft\b|tibco|\bboomi\b|informatica|\betl developer\b|\bsql developer\b|\bdba\b|database administrator|citrix|vmware|active directory|\bsccm\b|\bintune\b", re.I)
