@@ -732,6 +732,24 @@
   "until": 1797307950,
   "code": 429,
   "at": "2026-12-14T04:12:30Z",
-  "note": "resolver lane 3 20261214b: 429 on https://careers.thomsonreuters.com/us/en/search-results?keywords=Model%20Inference%20Engineering"
+  "note": "resolver lane 3 20261214b: redirects to the thomsonreuters Workday tenant (which answered 429); paused with it"
+ },
+ "thomsonreuters.wd5.myworkdayjobs.com": {
+  "until": 1797307966,
+  "code": 429,
+  "at": "2026-12-14T04:12:46Z",
+  "note": "resolver lane 3 20261214b: careers.thomsonreuters.com/us/en/search-results now 302-redirects to https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site; that single redirected request got 429 (curl followed the redirect). Pause this Workday tenant 24 h."
+ },
+ "jobs.uber.com": {
+  "until": 1797307990.6291347,
+  "code": 403,
+  "at": "2026-12-14T04:13:10Z",
+  "note": "resolver lane 5 20261214b: 403 on https://jobs.uber.com/en/jobs/157200/"
+ },
+ "www.igrafx.com": {
+  "until": 1797307992.3537524,
+  "code": 403,
+  "at": "2026-12-14T04:13:12Z",
+  "note": "resolver lane 5 20261214b: 403 on https://www.igrafx.com/careers/"
  }
 }
