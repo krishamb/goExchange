@@ -841,3 +841,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   13:13Z answered 200). The Greenhouse bot (job-boards.greenhouse.io) is unaffected.
   Also: gates.name_variants now splits " + " (merged companies) and drops a trailing domain (".io") or " AI", which had hidden
   four applied roles (Coursera + Udemy, Aircall.io, Unconventional AI, ZoomInfo Technologies LLC).
+- 2026-12-14 14:05Z: job-boards.greenhouse.io answered a plain page fetch (pinterest board) with a Cloudflare "Just a moment..."
+  challenge (HTTP 403). Paused to 2026-12-15T14:05Z (24 h stop rule). The Greenhouse bot submits through this host and apply.py
+  does not read blocks.json, so do not launch Greenhouse bot runs before then; Greenhouse finds wait in bot_hold. Never try
+  to get past the challenge. Use boards-api (paused to 2026-12-15T13:13Z) for listings, not board-page scraping.

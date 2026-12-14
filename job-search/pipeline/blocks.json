@@ -830,5 +830,11 @@
   "code": 403,
   "at": "2026-12-14T04:21:01Z",
   "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.leidos.com/search-jobs/Lead%20Full%20Stack%20Software%20Developer"
+ },
+ "job-boards.greenhouse.io": {
+  "until": 1797343500,
+  "code": 403,
+  "at": "2026-12-14T14:05Z",
+  "why": "Cloudflare 'Just a moment...' challenge (HTTP 403) on a plain page fetch of job-boards.greenhouse.io/pinterest; the Greenhouse bot submits through this host, so no Greenhouse bot runs until the pause ends (apply.py does not read blocks.json: check by hand)"
  }
 }
