@@ -119,6 +119,21 @@ def prior(company):
     roles = list(dict.fromkeys(roles + rej))
     return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] or [0])}
 
+_SUFFIX = re.compile(r"(?i)[\s,]+(inc|llc|ltd|corp|corporation|co|company|technologies|technology|group|holdings?|plc|gmbh|s\.?a)\.?$")
+def name_variants(company):
+    """2026-12-14: Built In / Dice list some employers under combined or decorated names ("tastytrade/ tastylive/ tastyfx/
+    tastycrypto", "Acme, Inc. (Acme Health)"), which hid roles the applicant had already applied to (ledger key "tastytrade").
+    Returns the name itself plus each part split on / | , ( ) and " - ", with legal suffixes trimmed."""
+    co = (company or "").strip(); out = []
+    for v in [co] + [q.strip() for q in re.split(r"[/|,()]| - | \u2013 ", co)]:
+        for w in (v, _SUFFIX.sub("", v).strip(" ,.-")):
+            if len(w) >= 3 and w not in out: out.append(w)
+    return out
+
+def applied_any(company, title):
+    """same role already applied under any name variant (the title must match too, so a short part cannot mismatch a role)"""
+    return any(same_role(title, r) for v in name_variants(company) for r in prior(v)["roles"])
+
 _SLUGRX = re.compile(r"(?:jobs\.ashbyhq\.com|jobs\.lever\.co|(?:job-)?boards\.greenhouse\.io)/([A-Za-z0-9%._-]+)", re.I)
 def slug_of(u):
     m = _SLUGRX.search(u or "")
@@ -157,6 +172,7 @@ def allow(company, title, url="", extra=()):
     # rejection blocks only the role(s) applied to (the ledger roles of a rejected company), never the company's other roles
     if not nolimit and (k1 in REJECTED or k2 in REJECTED) and any(same_role(title, r) for r in p["roles"]): return False, "rejected the applicant before for this role"
     if any(same_role(title, r) for r in p["roles"]): return False, "same role already applied"
+    if applied_any(company, title): return False, "same role already applied (under another name for this company)"
     slug = slug_of(url)
     q = [x for x in list(queued()) + list(extra) if same_company(x, k1, k2, slug)]
     q = [x for x in q if not any(same_role(x.get("title"), r) for r in p["roles"])]   # a listed role the applicant has since applied to counts once

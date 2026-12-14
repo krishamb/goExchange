@@ -136,9 +136,10 @@
   "at": "2026-12-06T18:01:44Z"
  },
  "builtin.com": {
-  "until": 1796905751.0508585,
-  "code": 429,
-  "at": "2026-12-09T12:29:11Z"
+  "until": 1797308764.2604175,
+  "code": 403,
+  "at": "2026-12-14T04:26:04Z",
+  "note": "resolve lane 4 20261214b: Cloudflare \"Just a moment\" challenge (403) on https://builtin.com/company/swiftly (company profile path); a /job/ page answered 200 one minute earlier. Main session: decide whether its Built In sweeps honour this pause."
  },
  "lensa.com": {
   "until": 1796430926.7033303,

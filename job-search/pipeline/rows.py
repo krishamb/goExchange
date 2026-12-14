@@ -40,7 +40,7 @@ def rank(title):
 
 def applied(x):
     import gates as g
-    return any(g.same_role(x.get("title"), r) for r in g.prior(x.get("company"))["roles"])
+    return g.applied_any(x.get("company"), x.get("title"))   # 2026-12-14: every name variant ("tastytrade/ tastylive/ ..." -> "tastytrade")
 
 # Applicant 2026-12-08 ~11:55 PM PT, on the ALL_ROLES file of 2026-12-08 05:31Z: "Please only keep new positions and positions
 # within last 2 weeks" -> the applicant's files list only roles whose posting date is known and within ROWS_POST_DAYS (default 14)
