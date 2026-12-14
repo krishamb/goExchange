@@ -4512,7 +4512,10 @@
     "2026-12-04"
    ],
    "count": 3,
-   "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline)"
+   "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline) | 2026-12-14: Checkr Checkr says the role is no longer open to the applicant (closed / not moving forward): Senior Software Engineer (Ruby/Rails), MVR.",
+   "rejected_roles": [
+    "Senior Software Engineer (Ruby/Rails), MVR"
+   ]
   },
   "chghealthcare": {
    "name": "CHG Healthcare",
@@ -7459,7 +7462,10 @@
     "Staff Engineer, Product Software",
     "Senior Director Applied Machine Learning"
    ],
-   "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward"
+   "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward | 2026-12-14: Equinix turned down: Senior Director Applied Machine Learning.",
+   "rejected_roles": [
+    "Senior Director Applied Machine Learning"
+   ]
   },
   "equipmentshare": {
    "name": "EquipmentShare",
@@ -13249,9 +13255,10 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-14"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
@@ -13259,7 +13266,8 @@
     "Senior Software Engineer - Cards",
     "Senior Software Engineer - Investments",
     "Engineering Manager - Payroll",
-    "Engineering Manager - Bank Accounts"
+    "Engineering Manager - Bank Accounts",
+    "Senior Software Engineer - Banking Integration Platform"
    ]
   },
   "mercyships": {
@@ -30104,16 +30112,18 @@
     "2026-12-03T03:32:06Z",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-14"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Applied AI Engineering Lead",
     "Staff Software Engineer, Platform",
     "Staff Software Engineer, Data Governance",
     "Staff Software Engineer, Applied AI",
     "Staff Software Engineer, Traffic",
-    "Staff Applied AI Engineer, Toolkit"
+    "Staff Applied AI Engineer, Toolkit",
+    "Staff Applied AI Engineer, AI Infrastructure"
    ],
    "status": "rejected 2026-12-07 (Staff Applied AI Engineer, Assistant): Peregrine email 7:47 PM PT: no strong fit | rejected 2026-12-10 (Staff Software Engineer, Data Governance): Peregrine email 4:15 PM PT"
   },
@@ -33017,6 +33027,22 @@
    "roles": [
     "Distinguished Engineer - Endpoint"
    ]
+  },
+  "roche": {
+   "company": "Roche",
+   "first": "2026-12-14",
+   "via": "applicant (no confirmation on file; known from the turn-down)",
+   "dates": [
+    "2026-12-14"
+   ],
+   "roles": [
+    "Head of Applied AI"
+   ],
+   "rejected_roles": [
+    "Head of Applied AI"
+   ],
+   "count": 1,
+   "status": "2026-12-14: Roche turned down Head of Applied AI."
   }
  }
 }
