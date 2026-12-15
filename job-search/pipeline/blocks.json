@@ -50,8 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797303896.922618,
-  "why": "429 (health14 lane, 2026-12-15)"
+  "until": 1797367763.5107272,
+  "code": 429,
+  "at": "2026-12-15T19:49:23Z",
+  "note": "moved-boards lane 20261215: 429 on https://apply.workable.com/api/v1/widget/accounts/payabli?details=true (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -862,11 +864,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "job-boards.greenhouse.io": {
-  "until": 1797279933.0055718,
-  "code": 403,
-  "at": "2026-12-14T14:05Z",
-  "why": "Cloudflare 'Just a moment...' challenge (HTTP 403) on a plain page fetch of job-boards.greenhouse.io/pinterest; the Greenhouse bot submits through this host, so no Greenhouse bot runs until the pause ends (apply.py does not read blocks.json: check by hand)",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "until": 1797367483.1112995,
+  "code": 406,
+  "at": "2026-12-15T19:44:43Z",
+  "note": "moved-boards lane 20261215: 406 on https://job-boards.greenhouse.io/venncity (one-hour pause)"
  },
  "jobs.workable.com": {
   "until": 1797365625.44829,
@@ -920,5 +921,11 @@
   "code": 403,
   "at": "2026-12-15T19:01:23Z",
   "note": "refused the VC lane agent 20261215 (https://jobs.eqtventures.com/jobs)"
+ },
+ "www.openevidence.com": {
+  "until": 1797367000.6856327,
+  "code": 403,
+  "at": "2026-12-15T19:36:40Z",
+  "note": "moved-boards lane 20261215: 403 on https://www.openevidence.com/ (one-hour pause)"
  }
 }

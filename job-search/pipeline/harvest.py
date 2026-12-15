@@ -45,7 +45,7 @@ import urllib.parse
 # r"^ENG = re\.compile\(.*\)$", which needs the line to end with ")" (a trailing comment broke all of them at 07:41Z, dice lane 2026-12-13a).
 ENG = re.compile(r"engineer|engineering|software|platform|infrastructure|\bdata\b|\bai\b|\bml\b|machine learning|architect|\btechnology\b|\btechnical\b|developer|backend|back-end|full[- ]?stack|\bsystems\b|\bcto\b|chief technology|forward deployed|\btech lead|\bproduct (manager|management|lead|leader|director|executive)\b|\bhead of product\b|\bchief product\b|\bcpo\b|\b(vp|svp|evp|vice president|director|sr\.? director|senior director)\W{1,4}(of )?product\b(?!\s+(marketing|design|operations|ops|support|analytics))", re.I)
 LEVEL = re.compile(r"\b(cto|chief|vp|svp|vice president|head of|director|manager|mgr|principal|staff|senior|sr\.?|lead|architect|distinguished|fellow|cpo|mts)\b", re.I)   # 2026-12-10: "Mgr, Software Engineer" (NetApp, Dice lane)
-NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|counsel|intern\b|internship|junior|associate|founding|vc[- ]backed startups|civil engineer\w*|co-?founder|(?<!smart )(?<!smart-)contract\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|business development|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))|^(?:(?! - )[^,–—(|:/])*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)", re.I)
+NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|counsel|intern\b|internship|junior|associate|founding|vc[- ]backed startups|civil engineer\w*|co-?founder|(?<!smart )(?<!smart-)contract\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|business development|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))|^(?:(?! - )[^,–—(|:/])*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)|^(?!(?:(?! - )[^,–—(|:/])*?\b(?:engineer\w*|engineering|software|developer|product (?:manager|management|lead|leader|director)|head of (?:engineering|product)|machine learning|ml|ai|data|platform|cto|chief (?:technology|product) officer|technical staff|mts|full[- ]?stack|back[- ]?end)\b).*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)", re.I)
 if os.environ.get("HARVEST_RELAX"):   # 2026-11-30: re-screen pass (use with HARVEST_FROM=<raw>): finance / risk / compliance / accounting / payroll / governance / people /
     # data-quality team names allowed (e.g. "Senior Software Engineer, Finance", "Technical Lead - Norm Compliance"); every extra row is reviewed by hand
     _p = NO.pattern
@@ -103,7 +103,59 @@ def pts(s):
     try: return datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
     except Exception: return None
 
+_AH_LOCK = threading.Lock()
+ASHBY_HOSTED = set()
+def _gettext(u, t=30):
+    """get() for HTML pages: honours pauses, pauses the host 1 h on 401 / 403 / 406 / 429 / 503, returns the text or None."""
+    h = urllib.parse.urlsplit(u).hostname
+    if h in REFUSED or paused(h): return None
+    try:
+        rq = urllib.request.Request(u, headers={**UA, "Accept": "text/html,application/xhtml+xml"})
+        with urllib.request.urlopen(rq, timeout=t) as r: return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 406, 429, 503):
+            with LOCK:
+                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 1 h", flush=True)
+        return None
+    except Exception: return None
+def _appdata(page):
+    m = re.search(r"window\.__appData\s*=\s*", page or "")
+    if not m: return None
+    try: return json.JSONDecoder().raw_decode(page[m.end():])[0]
+    except Exception: return None
+def _ashby_hosted(slug):
+    """2026-12-15 (moved-boards lane): EvenUp, Chainlink Labs and Lime answer 404 on the Ashby posting API while their hosted
+    boards (jobs.ashbyhq.com/<slug>) list dozens of roles. boards.json "ashby_hosted" names them. The board page's
+    window.__appData gives the postings (no dates); each title that passes ENG / NO then has its own page read once, 3 s
+    apart, for JSON-LD datePosted, the description and pay (cached in <scratchpad>/harvest/ashby_hosted_cache.json)."""
+    base = "https://jobs.ashbyhq.com/" + urllib.parse.quote(urllib.parse.unquote(slug))
+    data = _appdata(_gettext(base))
+    cf_path = os.path.join(OUTD, "ashby_hosted_cache.json")
+    with _AH_LOCK:
+        try: cache = json.load(open(cf_path))
+        except Exception: cache = {}
+    out = []
+    for j in ((data or {}).get("jobBoard") or {}).get("jobPostings") or []:
+        t = (j.get("title") or "").strip(); pid = j.get("id") or ""
+        if not pid or not ENG.search(t) or NO.search(t): continue
+        c = cache.get(pid)
+        if c is None:
+            time.sleep(3)
+            pp = _gettext(base + "/" + pid)
+            if pp is None: break   # refused or failed: leave the rest of this board for the next sweep
+            dp = re.search(r'"datePosted"\s*:\s*"([^"]+)"', pp); po = (_appdata(pp) or {}).get("posting") or {}
+            c = {"date": dp.group(1) if dp else "", "pay": po.get("compensationTierSummary") or "", "jd": txt(po.get("descriptionHtml"))[:6000]}
+            with _AH_LOCK:
+                try: cur = json.load(open(cf_path))
+                except Exception: cur = {}
+                cur[pid] = c; json.dump(cur, open(cf_path, "w"))
+        locs = [j.get("locationName") or ""] + [x.get("locationName") or "" for x in j.get("secondaryLocations") or []]
+        out.append(dict(ats="ashby", board=slug, company=slug, title=t, url=base + "/" + pid, ts=pts(c.get("date")) if c.get("date") else None, locs=locs,
+                        remote=(j.get("workplaceType") or "").lower() == "remote", wp=j.get("workplaceType") or "", emp=j.get("employmentType") or "",
+                        pay=c.get("pay") or j.get("compensationTierSummary") or "", jd=c.get("jd") or ""))
+    return out
 def ashby(slug):
+    if slug in ASHBY_HOSTED: return _ashby_hosted(slug)
     d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(urllib.parse.unquote(slug))}?includeCompensation=true")
     out = []
     for j in (d or {}).get("jobs", []) or []:
@@ -160,6 +212,7 @@ FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.
 if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
 B = json.load(open(os.path.join(HERE, "boards.json")))
+ASHBY_HOSTED = set(B.get("ashby_hosted") or [])   # 2026-12-15: Ashby boards read from their hosted page (posting API answers 404)
 try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
 except Exception: ADDED = {}
 if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}

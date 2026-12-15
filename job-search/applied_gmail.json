@@ -2462,13 +2462,16 @@
    "name": "AXS",
    "dates": [
     "2026-10-12",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Lead Software Engineer - Fullstack",
     "VP, Data Engineering",
-    "Sr. Director, Software Engineering - B2B"
+    "Sr. Director, Software Engineering - B2B",
+    "Director, Software Engineering - Resale, Upgrades & Marketplace",
+    "Sr. Manager, Software Engineering - Add-Ons & Ancillary Revenue"
    ],
    "status": "rejected 2026-11-13 (Lead Software Engineer - Fullstack): Moving forward with other candidates"
   },
@@ -3045,11 +3048,13 @@
   "bitgo": {
    "name": "BitGo",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Senior Software Engineer - Accounting & Ledger Systems"
    ]
   },
   "bitmovin": {
@@ -9183,14 +9188,17 @@
    "name": "Genius Sports",
    "dates": [
     "2026-10-16",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Senior Software Engineer, Infrastructure Platform",
     "Staff Software Engineer, Fan Engagement",
     "Staff Product Manager, Story Engine",
-    "Staff Product Manager, Positional Tracking"
+    "Staff Product Manager, Positional Tracking",
+    "Engineering Manager, Advertising Technology",
+    "Engineering Manager, Broadcast Augmentation"
    ],
    "status": "rejected 2026-10-21 (Staff Software Engineer, Fan Engagement)"
   },
@@ -12513,12 +12521,14 @@
    "name": "Lightning AI",
    "dates": [
     "2026-10-15",
-    "2026-11-20"
+    "2026-11-20",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Infrastructure Software Engineer",
-    "Engineering Manager, Infrastructure Software"
+    "Engineering Manager, Infrastructure Software",
+    "Senior Software Engineer"
    ],
    "status": "rejected 2026-11-25 (Engineering Manager, Infrastructure Software): Greenhouse email: not moving forward"
   },
@@ -20904,11 +20914,13 @@
   "telnyx": {
    "name": "Telnyx",
    "dates": [
-    "2026-10-26"
+    "2026-10-26",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer, Python"
+    "Senior Software Engineer, Python",
+    "Technical Product Manager, Messaging"
    ],
    "status": "rejected 2026-10-29 (Senior Software Engineer, Python): Talent Acquisition: not moving forward in the interview process; information kept on file."
   },

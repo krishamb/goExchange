@@ -914,3 +914,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   dash / "(" / "|" / ":" / "/". "Engineering Manager, Advertising Technology", "Lead Product Manager, Private Markets Accounting" and
   "Engineering Manager - Payroll" stay in; "Marketing Engineer", "Risk Engineer", "Compliance Engineer", "Partner Engineer" stay out;
   "product marketing", security, finance, operations and people stay out anywhere (harvest.py NO; every tool that execs it).
+  Tightened the same day: a domain word anywhere also excludes the title when its role part has no engineering / product noun
+  ("Director, Technical Accounting", "Director, Operational & Technology Risk", "Principal Architect, Legal Technology" stay out).
+- 2026-12-15 (moved-boards lane): boards.json "ashby_hosted" (evenup, chainlink-labs, Lime) are live Ashby boards whose posting
+  API answers 404; harvest.py reads their hosted page (window.__appData) and each candidate posting's JSON-LD datePosted once
+  (cache <scratchpad>/harvest/ashby_hosted_cache.json). 38 dead / moved Ashby and 21 Lever boards removed; 42 Greenhouse, 55 Ashby
+  and 12 Lever boards added (VC lane + moved-boards lane). Greenhouse EU boards (tavily, prolific) are not readable by the US API.
+- 2026-12-15: an agent's 406 from job-boards.greenhouse.io paused that host; tools/apply.py does not read blocks.json, so check
+  blocks.json before launching a Greenhouse bot batch (Databricks and PayNearMe failed with ERR_HTTP_RESPONSE_CODE_FAILURE).
