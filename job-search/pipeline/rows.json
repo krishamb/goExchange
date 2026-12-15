@@ -62189,13 +62189,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Solventum",
   "title": "Software Development Manager",
   "url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/Software-Development-Manager_R01135833",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); Remote (US) ('Work location: Remote'; Dice lists Utah; on-site onboarding at a company location in the first days; travel up to 15%); $143,200 - $196,900. Engineering manager of the Connexion Core interface-engine team for Solventum Health Information Systems products (the posting's internal title: Senior Supervisor, Technical Product Development). People leadership plus roadmap and backlog ownership, .NET modernization, AWS, CI/CD, FedRAMP / GovRAMP controls. Asks 8+ yrs of software development (BS) + 3 yrs managing teams + HL7 / FHIR interoperability. The posting says Solventum intends to divest its Health Information Systems business. Workday req R01135833: the link comes from the Dice page; no Workday request was made. posted = Dice's date (2026-12-15 15:54Z); the Workday date was not checked. Built In appears to list the same requisition as 'SENIOR SUPERVISOR -TECHNICAL PRODUCT DEVT(Remote)' (builtin.com/job/../9707564, same $143K-$197K band): de-duplicate if the Built In lane routes it. No visa sponsorship. Solventum before this file: 0 applied, 0 listed. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: Dice lane 20261215.",
+  "note": "Posted 2026-12-15 (workday); Remote (US) ('Work location: Remote'; Dice lists Utah; on-site onboarding at a company location in the first days; travel up to 15%); $143,200 - $196,900. Engineering manager of the Connexion Core interface-engine team for Solventum Health Information Systems products (the posting's internal title: Senior Supervisor, Technical Product Development). People leadership plus roadmap and backlog ownership, .NET modernization, AWS, CI/CD, FedRAMP / GovRAMP controls. Asks 8+ yrs of software development (BS) + 3 yrs managing teams + HL7 / FHIR interoperability. The posting says Solventum intends to divest its Health Information Systems business. Workday req R01135833: the link comes from the Dice page; no Workday request was made. posted = Dice's date (2026-12-15 15:54Z); the Workday date was not checked. Built In appears to list the same requisition as 'SENIOR SUPERVISOR -TECHNICAL PRODUCT DEVT(Remote)' (builtin.com/job/../9707564, same $143K-$197K band): de-duplicate if the Built In lane routes it. No visa sponsorship. Solventum before this file: 0 applied, 0 listed. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: Dice lane 20261215. Workday bot 2026-12-15: the form asks for 3 years of healthcare interoperability (HL7 / FHIR / CDA / X12), experience modernizing .NET Framework apps in FedRAMP / GovRAMP environments, and whether you or a household member ever worked for a state or US government; only you can answer those.",
   "id": "0086921a94da",
   "added": "2026-12-15T19:21:35Z",
   "sent": []
