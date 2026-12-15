@@ -147,9 +147,11 @@ _SLUGRX = re.compile(r"(?:jobs\.ashbyhq\.com|jobs\.lever\.co|(?:job-)?boards\.gr
 def slug_of(u):
     m = _SLUGRX.search(u or "")
     return m.group(1).lower() if m and m.group(1).lower() not in ("embed", "v1") else ""
+VARIANTS_OF = set()   # set by allow(): normalized name variants of the company being gated
 def same_company(x, k1, k2, slug=""):
     """x (a queued / listed row) is the company (norm k1 / key k2) by name, alias, or the ATS board slug in its URL."""
     if any(n and (key(n) == k2 or norm(n) == k1) for n in [x.get("company")] + list(x.get("aliases") or [])): return True
+    if VARIANTS_OF and any(n and ({norm(v) for v in name_variants(n)} & VARIANTS_OF) for n in [x.get("company")] + list(x.get("aliases") or [])): return True   # 2026-12-15 (lane reports): "Tempus" vs a row listed as "Tempus AI", "Felix" vs "Felix (Félix Pago)"
     s = slug_of(x.get("url")) or slug_of(x.get("apply_url"))
     return bool(s) and (s == slug or norm(s) in (k1, k2))
 
@@ -166,6 +168,7 @@ def _ukey(u, strip_app=False):
 def allow(company, title, url="", extra=()):
     """extra: rows the calling sweep already kept in this run (dicts with company / title), counted like queued rows."""
     k1, k2 = norm(company), key(company)
+    global VARIANTS_OF; VARIANTS_OF = {norm(v) for v in name_variants(company)}
     blob = " ".join([company or "", title or "", url or ""])
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"

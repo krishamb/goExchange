@@ -1633,7 +1633,12 @@
   "prendiodbaprendiobioprocure",
   "charliehealth",
   "manychat",
-  "rapidfortinc"
+  "rapidfortinc",
+  "speechify",
+  "boxcast",
+  "caribou",
+  "imbue",
+  "riverai"
  ],
  "ashby": [
   "0g",
@@ -3821,7 +3826,15 @@
   "hellopatient",
   "brandlight",
   "brellium",
-  "silnahealth.com"
+  "silnahealth.com",
+  "known",
+  "scaled-cognition",
+  "cleo-2",
+  "century.health",
+  "lm-studio",
+  "percepta",
+  "arthur-ai",
+  "meter"
  ],
  "lever": [
   "1inch",

@@ -59574,5 +59574,29 @@
   "id": "4f0b9a716261",
   "added": "2026-12-15T00:17:00Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Snap Inc.",
+  "title": "Principal Software Engineer, Delivery Platform",
+  "url": "https://snapchat.wd1.myworkdayjobs.com/snap/job/Sunnyvale-California/Principal-Software-Engineer--Delivery-Platform_R0045213-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (employer site); Sunnyvale, CA (Getro: on_site; Bay Area); not stated (Getro). workday (no Workday request today; confirm the posting date and terms on Workday). Posted 2026-12-14 (Getro createdAt 2026-12-14T17:36Z on jobs.generalcatalyst.com; Workday not read (no Workday requests this run)). Snap Principal Software Engineer, Delivery Platform; Sunnyvale, CA (on-site per Getro; Snap's other Sunnyvale postings say in office 4+ days a week, fine for the Bay Area). The description and pay were not read (Workday is off limits to lanes; Getro shows no pay). Workday req R0045213 is about 2,500 reqs older than Snap's December reqs (R00476xx-R00477xx, posted 12-06 to 12-13), so this may be a re-post of an older opening: confirm the 'Posted' date on Workday before applying. Snap cap: 1 application since 10-29 + 7 listed rows = 8 of 10. Snap's Workday would not let the bot create an account on 12-14 (RULES), so this may need the applicant's own Workday login. Not in rows.json (the other Snap rows are Content Ranking, Spam and Abuse, ML & AI Platform, Core Infrastructure, Signals & Measurement, ML Data Infrastructure). Found on jobs.generalcatalyst.com (Getro). Source: VC lane 2026-12-14d. Snap's Workday would not let the bot create an account on 2026-12-14; Workday req R0045213 may be a re-post, so confirm the date there. Source: vc lane 20261214d.",
+  "id": "2cf782ebbbfb",
+  "added": "2026-12-15T00:18:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Latent",
+  "title": "Staff Software Engineer",
+  "url": "https://www.ycombinator.com/companies/latent/jobs/gAdjIpu-staff-software-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (employer site); San Francisco, CA (YC; work mode not stated); $240,000 - $285,000 (YC). Posted 2026-12-09 (YC job page JSON-LD datePosted 2026-12-09T05:15Z). Latent (YC W23; enterprise pharmacy intelligence / clinical agentic engine) Staff Software Engineer: backend-first (high-volume clinical data systems, Kafka / Temporal pipelines, EHR integrations, prior-authorization workflows, operationalizing in-house and external AI models), full stack when needed. San Francisco; YC lists $240K - $285K, 6+ years, will sponsor visas. Posted only on YC's public jobs page (Latent's Ashby board 'latent' does not carry it), so apply with your own YC account (Work at a Startup sign-in; this lane never signs in). rows.json lists Latent's Head of Applied AI, Machine Learning Engineer and Sr. Product Manager, not this role. Found on YC's public jobs pages (www.ycombinator.com/jobs, never signed in). Source: VC lane 2026-12-14d. Posted only on YC's public page: apply with your own YC account. Source: vc lane 20261214d.",
+  "id": "874f6d1bae98",
+  "added": "2026-12-15T00:18:13Z",
+  "sent": []
  }
 ]
