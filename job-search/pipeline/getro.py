@@ -29,7 +29,7 @@ try: VC_EXTRA = json.load(open(os.path.join(HERE, "getro_boards_extra.json")))  
 except Exception: VC_EXTRA = []
 VC_ADDED = VC_ADDED + [b for b in VC_EXTRA if b not in VC_ADDED]   # exempt from the old-pipeline cutoff, like VC_ADDED
 BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + VC_ADDED + CRYPTO)).split(",") if b]
-QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead").split(",")   # single words (multi-word queries act as exact phrases)
+QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead,senior,product").split(",")   # 2026-12-15 (vc lane): + senior, product   # single words (multi-word queries act as exact phrases)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 BLK = os.path.join(HERE, "blocks.json")
 try: BLOCKS = json.load(open(BLK))
@@ -62,6 +62,7 @@ TOKRX = [(re.compile(r"(?:job-)?boards\.greenhouse\.io/(?:embed/job_app\?for=)?(
 B = json.load(open(os.path.join(HERE, "boards.json"))); known = {a: set(x.lower() for x in v) for a, v in B.items()}
 newb = {a: set() for a in ("greenhouse", "ashby", "lever")}
 seen, keep, why, read = set(), [], {}, 0
+kept_ids = set()
 def W(k): why[k] = why.get(k, 0) + 1
 for b in BOARDS:
     nb = 0
@@ -76,8 +77,8 @@ for b in BOARDS:
         except Exception: found = []
         for j in found:
             jid = j.get("id")
-            if jid in seen: continue
-            seen.add(jid); read += 1; nb += 1
+            if (b, jid) in seen: continue   # 2026-12-15 (vc lane): job ids are global but each board shows its own location subset
+            seen.add((b, jid)); read += 1; nb += 1
             u = j.get("url") or ""
             for rx, a in TOKRX:
                 mm = rx.search(u)
@@ -116,6 +117,8 @@ for b in BOARDS:
             if re.search(r"salesforce\.com/company/careers", u) and g.key(co) != "salesforce":   # Salesforce-owned companies post on salesforce.com
                 okg, gw = g.allow("Salesforce", t, u, extra=keep)
                 if not okg: W("gate (employer in the URL): " + gw.split("(")[0].strip()); continue
+            if jid in kept_ids: continue   # one row per job across boards
+            kept_ids.add(jid)
             keep.append({"board": b, "company": co, "title": t, "url": u, "created": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(ts)), "locs": locs, "work_mode": wm,
                          "pay": f"{(j.get('compensationAmountMinCents') or 0)/100:.0f}-{(mx or 0)/100:.0f} {j.get('compensationCurrency') or ''}".strip() if mx else "", "why_loc": lw})
         time.sleep(1.5)

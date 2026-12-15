@@ -33,7 +33,7 @@ for co in sorted(names):
     k1, k2 = g.norm(co), g.key(co)
     if not k2: continue
     p = g.prior(co)
-    q = [x for x in Q if g.same_company(x, k1, k2)]
+    q = [x for x in Q if g.same_company(x, k1, k2, variants={g.norm(v) for v in g.name_variants(co)})]
     q = [x for x in q if not any(g.same_role(x.get("title"), r) for r in p["roles"])]
     dropped = [x for x in q if x.get("dropped") and not x.get("sent")]
     live = [x for x in q if not (x.get("dropped") and not x.get("sent"))]
