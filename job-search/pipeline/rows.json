@@ -43025,13 +43025,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Duck Creek Technologies",
   "title": "Sr. Director, Engineering",
   "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290",
   "apply_url": "",
-  "note": "Workday bot 2026-12-14: the posting is Bay Area (in your areas) but the batch said remote, so the bot stopped; Duck Creek's Workday also wants the new account's email verified and that email never arrived - apply on Duck Creek's site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause).",
+  "note": "Workday bot 2026-12-14: the posting is Bay Area (in your areas) but the batch said remote, so the bot stopped; Duck Creek's Workday also wants the new account's email verified and that email never arrived - apply on Duck Creek's site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause). | 2026-12-15 Workday bot: Duck Creek's Workday wants your account's email verified and the email never arrives; sign in on Duck Creek's site (use 'Resend verification') and apply.",
   "id": "66fb5325fb46",
   "added": "2026-12-10T17:56:34Z",
   "sent": [
@@ -59661,13 +59661,13 @@
   "dropped": true
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Leidos",
   "title": "Lead Forward Deployed Engineer",
   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
   "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
-  "note": "Leidos requires US citizenship (no clearance stated): only you can confirm that, so apply yourself; Dice's date 2026-12-14, req R-00199016-1 may be a re-post. | Posted 2026-12-14 (workday); Remote (US) ('We are fully remote and distributed'; prefers candidates near Reston, VA; must be able to travel); $111,150 - $200,925. Lead forward deployed engineer deploying AI / LLM solutions with Leidos's customers (8+ yrs software / solutions engineering incl. 3+ yrs deploying AI or LLM solutions); US citizenship required, no clearance stated. FDE titles are in (RULES.md titles). Workday-hosted: no Workday requests today (lane brief), so the Workday posting date is not checked; the date is Dice's (Dice imports run 1-2 days behind employer dates and sometimes re-date older postings). Workday req R-00199016-1 (the '-1' suffix marks a copied requisition, so it may be a re-post). careers.leidos.com is paused in blocks.json; the link above is Leidos's own Workday posting read from the Dice page. Dice listing: https://www.dice.com/job-detail/944124c8-3b0c-4194-98d5-a83277f02485 Leidos before this file: 2 applied + 2 listed. Source: dice lane 20261214c. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause).",
+  "note": "Leidos requires US citizenship (no clearance stated): only you can confirm that, so apply yourself; Dice's date 2026-12-14, req R-00199016-1 may be a re-post. | Posted 2026-12-14 (workday); Remote (US) ('We are fully remote and distributed'; prefers candidates near Reston, VA; must be able to travel); $111,150 - $200,925. Lead forward deployed engineer deploying AI / LLM solutions with Leidos's customers (8+ yrs software / solutions engineering incl. 3+ yrs deploying AI or LLM solutions); US citizenship required, no clearance stated. FDE titles are in (RULES.md titles). Workday-hosted: no Workday requests today (lane brief), so the Workday posting date is not checked; the date is Dice's (Dice imports run 1-2 days behind employer dates and sometimes re-date older postings). Workday req R-00199016-1 (the '-1' suffix marks a copied requisition, so it may be a re-post). careers.leidos.com is paused in blocks.json; the link above is Leidos's own Workday posting read from the Dice page. Dice listing: https://www.dice.com/job-detail/944124c8-3b0c-4194-98d5-a83277f02485 Leidos before this file: 2 applied + 2 listed. Source: dice lane 20261214c. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause). | 2026-12-15 Workday bot: Leidos asks you to sign its Post-Government Employment Certification (GC489) and whether your degree was earned in the last 24 months; your answers and signature only.",
   "id": "2dc8564079fd",
   "added": "2026-12-14T19:18:22Z",
   "sent": [
@@ -61281,37 +61281,37 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Credit Acceptance",
   "title": "Senior Software Engineer, Data",
   "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer--Data_R14293",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); 3 hubs incl. SF Bay Area (hybrid); $156,056 - $218,479. Workday lookup 2026-12-15 06:03Z (posted 5 days ago); Built In lists hybrid 3 days at a hub: SF Bay Area (Fremont / Oakland), Southfield MI or Bellevue WA. Auto lender: Bay Area allowed. Source: Workday lookups 2026-12-15.",
+  "note": "Posted 2026-12-10 (workday); 3 hubs incl. SF Bay Area (hybrid); $156,056 - $218,479. Workday lookup 2026-12-15 06:03Z (posted 5 days ago); Built In lists hybrid 3 days at a hub: SF Bay Area (Fremont / Oakland), Southfield MI or Bellevue WA. Auto lender: Bay Area allowed. Source: Workday lookups 2026-12-15. | 2026-12-15 Workday bot: Credit Acceptance asks a bot-filter question ('What is two plus two?'); the bots never answer human checks, so finish it on Credit Acceptance's site.",
   "id": "94797a5e488c",
   "added": "2026-12-15T06:04:45Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Credit Acceptance",
   "title": "Senior Software Engineer, Platform Services",
   "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer_R14283",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); 3 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 3 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15.",
+  "note": "Posted 2026-12-10 (workday); 3 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 3 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15. | 2026-12-15 Workday bot: Credit Acceptance asks a bot-filter question ('What is two plus two?'); finish it yourself.",
   "id": "c0d0fc354d0f",
   "added": "2026-12-15T06:04:45Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Credit Acceptance",
   "title": "Staff Software Engineer, Contact Center",
   "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Staff-Software-Engineer--Contact-Center_R14294",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); 2 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 2 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15.",
+  "note": "Posted 2026-12-10 (workday); 2 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 2 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15. | 2026-12-15 Workday bot: Credit Acceptance asks a bot-filter question ('What is two plus two?'); finish it yourself.",
   "id": "4b755cb17a32",
   "added": "2026-12-15T06:04:45Z",
   "sent": []
@@ -61323,10 +61323,11 @@
   "title": "Sr. Software Engineer, Supply Chain Technology",
   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Sr-Software-Engineer--Supply-Chain-Technology_Req201213",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); GEORGIA - VIRTUAL (remote); $80,000 - $180,000. Workday lookup 2026-12-15 06:03Z (posted today). Listed as Georgia - Virtual: confirm the posting allows remote from California before submitting. Source: Workday lookups 2026-12-15.",
+  "note": "Posted 2026-12-15 (workday); GEORGIA - VIRTUAL (remote); $80,000 - $180,000. Workday lookup 2026-12-15 06:03Z (posted today). Listed as Georgia - Virtual: confirm the posting allows remote from California before submitting. Source: Workday lookups 2026-12-15. | 2026-12-15 Workday bot: dropped, the posting is GEORGIA - VIRTUAL (remote limited to Georgia).",
   "id": "510a62f3ab0e",
   "added": "2026-12-15T06:04:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": true
  },
  {
   "route": "apply_myself",
