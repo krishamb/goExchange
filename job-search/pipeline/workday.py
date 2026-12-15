@@ -62,9 +62,18 @@ NOT_REMOTE = re.compile(r"\b(not (a )?remote|no remote|non-remote|hybrid|on-?sit
 TEN = [t for t in json.load(open(os.path.join(HERE, "wd_tenants.json"))) if not t.get("skip")]
 if os.environ.get("WD_ONLY"): TEN = [t for t in TEN if t["tenant"] in os.environ["WD_ONLY"].split(",")]
 keep, why, names = [], {}, {}
+# 2026-12-15: save after every tenant, and WD_RESUME=1 continues the same tag (a timeout or a container restart lost a
+# 50-minute sweep that only wrote its rows at the very end)
+OUTF = os.path.join(OUTD, f"wd_{tag}.json"); DONE_F = os.path.join(OUTD, f"wd_{tag}_done.json"); done = set()
+if os.environ.get("WD_RESUME"):
+    try: keep = json.load(open(OUTF))
+    except Exception: pass
+    try: done = set(json.load(open(DONE_F)))
+    except Exception: pass
 def W(k): why[k] = why.get(k, 0) + 1
 for t in TEN:
     if STOP: break
+    if t["tenant"] in done: continue
     p = urllib.parse.urlsplit(t["url"]); host = p.netloc; site = t["site"]; co = t.get("company") or t["tenant"]
     api = f"https://{host}/wday/cxs/{t['tenant']}/{site}"; seen = set(); n = 0
     ok0, w0 = g.allow(co, "")   # company-level gates (never-apply, interviewing, rejected, cap reached): skip the whole tenant
@@ -96,6 +105,9 @@ for t in TEN:
             us = bool(ns["USOK"].search(locs) or ns["US_CITY"].search(locs) or re.search(r"\b(US|USA)\b", locs)) and not (ns["NONUS"].search(locs) and not ns["USOK"].search(locs))
             if ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I)): place = "SF Bay Area"
             elif remote and (us or not ns["NONUS"].search(locs)): place = "remote (US)"
+            elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I)
+                  and (re.search(r"hybrid", rt, re.I) or re.search(r"\bhybrid\b", body[:4000], re.I)) and not re.search(r"fully on-?site|100% on-?site|five days (a|per) week in", body, re.I)
+                  and re.search(r"\b(director|head of|vice president|vp|chief|cto|cio|managing director)\b", ti, re.I)): place = "New York hybrid"
             else: W("location: " + ("non-US" if ns["NONUS"].search(locs) and not us else "on-site / hybrid outside the Bay Area")); continue
             pm = pay_max(body)
             if pm and pm < 180000: W("pay below floor"); continue
@@ -104,12 +116,14 @@ for t in TEN:
             if not ok: W("gate (in-run cap): " + gw.split("(")[0].strip()); continue
             keep.append({"route": "bot_hold", "ats": "workday", "company": co, "title": ti, "url": x.get("externalUrl") or f"https://{host}/{site}{path}", "apply_url": "",
                          "note": f"Posted {start or j.get('postedOn')}; {place} ({locs[:90]}); {('pay up to $%.0fK' % (pm / 1000)) if pm else 'pay not stated'}; Workday (bot)."})
-    print(f"{co}: {n} postings read")
+    print(f"{co}: {n} postings read", flush=True)
+    if not STOP: done.add(t["tenant"])
+    json.dump(keep, open(OUTF, "w"), indent=0); json.dump(sorted(done), open(DONE_F, "w"))
 if names:   # keep the tenant names the sites report, so the gates match the ledger's company names next time
     T = json.load(open(os.path.join(HERE, "wd_tenants.json")))
     for x in T:
         if x["tenant"] in names and not x.get("company_checked"): x["company_site_name"] = names[x["tenant"]]
     open(os.path.join(HERE, "wd_tenants.json"), "w").write("[\n" + ",\n".join(json.dumps(x) for x in T) + "\n]\n")
-json.dump(keep, open(os.path.join(OUTD, f"wd_{tag}.json"), "w"), indent=0)
+json.dump(keep, open(OUTF, "w"), indent=0)
 print(f"workday {tag}: tenants {len(TEN)} | kept {len(keep)} | stopped {STOP} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
 for k in keep: print(f"  {k['company'][:18]:18} | {k['title'][:60]:60} | {k['note'][:90]:90} | {k['url']}")

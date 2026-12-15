@@ -30702,7 +30702,11 @@
     "Staff Software Engineer",
     "Staff Machine Learning Engineer",
     "Senior Director, Product Management, Consumer (Bottom-Funnel)"
-   ]
+   ],
+   "rejected_roles": [
+    "Staff Machine Learning Engineer"
+   ],
+   "status": "2026-12-15 10:08 AM PT: rejected (Staff Machine Learning Engineer)"
   },
   "scale": {
    "name": "Scale AI",
