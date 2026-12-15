@@ -247,7 +247,7 @@
  },
  "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
   "company": "Applied",
-  "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
+  "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
  },
@@ -376,5 +376,11 @@
   "title": "MTS, IT Engineer",
   "at": "2026-12-15T18:14Z",
   "why": "corporate IT at a frontier lab"
+ },
+ "https://careers.te.com/job/Senior-Manager%2C-Data-Analytics-&-AI/163456-en_US/": {
+  "company": "TE Connectivity",
+  "title": "Senior Manager, Data Analytics & AI",
+  "at": "2026-12-15",
+  "why": "commercial-analytics strategy in TE's IT job category (corporate IT / analytics, out)"
  }
 }

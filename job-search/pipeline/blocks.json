@@ -358,10 +358,10 @@
   "note": "leadership lane 20261214d: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=100&sort_by=timestamp&query=&location="
  },
  "careers.qualcomm.com": {
-  "until": 1796948277.307322,
-  "code": 429,
-  "at": "2026-12-10T00:17:57Z",
-  "note": "exec lane 20261209 (executive-roles sweep): 429 on https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=director&location=United%20States&start=10&sort_by=timestamp"
+  "until": 1797366243.6628492,
+  "code": 403,
+  "at": "2026-12-15T19:24:03Z",
+  "note": "leadership lane 20261215: 403 on https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp&query=director&location=United%20States"
  },
  "boldstart.vc": {
   "until": 1797015596.2348745,

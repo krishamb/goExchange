@@ -62223,5 +62223,65 @@
   "id": "e04e97b53062",
   "added": "2026-12-15T19:21:35Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Scopely",
+  "title": "Director of Product, Gameplay",
+  "url": "https://job-boards.greenhouse.io/scopely/jobs/5493747008",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (Greenhouse first published 2026-12-01T19:48Z; still live in the 17:31Z h1215h sweep) (greenhouse); Remote (US) or hybrid in Culver City, CA. Posting text: 'This role can be fully remote in the US or hybrid in our Culver City office' (location field: 'US - Culver City, California, United States; US - United States').; $186,300 - $291,000 (stated range for CA, CO, NJ, NY and WA). Product director for an unannounced free-to-play action-RPG with a licensed IP (mobile + PC, approaching pre-production): owns roadmap and product outcomes, aligns executives and development pods, sets product culture; asks for a track record leading F2P product development on mobile. A product-management director (in scope since the applicant's 2026-12-13 rule); the 'mobile' exclusion is about mobile engineering, but the game-product focus is the applicant's fit call. The hourly sweep dropped it on location (the remote-US option is stated only in the text, which also offers hybrid), so it was never routed. Board 'scopely' is in boards.json. Scopely load: 1 applied + 1 dropped row. Posted on the first day of the 14-day window. gates.allow OK. Leadership lane 2026-12-15. Source: Greenhouse raw re-screen (h1215h_raw, no requests). Source: leadership lane 20261215.",
+  "id": "8f7d69457652",
+  "added": "2026-12-15T19:25:20Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Netflix",
+  "title": "Engineering Manager - Consumer Authorization",
+  "url": "https://explore.jobs.netflix.net/careers/job/790320009999",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (Netflix careers API t_create 2026-12-10T00:00Z; requisition JR44078) (eightfold); Remote, United States; $436,000 - $810,000 (Netflix: the range varies by location). Identity Engineering org: leads the backend team that builds the authorization / access-policy platforms (ABAC, RBAC, policy engines) used by Netflix streaming, Ads and Games at high scale; distributed-systems backend infrastructure, partnering with product, engineering and security (a platform EM, not a security-only role). Netflix hires on its own careers site (Eightfold), so Apply Myself with this link. Netflix load: 3 applied + 5 listed = 8, so this is the 9th of 10. Source: Netflix public careers API (keyword 'engineering manager', newest first). gates.allow OK. Leadership lane 2026-12-15. Source: leadership lane 20261215.",
+  "id": "586bb2fc5a71",
+  "added": "2026-12-15T19:25:20Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Genius Sports",
+  "title": "Engineering Manager, Advertising Technology",
+  "url": "https://job-boards.greenhouse.io/geniussports/jobs/8228615003",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (Greenhouse first published 2026-12-08T18:30Z; still live in the 17:31Z h1215h sweep) (greenhouse); New York, NY (hybrid; see note); $200,000 - $270,000. People-manager EM for Genius Sports' ad-tech engineering team (team delivery, coaching and career growth, partnering with product and design). The posting does not state a work schedule, so the hourly sweep dropped it as New York without hybrid wording; Genius Sports' New York roles posted the same day in the same $200K-$270K band (Staff PM Story Engine / Positional Tracking, already applied) and its earlier NYC ad-tech roles are listed as Hybrid on Built In NYC, so it is treated as New York hybrid (if the form says fully on-site, drop it). Prior: rejected 2026-10-21 for Staff Software Engineer, Fan Engagement (a different role; gates allow). Genius Sports load: 4 applied + these 2 = 6. The posting says the company discloses where it uses AI in hiring. Board 'geniussports' is in boards.json. gates.allow OK. Leadership lane 2026-12-15. Source: Greenhouse raw re-screen (h1215h_raw, no requests). New York; the posting states no schedule. Genius Sports' New York roles in this band are listed hybrid on Built In NYC; if the form says fully on-site, drop it. Source: leadership lane 20261215.",
+  "id": "a94d355350d5",
+  "added": "2026-12-15T19:25:20Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Genius Sports",
+  "title": "Engineering Manager, Broadcast Augmentation",
+  "url": "https://job-boards.greenhouse.io/geniussports/jobs/8228681003",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (Greenhouse first published 2026-12-08T18:30Z; still live in the 17:31Z h1215h sweep) (greenhouse); New York, NY (hybrid; see note); $200,000 - $270,000. People-manager EM for the broadcast-augmentation software team (real-time graphics / data overlays on live sports video; same generic EM duties as the ad-tech EM: delivery, coaching, partnering with product and design). Work schedule not stated in the posting; treated as New York hybrid for the same reason as the Advertising Technology EM (Genius Sports' same-day NYC roles in the same pay band are listed Hybrid on Built In NYC; drop it if the form says fully on-site). Prior rejection was for a different role (Staff Software Engineer, Fan Engagement, 2026-10-21). Board 'geniussports' is in boards.json. gates.allow OK. Leadership lane 2026-12-15. Source: Greenhouse raw re-screen (h1215h_raw, no requests). New York; the posting states no schedule. Genius Sports' New York roles in this band are listed hybrid on Built In NYC; if the form says fully on-site, drop it. Source: leadership lane 20261215.",
+  "id": "f3c8a2ff8bb4",
+  "added": "2026-12-15T19:25:20Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "GoodPower",
+  "title": "Chief Technology Officer",
+  "url": "https://goodpower.applytojob.com/apply/GrKdMlV4Es/Chief-Technology-Officer",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (jazzhr); Remote (US); $220K-$230K. Remote US, $220K-$230K. GoodPower's page shows no posting date; Working Nomads listed it about Dec 8 and Built In on Dec 15. JazzHR form (no bot). Source: leadership lane 20261215. Source: leadership lane 20261215.",
+  "id": "eb8b10b3a9f6",
+  "added": "2026-12-15T19:25:20Z",
+  "sent": []
  }
 ]
