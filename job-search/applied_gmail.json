@@ -15129,15 +15129,17 @@
    "dates": [
     "2026-10-16",
     "2026-12-03",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Blockchain Engineer",
     "Senior Backend Engineer (Trading Infrastructure)",
     "Senior Data Engineer",
     "Staff Product Manager, Platform & API",
-    "Senior Product Manager, Infrastructure & Ecosystem"
+    "Senior Product Manager, Infrastructure & Ecosystem",
+    "Senior Software Engineer, Backend - App Engineering"
    ],
    "status": "rejected 2026-11-20 (Blockchain Engineer): Greenhouse email: moving forward with other candidates"
   },
