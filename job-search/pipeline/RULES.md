@@ -908,3 +908,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-15 ~14:30Z: Greenhouse boards-api answered 429 at the very start of two full sweeps in a row (12:29Z, 14:29Z) after
   clean sweeps at 06:30Z and 10:31Z. After two start-of-sweep 429s, wait about 3 hours before the next full Greenhouse sweep
   (next: 17:30Z) instead of retrying every hour; single-board reads for bot batches are unaffected.
+
+- 2026-12-15 (builtin lane finding): business-area words in a title (marketing, legal, partnerships, creative, advertising, accounting,
+  risk, compliance, governance, payroll, partner) now exclude a title only in its ROLE part, before the first ", " / " - " / en or em
+  dash / "(" / "|" / ":" / "/". "Engineering Manager, Advertising Technology", "Lead Product Manager, Private Markets Accounting" and
+  "Engineering Manager - Payroll" stay in; "Marketing Engineer", "Risk Engineer", "Compliance Engineer", "Partner Engineer" stay out;
+  "product marketing", security, finance, operations and people stay out anywhere (harvest.py NO; every tool that execs it).
