@@ -37130,7 +37130,9 @@
   "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $229K-$343K; 9+ yrs; leads the Spam & Abuse team (account protection: spam, bots, account takeover). Snap applies through Workday (snapchat.wd1, site snap): the Workday bot searches the title there after the pause (2026-12-08T23:26Z). Snap: 3 earlier applications (no turn-down; one role closed). 2026-12-14: Snap: candidate-account creation failed for the bot on 12-14.",
   "id": "38752fe35337",
   "added": "2026-12-08T13:38:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -37142,7 +37144,9 @@
   "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $262K-$364K; 10+ yrs; leads capacity planning and resource management for Google's compute infrastructure (AI/ML accelerators, cloud). Apply on Google Careers (search the title; needs your Google sign-in). Google: last application 2026-10-12.",
   "id": "595bea8a3cf6",
   "added": "2026-12-08T13:38:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "one_click",
@@ -39235,7 +39239,9 @@
   "note": "Posting date not shown (servicenow careers (company site)); not verified, Santa Clara, CA; pay not stated. LinkedIn listing 2026-12-08 (Santa Clara). The employer posting could not be read (careers.servicenow.com refuses automated reads): search this exact title on ServiceNow's careers site and confirm it is newly posted before applying (other ServiceNow Santa Clara engineering-director postings show $221,200-$387,100). Company total incl. this row: 1 of 10. Source: LinkedIn search li1209a (9 PM routine 2026-12-08 PT), resolved on the employer's site 2026-12-09. Source: LinkedIn li1209a resolved.",
   "id": "5341ed8dbbc0",
   "added": "2026-12-09T05:24:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39635,7 +39641,9 @@
   "note": "Remote - United States; $150,000 - $185,000; first on the newest-first list. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
   "id": "4905e461d85c",
   "added": "2026-12-09T07:33:13Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39647,7 +39655,9 @@
   "note": "Remote - United States; $150,000 - $195,000; older requisition id. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
   "id": "aa3117917b3f",
   "added": "2026-12-09T07:33:13Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -39659,7 +39669,9 @@
   "note": "Remote - United States; $139,500 - $180,000; older requisition id. Bold Penguin's UKG Ready board shows no posting date anywhere, so the 14-day rule cannot be checked (left out of the dated lists; listed in the chat). Applicant-named list 2026-12-09 (AI insurance), resolved by the research lane on the employer's own board.",
   "id": "da1c9600f036",
   "added": "2026-12-09T07:33:13Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -60133,7 +60145,9 @@
   "note": "Remote US; $167.6K-$301.8K (Built In, 2026-12-14). Akamai's Workday search did not answer; use Built In's Apply button. | 2026-12-15: Akamai hires on Oracle Recruiting Cloud (job 4548, leadership lane 20261214d); sent to the Oracle bot (orc_batch_1214d). | 2026-12-15 00:37-00:58Z: the Oracle bot reached Akamai's sign-in step 4 times, but Akamai's one-time-code email never arrived (Infoblox's did not either on 12-14). Apply on Akamai's Oracle site yourself: https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4548",
   "source": "Built In bi1214t + Workday lookup 2026-12-14",
   "added": "2026-12-14",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "one_click",
@@ -60219,7 +60233,9 @@
   "note": "Remote US (Built In, 2026-12-14); no Greenhouse / Ashby / Lever board found: use Built In's Apply button and confirm the employer's posting date.",
   "source": "Built In bi1214u",
   "added": "2026-12-14",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "one_click",
@@ -60775,7 +60791,9 @@
   "note": "Posting date not shown (employer); not stated, not stated on the posting; $100,000-$200,000 + equity $25K-$100K. Applicant's AI-healthcare list (2026-12-15; apply to all roles there, Distinguished Architect resume). posting states no location or work mode (form asks for US work authorization and your city); older GenHealth engineering listings on job boards said Boston on-site: confirm remote US before applying. Applies through the form on genhealth.com (no ATS) Source: AI healthcare list (applicant 2026-12-15).",
   "id": "9c4be225d3cd",
   "added": "2026-12-15T02:04:57Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -61077,7 +61095,9 @@
   "note": "Posted 2026-12-15 (builtin); In-Office, USA, San Francisco, California, USA; 252000-280000. Built In bi1215c; Uber hires on its own careers site. Apply there or via Built In's link; check the employer's posting date. Source: hourly a1215c + Built In bi1215c.",
   "id": "f03599781d01",
   "added": "2026-12-15T05:33:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -61089,7 +61109,9 @@
   "note": "Posted 2026-12-15 (builtin); In-Office, USA, Sunnyvale, California, USA, San Francisco, California, USA; 190000-211000. Built In bi1215c; Uber hires on its own careers site. Apply there or via Built In's link; check the employer's posting date. Source: hourly a1215c + Built In bi1215c.",
   "id": "09645f10f2a4",
   "added": "2026-12-15T05:33:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -61101,6 +61123,120 @@
   "note": "Posted 2026-12-15 (builtin); In-Office, USA, San Francisco, California, USA; 216000-240000. Built In bi1215c; Uber hires on its own careers site. Apply there or via Built In's link; check the employer's posting date. Source: hourly a1215c + Built In bi1215c.",
   "id": "00399c01b80b",
   "added": "2026-12-15T05:33:34Z",
-  "sent": []
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Capital One",
+  "title": "Director, AI Engineering (Remote - eligible)",
+  "url": "https://www.linkedin.com/jobs/view/4478038378",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Francisco, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "7283c21bb3ec",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Seer",
+  "title": "Head of Platform",
+  "url": "https://www.linkedin.com/jobs/view/4501977081",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Francisco, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "b819fa7f698e",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "NetApp",
+  "title": "VP, Engineering (Cloud Storage)",
+  "url": "https://www.linkedin.com/jobs/view/4500306597",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Jose, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "0ca9d5868c5b",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Amazon",
+  "title": "Software Development Manager, Kpop DP",
+  "url": "https://www.linkedin.com/jobs/view/4502280490",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (Sunnyvale, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "c35a557244cb",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Cadence",
+  "title": "Applied ML Director (Technical Team Lead)",
+  "url": "https://www.linkedin.com/jobs/view/4450340867",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Jose, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "a87a1cad2bf0",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Amazon Web Services (AWS)",
+  "title": "Senior Manager, Software Dev, Forward Deployed Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4502291185",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (East Palo Alto, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "4ffdb8cfcb79",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Netflix",
+  "title": "Engineering Manager - Content Understanding Foundations",
+  "url": "https://www.linkedin.com/jobs/view/4500358543",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (Los Gatos, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "a559cbba4bce",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Seer",
+  "title": "Head of Machine Learning Engineering",
+  "url": "https://www.linkedin.com/jobs/view/4501955980",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Francisco, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "id": "43fe906678fe",
+  "added": "2026-12-15T06:01:28Z",
+  "sent": [
+   "2026-12-15T06:03:03Z"
+  ]
  }
 ]
