@@ -19281,12 +19281,14 @@
     "2026-09-29",
     "2026-09-30",
     "2026-11-09",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-14"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "AI Solution Architecture Director",
-    "Director of AI Workload Intelligence"
+    "Director of AI Workload Intelligence",
+    "Lead AI Engineer"
    ]
   },
   "skillable": {
@@ -26313,12 +26315,14 @@
    "name": "Freenome",
    "dates": [
     "2026-11-03",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-14"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Staff Software Engineer",
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Manager, Software Engineering"
    ],
    "status": "rejected 2026-11-24 (Senior Staff Software Engineer): Greenhouse email: moving forward with other candidates"
   },
