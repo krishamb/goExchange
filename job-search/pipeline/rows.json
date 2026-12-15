@@ -60470,7 +60470,7 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "dropped",
   "ats": "workday",
   "company": "Bullish",
   "title": "Senior Product Manager, Brokerage APIs",
@@ -60481,7 +60481,8 @@
   "added": "2026-12-15T00:39:06Z",
   "sent": [
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": "2026-12-15T06:05Z: Bullish is a regulated crypto exchange (financial institution); New York hybrid counts there only at Director+, and this is a Senior PM (posting: New York / London, $205K-$260K)."
  },
  {
   "route": "one_click",
