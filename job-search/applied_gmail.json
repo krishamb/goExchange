@@ -4692,11 +4692,13 @@
     "Software Engineer Technical Leader, Tokenomics",
     "Lead Backend Engineer,  Studio (Hybrid)",
     "Lead Backend Engineer, AI Defense (Hybrid)",
-    "Principal Software Engineer, AI Defense (Hybrid)"
+    "Principal Software Engineer, AI Defense (Hybrid)",
+    "Lead Backend Engineer, Studio (Hybrid)"
    ],
-   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security).",
+   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security). | 2026-12-15 1:05 PM PT: rejected (Lead Backend Engineer, Studio (Hybrid)): Cisco email: not moving forward (Req. 2029193)",
    "rejected_roles": [
-    "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)"
+    "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)",
+    "Lead Backend Engineer, Studio (Hybrid)"
    ]
   },
   "cision": {
@@ -6912,7 +6914,11 @@
    "roles": [
     "Senior Director of Engineering, New Subjects",
     "Staff Product Manager, Conversational AI"
-   ]
+   ],
+   "rejected_roles": [
+    "Staff Product Manager, Conversational AI"
+   ],
+   "status": "2026-12-15 1:05 PM PT: rejected (Staff Product Manager, Conversational AI): Duolingo email: not moving forward"
   },
   "dynamiclifecycleinnovations": {
    "name": "Dynamic Lifecycle Innovations",
@@ -26633,7 +26639,10 @@
     "Senior Product Engineer (Full Stack)",
     "Staff Full Stack Engineer, Engineering Lead"
    ],
-   "status": "rejected 2026-11-23: Greenhouse email: not proceeding with candidacy"
+   "status": "rejected 2026-11-23: Greenhouse email: not proceeding with candidacy | 2026-12-15 1:05 PM PT: rejected (Staff Full Stack Engineer, Engineering Lead): CopilotIQ email: not proceeding with your candidacy",
+   "rejected_roles": [
+    "Staff Full Stack Engineer, Engineering Lead"
+   ]
   },
   "candidly": {
    "name": "Candidly",
