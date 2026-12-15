@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797287457.078643
+  "t": 1797295019.5665905
  },
  "remotive.com_last": {
   "at_ts": 1797279952.5702572
@@ -9,10 +9,11 @@
   "at_ts": 1797290973.2884727
  },
  "myworkdayjobs.com": {
-  "until": 1797295772.5408895,
+  "until": 1797299411.789619,
   "code": 429,
-  "at": "2026-12-14T23:49:32Z",
-  "host": "unitytech.wd1.myworkdayjobs.com"
+  "at": "2026-12-15T00:50:11Z",
+  "host": "homedepot.wd5.myworkdayjobs.com",
+  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
  },
  "www.linkedin.com": {
   "until": 1797279933.0055718,

@@ -16,7 +16,7 @@ for c in cands:
     ok, why = g.allow(co, ti, u, extra=keep)
     if not ok: dropped.append((co, ti, why)); continue
     ats = (c.get("ats") or "").lower()
-    route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday") else "apply_myself"
+    route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday", "oraclecloud") else "apply_myself"   # 2026-12-15: Oracle Recruiting Cloud has a bot (tools/apply_oraclecloud.py)
     au = c.get("apply_url") or ""
     if not au and ats == "ashby": au = u.rstrip("/") + "/application"
     if not au and ats == "lever": au = u.rstrip("/") + "/apply"

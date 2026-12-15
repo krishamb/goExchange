@@ -2072,7 +2072,7 @@
     "2026-12-13",
     "2026-12-14"
    ],
-   "count": 9,
+   "count": 12,
    "roles": [
     "Engineering Manager - Observability",
     "Senior Software Engineer - Transport Infrastructure",
@@ -2081,7 +2081,10 @@
     "Staff Software Engineer - Menu Platform",
     "Staff Developer Experience Engineer",
     "Member of Technical Staff",
-    "Finance Data Engineering Director"
+    "Finance Data Engineering Director",
+    "Member of Technical Staff - Applied AI",
+    "Staff Backend Engineer",
+    "Senior Full Stack Engineer"
    ],
    "status": "rejected 2026-10-19"
   },
@@ -4611,14 +4614,16 @@
    "name": "CircleCI",
    "dates": [
     "2026-09-29",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-14"
    ],
-   "count": 4,
+   "count": 5,
    "rejected": true,
    "roles": [
     "Staff Software Engineer, Delivery Engineering",
     "Staff Software Engineer, On-Prem",
-    "Senior Software Engineer, Query"
+    "Senior Software Engineer, Query",
+    "Engineering Manager, Execution"
    ],
    "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now; rejected 2026-12-05 (Staff Software Engineer, Delivery Engineering): not the best fit at this time; rejected 2026-12-07 (Staff Software Engineer, On-Prem): not the best fit at this time; rejected 2026-12-08 (Senior Software Engineer, Query): CircleCI (Greenhouse) email 9:32 AM PT: not the best fit at this time"
   },
@@ -8290,16 +8295,18 @@
     "2026-10-16",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-14"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Senior Software Engineer",
     "Manager Software Engineering",
     "Senior Engineering Manager, dbt Engine",
     "Senior Staff Forward Deployed Engineer",
     "Senior Staff Software Engineer",
-    "Staff Software Engineer, Backend"
+    "Staff Software Engineer, Backend",
+    "Staff Product Manager, Hybrid Deployment"
    ]
   },
   "fivetrandbtlabs": {
@@ -9894,11 +9901,13 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-14"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
-    "Deployment Engineer"
+    "Deployment Engineer",
+    "Member of Technical Staff, Growth"
    ]
   },
   "harmony": {
@@ -10974,9 +10983,10 @@
     "2026-12-05",
     "2026-12-07",
     "2026-12-10",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Senior Software Engineer II, Ads Data Solutions Engineering",
     "Director, AI Solutions Strategy & Planning",
@@ -10985,7 +10995,8 @@
     "Staff Software Engineer, Ads Data Platform",
     "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
     "Applied AI Lead",
-    "Senior AI Applications Engineer, Finance"
+    "Senior AI Applications Engineer, Finance",
+    "Senior Product Manager - Retailer Growth Platform"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward; rejected 2026-12-08 (Staff Software Engineer, Ads Data Platform): Instacart email 6:32 AM PT: unable to move forward",
    "rejected": true
@@ -12729,16 +12740,18 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-10",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Staff Software Engineer, Lyft Business",
     "Engineering Manager, Lyft Business",
     "Senior Director, Infrastructure Engineering",
     "Senior Software Engineer, Forecasting & Real-Time Optimization",
     "Senior Software Engineer, Rider",
-    "Senior Product Manager, Customer Care Platform & Data"
+    "Senior Product Manager, Customer Care Platform & Data",
+    "Senior Product Manager, Rider Products & Experience"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Lyft Business)"
   },
@@ -12775,15 +12788,17 @@
    "dates": [
     "2026-10-15",
     "2026-11-09",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-14"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Staff Data Engineer, Core Migrations",
     "Senior Data Engineer - Analytics",
     "Engineering Manager, Enterprise Data Warehouse & Analytics",
     "Senior Data Engineer",
-    "Sr/Staff Software Engineer, Backend | Web Products"
+    "Sr/Staff Software Engineer, Backend | Web Products",
+    "Senior Product Manager"
    ]
   },
   "macroscope": {
@@ -17535,15 +17550,17 @@
    "dates": [
     "2026-10-11",
     "2026-10-23",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Head of AI Developer Infrastructure",
     "Head of Financial Products",
-    "Staff Platform Engineer"
+    "Staff Platform Engineer",
+    "Staff Engineer, AI-Native Commerce"
    ],
-   "status": "same employer as phoenixecommercetechnologies; Oct 11 role not recorded",
+   "status": "same employer as phoenixecommercetechnologies; Oct 11 role not recorded | 2026-12-14 3:50 PM PT: applicant applied (Lever confirmation) to Staff Engineer, AI-Native Commerce from the 2333Z auto page.",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
   "relationinsuranceservices": {
