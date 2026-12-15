@@ -8425,11 +8425,13 @@
   "fleetio": {
    "name": "Fleetio",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Platform Engineer"
+    "Senior Platform Engineer",
+    "Senior Product Engineer, Parts"
    ],
    "status": "rejected 2026-10-21 (Senior Platform Engineer)"
   },
@@ -11094,9 +11096,10 @@
     "2026-12-07",
     "2026-12-10",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Senior Software Engineer II, Ads Data Solutions Engineering",
     "Director, AI Solutions Strategy & Planning",
@@ -11106,7 +11109,8 @@
     "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
     "Applied AI Lead",
     "Senior AI Applications Engineer, Finance",
-    "Senior Product Manager - Retailer Growth Platform"
+    "Senior Product Manager - Retailer Growth Platform",
+    "Senior Engineering Manager, ML Infrastructure & Generative AI Platform"
    ],
    "status": "rejected 2026-10-23 (Engineering Manager, Site Reliability); rejected 2026-12-03 (Senior Software Engineer II, Ads Data Solutions Engineering): Instacart via email 1:47 PM PT: unable to move forward; rejected 2026-12-04 (Director, AI Solutions Strategy & Planning): unable to move forward; rejected 2026-12-08 (Staff Software Engineer, Ads Data Platform): Instacart email 6:32 AM PT: unable to move forward",
    "rejected": true
@@ -12481,7 +12485,7 @@
     "2026-12-11",
     "2026-12-15"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Director, AI Platforms",
     "Staff Data Engineer, Data Platform Core (AI Native)",
@@ -12489,7 +12493,8 @@
     "Principal Agentic Engineer, AI Ecosystem",
     "Staff AI Platform Engineer",
     "VP, AI Transformation",
-    "Staff Software Engineer, Cloud, Direct Revenue (AI Native)"
+    "Staff Software Engineer, Cloud, Direct Revenue (AI Native)",
+    "Senior Director, Product, Ads"
    ],
    "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role)"
   },
@@ -13411,9 +13416,10 @@
     "2026-09-29",
     "2026-10-16",
     "2026-12-03",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
@@ -13422,7 +13428,8 @@
     "Senior Software Engineer - Investments",
     "Engineering Manager - Payroll",
     "Engineering Manager - Bank Accounts",
-    "Senior Software Engineer - Banking Integration Platform"
+    "Senior Software Engineer - Banking Integration Platform",
+    "Senior Engineering Manager - Fraud"
    ]
   },
   "mercyships": {
@@ -13987,15 +13994,17 @@
    "name": "Motive",
    "dates": [
     "2026-09-30",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 5,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Engineering Manager, Platform",
     "Staff Software Engineer, Backend",
-    "Director, Developer Platform & Experience"
+    "Director, Developer Platform & Experience",
+    "Senior Data Engineer"
    ],
    "status": "rejected 2026-10-02 (Senior GTM AI Engineer -Deal Desk): regret to inform, not moving forward; rejected 2026-12-03 (Senior Engineering Manager, Platform): Motive via email 9:39 AM PT: decided not to move forward; rejected 2026-12-03 (Director, Developer Platform & Experience): Motive via email 9:27 AM PT: decided not to move forward; rejected 2026-12-03 (Staff Software Engineer, Backend): Motive via email 11:30 AM PT: decided to proceed with other candidates",
    "aliases": [
@@ -21966,9 +21975,10 @@
     "2026-12-05",
     "2026-12-07",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-15"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Software Architect - Enterprise AI",
     "Staff Software Engineer, Backend",
@@ -21976,7 +21986,8 @@
     "Senior Manager, Software Engineering, Ola",
     "Staff Platform Engineer",
     "Senior Platform Engineer",
-    "Manager, Software Engineering"
+    "Manager, Software Engineering",
+    "Principal Product Manager"
    ],
    "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.",
    "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline."
