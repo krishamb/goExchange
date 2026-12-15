@@ -3430,10 +3430,11 @@
     "Staff Product Manager, Threat Detection"
    ],
    "count": 8,
-   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward | 2026-12-14: Box turned down Staff Product Manager, Threat Detection.",
+   "status": "2026-10-20: Box says it is still reviewing applications (Senior Software Engineer, Finops); rejected 2026-10-26 (Senior Software Engineer, FinOps); position filled 2026-10-28 (Engineering Manager II, Agent Runtime: filled, no longer considering applications); closed 2026-10-28 (Engineering Manager II, Agent Runtime): Position has been filled; no longer considering applications.; rejected 2026-12-08 (Senior Software Engineer, Desktop): Box email 6:25 AM PT: not moving forward; rejected 2026-12-09 (Senior Software Engineer, Query Platform): Box email 4:45 PM PT: not moving forward | 2026-12-14: Box turned down Staff Product Manager, Threat Detection. | 2026-12-15 6:53 AM PT: rejected (Senior Software Engineer, Partner Integrations)",
    "rejected": true,
    "rejected_roles": [
-    "Staff Product Manager, Threat Detection"
+    "Staff Product Manager, Threat Detection",
+    "Senior Software Engineer, Partner Integrations"
    ]
   },
   "brainco": {
@@ -7791,7 +7792,10 @@
     "Sr. Software Engineer | Framework",
     "Principal Software Engineer | MLI"
    ],
-   "status": "rejected 2026-10-08"
+   "status": "rejected 2026-10-08 | 2026-12-15 7:23 AM PT: rejected (Sr. Software Engineer | Framework)",
+   "rejected_roles": [
+    "Sr. Software Engineer | Framework"
+   ]
   },
   "extremenetworks": {
    "name": "Extremenetworks",
@@ -21431,10 +21435,13 @@
     "Engineering Manager, Trading Platform",
     "Senior Software Engineer, TRM"
    ],
-   "status": "rejected 2026-11-01 (Engineering Manager, Trading Platform): decided to move forward with other candidates",
+   "status": "rejected 2026-11-01 (Engineering Manager, Trading Platform): decided to move forward with other candidates | 2026-12-15 7:01 AM PT: rejected (Senior Software Engineer, TRM)",
    "aliases": [
     "topsteptrader",
     "Topstep Trader"
+   ],
+   "rejected_roles": [
+    "Senior Software Engineer, TRM"
    ]
   },
   "torcrobotics": {
@@ -27791,7 +27798,10 @@
     "Staff Software Engineer",
     "Senior Product Manager, Authoring"
    ],
-   "status": "rejected 2026-11-12 (Staff Software Engineer): Pathstream (Greenhouse) email: not moving forward after reviewing applications"
+   "status": "rejected 2026-11-12 (Staff Software Engineer): Pathstream (Greenhouse) email: not moving forward after reviewing applications | 2026-12-15 7:01 AM PT: rejected (Senior Product Manager, Authoring)",
+   "rejected_roles": [
+    "Senior Product Manager, Authoring"
+   ]
   },
   "actian": {
    "name": "Actian",
