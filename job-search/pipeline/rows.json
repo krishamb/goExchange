@@ -53846,13 +53846,13 @@
   "dropped": true
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "R1 RCM",
   "title": "Staff Product Manager, Data Platform - Professional Fee Billing",
   "url": "https://builtin.com/job/staff-product-manager-data-platform-professional-fee-billing/13117447",
   "apply_url": "https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/Staff-Product-Manager--Data-Platform---Professional-Fee-Billing_R260000008630",
-  "note": "Posted 2026-12-10 (builtin); Remote (US); $113,520 - $226,555. Posted 2026-12-10 (Built In). Built In card 13117447 (remote product-management senior listing (14-day)). Staff PM, data platform (professional-fee billing) at R1 RCM; remote US; pay max $226,555; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-15 Built In resolve: employer posting https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/Staff-Product-Manager--Data-Platform---Professional-Fee-Billing_R260000008630, (workday), posted 2026-12-08, Remote, USA.",
+  "note": "Posted 2026-12-10 (builtin); Remote (US); $113,520 - $226,555. Posted 2026-12-10 (Built In). Built In card 13117447 (remote product-management senior listing (14-day)). Staff PM, data platform (professional-fee billing) at R1 RCM; remote US; pay max $226,555; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-15 Built In resolve: employer posting https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/Staff-Product-Manager--Data-Platform---Professional-Fee-Billing_R260000008630, (workday), posted 2026-12-08, Remote, USA. | 2026-12-15 Workday bot: R1 RCM's 'How did you hear about us?' offers only other job boards / events / social sites, none of which is where you found it (Built In); pick your answer and submit on R1 RCM's site.",
   "id": "9778c2942289",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -57445,13 +57445,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Priceline",
   "title": "Principal Enterprise Architect, AI Platform",
   "url": "https://www.builtinnyc.com/job/principal-enterprise-architect-ai-platform/12748378",
   "apply_url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/New-York/Principal-Enterprise-Architect--AI-Platform_R5948-1",
-  "note": "Posted 2026-12-02 (builtin); New York, NY (hybrid, 2 days / week in office); $175,000 - $230,000. Posted 2026-12-02 (Built In). Built In card 12748378. Principal enterprise architect for Priceline's AI platform (golden paths for AI / ML development, platform security and scale); New York hybrid, two days in office; $175K-$230K; 12+ yrs. Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b. | 2026-12-15 Built In resolve: employer posting https://priceline.wd1.myworkdayjobs.com/Priceline/job/New-York/Principal-Enterprise-Architect--AI-Platform_R5948-1, (workday), New York, NY and Norwalk, CT (hybrid, two days in office).",
+  "note": "Posted 2026-12-02 (builtin); New York, NY (hybrid, 2 days / week in office); $175,000 - $230,000. Posted 2026-12-02 (Built In). Built In card 12748378. Principal enterprise architect for Priceline's AI platform (golden paths for AI / ML development, platform security and scale); New York hybrid, two days in office; $175K-$230K; 12+ yrs. Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b. | 2026-12-15 Built In resolve: employer posting https://priceline.wd1.myworkdayjobs.com/Priceline/job/New-York/Principal-Enterprise-Architect--AI-Platform_R5948-1, (workday), New York, NY and Norwalk, CT (hybrid, two days in office). | 2026-12-15 Workday bot: Priceline's Workday wants the new account's email verified and the email never arrived; sign in on Priceline's site (Resend verification) and apply.",
   "id": "090501aff05e",
   "added": "2026-12-13T19:53:20Z",
   "sent": [
@@ -61351,6 +61351,18 @@
   "note": "Posted 2026-12-15 (builtin); location as posted; 209700-256300. | 2026-12-15: employer posting not found by web search (Surescripts lists similar data-platform director roles as remote US); apply from Built In. Source: hourly Built In bi1215d.",
   "id": "deb33c511cac",
   "added": "2026-12-15T06:37:20Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Hummingbird Healthcare",
+  "title": "Distinguished Data Engineer",
+  "url": "https://builtin.com/job/distinguished-data-engineer/13363803",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (builtin); location as posted; 187500-243750. | 2026-12-15: Built In lists USA plus Miami, FL; confirm it is remote before applying. Source: hourly Built In bi1215e.",
+  "id": "b3a86a0ba392",
+  "added": "2026-12-15T07:33:41Z",
   "sent": []
  }
 ]
