@@ -62175,5 +62175,53 @@
   "id": "70d3b8822097",
   "added": "2026-12-15T19:17:17Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Visa",
+  "title": "Director of Admin Experiences",
+  "url": "https://corporate.visa.com/en/jobs/REF089610W",
+  "apply_url": "",
+  "note": "Posted 2026-12-13 (workday); Foster City, CA (Visa HQ; Visa requires at least 3 days a week in the office; Bay Area); $173,200 - $326,100. Product leadership: Director of Admin Experiences for Visa Client Platforms (one admin platform for onboarding, compliance, identity, contracting, fee management and support tooling). Not a people manager, but leads a team of product managers; asks 10+ yrs (BS). Workday-hosted: Visa requisition REF089610W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = the source's date: eFinancialCareers datePosted 2026-12-13T07:10Z; Dice 2026-12-13. CAUTION: REF089610W is about 2,000 below Visa's REF091547W (posted 2026-12-15), so the requisition is older; confirm on Workday that it was posted on or after 2026-12-01. Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). Dice card typed Recruiter (eFinancialCareers feed); the title rule had dropped it (no engineering / product word in the title). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF089610W). Source: Dice lane 20261215.",
+  "id": "fa6cc9a3c829",
+  "added": "2026-12-15T19:21:35Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Solventum",
+  "title": "Software Development Manager",
+  "url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/Software-Development-Manager_R01135833",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (workday); Remote (US) ('Work location: Remote'; Dice lists Utah; on-site onboarding at a company location in the first days; travel up to 15%); $143,200 - $196,900. Engineering manager of the Connexion Core interface-engine team for Solventum Health Information Systems products (the posting's internal title: Senior Supervisor, Technical Product Development). People leadership plus roadmap and backlog ownership, .NET modernization, AWS, CI/CD, FedRAMP / GovRAMP controls. Asks 8+ yrs of software development (BS) + 3 yrs managing teams + HL7 / FHIR interoperability. The posting says Solventum intends to divest its Health Information Systems business. Workday req R01135833: the link comes from the Dice page; no Workday request was made. posted = Dice's date (2026-12-15 15:54Z); the Workday date was not checked. Built In appears to list the same requisition as 'SENIOR SUPERVISOR -TECHNICAL PRODUCT DEVT(Remote)' (builtin.com/job/../9707564, same $143K-$197K band): de-duplicate if the Built In lane routes it. No visa sponsorship. Solventum before this file: 0 applied, 0 listed. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: Dice lane 20261215.",
+  "id": "0086921a94da",
+  "added": "2026-12-15T19:21:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Visa",
+  "title": "Sr. Manager, Visa Pay API Platform",
+  "url": "https://corporate.visa.com/en/jobs/REF091547W",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (workday); San Francisco, CA (Visa requires at least 3 days a week in the office; Bay Area); $180,600 - $289,300. Product management. The posting says 'Product Manager will lead the Visa Pay API platform': API product strategy, platform requirements and solution architecture for wallets, financial institutions and partners. It also includes client integration / solutioning work. Asks 8+ yrs (BS); travel 5-10%. Workday-hosted: Visa requisition REF091547W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = eFinancialCareers datePosted 2026-12-15T07:07Z (Dice 2026-12-15 13:26Z). Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). The Dice card is typed Recruiter (eFinancialCareers feed). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF091547W). Source: Dice lane 20261215.",
+  "id": "c08c0b16abbd",
+  "added": "2026-12-15T19:21:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jobvite",
+  "company": "Metropolitan Transportation Authority",
+  "title": "Principal Software Engineer - Customer Facing Applications",
+  "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oCQcBfwZ",
+  "apply_url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oCQcBfwZ",
+  "note": "Posted 2026-12-15 (jobvite); New York, NY (2 Broadway) - hybrid ('eligible for teleworking, which is currently 2 days per week', per the employer's posting); $156,476 - $184,692. MTA Digital Services (department: Customer Experience IT Products). The team builds the MTA app, TrainTime, mta.info, station real-time signage and the real-time transit data systems behind them. Full-stack: TypeScript, React / React Native, Kotlin or another JVM language, REST APIs, PostgreSQL, AWS. Asks 10+ yrs. The MTA is a New York State public transit authority. The employer's own Jobvite page was read once: open, same title, pay and telework terms, but it shows no posting date, so posted = Dice's date (2026-12-15 15:52Z). Jobvite-hosted: the main session's Jobvite bot may take it. A sibling 'Advanced Software Engineer - Customer Facing Applications' ($140.8K-$166.2K, unleveled) is below the pay floor. MTA before this file: 0 applied, 0 listed. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: Dice lane 20261215.",
+  "id": "e04e97b53062",
+  "added": "2026-12-15T19:21:35Z",
+  "sent": []
  }
 ]
