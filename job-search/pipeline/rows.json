@@ -61239,5 +61239,53 @@
   "sent": [
    "2026-12-15T06:03:03Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Credit Acceptance",
+  "title": "Senior Software Engineer, Data",
+  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer--Data_R14293",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (workday); 3 hubs incl. SF Bay Area (hybrid); $156,056 - $218,479. Workday lookup 2026-12-15 06:03Z (posted 5 days ago); Built In lists hybrid 3 days at a hub: SF Bay Area (Fremont / Oakland), Southfield MI or Bellevue WA. Auto lender: Bay Area allowed. Source: Workday lookups 2026-12-15.",
+  "id": "94797a5e488c",
+  "added": "2026-12-15T06:04:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Credit Acceptance",
+  "title": "Senior Software Engineer, Platform Services",
+  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer_R14283",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (workday); 3 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 3 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15.",
+  "id": "c0d0fc354d0f",
+  "added": "2026-12-15T06:04:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Credit Acceptance",
+  "title": "Staff Software Engineer, Contact Center",
+  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Staff-Software-Engineer--Contact-Center_R14294",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (workday); 2 locations (check for the SF Bay Area hub); pay not stated. Workday lookup 2026-12-15 06:03Z (posted 5 days ago). Confirm the SF Bay Area hub is one of its 2 locations at the Workday review; drop it if not. Source: Workday lookups 2026-12-15.",
+  "id": "4b755cb17a32",
+  "added": "2026-12-15T06:04:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "The Home Depot",
+  "title": "Sr. Software Engineer, Supply Chain Technology",
+  "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Sr-Software-Engineer--Supply-Chain-Technology_Req201213",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (workday); GEORGIA - VIRTUAL (remote); $80,000 - $180,000. Workday lookup 2026-12-15 06:03Z (posted today). Listed as Georgia - Virtual: confirm the posting allows remote from California before submitting. Source: Workday lookups 2026-12-15.",
+  "id": "510a62f3ab0e",
+  "added": "2026-12-15T06:04:45Z",
+  "sent": []
  }
 ]
