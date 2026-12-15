@@ -24942,7 +24942,7 @@
   "title": "Engineering Manager, Reddit Perspectives",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it.",
+  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it. | 2026-12-15: dropped, Reddit is at the 10-per-company limit (11 applications in the window).",
   "id": "720c0062cfea",
   "added": "2026-12-04T08:35:40Z",
   "sent": [
@@ -24957,7 +24957,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -24966,7 +24967,7 @@
   "title": "Engineering Manager, Brand Safety & Verification",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it.",
+  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it. | 2026-12-15: dropped, Reddit is at the 10-per-company limit (11 applications in the window).",
   "id": "87620821b7d5",
   "added": "2026-12-04T08:35:40Z",
   "sent": [
@@ -24981,7 +24982,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -24990,7 +24992,7 @@
   "title": "Engineering Manager, Ad Formats Foundation",
   "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
   "apply_url": "",
-  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it.",
+  "note": "Posted 2026-12-03 (greenhouse); Remote - United States. You already have 11 Reddit applications and the bot stops at 10 per company (45-day window), so this one is yours to send if you want it. | 2026-12-15: dropped, Reddit is at the 10-per-company limit (11 applications in the window).",
   "id": "60619e6b25be",
   "added": "2026-12-04T08:35:40Z",
   "sent": [
@@ -25005,7 +25007,8 @@
    "2026-12-11T05:05:00Z",
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "dropped",
@@ -43017,13 +43020,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Duck Creek Technologies",
   "title": "Sr. Director, Engineering",
   "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290",
   "apply_url": "",
-  "note": "Workday bot 2026-12-14: the posting is Bay Area (in your areas) but the batch said remote, so the bot stopped; Duck Creek's Workday also wants the new account's email verified and that email never arrived - apply on Duck Creek's site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj.",
+  "note": "Workday bot 2026-12-14: the posting is Bay Area (in your areas) but the batch said remote, so the bot stopped; Duck Creek's Workday also wants the new account's email verified and that email never arrived - apply on Duck Creek's site | Employer posting: https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55290 (employer date not shown; Bay Area, CA (Built In: remote US / Canada, Fremont, CA listed); unknown; not stated). Listing that led here: https://builtin.com/job/sr-director-engineering/13130164. | Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-10 (builtin); Remote (US among CAN / USA; Fremont, CA listed); pay not stated. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1210aj. Source: hourly sweep 1210aj. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause).",
   "id": "66fb5325fb46",
   "added": "2026-12-10T17:56:34Z",
   "sent": [
@@ -46316,7 +46319,7 @@
   "pay": "$181,200 - $339,750",
   "posted": "2026-12-09",
   "level": "director",
-  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-09 (Our record (12-09); Remote Rocketship 'Posted 5 days ago' (~12-09); JobPilot 'first found Dec 10, 2026'; Himalayas Dec 10; agent wdres 2026-12-14); US-DE-Wilmington, remote (US); remote; $181,200-$339,750 per year plus bonus/stock eligibility. Queued for the morning Workday bot run.  | Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Posted 2026-12-09 (Our record (12-09); Remote Rocketship 'Posted 5 days ago' (~12-09); JobPilot 'first found Dec 10, 2026'; Himalayas Dec 10; agent wdres 2026-12-14); US-DE-Wilmington, remote (US); remote; $181,200-$339,750 per year plus bonus/stock eligibility. Queued for the morning Workday bot run.  | Posted 2026-12-09 (workday). workday. Leadership. careers.agilent.com links to Workday agilent.wd5 / Agilent_Careers (tenant not in wd_tenants.json). No Workday request made (paused until 2026-12-12T02:05Z), so the req id and Workday's own posting date are unconfirmed: search the title on that site; the date here is Built In's (card 13018422, TELECOMMUTE + Wilmington, DE). Software R&D Director, CrossLab Services: leads globally distributed teams building laboratory productivity / compliance software, modernization, AI-enabled engineering; 10+ yrs. builtin.py's title rule dropped it on 'R&D'; recovered on hand review. Ledger: 2 earlier Agilent applications (Director of Software Engineering; a different role). Gate OK (GATES_NO_CAP). Source: Built In lane 2026-12-11. Workday (paused until 6:05 PM PT): apply on the employer's site. | 2026-12-15: Workday bot 2026-12-14 (batch 1214d) found the posting closed; dropped.",
   "apply_url": "",
   "id": "70e06d9b34f6",
   "added": "2026-12-11T19:18:01Z",
@@ -46326,7 +46329,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z"
   ],
-  "listing_url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers"
+  "listing_url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers",
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -53300,13 +53304,14 @@
   "title": "Product Manager - Identity, Cloud Control (Hybrid)",
   "url": "https://builtin.com/job/product-manager-identity-cloud-control-hybrid/13183893",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (builtin); San Jose, California (hybrid); $151,300 - $281,800. Posted 2026-12-11 (Built In). Built In card 13183893 (hybrid product-management senior listing (14-day)). PM, identity for Cisco Cloud Control (unified IT management platform); San Jose hybrid; $151K-$282K; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Posted 2026-12-11 (builtin); San Jose, California (hybrid); $151,300 - $281,800. Posted 2026-12-11 (Built In). Built In card 13183893 (hybrid product-management senior listing (14-day)). PM, identity for Cisco Cloud Control (unified IT management platform); San Jose hybrid; $151K-$282K; 8+ yrs. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-15: dropped, Cisco is at the 10-per-company limit (10 applications in the window).",
   "id": "8223c48a27df",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -58960,13 +58965,14 @@
   "title": "Sr. Staff Product Manager \u2013 AI Tokenomics (Galileo)",
   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2032738EXTERNALENGLOBAL/Sr-Staff-Product-Manager-AI-Tokenomics-Galileo",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (phenom (cisco careers; applications go through cisco's workday)); San Francisco, CA (hybrid); $194,600 - $285,700. Posted 2026-12-11 per the Cisco page (requisition created 2026-12-04, so a new opening, not a re-post). AI product (Galileo AI evaluation / token economics); 12+ years (or Master's + 8). Cisco ledger: 9 prior roles, so this one is near the per-company limit; Cisco's other Bay Area PM postings (Engineering PM x4, TPM x3, Senior PM) are re-posts of Aug-Oct requisitions and are left out. Found via Teal (tealhq.com) and confirmed on careers.cisco.com. Product lane 2026-12-14a. | Cisco has 9 recorded roles: this would be the 10th of the 10-per-company limit. Source: product lane 20261214a.",
+  "note": "Posted 2026-12-11 (phenom (cisco careers; applications go through cisco's workday)); San Francisco, CA (hybrid); $194,600 - $285,700. Posted 2026-12-11 per the Cisco page (requisition created 2026-12-04, so a new opening, not a re-post). AI product (Galileo AI evaluation / token economics); 12+ years (or Master's + 8). Cisco ledger: 9 prior roles, so this one is near the per-company limit; Cisco's other Bay Area PM postings (Engineering PM x4, TPM x3, Senior PM) are re-posts of Aug-Oct requisitions and are left out. Found via Teal (tealhq.com) and confirmed on careers.cisco.com. Product lane 2026-12-14a. | Cisco has 9 recorded roles: this would be the 10th of the 10-per-company limit. Source: product lane 20261214a. | 2026-12-15: dropped, Cisco is at the 10-per-company limit (10 applications in the window).",
   "id": "46008650d0aa",
   "added": "2026-12-14T02:26:17Z",
   "sent": [
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -59619,21 +59625,22 @@
   "company": "Pinterest",
   "title": "Staff Software Engineer, Infrastructure Data Engineering",
   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-infrastructure-data-engineering",
-  "note": "Posted 2026-12-13 (wwr); remote (US); pay not stated. Pinterest already has 11 applications in the last 45 days and the bot stops at 10 per company, so this one is yours to send if you want it (pinterestcareers.com). Source: hourly feeds 2026-12-14 14:04Z.",
+  "note": "Posted 2026-12-13 (wwr); remote (US); pay not stated. Pinterest already has 11 applications in the last 45 days and the bot stops at 10 per company, so this one is yours to send if you want it (pinterestcareers.com). Source: hourly feeds 2026-12-14 14:04Z. | 2026-12-15: dropped, Pinterest is at the 10-per-company limit (11 applications in the window).",
   "id": "5d5567542c83",
   "added": "2026-12-15T05:00:46Z",
   "sent": [
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": true
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Leidos",
   "title": "Lead Forward Deployed Engineer",
   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
   "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lead-Forward-Deployed-Engineer_R-00199016-1",
-  "note": "Leidos requires US citizenship (no clearance stated): only you can confirm that, so apply yourself; Dice's date 2026-12-14, req R-00199016-1 may be a re-post. | Posted 2026-12-14 (workday); Remote (US) ('We are fully remote and distributed'; prefers candidates near Reston, VA; must be able to travel); $111,150 - $200,925. Lead forward deployed engineer deploying AI / LLM solutions with Leidos's customers (8+ yrs software / solutions engineering incl. 3+ yrs deploying AI or LLM solutions); US citizenship required, no clearance stated. FDE titles are in (RULES.md titles). Workday-hosted: no Workday requests today (lane brief), so the Workday posting date is not checked; the date is Dice's (Dice imports run 1-2 days behind employer dates and sometimes re-date older postings). Workday req R-00199016-1 (the '-1' suffix marks a copied requisition, so it may be a re-post). careers.leidos.com is paused in blocks.json; the link above is Leidos's own Workday posting read from the Dice page. Dice listing: https://www.dice.com/job-detail/944124c8-3b0c-4194-98d5-a83277f02485 Leidos before this file: 2 applied + 2 listed. Source: dice lane 20261214c.",
+  "note": "Leidos requires US citizenship (no clearance stated): only you can confirm that, so apply yourself; Dice's date 2026-12-14, req R-00199016-1 may be a re-post. | Posted 2026-12-14 (workday); Remote (US) ('We are fully remote and distributed'; prefers candidates near Reston, VA; must be able to travel); $111,150 - $200,925. Lead forward deployed engineer deploying AI / LLM solutions with Leidos's customers (8+ yrs software / solutions engineering incl. 3+ yrs deploying AI or LLM solutions); US citizenship required, no clearance stated. FDE titles are in (RULES.md titles). Workday-hosted: no Workday requests today (lane brief), so the Workday posting date is not checked; the date is Dice's (Dice imports run 1-2 days behind employer dates and sometimes re-date older postings). Workday req R-00199016-1 (the '-1' suffix marks a copied requisition, so it may be a re-post). careers.leidos.com is paused in blocks.json; the link above is Leidos's own Workday posting read from the Dice page. Dice listing: https://www.dice.com/job-detail/944124c8-3b0c-4194-98d5-a83277f02485 Leidos before this file: 2 applied + 2 listed. Source: dice lane 20261214c. | 2026-12-15: queued for the Workday bot (wd_batch_1215a, after the 07:04Z pause).",
   "id": "2dc8564079fd",
   "added": "2026-12-14T19:18:22Z",
   "sent": [

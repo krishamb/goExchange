@@ -17,8 +17,11 @@ CRYPTO_T = re.compile(r"(?i)crypto|blockchain|web3|defi|smart[- ]contract|on-?ch
 CRYPTO_X = re.compile(r"(?i)^(alchemy|bridge)$")   # exact names only (Alchemy Health, Bridge... are not crypto)
 CRYPTO_C = re.compile(r"(?i)^(kraken|payward|okx|hashgraph|hedera|chainalysis|circle|paxos|gemini|consensys|metamask|fireblocks|anchorage|uniswap|binance|bitgo|galaxy|solana|aptos|mysten|polygon|chainlink|ledger|blockchain\.com|bitwise|grayscale|kor protocol|0x|matter labs|offchain labs|arbitrum|optimism|eigen|celestia|zerohash|zero hash|moonpay|ripple|tether|anza|jito|phantom|magic eden|dydx|aave|compound|lido|bakkt|robinhood crypto|crypto\.com|bullish|coinbase)\b")
 LEAD = re.compile(r"(?i)\b(tech(nical)? lead|team lead|ai lead|lead (software|ai|ml|machine learning|data|platform|backend|full[- ]stack|product|engineer|architect)\w*|engineering lead|\blead\b|leader)\b")
+import json as _json
+_EX = {r["id"] for f in (os.environ.get("LEAD_EXCLUDE") or "").split(",") if f for r in _json.load(open(f))}   # 2026-12-15: rows a bot may still apply to
 pick = []
 for x in R.load():
+    if x["id"] in _EX: continue
     if x.get("dropped") or x.get("route") not in ("apply_myself", "bot_hold") or R.applied(x): continue
     blob = " ".join([x.get("company") or "", x.get("title") or "", x.get("url") or ""])   # 2026-12-14: never-apply and companies at the
     if g.NEVER.search(blob) or g.EXTRA_NEVER.search(blob) or g.APP_LIMIT.search(blob): continue   # 10-per-45-days limit stay off the list

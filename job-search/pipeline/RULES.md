@@ -890,3 +890,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     are answered N/A by the Greenhouse bot (US citizen, the applicant's standing answer; the applicant approved this exact
     answer for CoreWeave the same afternoon).
   * Permission prompts the applicant sees come from Claude Code's own safety check on a command, not from this pipeline.
+
+- 2026-12-15 ~06:25Z (applicant, Dec 14 ~10:25 PM PT): "if linkedin has more than 60 People applied do not bother" ->
+  LinkedIn postings with 60+ applicants are skipped (was 70+ since 2026-12-04). Applies to every list, page and lane.
+  LinkedIn stays at one public request a day, so counts are only known when a page that shows them was read; rows without a
+  count carry the reminder for the applicant.
+- 2026-12-15 ~06:10-06:30Z (applicant): "Apply to Most of the Roles yourself" / "Apply to builtin roles yourself" -> bots first
+  on every list: Built In rows are resolved to the employer's own posting (web search, never builtin.com's apply gate and never
+  a Built In sign-in), then Greenhouse / Workday / Oracle postings go to the bots, Ashby / Lever to the auto page, the rest to
+  Apply Myself with the employer link. Bots' saved answers say the applicant is a US citizen, so "US citizenship required"
+  postings (e.g. Leidos, no clearance) go to the bots.
