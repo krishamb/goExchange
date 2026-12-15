@@ -6712,15 +6712,17 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-14"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Principal Data Engineer",
     "Senior AI/ML Engineer",
     "Backend Engineering Manager",
     "Engineering Manager, Vulnerability Management",
-    "Principal Software Engineer"
+    "Principal Software Engineer",
+    "Senior Product Manager, IT Device Identification and Support"
    ],
    "status": "rejected 2026-10-16; rejected 2026-11-04 (Senior AI/ML Engineer): email: decided not to move forward; rejected 2026-11-20 (Principal Data Engineer): Dragos email: not moving forward to the next step"
   },
@@ -13888,13 +13890,15 @@
     "2026-10-01",
     "2026-10-09",
     "2026-12-03",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-14"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Product Engineer, Enterprise AI",
     "Software Engineering Manager, Cloud Engineering",
-    "Senior Machine Learning Engineer"
+    "Senior Machine Learning Engineer",
+    "Staff Product Manager, Agentic Browsing"
    ],
    "status": "rejected 2026-10-09; rejected 2026-12-12 (Senior Machine Learning Engineer): Mozilla email 6:45 AM PT, not moving forward"
   },
@@ -15065,14 +15069,16 @@
    "dates": [
     "2026-09-29",
     "2026-10-16",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-14"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior AI Full-Stack / Applications Engineer",
-    "Director, Model Risk \u2014 AI & Fraud"
+    "Director, Model Risk \u2014 AI & Fraud",
+    "Head of US Derivatives Trading Technology"
    ],
-   "status": "rejected 2026-10-29 (Senior AI Full-Stack / Applications Engineer): Greenhouse notice: moving forward with other candidates who more closely fit current needs."
+   "status": "rejected 2026-10-29 (Senior AI Full-Stack / Applications Engineer): Greenhouse notice: moving forward with other candidates who more closely fit current needs. | 2026-12-14 6:05 PM PT: applicant applied (Greenhouse confirmation)"
   },
   "olema": {
    "company": "olema",
@@ -21401,11 +21407,13 @@
   "topstep": {
    "name": "Topstep",
    "dates": [
-    "2026-10-18"
+    "2026-10-18",
+    "2026-12-14"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Engineering Manager, Trading Platform"
+    "Engineering Manager, Trading Platform",
+    "Senior Software Engineer, TRM"
    ],
    "status": "rejected 2026-11-01 (Engineering Manager, Trading Platform): decided to move forward with other candidates",
    "aliases": [
@@ -24068,7 +24076,11 @@
    "roles": [
     "Staff, Backend Engineer - Catalog",
     "Senior Product Manager  - Context for AI"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Product Manager - Context for AI"
+   ],
+   "status": " | 2026-12-14 4:11 PM PT: rejected (Senior Product Manager - Context for AI)"
   },
   "xphealth": {
    "name": "XP Health",
@@ -26983,12 +26995,15 @@
   "prosper": {
    "name": "Prosper",
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-14"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, Engineering"
-   ]
+    "Manager, Engineering",
+    "Product Manager"
+   ],
+   "status": " | 2026-12-14 5:43 PM PT: applicant applied (Lever confirmation) from the 0050Z auto page (Agent Platform PM)"
   },
   "veevasystems": {
    "name": "Veeva Systems",
