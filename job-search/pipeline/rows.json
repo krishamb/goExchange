@@ -61863,5 +61863,29 @@
   "id": "bcc5ac4e74a8",
   "added": "2026-12-15T12:34:04Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Indeed",
+  "title": "Machine Learning Engineer Technical Fellow",
+  "url": "https://www.indeed.com/cmp/Indeed/jobs",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (other); location as posted; $227K-$474K. Posted 2026-12-15 (Indeed match email); $227K-$474K; location not stated in the alert, check it is remote US or Bay Area. Indeed's own careers site is not fetched here; search the title on Indeed's careers page. Source: Indeed match email 2026-12-15. Source: alert emails 2026-12-15 13:29Z.",
+  "id": "016e3abf1b2e",
+  "added": "2026-12-15T13:30:22Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "wellfound",
+  "company": "ServiceNow",
+  "title": "Staff Data Platform Software Engineer - Persistence",
+  "url": "https://wellfound.com/jobs/5272501-staff-data-platform-software-engineer-persistence",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (wellfound); location as posted; $176K-$308K. Posted 2026-12-15 (Wellfound alert); Santa Clara, CA (hybrid); $176K-$308K. ServiceNow applies through its own careers site (Avature), which no bot can submit; search the title on careers.servicenow.com. Source: Wellfound alert email 2026-12-15. Source: alert emails 2026-12-15 13:29Z.",
+  "id": "a07c6fb4b7a1",
+  "added": "2026-12-15T13:30:30Z",
+  "sent": []
  }
 ]
