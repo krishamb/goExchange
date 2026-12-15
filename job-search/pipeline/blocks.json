@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797344988.2854867
+  "t": 1797355910.687516
  },
  "remotive.com_last": {
   "at_ts": 1797348581.5228515
  },
  "jobicy.com_last": {
-  "at_ts": 1797341391.6977456
+  "at_ts": 1797355787.214638
  },
  "myworkdayjobs.com": {
   "until": 1797318269.448377,
@@ -64,9 +64,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797348588.0552669,
+  "until": 1797359510.604165,
   "code": 429,
-  "at": "2026-12-15T14:29:48Z"
+  "at": "2026-12-15T17:31:50Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -908,5 +908,10 @@
   "code": 403,
   "at": "2026-12-15T00:14:32Z",
   "note": "leadership lane 20261214d: 403 on https://www.remoterocketship.com/jobs/director-of-engineering/"
+ },
+ "www.builtinsf.com": {
+  "until": 1797359484.3029943,
+  "code": 429,
+  "at": "2026-12-15T17:31:24Z"
  }
 }

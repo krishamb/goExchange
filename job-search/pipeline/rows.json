@@ -61959,5 +61959,113 @@
   "id": "942dd2a7c128",
   "added": "2026-12-15T16:34:10Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "thyme-care",
+  "title": "Engineering Manager, Care Delivery Tech",
+  "url": "https://jobs.ashbyhq.com/thyme-care/e7a89018-0367-4b1e-9df2-ceb86a990711",
+  "apply_url": "https://jobs.ashbyhq.com/thyme-care/e7a89018-0367-4b1e-9df2-ceb86a990711/application",
+  "note": "Posted 2026-12-15 (ashby); location as posted; pay not stated.  Source: hourly a1215o (kept-vs-rows).",
+  "id": "d33ace6fc743",
+  "added": "2026-12-15T18:14:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "union-tech",
+  "title": "Principal Software Engineer - Factory Software - San Jose",
+  "url": "https://jobs.ashbyhq.com/union-tech/6fe7359f-3db4-4520-95d4-1bef81244879",
+  "apply_url": "https://jobs.ashbyhq.com/union-tech/6fe7359f-3db4-4520-95d4-1bef81244879/application",
+  "note": "Posted 2026-12-15 (ashby); location as posted; $200K \u2013 $287K \u2022 Offers Equity.  Source: hourly a1215o (kept-vs-rows).",
+  "id": "d49fd85a40fe",
+  "added": "2026-12-15T18:14:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "gen-digital",
+  "title": "Senior Principal Data Engineer",
+  "url": "https://jobs.ashbyhq.com/gen-digital/6eceab6a-65fc-4e6c-97e6-f4bcd4e16812",
+  "apply_url": "https://jobs.ashbyhq.com/gen-digital/6eceab6a-65fc-4e6c-97e6-f4bcd4e16812/application",
+  "note": "Posted 2026-12-15 (ashby); location as posted; $170K \u2013 $205K \u2022 Offers Bonus.  Source: hourly a1215o (kept-vs-rows).",
+  "id": "9406895759da",
+  "added": "2026-12-15T18:14:49Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "second-nature",
+  "title": "Staff Fullstack Software Engineer",
+  "url": "https://jobs.ashbyhq.com/second-nature/b66abae1-3983-4447-a865-60393a9013eb",
+  "apply_url": "https://jobs.ashbyhq.com/second-nature/b66abae1-3983-4447-a865-60393a9013eb/application",
+  "note": "Posted 2026-12-15 (ashby); location as posted; $175K \u2013 $195K \u2022 Offers Equity.  Source: hourly a1215o (kept-vs-rows).",
+  "id": "12e57219c37d",
+  "added": "2026-12-15T18:14:54Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Mozilla",
+  "title": "VP, Engineering",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
+  "apply_url": "",
+  "note": "Greenhouse bot 2026-12-15: the form asks about your leadership scope, the headcount of orgs you led, AI adoption you led, open-source involvement and Thunderbird use, and shows a CAPTCHA; apply on Mozilla's page.",
+  "id": "3b00c1ce54ac",
+  "added": "2026-12-15T18:15:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Contentstack",
+  "title": "Sr. Product Manager",
+  "url": "https://www.contentstack.com/company/careers/8235003003?gh_jid=8235003003",
+  "apply_url": "",
+  "note": "Greenhouse bot 2026-12-15: asks whether you are associated with anyone at Contentstack, Raw Engineering or Surfboard Ventures (family, partner); only you can answer.",
+  "id": "f2e0c716794c",
+  "added": "2026-12-15T18:15:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "PatientPoint",
+  "title": "Sr. Data Architect",
+  "url": "https://job-boards.greenhouse.io/patientpoint/jobs/4764742005",
+  "apply_url": "",
+  "note": "Greenhouse bot 2026-12-15: the form asks you to complete a reCAPTCHA at submit; everything else was filled.",
+  "id": "659a2c56ee33",
+  "added": "2026-12-15T18:15:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "AlphaSense",
+  "title": "Director of Engineering, Excel/Plugins",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8829741002",
+  "apply_url": "",
+  "note": "Greenhouse bot 2026-12-15: the form asks you to complete a reCAPTCHA at submit; everything else was filled.",
+  "id": "bca5b6c8f323",
+  "added": "2026-12-15T18:15:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Prolific",
+  "title": "Senior Product Engineer",
+  "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5079280101",
+  "apply_url": "",
+  "note": "On Greenhouse's EU board host, which the bot does not support; apply on Prolific's page (SF, $200K-$250K).",
+  "id": "5ffa34bf4bd8",
+  "added": "2026-12-15T18:15:35Z",
+  "sent": []
  }
 ]

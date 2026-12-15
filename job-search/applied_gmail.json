@@ -33,16 +33,19 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 6,
+   "count": 8,
    "roles": [
     "Senior Developer, Trust Platforms",
     "Engineering Manager, Infrastructure (Device Trust)",
     "Senior Developer, Device Trust",
     "Senior Developer, Billing Platform",
     "Director of Engineering, Agentic Engineering",
-    "Senior Developer, Developer Ecosystems"
+    "Senior Developer, Developer Ecosystems",
+    "Director, Product Management (Apono)",
+    "Senior Developer, Enterprise Tenants and Policies"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -496,10 +499,14 @@
   "adonis": {
    "name": "Adonis",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
-   "via": "ashby browser run (part 1)"
+   "count": 2,
+   "via": "ashby browser run (part 1)",
+   "roles": [
+    "Senior Product Manager, Data Platform"
+   ]
   },
   "adyen": {
    "name": "Adyen",
@@ -677,7 +684,7 @@
    "roles": [
     "Principal Engineer, Software Engineering",
     "Senior Software Developer",
-    "Software Engineering Manager – Foundry"
+    "Software Engineering Manager \u2013 Foundry"
    ],
    "via": "gmail confirmation (Lever)"
   },
@@ -1027,7 +1034,7 @@
     "Principal Engineer, Data Platform",
     "Staff Platform Engineer, Cloud Developer Experience",
     "Staff Platform Engineer, Core Cloud Platform",
-    "Principal Software Engineer – Platform Engineering",
+    "Principal Software Engineer \u2013 Platform Engineering",
     "Principal Cloud DX Software Engineer (CI/CD)",
     "Senior Engineering Manager, AI"
    ],
@@ -1055,13 +1062,16 @@
   "alt": {
    "name": "Alt",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer, Payments"
+    "Senior Software Engineer, Payments",
+    "Senior Protocol Engineer"
    ],
-   "status": "rejected 2026-10-23 (Alt Platform Inc; Senior Software Engineer, Payments)"
+   "status": "rejected 2026-10-23 (Alt Platform Inc; Senior Software Engineer, Payments)",
+   "via": "applicant (Ashby auto page)"
   },
   "altana": {
    "name": "Altana",
@@ -1264,15 +1274,18 @@
    "name": "Amplitude",
    "dates": [
     "2026-10-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 6,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
     "Staff Software Engineer",
     "Staff Software Engineer (Developer Experience)",
     "Senior AI Engineer, Headless",
-    "Senior Software Engineer (Data Infrastructure)"
+    "Senior Software Engineer (Data Infrastructure)",
+    "Staff Software Engineer (Full Stack)",
+    "Senior Software Engineer  (Data Pipeline Team)"
    ],
    "status": "rejected 2026-10-09 (Staff Software Engineer): recruiter follow-up: decided not to move forward",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -1716,11 +1729,13 @@
   "arkestro": {
    "name": "Arkestro",
    "dates": [
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Lead AI/ML Engineer"
+    "Lead AI/ML Engineer",
+    "Director, Product"
    ]
   },
   "arkpes": {
@@ -1749,14 +1764,16 @@
    "name": "Armadin",
    "dates": [
     "2026-10-08",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "via": "ashby browser run (part 1)",
    "roles": [
     "Technical Lead Manager - Platform",
     "Member of Technical Staff - Agent",
-    "Forward Deployed Engineer"
+    "Forward Deployed Engineer",
+    "Member of Technical Staff - Infrastructure"
    ]
   },
   "armanino": {
@@ -1871,12 +1888,14 @@
   "ascertain": {
    "name": "Ascertain",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
-    "Senior Full-Stack Engineer"
+    "Senior Full-Stack Engineer",
+    "Senior Product Manager"
    ]
   },
   "assailinc": {
@@ -2169,7 +2188,7 @@
    ],
    "count": 2,
    "roles": [
-    "Staff Backend Software Engineer – Platform Enablement"
+    "Staff Backend Software Engineer \u2013 Platform Enablement"
    ]
   },
   "audioeye": {
@@ -2390,15 +2409,18 @@
    "dates": [
     "2026-10-08",
     "2026-11-23",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior/Staff Software Engineer, Data Intelligence",
     "Senior Forward Deployed Engineer",
-    "Senior Software Engineer, Applied AI & Data"
+    "Senior Software Engineer, Applied AI & Data",
+    "Product Manager, Agents"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "axios": {
    "name": "Axios",
@@ -2557,7 +2579,7 @@
    ],
    "count": 5,
    "roles": [
-    "Managing Director – Enterprise Architecture, Data & AI Governance",
+    "Managing Director \u2013 Enterprise Architecture, Data & AI Governance",
     "Principal Platform Engineer - Integrations",
     "Head of Data & AI Platform",
     "Head of Agent Engineering (applicant via Indeed, 2026-10-23 22:47 PT)",
@@ -2573,7 +2595,7 @@
    ],
    "count": 1,
    "roles": [
-    "Managing Director – Enterprise Architecture, Data & AI Governance"
+    "Managing Director \u2013 Enterprise Architecture, Data & AI Governance"
    ],
    "status": "same application as bakertilly (Workday JR108292, US Chicago posting; Oct 8 attempt failed, submitted ~02:00Z Oct 9)"
   },
@@ -2586,7 +2608,7 @@
    ],
    "count": 4,
    "roles": [
-    "Managing Director – Enterprise Architecture, Data & AI Governance",
+    "Managing Director \u2013 Enterprise Architecture, Data & AI Governance",
     "Principal Platform Engineer - Integrations",
     "Head of Data & AI Platform",
     "Head of Agent Engineering (applicant via Indeed, 2026-10-23 22:47 PT)"
@@ -2747,15 +2769,18 @@
    "name": "BeaconAI (applied via filler)",
    "dates": [
     "2026-10-05",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Applied AI Engineer, Agentic Systems",
     "Staff Software Engineer, Cloud Infrastructure",
-    "Senior Software Engineer, Cloud Infrastructure"
+    "Senior Software Engineer, Cloud Infrastructure",
+    "Staff Software Engineer, Backend"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "beaconbiosignals": {
    "name": "Beacon Biosignals",
@@ -2917,9 +2942,9 @@
    ],
    "count": 2,
    "roles": [
-    "Sr Engineering Manager – API & Auth Platform"
+    "Sr Engineering Manager \u2013 API & Auth Platform"
    ],
-   "status": "rejected 2026-10-15 (Sr Engineering Manager – API & Auth Platform): decided to pursue other candidates at this time"
+   "status": "rejected 2026-10-15 (Sr Engineering Manager \u2013 API & Auth Platform): decided to pursue other candidates at this time"
   },
   "beyondfinance": {
    "name": "Beyond Finance",
@@ -3354,7 +3379,7 @@
    ],
    "count": 1,
    "roles": [
-    "Software Engineer — AI-Native Full Stack"
+    "Software Engineer \u2014 AI-Native Full Stack"
    ]
   },
   "bombora": {
@@ -3771,7 +3796,10 @@
     "Lead Software Engineer - Generative AI",
     "Senior Software Engineer, Agentic AI Platform"
    ],
-   "status": "rejected 2026-10-19; rejected 2026-10-19; rejected 2026-10-22 (Senior Software Engineer, Agentic AI Platform)"
+   "status": "rejected 2026-10-19; rejected 2026-10-19; rejected 2026-10-22 (Senior Software Engineer, Agentic AI Platform) | 2026-12-15 9:27 AM PT: rejected (Senior Product Manager - C3 Code)",
+   "rejected_roles": [
+    "Senior Product Manager - C3 Code"
+   ]
   },
   "cadencesolutions": {
    "name": "Cadence Solutions",
@@ -3947,7 +3975,7 @@
    "count": 1,
    "rejected": "2026-10-05/06",
    "roles": [],
-   "status": "rejected 2026-10-05 (Principal Consultant – AI Transformation & Adoption): moving forward with more closely aligned candidates"
+   "status": "rejected 2026-10-05 (Principal Consultant \u2013 AI Transformation & Adoption): moving forward with more closely aligned candidates"
   },
   "cape": {
    "name": "Cape",
@@ -4313,13 +4341,15 @@
     "2026-09-30",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Sr. Software Engineer",
     "Principal Platform Engineer",
-    "Sr. Software Engineer, Ruby on Rails"
+    "Sr. Software Engineer, Ruby on Rails",
+    "Senior Software Engineer (Education)"
    ]
   },
   "centrumhealth": {
@@ -4333,15 +4363,18 @@
     "2026-10-05",
     "2026-11-05",
     "2026-11-23",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 5,
    "note": "prior Ashby queue (applied-before per user); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
    "roles": [
     "Director/Sr. Manager, AI Inference Model Scaling",
     "Staff AWS Platform Engineer",
-    "Sr. Network Development Engineer"
-   ]
+    "Sr. Network Development Engineer",
+    "Technical Lead Manager - AI Productivity"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "cerence": {
    "name": "Cerence",
@@ -4649,16 +4682,16 @@
     "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)",
     "Software Engineering Technical Leader - Cisco IQ",
     "CX Leader, Machine Learning Engineering",
-    "Technical Leader, Software Engineering – Agentic AI Platform (Identity & Security)",
+    "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)",
     "AI Operations Engineering Technical Leader",
     "Software Engineer Technical Leader, Tokenomics",
     "Lead Backend Engineer,  Studio (Hybrid)",
     "Lead Backend Engineer, AI Defense (Hybrid)",
     "Principal Software Engineer, AI Defense (Hybrid)"
    ],
-   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering – Agentic AI Platform (Identity & Security).",
+   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security).",
    "rejected_roles": [
-    "Technical Leader, Software Engineering – Agentic AI Platform (Identity & Security)"
+    "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)"
    ]
   },
   "cision": {
@@ -4679,7 +4712,7 @@
     "2026-12-04"
    ],
    "roles": [
-    "Public Cloud Services – Engineering Manager - SVP"
+    "Public Cloud Services \u2013 Engineering Manager - SVP"
    ],
    "count": 1
   },
@@ -4743,13 +4776,16 @@
   "clarium": {
    "name": "Clarium",
    "dates": [
-    "2026-10-09"
+    "2026-10-09",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Data Engineer"
+    "Staff Data Engineer",
+    "Staff Product Manager"
    ],
-   "status": "rejected 2026-11-16 (Senior Data Engineer): Ashby email Nov 16 (1:05 PM PT): not an ideal fit at this time"
+   "status": "rejected 2026-11-16 (Senior Data Engineer): Ashby email Nov 16 (1:05 PM PT): not an ideal fit at this time",
+   "via": "applicant (Ashby auto page)"
   },
   "clasp": {
    "name": "Clasp",
@@ -5483,7 +5519,7 @@
     "Principal Product Manager - AI Platform and Services",
     "Senior Product Manager, Billing Platform",
     "Staff Software Engineer, Full-Stack (Security Products)",
-    "Staff Engineer, Security Products – Cryptography, RKE & Confidential Computing"
+    "Staff Engineer, Security Products \u2013 Cryptography, RKE & Confidential Computing"
    ],
    "status": "rejected 2026-11-05 (Senior Engineer, Kubernetes Infrastructure): Greenhouse email: not moving forward (decline)"
   },
@@ -6054,10 +6090,15 @@
   "davidai": {
    "name": "David AI",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-15"
    ],
-   "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "count": 2,
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "Technical Product Manager, Evals"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "dbestworkzllc": {
    "name": "dBestWorkz LLC",
@@ -6122,10 +6163,15 @@
   "deepgram": {
    "name": "Deepgram",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-15"
    ],
-   "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "count": 2,
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "Staff Product Manager, Billing, Identity & Marketplace"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "deeply": {
    "company": "deeply",
@@ -6231,7 +6277,7 @@
    "status": "rejected 2026-11-04 (Director, AI Engineer): Workday email (dentsu Media): proceeding with other applicants"
   },
   "dept": {
-   "name": "DEPT®",
+   "name": "DEPT\u00ae",
    "dates": [
     "2026-10-03"
    ],
@@ -6891,13 +6937,16 @@
   "e2b": {
    "name": "E2B",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Backend SWE \u2013 Enterprise"
    ],
-   "status": "rejected 2026-10-09 (Senior Data Engineer): not an ideal fit; will not move forward"
+   "status": "rejected 2026-10-09 (Senior Data Engineer): not an ideal fit; will not move forward",
+   "via": "applicant (Ashby auto page)"
   },
   "earlywarning": {
    "company": "Early Warning",
@@ -7454,7 +7503,7 @@
    ],
    "count": 1,
    "roles": [
-    "Chief Technology Officer — Databricks Data & AI Platform"
+    "Chief Technology Officer \u2014 Databricks Data & AI Platform"
    ],
    "via": "EPAM careers site (hand, em-jobsites lane; Gmail confirmation 17:02Z). Note: EPAM is on the IT-services list in focus_gates AGG"
   },
@@ -7986,7 +8035,7 @@
    "status": "closed 2026-10-29 (Senior Software Engineer): opening filled; not moving forward (role filled, not a rejection of the applicant)"
   },
   "felixtechnologies": {
-   "name": "Félix Technologies",
+   "name": "F\u00e9lix Technologies",
    "dates": [
     "2026-10-19"
    ],
@@ -8270,9 +8319,9 @@
    ],
    "count": 2,
    "roles": [
-    "Director, Clover Engineering – Merchant Onboarding & Growth"
+    "Director, Clover Engineering \u2013 Merchant Onboarding & Growth"
    ],
-   "status": "rejected 2026-12-04 (Director, Clover Engineering – Merchant Onboarding & Growth): Workday email Dec 3 10:51 PM PT - not selected for the next stage"
+   "status": "rejected 2026-12-04 (Director, Clover Engineering \u2013 Merchant Onboarding & Growth): Workday email Dec 3 10:51 PM PT - not selected for the next stage"
   },
   "fitch": {
    "name": "Fitch Ratings / Fitch Group",
@@ -8744,7 +8793,7 @@
    "count": 3,
    "roles": [
     "Head of AI Community",
-    "Lead – AI Quant Engineer - Project Sandbox"
+    "Lead \u2013 AI Quant Engineer - Project Sandbox"
    ]
   },
   "freestar": {
@@ -8922,9 +8971,9 @@
    "count": 2,
    "roles": [
     "Senior Software Engineer",
-    "Staff Engineer — Product Engineering"
+    "Staff Engineer \u2014 Product Engineering"
    ],
-   "status": "next round CONFIRMED: Zoom interview with Sean Medcalf (Head of Engineering, hiring manager; discussion-based, no live coding expected) Fri 2026-10-30 11:45 AM-12:30 PM PDT (Staff Engineer — Product Engineering); recruiter interview was Wed 2026-10-21"
+   "status": "next round CONFIRMED: Zoom interview with Sean Medcalf (Head of Engineering, hiring manager; discussion-based, no live coding expected) Fri 2026-10-30 11:45 AM-12:30 PM PDT (Staff Engineer \u2014 Product Engineering); recruiter interview was Wed 2026-10-21"
   },
   "gamechanger": {
    "name": "GameChanger",
@@ -9120,7 +9169,7 @@
    ],
    "roles": [
     "AI CX Agent Principal Software Engineer, Go",
-    "Lead Software Engineer – Media Services Group"
+    "Lead Software Engineer \u2013 Media Services Group"
    ],
    "count": 2,
    "status": "rejected 2026-10-16 (AI CX Agent Principal Software Engineer, Go): reviewed background; moving forward with other candidates"
@@ -9296,10 +9345,15 @@
   "givebutter": {
    "name": "Givebutter",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-15"
    ],
-   "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "count": 2,
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "Engineering Manager, Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "givecampus": {
    "name": "GiveCampus",
@@ -9598,7 +9652,7 @@
    ],
    "count": 1,
    "roles": [
-    "Senior Software Engineer — Lakehouse Systems"
+    "Senior Software Engineer \u2014 Lakehouse Systems"
    ]
   },
   "grantthornton": {
@@ -9724,13 +9778,13 @@
    "count": 1
   },
   "gruns": {
-   "name": "Grüns",
+   "name": "Gr\u00fcns",
    "dates": [
     "2026-10-03"
    ],
    "count": 1,
    "roles": [],
-   "status": "closed 2026-11-25 (Director of Data Engineering): Greenhouse email 'Update from Grüns': position filled"
+   "status": "closed 2026-11-25 (Director of Data Engineering): Greenhouse email 'Update from Gr\u00fcns': position filled"
   },
   "guardanthealth": {
    "name": "Guardant Health",
@@ -9867,16 +9921,20 @@
    "name": "Handshake",
    "dates": [
     "2026-10-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Member of Technical Staff, Evals",
     "Staff Software Engineer, Pay, Trust and Safety",
-    "Forward Deployed Engineer"
+    "Forward Deployed Engineer",
+    "Staff Product Manager, Handshake AI",
+    "Senior Staff Software Engineer, AI Developer Platform"
    ],
    "status": "rejected 2026-10-12 (Member of Technical Staff, Evals): after careful consideration, not moving forward",
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "happenbank": {
    "name": "Happen Bank",
@@ -9960,13 +10018,16 @@
    "name": "Harvey",
    "dates": [
     "2026-10-05",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "note": "prior Ashby queue (applied-before per user); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
    "roles": [
-    "Engineering Manager, API Platform"
-   ]
+    "Engineering Manager, API Platform",
+    "Staff Software Engineer, Applied AI"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "hatch": {
    "name": "Hatch",
@@ -10140,15 +10201,18 @@
    "dates": [
     "2026-10-08",
     "2026-11-24",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 6,
    "via": "ashby browser run (part 1)",
    "roles": [
     "Engineering Director, AI Engineering",
     "Engineering Lead",
     "AI Research Engineer",
-    "Product Manager, Agent Governance"
+    "Product Manager, Agent Governance",
+    "Engineering Director, Agent & Analytics",
+    "Product Manager, Agent Product"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -10212,13 +10276,16 @@
   "hightouch": {
    "name": "Hightouch",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Deployment Architect - Email & SMS / Messaging"
+    "Deployment Architect - Email & SMS / Messaging",
+    "Engineering Manager, Customer Studio"
    ],
-   "status": "rejected 2026-10-26 (Deployment Architect - Email & SMS / Messaging)"
+   "status": "rejected 2026-10-26 (Deployment Architect - Email & SMS / Messaging)",
+   "via": "applicant (Ashby auto page)"
   },
   "hilberts": {
    "name": "hilberts",
@@ -10255,14 +10322,16 @@
     "2026-11-05",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Senior Software Engineer - Backend",
     "Staff Software Engineer, GI Team",
     "Senior Software Engineer - Search",
-    "Senior Software Engineer, App Enablement"
+    "Senior Software Engineer, App Enablement",
+    "Senior Software Engineer, Full Stack - Growth"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -10442,7 +10511,7 @@
    ],
    "count": 1,
    "roles": [
-    "Principal Localization Engineer – Location Intelligence"
+    "Principal Localization Engineer \u2013 Location Intelligence"
    ],
    "status": "rejected 2026-10-20 after interview (Principal Localization Engineer - Location Intelligence)"
   },
@@ -10687,7 +10756,7 @@
    "count": 1,
    "note": "applied",
    "roles": [],
-   "status": "rejected 2026-10-01 (Staff Software Engineer, Full Stack – Commerce & Loyalty (Shop)): many applications; moving forward with other candidates"
+   "status": "rejected 2026-10-01 (Staff Software Engineer, Full Stack \u2013 Commerce & Loyalty (Shop)): many applications; moving forward with other candidates"
   },
   "ifit": {
    "name": "iFIT",
@@ -10729,16 +10798,18 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 6,
+   "count": 7,
    "via": "ashby browser run (part 1)",
    "roles": [
     "Staff Software Engineer",
     "Sr. Staff Data Engineer",
     "Sr. Engineering Manager, Analytics and Applied AI",
     "Sr. Engineering Manager - Full Stack",
-    "Staff Engineer, Cloud Security"
+    "Staff Engineer, Cloud Security",
+    "Sr. Software Engineer"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -10798,15 +10869,19 @@
    "name": "Imprint",
    "dates": [
     "2026-10-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Senior Engineering Manager",
-    "Senior Backend Engineer"
+    "Senior Backend Engineer",
+    "Senior Product Manager, Customer Operations",
+    "Staff Infrastructure Engineer"
    ],
    "status": "rejected 2026-10-08 (Senior Engineering Manager): proceeding with candidates who better align",
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "independencepetholdings": {
    "name": "Independence Pet Holdings",
@@ -10953,13 +11028,16 @@
   "inovalon": {
    "name": "Inovalon",
    "dates": [
-    "2026-10-07"
+    "2026-10-07",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, AI Engineering"
+    "Manager, AI Engineering",
+    "Staff Software Engineer (Full Stack Java)"
    ],
-   "status": "rejected 2026-10-12 (Manager, AI Engineering): moving forward with other candidates at this time"
+   "status": "rejected 2026-10-12 (Manager, AI Engineering): moving forward with other candidates at this time",
+   "via": "applicant (Ashby auto page)"
   },
   "insightrx": {
    "name": "InsightRX",
@@ -11335,7 +11413,7 @@
    "count": 2,
    "roles": [
     "Senior Data Platform Engineer, Snowflake",
-    "Sr. Manager, Engineering – AI & Innovation"
+    "Sr. Manager, Engineering \u2013 AI & Innovation"
    ]
   },
   "jeeves": {
@@ -11466,13 +11544,16 @@
   "junipersquare": {
    "name": "Juniper Square",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Director, Engineering (Platform)"
+    "Director, Engineering (Platform)",
+    "Senior Product Manager, GPX"
    ],
-   "status": "rejected 2026-10-12 (Director, Engineering (Platform)): not moving forward at this time"
+   "status": "rejected 2026-10-12 (Director, Engineering (Platform)): not moving forward at this time",
+   "via": "applicant (Ashby auto page)"
   },
   "just": {
    "company": "just",
@@ -11723,10 +11804,14 @@
   "kin": {
    "name": "Kin",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
-   "via": "ashby browser run (part 1)"
+   "count": 2,
+   "via": "ashby browser run (part 1)",
+   "roles": [
+    "Senior Product Manager - Growth Acquisition"
+   ]
   },
   "king": {
    "name": "King (Activision Blizzard)",
@@ -11871,7 +11956,7 @@
    ],
    "count": 1,
    "roles": [
-    "Fractional Chief Technology Officer (CTO) — Founding Team"
+    "Fractional Chief Technology Officer (CTO) \u2014 Founding Team"
    ],
    "note": "gmail history (pre-Sep 2026)"
   },
@@ -11886,12 +11971,15 @@
    "name": "Kong",
    "dates": [
     "2026-10-07",
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Staff Software Engineer - Agent Marketplace"
-   ]
+    "Senior Staff Software Engineer - Agent Marketplace",
+    "Senior Software Engineer, Inference Project"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "konnectingtreeinc": {
    "name": "KONNECTINGTREE INC",
@@ -12006,13 +12094,16 @@
   "langchain": {
    "name": "LangChain",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Software Engineering Manager, Database (SmithDB)"
+    "Software Engineering Manager, Database (SmithDB)",
+    "Software Engineering Manager, AI Observability & Evals Platform (SF)"
    ],
-   "status": "rejected 2026-10-09 (Software Engineering Manager, Database (SmithDB)): after careful consideration, moving forward with others"
+   "status": "rejected 2026-10-09 (Software Engineering Manager, Database (SmithDB)): after careful consideration, moving forward with others",
+   "via": "applicant (Ashby auto page)"
   },
   "lantern": {
    "company": "Lantern",
@@ -12357,7 +12448,10 @@
    "roles": [
     "Principal Engineer, Cloud Software"
    ],
-   "status": "closed 2026-11-09 (Principal System Architect): LI-COR email: a business decision was made to close this role; rejected 2026-11-23 (Principal Engineer, Cloud Software): LI-COR recruiter email: pursuing other candidates"
+   "status": "closed 2026-11-09 (Principal System Architect): LI-COR email: a business decision was made to close this role; rejected 2026-11-23 (Principal Engineer, Cloud Software): LI-COR recruiter email: pursuing other candidates | 2026-12-15 9:12 AM PT: rejected (Principal Engineer, Cloud Software)",
+   "rejected_roles": [
+    "Principal Engineer, Cloud Software"
+   ]
   },
   "life360": {
    "name": "Life360",
@@ -12732,7 +12826,7 @@
    ],
    "count": 1,
    "roles": [
-    "Engineering Manager — AI-First Platform & Agent Teams"
+    "Engineering Manager \u2014 AI-First Platform & Agent Teams"
    ]
   },
   "lumindigital": {
@@ -13245,9 +13339,10 @@
     "2026-05-20",
     "2026-07-27",
     "2026-10-05",
-    "2026-10-14"
+    "2026-10-14",
+    "2026-12-15"
    ],
-   "count": 16,
+   "count": 19,
    "roles": [
     "MLOps Engineer, LLM Systems (Serving, GPU Kernels, Profiling)",
     "Top-Tiered Software Engineering Expert",
@@ -13259,14 +13354,18 @@
     "AI Quant Tutor (Full Time)",
     "OSS Contributors (CTO/Founders)",
     "Senior Software Engineer",
-    "Cross-Border Financial Services Expert (Brazil ↔ USA)",
+    "Cross-Border Financial Services Expert (Brazil \u2194 USA)",
     "Senior Software Engineer Expert",
     "JSON-fluent & Rubrics Expert",
-    "Software Developer — O*NET Occupation Study",
-    "MCP & Plug In Connectors Expert"
+    "Software Developer \u2014 O*NET Occupation Study",
+    "MCP & Plug In Connectors Expert",
+    "Product Manager, Frontier Data",
+    "Engineering Manager, AI Data Products",
+    "Member of Technical Staff, Enterprise Evals Platform"
    ],
    "note": "gmail history (pre-Sep 2026); applicant 2026-10-20: \"Keep applying to Mercor for other roles\" - Mercor is exempt from the rejected list and the 3-role cap; its SF in-office roles are acceptable; one role per level per run; never the same role twice; 2026-10-19/20: Mercor Growth outreach for short-term remote \"Project Odin\" - the applicant replied asking for $100-150/hr",
-   "status": "rejected 2026-08-24 (Software Engineering Expert): hiring manager decided not to move forward"
+   "status": "rejected 2026-08-24 (Software Engineering Expert): hiring manager decided not to move forward",
+   "via": "applicant (Ashby auto page)"
   },
   "mercorcincinnatus": {
    "name": "Mercor (Cincinnatus)",
@@ -13277,7 +13376,7 @@
    "count": 5,
    "roles": [
     "Senior Full-Stack Engineer, Multi-Tenant SaaS Platforms",
-    "Data Engineer — Finance",
+    "Data Engineer \u2014 Finance",
     "QA/Test Engineer",
     "Software Engineering Expert",
     "Performance Engineer (C++, Python, Rust)"
@@ -13345,14 +13444,16 @@
    "name": "MeridianLink",
    "dates": [
     "2026-10-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
     "AI Architect - Internal Business Applications",
     "Staff Software Engineer",
-    "Sr Database Engineer"
+    "Sr Database Engineer",
+    "Sr. Product Manager - Task Automation (FinTech)"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -13520,7 +13621,7 @@
    ],
    "count": 1,
    "roles": [
-    "Staff Software Engineer, Nodal® - IntelliScript (Remote)"
+    "Staff Software Engineer, Nodal\u00ae - IntelliScript (Remote)"
    ]
   },
   "mindbody": {
@@ -13565,7 +13666,14 @@
   "mintlify": {
    "company": "mintlify",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Senior Forward Deployed Engineer"
+   ],
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1
   },
   "miovision": {
    "name": "Miovision",
@@ -13794,16 +13902,18 @@
     "2026-11-09",
     "2026-12-05",
     "2026-12-10",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Senior Manager, AI and People Transformation",
     "Senior Software Engineer, Atlas Agent Engine",
     "Engineering Manager, Workload Resilience",
     "Senior Software Engineer, Cloud Payments",
     "Senior Software Engineer, Atlas Clusters Platform",
-    "Staff Data Product Manager, Finance"
+    "Staff Data Product Manager, Finance",
+    "Manager, Product Management, Atlas Clusters"
    ],
    "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application; rejected 2026-12-08 (Engineering Manager, Workload Resilience): MongoDB Recruiting email 11:45 AM PT: not proceeding with the application",
    "rejected": true
@@ -13942,10 +14052,10 @@
    ],
    "count": 2,
    "roles": [
-    "VP – Data Products and AI Enablement",
-    "AVP – Data Products and AI Enablement"
+    "VP \u2013 Data Products and AI Enablement",
+    "AVP \u2013 Data Products and AI Enablement"
    ],
-   "status": "rejected 2026-12-02 (VP – Data Products and AI Enablement, 10080015-WD): MUFG Bank via Workday 12:44 AM PT Dec 2: not moving forward; closed 2026-12-07 (Analyst - Data Products and AI Enablement, 10080016-WD): MUFG Workday email: position closed due to a change in business needs",
+   "status": "rejected 2026-12-02 (VP \u2013 Data Products and AI Enablement, 10080015-WD): MUFG Bank via Workday 12:44 AM PT Dec 2: not moving forward; closed 2026-12-07 (Analyst - Data Products and AI Enablement, 10080016-WD): MUFG Workday email: position closed due to a change in business needs",
    "rejected": true
   },
   "muonspace": {
@@ -14041,7 +14151,7 @@
    "via": "cloud_greenhouse"
   },
   "naive": {
-   "name": "Naïve",
+   "name": "Na\u00efve",
    "dates": [
     "2026-10-17"
    ],
@@ -14242,7 +14352,7 @@
    "count": 3,
    "roles": [
     "Senior Software Engineer (L5) - Personalization Data",
-    "Staff ML Software Engineer (L6) — Platform Systems, AIMS Engineering"
+    "Staff ML Software Engineer (L6) \u2014 Platform Systems, AIMS Engineering"
    ]
   },
   "netic": {
@@ -14760,7 +14870,7 @@
     "Senior Networking Architect",
     "Senior SoC Architect, RAS",
     "Senior Director, Graphics Systems Software",
-    "Software Engineer, Technical Lead – Performance Data Platform",
+    "Software Engineer, Technical Lead \u2013 Performance Data Platform",
     "Principal Data and Platform Engineer, DGX Cloud",
     "Manager, Systems Software Engineering - GPU",
     "Senior Software Engineer, Release Management Platform",
@@ -14769,7 +14879,7 @@
     "Senior Manager, AI and HPC Cluster Engineering Enablement",
     "Engineering Manager, Graphics System Software",
     "Principal Software Engineer",
-    "Senior System and Scheduling Architect – GPU",
+    "Senior System and Scheduling Architect \u2013 GPU",
     "Principal Software Engineer - DGX Cloud",
     "Senior Networking Software Architect",
     "Manager, Linux GPU System Software Engineering",
@@ -14778,7 +14888,7 @@
     "Senior System Software Engineer - Networking",
     "Senior GPU Compiler Engineer",
     "Senior Architect, Model Performance and Post-Training",
-    "Director, Software Engineering – Cloud Compute and Infrastructure",
+    "Director, Software Engineering \u2013 Cloud Compute and Infrastructure",
     "Senior Manager, Developer Infrastructure and Build Engineering",
     "Principal System Software Engineer - CUDA Driver",
     "Senior Manager, Network Automation and Intelligence Platforms",
@@ -14792,7 +14902,7 @@
     "Senior System Software Engineer - GPU Power Management",
     "Director, FSI Predictive Technology",
     "Open Source Platform Architect",
-    "Senior Data Application Engineer – Enterprise Data Management",
+    "Senior Data Application Engineer \u2013 Enterprise Data Management",
     "Engineering Manager, Math Libraries Consumer and Embedded Platforms",
     "Senior Manager, Kubernetes Runtime Engineering",
     "System Architect",
@@ -14815,7 +14925,7 @@
     "Manager, Chip Software",
     "Senior Memory System Architect",
     "Software and System Architect",
-    "Principal Software Engineer, At-Scale Reliability and Fleet Intelligence — CSP Engagements",
+    "Principal Software Engineer, At-Scale Reliability and Fleet Intelligence \u2014 CSP Engagements",
     "Principal System Engineer, Operations",
     "Senior Switch Software Architect",
     "Senior Performance Engineer - DGX Cloud",
@@ -14832,8 +14942,8 @@
     "Network Software Architect",
     "Principal Systems Software Engineer, LPU",
     "Senior SoC Subsystem and I/O Architect - LPU",
-    "Principal Software Engineer, E2E Performance and Goodput — CSP Engagements",
-    "Principal Software Engineer, Rack-Scale System Software — CSP Engagements",
+    "Principal Software Engineer, E2E Performance and Goodput \u2014 CSP Engagements",
+    "Principal Software Engineer, Rack-Scale System Software \u2014 CSP Engagements",
     "Senior AI Application Developer - GPU and SOC Architecture Modeling",
     "Principal Graphics Developer Tools Engineer",
     "Principal CPU Software Architect",
@@ -14847,7 +14957,7 @@
     "Senior Systems Prototyping and Emulation Engineer",
     "Principal Software Engineer - Rack Scale Systems Infrastructure",
     "Senior Software Engineer - Simulation",
-    "Distinguished Engineer, Storage – AI Cloud",
+    "Distinguished Engineer, Storage \u2013 AI Cloud",
     "Senior System Simulation Architect",
     "Principal Software Architect, Networking AI",
     "Senior Performance Modeling Architect, CPU Fabric and LLC",
@@ -14862,7 +14972,7 @@
     "Principal Architect, AI Networking",
     "Senior CPU Performance Architect",
     "CPU Performance Architect",
-    "Principal Software Engineer — Agentic AI Applications and Foundations",
+    "Principal Software Engineer \u2014 Agentic AI Applications and Foundations",
     "Senior Manager, Software Engineering - JAX",
     "Principal Deep Learning Communication Architect",
     "Manager, Compiler Engineering",
@@ -14891,7 +15001,7 @@
     "Senior System Software Engineer, Enterprise MODS",
     "Senior Software Architect - Deep Learning and HPC Communications",
     "Senior HPC Architect, Automation and At-Scale Deployment",
-    "Principal Software Engineer – CSP Engagements",
+    "Principal Software Engineer \u2013 CSP Engagements",
     "Senior Deep Learning Communication Architect",
     "Senior System Software Engineer - GPU Performance",
     "Engineering Manager, AI Developer Technology",
@@ -14899,7 +15009,7 @@
     "Senior Research Engineer, Foundation Model Training Infrastructure",
     "Software Engineering Manager - Image and Data Compression Libraries",
     "Software Engineering Manager - GPU Communications Libraries",
-    "Distinguished Engineer – Data Center System Software Architect",
+    "Distinguished Engineer \u2013 Data Center System Software Architect",
     "Senior Software Architect - Data Center Systems",
     "Director, Forward Deployed Engineering - Open Models",
     "Senior Manager, Cloud Services Platform",
@@ -14919,13 +15029,13 @@
     "Senior Machine Learning and Simulation Engineer - Autonomous Vehicles",
     "Senior Software Engineer - Autonomous Driving Simulation",
     "Senior Software Engineer - Cluster Networking",
-    "Senior Software Engineer — MD Simulation Engineering",
+    "Senior Software Engineer \u2014 MD Simulation Engineering",
     "Senior System Software Engineer, Replay and Simulation",
     "Senior Software Engineer, AI Storage Infrastructure",
     "Senior Engineering Manager - Containers, Kubernetes, and Confidential Computing"
    ],
    "note": "gmail history (pre-Sep 2026) | JR2028451; Workday confirmation 2026-12-13 07:49Z (Dec 12 11:49 PM PT), applied by the applicant",
-   "status": "rejected 2026-11-26 (Principal Architect, System Software - Orbital Data Center): NVIDIA Workday: not moving forward (JR2019010); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Networking - DGX Cloud): NVIDIA Workday: not moving forward (JR2024724); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer and System Architect): NVIDIA Workday: not moving forward (JR2030252); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, CUDA Systems Software): NVIDIA Workday: not moving forward (JR2025632); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Scaled Out Inferencing): NVIDIA Workday: not moving forward (JR2023118); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, E2E Performance and Goodput — CSP Engagements): NVIDIA Workday: not moving forward (JR2020321); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - DGX Cloud): NVIDIA Workday: not moving forward (JR2028363); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Deep Learning Frameworks CUDA Software Engineer): NVIDIA Workday: not moving forward (JR2017369); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Developer Infrastructure and Build Engineering): NVIDIA Workday: not moving forward (JR2027687); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Data and Platform Engineer, DGX Cloud): NVIDIA Workday: not moving forward (JR2028938); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2030268); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Distributed Systems Engineering - DGX Cloud): NVIDIA Workday: not moving forward (JR2026619); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, Data and AI Engineering): NVIDIA Workday: not moving forward (JR2028501); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Engineering Manager, Object Storage - DGX Cloud): NVIDIA Workday: not moving forward (JR2029460); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Rack Scale Systems Infrastructure): NVIDIA Workday: not moving forward (JR2017966); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Software Engineer, Technical Lead – Performance Data Platform): NVIDIA Workday: not moving forward (JR2029009); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Power Analysis and Optimization Engineer): NVIDIA Workday: not moving forward (JR2011757); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Systems Architect - Datacenter): NVIDIA Workday: not moving forward (JR2019127); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, Rack-Scale System Software — CSP Engagements): NVIDIA Workday: not moving forward (JR2020316); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Systems Software Engineer): NVIDIA Workday: not moving forward (JR2021260); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Kubernetes Runtime Engineering): NVIDIA Workday: not moving forward (JR2025903); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Storage – AI Cloud): NVIDIA Workday: not moving forward (JR2018037); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, At-Scale Reliability and Fleet Intelligence — CSP Engagements): NVIDIA Workday: not moving forward (JR2020320); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior System Software Engineer - AI Factory Automation): NVIDIA Workday: not moving forward (JR2029917); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal System Software Engineer - CUDA Driver): NVIDIA Workday: not moving forward (JR2027584); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, AI and HPC Cluster Engineering Enablement): NVIDIA Workday: not moving forward (JR2028678); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Block and File Storage Software Engineer, Linux - DGX Cloud): NVIDIA Workday: not moving forward (JR2024421); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Release Management Platform): NVIDIA Workday: not moving forward (JR2028878); one of 28 sent 08:58Z Nov 26; rejected 2026-11-27 (Engineering Manager, AI Developer Technology (JR1995883)): NVIDIA Recruiting email (Workday): not moving forward with JR1995883 at this time; rejected 2026-11-30 (Senior System Software Engineer, Software-Defined Networking): NVIDIA Workday: not moving forward (JR2025345); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (GPU/SOC Low-Power Feature Architect): NVIDIA Workday: not moving forward (JR2013743); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Power and Performance Architect): NVIDIA Workday: not moving forward (JR2013000); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal System Power Management and Performance Architect): NVIDIA Workday: not moving forward (JR2022177); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Platform Performance Architect, GeForce Now): NVIDIA Workday: not moving forward (JR2015003); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Architect - Data Processing Systems, Analytics and Data Intelligence): NVIDIA Workday: not moving forward (JR2028088); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2029432); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Director, Software Engineering – Cloud Compute and Infrastructure): NVIDIA Workday: not moving forward (JR2027691); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering - Networking): NVIDIA Workday: not moving forward (JR2025294); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Architecture): NVIDIA Workday: not moving forward (JR2016110); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Architect, AI Networking): NVIDIA Workday: not moving forward (JR2016101); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Software Architect, AI Systems and Networking): NVIDIA Workday: not moving forward (JR2008501); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-12-01 (Senior Software Architect - Deep Learning and HPC Communications): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Software Engineering Manager - GPU Communications Libraries): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Principal Software Engineer – CSP Engagements): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Software Architect - Data Center Systems): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior HPC Architect, Automation and At-Scale Deployment): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Distinguished Engineer – Data Center System Software Architect): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Deep Learning Framework Communications Engineer): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-02 (Distinguished Engineer - Rack Scale Architecture): NVIDIA Workday 12:28 AM PT Dec 2: not moving forward (JR2012293); rejected 2026-12-04 (Senior SoC Architect, RAS): NVIDIA Workday: not moving forward (JR2029355); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior Director, Graphics Systems Software): NVIDIA Workday: not moving forward (JR2029216); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Power Management): NVIDIA Workday: not moving forward (JR2026256); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Performance): NVIDIA Workday: not moving forward (JR1997214); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Software Engineering Manager - Image and Data Compression Libraries): NVIDIA Workday: not moving forward (JR1990877); one of 7 sent 08:28-08:30Z Dec 4; closed 2026-12-04: NVIDIA Workday: no longer recruiting for JR2019187 Principal Developer, AI Networking and JR2015536 Senior Manager, Software Engineering - JAX (not a rejection); closed 2026-12-07 (Principal Software Engineer, JR2028458): NVIDIA no longer recruiting for the role; rejected 2026-12-07 (Principal Software Engineer — Agentic AI Applications and Foundations, JR2015726): decided not to move forward; rejected 2026-12-07 (Senior Data Application Engineer – Enterprise Data Management, JR2026148): decided not to move forward; rejected 2026-12-07 (Senior System Simulation Architect, JR2017744): decided not to move forward; rejected 2026-12-07 (Senior Architect, Camera ISP, JR2021178): decided not to move forward; rejected 2026-12-08 (Network Software Architect, JR2020771): Workday email 12:12 AM PT: not moving forward | rejected 2026-12-11 (Senior Memory System Architect): NVIDIA Workday email 12:11 AM PT: not moving forward (JR2022582) | rejected 2026-12-14 (Principal CPU Software Architect, JR2019801): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal System Software, JR2014384): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior System Software Engineer, JR2026388): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior System Software Engineer, JR2003636): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior Performance Architect, JR2012988): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal System Engineer, JR2022354): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal Systems Software, JR2024260): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal Applied Research, JR2025353): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward | 2026-12-15 12:27 AM PT: NVIDIA closed JR2026234 (Director, FSI Predictive Technology) and JR2017467 (Senior Performance Modeling); the Dec 15 interview is a different role.",
+   "status": "rejected 2026-11-26 (Principal Architect, System Software - Orbital Data Center): NVIDIA Workday: not moving forward (JR2019010); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Networking - DGX Cloud): NVIDIA Workday: not moving forward (JR2024724); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer and System Architect): NVIDIA Workday: not moving forward (JR2030252); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, CUDA Systems Software): NVIDIA Workday: not moving forward (JR2025632); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Scaled Out Inferencing): NVIDIA Workday: not moving forward (JR2023118); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, E2E Performance and Goodput \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020321); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - DGX Cloud): NVIDIA Workday: not moving forward (JR2028363); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Deep Learning Frameworks CUDA Software Engineer): NVIDIA Workday: not moving forward (JR2017369); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Developer Infrastructure and Build Engineering): NVIDIA Workday: not moving forward (JR2027687); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Data and Platform Engineer, DGX Cloud): NVIDIA Workday: not moving forward (JR2028938); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2030268); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Distributed Systems Engineering - DGX Cloud): NVIDIA Workday: not moving forward (JR2026619); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Manager, Data and AI Engineering): NVIDIA Workday: not moving forward (JR2028501); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Engineering Manager, Object Storage - DGX Cloud): NVIDIA Workday: not moving forward (JR2029460); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer - Rack Scale Systems Infrastructure): NVIDIA Workday: not moving forward (JR2017966); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Software Engineer, Technical Lead \u2013 Performance Data Platform): NVIDIA Workday: not moving forward (JR2029009); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Power Analysis and Optimization Engineer): NVIDIA Workday: not moving forward (JR2011757); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Systems Architect - Datacenter): NVIDIA Workday: not moving forward (JR2019127); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, Rack-Scale System Software \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020316); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Systems Software Engineer): NVIDIA Workday: not moving forward (JR2021260); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, Kubernetes Runtime Engineering): NVIDIA Workday: not moving forward (JR2025903); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Distinguished Engineer, Storage \u2013 AI Cloud): NVIDIA Workday: not moving forward (JR2018037); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Software Engineer, At-Scale Reliability and Fleet Intelligence \u2014 CSP Engagements): NVIDIA Workday: not moving forward (JR2020320); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior System Software Engineer - AI Factory Automation): NVIDIA Workday: not moving forward (JR2029917); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal System Software Engineer - CUDA Driver): NVIDIA Workday: not moving forward (JR2027584); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Manager, AI and HPC Cluster Engineering Enablement): NVIDIA Workday: not moving forward (JR2028678); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Principal Block and File Storage Software Engineer, Linux - DGX Cloud): NVIDIA Workday: not moving forward (JR2024421); one of 28 sent 08:58Z Nov 26; rejected 2026-11-26 (Senior Software Engineer, Release Management Platform): NVIDIA Workday: not moving forward (JR2028878); one of 28 sent 08:58Z Nov 26; rejected 2026-11-27 (Engineering Manager, AI Developer Technology (JR1995883)): NVIDIA Recruiting email (Workday): not moving forward with JR1995883 at this time; rejected 2026-11-30 (Senior System Software Engineer, Software-Defined Networking): NVIDIA Workday: not moving forward (JR2025345); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (GPU/SOC Low-Power Feature Architect): NVIDIA Workday: not moving forward (JR2013743); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Power and Performance Architect): NVIDIA Workday: not moving forward (JR2013000); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal System Power Management and Performance Architect): NVIDIA Workday: not moving forward (JR2022177); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Platform Performance Architect, GeForce Now): NVIDIA Workday: not moving forward (JR2015003); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Architect - Data Processing Systems, Analytics and Data Intelligence): NVIDIA Workday: not moving forward (JR2028088); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering): NVIDIA Workday: not moving forward (JR2029432); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Director, Software Engineering \u2013 Cloud Compute and Infrastructure): NVIDIA Workday: not moving forward (JR2027691); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Engineering - Networking): NVIDIA Workday: not moving forward (JR2025294); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Manager, Software Architecture): NVIDIA Workday: not moving forward (JR2016110); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Principal Architect, AI Networking): NVIDIA Workday: not moving forward (JR2016101); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-11-30 (Senior Software Architect, AI Systems and Networking): NVIDIA Workday: not moving forward (JR2008501); one of 12 sent 08:28-08:30Z Nov 30; rejected 2026-12-01 (Senior Software Architect - Deep Learning and HPC Communications): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Software Engineering Manager - GPU Communications Libraries): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Principal Software Engineer \u2013 CSP Engagements): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Software Architect - Data Center Systems): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior HPC Architect, Automation and At-Scale Deployment): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Distinguished Engineer \u2013 Data Center System Software Architect): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-01 (Senior Deep Learning Framework Communications Engineer): Workday email 12:28 AM PT: not moving forward; rejected 2026-12-02 (Distinguished Engineer - Rack Scale Architecture): NVIDIA Workday 12:28 AM PT Dec 2: not moving forward (JR2012293); rejected 2026-12-04 (Senior SoC Architect, RAS): NVIDIA Workday: not moving forward (JR2029355); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior Director, Graphics Systems Software): NVIDIA Workday: not moving forward (JR2029216); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Power Management): NVIDIA Workday: not moving forward (JR2026256); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Senior System Software Engineer - GPU Performance): NVIDIA Workday: not moving forward (JR1997214); one of 7 sent 08:28-08:30Z Dec 4; rejected 2026-12-04 (Software Engineering Manager - Image and Data Compression Libraries): NVIDIA Workday: not moving forward (JR1990877); one of 7 sent 08:28-08:30Z Dec 4; closed 2026-12-04: NVIDIA Workday: no longer recruiting for JR2019187 Principal Developer, AI Networking and JR2015536 Senior Manager, Software Engineering - JAX (not a rejection); closed 2026-12-07 (Principal Software Engineer, JR2028458): NVIDIA no longer recruiting for the role; rejected 2026-12-07 (Principal Software Engineer \u2014 Agentic AI Applications and Foundations, JR2015726): decided not to move forward; rejected 2026-12-07 (Senior Data Application Engineer \u2013 Enterprise Data Management, JR2026148): decided not to move forward; rejected 2026-12-07 (Senior System Simulation Architect, JR2017744): decided not to move forward; rejected 2026-12-07 (Senior Architect, Camera ISP, JR2021178): decided not to move forward; rejected 2026-12-08 (Network Software Architect, JR2020771): Workday email 12:12 AM PT: not moving forward | rejected 2026-12-11 (Senior Memory System Architect): NVIDIA Workday email 12:11 AM PT: not moving forward (JR2022582) | rejected 2026-12-14 (Principal CPU Software Architect, JR2019801): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal System Software, JR2014384): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior System Software Engineer, JR2026388): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior System Software Engineer, JR2003636): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Senior Performance Architect, JR2012988): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal System Engineer, JR2022354): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal Systems Software, JR2024260): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward; rejected 2026-12-14 (Principal Applied Research, JR2025353): NVIDIA Workday email 12:27-12:29 AM PT Dec 14: not moving forward | 2026-12-15 12:27 AM PT: NVIDIA closed JR2026234 (Director, FSI Predictive Technology) and JR2017467 (Senior Performance Modeling); the Dec 15 interview is a different role.",
    "via": "applicant (Dec 2 Apply Myself list, told 2026-12-04)",
    "rejected_roles": [
     "Director, FSI Predictive Technology",
@@ -15095,7 +15205,7 @@
    "count": 4,
    "roles": [
     "Senior AI Full-Stack / Applications Engineer",
-    "Director, Model Risk — AI & Fraud",
+    "Director, Model Risk \u2014 AI & Fraud",
     "Head of US Derivatives Trading Technology"
    ],
    "status": "rejected 2026-10-29 (Senior AI Full-Stack / Applications Engineer): Greenhouse notice: moving forward with other candidates who more closely fit current needs. | 2026-12-14 6:05 PM PT: applicant applied (Greenhouse confirmation)"
@@ -15148,7 +15258,15 @@
   "omnifold": {
    "company": "Omnifold",
    "first": "2026-10-05",
-   "via": "gmail confirmation (Oct 3-6 scan)"
+   "via": "gmail confirmation (Oct 3-6 scan)",
+   "roles": [
+    "Member of Technical Staff, Infrastructure",
+    "Member of Technical Staff"
+   ],
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2
   },
   "on": {
    "name": "on",
@@ -15549,7 +15667,7 @@
     "Staff AI Engineer - Developer Productivity",
     "Staff Full Stack Engineer",
     "Staff AI Data Transformation Architect",
-    "Senior Data Engineer – Supply Chain",
+    "Senior Data Engineer \u2013 Supply Chain",
     "Senior Data Engineer, Marketing",
     "Staff Engineer, Technical Lead, Content Management Systems"
    ],
@@ -15562,7 +15680,7 @@
    ],
    "count": 8,
    "aliases": [
-    "ŌURA",
+    "\u014cURA",
     "OURA"
    ],
    "status": "rejected 2026-12-04 (Staff Integration Engineer): OURA email - moving forward with other candidates; rejected 2026-12-14 (Staff Engineer, Technical Lead, Content Management Systems): Oura via Gem, moving forward with other candidates | 2026-12-14 9:38 PM PT: Staff Full Stack Engineer - role filled (OURA email)",
@@ -16435,9 +16553,10 @@
     "2026-11-23",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 8,
+   "count": 9,
    "note": "prior Ashby queue (applied-before per user); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
    "roles": [
     "Engineering Manager - Network Health",
@@ -16446,7 +16565,8 @@
     "Staff Software Engineer - Data Infrastructure",
     "Engineering Manager - Experience",
     "Staff Software Engineer - KYA & Agent Intelligence",
-    "Software Engineer"
+    "Software Engineer",
+    "Tech Lead Software Engineer, Unified Link"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -16673,12 +16793,14 @@
    "first": "2026-10-06",
    "via": "cloud_greenhouse (vc-board a16z)",
    "roles": [
-    "Senior Fullstack Engineer, Customer Context"
+    "Senior Fullstack Engineer, Customer Context",
+    "Senior Fullstack Engineer, Growth / AI"
    ],
    "dates": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-15"
    ],
-   "count": 1
+   "count": 2
   },
   "pqshield": {
    "name": "PQShield",
@@ -16765,10 +16887,14 @@
   "primeintellect": {
    "name": "PrimeIntellect",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
-   "via": "ashby browser run (part 1)"
+   "count": 2,
+   "via": "ashby browser run (part 1)",
+   "roles": [
+    "Member of Technical Staff - Product Engineering"
+   ]
   },
   "primerai": {
    "name": "primer.ai",
@@ -17305,12 +17431,14 @@
    "name": "Radai",
    "dates": [
     "2026-10-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "note": "prior Ashby queue (applied-before per user)",
    "roles": [
-    "Senior Software Engineer - Health Data Platform"
+    "Senior Software Engineer - Health Data Platform",
+    "Senior Software Engineer, Infrastructure"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -17368,13 +17496,17 @@
    "name": "Ramp",
    "dates": [
     "2026-10-08",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Tech Lead and Manager (TLM), Production Engineering",
-    "Software Engineer, Forward Deployed"
-   ]
+    "Software Engineer, Forward Deployed",
+    "Software Engineer, Tech Lead Manager, Card Platform",
+    "Software Engineer, Backend, Billing"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "rapidfortinc": {
    "name": "RapidFort, Inc.",
@@ -17974,12 +18106,14 @@
    "name": "Rivianvw.Tech",
    "dates": [
     "2026-10-08",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "via": "ashby browser run (part 1)",
    "roles": [
-    "Senior Staff Software Engineer, AI Platform"
+    "Senior Staff Software Engineer, AI Platform",
+    "Sr. Product Manager, Mapping"
    ]
   },
   "roadpass": {
@@ -18177,13 +18311,16 @@
     "Staff Software Engineer",
     "Sr. Software Engineer - Patient Experience",
     "Senior Forward Deployed Engineer, Applied AI",
-    "Sr. Software Engineer - MarTech (Remote)"
+    "Sr. Software Engineer - MarTech (Remote)",
+    "Sr. Product Manager - Operational Efficiency",
+    "Staff Product Manager, Employer"
    ],
    "dates": [
     "2026-11-24",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 5,
+   "count": 7,
    "name": "Rula",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -18495,7 +18632,7 @@
    ],
    "count": 1,
    "roles": [
-    "AI Engineer — Applied AI"
+    "AI Engineer \u2014 Applied AI"
    ]
   },
   "savvywealth": {
@@ -18619,7 +18756,7 @@
    "via": "cloud_greenhouse"
   },
   "schrodinger": {
-   "name": "Schrödinger",
+   "name": "Schr\u00f6dinger",
    "dates": [
     "2026-10-01"
    ],
@@ -18640,10 +18777,15 @@
   "scopelabs": {
    "name": "Scope Labs",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-15"
    ],
-   "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "count": 2,
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "Head of Product (FanFeed)"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "scopely": {
    "name": "Scopely",
@@ -19207,7 +19349,7 @@
    ],
    "count": 1,
    "roles": [
-    "Director, Software Engineering – Residential"
+    "Director, Software Engineering \u2013 Residential"
    ]
   },
   "simpsonthacherbartlettllp": {
@@ -19464,13 +19606,15 @@
    "dates": [
     "2026-10-04",
     "2026-11-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Engineering Manager - AIM Virtualization",
     "Staff Software Engineer - Billing Platform",
-    "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI"
+    "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+    "Senior Software Engineer- Openflow"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -19569,7 +19713,7 @@
    ],
    "count": 3,
    "roles": [
-    "Staff Software Engineer – Data",
+    "Staff Software Engineer \u2013 Data",
     "Staff Gameplay Engineer - Systems and Performance (teamLFG)",
     "Manager, Software Engineering"
    ],
@@ -19578,7 +19722,7 @@
     "sonyinteractiveentertainmentglobal",
     "Sony Interactive Entertainment"
    ],
-   "status": "rejected 2026-11-06 (Staff Software Engineer – Data): PlayStation Global (sony.com): high volume of applicants, decided to move forward with others"
+   "status": "rejected 2026-11-06 (Staff Software Engineer \u2013 Data): PlayStation Global (sony.com): high volume of applicants, decided to move forward with others"
   },
   "sorosfundmanagement": {
    "name": "Soros Fund Management",
@@ -19662,12 +19806,14 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "roles": [
-    "Engineering Manager, Enterprise"
+    "Engineering Manager, Enterprise",
+    "Product Lead - Core Learning"
    ],
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 1
+   "count": 2
   },
   "spectrocloud": {
    "name": "Spectro Cloud",
@@ -20148,8 +20294,8 @@
    "count": 2,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
-    "Member of the Technical Staff — Applied AI, Fullstack",
-    "Member of Technical Staff — Audio and Voice AI"
+    "Member of the Technical Staff \u2014 Applied AI, Fullstack",
+    "Member of Technical Staff \u2014 Audio and Voice AI"
    ],
    "status": "rejected 2026-10-09",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -20241,11 +20387,11 @@
    "count": 3,
    "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
    "roles": [
-    "Engineering Manager, Calc Engine — Superhuman Docs",
+    "Engineering Manager, Calc Engine \u2014 Superhuman Docs",
     "Software Engineer, Back-End",
     "Software Engineer"
    ],
-   "status": "rejected 2026-11-09 (Engineering Manager, Calc Engine — Superhuman Docs): Ashby email: decided not to move forward",
+   "status": "rejected 2026-11-09 (Engineering Manager, Calc Engine \u2014 Superhuman Docs): Ashby email: decided not to move forward",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
   "supermicro": {
@@ -20784,13 +20930,17 @@
    "via": "cloud_greenhouse",
    "roles": [
     "Senior Staff Software Engineer - Builder Platform",
-    "Senior Software Engineer, AI Foundations - Agent Optimization"
+    "Senior Software Engineer, AI Foundations - Agent Optimization",
+    "Senior Staff Product Manager, Core Primitives",
+    "Staff Product Manager, Model Routing & Inference",
+    "Staff Product Manager, Agent Actions & Policy"
    ],
    "dates": [
     "2026-11-05",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 5,
    "name": "temporal",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -21321,11 +21471,14 @@
   "thymecare": {
    "name": "Thyme Care",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Sr. Manager, Analytics Engineering"
+    "Sr. Manager, Analytics Engineering",
+    "Senior Data Product Manager, Provider Interventions",
+    "Senior Product Manager, Provider Experience"
    ],
    "via": "Gmail confirmation found 2026-10-19 (Ashby)"
   },
@@ -21397,9 +21550,10 @@
     "2026-09-29",
     "2026-09-30",
     "2026-12-06",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-15"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Principal Software Engineer, Tech Lead, Retail",
     "Principal Machine Learning Engineer, Vision AI",
@@ -21407,9 +21561,13 @@
     "Staff Software Engineer, Application Infrastructure",
     "Senior Software Engineer, Vision AI",
     "Senior Software Engineer, Business Map",
-    "Staff Software Engineer"
+    "Staff Software Engineer",
+    "Senior Principal/Principal Software Engineer"
    ],
-   "status": "rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-22 (Senior Manager, Software Engineering - Toast IQ) | rejected 2026-12-11 (Staff Software Engineer): Toast email 11:45 AM PT, not moving forward"
+   "status": "rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-22 (Senior Manager, Software Engineering - Toast IQ) | rejected 2026-12-11 (Staff Software Engineer): Toast email 11:45 AM PT, not moving forward | 2026-12-15 8:45 AM PT: rejected (Principal Machine Learning Engineer, Vision AI)",
+   "rejected_roles": [
+    "Principal Machine Learning Engineer, Vision AI"
+   ]
   },
   "togetherai": {
    "name": "Together AI",
@@ -21420,7 +21578,7 @@
    ],
    "count": 3,
    "roles": [
-    "Senior Software Engineer — Infra Agent Systems",
+    "Senior Software Engineer \u2014 Infra Agent Systems",
     "Engineering Manager, Kubernetes Bare Metal Infrastructure"
    ]
   },
@@ -21660,7 +21818,7 @@
    ],
    "roles": [
     "Head of Outcome Engineering",
-    "Senior AI/ML Engineer — LLM & Agent Stack (Customer Facing)"
+    "Senior AI/ML Engineer \u2014 LLM & Agent Stack (Customer Facing)"
    ],
    "count": 3,
    "status": "3 applications (Oct 5 via cloud_greenhouse + 2 on Oct 23): 3-per-company cap reached"
@@ -21996,7 +22154,7 @@
    "count": 3,
    "roles": [
     "Sr. Machine Learning Engineer",
-    "Principal Engineer, Enterprise AI — Technical Fellow Office"
+    "Principal Engineer, Enterprise AI \u2014 Technical Fellow Office"
    ]
   },
   "unitytechnologies": {
@@ -22109,7 +22267,7 @@
    ],
    "count": 1,
    "roles": [
-    "Full Stack Software Engineer — AI & Automation"
+    "Full Stack Software Engineer \u2014 AI & Automation"
    ]
   },
   "utilyze": {
@@ -22161,13 +22319,16 @@
    "name": "Vanta (applied; do-not-reapply)",
    "dates": [
     "2026-10-05",
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer, Vanta for Government",
-    "Senior Software Engineer, AI Platform"
-   ]
+    "Senior Software Engineer, AI Platform",
+    "Senior Product Manager, GRC Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "vantage": {
    "name": "Vantage",
@@ -22401,7 +22562,7 @@
    "count": 6,
    "roles": [
     "Engineering Manager, Dashboard",
-    "Forward-Deployed Engineer ",
+    "Forward-Deployed Engineer\u00a0",
     "Director of Engineering",
     "Engineering Director, Vercel for Platforms",
     "Software Engineer, Backend",
@@ -22637,7 +22798,7 @@
    ],
    "count": 2,
    "roles": [
-    "Staff Software Engineer – Agentic Platform Core"
+    "Staff Software Engineer \u2013 Agentic Platform Core"
    ]
   },
   "voyagertechnologiesinc": {
@@ -22765,7 +22926,7 @@
    ],
    "count": 1,
    "roles": [
-    "Architect – Object Storage & Database Systems"
+    "Architect \u2013 Object Storage & Database Systems"
    ],
    "status": "REJECTED 2026-10-24 (Architect - Object Storage & Database Systems); on the rejected list"
   },
@@ -22900,7 +23061,7 @@
    ],
    "count": 1,
    "roles": [
-    "Sr. Technical Alliance Engineer  – AI Platform"
+    "Sr. Technical Alliance Engineer  \u2013 AI Platform"
    ],
    "status": "rejected 2026-10-25 (Sr. Technical Alliance Engineer - AI Platform)"
   },
@@ -22999,13 +23160,16 @@
    "name": "Whirlai",
    "dates": [
     "2026-10-05",
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "note": "prior Ashby queue (applied-before per user)",
    "roles": [
-    "Senior Software Engineer, Applied AI"
-   ]
+    "Senior Software Engineer, Applied AI",
+    "Staff Engineer, Cloud Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "whitecap": {
    "company": "White Cap",
@@ -23058,10 +23222,15 @@
   "withclutch": {
    "name": "withclutch",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-15"
    ],
-   "count": 1,
-   "note": "prior Ashby queue (applied-before per user)"
+   "count": 2,
+   "note": "prior Ashby queue (applied-before per user)",
+   "roles": [
+    "Staff Product Manager, AI Agents"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "wizard": {
    "company": "wizard",
@@ -23257,14 +23426,22 @@
    "name": "XDOF",
    "dates": [
     "2026-10-08",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 8,
    "roles": [
     "Member of Technical Staff, Research Engineer",
-    "Member of Technical Staff, Robotics Data"
+    "Member of Technical Staff, Robotics Data",
+    "Product Manager",
+    "Member of Technical Staff, Forward Deployed Engineer (FDE)",
+    "Member of Technical Staff, Software Generalist",
+    "Member of Technical Staff, Robotics Infrastructure",
+    "Member of Technical Staff, Product",
+    "Member of Technical Staff, RL Training & Environments"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "xero": {
    "name": "Xero",
@@ -23309,7 +23486,7 @@
     "Senior Machine Learning Engineer - LLM Quantization & Deployment",
     "Staff Machine Learning Engineer"
    ],
-   "status": "rejected 2026-11-13 (Tech Lead — XPENG Robotics Xplore Lab): moving forward with other candidates; rejected 2026-11-14 (Staff Machine Learning Engineer): Moving forward with other candidates; closed 2026-12-12 (Senior Machine Learning Engineer - AI Foundation): XPENG email 12:12 PM PT, headcount filled"
+   "status": "rejected 2026-11-13 (Tech Lead \u2014 XPENG Robotics Xplore Lab): moving forward with other candidates; rejected 2026-11-14 (Staff Machine Learning Engineer): Moving forward with other candidates; closed 2026-12-12 (Senior Machine Learning Engineer - AI Foundation): XPENG email 12:12 PM PT, headcount filled"
   },
   "xpengmotors": {
    "company": "xpengmotors",
@@ -23583,12 +23760,12 @@
    ],
    "count": 9,
    "roles": [
-    "Staff Software Engineer – Integrations Platform",
+    "Staff Software Engineer \u2013 Integrations Platform",
     "Senior Data Engineer - Data Platform",
     "Staff Software Engineer - Maps & Routing",
     "Senior/Staff Cloud Infrastructure Engineer",
     "Staff Software Engineer - Routing Engine",
-    "Sr. Manager, Software Engineering – Marketplace",
+    "Sr. Manager, Software Engineering \u2013 Marketplace",
     "Senior Full Stack Software Engineer, Data",
     "AI Tooling Software Engineer - Data Platform, Autonomy"
    ],
@@ -23716,14 +23893,16 @@
    "via": "greenhouse-cloud",
    "dates": [
     "2026-10-15",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
    "roles": [
     "Sr Director, Payments Engineering",
     "Manager, SW Engineering",
-    "Sr Forward Deployed Engineer"
+    "Sr Forward Deployed Engineer",
+    "Manager, Software Engineering"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-10-09: pursuing candidates whose experience more closely aligns; rejected 2026-11-03: pursuing candidates whose experience more closely aligns"
   },
   "zwift": {
@@ -24020,12 +24199,15 @@
   "luminary": {
    "name": "Luminary",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Software Engineer - Applied AI"
-   ]
+    "Software Engineer - Applied AI",
+    "Senior Product Manager, Wealth planning"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "cigna": {
    "name": "Cigna",
@@ -24391,12 +24573,20 @@
   "vinci": {
    "name": "Vinci",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 7,
    "roles": [
-    "Physics Applications - Software Engineer"
-   ]
+    "Physics Applications - Software Engineer",
+    "Member of Technical Staff - Thermal Solver",
+    "Member of Technical Staff - AI Infrastructure",
+    "Member of Technical Staff - Inference",
+    "Member of Technical Staff - Model Architecture",
+    "Member of Technical Staff - RL Post-Training",
+    "Member of Technical Staff - Multiphysics Pretraining"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "pinecone": {
    "name": "Pinecone",
@@ -24424,13 +24614,16 @@
    "dates": [
     "2026-10-29",
     "2026-12-06",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Backend Engineer - Palo Alto",
     "Head of Product Engineering",
-    "Senior AI Engineer"
+    "Senior AI Engineer",
+    "Senior Product Manager, Agent - San Francisco | Palo Alto",
+    "Senior Backend Engineer, File System"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -24442,9 +24635,10 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Director of Engineering, Webapp & AI Attack",
     "Staff Software Engineer, Data Platform",
@@ -24454,7 +24648,8 @@
     "Senior Backend Engineer, Autonomous Defense",
     "Engineering Manager, Cyber Range",
     "Senior Software Engineer, ML Platform",
-    "Senior Backend Engineer, Attack Engineering"
+    "Senior Backend Engineer, Attack Engineering",
+    "Staff Product Manager, Firewall"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -24462,12 +24657,17 @@
   "runlayer": {
    "name": "Runlayer",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 4,
    "roles": [
-    "Engineering Manager"
-   ]
+    "Engineering Manager",
+    "Founding Product Manager, Control Plane",
+    "Founding Product Manager, Agents",
+    "Member of Technical Staff - Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "aledade": {
    "name": "Aledade",
@@ -24523,13 +24723,16 @@
   "traba": {
    "name": "Traba",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer (AI Agents)",
-    "Senior Software Engineer (Applied AI)"
-   ]
+    "Senior Software Engineer (Applied AI)",
+    "Senior Product Manager (AI Agents)"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "treeswift": {
    "name": "Treeswift",
@@ -24567,14 +24770,16 @@
     "2026-10-29",
     "2026-11-23",
     "2026-12-06",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Data Engineer",
     "Senior Engineering Manager - Group Practices",
     "Senior Software Engineer, Agentic Engineering",
-    "Senior Applied AI Engineer, AI Platform"
+    "Senior Applied AI Engineer, AI Platform",
+    "Staff Product Manager, AI Platform"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -24618,9 +24823,10 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 8,
+   "count": 10,
    "roles": [
     "Senior Machine Learning Engineer, Knowledge Layer",
     "Senior Infrastructure Engineer",
@@ -24629,7 +24835,9 @@
     "Senior Software Engineer, Full Stack | Product Engineering",
     "Senior Software Engineer, AI Engineer",
     "Backend Engineer, Agent Tools",
-    "Engineering Manager, Product Engineering"
+    "Engineering Manager, Product Engineering",
+    "Lead Product Manager, Data Product & Integrations",
+    "Engineering Manager, Data Platform"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -24696,7 +24904,7 @@
    "roles": [
     "Senior AI Engineer",
     "AI Engineer",
-    "Senior Manager – Engineering"
+    "Senior Manager \u2013 Engineering"
    ],
    "aliases": [
     "EvolutionIQ",
@@ -24928,14 +25136,17 @@
   "vclusterlabs": {
    "name": "vCluster Labs",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Platform Engineer, Agentic Infrastructure"
+    "Senior Platform Engineer, Agentic Infrastructure",
+    "Engineering Manager"
    ],
    "status": "rejected 2026-10-16 (Staff Software Engineer (Backend) - North America): after reviewing application, not moving forward",
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "hso": {
    "name": "HSO",
@@ -25120,21 +25331,23 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Sr. Manager, Enterprise Data (R6103)",
     "Staff Cloud Engineer",
     "Senior Staff Engineer, ML Ops (R4941)",
     "Senior Engineer, Software - Shared Services",
-    "Staff ML Engineer, Edge Inference"
+    "Staff ML Engineer, Edge Inference",
+    "Senior Software Engineer - Internal Tools"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
   "nuitee": {
-   "name": "Nuitée",
+   "name": "Nuit\u00e9e",
    "dates": [
     "2026-11-02"
    ],
@@ -25268,13 +25481,17 @@
    "name": "Gen Digital",
    "dates": [
     "2026-11-02",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Lead, Forward Deployed Engineer",
-    "Sr.Director Engineering for Licensing/Accounts"
-   ]
+    "Sr.Director Engineering for Licensing/Accounts",
+    "Senior Principal Machine Learning Engineer, Click Yield Optimization",
+    "Lead Machine Learning Engineer, Real-Time Bidding"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "zania": {
    "name": "Zania",
@@ -25483,14 +25700,19 @@
    "name": "Vetcove",
    "dates": [
     "2026-11-02",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 5,
    "roles": [
     "Senior Engineering Manager",
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Senior Product Manager",
+    "Staff Software Engineer",
+    "AI Integrations Staff Engineer"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "giga": {
    "name": "Giga",
@@ -25529,7 +25751,7 @@
    ],
    "count": 1,
    "roles": [
-    "⚙️ Engineering Manager"
+    "\u2699\ufe0f Engineering Manager"
    ]
   },
   "modal": {
@@ -25598,12 +25820,15 @@
   "talkiatry": {
    "name": "Talkiatry",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Engineering Manager"
-   ]
+    "Senior Engineering Manager",
+    "Staff Data Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "enigmafunds": {
    "name": "ENIGMA Funds",
@@ -25777,7 +26002,7 @@
    ],
    "count": 1,
    "roles": [
-    "Director, Data Product & Analytics Engineering – Pathway AI"
+    "Director, Data Product & Analytics Engineering \u2013 Pathway AI"
    ]
   },
   "allara": {
@@ -25829,7 +26054,7 @@
    ],
    "count": 1,
    "roles": [
-    "Director/VP, AI Research — Private Assets R&D"
+    "Director/VP, AI Research \u2014 Private Assets R&D"
    ]
   },
   "found": {
@@ -25879,7 +26104,7 @@
    ],
    "count": 1,
    "roles": [
-    "Chief Technology Officer (CTO) — Venture Studio Role"
+    "Chief Technology Officer (CTO) \u2014 Venture Studio Role"
    ]
   },
   "leidos": {
@@ -26432,7 +26657,7 @@
    ],
    "count": 2,
    "roles": [
-    "Senior GenAI Engineering Lead — Planning & Execution (Python)",
+    "Senior GenAI Engineering Lead \u2014 Planning & Execution (Python)",
     "Senior Graph Engineer (Python)"
    ]
   },
@@ -26555,12 +26780,15 @@
   "spoton": {
    "name": "SpotOn",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Platform Engineering Manager"
-   ]
+    "Platform Engineering Manager",
+    "Product Manager (Owner Experiences)"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "akur8": {
    "name": "Akur8",
@@ -26585,12 +26813,15 @@
   "quilter": {
    "name": "Quilter",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior/Staff Platform Engineer, Enterprise Deployments"
-   ]
+    "Senior/Staff Platform Engineer, Enterprise Deployments",
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "agave": {
    "name": "Agave",
@@ -26637,12 +26868,16 @@
   "cruxai": {
    "name": "Crux AI",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Principal AI Ops Engineer"
-   ]
+    "Principal AI Ops Engineer",
+    "Senior Product Manager - Networking",
+    "Senior Product Manager - Compute"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "kraken": {
    "name": "Kraken",
@@ -26654,10 +26889,10 @@
    "roles": [
     "Head of Exchange Infrastructure",
     "Product Director - Risk",
-    "Staff Software Engineer – AI Infrastructure - Intelligence & Personalisation",
-    "Staff Software Engineer – AI Infrastructure",
-    "Senior Software Engineer – AI Infrastructure - Intelligence & Personalisation",
-    "Senior Software Engineer – AI Infrastructure"
+    "Staff Software Engineer \u2013 AI Infrastructure - Intelligence & Personalisation",
+    "Staff Software Engineer \u2013 AI Infrastructure",
+    "Senior Software Engineer \u2013 AI Infrastructure - Intelligence & Personalisation",
+    "Senior Software Engineer \u2013 AI Infrastructure"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -26727,7 +26962,7 @@
    ],
    "count": 12,
    "roles": [
-    "Senior Software Engineer – Developer Studio",
+    "Senior Software Engineer \u2013 Developer Studio",
     "Engineering Manager - Autonomy Data",
     "Staff Software Engineer",
     "Senior Software Engineer - Cloud Infrastructure",
@@ -26735,7 +26970,7 @@
     "Senior Software Engineer - Data Infrastructure",
     "Senior Software Engineer - Simulation Orchestration",
     "Senior Software Engineer - Neural Simulation",
-    "Senior Software Engineer – Maps Infrastructure",
+    "Senior Software Engineer \u2013 Maps Infrastructure",
     "Senior Software Engineer - Data Engine",
     "Head of Platform"
    ],
@@ -26782,7 +27017,7 @@
    ],
    "count": 1,
    "roles": [
-    "Senior Software Engineer – Identity Resolution"
+    "Senior Software Engineer \u2013 Identity Resolution"
    ]
   },
   "johnsoncontrols": {
@@ -26858,7 +27093,7 @@
    "count": 2,
    "roles": [
     "Senior Software Engineer",
-    "Senior Software Engineer, Backend / Distributed Systems — AI Agent Security and Control (Elara)"
+    "Senior Software Engineer, Backend / Distributed Systems \u2014 AI Agent Security and Control (Elara)"
    ]
   },
   "navan": {
@@ -27093,12 +27328,17 @@
   "socure": {
    "name": "Socure",
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 4,
    "roles": [
-    "Staff Backend Graph Engineer"
-   ]
+    "Staff Backend Graph Engineer",
+    "Staff AI Engineer, New Ventures",
+    "Staff Machine Learning Engineer, New Ventures",
+    "Staff Backend Engineer, New Ventures"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "luminai": {
    "name": "Luminai",
@@ -27243,12 +27483,16 @@
   "trustly": {
    "name": "Trustly",
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Manager, Data Science and Machine Learning (Risk and Fraud)"
-   ]
+    "Manager, Data Science and Machine Learning (Risk and Fraud)",
+    "Staff Engineer, Native Connectivity Platform",
+    "Senior Staff Engineer - Data"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "quo": {
    "name": "Quo",
@@ -27284,12 +27528,15 @@
   "hikemedical": {
    "name": "Hike Medical",
    "dates": [
-    "2026-11-05"
+    "2026-11-05",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer"
-   ]
+    "Staff Software Engineer",
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "uforce": {
    "name": "UFORCE",
@@ -28614,9 +28861,10 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 188,
+   "count": 196,
    "roles": [
     "Engineering Manager, Multimodal (API)",
     "Engineering Manager, Core Services",
@@ -28633,7 +28881,7 @@
     "Forward Deployed Engineering Manager, Financial Services",
     "Certification Architect",
     "Agent Standards Architect, Global Affairs",
-    "Principal Software Engineer, Full Stack — Codex",
+    "Principal Software Engineer, Full Stack \u2014 Codex",
     "Staff PLM & Engineering Applications Engineer, Consumer Devices",
     "Full Stack Staff & Software Engineer, Consumer Monetization",
     "Staff & Software Engineer, Payments & Billing, Consumer Monetization",
@@ -28689,7 +28937,7 @@
     "Global Head of Applied AI Engineering, SMB / Mid-Market",
     "Integrations Architect - Enterprise Systems",
     "Senior Staff Software Engineer, Identity",
-    "Tech Lead, Deployment & Operations — Custom Infrastructure",
+    "Tech Lead, Deployment & Operations \u2014 Custom Infrastructure",
     "Thermal Engineer",
     "Software Engineer, Monetization Delivery",
     "Software Engineer, ChatGPT Infrastructure",
@@ -28801,13 +29049,22 @@
     "Forward Deployed Engineer (FDE), Healthcare - NYC",
     "Machine Learning Engineer, Core Experimentation",
     "Forward Deployed Engineer (FDE) - Seattle",
-    "Software Engineer, Full Stack — Dots",
-    "Software Engineer, Backend — Dots",
+    "Software Engineer, Full Stack \u2014 Dots",
+    "Software Engineer, Backend \u2014 Dots",
     "Field Service Engineer",
     "Fire Protection Engineer",
-    "Software Engineer, Businesses on ChatGPT"
+    "Software Engineer, Businesses on ChatGPT",
+    "Engineering Manager, Model Experimentation Platform",
+    "Engineering Manager, AI for Law",
+    "Product Manager, ChatGPT Sites",
+    "Product Manager, Ads Format",
+    "Manager, Applied AI Engineering (SMB & Mid-Market)",
+    "Product Manager, Healthcare",
+    "Software Engineer, Inference Services - Multicloud",
+    "Software Engineer, Workload Validation"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "thinkingmachineslab": {
    "name": "Thinking Machines Lab",
@@ -28942,12 +29199,15 @@
   "withinai": {
    "name": "within.ai",
    "dates": [
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior/Staff Forward Deployed Architect"
-   ]
+    "Senior/Staff Forward Deployed Architect",
+    "Senior/Staff AI Product Manager, Companion"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "cryptocom": {
    "name": "Crypto.com",
@@ -29135,13 +29395,16 @@
   "prudentiasciences": {
    "name": "prudentia-sciences",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer (Full Stack)",
-    "Senior Software Engineer (Full Stack)"
-   ]
+    "Senior Software Engineer (Full Stack)",
+    "Principal AI/ML Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "unify": {
    "name": "unify",
@@ -29167,12 +29430,15 @@
   "alphadesignaiinc": {
    "name": "alpha-design-ai-inc",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior/Staff AI Engineer, Agents"
-   ]
+    "Senior/Staff AI Engineer, Agents",
+    "Senior Software Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "doss": {
    "name": "doss",
@@ -29191,7 +29457,7 @@
    ],
    "count": 1,
    "roles": [
-    "Senior / Staff AI Engineer — Evals & Model Quality"
+    "Senior / Staff AI Engineer \u2014 Evals & Model Quality"
    ]
   },
   "tar": {
@@ -29276,12 +29542,15 @@
   "collective": {
    "name": "collective",
    "dates": [
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Cloud Infrastructure Engineer"
-   ]
+    "Senior Cloud Infrastructure Engineer",
+    "Product Lead, Funnel Expansion"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "gumloop": {
    "name": "gumloop",
@@ -29534,25 +29803,32 @@
    "name": "Lambda",
    "dates": [
     "2026-11-24",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Director - Network Software Services",
     "Engineering Director - Storage",
-    "Software Engineer - Fleet Orchestration Data Platform"
+    "Software Engineer - Fleet Orchestration Data Platform",
+    "Principal Software Engineer - Managed AI",
+    "Senior Software Engineer - Identity & Access Management"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "exa": {
    "name": "exa",
    "dates": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Software Engineer, Knowledge Engine – Data Infrastructure"
-   ]
+    "Software Engineer, Knowledge Engine \u2013 Data Infrastructure",
+    "Product Manager, Data"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "rundoo": {
    "name": "rundoo",
@@ -29587,12 +29863,15 @@
   "sandboxaq": {
    "name": "sandboxaq",
    "dates": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, AI Engineering"
-   ]
+    "Manager, AI Engineering",
+    "Principal Technical Product Manager, Agentic Science"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "liltcorporate": {
    "name": "lilt-corporate",
@@ -29795,13 +30074,16 @@
   "bedrockrobotics": {
    "name": "bedrock-robotics",
    "dates": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Product Engineering Lead",
-    "Software Engineer, Fleet Platform"
-   ]
+    "Software Engineer, Fleet Platform",
+    "Product Manager, Robotics Products"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "generalcompute": {
    "name": "generalcompute",
@@ -29826,13 +30108,16 @@
   "meckaai": {
    "name": "mecka.ai",
    "dates": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Member of Technical Staff, Data Platform",
-    "Senior Product Engineer, Sciences"
-   ]
+    "Senior Product Engineer, Sciences",
+    "Member of Technical Staff, RL Env"
+   ],
+   "via": "applicant (Ashby auto page)"
   },
   "preferencemodel": {
    "name": "preference-model",
@@ -30016,7 +30301,7 @@
    ],
    "count": 1,
    "roles": [
-    "Solution Architect – AI / GenAI (Salesforce / ServiceNow)"
+    "Solution Architect \u2013 AI / GenAI (Salesforce / ServiceNow)"
    ],
    "via": "gmail confirmation (Lever) 2026-11-30 21:37Z; applicant's Click Run page 2103Z"
   },
@@ -30171,9 +30456,9 @@
    "roles": [
     "Enterprise Architect",
     "Sr. Forward Deployed Engineer",
-    "Director – Forward Deployed Engineering"
+    "Director \u2013 Forward Deployed Engineering"
    ],
-   "status": "rejected 2026-12-04 (Director – Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.",
+   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.",
    "rejected_roles": [
     "Enterprise Architect"
    ]
@@ -30409,12 +30694,14 @@
   "ethoslife": {
    "name": "Ethos Life",
    "dates": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer",
-    "Staff Machine Learning Engineer"
+    "Staff Machine Learning Engineer",
+    "Senior Director, Product Management, Consumer (Bottom-Funnel)"
    ]
   },
   "scale": {
@@ -30562,9 +30849,9 @@
    ],
    "count": 3,
    "roles": [
-    "Chief Technology Officer — AI Systems & Agentic Intelligence",
-    "Senior Engineering Manager / Director of Engineering — AI Systems",
-    "Staff / Principal Data Engineer — AI Data Platform"
+    "Chief Technology Officer \u2014 AI Systems & Agentic Intelligence",
+    "Senior Engineering Manager / Director of Engineering \u2014 AI Systems",
+    "Staff / Principal Data Engineer \u2014 AI Data Platform"
    ],
    "via": "applicant (Apply Myself list, 2026-12-04)"
   },
@@ -31163,12 +31450,15 @@
    "name": "Foundational Industries",
    "dates": [
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Senior Data Engineer, Telemetry Data",
-    "Senior / Staff Software Engineer, Business Systems"
+    "Senior / Staff Software Engineer, Business Systems",
+    "Member of Technical Staff - Backend Engineer, Platform Services",
+    "Member of Technical Staff - Machine Learning Software Engineer"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -31258,12 +31548,14 @@
    "name": "Skydio",
    "dates": [
     "2026-12-06",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-15"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer, Full Stack",
-    "Senior Software Engineer, Cloud Video Streaming (WebRTC / LiveKit)"
+    "Senior Software Engineer, Cloud Video Streaming (WebRTC / LiveKit)",
+    "Staff Product Manager, Controller Software"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
   },
@@ -31302,9 +31594,10 @@
     "2026-12-06",
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 12,
+   "count": 14,
    "roles": [
     "Engineering Manager, Postgres",
     "Sr. Software Engineer - RBAC & Authorization",
@@ -31317,7 +31610,9 @@
     "Senior Software Engineer - Cloud Partner Integrations",
     "Senior Software Engineer (Backend) - AI/ML",
     "Senior Platform Engineer, Postgres Branching",
-    "Senior Software Engineer - Cloud Infrastructure"
+    "Senior Software Engineer - Cloud Infrastructure",
+    "Product Manager, Growth",
+    "Principal Product Manager - ClickStack"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -31327,13 +31622,15 @@
    "dates": [
     "2026-12-06",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Engineering Manager - Spark",
     "Engineering Manager",
-    "Engineering Manager - Data API"
+    "Engineering Manager - Data API",
+    "Engineering Manager - Warehouse"
    ],
    "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -31698,15 +31995,19 @@
    "name": "Ironsite",
    "dates": [
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Head of Platform",
     "Head of Machine Learning Engineering",
-    "Staff Platform Engineer"
+    "Staff Platform Engineer",
+    "MTS - Platform Engineer",
+    "MTS - Infrastructure Engineer"
    ],
-   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applicant applied 2026-12-11 evening from the 9 PM list (rows 1-29); applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "trm": {
    "name": "TRM Labs",
@@ -32205,13 +32506,16 @@
   "redesignhealth": {
    "name": "Redesign Health",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "VP of Product and Engineering"
+    "VP of Product and Engineering",
+    "VP of Embedded Transformation Engineering"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "overflow": {
    "name": "Overflow",
@@ -32229,16 +32533,19 @@
    "name": "Mudflap",
    "dates": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Engineering Manager, Financial Platform",
     "Sr/Staff Machine Learning Engineer, Pricing",
-    "Director of Engineering"
+    "Director of Engineering",
+    "Staff Software Engineer, Rails Platform"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
-   "status": " | 2026-12-14 ~10 PM PT: applicant reported applying from the auto pages (Director of Engineering)"
+   "status": " | 2026-12-14 ~10 PM PT: applicant reported applying from the auto pages (Director of Engineering)",
+   "via": "applicant (Ashby auto page)"
   },
   "supercom": {
    "name": "super.com",
@@ -32254,16 +32561,22 @@
   "savvy": {
    "name": "savvy",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 4,
+   "count": 8,
    "roles": [
     "Senior Engineering Manager",
     "Forward Deployed Engineering Manager",
     "Senior Developer Experience Engineer",
-    "Senior Agent Harness Engineer"
+    "Senior Agent Harness Engineer",
+    "Senior Product Manager",
+    "Product Manager",
+    "Senior Engineer - Technical Staff",
+    "Product Lead"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "hadrian": {
    "name": "Hadrian",
@@ -32383,13 +32696,16 @@
   "auroraoperationsinc": {
    "name": "aurora-operations-inc",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer - Core Services"
+    "Staff Software Engineer - Core Services",
+    "Staff Product Manager, Vehicle"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "paxos": {
    "name": "paxos",
@@ -32405,13 +32721,16 @@
   "livekit": {
    "name": "livekit",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Infrastructure Engineer"
+    "Staff Infrastructure Engineer",
+    "Senior Infrastructure Engineer"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "outsmart": {
    "name": "Outsmart",
@@ -32460,13 +32779,16 @@
   "slash": {
    "name": "Slash",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Risk Engineer"
+    "Staff Risk Engineer",
+    "Staff Payments Engineer"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "secureframe": {
    "name": "secureframe",
@@ -32572,13 +32894,16 @@
   "coalesce": {
    "name": "Coalesce",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer, Agent Infrastructure"
+    "Senior Software Engineer, Agent Infrastructure",
+    "VP of Engineering"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "fleetworks": {
    "name": "FleetWorks",
@@ -32642,24 +32967,30 @@
   "thezebra": {
    "name": "The Zebra",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer, Growth + Partnerships"
+    "Senior Software Engineer, Growth + Partnerships",
+    "VP of Product"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "akasa": {
    "name": "AKASA",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Machine Learning Systems Engineer"
+    "Sr. Machine Learning Systems Engineer",
+    "Sr. Software Engineer, Backend"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "sanfranciscocomputecompany": {
    "name": "San Francisco Compute Company",
@@ -32675,13 +33006,16 @@
   "method": {
    "name": "method",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Forward Deployed Product Manager"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "vitally": {
    "name": "Vitally",
@@ -32720,13 +33054,16 @@
   "orum": {
    "name": "Orum",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer - Product Platform Team"
+    "Senior Software Engineer - Product Platform Team",
+    "Senior Software Engineer - Coaching + Analytics Team"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "xonaspacesystems": {
    "name": "Xona Space Systems",
@@ -32820,13 +33157,16 @@
   "onebrief": {
    "name": "Onebrief",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Platform Engineer"
+    "Platform Engineer",
+    "Staff Product Manager"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "applicant (Ashby auto page)"
   },
   "dynarobotics": {
    "name": "Dyna Robotics",
@@ -33186,6 +33526,919 @@
    "roles": [
     "Tech Lead Manager, Consumer Growth"
    ]
+  },
+  "atomicvc": {
+   "name": "Atomic VC",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Engineering"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "claritypay": {
+   "name": "claritypay",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "VP of Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "atticus": {
+   "name": "Atticus",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Growth Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "fpl": {
+   "name": "fpl",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "siena": {
+   "name": "siena",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "mural": {
+   "name": "mural",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director of Product, Growth & Monetization"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "branchlab": {
+   "name": "BranchLab",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director of Product, Audience Design"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "taskray": {
+   "name": "taskray",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "fullstory": {
+   "name": "fullstory",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Product Management"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "nectar": {
+   "name": "nectar",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Product"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "bestow": {
+   "name": "bestow",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Product Management  (Platform)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "lonewolf": {
+   "name": "Lone Wolf Technologies",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Director, Brokerage Operations"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "tempoio": {
+   "name": "tempo-io",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, SPM Product Management"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "qualifiedhealth": {
+   "name": "Qualified Health",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 3,
+   "roles": [
+    "Director, Data Modernization",
+    "Senior Product Manager, AI Infrastructure",
+    "Staff Engineer, Data Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "superhumanplatform": {
+   "name": "Superhuman Platform Inc",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager, Go"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "liverampinc": {
+   "name": "liveramp-inc",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Staff Tech Lead Engineer and Manager - Marketplace",
+    "Sr. Principal Product Manager, Marketplace"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "zoomlogi": {
+   "name": "Zoomlogi",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Founding Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "vanilla": {
+   "name": "vanilla",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "aerovect": {
+   "name": "AeroVect",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Product Manager, AGSE Service"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "novo": {
+   "name": "novo",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager, Banking"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "openstandard": {
+   "name": "Open Standard",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Founding Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "infinitus": {
+   "name": "infinitus",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "swarmaero": {
+   "name": "swarmaero",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Technical Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "freewill": {
+   "name": "freewill",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "uptimeai": {
+   "name": "UptimeAI Inc.",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Product Manager, Industrial Data and Agent Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "vocca": {
+   "name": "Vocca",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Founding Product Manager, New Product Line (B2B / B2C)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "universalagi": {
+   "name": "universalagi",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Technical Product Manager - Oil & Gas",
+    "Technical Product Manager - CFD"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "vivun": {
+   "name": "vivun",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Lead Product Manager (Remote, US)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "midstream": {
+   "name": "midstream",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Forward Deployed Product Manager, New Verticals"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "trustwallet": {
+   "name": "trust-wallet",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager - Social Trading"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "cheiron": {
+   "name": "cheiron",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Product Manager (Los Altos)",
+    "Product Lead, US (Los Altos)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sprinterhealth": {
+   "name": "sprinter-health",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Staff Product Manager, Marketplace",
+    "Senior Product Manager, Care Operations"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sieve": {
+   "name": "sieve",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "gainsight": {
+   "name": "Gainsight",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager, AI Scaled Customer Success"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "versemedical": {
+   "name": "versemedical",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "butterflymx": {
+   "name": "butterflymx",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr. Product Manager, Gated Communities"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "kid": {
+   "name": "k-ID",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager, Consumer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "kovo": {
+   "name": "kovo",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager - Growth (technical or ex-product engineer)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "salient": {
+   "name": "salient",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager, Flyn"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "binanceus": {
+   "name": "binance.us",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager, Web3 Wallet"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "gravity": {
+   "name": "Gravity",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Growth Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "krakencom": {
+   "name": "kraken.com",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr Product Manager - KYT / Travel Rule"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "rogo": {
+   "name": "rogo",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 3,
+   "roles": [
+    "Product Manager | Platform",
+    "Product Manager | Growth",
+    "Product Manager | Data"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "datologyai": {
+   "name": "DatologyAI",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Manager"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "pelico": {
+   "name": "Pelico",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal, Applied AI Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "verahealth": {
+   "name": "Vera Health",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Member of Technical Staff \u2013 Software Engineer",
+    "Product Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "radixark": {
+   "name": "radixark",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff \u2014 Backend/API Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "poshai": {
+   "name": "posh-ai",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "fireworks": {
+   "name": "fireworks",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, Developer Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "radicalnumerics": {
+   "name": "radical-numerics",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, General Agents"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "concept": {
+   "name": "concept",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "darwin": {
+   "name": "darwin",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Technical Staff (Product)",
+    "Technical Staff (Backend)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "longrun": {
+   "name": "longrun",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, Supercomputing"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "yobiai": {
+   "name": "Yobi AI",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Machine Learning Engineer - Applied / Product (Lead / Staff+)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "rime": {
+   "name": "rime",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, ML Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "valkai": {
+   "name": "valkai",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - Applied AI"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "conduitai": {
+   "name": "conduitai",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "whop": {
+   "name": "whop",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - Economic Intelligence"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sanfranciscodata": {
+   "name": "San Francisco Data",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "openart": {
+   "name": "OpenArt",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior/Staff Software Engineer, Agent"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "breeze": {
+   "name": "Breeze",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Machine Learning Engineer - Risk"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "blackforestlabs": {
+   "name": "black-forest-labs",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - Model Serving / API Backend Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "liquidai": {
+   "name": "liquid-ai",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - Applied ML, Audio"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sfdata": {
+   "name": "sfdata",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff - RL Environments"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "simile": {
+   "name": "simile",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Forward Deployed Engineer - Member of Technical Staff"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "mecka": {
+   "name": "Mecka",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 2,
+   "roles": [
+    "Member of Technical Staff, Evals & Data Quality",
+    "Member of Technical Staff, Multimodal Foundation Models"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "havocai": {
+   "name": "havocai",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Backend Software Team Lead"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "tacitlabs": {
+   "name": "Tacit Labs",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Lead"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sensiai": {
+   "name": "Sensi.AI",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Lead"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "lucidcomputing": {
+   "name": "Lucid Computing",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Platform Engineering Lead"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "higharc": {
+   "name": "Higharc",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Software Engineer Tech Lead, Structural"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "revealtech": {
+   "name": "revealtech",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Forward Deployed Software Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sfcompute": {
+   "name": "SF Compute",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer - Billing"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "oscilar": {
+   "name": "oscilar",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Growth Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "lanternhq": {
+   "name": "lanternhq",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Product Engineer (Full-Stack)"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "wisdomai": {
+   "name": "Wisdom-AI",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Agentic Context Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "periodiclabs": {
+   "name": "Periodic Labs",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Software Engineer, Autonomous Lab"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "yobi": {
+   "name": "Yobi",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Data Engineer - Platform"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "tensec": {
+   "name": "Tensec",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Software Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "sanfranciscocompute": {
+   "name": "San Francisco Compute Company",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Forward Deployed Engineer - Infrastructure"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "intuscare": {
+   "name": "Intus Care",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "AI Forward Engineer"
+   ],
+   "via": "applicant (Ashby auto page)"
+  },
+  "pangramlabs": {
+   "name": "pangramlabs",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Software Engineer, Growth"
+   ],
+   "via": "applicant (Ashby auto page)"
   }
  }
 }
