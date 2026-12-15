@@ -346,5 +346,17 @@
   "title": "Member of Technical Staff, Fraud",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
+ },
+ "https://jobs.ashbyhq.com/Edison%20Scientific/e36db9e1-1865-4a6f-8868-50d1605c1085": {
+  "company": "Edison%20Scientific",
+  "title": "Senior Identity & Access Management (IAM) Engineer ",
+  "at": "2026-12-15T16:34Z",
+  "why": "IAM / corporate security"
+ },
+ "https://jobs.ashbyhq.com/AeroVect/edde2784-8b0b-44cc-b6e4-d96421c819e2": {
+  "company": "AeroVect",
+  "title": "Staff Software Engineer, Localization",
+  "at": "2026-12-15T16:34Z",
+  "why": "autonomy (vehicle localization)"
  }
 }
