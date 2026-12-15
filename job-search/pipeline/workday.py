@@ -9,7 +9,7 @@ date governs), the locations, the remote type and the description (remote wordin
 only; stated pay maximum >= $180K. Rows are bot_hold rows for the Workday bot (rows.py format) in
 <scratchpad>/harvest/wd_<tag>.json. Leadership phrases run first, so the 3-role cap keeps the senior-most roles.
 Sequential, 2 s apart (WD_GAP). The 'myworkdayjobs.com' key in blocks.json pauses every tenant; the first 401 / 403 / 406 /
-429 / 503 from any tenant pauses them all for 24 h (Workday tenants share one edge). WD_DAYS overrides the window
+429 / 503 from any tenant pauses them all for 1 h (Workday tenants share one edge). WD_DAYS overrides the window
 (WD_DAYS=1 for same-day re-sweeps)."""
 import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -46,7 +46,7 @@ def req(u, body=None):
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             STOP = True; save_block(FAMILY, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": urllib.parse.urlsplit(u).hostname})
-            print("  REFUSED", e.code, urllib.parse.urlsplit(u).hostname, "- every Workday tenant paused 24 h")
+            print("  REFUSED", e.code, urllib.parse.urlsplit(u).hostname, "- every Workday tenant paused 1 h")
         return None
     except Exception: return None
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()

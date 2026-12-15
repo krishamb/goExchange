@@ -247,7 +247,7 @@
  },
  "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
   "company": "Applied",
-  "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
+  "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
  },
@@ -550,5 +550,41 @@
   "title": "Senior Director, AI Search & Organic Growth",
   "at": "2026-12-15",
   "why": "AI search / organic growth leadership (SEO, marketing)"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486": {
+  "company": "Salesforce",
+  "title": "Product Management Director, Qualified Core Platform",
+  "at": "2026-12-15",
+  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Qualified-Success-Architecture_JR362355-1": {
+  "company": "Salesforce",
+  "title": "Senior Director, Qualified Success Architecture",
+  "at": "2026-12-15",
+  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management---Hunter_JR369824": {
+  "company": "Salesforce",
+  "title": "Director, Product Management - Hunter",
+  "at": "2026-12-15",
+  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---NetSec-DDoS_JR371709-1": {
+  "company": "Salesforce",
+  "title": "Principal Software Engineer - NetSec DDoS",
+  "at": "2026-12-15",
+  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering---MTS--Identity-Access-Management--Mulesoft-_JR371481-1": {
+  "company": "Salesforce",
+  "title": "Software Engineering, (MTS) Identity Access Management (Mulesoft)",
+  "at": "2026-12-15",
+  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+ },
+ "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/AI---Identity-and-Access-Management-EngineerSoftware-Engineering---Sr-Advisor--I_R-10408524": {
+  "company": "Fiserv",
+  "title": "AI - Identity and Access Management EngineerSoftware Engineering - Sr Advisor  I",
+  "at": "2026-12-15",
+  "why": "identity and access management: security-only"
  }
 }
