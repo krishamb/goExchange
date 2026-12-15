@@ -1,10 +1,80 @@
 [
-{"host": "eeho.fa.us2.oraclecloud.com", "site": "CX_1", "company": "Oracle", "fin": false},
-{"host": "egug.fa.us2.oraclecloud.com", "site": "CX_1", "company": "American Express", "fin": true},
-{"host": "eofe.fa.us2.oraclecloud.com", "site": "CX_3001", "company": "BNY", "fin": true},
-{"host": "jpmc.fa.oraclecloud.com", "site": "CX_1001", "company": "JPMorganChase", "fin": true},
-{"host": "hcgn.fa.us2.oraclecloud.com", "site": "CX_1", "company": "Citizens", "fin": true},
-{"host": "hctz.fa.us2.oraclecloud.com", "site": "CX_1001", "company": "onsemi", "fin": false},
-{"host": "emit.fa.ca3.oraclecloud.com", "site": "CX_2001", "company": "WSP", "fin": false, "skip": "engineering consulting firm (consulting delivery)"},
-{"host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com", "site": "CX_2", "company": "EXL", "fin": false, "skip": "analytics / BPO services firm (consulting delivery)"}
+ {
+  "host": "eeho.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Oracle",
+  "fin": false
+ },
+ {
+  "host": "egug.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "company": "American Express",
+  "fin": true
+ },
+ {
+  "host": "eofe.fa.us2.oraclecloud.com",
+  "site": "CX_3001",
+  "company": "BNY",
+  "fin": true
+ },
+ {
+  "host": "jpmc.fa.oraclecloud.com",
+  "site": "CX_1001",
+  "company": "JPMorganChase",
+  "fin": true
+ },
+ {
+  "host": "hcgn.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Citizens",
+  "fin": true
+ },
+ {
+  "host": "hctz.fa.us2.oraclecloud.com",
+  "site": "CX_1001",
+  "company": "onsemi",
+  "fin": false
+ },
+ {
+  "host": "emit.fa.ca3.oraclecloud.com",
+  "site": "CX_2001",
+  "company": "WSP",
+  "fin": false,
+  "skip": "engineering consulting firm (consulting delivery)"
+ },
+ {
+  "host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_2",
+  "company": "EXL",
+  "fin": false,
+  "skip": "analytics / BPO services firm (consulting delivery)"
+ },
+ {
+  "company": "Akamai Technologies",
+  "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "fin": false,
+  "note": "added 2026-12-15 (leadership lane): Akamai hires here, not on Workday. Its one-time-code email did not arrive on 12-15, so its rows go to Apply Myself."
+ },
+ {
+  "company": "Ford Motor Company",
+  "host": "efds.fa.em5.oraclecloud.com",
+  "site": "CX_1",
+  "fin": false,
+  "note": "added 2026-12-15 (leadership lane): Palo Alto (Advanced EV) software roles."
+ },
+ {
+  "company": "Stellarus",
+  "host": "ecge.fa.us2.oraclecloud.com",
+  "site": "CX_6001",
+  "fin": false,
+  "note": "added 2026-12-15 (leadership lane): Blue Shield of California's health-tech company (Oakland). Its form needs Education/Experience entries + typed name."
+ },
+ {
+  "company": "Infoblox",
+  "host": "efpv.fa.us6.oraclecloud.com",
+  "site": "CX_1",
+  "fin": false,
+  "note": "added 2026-12-15: its one-time-code email did not arrive on 12-14."
+ }
 ]

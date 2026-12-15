@@ -59776,5 +59776,113 @@
   "route": "apply_myself",
   "note": "Posted 2026-12-05 (greenhouse). New York, NY (hybrid), $220K-$250K. The bot stopped (2026-12-15) on a required question only the applicant can answer: describe a computer vision system (object detection, tracking or OCR) from the resume that was deployed in a real-world environment.",
   "id": "839a164adbdc"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Akamai Technologies",
+  "title": "Senior Architect",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4434",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (oracle_manual); location as posted; pay not stated. Posted 2026-12-02; remote (US) (United States / Cambridge, MA, US); pay up to $264K; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Akamai's one-time-code email did not arrive for the Oracle bot (4 tries on 2026-12-15), so apply on Akamai's site yourself. Source: Oracle sweep o1215a.",
+  "id": "2dc25cfb9685",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Akamai Technologies",
+  "title": "Senior Software Engineer Lead",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4767",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (oracle_manual); location as posted; pay not stated. Posted 2026-12-14; remote (US) (United States / Cambridge, MA, US); pay up to $219K; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Akamai's one-time-code email did not arrive for the Oracle bot (4 tries on 2026-12-15), so apply on Akamai's site yourself. Source: Oracle sweep o1215a.",
+  "id": "f3caf79a22fe",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Akamai Technologies",
+  "title": "Senior Software Engineer",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4774",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (oracle_manual); location as posted; pay not stated. Posted 2026-12-14; remote (US) (United States / Cambridge, MA, US); pay up to $219K; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Akamai's one-time-code email did not arrive for the Oracle bot (4 tries on 2026-12-15), so apply on Akamai's site yourself. Source: Oracle sweep o1215a.",
+  "id": "3e633629feaf",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Ford Motor Company",
+  "title": "Staff Systems Engineer, IVI Software",
+  "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75072",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (oraclecloud); location as posted; pay not stated. Posted 2026-12-01; SF Bay Area (Palo Alto, CA, United States / Palo Alto, CA, US); pay up to $284K; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Source: Oracle sweep o1215a. | 2026-12-15 01:43Z: the Oracle bot could not find Ford's resume upload on this form; apply on Ford's site yourself.",
+  "id": "70ffa43dadb5",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Ford Motor Company",
+  "title": "Senior AI Engineer",
+  "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74546",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (oraclecloud); location as posted; pay not stated. Posted 2026-12-09; remote (US) (Dearborn, MI, United States / Dearborn, MI, US); pay up to $193K; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Source: Oracle sweep o1215a. | 2026-12-15 01:42Z: the Oracle bot filled Ford's form; it ends with a typed full-name e-signature only you can give. Your draft may still be on Ford's site (same email).",
+  "id": "caa49e0596b7",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Stellarus",
+  "title": "Full Stack Integration Engineer, Senior",
+  "url": "https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/20262370",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (oracle_manual); location as posted; pay not stated. Posted 2026-12-01; SF Bay Area (Oakland, CA, United States / CA, United States); pay not stated; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Stellarus' form needs Education and Experience entries plus your typed name, which the bot cannot give; apply on Stellarus' site. Source: Oracle sweep o1215a.",
+  "id": "990c8e59ffa5",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Stellarus",
+  "title": "AI Cloud Engineer, Principal",
+  "url": "https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/20262309",
+  "apply_url": "",
+  "note": "Posted 2026-12-01 (oracle_manual); location as posted; pay not stated. Posted 2026-12-01; SF Bay Area (Oakland, CA, United States / WA, United States / OH, United States / DC, United States / C); pay not stated; Oracle Recruiting Cloud (bot). Oracle sweep o1215a. Stellarus' form needs Education and Experience entries plus your typed name, which the bot cannot give; apply on Stellarus' site. Source: Oracle sweep o1215a.",
+  "id": "38bfb52899ee",
+  "added": "2026-12-15T01:40:32Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "coalesce",
+  "title": "VP of Engineering",
+  "url": "https://jobs.ashbyhq.com/Coalesce/a0508a2f-ff99-437b-a872-490c78b77e22",
+  "apply_url": "https://jobs.ashbyhq.com/Coalesce/a0508a2f-ff99-437b-a872-490c78b77e22/application",
+  "note": "Posted 2026-12-15 (ashby); Remote, Remote - US; $240K \u2013 $290K. hourly sweep a1214y (2026-12-15 01:3xZ) Source: hourly a1214y.",
+  "id": "835b3fbe2f61",
+  "added": "2026-12-15T01:41:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lambda",
+  "title": "Principal Software Engineer - Managed AI",
+  "url": "https://jobs.ashbyhq.com/Lambda/426dba69-6a63-49c6-99dd-7b38e04deb79",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/426dba69-6a63-49c6-99dd-7b38e04deb79/application",
+  "note": "Posted 2026-12-15 (ashby); Hybrid, Bellevue Office, San Jose Office (First St), San Francisco Office (Fremont St); $399K \u2013 $590K \u2022 Multiple Ranges. hourly sweep a1214y (2026-12-15 01:3xZ) Source: hourly a1214y.",
+  "id": "e4e2e952a8bf",
+  "added": "2026-12-15T01:41:27Z",
+  "sent": []
  }
 ]
