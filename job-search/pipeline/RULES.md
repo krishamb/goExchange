@@ -903,3 +903,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-15 ~09:35Z (process fix): hourly routing compares the sweep's KEPT roles against rows.json (every row, dropped
   included), not against the previous hour's sweep. Diffing sweep-to-sweep missed kept roles that were never routed (5 found
   on 12-15: Knowtex, Radical Health, Outset, Lantern, Revel); roles older than 14 days by the employer's date stay out.
+- 2026-12-15 ~10:35Z: pipeline/reviewed_out.json holds kept sweep roles that were hand-reviewed OUT (url -> company, title,
+  reason), so the kept-vs-rows routing diff shows only roles nobody has looked at yet. Skip its urls when routing.
