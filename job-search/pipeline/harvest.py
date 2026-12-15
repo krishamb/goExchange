@@ -34,7 +34,7 @@ def get(u, t=30):
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             with LOCK:
-                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 24 h", flush=True)
+                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 1 h", flush=True)
         return None
     except Exception: return None
 import urllib.parse
