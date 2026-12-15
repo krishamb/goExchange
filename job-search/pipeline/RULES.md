@@ -900,3 +900,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   a Built In sign-in), then Greenhouse / Workday / Oracle postings go to the bots, Ashby / Lever to the auto page, the rest to
   Apply Myself with the employer link. Bots' saved answers say the applicant is a US citizen, so "US citizenship required"
   postings (e.g. Leidos, no clearance) go to the bots.
+- 2026-12-15 ~09:35Z (process fix): hourly routing compares the sweep's KEPT roles against rows.json (every row, dropped
+  included), not against the previous hour's sweep. Diffing sweep-to-sweep missed kept roles that were never routed (5 found
+  on 12-15: Knowtex, Radical Health, Outset, Lantern, Revel); roles older than 14 days by the employer's date stay out.
