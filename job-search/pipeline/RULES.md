@@ -905,3 +905,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   on 12-15: Knowtex, Radical Health, Outset, Lantern, Revel); roles older than 14 days by the employer's date stay out.
 - 2026-12-15 ~10:35Z: pipeline/reviewed_out.json holds kept sweep roles that were hand-reviewed OUT (url -> company, title,
   reason), so the kept-vs-rows routing diff shows only roles nobody has looked at yet. Skip its urls when routing.
+- 2026-12-15 ~14:30Z: Greenhouse boards-api answered 429 at the very start of two full sweeps in a row (12:29Z, 14:29Z) after
+  clean sweeps at 06:30Z and 10:31Z. After two start-of-sweep 429s, wait about 3 hours before the next full Greenhouse sweep
+  (next: 17:30Z) instead of retrying every hour; single-board reads for bot batches are unaffected.
