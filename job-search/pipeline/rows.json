@@ -62979,5 +62979,77 @@
   "id": "fb1c726ab51d",
   "added": "2026-12-15T22:11:11Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Brain Co.",
+  "title": "Product Manager, Financial Services",
+  "url": "https://jobs.ashbyhq.com/brainco/2bc9aece-f614-47d5-b415-d873f5910b4a",
+  "apply_url": "https://jobs.ashbyhq.com/brainco/2bc9aece-f614-47d5-b415-d873f5910b4a/application",
+  "note": "Posted 2026-08-31 (Ashby publishedAt 2026-08-31T18:59Z; live in the 21:32Z a1215s sweep) (ashby); San Francisco Bay Area, hybrid 3 days a week (posting: 'We're an in-person company, hybrid three days a week'; New York only by exception for someone who relocates or co-locates in SF); client-site travel up to 25%; $175,000 - $290,000 base (stated in the posting). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. First PM for Brain Co.'s financial-services vertical (banks, asset managers, specialty lenders, corporate finance teams): sets the roadmap, decides which deployment work becomes reusable product, owns the accuracy / human-review / control model for regulated clients; 7+ years building products, real technical depth, prototypes in design or code. Gate: ok (GATES_NO_CAP). Brain Co. ledger: one earlier application on 2026-10-05 (role not recorded); rows.json already lists AI Deployment Lead, Financial Services (sent). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "c8a3969b5826",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rogo",
+  "title": "Product Manager | Agents",
+  "url": "https://jobs.ashbyhq.com/Rogo/1d838efc-7c1d-45d1-b2c2-85e6cb4ab6df",
+  "apply_url": "https://jobs.ashbyhq.com/Rogo/1d838efc-7c1d-45d1-b2c2-85e6cb4ab6df/application",
+  "note": "Posted 2026-06-05 (Ashby publishedAt 2026-06-05T01:56Z; live in the 21:32Z a1215s sweep) (ashby); San Francisco, on-site (Ashby locations: New York, London, San Francisco; workplace On-site). Pick San Francisco: the New York option is fully on-site.; $190K - $300K + equity (Ashby compensation). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. Owns one area of Felix, Rogo's AI analyst agent for investment banks and PE / investment firms (core agent loop and harness, agents and automation, or the memory / Intelligence layer); technical PM who prototypes in code; no years stated. Rogo is an AI software company, not a bank. The applicant applied to Rogo Product Manager | Platform, | Growth and | Data on 2026-12-15 (ledger); this is a different team. Gate: ok (GATES_NO_CAP, 3 prior). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "25167329677c",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rogo",
+  "title": "Product Manager | Enterprise",
+  "url": "https://jobs.ashbyhq.com/Rogo/a1855605-9084-4a4c-bc45-6ac77f3a92f4",
+  "apply_url": "https://jobs.ashbyhq.com/Rogo/a1855605-9084-4a4c-bc45-6ac77f3a92f4/application",
+  "note": "Posted 2026-06-05 (Ashby publishedAt 2026-06-05T02:10Z; live in the 21:32Z a1215s sweep) (ashby); San Francisco, on-site (Ashby locations: New York City, London, San Francisco; workplace On-site). Pick San Francisco: the New York option is fully on-site.; $190K - $300K + equity (Ashby compensation). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. PM for the platform that lets large financial institutions deploy, govern and scale Rogo: admin, roles and permissioning, entitlements, provisioning / usage controls, adoption visibility; enterprise SaaS / permissioning experience preferred; prototypes in code; no years stated. Applied 2026-12-15 to three other Rogo PM teams (Platform, Growth, Data). Gate: ok (GATES_NO_CAP, 3 prior). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "69000980789e",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Brain Co.",
+  "title": "Product Manager",
+  "url": "https://jobs.ashbyhq.com/brainco/fe8d9afb-afd6-424e-aae4-9f31d6d60426",
+  "apply_url": "https://jobs.ashbyhq.com/brainco/fe8d9afb-afd6-424e-aae4-9f31d6d60426/application",
+  "note": "Posted 2025-10-09 (Ashby publishedAt 2025-10-09T20:45Z; still live in the 21:32Z a1215s sweep) (ashby); San Francisco Bay Area, hybrid (Ashby workplace type Hybrid); $175,000 - $290,000 base (stated in the posting). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. Product team PM owning a well-scoped product area end to end (discovery, PRDs, delivery with engineering and design); insurance / finance / legal product experience a plus. The gate treats it as a different role from Product Manager, Financial Services (title overlap 0.5). Brain Co. ledger: one application on 2026-10-05 with no role recorded. Gate: ok (GATES_NO_CAP). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "94c07e6dd0b4",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Overland AI",
+  "title": "Infrastructure Software Engineer",
+  "url": "https://ats.rippling.com/overland-ai/jobs/90b27138-5c1c-4191-938f-ac4dfec3c6b0",
+  "apply_url": "https://ats.rippling.com/overland-ai/jobs/90b27138-5c1c-4191-938f-ac4dfec3c6b0",
+  "note": "Posted 2026-02-23 (Rippling createdOn 2026-02-23T21:11-08:00) (rippling); San Francisco, CA on-site option (Rippling locations: Seattle, WA and San Francisco, CA, both on-site; posting: 'The preferred location for this position is Seattle, WA, but can be based out of San Francisco, CA'; another line asks for 'onsite in the Seattle office at least 3 days per week'; the form asks the desired working location); $150,000 - $250,000 (Rippling pay range, stated for Seattle, WA). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. Platform / developer-experience software at a defense-autonomy company (inside the robotics line: not autonomy / perception): shared libraries, SDKs and service frameworks (logging, telemetry, database access, auth), internal tooling, CI/CD for the AI, robotics and backend teams; mentors engineers; 6+ years in software / platform / backend engineering. Asks the ability to obtain and keep a US security clearance (no active clearance required); export-control notice; 24x7 on-call rotation; travel 1-2 weeks a year. Overland AI moved off Greenhouse (job-boards.greenhouse.io/overlandai now answers 404) to Rippling ATS board overland-ai (62 roles); Rippling has no bot, so apply_myself. Gate: ok (no ledger history). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "2e49e2537a9b",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Brain Co.",
+  "title": "AI Platform Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/brainco/2a423180-afac-4bad-becd-d80939be735f",
+  "apply_url": "https://jobs.ashbyhq.com/brainco/2a423180-afac-4bad-becd-d80939be735f/application",
+  "note": "Posted 2025-09-29 (Ashby publishedAt 2025-09-29T18:49Z; still live in the 21:32Z a1215s sweep) (ashby); San Francisco Bay Area, hybrid (Ashby workplace type Hybrid); $180,000 - $325,000 base (stated in the posting). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. Infrastructure engineering for Brain Co.'s AI platform: Kubernetes / Terraform infrastructure across customer environments, networking / CI/CD / multi-region standards, observability and SLOs, performance of distributed systems and AI inference workloads; mentors engineers; 5+ years building large-scale backend or infra systems. Picked as the company's one unleveled role over Machine Learning Engineer, Applied AI (SF hybrid, $190K-$325K, no years stated), which the main session can swap in. Gate: ok (GATES_NO_CAP). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age).",
+  "id": "22c352841b01",
+  "added": "2026-12-15T22:26:22Z",
+  "sent": []
  }
 ]
