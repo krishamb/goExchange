@@ -5995,15 +5995,17 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-07",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-15"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Field CTO - America Industries",
     "Sr. Engineering Manager - Notebook Foundations",
     "Engineering Manager - Notebook Dataplane",
     "Senior Forward Deployed Engineer (Retail)",
-    "Senior Engineering Manager - Managed Tables"
+    "Senior Engineering Manager - Managed Tables",
+    "AI Engineer - Forward Deployed Engineering (AI FDE)"
    ],
    "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application; rejected 2026-12-08 (Senior Forward Deployed Engineer (Retail)): Databricks Recruiting email 12:31 PM PT: not moving forward",
    "rejected": true
@@ -9335,9 +9337,10 @@
     "2026-09-29",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-15"
    ],
-   "count": 7,
+   "count": 8,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -9346,7 +9349,8 @@
     "Principal Engineer, Monetization Engineering",
     "Staff Backend Engineer, Database Automation (Go)",
     "Staff Backend Engineer, Unified Search and Query API",
-    "Senior Backend Engineer"
+    "Senior Backend Engineer",
+    "Staff Product Manager, AI Custom Models"
    ],
    "status": "rejected 2026-10-01 (Staff Enterprise Architect): reviewed application; decided not to move forward; rejected 2026-11-04 (Staff Backend Engineer, AMER): Greenhouse email: position no longer available, other applications chosen; closed 2026-11-17 (Distinguished Engineer, Core DevOps): position no longer available - GitLab closed the role (shifting hiring priorities); not a rejection; rejected 2026-11-21 (Principal Engineer, Duo Agent Platform): Greenhouse email 8:59 AM PT: role filled, no longer available"
   },
@@ -12468,16 +12472,18 @@
     "2026-10-16",
     "2026-11-04",
     "2026-12-03",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-15"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Director, AI Platforms",
     "Staff Data Engineer, Data Platform Core (AI Native)",
     "VP, Infrastructure Engineering",
     "Principal Agentic Engineer, AI Ecosystem",
     "Staff AI Platform Engineer",
-    "VP, AI Transformation"
+    "VP, AI Transformation",
+    "Staff Software Engineer, Cloud, Direct Revenue (AI Native)"
    ],
    "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role)"
   },
@@ -13885,11 +13891,13 @@
   "moloco": {
    "name": "Moloco",
    "dates": [
-    "2026-10-23"
+    "2026-10-23",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Software Engineer - AI Applications"
+    "Staff Software Engineer - AI Applications",
+    "Group Product Manager, Supply"
    ],
    "status": "REJECTED 2026-10-24 (Staff Software Engineer - AI Applications); on the rejected list"
   },
@@ -14440,9 +14448,10 @@
     "2026-10-16",
     "2026-12-03",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Staff Machine Learning Engineer, Recommendation & AI Platform",
     "Senior Recommendation Engineer",
@@ -14450,7 +14459,8 @@
     "Senior Machine Learning Engineer, Recommendation & AI Applications",
     "Senior Product Manager, Short Drama Monetization",
     "Founding Product Director, NDot AI",
-    "Senior AI Agent Engineer"
+    "Senior AI Agent Engineer",
+    "Staff AI Agent Product Manager"
    ]
   },
   "newtglobal": {
@@ -23091,14 +23101,17 @@
    "dates": [
     "2026-10-15",
     "2026-11-04",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-15"
    ],
    "roles": [
     "Senior Data Engineer",
     "Software Engineering Senior Manager",
-    "Lead Authentication Software Engineer"
+    "Lead Authentication Software Engineer",
+    "Senior Lead Digital Product Manager - EMM & Orchestration",
+    "Lead Digital Product Manager - Future Autonomous Marketing (FAM) Experience Optimization Agent"
    ],
-   "count": 3,
+   "count": 5,
    "status": "rejected 2026-11-10 (Lead Authentication Software Engineer (R-575920)): Wells Fargo Talent Acquisition email: moving forward with other applicants"
   },
   "wellsky": {
@@ -31403,11 +31416,13 @@
   "paynearme": {
    "name": "PayNearMe",
    "dates": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "VP, Platform Engineering"
+    "VP, Platform Engineering",
+    "Principal Product Manager, Data & Insights"
    ]
   },
   "c3": {

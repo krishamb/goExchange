@@ -490,5 +490,59 @@
   "title": "Manager, Data Migration",
   "at": "2026-12-15",
   "why": "data-migration team (customer implementation / operations), not product engineering"
+ },
+ "https://jobs.ashbyhq.com/Etched/b3df12eb-21b0-4111-8c2b-983747fed89e": {
+  "company": "etched",
+  "title": "Systems Engineer, Datacenter Networking",
+  "at": "2026-12-15",
+  "why": "data-center networking (hardware)"
+ },
+ "https://jobs.ashbyhq.com/sanity/bb516339-a870-46ea-8bce-5a465774e945": {
+  "company": "sanity",
+  "title": "Senior Software Engineer, Marketing Systems",
+  "at": "2026-12-15",
+  "why": "internal marketing systems (business systems)"
+ },
+ "https://jobs.ashbyhq.com/ServiceTitan/656f24af-bd23-4e90-b5c8-65441e388c43": {
+  "company": "ServiceTitan",
+  "title": "Senior Director, Product - Data & AI",
+  "at": "2026-12-15",
+  "why": "first seen 2026-11-18 (board moved to Ashby on 12-15; older than 14 days)"
+ },
+ "https://jobs.ashbyhq.com/ServiceTitan/dcf3f0c2-b96d-4569-bd58-9342d19b9466": {
+  "company": "ServiceTitan",
+  "title": "Manager, Software Engineering - Contact Center Pro",
+  "at": "2026-12-15",
+  "why": "first seen 2026-10-30 (board moved to Ashby on 12-15; older than 14 days)"
+ },
+ "https://jobs.ashbyhq.com/mavria/7912af8d-ad21-431f-8a68-7aba38850737": {
+  "company": "mavria",
+  "title": "Technical Product Marketer",
+  "at": "2026-12-15",
+  "why": "product marketing"
+ },
+ "https://jobs.ashbyhq.com/Lambda/431ae818-7bde-48d6-97d4-ccd9c98ba35a": {
+  "company": "Lambda",
+  "title": "Senior IT Systems Engineer - Compliance",
+  "at": "2026-12-15",
+  "why": "corporate IT / compliance"
+ },
+ "https://jobs.ashbyhq.com/temporal/26508751-fe5e-41f3-b7a6-2b3612703f26": {
+  "company": "temporal",
+  "title": "AI Visibility & Agent Experience Manager, Marketing Growth",
+  "at": "2026-12-15",
+  "why": "marketing role"
+ },
+ "https://jobs.ashbyhq.com/temporal/d8ce9e41-bd0f-498f-b81b-20d6dcc2d9e1": {
+  "company": "temporal",
+  "title": "Staff Growth Engineer, Marketing Growth",
+  "at": "2026-12-15",
+  "why": "marketing growth engineering (marketing web)"
+ },
+ "https://jobs.ashbyhq.com/evenup/731e4f4a-799e-412f-a800-9c52f4a09e43": {
+  "company": "evenup",
+  "title": "Senior/Staff Product Manager, AI Entities",
+  "at": "2026-12-15",
+  "why": "posted 2026-11-21 (older than 14 days)"
  }
 }
