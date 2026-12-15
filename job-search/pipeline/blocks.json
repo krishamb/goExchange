@@ -9,8 +9,10 @@
   "at_ts": 1797355787.214638
  },
  "myworkdayjobs.com": {
-  "until": 1797318269.448377,
-  "why": "429 on homedepot.wd5 job detail at 06:04Z (after 3 requests answered at 06:03Z)"
+  "until": 1797365827.0750778,
+  "code": 429,
+  "at": "2026-12-15T19:17:07Z",
+  "host": "workday.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797279933.0055718,
@@ -177,11 +179,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1797279933.0055718,
+  "until": 1797364808.9834096,
   "code": 403,
-  "at": "2026-12-14T02:07:27Z",
-  "note": "headvp lane 20261214a: Cloudflare challenge (403) on https://startup.jobs/?q=vp+of+engineering",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-15T19:00:08Z",
+  "note": "refused the VC lane agent 20261215 (WebFetch of https://startup.jobs/job-boards/getro-jobs, board discovery)"
  },
  "careers.amperecomputing.com": {
   "until": 1796584185.6981063,
@@ -868,10 +869,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.workable.com": {
-  "until": 1797296201.425459,
+  "until": 1797365625.44829,
   "code": 429,
-  "at": "2026-12-14T23:56:41Z",
-  "note": "leadership lane 20261214d: 429 on https://jobs.workable.com/api/v1/jobs?query=vice%20president%20engineering&location=United%20States&day_range=7"
+  "at": "2026-12-15T19:13:45Z",
+  "note": "leadership lane 20261215: 429 on https://jobs.workable.com/api/v1/jobs?query=director%20of%20ai&location=United%20States&day_range=3"
  },
  "jobs.gusto.com": {
   "until": 1797363257.725276,
@@ -880,10 +881,10 @@
   "note": "refused the VC lane agent 20261214c (https://jobs.gusto.com/postings/anyware-robotics-sr-robotics-infrastructure-engineer-1ff7443f-978b-496e-acc6-be43f5194f1)"
  },
  "careers.appliedmaterials.com": {
-  "until": 1797296802.1671355,
+  "until": 1797365418.5814674,
   "code": 401,
-  "at": "2026-12-15T00:06:42Z",
-  "note": "leadership lane 20261214d: 401 on https://careers.appliedmaterials.com/widgets"
+  "at": "2026-12-15T19:10:18Z",
+  "note": "leadership lane 20261215: 401 on https://careers.appliedmaterials.com/widgets"
  },
  "messari.io": {
   "until": 1797297227.0438468,
@@ -913,5 +914,11 @@
   "until": 1797359484.3029943,
   "code": 429,
   "at": "2026-12-15T17:31:24Z"
+ },
+ "jobs.eqtventures.com": {
+  "until": 1797364883.4612734,
+  "code": 403,
+  "at": "2026-12-15T19:01:23Z",
+  "note": "refused the VC lane agent 20261215 (https://jobs.eqtventures.com/jobs)"
  }
 }
