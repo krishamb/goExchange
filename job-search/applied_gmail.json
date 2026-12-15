@@ -33045,6 +33045,16 @@
    ],
    "count": 1,
    "status": "2026-12-14: Roche turned down Head of Applied AI."
+  },
+  "courierhealth": {
+   "name": "Courier Health",
+   "dates": [
+    "2026-12-14"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Product Management, Solutions"
+   ]
   }
  }
 }

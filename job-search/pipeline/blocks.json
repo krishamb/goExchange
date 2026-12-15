@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797277289.9479203,
+  "until": 1797297186.8563511,
   "code": 429,
-  "at": "2026-12-13T19:41:29Z",
-  "note": "builtin lane 20261213b: 429 on https://apply.workable.com/api/v1/widget/accounts/funnel-leasing"
+  "at": "2026-12-15T00:13:06Z",
+  "note": "leadership lane 20261214d: 429 on https://apply.workable.com/api/v1/widget/accounts/dispel"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -355,10 +355,10 @@
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  },
  "explore.jobs.netflix.net": {
-  "until": 1797274978.6365006,
+  "until": 1797296843.9037158,
   "code": 429,
-  "at": "2026-12-13T19:02:58Z",
-  "note": "leadership lane 20261213b: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=10&num=10&query=engineering%20manager&sort_by=new"
+  "at": "2026-12-15T00:07:23Z",
+  "note": "leadership lane 20261214d: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=100&sort_by=timestamp&query=&location="
  },
  "careers.qualcomm.com": {
   "until": 1796948277.307322,
@@ -415,10 +415,10 @@
   "note": "fintech lane 20261212a: 403 on the public /engineering listing (first request after robots.txt)"
  },
  "paypal.eightfold.ai": {
-  "until": 1797149897.4239063,
+  "until": 1797296745.7168574,
   "code": 403,
-  "at": "2026-12-12T08:18:17Z",
-  "note": "fintech lane 20261212a: 403 on /api/apply/v2/jobs (robots allows /api/apply); a shell loop sent 2 more queries after the first 403 before stopping"
+  "at": "2026-12-15T00:05:45Z",
+  "note": "dice lane 20261214d (fintech): one PayPal Eightfold API read refused"
  },
  "careers.bankofamerica.com": {
   "until": 1797150222.22131,
@@ -885,5 +885,35 @@
   "code": 403,
   "at": "2026-12-14T19:34:17Z",
   "note": "refused the VC lane agent 20261214c (https://jobs.gusto.com/postings/anyware-robotics-sr-robotics-infrastructure-engineer-1ff7443f-978b-496e-acc6-be43f5194f1)"
+ },
+ "careers.appliedmaterials.com": {
+  "until": 1797296802.1671355,
+  "code": 401,
+  "at": "2026-12-15T00:06:42Z",
+  "note": "leadership lane 20261214d: 401 on https://careers.appliedmaterials.com/widgets"
+ },
+ "messari.io": {
+  "until": 1797297227.0438468,
+  "code": 429,
+  "at": "2026-12-15T00:13:47Z",
+  "note": "refused the crypto lane agent 20261214d (https://messari.io/careers) public careers page"
+ },
+ "www.figment.io": {
+  "until": 1797297228.3930092,
+  "code": 403,
+  "at": "2026-12-15T00:13:48Z",
+  "note": "refused the crypto lane agent 20261214d (https://www.figment.io/careers) public careers page"
+ },
+ "www.berachain.com": {
+  "until": 1797297233.915627,
+  "code": 429,
+  "at": "2026-12-15T00:13:53Z",
+  "note": "refused the crypto lane agent 20261214d (https://www.berachain.com/careers) public careers page"
+ },
+ "www.remoterocketship.com": {
+  "until": 1797297272.709691,
+  "code": 403,
+  "at": "2026-12-15T00:14:32Z",
+  "note": "leadership lane 20261214d: 403 on https://www.remoterocketship.com/jobs/director-of-engineering/"
  }
 }

@@ -59514,5 +59514,65 @@
   "id": "ccff37dd2d63",
   "added": "2026-12-14T23:33:27Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Courier Health",
+  "title": "Director of Product Management, Solutions",
+  "url": "https://job-boards.greenhouse.io/courierhealth/jobs/5326084007",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (greenhouse); New York, NY - hybrid (office-first: in the office 4 days per week, per the posting); $225,000 - $260,000. Posted 2026-12-14 16:07Z (Greenhouse first_published in the saved sweep h1214e, 22:30Z); job page re-read 2026-12-15 00:1xZ: open, tagged New, New York, New York, United States only, 'We're an office-first company that values in-person collaboration 4 days per week', 10+ years asked. Not a Dice or fintech find: it came from this lane's offline re-screen of the saved Greenhouse sweep (no board request). The hourly sweep dropped it as New York on-site because the posting has no workplace type and states its schedule only as 'N days per week' (the 2026-12-12 harvest.py gap). Healthcare-software company (patient-services CRM), product leadership. Board courierhealth is in boards.json. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261214d.",
+  "id": "526d2a905e37",
+  "added": "2026-12-15T00:16:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "fiserv-attest",
+  "company": "Fiserv",
+  "title": "Product Manager, Restaurants",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Product-Manager--Restaurants_R-10408850",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (fiserv-attest); Sunnyvale, CA - on-site (Monday through Friday, per the posting); $129,600 - $194,400. Fiserv (payments / fintech: Clover restaurant point-of-sale), requisition R-10408850, posted 2026-12-14 (Fiserv careers-site postedDate; created 20:34Z). Read on careers.fiserv.com (https://careers.fiserv.com/us/en/job/FFFYJUSR10408850EXTERNALENUS/Product-Manager-Restaurants), which carries this Workday apply link; no Workday request was made. Asks 5+ years of product management (POS, e-commerce, marketplace or ordering). Plain Product Manager title (in since 2026-12-13); Bay Area on-site is in. A separate, newer requisition from the Sr. Product Manager, Restaurants that the 12-13a Dice lane listed (eFinancialCareers, 12-09). Fiserv's Workday forms stopped at a terms / consent box twice on 12-14 (RULES): expect the same. Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Fiserv's Workday terms box certifies the application (seen on three Fiserv drafts): the applicant's box, so Apply Myself. Source: dice lane 20261214d.",
+  "id": "b85a2ce7ca8e",
+  "added": "2026-12-15T00:16:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "DISCO",
+  "title": "Head of AI Engineering - US",
+  "url": "https://job-boards.greenhouse.io/disco/jobs/8981995002",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (employer site); New York, NY (work model not stated); $280,000 - $300,000 (NYC range). Dice lane 20261214d: New York role whose posting states no work model. Your rule allows New York only when hybrid, so check the posting (or ask the recruiter) before applying. New York City only; the posting states no work model (no remote / hybrid / office-days wording). Legal-tech, not fintech; from the offline saved-sweep re-screen Source: dice lane 20261214d (NY, work model not stated).",
+  "id": "b3d279a0ed2c",
+  "added": "2026-12-15T00:17:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "iCapital",
+  "title": "Data Analytics Engineer - Vice President",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8983509002",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (employer site); New York, NY (work model not stated); $160,000 - $200,000. Dice lane 20261214d: New York role whose posting states no work model. Your rule allows New York only when hybrid, so check the posting (or ask the recruiter) before applying. fintech (alternatives platform), New York only, the posting states no hybrid schedule; analytics-engineering role with business-analysis leanings. Gate ok. Source: dice lane 20261214d (NY, work model not stated).",
+  "id": "76d7efae3a4a",
+  "added": "2026-12-15T00:17:00Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "S&P Global",
+  "title": "Director of Product Management (CLM Pro / Counterparty Manager)",
+  "url": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Director_Product_Management.id25061985",
+  "apply_url": "",
+  "note": "Posted 2026-12-07 (employer site); New York, NY (work model not stated); only $141,469 shown (a range minimum). Dice lane 20261214d: New York role whose posting states no work model. Your rule allows New York only when hybrid, so check the posting (or ask the recruiter) before applying. New York; work model not seen in the text read; before 12-12; employer posting (S&P Workday) not resolved. Gate ok. Source: dice lane 20261214d (NY, work model not stated).",
+  "id": "4f0b9a716261",
+  "added": "2026-12-15T00:17:00Z",
+  "sent": []
  }
 ]

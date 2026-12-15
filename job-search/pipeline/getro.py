@@ -125,6 +125,7 @@ BA = os.path.join(HERE, "boards_added.json")   # boards added after the reset: h
 try: ba = json.load(open(BA))
 except Exception: ba = {}
 for a, v in added.items():
+    if isinstance(ba.get(a), list): ba[a] = {x: "(listed earlier)" for x in ba[a]}   # 2026-12-15: boards_added.json holds 'ashby' as a list; setdefault on it crashed every run that found a new Ashby board
     for s_ in v: ba.setdefault(a, {}).setdefault(s_, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
 json.dump(ba, open(BA, "w"), indent=1)
 try: B = json.load(open(os.path.join(HERE, "boards.json")))   # merge-on-write: boards may have been added by hand while this ran
