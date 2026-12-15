@@ -48,10 +48,8 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797297186.8563511,
-  "code": 429,
-  "at": "2026-12-15T00:13:06Z",
-  "note": "leadership lane 20261214d: 429 on https://apply.workable.com/api/v1/widget/accounts/dispel"
+  "until": 1797303896.922618,
+  "why": "429 (health14 lane, 2026-12-15)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -796,11 +794,8 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.r1rcm.com": {
-  "until": 1797279933.0055718,
-  "code": 403,
-  "at": "2026-12-14T04:16:53Z",
-  "note": "resolver lane 5 20261214b: 403 on https://www.r1rcm.com/careers/",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "until": 1797303896.922618,
+  "why": "403 (health14 lane, 2026-12-15)"
  },
  "www.felixpago.com": {
   "until": 1797279933.0055718,

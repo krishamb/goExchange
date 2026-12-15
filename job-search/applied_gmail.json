@@ -12157,9 +12157,14 @@
   "layerhealth": {
    "name": "Layer Health",
    "dates": [
-    "2026-09-29"
+    "2026-09-29",
+    "2026-12-14"
    ],
-   "count": 1
+   "count": 3,
+   "roles": [
+    "Machine Learning Engineer",
+    "Senior Fullstack Engineer"
+   ]
   },
   "leading": {
    "company": "leading",
