@@ -63172,5 +63172,29 @@
   "id": "7ef906aeeb6c",
   "added": "2026-12-15T22:33:53Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "JPMorganChase",
+  "title": "Product Manager - Merchant Services Data Platform - Vice President",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815577",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (oraclecloud); SF Bay Area (Plano, TX, United States / Tampa, FL, United States / Atlanta, GA, United States / Palo Al); pay not stated.  Source: Oracle sweep orc1215w (23:40Z). JPMorganChase's careers site shows the bots a CAPTCHA, so apply there yourself (Palo Alto is one of the listed locations).",
+  "id": "1ce9b4e1f924",
+  "added": "2026-12-15T23:40:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Ford Motor Company",
+  "title": "Senior Systems Integration Engineer, IVI Software",
+  "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75400",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (oraclecloud); SF Bay Area (Palo Alto, CA, United States / Palo Alto, CA, US); up to $233K.  Source: Oracle sweep orc1215w (23:40Z). Ford's Oracle form needs your typed-name e-signature, so apply on Ford's site yourself.",
+  "id": "a2fd15a3e708",
+  "added": "2026-12-15T23:40:21Z",
+  "sent": []
  }
 ]
