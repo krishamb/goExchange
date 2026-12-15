@@ -15192,7 +15192,7 @@
     "Senior Software Engineer, Core Service Interfaces"
    ],
    "note": "gmail history (pre-Sep 2026)",
-   "status": "rejected 2026-10-28 (Technical Architect, Auth0): Moving forward with another candidate.; rejected 2026-10-28 (Technical Architect): Moving forward with another candidate.; 2026-12-06: Okta notice on the Senior Software Engineer application (the applicant has applied to several Okta roles; recruiting will reach out only if a role aligns) - not a new application; rejected 2026-12-07 (Staff Observability Infrastructure Engineer): Okta email 7:41 PM PT: moving forward with another candidate; 2026-12-14: Okta noted several recent applications (Senior Software Engineer, Core Service Interfaces); a recruiter will reach out only if a role fits (soft decline, no stated limit)"
+   "status": "rejected 2026-10-28 (Technical Architect, Auth0): Moving forward with another candidate.; rejected 2026-10-28 (Technical Architect): Moving forward with another candidate.; 2026-12-06: Okta notice on the Senior Software Engineer application (the applicant has applied to several Okta roles; recruiting will reach out only if a role aligns) - not a new application; rejected 2026-12-07 (Staff Observability Infrastructure Engineer): Okta email 7:41 PM PT: moving forward with another candidate; 2026-12-14: Okta noted several recent applications (Senior Software Engineer, Core Service Interfaces); a recruiter will reach out only if a role fits (soft decline, no stated limit) | 2026-12-15 11:20 AM PT: closed (Staff Software Engineer, AI Platform & Infrastructure): Okta email: the role is filled and closed"
   },
   "okx": {
    "name": "OKX",
@@ -23868,7 +23868,11 @@
    "roles": [
     "Principal Software Engineer (Applied AI)",
     "Senior Software Engineer"
-   ]
+   ],
+   "rejected_roles": [
+    "Principal Software Engineer (Applied AI)"
+   ],
+   "status": "2026-12-15 11:20 AM PT: rejected (Principal Software Engineer (Applied AI)): ZoomInfo email: moving forward with other candidates"
   },
   "zoominfotechnologies": {
    "name": "ZoomInfo Technologies LLC",
@@ -33357,7 +33361,8 @@
    "count": 1,
    "roles": [
     "Staff Product Manager"
-   ]
+   ],
+   "status": "2026-12-15 11:20 AM PT: closed (Staff Product Manager): Bellese email: the role is closed"
   },
   "prendio": {
    "name": "Prendio",
