@@ -766,5 +766,17 @@
   "title": "Product Manager, Real Time",
   "at": "2026-12-16",
   "why": "employer's Ashby posting dates from 2026-09-08 (Built In re-dated it)"
+ },
+ "https://www.builtinsf.com/job/support-systems-architect/13526970": {
+  "company": "OpenAI",
+  "title": "Support Systems Architect",
+  "at": "2026-12-16",
+  "why": "OpenAI is far over the 10-per-company limit (and this is internal support-systems work)"
+ },
+ "https://builtin.com/job/senior-director-ai-platforms/13524348": {
+  "company": "Trace3",
+  "title": "Senior Director, AI Platforms",
+  "at": "2026-12-16",
+  "why": "IT solutions / consulting firm (practice-lead role)"
  }
 }
