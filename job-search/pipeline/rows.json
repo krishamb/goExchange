@@ -63197,5 +63197,41 @@
   "id": "a2fd15a3e708",
   "added": "2026-12-15T23:40:21Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "SoFi",
+  "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
+  "url": "https://job-boards.greenhouse.io/sofi/jobs/8236399003",
+  "apply_url": "https://sofi.com/careers/job/8236399003?gh_jid=8236399003",
+  "note": "Posted 2026-12-15 (greenhouse); CA - San Francisco; WA - Seattle; UT - Cottonwood Heights; pay not stated.  Source: Greenhouse sweep h1215l (00:08Z).",
+  "id": "f2823363d3b6",
+  "added": "2026-12-16T00:20:11Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "GitLab",
+  "title": "Staff Forward Deployed Engineer",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (greenhouse); Remote; pay not stated.  Source: Greenhouse sweep h1215l (00:08Z).",
+  "id": "73e1b3edccca",
+  "added": "2026-12-16T00:20:11Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Prove",
+  "title": "Head of Product, Prove Core - 102665",
+  "url": "https://job-boards.greenhouse.io/prove/jobs/6294257004",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (greenhouse); New York, NY; $250,000 - $295,000.  Source: Greenhouse sweep h1215l (00:08Z).",
+  "id": "0cbeea8b59be",
+  "added": "2026-12-16T00:20:11Z",
+  "sent": []
  }
 ]
