@@ -1421,5 +1421,47 @@
   "code": 403,
   "at": "2026-12-16T20:04:09Z",
   "note": "remote lane 20261216e: 403 on https://www.scylladb.com/company/careers/ (one-hour pause)"
+ },
+ "www.npmjs.com": {
+  "until": 1797455203.4435694,
+  "code": 403,
+  "at": "2026-12-16T20:06:43Z",
+  "note": "remote lane 20261216e: 403 on https://www.npmjs.com/careers (one-hour pause)"
+ },
+ "www.openphilanthropy.org": {
+  "until": 1797455204.5577784,
+  "code": 403,
+  "at": "2026-12-16T20:06:44Z",
+  "note": "remote lane 20261216e: 403 on https://www.openphilanthropy.org/careers (one-hour pause)"
+ },
+ "www.producthunt.com": {
+  "until": 1797455206.787016,
+  "code": 403,
+  "at": "2026-12-16T20:06:46Z",
+  "note": "remote lane 20261216e: 403 on https://www.producthunt.com/careers (one-hour pause)"
+ },
+ "www.publitas.com": {
+  "until": 1797455206.8458543,
+  "code": 403,
+  "at": "2026-12-16T20:06:46Z",
+  "note": "remote lane 20261216e: 403 on https://www.publitas.com/careers (one-hour pause)"
+ },
+ "securitytrails.com": {
+  "until": 1797455209.7269814,
+  "code": 403,
+  "at": "2026-12-16T20:06:49Z",
+  "note": "remote lane 20261216e: 403 on https://securitytrails.com/careers (one-hour pause)"
+ },
+ "stackoverflow.com": {
+  "until": 1797455212.5179608,
+  "code": 403,
+  "at": "2026-12-16T20:06:52Z",
+  "note": "remote lane 20261216e: 403 on https://stackoverflow.com/careers (one-hour pause)"
+ },
+ "www.springboard.com": {
+  "until": 1797455212.6511214,
+  "code": 403,
+  "at": "2026-12-16T20:06:52Z",
+  "note": "remote lane 20261216e: 403 on https://www.springboard.com/careers (one-hour pause)"
  }
 }

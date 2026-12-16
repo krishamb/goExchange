@@ -66047,5 +66047,41 @@
   "id": "3f5102000dfa",
   "added": "2026-12-16T19:53:38Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "deel_ats",
+  "company": "Deel",
+  "title": "Principal Product Builder, Crypto",
+  "url": "https://jobs.deel.com/deel/job-details/b41daa88-011c-4425-b982-6b9946971bc0/application",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (Deel's own careers data ashby_published_date and the job page JSON-LD datePosted 2026-12-16T13:25Z) (deel_ats); Remote - United States (also Canada, Brazil, Israel, UK, EU countries); Deel HQ San Francisco, fully remote company; $96,000 - $180,000 USD. Deel's 'Product Builder' is its product-management title: Product Management team; the posting asks for 10-15 years with recognized expertise in product management and AI-powered products; most senior IC in product building. Crypto product area. Deel's own ATS (jobs.deel.com), not the public Ashby board (Ashby org 'Deel' lists 0 postings), so no one-click route. gates.allow OK (0 prior). Review: 'Product Builder' is not in harvest.py's PM title pattern; the posting is a PM role. Source: bay lane 20261216e (Deel product roles).",
+  "id": "ef37518c7dbd",
+  "added": "2026-12-16T20:08:23Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "deel_ats",
+  "company": "Deel",
+  "title": "Staff Product Builder, Payments",
+  "url": "https://jobs.deel.com/deel/job-details/d3648311-923c-4c4e-bafa-841884fb26c6/application",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (Deel's own careers data ashby_published_date) (deel_ats); Remote - United States (also UK, Israel, Brazil, Ireland, Spain, Germany, France, Canada); $80,000 - $240,000 USD. Deel Product Management team (Product Builder = Deel's PM title); payments product area. Deel's own ATS; apply on the Deel page. gates.allow OK (0 prior). Review: 'Product Builder' is not in harvest.py's PM title pattern; the posting is a PM role. Source: bay lane 20261216e (Deel product roles).",
+  "id": "e02fd574290e",
+  "added": "2026-12-16T20:08:23Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "deel_ats",
+  "company": "Deel",
+  "title": "Staff Product Builder, FinTech Risk",
+  "url": "https://jobs.deel.com/deel/job-details/5e2a956e-5da8-457f-8c9b-95e07242994a/application",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (Deel's own careers data ashby_published_date) (deel_ats); Remote - United States (also UK, Israel, Brazil, Ireland, Spain, Germany, France); $80,000 - $240,000 USD. Deel Product Management team (Product Builder = Deel's PM title); fintech risk product area ('risk' is the product domain, role part is product). Deel's own ATS; apply on the Deel page. gates.allow OK (0 prior). Review: harvest.py's title rule would drop this title ('Product Builder' is not in its PM pattern and 'Risk' appears with no PM noun); kept because the role is a Staff product-management role in Deel's Product Management team. Source: bay lane 20261216e (Deel product roles).",
+  "id": "c285087ccc0f",
+  "added": "2026-12-16T20:08:23Z",
+  "sent": []
  }
 ]
