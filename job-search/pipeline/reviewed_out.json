@@ -247,7 +247,7 @@
  },
  "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
   "company": "Applied",
-  "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
+  "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
  },
@@ -874,5 +874,35 @@
   "title": "Senior Manager, Product Management - Lead Recoveries Data Modernization",
   "at": "2026-12-16 hourly 1216d",
   "why": "Capital One is a bank: New York counts only for Director-and-above leadership titles; Senior Manager is not one"
+ },
+ "https://jobs.lever.co/gauntlet/2f8dd694-9f5a-499d-8a4b-123d2da5a2f0": {
+  "company": "Gauntlet",
+  "title": "Product Manager, Credit",
+  "at": "2026-12-16",
+  "why": "unleveled Product Manager: no seniority, years or pay stated"
+ },
+ "https://builtin.com/job/distinguished-engineer-splunk-platform-analytics-search-and-indexing/13591810": {
+  "company": "Cisco",
+  "title": "Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing",
+  "at": "2026-12-16",
+  "why": "Cisco over the 10-per-company limit"
+ },
+ "https://builtin.com/job/senior-world-building-technical-artist/13599903": {
+  "company": "CD PROJEKT RED",
+  "title": "Senior World Building Technical Artist",
+  "at": "2026-12-16",
+  "why": "art / technical artist role, not engineering"
+ },
+ "https://www.builtinnyc.com/job/senior-vice-president-ai-technology-programs/13589327": {
+  "company": "Zeno Group",
+  "title": "Senior Vice President, AI & Technology Programs",
+  "at": "2026-12-16",
+  "why": "PR agency programs role (program management / client-facing)"
+ },
+ "https://builtin.com/job/fluid-conveyance-product-manager/13582562": {
+  "company": "SunSource",
+  "title": "Fluid Conveyance Product Manager",
+  "at": "2026-12-16",
+  "why": "industrial product management (fluid conveyance), not software"
  }
 }
