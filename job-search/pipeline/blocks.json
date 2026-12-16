@@ -1511,5 +1511,23 @@
   "code": 403,
   "at": "2026-12-16T20:12:38Z",
   "note": "remote lane 20261216e: 403 on https://www.classic.com/careers (one-hour pause)"
+ },
+ "careers.mal.ai": {
+  "until": 1797457499.5065947,
+  "code": 429,
+  "at": "2026-12-16T20:44:59Z",
+  "note": "digibank lane 20261216: 429 on https://careers.mal.ai/ (one-hour pause)"
+ },
+ "www.revolut.com": {
+  "until": 1797457536.570283,
+  "code": 403,
+  "at": "2026-12-16T20:45:36Z",
+  "note": "digibank lane 20261216: 403 on https://www.revolut.com/en-US/careers/position/09bcbf6a-b9cf-4db5-b9c2-64210b061170/ (one-hour pause)"
+ },
+ "www.iwoca.co.uk": {
+  "until": 1797457748.7883186,
+  "code": 403,
+  "at": "2026-12-16T20:49:08Z",
+  "note": "digibank lane 20261216: 403 on https://www.iwoca.co.uk/careers (one-hour pause)"
  }
 }

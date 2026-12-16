@@ -5900,13 +5900,19 @@
     "2026-10-08",
     "2026-10-16",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 9,
    "roles": [
     "Director, Analytics Engineering",
     "Senior Software Engineer, Applied Machine Learning",
-    "Lead Product Manager, Primacy"
+    "Lead Product Manager, Primacy",
+    "Director of Product, Payments",
+    "Lead Product Manager, Fraud Risk",
+    "Senior Product Manager, Liquidity",
+    "Staff Software Engineer, Infrastructure",
+    "Senior Software Engineer"
    ]
   },
   "curri": {
@@ -13509,9 +13515,10 @@
     "2026-10-16",
     "2026-12-03",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 10,
+   "count": 13,
    "roles": [
     "Staff Software Engineer - Services Platform",
     "Senior Software Engineer - Treasury",
@@ -13521,7 +13528,10 @@
     "Engineering Manager - Payroll",
     "Engineering Manager - Bank Accounts",
     "Senior Software Engineer - Banking Integration Platform",
-    "Senior Engineering Manager - Fraud"
+    "Senior Engineering Manager - Fraud",
+    "Head of Product - Business Banking",
+    "Head of Product - Personal Banking",
+    "Senior Product Manager - Fraud"
    ]
   },
   "mercyships": {
@@ -23310,16 +23320,20 @@
     "2026-10-15",
     "2026-12-07",
     "2026-12-09",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ],
-   "count": 6,
+   "count": 9,
    "roles": [
     "Database Architect",
     "Senior Software Engineer",
     "Senior Full-Stack Engineer (Java / Spring Boot)",
     "Software Engineering Manager - Agentic AI & Backend Engineering",
     "Principal Software Engineer, Payments",
-    "Sr. Director, Engineering"
+    "Sr. Director, Engineering",
+    "Sr. Manager, Engineering",
+    "AI Principal Engineer",
+    "Principal Software Engineer, Semantic Data Services"
    ],
    "status": "rejected 2026-10-21 (Senior Full-Stack Engineer (Java / Spring Boot)); rejected 2026-10-27 (Database Architect); rejected 2026-12-14 (Sr. Director, Engineering): WEX Workday, not selected"
   },
@@ -23900,9 +23914,10 @@
     "2026-10-20",
     "2026-12-07",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Principal Machine Learning Engineer, Agentic AI",
     "Senior Fullstack Engineer, Mortgage Fulfillment AI",
@@ -23910,7 +23925,8 @@
     "Principal Product Manager, Quote-to-Cash",
     "Senior Software Development Engineer",
     "Senior Software Development Engineer, Agentic Evals Team",
-    "Senior Product Manager, Onboarding & Activation (Follow Up Boss)"
+    "Senior Product Manager, Onboarding & Activation (Follow Up Boss)",
+    "Senior Product Manager"
    ],
    "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
   },
@@ -34783,6 +34799,16 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Windows Agent"
+   ]
+  },
+  "invitationhomes": {
+   "name": "Invitation Homes",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Sr. Manager, Engineering"
    ]
   }
  }
