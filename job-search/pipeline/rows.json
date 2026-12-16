@@ -65447,5 +65447,30 @@
   "id": "c2b6856d4eb0",
   "added": "2026-12-16T15:35:37Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Alaffia Health",
+  "title": "Senior Product Manager",
+  "url": "https://www.builtinnyc.com/job/senior-product-manager/13624913",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); New York, NY (hybrid; health-tech, not a financial firm); $180,000-$220,000; 7+ years. Alaffia's own board isn't on Greenhouse / Ashby / Lever; apply from Built In. Source: hourly bi1216i (kept-vs-rows, employer boards).",
+  "id": "72b638f090e0",
+  "added": "2026-12-16T16:36:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Eli Lilly and Company",
+  "title": "Sr. Advisor - Product Management, LillyDirect Employee Experience",
+  "url": "https://www.builtinsf.com/job/sr-advisor-product-management-lillydirect-employee-experience/13624486",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); South San Francisco, CA (in office; Bay Area); $129,000-$231,000. Product management for LillyDirect; check the posting is product (not HR / internal IT). Lilly's Workday couldn't be checked (Workday's job API keeps refusing today); apply from Built In or Lilly's careers site. Source: hourly bi1216i (kept-vs-rows, employer boards).",
+  "id": "78dd99d3018a",
+  "added": "2026-12-16T16:36:12Z",
+  "sent": [],
+  "builtin_url": "https://www.builtinsf.com/job/sr-advisor-product-management-lillydirect-employee-experience/13624486"
  }
 ]
