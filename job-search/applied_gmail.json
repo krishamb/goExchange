@@ -34526,6 +34526,26 @@
    "roles": [
     "Principal Software Engineer - Customer Facing Applications"
    ]
+  },
+  "soloio": {
+   "name": "Solo.io",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Product Manager"
+   ]
+  },
+  "cookunity": {
+   "name": "CookUnity",
+   "dates": [
+    "2026-12-15"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Product, Marketplace"
+   ]
   }
  }
 }
