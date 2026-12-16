@@ -64,6 +64,9 @@ US_CITY = re.compile(r"(?-i:, ?(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|
 
 EAST = re.compile(r"^\s*(maine|new hampshire|vermont|massachusetts|rhode island|connecticut|new york|new jersey|pennsylvania|delaware|maryland|d\.?\s?c\.?|washington,? d\.?c\.?|district of columbia|virginia|west virginia|north carolina|south carolina|georgia|florida|ohio|michigan|indiana|kentucky|tennessee|boston|philadelphia|pittsburgh|baltimore|atlanta|miami|charlotte|raleigh|columbus|cleveland|detroit|(me|nh|vt|ma|ri|ct|ny|nj|pa|de|md|dc|va|wv|nc|sc|ga|fl|oh|mi|in|ky|tn))\s*(,.*)?$", re.I)   # eastern-time states and cities (US-East-Coast-only remote is excluded)
 
+# applicant 2026-12-16 ~11:50 PM PT: New York leadership roles count whether hybrid or on-site (CTO / CIO / Chief / Head of / VP of
+# Engineering-Technology-Product-AI / SVP / EVP / MD / ED / Director / Senior Director). A bank's plain "Vice President" on an IC title is not leadership.
+NY_LEAD = re.compile(r"\b(chief|cto|cio|ciso|cpo|head of|director|senior vice president|svp|evp|executive vice president|managing director|executive director|group manager|c1[5-9])\b|\b(vp|vice president)\s*(,|of|-|\u2013|:)?\s*(of\s+)?(engineering|technology|software|product|ai|artificial intelligence|data|platform|architecture|infrastructure|machine learning|ml)\b", re.I)
 def loc_ok(locs, remote, wp):
     s = " / ".join(l for l in locs if l)
     if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
@@ -259,8 +262,8 @@ for j in jobs:
         if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bthis is a (fully |100% )?remote (role|position|job)\b|\b(as|we are|we.re) a (fully |globally )?distributed company\b|\bfully distributed (company|team)\b|\bdistributed[- ]first\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
            and not re.search(r"\bhybrid\b|\b(on[- ]?site|in[- ]office)\b[^.]{0,40}\b(\d|two|three|four|five) days\b", _jdt2, re.I):
             _wp = "remote"
-    if os.environ.get("HARVEST_NY_ONSITE") and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
-        _wp = "hybrid"   # HARVEST_NY_ONSITE=1: count / keep New York on-site roles too (only if the applicant extends the rule to NY on-site)
+    if (os.environ.get("HARVEST_NY_ONSITE") or NY_LEAD.search(t)) and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
+        _wp = "hybrid"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - New York leadership roles count on-site too (HARVEST_NY_ONSITE=1 extends it to every title)
     ok, lw = loc_ok(j["locs"], j["remote"], _wp)
     if not ok: W("location: " + lw); continue
     if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue

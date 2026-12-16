@@ -31,7 +31,7 @@ def save_block(key, val):
 if NOW < float(BLOCKS.get(FAMILY, {}).get("until", 0)):
     raise SystemExit(f"workday: all tenants paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[FAMILY]['until'])))}")
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def pay_max("):src.index("def txt(")], ns)
 pay_max = ns["pay_max"]
@@ -106,8 +106,7 @@ for t in TEN:
             if ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I)): place = "SF Bay Area"
             elif remote and (us or not ns["NONUS"].search(locs)): place = "remote (US)"
             elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I)
-                  and (re.search(r"hybrid", rt, re.I) or re.search(r"\bhybrid\b", body[:4000], re.I)) and not re.search(r"fully on-?site|100% on-?site|five days (a|per) week in", body, re.I)
-                  and re.search(r"\b(director|head of|vice president|vp|chief|cto|cio|managing director)\b", ti, re.I)): place = "New York hybrid"
+                  and ns["NY_LEAD"].search(ti)): place = "New York (leadership)"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - hybrid or on-site; a bank's plain "Vice President" on an IC title is not leadership
             else: W("location: " + ("non-US" if ns["NONUS"].search(locs) and not us else "on-site / hybrid outside the Bay Area")); continue
             pm = pay_max(body)
             if pm and pm < 180000: W("pay below floor"); continue

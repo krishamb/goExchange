@@ -935,3 +935,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Non-bank financial firms: the same leadership list in New York hybrid (the earlier "Director+ only" rule, now spelled out).
   * Re-routed: Citi x5 New York hybrid leadership rows (Head of Experience Architecture & Engineering, Apps Dev Senior Group
     Manager C15, AI Product Strategy Director, Technology Lead SVP, Director PM FX Payments) -> Workday bot batch 1215f.
+
+- 2026-12-16 ~11:45-11:55 PM PT Dec 15 (applicant): "Keep applying, we need to reach 100, All Ashby Roles in Leadership Role should
+  be applied automatically, All leadership Roles please apply automatically, Any Roles you can apply automatically should be
+  applied"; then "If a Leadership Role is in NY, it is okay"; "As long as it is Leadership Role, apply automatically as Citibank is
+  hiring"; "Go after all banks crypto web3 positions"; and a 35-company AI list (legal / finance / science AI) on a separate thread.
+  * NEW YORK LEADERSHIP, ON-SITE INCLUDED: a New York role with a leadership title counts whether hybrid or on-site (CTO / CIO /
+    Chief / Head of / SVP / EVP / MD / ED / VP of Engineering-Technology-Product-AI / Director / Senior Director; harvest.py NY_LEAD,
+    also read by builtin.py, workday.py and dice.py). Banks and investment banks included (tools/apply.py location_block no longer
+    requires hybrid for those titles). New Jersey stays out; a bank's plain "Vice President" on an IC title is not leadership;
+    non-leadership New York roles still need hybrid (and at financial firms stay out).
+  * Ashby / Lever still go only through the applicant's Chrome auto page (Ashby marks cloud submissions as spam); "automatically"
+    there = one Start press on the page, which runs every role. Every other site: the bots apply wherever they can.
+  * Lanes started ~07:55Z Dec 16: banks, cryptoweb3, ailist35 (brief SC/lanes/BRIEF_20261216n.md).

@@ -66,7 +66,7 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 
 # title / location / staffing rules shared with harvest.py (read from its source, as builtin.py does)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re, "os": os}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "BAY_SURE", "US_CITY", "STAFF", "EAST"):   # 2026-12-05: loc_ok() uses BAY_SURE since 2026-12-04 20:41Z; this file copies only the def body, so without it every card raised NameError
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "BAY_SURE", "US_CITY", "STAFF", "EAST", "NY_LEAD"):   # 2026-12-05: loc_ok() uses BAY_SURE since 2026-12-04 20:41Z; this file copies only the def body, so without it every card raised NameError
     exec(re.search(rf"^{nm} = re\.compile\(.*\)(?=\s*(?:#.*)?$)", src, re.M).group(0), ns)   # 2026-12-14: a trailing comment after the closing parenthesis (harvest.py BAY_SURE "# ... Los Altos (Cheiron) added") had stopped every run
 for fn in ("loc_ok", "pay_max"):
     exec(re.search(rf"^def {fn}\(.*?(?=^\S)", src, re.M | re.S).group(0), ns)
@@ -362,7 +362,7 @@ for x in kept[:DETAIL] if DETAIL else []:
     wps = [w.lower() for w in c.get("workplaceTypes") or []]
     if is_bay(c) and "remote" not in wps: locs = [l + " (Bay Area: Dice geo search)" for l in locs if l] or ["Bay Area"]
     if is_nycon(c) and "remote" not in wps:
-        if not HYB.search(desc): c["_screen"] = "detail: New York on-site (the posting states no hybrid schedule)"; continue
+        if not HYB.search(desc) and not ns["NY_LEAD"].search(c.get("title") or ""): c["_screen"] = "detail: New York on-site (the posting states no hybrid schedule)"; continue   # 2026-12-16: leadership titles count on-site too
         locs = [l + " (hybrid per the posting)" for l in locs if l] or ["New York, NY (hybrid per the posting)"]; wps = ["hybrid"]
     ok, lw = ns["loc_ok"](locs, remote and "hybrid" not in wps and "on-site" not in wps, "remote" if remote and "remote" in wps else ("hybrid" if "hybrid" in wps else ("onsite" if "on-site" in wps else "")))
     if not ok: c["_screen"] = "detail: location " + lw; continue

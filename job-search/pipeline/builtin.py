@@ -39,7 +39,7 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
 try: seen = set(json.load(open(SEEN)))
 except Exception: seen = set()
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE", "NY_LEAD"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
 def get(u):
@@ -111,7 +111,8 @@ for c in cards.values():
     # 2026-12-10: New York HYBRID counts (applicant 2026-12-09 / 12-10: "No Full NY ONSITE Roles, Only Hybrid"); New Jersey and NY on-site stay out
     ny_hybrid = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I)
                      and (c.get("wp") == "Hybrid" or re.search(r"\bhybrid (schedule|work|model|role|position|environment|arrangement)\b|\b[1-4] days (a|per) week in (the |our )?office", txt(jp.get("description")), re.I)))
-    if not remote and not ns["BAY"].search(s) and not ny_hybrid: W("location: on-site / hybrid outside the Bay Area and New York hybrid"); continue
+    ny_lead = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I) and ns["NY_LEAD"].search(jp.get("title") or t))   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" (on-site too)
+    if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead: W("location: on-site / hybrid outside the Bay Area and New York hybrid"); continue
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue
