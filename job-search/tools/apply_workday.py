@@ -993,14 +993,14 @@ async def fill_field(page, job, f):
             except Exception: body = ""
             # 2026-11-09: an e-signature box is the applicant's own legal act: never ticked by the filler (left and reported)
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> signature box left for the applicant"); job.report["esignature"] = True; return None
-        if DISC.search(t) or not (ACK.search(t) or ACK.search(lab) or ACK_TC.search(t) or ACK_TC.search(lab)): return cur or None
+        if DISC.search(t) or not (ACK.search(t) or ACK.search(lab) or ACK_TC.search(t) or ACK_TC.search(lab) or re.search(r"acceptTermsAndAgreements", str(fid or ""), re.I)): return cur or None   # 2026-12-16: BlackRock labels Workday's terms box just "Yes" (id acceptTermsAndAgreements)
         # 2026-12-07: an acknowledgement box under terms that certify the application is true / complete, represent and
         # warrant, release liability or authorize background checks is an attestation (Las Vegas Sands): never ticked, left
         # and reported. Consent-only terms (privacy notice, recruiting texts: Zillow "Acknowledged") are ticked.
         try: _body = await page.inner_text("body")
         except Exception: _body = ""
         if ATTEST.search(_body):
-            if CERT_OK and not AI_REVIEW_CONSENT.search(_body):   # applicant 2026-12-16: "Tick certification boxes"
+            if CERT_OK:   # applicant 2026-12-16: "Tick certification boxes"; terms that also ask consent to AI review are fine (applicant 2026-10-29/30: consents to employer AI screening, "I consent to AI Interviews, no problem", never opt out)
                 job.report.setdefault("cert_ticked", []).append(t[:120]); job.report["attestation_ticked"] = True
                 return keep(t) if await set_check(cb, True) else None
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> attestation in the terms (certify / warrant / release / authorize" + (" + consent to AI review of the application" if AI_REVIEW_CONSENT.search(_body) else "") + "): left for the applicant"); job.report["attestation"] = True; return None

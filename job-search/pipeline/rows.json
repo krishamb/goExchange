@@ -53385,7 +53385,7 @@
   "title": "Director, Product Management, EMS Patient Charting Solutions",
   "url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646",
   "apply_url": "",
-  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646 (employer date not shown; US WI / OH / WA / CO Remote; remote; $174,900 - $200,000 + annual bonus). Listing that led here: https://builtin.com/job/director-product-management-ems-patient-charting-solutions/13037403. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Ohio / Colorado / Wisconsin / Washington; $174,900 - $200,000. Posted 2026-12-09 (Built In). Built In card 13037403 (remote product-management senior listing (14-day)). Director PM for EMS patient charting software; remote (#LI-REMOTE); 7+ yrs R&D in software, 3+ leading teams; travel up to 25%. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646 (employer date not shown; US WI / OH / WA / CO Remote; remote; $174,900 - $200,000 + annual bonus). Listing that led here: https://builtin.com/job/director-product-management-ems-patient-charting-solutions/13037403. | Posted 2026-12-09 (builtin); Remote (US) - Built In lists Ohio / Colorado / Wisconsin / Washington; $174,900 - $200,000. Posted 2026-12-09 (Built In). Built In card 13037403 (remote product-management senior listing (14-day)). Director PM for EMS patient charting software; remote (#LI-REMOTE); 7+ yrs R&D in software, 3+ leading teams; travel up to 25%. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-16 Workday bot: ZOLL's form asks for 3 professional references (name, title, email, phone, years known), which only you can give; the draft is saved on ZOLL's Workday - add the references there and submit.",
   "id": "49f3cd7912cb",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -65031,13 +65031,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Franklin Templeton",
   "title": "AI Solutions Director",
   "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/USA-NYOMA-New-York/AI-Solutions-Director_869738",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days in office); $200,000 - $240,000. AI Adoption & Solutions team: internal AI advisor to business units, incubates and prototypes enterprise AI solutions (internal, not client-facing). Date from careers.franklintempleton.com JSON-LD. Source: banks lane 20261216n.",
+  "note": "Posted 2026-12-10 (workday); New York, NY (hybrid, 3 days in office); $200,000 - $240,000. AI Adoption & Solutions team: internal AI advisor to business units, incubates and prototypes enterprise AI solutions (internal, not client-facing). Date from careers.franklintempleton.com JSON-LD. Source: banks lane 20261216n. | 2026-12-16 Workday bot: no Apply button on Franklin Templeton's page (closed, or one application per candidate at a time); check on their site.",
   "id": "404a3f7524fa",
   "added": "2026-12-16T08:29:29Z",
   "sent": []
@@ -65104,13 +65104,13 @@
   "dropped": "2026-12-16: cloud infrastructure engineering leaning DevOps / operations (role type out); banks lane flagged it as low confidence"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "BMO",
   "title": "Principal Architect AI Platform",
   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Principal-Architect-AI-Platform_R260025290",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Remote US (virtual: NY, TX, CA, FL, IL) or Chicago, IL; $100,000 - $220,000. Architectural authority for BMO's new AI Engineering function (AWS / Azure / M365 AI platform); 10+ yrs, 3+ in AI/GenAI architecture; application deadline 2026-12-30. Date from jobs.bmo.com JSON-LD. Source: banks lane 20261216n.",
+  "note": "Posted 2026-12-16 (workday); Remote US (virtual: NY, TX, CA, FL, IL) or Chicago, IL; $100,000 - $220,000. Architectural authority for BMO's new AI Engineering function (AWS / Azure / M365 AI platform); 10+ yrs, 3+ in AI/GenAI architecture; application deadline 2026-12-30. Date from jobs.bmo.com JSON-LD. Source: banks lane 20261216n. | 2026-12-16 Workday bot: BMO's new candidate account needs email verification and the email never reached Gmail; open BMO's Workday, resend the verification and apply.",
   "id": "ba1004a48ba8",
   "added": "2026-12-16T08:29:29Z",
   "sent": []
@@ -65185,6 +65185,18 @@
   "note": "Posted 2026-12-01 (oraclecloud); New York, NY; $180K-$285K. Posted 2026-12-01 (cryptojobslist / employer, open to 2026-12-31; 15 days old, one day past the 14-day window: your call). Digital-asset leadership in New York, allowed since 2026-12-16. JPMorganChase's careers site shows the bots a CAPTCHA, so apply on JPMorgan's site. Source: cryptoweb3 lane 20261216n. Source: cryptoweb3 lane 20261216n (hand-routed).",
   "id": "f5040ccf17b5",
   "added": "2026-12-16T08:30:01Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "forgepoint",
+  "title": "Head of Deployed Engineering and CX",
+  "url": "https://jobs.ashbyhq.com/forgepoint/e1978216-dcb1-49cf-bfb7-ecfda67fb38b",
+  "apply_url": "https://jobs.ashbyhq.com/forgepoint/e1978216-dcb1-49cf-bfb7-ecfda67fb38b/application",
+  "note": "Posted 2026-11-30 (ashby); location as posted; $200K \u2013 $240K \u2022 $80K \u2013 $150K Equity.  Source: hourly 1216d.",
+  "id": "71995af71cda",
+  "added": "2026-12-16T09:14:20Z",
   "sent": []
  }
 ]

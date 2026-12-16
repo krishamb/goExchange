@@ -957,3 +957,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Mastercard VP, Fiserv Sr Director, ZOLL Director, LSEG Product Director, BlackRock Director) and wd_batch_1216b (Target, Adobe,
   A10, Empower, Walmart x2, BlackRock x5, GM x7, Valeris, Highmark x2, Datasite x2, CoverMyMeds, Fiserv, CVS x2).
   Walmart's five product leadership rows from the Accel board are out: two closed, three first posted Sep 18 - Nov 6.
+- 2026-12-16 ~09:30Z correction: the applicant's standing answers (2026-10-29 FIS "consents to employer AI screening (never opt
+  out)"; 2026-10-30 "I consent to AI Interviews, no problem") cover employer AI screening / AI review / AI interview consents, so
+  the 2026-12-12 lesson (2) "decline AI-use consents at review" is superseded: approve them (TIAA re-queued). Still never answered
+  by a bot: AI-USE DECLARATIONS about the applicant's own conduct ("did you use AI to write this application", "I certify no AI was
+  used"), e-signatures / typed names, and references (ZOLL asked for 3 professional references: applicant's).

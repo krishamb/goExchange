@@ -3133,11 +3133,13 @@
   "blackrock": {
    "name": "BlackRock",
    "dates": [
-    "2026-10-25"
+    "2026-10-25",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AI Platform & Application Engineer - Vice President"
+    "AI Platform & Application Engineer - Vice President",
+    "Aladdin Product Manager - Wealth Management Technology, Director"
    ]
   },
   "blacksky": {
@@ -4720,12 +4722,17 @@
    "first": "2026-10-01",
    "via": "workday-cloud",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
    "roles": [
-    "Public Cloud Services \u2013 Engineering Manager - SVP"
+    "Public Cloud Services \u2013 Engineering Manager - SVP",
+    "Applications Development Senior Group Manager (C15)",
+    "Technology Lead, Financing and Securitization, Senior Vice President",
+    "Director, Product Management \u2013 FX Payments",
+    "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director"
    ],
-   "count": 1
+   "count": 5
   },
   "citizant": {
    "name": "Citizant",
@@ -5252,14 +5259,16 @@
    "dates": [
     "2026-09-29",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Full Stack Software Developer -FedRAMP",
-    "Senior 3D & AI Systems Software Developer"
+    "Senior 3D & AI Systems Software Developer",
+    "Product Manager - Build Forge"
    ],
    "status": "rejected 2026-10-04 (Engineering Manager - AutoReview): many applicants; moving forward with other candidates; rejected 2026-12-04 (Senior 3D & AI Systems Software Developer): CoLab email - not moving forward"
   },
@@ -8809,12 +8818,14 @@
    "name": "Franklin Templeton",
    "dates": [
     "2026-10-07",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Head of AI Community",
-    "Lead \u2013 AI Quant Engineer - Project Sandbox"
+    "Lead \u2013 AI Quant Engineer - Project Sandbox",
+    "Head of Digital Asset Product Strategy"
    ]
   },
   "freestar": {
@@ -12796,10 +12807,13 @@
   "lseg": {
    "name": "LSEG",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-16"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Product Director, Lipper"
+   ],
    "status": "rejected 2026-10-09 (Head of Analytics Engineering): regret to inform, not progressing candidacy"
   },
   "ltk": {
@@ -13095,12 +13109,14 @@
    "dates": [
     "2026-09-30",
     "2026-11-22",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director, Product Management - Tokenized Deposits",
-    "Vice President, Software Engineering"
+    "Vice President, Software Engineering",
+    "Vice President, Product Development, Digital Commerce Services"
    ],
    "via": "applicant (Apply Myself list, 2026-12-04)"
   },
@@ -23139,16 +23155,18 @@
     "2026-10-15",
     "2026-11-04",
     "2026-11-09",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "roles": [
     "Senior Data Engineer",
     "Software Engineering Senior Manager",
     "Lead Authentication Software Engineer",
     "Senior Lead Digital Product Manager - EMM & Orchestration",
-    "Lead Digital Product Manager - Future Autonomous Marketing (FAM) Experience Optimization Agent"
+    "Lead Digital Product Manager - Future Autonomous Marketing (FAM) Experience Optimization Agent",
+    "Digital Product Management Senior Manager- EMM & Agent Orchestration"
    ],
-   "count": 5,
+   "count": 6,
    "status": "rejected 2026-11-10 (Lead Authentication Software Engineer (R-575920)): Wells Fargo Talent Acquisition email: moving forward with other applicants"
   },
   "wellsky": {
@@ -34551,6 +34569,36 @@
    "count": 1,
    "roles": [
     "Director of Product, Marketplace"
+   ]
+  },
+  "citigroup": {
+   "name": "Citigroup",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "AI Product Strategy & Agentic Solutions, Liquidity Management - Director"
+   ]
+  },
+  "premier": {
+   "name": "Premier, Inc.",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Vice President, Data Platform Engineering"
+   ]
+  },
+  "simcorp": {
+   "name": "SimCorp",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Product - Portfolio Optimization"
    ]
   }
  }
