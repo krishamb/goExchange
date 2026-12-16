@@ -28153,7 +28153,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-16: closed (Workday bot: job closed)"
  },
  {
   "route": "one_click",
@@ -39844,7 +39845,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
   ],
-  "listing_url": "https://builtin.com/job/senior-full-stack-software-development-engineer/13039407"
+  "listing_url": "https://builtin.com/job/senior-full-stack-software-development-engineer/13039407",
+  "dropped": "2026-12-16: closed (Workday bot 2026-12-16: job closed)"
  },
  {
   "route": "apply_myself",
@@ -40410,7 +40412,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-16: closed (Workday bot 2026-12-16: job closed)"
  },
  {
   "route": "apply_myself",
@@ -53731,7 +53734,8 @@
    "2026-12-16T05:00:23Z"
   ],
   "listing_url": "https://builtin.com/job/sr-product-manager-pharmacy-network/13052025",
-  "posted": "2026-12-07"
+  "posted": "2026-12-07",
+  "dropped": "2026-12-16: closed (Workday bot 2026-12-16: job closed)"
  },
  {
   "route": "apply_myself",
@@ -59701,7 +59705,8 @@
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-16: New York-only IC 'VP' title at BlackRock (financial firm): New York counts only for leadership titles there"
  },
  {
   "route": "apply_myself",
@@ -59717,7 +59722,8 @@
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-16: New York-only IC 'VP' title at BlackRock (financial firm): New York counts only for leadership titles there"
  },
  {
   "route": "apply_myself",
@@ -64344,7 +64350,8 @@
   "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-14; remote (US) (RI - Work from home / RI - Work from home); pay not stated; Workday (bot). Source: Workday wd1215b (resume 06:34Z). | CVS's Workday application ends at a certification box only you can tick, so this one is yours (remote, VP Product).",
   "id": "558cd004793b",
   "added": "2026-12-16T06:38:18Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-16: remote is limited to Rhode Island (work from home in RI), not California"
  },
  {
   "route": "one_click",

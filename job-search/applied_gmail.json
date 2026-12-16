@@ -3136,10 +3136,13 @@
     "2026-10-25",
     "2026-12-16"
    ],
-   "count": 2,
+   "count": 5,
    "roles": [
     "AI Platform & Application Engineer - Vice President",
-    "Aladdin Product Manager - Wealth Management Technology, Director"
+    "Aladdin Product Manager - Wealth Management Technology, Director",
+    "Senior Technical Product Manager - Portfolio Management,  Vice President",
+    "Index Fixed Income Algo Engineer, Vice President",
+    "Senior Backend Engineer - Aladdin Engineering, VP"
    ]
   },
   "blacksky": {
@@ -6062,12 +6065,15 @@
    "name": "Datasite",
    "dates": [
     "2026-10-15",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
     "Staff Cloud & Infrastructure Architect",
-    "Senior Software Engineer, Grata Data"
+    "Senior Software Engineer, Grata Data",
+    "Senior AI Engineer, Production & Integrations (NY Hybrid)",
+    "Staff Software Engineer"
    ],
    "status": "rejected 2026-11-19 (Senior Software Engineer, Grata Data): Nov 19 (10:22 PM PT): Workday email - not moving forward after review"
   },
@@ -8343,11 +8349,13 @@
    "name": "Fiserv",
    "dates": [
     "2026-10-09",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, Clover Engineering \u2013 Merchant Onboarding & Growth"
+    "Director, Clover Engineering \u2013 Merchant Onboarding & Growth",
+    "VP, Global Product Strategy"
    ],
    "status": "rejected 2026-12-04 (Director, Clover Engineering \u2013 Merchant Onboarding & Growth): Workday email Dec 3 10:51 PM PT - not selected for the next stage"
   },
@@ -9163,14 +9171,21 @@
    "dates": [
     "2026-10-08",
     "2026-10-15",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-16"
    ],
    "roles": [
     "Senior Software Engineer, Data Platform (Autonomous Vehicles)",
     "Staff Software Engineer, AI-Accelerated Digital Commerce",
-    "Staff Engineer, Site Reliability Engineering"
+    "Staff Engineer, Site Reliability Engineering",
+    "Staff Engineer, Platform Execution & Action Library",
+    "Staff Engineer, Developer Tools",
+    "Principal Software Engineer \u2013 Core OS, Vehicle Compute",
+    "Principal Platform Engineer, Cloud Platform",
+    "Senior AI/ML Engineer",
+    "Staff/Principal Engineer, SaaS & Cloud Platform"
    ],
-   "count": 3,
+   "count": 9,
    "note": "also filed as 'General Motors (GM)' (generalmotorsgm); Oct 18: one company"
   },
   "generalmotorsgm": {
@@ -10289,12 +10304,15 @@
    "first": "2026-10-06",
    "via": "workday-cloud",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-16"
    ],
    "roles": [
-    "Principal Architect"
+    "Principal Architect",
+    "Senior Product Manager - Digital Shopping and Enrollment Portfolio",
+    "Senior Software Engineer - Backend Cloud"
    ],
-   "count": 1
+   "count": 3
   },
   "highnote": {
    "company": "Highnote",
@@ -19938,11 +19956,13 @@
    "name": "S&P Global",
    "dates": [
     "2026-10-02",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Software Engineering Lead"
+    "Software Engineering Lead",
+    "Director, Product Management"
    ],
    "status": "rejected 2026-10-16 (Software Engineering Lead): not selected for this position"
   },
@@ -22365,11 +22385,13 @@
    "name": "Valeris",
    "dates": [
     "2026-10-27",
-    "2026-10-28"
+    "2026-10-28",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Director, Software Engineering"
+    "Senior Director, Software Engineering",
+    "Product Manager, Patient Access Product Innovation"
    ]
   },
   "valiussciences": {
@@ -22984,14 +23006,17 @@
    "via": "workday-cloud",
    "dates": [
     "2026-10-15",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-16"
    ],
    "roles": [
     "(USA) Senior Manager, Software Engineering",
     "(USA) Senior, Machine Learning Engineer",
-    "(USA) Staff, Software Engineer"
+    "(USA) Staff, Software Engineer",
+    "Senior Manager, Software Engineering | Sunnyvale/Bentonville",
+    "(USA) Distinguished, Software Engineer"
    ],
-   "count": 3,
+   "count": 5,
    "status": "rejected 2026-11-13 ((USA) Staff, Software Engineer): Workday: not moving forward (R-2688051, applied 2026-10-29)"
   },
   "wasabitechnologies": {
@@ -30429,10 +30454,13 @@
   },
   "tiaa": {
    "name": "TIAA",
-   "dates": [],
-   "count": 1,
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 2,
    "roles": [
-    "VP, Engineering & Delivery Manager"
+    "VP, Engineering & Delivery Manager",
+    "Managing Director - Participant Platform Enablement"
    ],
    "status": "update 2026-12-01 (VP, Engineering & Delivery Manager, R261000148): Workday email: still under active consideration, no action needed"
   },
@@ -34599,6 +34627,16 @@
    "count": 1,
    "roles": [
     "Head of Product - Portfolio Optimization"
+   ]
+  },
+  "a10networks": {
+   "name": "A10 Networks",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Manager, ADC Engineering"
    ]
   }
  }
