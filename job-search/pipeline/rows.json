@@ -63233,5 +63233,89 @@
   "id": "0cbeea8b59be",
   "added": "2026-12-16T00:20:11Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ClassDojo",
+  "title": "Senior Software Engineer, Product Engineering (Full Stack)",
+  "url": "https://jobs.ashbyhq.com/ClassDojo/f0273004-8185-4d6e-92fd-e43d9a8d13fd",
+  "apply_url": "https://jobs.ashbyhq.com/ClassDojo/f0273004-8185-4d6e-92fd-e43d9a8d13fd/application",
+  "note": "Posted 2026-12-16 (ashby); Remote, Remote; pay not stated.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "82f432f27677",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "brettonai",
+  "title": "Software Engineer, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3",
+  "apply_url": "https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3/application",
+  "note": "Posted 2026-12-15 (ashby); OnSite, San Francisco, CA; $200K \u2013 $300K \u2022 Offers Equity.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "a6f95b27c11e",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "shield",
+  "title": "Staff Tools Engineer",
+  "url": "https://jobs.ashbyhq.com/shield/45bc4a93-ffd7-4af6-b79d-9a1c8d8dda5e",
+  "apply_url": "https://jobs.ashbyhq.com/shield/45bc4a93-ffd7-4af6-b79d-9a1c8d8dda5e/application",
+  "note": "Posted 2026-12-15 (ashby); Hybrid, San Mateo, CA, US; $166K \u2013 $249K.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "32ab6437a474",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "shield",
+  "title": "Senior Product Manager",
+  "url": "https://jobs.ashbyhq.com/shield/40e500b6-8239-49d0-b427-946cd22256cb",
+  "apply_url": "https://jobs.ashbyhq.com/shield/40e500b6-8239-49d0-b427-946cd22256cb/application",
+  "note": "Posted 2026-12-15 (ashby); Hybrid, San Mateo, CA, US; $140K \u2013 $190K.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "cf2852542c24",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "teamworks",
+  "title": "Senior Product Manager (Performance)",
+  "url": "https://jobs.ashbyhq.com/teamworks/06689074-a9e5-4c6d-8209-3bee15b936d0",
+  "apply_url": "https://jobs.ashbyhq.com/teamworks/06689074-a9e5-4c6d-8209-3bee15b936d0/application",
+  "note": "Posted 2026-12-15 (ashby); Remote, United States; $185K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "db80b64c5750",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "billiontoone",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/billiontoone/6852ee92-7caf-47ce-97cf-8dae5049625a",
+  "apply_url": "https://jobs.ashbyhq.com/billiontoone/6852ee92-7caf-47ce-97cf-8dae5049625a/application",
+  "note": "Posted 2026-12-15 (ashby); Menlo Park; pay not stated.  Source: hourly a1215v (kept-vs-rows).",
+  "id": "0c0b56a3b661",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Dev Technology Group, Inc.",
+  "title": "Senior Serverless Architect (AWS)",
+  "url": "https://jobicy.com/jobs/169183-senior-serverless-architect-aws",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-15 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found). Federal IT contractor: check the posting for a clearance / public-trust requirement before applying. Source: hourly a1215v (kept-vs-rows).",
+  "id": "9db392621f72",
+  "added": "2026-12-16T00:40:04Z",
+  "sent": []
  }
 ]
