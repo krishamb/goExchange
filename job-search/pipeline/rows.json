@@ -63329,5 +63329,113 @@
   "id": "cd0f653aeb82",
   "added": "2026-12-16T00:44:40Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Experian",
+  "title": "Director, Agentic AI Credit Risk Analytics",
+  "url": "https://jobs.smartrecruiters.com/Experian/744000166723409-director-agentic-ai-credit-risk-analytics",
+  "apply_url": "https://jobs.smartrecruiters.com/Experian/744000166723409-director-agentic-ai-credit-risk-analytics",
+  "note": "Posted 2026-12-11 (smartrecruiters); hybrid (SmartRecruiters hybrid flag, #LI-Hybrid), United States: sit in or near a collaboration hub; hubs include San Jose, CA and New York, NY (also Costa Mesa, Austin, Allen, Franklin, Schaumburg, Washington DC, Atlanta, Boston, Seattle); not stated. AI leadership at a consumer-credit data company: leads the team building an agentic-AI sandbox for credit-risk analytics (underwriting, account management, collections; cards and personal loans); hands-on coding plus people management; reports to the VP Analytics, Applied AI. Choose San Jose (Bay Area) or New York as the hub. 'Credit risk' sits outside the title's role part, so the title regex would drop it: kept by hand review because the role is AI engineering leadership. SmartRecruiters has no bot -> Apply Myself. Pick the San Jose hub when applying (SmartRecruiters rejects bot applications). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "15d1eee55a43",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "BNY",
+  "title": "Director, AI Hub Strategy Lead",
+  "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83206",
+  "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83206",
+  "note": "Posted 2026-12-14 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Posting body titles it Director, Enterprise AI Strategy (AI Hub): sets BNY's enterprise AI strategy, assesses frontier models / agentic systems and new AI products. Strategy rather than engineering: the dice lane on 2026-12-14 left it out as 'strategy'. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "969f552de939",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Citi",
+  "title": "Head of Treasury and FP&A Technology - Managing Director",
+  "url": "https://jobs.citi.com/job/new-york/head-of-treasury-and-fp-and-a-technology-managing-director/287/104638355792",
+  "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Treasury-and-FP-A-Technology---Managing-Director_261013773/apply",
+  "note": "Posted 2026-12-15 (workday); hybrid (Citi page: Job Type: Hybrid), New York, NY; $300,000 - $500,000. Managing Director: leads a 1,400-person technology organization with a $200M+ budget, covering Treasury (liquidity, funding, FTP, IRRBB, LCR/NSFR/2052a reporting) and FP&A technology; modernization using data, automation and AI. Req 261013773 on citi.wd5 (Workday bot). Not in rows.json (the Citi NY rows already there are different roles). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "d04f228af0b8",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "BNY",
+  "title": "Senior Director, Engineering Platform Leader",
+  "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/79992",
+  "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/79992",
+  "note": "Posted 2026-12-10 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Engineering leadership for BNY's Credit Services Platform: accountable for 30-50+ PODs, 500+ developers, platform tech strategy, delivery OKRs. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "d77808d38a11",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Visa",
+  "title": "Sr. Director, Global Acceptance Product & Strategy",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Sr-Director--Global-Acceptance-Product---Strategy_REF090346W",
+  "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Sr-Director--Global-Acceptance-Product---Strategy_REF090346W",
+  "note": "Posted 2026-12-02 (eFinancialCareers date; Visa's own date not seen, check on Workday) (workday); hybrid (Visa: at least 3 days in office), San Francisco, CA; $230,500 - $369,400. Payments product leadership: owns global acceptance strategy and products for sellers of all sizes, product management + go-to-market, leads a team. Found via eFinancialCareers id 25047555 (Workday link taken from that page). The posting says Visa takes applications until at least 2026-12-31. Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "41de6df42d1a",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Visa",
+  "title": "Director, Global B2B Payments",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Director--Global-B2B-Payments_REF090809W",
+  "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Director--Global-B2B-Payments_REF090809W",
+  "note": "Posted 2026-12-04 (eFinancialCareers date; Visa's own date not seen, check on Workday) (workday); hybrid (on site 3 days a week), San Francisco, CA (or Austin, TX; pick San Francisco); not shown in the eFinancialCareers copy (check Workday). Visa Commercial Solutions, Director of Global B2B Payments Product Management: owns net-new products that move ACH / check supplier payments onto card rails, plus pricing models for issuers and merchants. Found via eFinancialCareers id 25054986. Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "8de8d49fccdb",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "Moody's",
+  "title": "Senior Director - Platform Product Management",
+  "url": "https://careers.moodys.com/en/job/new-york/senior-director-platform-product-management/49841/104364907136",
+  "apply_url": "https://career8.successfactors.com/sfcareer/jobreqcareer?jobId=16246&company=MoodysProd",
+  "note": "Posted 2026-12-04 (successfactors); not stated on the posting (confirm hybrid before applying), New York, NY; $208,200 - $301,950. Platform product leadership at Moody's (ratings / risk data and analytics; the company is investing in AI). Date and pay come from Moody's own posting (JSON-LD). SuccessFactors apply, so Apply Myself. A prior lane saw it in the Moody's sitemap on 2026-12-14 but it is not in rows.json or reviewed_out.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "9276c5f88259",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "LSEG",
+  "title": "Product Director, Lipper",
+  "url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/USA-New-York-28-Liberty-Street/Product-Director--Lipper_R0125009",
+  "apply_url": "https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/USA-New-York-28-Liberty-Street/Product-Director--Lipper_R0125009",
+  "note": "Posted 2026-12-05 (eFinancialCareers date; check LSEG's date on Workday) (workday); not stated in the eFinancialCareers copy (confirm hybrid on Workday), New York, NY (28 Liberty Street); $167,000 - $278,300. Market-data vendor (London Stock Exchange Group). Leads Lipper (fund data, analytics and ratings) product strategy and roadmap across applications, feeds and APIs, and owns revenue, retention and pricing. Found via eFinancialCareers id 25058894. Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "f053b2b79007",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Jefferies",
+  "title": "Director, Swaps Lifecycle Development Lead",
+  "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5208",
+  "apply_url": "",
+  "note": "Posted 2026-12-13 (oracle); New York, NY; $225,000 - $275,000. finlead lane 20261216 (left for the main session): Director-titled development lead at an investment bank; New York workplace not stated on the posting, so confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "id": "fa3a3e499ba0",
+  "added": "2026-12-16T00:57:10Z",
+  "sent": []
  }
 ]
