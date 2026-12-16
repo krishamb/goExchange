@@ -973,3 +973,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   The 14-day posting window is the applicant's own rule (2026-12-08); asked whether to widen it to 30 days for today.
 - 2026-12-16 ~12:20 PM PT (applicant, answering "Widen the posting-date window from 14 to 30 days for today?"):
   "Keep 14 days". The 14-day employer-date window stays for every source, including the 200-a-day push.
+  Applicant-named company lists keep their standing exception: any open role that fits counts, whatever its posting date.
