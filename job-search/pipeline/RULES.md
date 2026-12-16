@@ -971,3 +971,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-16 (applicant ~11:30 AM PT): "Aggressively start applying today till 200 Jobs applied across NY, SF bay area.
   Fully Remote". Same location rules (New York hybrid any level, New York leadership on-site too, Bay Area, remote US).
   The 14-day posting window is the applicant's own rule (2026-12-08); asked whether to widen it to 30 days for today.
+- 2026-12-16 ~12:20 PM PT (applicant, answering "Widen the posting-date window from 14 to 30 days for today?"):
+  "Keep 14 days". The 14-day employer-date window stays for every source, including the 200-a-day push.
