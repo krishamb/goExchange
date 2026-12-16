@@ -65472,5 +65472,101 @@
   "added": "2026-12-16T16:36:12Z",
   "sent": [],
   "builtin_url": "https://www.builtinsf.com/job/sr-advisor-product-management-lillydirect-employee-experience/13624486"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "OpenZeppelin",
+  "title": "Senior Protocol Engineer - Midnight",
+  "url": "https://openzeppelin.com/careers/opening/?gh_jid=8236931003",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; pay not stated.  Source: hourly 1216j / h1216f (kept-vs-rows). | 2026-12-16: the Greenhouse bot filled the form but OpenZeppelin's 'What time zone do you legally reside in?' dropdown wouldn't take its answer; pick UTC-8 (Pacific) and submit on OpenZeppelin's page.",
+  "id": "409b09d74b01",
+  "added": "2026-12-16T17:34:50Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Toast",
+  "title": "Senior Engineering Manager, Core Segments",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8485098",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; pay not stated.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "c1d9499b88e1",
+  "added": "2026-12-16T17:34:50Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "braintrust",
+  "title": "Director of Engineering, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Braintrust/37f450b5-5327-4bb1-9ace-fe29d4dda77c",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/37f450b5-5327-4bb1-9ace-fe29d4dda77c/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "1950a073964e",
+  "added": "2026-12-16T17:34:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "nerdwallet",
+  "title": "Staff Software Engineer (Insurance Agency)",
+  "url": "https://jobs.ashbyhq.com/nerdwallet/4af517ca-349d-439f-af00-d57e5ebb8556",
+  "apply_url": "https://jobs.ashbyhq.com/nerdwallet/4af517ca-349d-439f-af00-d57e5ebb8556/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $152K \u2013 $282K \u2022 Offers Equity.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "ae4463b073fb",
+  "added": "2026-12-16T17:34:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "gen-digital",
+  "title": "Staff Engineer, Machine Learning Engineering",
+  "url": "https://jobs.ashbyhq.com/gen-digital/bab6ecc5-2f2f-4a65-b37d-836eb47b14b2",
+  "apply_url": "https://jobs.ashbyhq.com/gen-digital/bab6ecc5-2f2f-4a65-b37d-836eb47b14b2/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $210K \u2013 $240K \u2022 Offers Bonus.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "0fad040b1bbd",
+  "added": "2026-12-16T17:34:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "cmgx",
+  "title": "Engineering Manager",
+  "url": "https://jobs.lever.co/cmgx/f5ce78cf-cf84-470e-88f4-45b25844457a",
+  "apply_url": "https://jobs.lever.co/cmgx/f5ce78cf-cf84-470e-88f4-45b25844457a/apply",
+  "note": "Posted 2026-12-11 (lever); location as posted; $200000 - $220000.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "739aed6303b6",
+  "added": "2026-12-16T17:34:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "mednet",
+  "title": "VP of Engineering",
+  "url": "https://jobs.ashbyhq.com/mednet/5c3c0b0b-8cca-42b3-aa34-54785c596260",
+  "apply_url": "https://jobs.ashbyhq.com/mednet/5c3c0b0b-8cca-42b3-aa34-54785c596260/application",
+  "note": "Posted 2026-12-04 (ashby); location as posted; $200K \u2013 $325K \u2022 Offers Equity.  Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "e9b4006374c3",
+  "added": "2026-12-16T17:34:51Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Microsoft",
+  "title": "Senior Software Engineer (Azure HPC/AI networking and systems)",
+  "url": "https://builtin.com/job/senior-software-engineer/13627139",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); remote (USA); $119,800-$261,000. Azure HPC/AI team: networking and systems infrastructure for Azure's AI supercomputing clusters. Microsoft's careers site has no bot; apply from Built In or careers.microsoft.com. Source: hourly 1216j / h1216f (kept-vs-rows).",
+  "id": "8165982f47ef",
+  "added": "2026-12-16T17:34:52Z",
+  "sent": []
  }
 ]
