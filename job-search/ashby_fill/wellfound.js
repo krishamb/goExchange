@@ -6,7 +6,8 @@
  *    or technology domain, no excluded role, and the company gates from the pipeline (never-apply list, rejected or
  *    interviewing companies, 3 roles per company, one role per level, never the same role twice) - wf_data.js.
  *  - "Start" opens each queued job in turn and reads the page: closed, already applied, location (remote in the US or
- *    the SF Bay Area; no on-site / hybrid elsewhere, no Eastern-time-only remote), pay (stated maximum >= $180K), job
+ *    the SF Bay Area; New York hybrid, or New York in office for leadership titles; no on-site / hybrid elsewhere,
+ *    no Eastern-time-only remote), pay (stated maximum >= $180K), job
  *    type (full time). A fit gets Apply, the note to the hiring contact, the other questions answered with the same
  *    rules as the rest of the filler (generic.js), and is sent only when nothing required is left. A CAPTCHA or human
  *    check pauses the run for the applicant. 25-55 s between applications, at most 40 per run (Settings).
@@ -176,6 +177,8 @@ function placeWhy(p) {
   const where = `${p.loc} ${p.head}`;
   const pol = (p.pol || '').toLowerCase();
   if (RX.BAY.test(where)) return '';
+  // 2026-12-16 (applicant: "Go for both NY and SF roles"): New York hybrid counts at any level; New York in office counts for leadership titles
+  if (/new york|\bnyc\b|brooklyn|manhattan/i.test(where) && (/hybrid/.test(pol) || (RX.NY_LEAD && RX.NY_LEAD.test(p.title || '')))) return '';
   if (/in office|hybrid/.test(pol)) return `${p.pol} outside the Bay Area${p.loc ? ' (' + p.loc.slice(0, 60) + ')' : ''}`;
   const remote = /remote/.test(pol) || (!pol && /\bremote\b/i.test(p.head));
   if (!remote) return 'location unclear - check it yourself';
@@ -399,7 +402,7 @@ function ui() {
     if (run && run.pending && run.pending.length) btns.push([`Start (${run.pending.length})`, startRun, true]);
     else if (q.length && run && !run.finished) btns.push([`Start (${q.length})`, startRun, true]);
     if (!list && !(run && run.running)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Open a Wellfound job list (jobs home or a search), then press "Collect this page".');
-    else if (list && !(run && (run.pending || []).length)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Set your Wellfound search (CTO / VP / Head / Director of Engineering; Remote US or SF Bay Area), then press "Collect this page". Collect several searches before Start if you like.');
+    else if (list && !(run && (run.pending || []).length)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Set your Wellfound search (CTO / VP / Head / Director, Staff / Principal / Senior engineering and product; Remote US, SF Bay Area or New York), then press "Collect this page". Collect several searches before Start if you like.');
   }
   if (run && Object.keys(run.results || {}).length) {
     btns.push(['Copy summary', () => { try { navigator.clipboard.writeText(summaryText(getRun())); status('Summary copied: paste it to Claude.'); } catch (e) { status('Copy failed: use Download log.'); } }]);

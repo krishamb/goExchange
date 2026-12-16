@@ -12,9 +12,8 @@ import gates as g
 
 src = open(os.path.join(HERE, "harvest.py")).read()
 rx = {}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "STAFF"):
-    line = re.search(rf"^{nm} = re\.compile\((.*)\)$", src, re.M).group(1)
-    m = re.match(r'(r?"(?:[^"\\]|\\.)*")\s*(,\s*re\.I)?\s*$', line)
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "STAFF", "NY_LEAD"):   # 2026-12-16: NY_LEAD for New York leadership on-site
+    m = re.search(rf'^{nm} = re\.compile\((r?"(?:[^"\\]|\\.)*")\s*(,\s*re\.I)?\s*\)', src, re.M)   # 2026-12-16: tolerate a trailing comment after the call (LEVEL has one)
     rx[nm] = {"src": ast.literal_eval(m.group(1)), "i": bool(m.group(2))}
 bsrc = open(os.path.join(HERE, "builtin.py")).read()
 lead = re.search(r'^LEAD = re\.compile\((r"[^"]*")', bsrc, re.M).group(1)
