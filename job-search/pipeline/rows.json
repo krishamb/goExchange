@@ -54873,7 +54873,7 @@
   "title": "Senior Product Manager, AI",
   "url": "https://servicetrade.com/company/careers/careers-posting/8231704003?gh_jid=8231704003",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (greenhouse); Remote; pay not stated. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed). | bot 2026-12-13: asks your desired compensation, which only you can answer",
+  "note": "Posted 2026-12-10 (greenhouse); Remote; pay not stated. Greenhouse sweep h1213a; remote (region unstated) Source: greenhouse sweep h1213a (reviewed). | bot 2026-12-13: asks your desired compensation, which only you can answer | 2026-12-16: the bot fills everything except the 'desired compensation' dropdown, which won't take a value from the bot; pick $200K+ (your range is $250K-$325K) and submit",
   "id": "5cfed035f934",
   "added": "2026-12-13T08:57:22Z",
   "sent": [
@@ -66513,6 +66513,42 @@
   "note": "Posted 2026-10-07 (greenhouse); New York, NY (hybrid: Built In NYC lists Current's New York roles as hybrid; the posting text is silent); $170,000 - $250,000. Senior backend engineer on payment processing across multiple rails; 5+ yrs, JVM backend. Different from the applied Senior SWE, Applied Machine Learning. Greenhouse first_published 2026-10-07T17:31Z; listed 19:30Z Dec 16. Current is a fintech, not an FDIC-insured bank (Cross River Bank partner); ledger: 4 applications (2 inside 45 days). Applicant-named digital-banking list (any posting age counts while open). Source: digital banking list (applicant 12-16).",
   "id": "a894e35bee44",
   "added": "2026-12-16T20:55:07Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Wordly",
+  "title": "Senior Backend Engineer - Node.js",
+  "url": "https://builtin.com/job/senior-backend-engineer-node-js/13659340",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (builtin); CAN / BRA / ARG / USA / CAN / BRA / ARG / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
+  "id": "468a1847f1b9",
+  "added": "2026-12-16T21:36:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Claroty",
+  "title": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
+  "url": "https://builtin.com/job/senior-backend-engineer-python-us-public-sector-us-citizenship-required/13659152",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (builtin); USA / USA; 180000-200000. Built In shows 2026-12-16; find the employer's own posting and check its date. US public-sector team; US citizenship required. Source: builtin bi1216n (employer page not found).",
+  "id": "2f1df2cae480",
+  "added": "2026-12-16T21:36:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "TrueCommerce",
+  "title": "Forward Deployed Engineer Lead",
+  "url": "https://builtin.com/job/forward-deployed-engineer-lead/13657508",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (builtin); USA / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
+  "id": "13ae9dd8ae5c",
+  "added": "2026-12-16T21:36:55Z",
   "sent": []
  }
 ]
