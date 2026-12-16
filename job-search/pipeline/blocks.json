@@ -677,11 +677,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "wefunder.com": {
-  "until": 1797279933.0055718,
+  "until": 1797454689.4015002,
   "code": 403,
-  "at": "2026-12-14T01:57:15Z",
-  "note": "startups lane 20261214a: refused http://wefunder.com/careers",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-16T19:58:09Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (http://wefunder.com/careers); one-hour pause"
  },
  "www.vectorshift.ai": {
   "until": 1797279933.0055718,
@@ -1224,5 +1223,197 @@
   "code": 403,
   "at": "2026-12-16T19:48:23Z",
   "note": "remote lane 20261216e: 403 on https://www.cendyn.com/careers (one-hour pause)"
+ },
+ "firstmark.com": {
+  "until": 1797454297.9664874,
+  "code": 403,
+  "at": "2026-12-16T19:51:37Z",
+  "note": "nyc lane 20261216e: 403 on https://firstmark.com/portfolio/ (one-hour pause)"
+ },
+ "matcha.fm": {
+  "until": 1797454363.630279,
+  "code": 429,
+  "at": "2026-12-16T19:52:43Z",
+  "note": "remote lane 20261216e: 429 on https://matcha.fm/robots.txt (one-hour pause)"
+ },
+ "www.axial.net": {
+  "until": 1797454374.257284,
+  "code": 403,
+  "at": "2026-12-16T19:52:54Z",
+  "note": "nyc lane 20261216e: 403 on https://www.axial.net/careers (one-hour pause)"
+ },
+ "www.getconfide.com": {
+  "until": 1797454398.4208503,
+  "code": 403,
+  "at": "2026-12-16T19:53:18Z",
+  "note": "nyc lane 20261216e: 403 on https://www.getconfide.com/careers (one-hour pause)"
+ },
+ "www.farther.com": {
+  "until": 1797454403.370046,
+  "code": 429,
+  "at": "2026-12-16T19:53:23Z",
+  "note": "nyc lane 20261216e: 429 on https://www.farther.com/careers (one-hour pause)"
+ },
+ "www.finicity.com": {
+  "until": 1797454489.1874194,
+  "code": 403,
+  "at": "2026-12-16T19:54:49Z",
+  "note": "remote lane 20261216e: 403 on https://www.finicity.com/careers (one-hour pause)"
+ },
+ "www.clio.com": {
+  "until": 1797454493.6991355,
+  "code": 403,
+  "at": "2026-12-16T19:54:53Z",
+  "note": "remote lane 20261216e: 403 on https://www.clio.com/careers (one-hour pause)"
+ },
+ "www.sirion.ai": {
+  "until": 1797454494.0457366,
+  "code": 403,
+  "at": "2026-12-16T19:54:54Z",
+  "note": "remote lane 20261216e: 403 on https://www.sirion.ai/careers (one-hour pause)"
+ },
+ "www.agilitypr.com": {
+  "until": 1797454569.8565953,
+  "code": 403,
+  "at": "2026-12-16T19:56:09Z",
+  "note": "remote lane 20261216e: 403 on https://www.agilitypr.com/careers (one-hour pause)"
+ },
+ "www.edmunds.com": {
+  "until": 1797454570.450056,
+  "code": 403,
+  "at": "2026-12-16T19:56:10Z",
+  "note": "remote lane 20261216e: 403 on https://www.edmunds.com/careers (one-hour pause)"
+ },
+ "devrev.ai": {
+  "until": 1797454570.7743304,
+  "code": 429,
+  "at": "2026-12-16T19:56:10Z",
+  "note": "remote lane 20261216e: 429 on https://devrev.ai/careers (one-hour pause)"
+ },
+ "woliba.io": {
+  "until": 1797454574.3479412,
+  "code": 403,
+  "at": "2026-12-16T19:56:14Z",
+  "note": "remote lane 20261216e: 403 on https://woliba.io/careers (one-hour pause)"
+ },
+ "www.furnishedfinder.com": {
+  "until": 1797454576.0171654,
+  "code": 403,
+  "at": "2026-12-16T19:56:16Z",
+  "note": "remote lane 20261216e: 403 on https://www.furnishedfinder.com/careers (one-hour pause)"
+ },
+ "www.8x8.com": {
+  "until": 1797454676.0827115,
+  "code": 429,
+  "at": "2026-12-16T19:57:56Z",
+  "note": "remote lane 20261216e: 429 on https://www.8x8.com/careers (one-hour pause)"
+ },
+ "armorgames.com": {
+  "until": 1797454676.7405193,
+  "code": 403,
+  "at": "2026-12-16T19:57:56Z",
+  "note": "remote lane 20261216e: 403 on https://armorgames.com/careers (one-hour pause)"
+ },
+ "www.buildzoom.com": {
+  "until": 1797454679.4188533,
+  "code": 403,
+  "at": "2026-12-16T19:57:59Z",
+  "note": "remote lane 20261216e: 403 on https://www.buildzoom.com/careers (one-hour pause)"
+ },
+ "www.campaignmonitor.com": {
+  "until": 1797454680.1431015,
+  "code": 403,
+  "at": "2026-12-16T19:58:00Z",
+  "note": "remote lane 20261216e: 403 on https://www.campaignmonitor.com/careers (one-hour pause)"
+ },
+ "www.chess.com": {
+  "until": 1797454681.050665,
+  "code": 403,
+  "at": "2026-12-16T19:58:01Z",
+  "note": "remote lane 20261216e: 403 on https://www.chess.com/careers (one-hour pause)"
+ },
+ "civicactions.com": {
+  "until": 1797454681.2071433,
+  "code": 403,
+  "at": "2026-12-16T19:58:01Z",
+  "note": "remote lane 20261216e: 403 on https://civicactions.com/careers (one-hour pause)"
+ },
+ "www.convert.com": {
+  "until": 1797454683.0297058,
+  "code": 403,
+  "at": "2026-12-16T19:58:03Z",
+  "note": "remote lane 20261216e: 403 on https://www.convert.com/careers (one-hour pause)"
+ },
+ "creativemarket.com": {
+  "until": 1797454683.546324,
+  "code": 403,
+  "at": "2026-12-16T19:58:03Z",
+  "note": "remote lane 20261216e: 403 on https://creativemarket.com/careers (one-hour pause)"
+ },
+ "d2iq.com": {
+  "until": 1797454685.0127575,
+  "code": 403,
+  "at": "2026-12-16T19:58:05Z",
+  "note": "remote lane 20261216e: 403 on https://d2iq.com/careers (one-hour pause)"
+ },
+ "dutchie.com": {
+  "until": 1797454686.243125,
+  "code": 403,
+  "at": "2026-12-16T19:58:06Z",
+  "note": "remote lane 20261216e: 403 on https://dutchie.com/careers (one-hour pause)"
+ },
+ "www.fandom.com": {
+  "until": 1797454687.0481987,
+  "code": 403,
+  "at": "2026-12-16T19:58:07Z",
+  "note": "remote lane 20261216e: 403 on https://www.fandom.com/careers (one-hour pause)"
+ },
+ "www.flightradar24.com": {
+  "until": 1797454687.3462577,
+  "code": 403,
+  "at": "2026-12-16T19:58:07Z",
+  "note": "remote lane 20261216e: 403 on https://www.flightradar24.com/careers (one-hour pause)"
+ },
+ "frame.work": {
+  "until": 1797454688.8420424,
+  "code": 403,
+  "at": "2026-12-16T19:58:08Z",
+  "note": "remote lane 20261216e: 403 on https://frame.work/careers (one-hour pause)"
+ },
+ "freshysites.com": {
+  "until": 1797454688.9004977,
+  "code": 403,
+  "at": "2026-12-16T19:58:08Z",
+  "note": "remote lane 20261216e: 403 on https://freshysites.com/careers (one-hour pause)"
+ },
+ "gmb.io": {
+  "until": 1797454690.0945556,
+  "code": 403,
+  "at": "2026-12-16T19:58:10Z",
+  "note": "remote lane 20261216e: 403 on https://gmb.io/careers (one-hour pause)"
+ },
+ "impala.travel": {
+  "until": 1797454693.9408898,
+  "code": 403,
+  "at": "2026-12-16T19:58:13Z",
+  "note": "remote lane 20261216e: 403 on https://impala.travel/careers (one-hour pause)"
+ },
+ "jell.com": {
+  "until": 1797454697.2236998,
+  "code": 429,
+  "at": "2026-12-16T19:58:17Z",
+  "note": "remote lane 20261216e: 429 on https://jell.com/careers (one-hour pause)"
+ },
+ "www.namecheap.com": {
+  "until": 1797454705.0776107,
+  "code": 403,
+  "at": "2026-12-16T19:58:25Z",
+  "note": "remote lane 20261216e: 403 on https://www.namecheap.com/careers (one-hour pause)"
+ },
+ "nationbuilder.com": {
+  "until": 1797454705.429729,
+  "code": 403,
+  "at": "2026-12-16T19:58:25Z",
+  "note": "remote lane 20261216e: 403 on https://nationbuilder.com/careers (one-hour pause)"
  }
 }

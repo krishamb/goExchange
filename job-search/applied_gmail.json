@@ -7578,14 +7578,16 @@
     "2026-10-09",
     "2026-10-15",
     "2026-12-10",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Director, Product Software Architecture and Eng",
     "Vice President, Product Architecture & Security Platforms",
     "Staff Engineer, Product Software",
-    "Senior Director Applied Machine Learning"
+    "Senior Director Applied Machine Learning",
+    "Principal Engineer, Product Software"
    ],
    "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward | 2026-12-14: Equinix turned down: Senior Director Applied Machine Learning.",
    "rejected_roles": [
@@ -18110,13 +18112,15 @@
     "2026-10-02",
     "2026-10-16",
     "2026-12-03",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Sr. Software Engineer",
     "Senior Manager, Infrastructure",
-    "Senior Software Engineer, Fullstack (Ruby on Rails)"
+    "Senior Software Engineer, Fullstack (Ruby on Rails)",
+    "Senior Product Manager, Advocate"
    ],
    "status": "rejected 2026-11-18 (Sr. Software Engineer): Greenhouse email: not moving forward; rejected 2026-12-14 (Senior Manager, Infrastructure): Rightway via Greenhouse, not moving forward"
   },
