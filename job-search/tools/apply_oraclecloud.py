@@ -995,7 +995,7 @@ async def run_one(br, item):
             job.report["result"] = "NOT SUBMITTED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above)"; return job.report
         if JUNIOR_LEVEL.search(item.get("title", "") or ""):
             job.report["result"] = "NOT SUBMITTED: explicit junior level in the title (I-IV / L1-L4)"; return job.report
-        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""))
+        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""), item.get("title", ""))
         if _lb and "location" not in _ov:
             job.report["result"] = "NOT SUBMITTED: " + _lb; return job.report
         ctx = await br.new_context(user_agent=UA, viewport={"width": 1280, "height": 1800}, locale="en-US", timezone_id="America/Los_Angeles",

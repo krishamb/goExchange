@@ -989,7 +989,7 @@ async def run_one(br, item):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report
         if JUNIOR_LEVEL.search(item.get("title", "") or ""):
             job.report["result"] = "NOT SUBMITTED: explicit junior level in the title (I-IV / L1-L4)"; return job.report
-        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""))
+        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""), item.get("title", ""))
         if _lb:
             job.report["result"] = "NOT SUBMITTED: location (" + _lb + ")"; return job.report
         verdict, why = location_gate(item)
@@ -1097,7 +1097,7 @@ async def main():
     q = [x for x in q if (x.get("ats") or ATS) == ATS]
     if "--locations" in sys.argv:
         for it in q:
-            lb = location_block(it.get("company", ""), it.get("url", ""), it.get("loc", ""), it.get("where", ""))
+            lb = location_block(it.get("company", ""), it.get("url", ""), it.get("loc", ""), it.get("where", ""), it.get("title", ""))
             v, why = ("out", lb) if lb else location_gate(it)
             print(json.dumps({"tag": it.get("tag"), "company": it.get("company"), "title": it.get("title"), "loc": it.get("loc"), "where": it.get("where"), "url": it.get("url"), "verdict": v, "reason": why}), flush=True)
         return

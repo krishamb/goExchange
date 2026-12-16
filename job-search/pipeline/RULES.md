@@ -922,3 +922,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and 12 Lever boards added (VC lane + moved-boards lane). Greenhouse EU boards (tavily, prolific) are not readable by the US API.
 - 2026-12-15: an agent's 406 from job-boards.greenhouse.io paused that host; tools/apply.py does not read blocks.json, so check
   blocks.json before launching a Greenhouse bot batch (Databricks and PayNearMe failed with ERR_HTTP_RESPONSE_CODE_FAILURE).
+
+- 2026-12-16 ~00:07Z (applicant, Dec 15 ~4:07 PM PT): "I told you NY Hybrid is fine for all CTO, Head of Eng, Executive, CIO,
+  VP of Engineering, Director, Senior Director Type Roles". This answers the investment-bank question pending since 2026-12-12:
+  * New York HYBRID counts for CTO / CIO / Chief / Head of / executive (SVP, EVP, Managing Director, Executive Director) /
+    VP of Engineering (or Technology, Product, AI, Data, Platform) / Director / Senior Director roles at ANY company, banks,
+    investment banks, broker-dealers and exchanges included. New York fully on-site still stays out; New Jersey stays out.
+  * tools/apply.py location_block (shared by apply_workday / apply_oraclecloud / apply_jobvite) now takes the job title and lets
+    IB_CO New York rows through when IB_NY_LEAD matches the title. A bank's plain "Vice President" corporate title on an
+    individual-contributor role (e.g. "Senior Forward Deployed Engineer, Rates, Vice President", "Apps Dev Tech Lead Analyst -
+    VP", Barclays "VP - Payment Product Manager") is NOT one of these and stays blocked at banks in New York.
+  * Non-bank financial firms: the same leadership list in New York hybrid (the earlier "Director+ only" rule, now spelled out).
+  * Re-routed: Citi x5 New York hybrid leadership rows (Head of Experience Architecture & Engineering, Apps Dev Senior Group
+    Manager C15, AI Product Strategy Director, Technology Lead SVP, Director PM FX Payments) -> Workday bot batch 1215f.

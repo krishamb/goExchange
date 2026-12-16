@@ -1470,7 +1470,7 @@ async def run_one(ctx, item, s):
             _rem, _wt = wd_remote_check(job.url)
             if _rem is False:
                 job.report["result"] = "NOT SUBMITTED: listed as remote but the posting is " + _wt; return job.report
-        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""))
+        _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""), item.get("title", ""))
         if _lb:
             job.report["result"] = "NOT SUBMITTED: " + _lb; return job.report
         await page.goto(job.url, wait_until="domcontentloaded", timeout=60000); await page.wait_for_timeout(4000)

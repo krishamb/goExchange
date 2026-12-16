@@ -1967,7 +1967,8 @@ MIN_LEVEL_BELOW=re.compile(r"^(?!(?=.*\b(?:ai|a\.i\.|artificial intelligence|gen
 NJ_LOC=re.compile(r"\bNJ\b|new[ -]jersey|jersey[ -]city|hoboken|newark|iselin|princeton|parsippany|berkeley[ -]heights|basking[ -]ridge|weehawken|secaucus|morristown|whippany|piscataway|holmdel|bridgewater",re.I)
 NY_LOC=re.compile(r"new[ -]york|\bnyc\b|\bny\b|manhattan|brooklyn|white plains|rye brook",re.I)
 IB_CO=re.compile(r"\bciti(group|bank)?\b|j\.?\s?p\.?\s?morgan|jpmc|\bchase\b|goldman|bank of america|\bbofa\b|merrill|barclays|deutsche|\bubs\b|credit suisse|jefferies|evercore|lazard|moelis|\bpjt\b|houlihan|\brbc\b|\bbmo\b|td securities|wells[ _-]?fargo|\bbny\b|bank of new york|nomura|mizuho|\bhsbc\b|soci[eé]t[eé] g[eé]n[eé]rale|\bbnp\b|macquarie|piper sandler|raymond james|stifel|cowen|guggenheim|perella|centerview|state street|northern trust",re.I)
-def location_block(company, url="", loc="", where=""):
+IB_NY_LEAD=re.compile(r"\b(chief|cto|cio|ciso|head of|director|senior vice president|svp|evp|executive vice president|managing director|executive director|group manager|c1[5-9])\b|\b(vp|vice president)\s*(,|of|-|–|:)?\s*(of\s+)?(engineering|technology|software|product|ai|artificial intelligence|data|platform|architecture|infrastructure)\b",re.I)   # applicant 2026-12-16: "NY Hybrid is fine for all CTO, Head of Eng, Executive, CIO, VP of Engineering, Director, Senior Director Type Roles" (a bank's plain "Vice President" corporate title on an individual-contributor role is not one of these)
+def location_block(company, url="", loc="", where="", title=""):
     if re.match(r"\s*(remote|bay)\b", where or "", re.I): return None   # 2026-11-06: the screen's location class ('remote - ...', 'bay - ...') wins over state lists quoted in its evidence (NinjaOne: remote in 19 states incl. CA and NJ, 'hybrid option' in Austin / Tampa)
     m=re.search(r"/job/([^/]+)/",url or "")
     txt=(loc or where or "").strip()
@@ -1977,6 +1978,7 @@ def location_block(company, url="", loc="", where=""):
     alltext=" ".join([url or "",loc or "",where or ""])
     if re.search(r"\bremote\b",primary+" "+alltext,re.I) and not re.search(r"hybrid|on-?site|in[- ]office",alltext,re.I): return None   # fully remote, even when an NJ/NY city is listed
     if NJ_LOC.search(primary): return "New Jersey hybrid/on-site role (applicant: never)"
+    if IB_CO.search(company or "") and IB_NY_LEAD.search(title or "") and not NJ_LOC.search(primary) and not re.search(r"fully on-?site|100% on-?site|5 days (a|per) week in", alltext, re.I): return None   # applicant 2026-12-16: NY hybrid is fine at banks for CTO / CIO / Head of / executive / VP of Engineering / Director / Senior Director roles
     if IB_CO.search(company or "") and (NY_LOC.search(primary) or NJ_LOC.search(primary) or (not primary.strip() and (where or "").strip().lower()=="nyc")): return "investment bank with on-site presence in New York (applicant: never)"
     return None
 # one company behind two Greenhouse board names (found from the security-code e-mail's company name)
@@ -2184,7 +2186,7 @@ async def run():
             if JUNIOR_LEVEL.search(str(job.get("title") or "")):
                 r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":"SKIPPED: explicit junior level in the title (I-IV / L1-L4); the applicant applies to level 5 and above","unanswered":[],"errors":[]}
                 print(json.dumps(r),flush=True); continue
-            _lb=location_block(job.get("company") or job.get("tag","").split("_")[0],job.get("url",""),job.get("loc",""),job.get("where",""))
+            _lb=location_block(job.get("company") or job.get("tag","").split("_")[0],job.get("url",""),job.get("loc",""),job.get("where",""),job.get("title",""))
             if _lb:
                 r={"ats":job["ats"],"url":job["url"],"tag":job["tag"],"submitted":False,"result":"SKIPPED: "+_lb,"unanswered":[],"errors":[]}
                 print(json.dumps(r),flush=True); continue
