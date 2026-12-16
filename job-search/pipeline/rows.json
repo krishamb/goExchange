@@ -65590,7 +65590,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly a1216k (kept-vs-rows).",
   "id": "3c1bd939dc9e",
   "added": "2026-12-16T18:34:52Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1926Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65602,7 +65604,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly a1216k (kept-vs-rows).",
   "id": "b0e390e21925",
   "added": "2026-12-16T18:34:52Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1926Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65614,7 +65618,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $400K \u2013 $500K.  Source: hourly a1216k (kept-vs-rows).",
   "id": "8a083bad5da6",
   "added": "2026-12-16T18:34:52Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1926Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65626,7 +65632,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $180K \u2013 $221K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role.  Source: hourly a1216k (kept-vs-rows).",
   "id": "768e2dc3d39d",
   "added": "2026-12-16T18:34:52Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1926Z_WIN.html"
+  ]
  },
  {
   "route": "bot_hold",
@@ -65635,10 +65643,11 @@
   "title": "Manager, Software Engineering CRM MarTech",
   "url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Manager--Software-Engineering-CRM-MarTech_R26743",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Remote (US) (posting: 'This position is fully remote'; Dice lists Illinois); not stated. Engineering manager (people leader) for the Customer 360 platform: customer identity resolution, unified profiles, consent and preferences, audience building and the promotions engine (APIs, event-driven integrations, Pub/Sub, Kafka, BigQuery); 10+ yrs incl. 3+ in engineering management. Workday req R26743 (link from Dice's apply data; not opened: no Workday requests today). Posted = Dice's date 2026-12-16T16:00Z (employer date not checked). CHECK FIRST: the sister role on the same team, Lead Software Engineer, Customer Identity & 360 (R26745), was dropped 2026-12-14 because its Workday location is 'Remote - Illinois' (remote limited to one state); drop this one too if Workday shows the same. Crate and Barrel's Workday form stopped at an authorization statement on 2026-12-12 (Developer Platform role). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d.",
+  "note": "Posted 2026-12-16 (workday); Remote (US) (posting: 'This position is fully remote'; Dice lists Illinois); not stated. Engineering manager (people leader) for the Customer 360 platform: customer identity resolution, unified profiles, consent and preferences, audience building and the promotions engine (APIs, event-driven integrations, Pub/Sub, Kafka, BigQuery); 10+ yrs incl. 3+ in engineering management. Workday req R26743 (link from Dice's apply data; not opened: no Workday requests today). Posted = Dice's date 2026-12-16T16:00Z (employer date not checked). CHECK FIRST: the sister role on the same team, Lead Software Engineer, Customer Identity & 360 (R26745), was dropped 2026-12-14 because its Workday location is 'Remote - Illinois' (remote limited to one state); drop this one too if Workday shows the same. Crate and Barrel's Workday form stopped at an authorization statement on 2026-12-12 (Developer Platform role). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d. | 2026-12-16: Workday lists it as Remote - Illinois (state-limited remote), out",
   "id": "8df879e4fd5a",
   "added": "2026-12-16T19:13:53Z",
-  "sent": []
+  "sent": [],
+  "dropped": true
  },
  {
   "route": "bot_hold",
@@ -65698,6 +65707,116 @@
   "note": "Posted 2026-12-14 (workday); Sunnyvale, CA (Dice On-Site; Bay Area); $183,000 - $290,400. Unleveled title kept under the Bay Area rule (pay max $290,400 >= $180K; 8+ yrs plus 3+ yrs technical leadership); Fiserv's only unleveled engineering role on file. Canonical data models, entity resolution, lineage and integration across enterprise systems; retrieval / context pipelines for AI agents; CDC and streaming. Employer date from careers.fiserv.com (postedDate 2026-12-14, created 2026-12-09); Workday req R-10408538 (Workday link from Fiserv's careers site; Workday not opened today). Dice listed it through eFinancialCareers (id 25085762). Fiserv's AI - Identity and Access Management role is already reviewed out (security-only). Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261216d.",
   "id": "7fd087bac0dc",
   "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "own site (exponentfi.com careers form; json-ld jobposting)",
+  "company": "Exponent",
+  "title": "Chief Technology Officer",
+  "url": "https://exponentfi.com/careers#chief-technology-officer",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (own site (exponentfi.com careers form; json-ld jobposting)); New York, NY (hybrid, Flatiron office); $240,000 - $260,000. Employer date 2026-12-15 (JSON-LD datePosted on exponentfi.com/careers). Fintech for franchise / multi-unit restaurant operators (charge cards, loans, AI accountant). Reports to the CEO; 10+ yrs engineering, 5+ yrs leading engineering leaders, prior CTO / VP Eng / head of eng, fintech or accounting-software experience. New York HYBRID leadership (CTO) counts under the 2026-12-15/16 rules (financial firms included for leadership titles). Found via the employer's own HN 'Who is hiring' (Dec 2026) post of 2026-12-16; no ATS board (custom form on the employer site), so not one-click. Gate ok (0 prior). Source: ashlev lane 20261216d.",
+  "id": "1c19a2a7d496",
+  "added": "2026-12-16T19:25:44Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Schemata",
+  "title": "Full Stack Engineer, Product",
+  "url": "https://jobs.ashbyhq.com/Schemata/f3dc619b-c4b0-4f9a-9eed-54ed59876c47",
+  "apply_url": "https://jobs.ashbyhq.com/Schemata/f3dc619b-c4b0-4f9a-9eed-54ed59876c47/application",
+  "note": "Posted 2026-12-03 (ashby); San Francisco, CA (hybrid); $147K - $243K + equity. Ashby publishedAt 2026-12-03. Unleveled title kept under the Bay Area rule (stated pay max $243K >= $180K); the only unleveled role for this company. Spatial-AI maintenance assistant (Scout) for defense / industrial frontline technicians; no clearance asked (ATO / CMMC / FedRAMP only a nice-to-have). TypeScript / React / Next.js + Python FastAPI / PostgreSQL, owns features end to end. New board (Schemata, not in boards.json; found via web search). Gate ok (0 prior). Source: ashlev lane 20261216d.",
+  "id": "1b927c43272c",
+  "added": "2026-12-16T19:25:44Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1926Z_WIN.html"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "disneycareers",
+  "company": "Disney",
+  "title": "SVP, Media Engineering",
+  "url": "https://join.disneycareers.com/global/en/job/10166611",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (Disney careers site postedDate / dateCreated 2026-12-04T20:40Z; requisition 10166611) (disneycareers); San Francisco, CA / Seattle, WA / New York, NY / Glendale, CA (multi-location; work schedule not stated). San Francisco counts as Bay Area; New York counts as a leadership title (SVP).; $365,800 - $502,900 a year (stated for San Francisco and Seattle). Disney Entertainment & ESPN Product & Technology (management level E3 - Executive): leads the streaming media-engineering organization end to end: media supply chain, media architecture and platform strategy, encoding / packaging, CDN, player and media-metadata systems for live and on-demand streaming at large scale; manages global teams and negotiates technology agreements. Asks for 18+ years in large-scale media / streaming or distributed systems with deep ABR / encoding / CDN / player expertise (the streaming-media depth is the applicant's fit call). Disney's job data names its ATS as Workday (WORKDAY_JSON_FILEFEED); the careers page applies through Disney's own apply flow (externalApply false), and the myworkdayjobs link was not read today (Workday paused until 19:30Z and off limits for lanes): resolve the disney.wd5.myworkdayjobs.com posting for req 10166611 before a Workday batch, else Apply Myself from this page. Disney load: 3 prior roles in the ledger (Sr Principal Software Engineer, Sr Data Engineer; two rejections, different roles), 0 listed rows. gates.allow OK (ok (no cap / level rule this run, 3 prior)). Leadership lane 2026-12-16d. Source: Disney careers (Phenom) public search API, sorted by posting date. | 2026-12-16: Disney's careers site doesn't expose the Workday link and Workday's job search keeps refusing, so apply from Disney's page. The posting asks 18+ years in large-scale streaming media (encoding, CDN, player tech). Source: leadership lane 20261216d.",
+  "id": "855b448df013",
+  "added": "2026-12-16T19:32:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "vclusterlabs",
+  "title": "Engineering Manager (vMetal)",
+  "url": "https://jobs.ashbyhq.com/vClusterLabs/3b3f4dc5-cd2c-400e-9a38-347adcde2af6",
+  "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/3b3f4dc5-cd2c-400e-9a38-347adcde2af6/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $190K \u2013 $230K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Multiple Ranges.  Source: hourly a1216l (kept-vs-rows).",
+  "id": "8efc23838588",
+  "added": "2026-12-16T19:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "anrok",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d",
+  "apply_url": "https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $165K \u2013 $250K \u2022 Offers Equity.  Source: hourly a1216l (kept-vs-rows).",
+  "id": "938d0be85995",
+  "added": "2026-12-16T19:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "snowflake",
+  "title": "Senior Manager, Data Engineering",
+  "url": "https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $250K \u2013 $359.3K.  Source: hourly a1216l (kept-vs-rows).",
+  "id": "933dfcb83650",
+  "added": "2026-12-16T19:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "sovra",
+  "title": "Principal Product Manager",
+  "url": "https://jobs.ashbyhq.com/sovra/be97137f-6d97-4926-ba6f-c60890097a97",
+  "apply_url": "https://jobs.ashbyhq.com/sovra/be97137f-6d97-4926-ba6f-c60890097a97/application",
+  "note": "Posted 2026-11-24 (ashby); location as posted; pay not stated.  Source: hourly a1216l (kept-vs-rows).",
+  "id": "22eceecd7e5b",
+  "added": "2026-12-16T19:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "trailhq",
+  "title": "Member of Technical Staff",
+  "url": "https://jobs.ashbyhq.com/trailhq/8d738861-760e-4a11-8545-49aefbe8cf3e",
+  "apply_url": "https://jobs.ashbyhq.com/trailhq/8d738861-760e-4a11-8545-49aefbe8cf3e/application",
+  "note": "Posted 2026-11-23 (ashby); location as posted; pay not stated.  Source: hourly a1216l (kept-vs-rows).",
+  "id": "8340c9830b4e",
+  "added": "2026-12-16T19:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Collaboration.Ai",
+  "title": "Senior Software Engineer",
+  "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Source: feeds fd1216l (kept-vs-rows).",
+  "id": "70a3e19831e3",
+  "added": "2026-12-16T19:34:42Z",
   "sent": []
  }
 ]

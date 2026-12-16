@@ -247,7 +247,7 @@
  },
  "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
   "company": "Applied",
-  "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
+  "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
  },
@@ -919,7 +919,7 @@
  },
  "https://builtin.com/job/senior-product-manager-enterprise-data-platform/13618239": {
   "company": "Providge Consulting",
-  "title": "Senior Product Manager – Enterprise Data Platform",
+  "title": "Senior Product Manager \u2013 Enterprise Data Platform",
   "at": "2026-12-16",
   "why": "consulting / staffing firm (Washington, DC)"
  },
@@ -1096,5 +1096,83 @@
   "title": "Senior Product Manager - Patient Experience",
   "at": "2026-12-16",
   "why": "first posted 2026-06-09 on Conduit Health's Ashby board (Built In re-dated it)"
+ },
+ "https://job-boards.greenhouse.io/natera/jobs/6291369004": {
+  "company": "Natera",
+  "title": "Sr Product Manager, Billing",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "Sr PM Billing: asks 4+ years (under 5); Natera at 9 of 10"
+ },
+ "https://job-boards.greenhouse.io/asteralabs/jobs/4765139005": {
+  "company": "Astera Labs",
+  "title": "Senior Principal Engineer",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "customer-facing hardware engineering (signal conditioners)"
+ },
+ "https://job-boards.greenhouse.io/navapbc/jobs/4556333009": {
+  "company": "Nava PBC",
+  "title": "Engineering Manager (Data) & Databricks Subject Matter Expert (SME)",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "government-services consultancy (consulting rule)"
+ },
+ "https://job-boards.greenhouse.io/reddit/jobs/8414951": {
+  "company": "Reddit",
+  "title": "Learning Architect, AI Readiness",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "learning & development role; Reddit over the 10-per-company limit"
+ },
+ "https://job-boards.greenhouse.io/syllo/jobs/4541297009": {
+  "company": "Syllo",
+  "title": "Senior Product Manager (J.D.)",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "requires a J.D."
+ },
+ "https://jobs.ashbyhq.com/applied/37fa509c-71ef-4e84-a1d1-6533fb2fc75b": {
+  "company": "Applied",
+  "title": "Systems Engineer, Behavior Validation ",
+  "at": "2026-12-16T19:34:31Z",
+  "why": "Applied Intuition over the limit; vehicle behavior validation (autonomy)"
+ },
+ "https://www.smxtech.com/careers/?gh_jid=8229721003": {
+  "company": "SMX",
+  "title": "Senior AI/ML developer (5902)",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "government contractor; clearance required"
+ },
+ "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512100008": {
+  "company": "LIGHTFEATHER IO LLC",
+  "title": "ServiceNow Architect",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "government contractor; ServiceNow (corporate IT); pay max $170K"
+ },
+ "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761395005": {
+  "company": "The New York Times",
+  "title": "Senior Capacity Engineer",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "FinOps / cost-to-serve analysis (FinOps rule); asks 3 years"
+ },
+ "https://www.smxtech.com/careers/?gh_jid=8229745003": {
+  "company": "SMX",
+  "title": "Senior AI/ML Architect (5903)",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "government contractor; clearance required"
+ },
+ "https://www.logicmonitor.com/career/?gh_jid=8464365": {
+  "company": "LogicMonitor",
+  "title": "Sr. Manager, Customer Technical Architects",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "customer-facing technical architects"
+ },
+ "https://gfiber.com/careers/job/?gh_jid=6281055004": {
+  "company": "gFiber",
+  "title": "Senior Access Engineer ",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "network access engineering (telecom hardware)"
+ },
+ "https://job-boards.greenhouse.io/instride/jobs/5316530007": {
+  "company": "InStride",
+  "title": "Director, AI Capability Solutions",
+  "at": "2026-12-16T19:45:20Z",
+  "why": "learning-content solutions director (not engineering or product)"
  }
 }

@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797442311.7138278
+  "t": 1797449453.3786857
  },
  "remotive.com_last": {
   "at_ts": 1797447651.7747798
  },
  "jobicy.com_last": {
-  "at_ts": 1797438603.7186642
+  "at_ts": 1797449420.0471973
  },
  "myworkdayjobs.com": {
   "until": 1797449420.7163699,
@@ -789,11 +789,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797279933.0055718,
+  "until": 1797452432.807422,
   "code": 429,
-  "at": "2026-12-14T04:16:53Z",
-  "note": "resolver lane 5 20261214b: 429 on https://www.tempus.com/careers/",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-16T19:20:32Z",
+  "note": "builtin lane 20261216d: 429 on https://www.tempus.com/careers"
  },
  "www.r1rcm.com": {
   "until": 1797303896.922618,
@@ -967,5 +966,263 @@
   "code": 403,
   "at": "2026-12-16T19:10:02Z",
   "note": "dice lane 20261216d: Cloudflare managed challenge (403) on one job search read (/jobs/?search=...); not bypassed (one-hour pause)"
+ },
+ "codeload.github.com": {
+  "until": 1797453325.864059,
+  "code": 403,
+  "at": "2026-12-16T19:35:25Z",
+  "note": "remote lane 20261216e: 403 on https://codeload.github.com/remoteintech/remote-jobs/tar.gz/refs/heads/main (one-hour pause) the agent proxy refused: GitHub repository access not enabled for this session (policy, not a GitHub rate limit)"
+ },
+ "remoteintech.company": {
+  "until": 1797453330.8864396,
+  "code": 403,
+  "at": "2026-12-16T19:35:30Z",
+  "note": "remote lane 20261216e: 403 on https://remoteintech.company/robots.txt (one-hour pause)"
+ },
+ "www.cohesity.com": {
+  "until": 1797453402.2600827,
+  "code": 403,
+  "at": "2026-12-16T19:36:42Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (https://www.cohesity.com/company/careers/); one-hour pause"
+ },
+ "www.wtwco.com": {
+  "until": 1797453419.48634,
+  "code": 429,
+  "at": "2026-12-16T19:36:59Z",
+  "note": "bay lane 20261216e: 429 on one careers-page read (https://www.newfront.com/careers); one-hour pause"
+ },
+ "sword.com": {
+  "until": 1797453460.425648,
+  "code": 429,
+  "at": "2026-12-16T19:37:40Z",
+  "note": "bay lane 20261216e: 429 on one careers-page read (https://www.headspace.com/careers); one-hour pause"
+ },
+ "www.hims.com": {
+  "until": 1797453461.6086857,
+  "code": 403,
+  "at": "2026-12-16T19:37:41Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (https://www.hims.com/careers-professional); one-hour pause"
+ },
+ "medium.com": {
+  "until": 1797453487.93163,
+  "code": 403,
+  "at": "2026-12-16T19:38:07Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (https://medium.com/jobs-at-medium/work-at-medium-959d1a85284e); one-hour pause"
+ },
+ "www.masterclass.com": {
+  "until": 1797453492.2093954,
+  "code": 403,
+  "at": "2026-12-16T19:38:12Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (https://www.masterclass.com/jobs); one-hour pause"
+ },
+ "morphllm.com": {
+  "until": 1797453609.6356351,
+  "code": 429,
+  "at": "2026-12-16T19:40:09Z",
+  "note": "bay lane 20261216e: 429 on one careers-page read (https://morphllm.com/careers); one-hour pause"
+ },
+ "www.stash.com": {
+  "until": 1797453764.9408278,
+  "code": 403,
+  "at": "2026-12-16T19:42:44Z",
+  "note": "nyc lane 20261216e: 403 on https://www.stash.com/careers (one-hour pause)"
+ },
+ "www.arcesium.com": {
+  "until": 1797453769.998279,
+  "code": 429,
+  "at": "2026-12-16T19:42:49Z",
+  "note": "nyc lane 20261216e: 429 on https://www.arcesium.com/careers (one-hour pause)"
+ },
+ "pipedream.com": {
+  "until": 1797453770.8563194,
+  "code": 503,
+  "at": "2026-12-16T19:42:50Z",
+  "note": "bay lane 20261216e: 503 on one careers-page read (https://pipedream.com/careers); one-hour pause"
+ },
+ "www.coindesk.com": {
+  "until": 1797453786.1902502,
+  "code": 429,
+  "at": "2026-12-16T19:43:06Z",
+  "note": "nyc lane 20261216e: 429 on https://www.coindesk.com/careers (one-hour pause)"
+ },
+ "www.grayscale.com": {
+  "until": 1797453788.3692698,
+  "code": 429,
+  "at": "2026-12-16T19:43:08Z",
+  "note": "nyc lane 20261216e: 429 on https://www.grayscale.com/careers (one-hour pause)"
+ },
+ "swordhealth.com": {
+  "until": 1797453800.0339732,
+  "code": 429,
+  "at": "2026-12-16T19:43:20Z",
+  "note": "nyc lane 20261216e: 429 on https://swordhealth.com/careers (one-hour pause)"
+ },
+ "www.kickstarter.com": {
+  "until": 1797453805.363588,
+  "code": 403,
+  "at": "2026-12-16T19:43:25Z",
+  "note": "nyc lane 20261216e: 403 on https://www.kickstarter.com/jobs (one-hour pause)"
+ },
+ "www.warbyparker.com": {
+  "until": 1797453806.6648862,
+  "code": 403,
+  "at": "2026-12-16T19:43:26Z",
+  "note": "nyc lane 20261216e: 403 on https://www.warbyparker.com/careers (one-hour pause)"
+ },
+ "bombas.com": {
+  "until": 1797453809.0164905,
+  "code": 429,
+  "at": "2026-12-16T19:43:29Z",
+  "note": "nyc lane 20261216e: 429 on https://bombas.com/pages/careers (one-hour pause)"
+ },
+ "www.shutterstock.com": {
+  "until": 1797453813.3570638,
+  "code": 403,
+  "at": "2026-12-16T19:43:33Z",
+  "note": "nyc lane 20261216e: 403 on https://www.shutterstock.com/careers (one-hour pause)"
+ },
+ "automattic.com": {
+  "until": 1797453815.6031923,
+  "code": 403,
+  "at": "2026-12-16T19:43:35Z",
+  "note": "remote lane 20261216e: 403 on https://automattic.com/work-with-us/ (one-hour pause)"
+ },
+ "www.hashicorp.com": {
+  "until": 1797453816.6168685,
+  "code": 429,
+  "at": "2026-12-16T19:43:36Z",
+  "note": "remote lane 20261216e: 429 on https://www.hashicorp.com/careers (one-hour pause)"
+ },
+ "www.theblueground.com": {
+  "until": 1797453817.3923256,
+  "code": 403,
+  "at": "2026-12-16T19:43:37Z",
+  "note": "nyc lane 20261216e: 403 on https://www.theblueground.com/careers (one-hour pause)"
+ },
+ "www.alphasights.com": {
+  "until": 1797453819.561118,
+  "code": 403,
+  "at": "2026-12-16T19:43:39Z",
+  "note": "remote lane 20261216e: 403 on https://www.alphasights.com/careers/open-roles/ (one-hour pause)"
+ },
+ "www.maxio.com": {
+  "until": 1797453822.1759133,
+  "code": 403,
+  "at": "2026-12-16T19:43:42Z",
+  "note": "remote lane 20261216e: 403 on https://www.maxio.com/careers (one-hour pause)"
+ },
+ "pex.com": {
+  "until": 1797453822.5985544,
+  "code": 403,
+  "at": "2026-12-16T19:43:42Z",
+  "note": "remote lane 20261216e: 403 on https://pex.com/careers/ (one-hour pause)"
+ },
+ "tgscope.io": {
+  "until": 1797453824.7121117,
+  "code": 403,
+  "at": "2026-12-16T19:43:44Z",
+  "note": "remote lane 20261216e: 403 on https://tgscope.io/careers (one-hour pause)"
+ },
+ "verveindustrial.com": {
+  "until": 1797453825.1701953,
+  "code": 403,
+  "at": "2026-12-16T19:43:45Z",
+  "note": "remote lane 20261216e: 403 on https://verveindustrial.com/why-verve/careers (one-hour pause)"
+ },
+ "wemod.com": {
+  "until": 1797453825.4559395,
+  "code": 403,
+  "at": "2026-12-16T19:43:45Z",
+  "note": "remote lane 20261216e: 403 on https://wemod.com/careers (one-hour pause)"
+ },
+ "scileads.com": {
+  "until": 1797453826.2628453,
+  "code": 429,
+  "at": "2026-12-16T19:43:46Z",
+  "note": "remote lane 20261216e: 429 on https://scileads.com/careers (one-hour pause)"
+ },
+ "www.unqork.com": {
+  "until": 1797453827.3788998,
+  "code": 403,
+  "at": "2026-12-16T19:43:47Z",
+  "note": "remote lane 20261216e: 403 on https://www.unqork.com/careers (one-hour pause)"
+ },
+ "getoutpatient.com": {
+  "until": 1797453828.2552333,
+  "code": 403,
+  "at": "2026-12-16T19:43:48Z",
+  "note": "remote lane 20261216e: 403 on https://getoutpatient.com/careers (one-hour pause)"
+ },
+ "www.dataminr.com": {
+  "until": 1797453831.0597377,
+  "code": 403,
+  "at": "2026-12-16T19:43:51Z",
+  "note": "nyc lane 20261216e: 403 on https://www.dataminr.com/careers (one-hour pause)"
+ },
+ "genius.com": {
+  "until": 1797453852.3040535,
+  "code": 403,
+  "at": "2026-12-16T19:44:12Z",
+  "note": "nyc lane 20261216e: 403 on https://genius.com/jobs (one-hour pause)"
+ },
+ "picsart.com": {
+  "until": 1797453903.6477644,
+  "code": 403,
+  "at": "2026-12-16T19:45:03Z",
+  "note": "bay lane 20261216e: 403 on one careers-page read (https://picsart.com/careers); one-hour pause"
+ },
+ "www.willowwealth.com": {
+  "until": 1797453984.6607347,
+  "code": 403,
+  "at": "2026-12-16T19:46:24Z",
+  "note": "nyc lane 20261216e: 403 on https://www.willowwealth.com/careers/ (one-hour pause)"
+ },
+ "www.rainfocus.com": {
+  "until": 1797454100.225761,
+  "code": 403,
+  "at": "2026-12-16T19:48:20Z",
+  "note": "remote lane 20261216e: 403 on https://www.rainfocus.com/careers (one-hour pause)"
+ },
+ "www.canva.com": {
+  "until": 1797454100.2953763,
+  "code": 403,
+  "at": "2026-12-16T19:48:20Z",
+  "note": "remote lane 20261216e: 403 on https://www.canva.com/careers (one-hour pause)"
+ },
+ "ro.co": {
+  "until": 1797454100.8335378,
+  "code": 403,
+  "at": "2026-12-16T19:48:20Z",
+  "note": "remote lane 20261216e: 403 on https://ro.co/careers (one-hour pause)"
+ },
+ "opala.com": {
+  "until": 1797454101.7432609,
+  "code": 403,
+  "at": "2026-12-16T19:48:21Z",
+  "note": "remote lane 20261216e: 403 on https://opala.com/careers (one-hour pause)"
+ },
+ "www.finalsite.com": {
+  "until": 1797454102.4717252,
+  "code": 403,
+  "at": "2026-12-16T19:48:22Z",
+  "note": "remote lane 20261216e: 403 on https://www.finalsite.com/careers (one-hour pause)"
+ },
+ "www.creatio.com": {
+  "until": 1797454102.4878137,
+  "code": 403,
+  "at": "2026-12-16T19:48:22Z",
+  "note": "remote lane 20261216e: 403 on https://www.creatio.com/careers (one-hour pause)"
+ },
+ "www.airtm.com": {
+  "until": 1797454102.7702446,
+  "code": 403,
+  "at": "2026-12-16T19:48:22Z",
+  "note": "remote lane 20261216e: 403 on https://www.airtm.com/careers (one-hour pause)"
+ },
+ "www.cendyn.com": {
+  "until": 1797454103.7753558,
+  "code": 403,
+  "at": "2026-12-16T19:48:23Z",
+  "note": "remote lane 20261216e: 403 on https://www.cendyn.com/careers (one-hour pause)"
  }
 }
