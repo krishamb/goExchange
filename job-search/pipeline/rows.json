@@ -35996,7 +35996,7 @@
   "title": "(USA) Principal, Software Engineer",
   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
   "apply_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/XMLNAME--USA--Principal--Software-Engineer_R-2706532-1",
-  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit.",
+  "note": "Posted 2026-12-03 ; Sunnyvale, CA (on-site; Bay Area); $143,000 - $286,000. Principal SWE for the Search, Personalization and Advertising data-science platforms behind Walmart and Sam's Club digital shopping: leads platform engineering (scalable infrastructure, reusable tooli Held for the Workday bot after the 2026-12-07 20:05Z pause. Source: Dice lane 2026-12-07. Workday bot 2026-12-07: the Voluntary Disclosures step requires ticking Terms and Conditions that certify the application is correct and authorize background inquiries (an attestation: only you can tick it). Your Walmart Workday draft is filled; open it, tick the box and submit. | 2026-12-16: closed (Walmart's Workday says the job is closed).",
   "id": "28a6edf165e1",
   "added": "2026-12-07T19:08:31Z",
   "sent": [
@@ -36010,7 +36010,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -57381,7 +57382,7 @@
   "title": "VP, Product Management, Retail",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278",
-  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461 (Posted 2026-11-30 (employer); 415 N Mathilda Ave, Sunnyvale, CA 94085; unknown; $220,000 - $330,000 (Sunnyvale)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $220,000 - $330,000. Posted 2026-12-02 (Dice / eFinancialCareers date; Fiserv's Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP of product management for Fiserv's retail commerce products (Clover); 12+ yrs PM. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Product leadership is in scope since 2026-12-13; dice.py's recruiter-account rule hid it. Dice listing: https://www.dice.com/job-detail/b53d6d19-caa5-430a-af1b-adbc88e487aa Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--Retail_R-10380461 (Posted 2026-11-30 (employer); 415 N Mathilda Ave, Sunnyvale, CA 94085; unknown; $220,000 - $330,000 (Sunnyvale)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-VP_Product_Management_Retail.id25047278. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $220,000 - $330,000. Posted 2026-12-02 (Dice / eFinancialCareers date; Fiserv's Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP of product management for Fiserv's retail commerce products (Clover); 12+ yrs PM. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Product leadership is in scope since 2026-12-13; dice.py's recruiter-account rule hid it. Dice listing: https://www.dice.com/job-detail/b53d6d19-caa5-430a-af1b-adbc88e487aa Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b. | 2026-12-16: Fiserv requires an assessment for this role (bots never take assessments).",
   "id": "5fafc61ce5ee",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -57397,7 +57398,7 @@
   "title": "Director, Product Management, Card Not Present Payments",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346",
-  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088 (Posted 2026-11-30 (employer); Sunnyvale, CA (415 N Mathilda Ave); unknown; $163,200 - $244,800). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $163,200 - $244,800. Posted 2026-12-02 (Dice / eFinancialCareers date; Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Director of PM for card-not-present / e-commerce payments (developer APIs, gateway); 8+ yrs PM incl. 5+ in CNP payments, 5+ yrs people management. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/5b52af84-51c8-40ef-8d10-daf150873e3f Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
+  "note": "Workday bot 2026-12-14: draft saved on the employer's Workday; everything is filled except a terms / consent box the bots do not tick without your OK - sign in there, tick it and submit (or tell me the bots may tick plain terms boxes) | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Card-Not-Present-Payments_R-10404088 (Posted 2026-11-30 (employer); Sunnyvale, CA (415 N Mathilda Ave); unknown; $163,200 - $244,800). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Director_Product_Management_Card_Not_Present_Payments.id25047346. | Posted 2026-12-02 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $163,200 - $244,800. Posted 2026-12-02 (Dice / eFinancialCareers date; Workday date not checked). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Director of PM for card-not-present / e-commerce payments (developer APIs, gateway); 8+ yrs PM incl. 5+ in CNP payments, 5+ yrs people management. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/5b52af84-51c8-40ef-8d10-daf150873e3f Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b. | 2026-12-16: draft filled; Fiserv asks whether any past employer was a Fiserv / First Data client, which only you can answer. Answer it and submit.",
   "id": "ef729be8260f",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -65217,6 +65218,18 @@
   "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-14 (remotive); remote (remote (US)); pay up to $200K; found on remotive. Apply from the feed page (no employer link found). Source: hourly fd1216e (kept-vs-rows).",
   "id": "68a3cd32c29d",
   "added": "2026-12-16T12:50:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Squarespace",
+  "title": "Staff Software Engineer, Backend (Communications Platform)",
+  "url": "http://www.squarespace.com/about/careers?gh_jid=8494016",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $185,500 - $299,000.  Source: greenhouse h1216d (kept-vs-rows). | 2026-12-16: the Greenhouse bot filled everything but the form shows a CAPTCHA at submit; apply on Squarespace's page.",
+  "id": "0eaf2f0e2459",
+  "added": "2026-12-16T14:04:19Z",
   "sent": []
  }
 ]
