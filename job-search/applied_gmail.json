@@ -3082,7 +3082,10 @@
     "Senior Database Engineer",
     "Senior Product Manager - Admin & MSP"
    ],
-   "status": "rejected 2026-10-22 (Senior Software Engineer (Auth); position filled)"
+   "status": "rejected 2026-10-22 (Senior Software Engineer (Auth); position filled) | 2026-12-15 3:58 PM PT: rejected (Senior Product Manager - Admin & MSP): Bitwarden email",
+   "rejected_roles": [
+    "Senior Product Manager - Admin & MSP"
+   ]
   },
   "biztechfusion": {
    "name": "BizTech Fusion",
@@ -12498,7 +12501,10 @@
     "Staff Software Engineer, Cloud, Direct Revenue (AI Native)",
     "Senior Director, Product, Ads"
    ],
-   "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role)"
+   "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role) | 2026-12-15 3:39 PM PT: closed (Director, AI Platforms): Life360 email, position filled",
+   "rejected_roles": [
+    "Director, AI Platforms"
+   ]
   },
   "lifebonder": {
    "company": "lifebonder",
@@ -14478,7 +14484,11 @@
     "Founding Product Director, NDot AI",
     "Senior AI Agent Engineer",
     "Staff AI Agent Product Manager"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Product Manager, Short Drama Monetization"
+   ],
+   "status": "2026-12-15 4:13 PM PT: rejected (Senior Product Manager, Short Drama Monetization): NewsBreak email"
   },
   "newtglobal": {
    "name": "Newt Global",
