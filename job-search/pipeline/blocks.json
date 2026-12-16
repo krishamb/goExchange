@@ -9,10 +9,10 @@
   "at_ts": 1797438603.7186642
  },
  "myworkdayjobs.com": {
-  "until": 1797438626.784012,
+  "until": 1797449420.7163699,
   "code": 429,
-  "at": "2026-12-16T15:30:26Z",
-  "host": "keybank.wd5.myworkdayjobs.com (job API, 3rd refusal today)"
+  "at": "2026-12-16T18:30:20Z",
+  "host": "visa.wd5.myworkdayjobs.com (jobs search POST; job-detail GET still worked)"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,

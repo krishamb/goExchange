@@ -64341,10 +64341,11 @@
   "title": "AI Business Enablement Lead",
   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Remote-United-States/AI-Business-Enablement-Lead_R-43778-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-14; remote (US) (Remote, United States / Remote, United States); pay up to $216K; Workday (bot). Source: Workday wd1215b (resume 06:34Z). | Check the posting at the next Workday window before the bot applies: the title may be a business-side AI adoption role rather than engineering. | 2026-12-16: Workday's job API kept refusing, so the description was never read. Open it and apply only if it's an engineering / AI platform leadership role (not business-side AI adoption).",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-14; remote (US) (Remote, United States / Remote, United States); pay up to $216K; Workday (bot). Source: Workday wd1215b (resume 06:34Z). | Check the posting at the next Workday window before the bot applies: the title may be a business-side AI adoption role rather than engineering. | 2026-12-16: Workday's job API kept refusing, so the description was never read. Open it and apply only if it's an engineering / AI platform leadership role (not business-side AI adoption). | 2026-12-16: description read: business-side AI adoption / change management (does not own platform, architecture or technical delivery); remote from Ohio. Dropped.",
   "id": "76c57a39047c",
   "added": "2026-12-16T06:38:18Z",
-  "sent": []
+  "sent": [],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -65577,6 +65578,54 @@
   "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); remote (USA); $119,800-$261,000. Azure HPC/AI team: networking and systems infrastructure for Azure's AI supercomputing clusters. Microsoft's careers site has no bot; apply from Built In or careers.microsoft.com. Source: hourly 1216j / h1216f (kept-vs-rows).",
   "id": "8165982f47ef",
   "added": "2026-12-16T17:34:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "yobi",
+  "title": "Software Engineer - Platform (Lead)",
+  "url": "https://jobs.ashbyhq.com/yobi/7e53769d-0e42-4b0f-8143-cd9cc21cf93b",
+  "apply_url": "https://jobs.ashbyhq.com/yobi/7e53769d-0e42-4b0f-8143-cd9cc21cf93b/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly a1216k (kept-vs-rows).",
+  "id": "3c1bd939dc9e",
+  "added": "2026-12-16T18:34:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "aurora-operations-inc",
+  "title": "Staff Software Engineer, Full Stack \u2013 Aurora Services",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/2ec0909b-6edb-4e63-9877-b850ae46b983",
+  "apply_url": "https://jobs.ashbyhq.com/aurora-operations-inc/2ec0909b-6edb-4e63-9877-b850ae46b983/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly a1216k (kept-vs-rows).",
+  "id": "b0e390e21925",
+  "added": "2026-12-16T18:34:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "polymarket",
+  "title": "Director, Data Analytics",
+  "url": "https://jobs.ashbyhq.com/polymarket/23eeab02-5a3f-4392-adb0-6826609d4a39",
+  "apply_url": "https://jobs.ashbyhq.com/polymarket/23eeab02-5a3f-4392-adb0-6826609d4a39/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $400K \u2013 $500K.  Source: hourly a1216k (kept-vs-rows).",
+  "id": "8a083bad5da6",
+  "added": "2026-12-16T18:34:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "rula",
+  "title": "Sr. Product Manager - Provider Experience",
+  "url": "https://jobs.ashbyhq.com/rula/22a909c8-432d-4c40-b8fd-39defae52936",
+  "apply_url": "https://jobs.ashbyhq.com/rula/22a909c8-432d-4c40-b8fd-39defae52936/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $180K \u2013 $221K \u2022 Offers Equity \u2022 Range above includes base salary, there is no bonus for this role.  Source: hourly a1216k (kept-vs-rows).",
+  "id": "768e2dc3d39d",
+  "added": "2026-12-16T18:34:52Z",
   "sent": []
  }
 ]
