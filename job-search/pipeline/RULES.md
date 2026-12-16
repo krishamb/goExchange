@@ -948,3 +948,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Ashby / Lever still go only through the applicant's Chrome auto page (Ashby marks cloud submissions as spam); "automatically"
     there = one Start press on the page, which runs every role. Every other site: the bots apply wherever they can.
   * Lanes started ~07:55Z Dec 16: banks, cryptoweb3, ailist35 (brief SC/lanes/BRIEF_20261216n.md).
+- 2026-12-16 ~12:00 AM PT (applicant), answering "May the bots tick boxes certifying your application is true and complete (Citi,
+  GM, Target and others)?": "Tick certification boxes". tools/apply_workday.py now ticks a terms / acknowledgement box even when
+  the terms certify the application (true and complete, no conflicting obligations, release, verification authorization;
+  WD_CERT_OK, default on). Still left for the applicant: e-signature boxes and typed-name signatures (SIGN_BOX, Oracle "Full
+  Name"), terms that ask consent to AI / automated review of the application (Visa; AI_REVIEW_CONSENT), AI-use declarations,
+  and personal facts not in the applicant's files. Saved drafts re-run in wd_batch_1216a (Citi x6 leadership, Premier VP,
+  Mastercard VP, Fiserv Sr Director, ZOLL Director, LSEG Product Director, BlackRock Director) and wd_batch_1216b (Target, Adobe,
+  A10, Empower, Walmart x2, BlackRock x5, GM x7, Valeris, Highmark x2, Datasite x2, CoverMyMeds, Fiserv, CVS x2).
+  Walmart's five product leadership rows from the Accel board are out: two closed, three first posted Sep 18 - Nov 6.

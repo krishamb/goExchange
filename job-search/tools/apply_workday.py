@@ -792,6 +792,12 @@ NO_AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote)|\
 DISC = re.compile(r"non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|yes, i (have|had) (a |an )?(disabilit|relative|family|conflict|financial|non-?compete|criminal|conviction)|^\s*i have a disability", re.I)   # 'Yes, I have read the Terms' is an acknowledgement, not a disclosure
 ACK = re.compile(r"i (hereby )?(have read|acknowledge|agree|understand|consent|certify|confirm)|please confirm your consent|terms and conditions|privacy (notice|policy|statement)|^accept\*?$|i accept|by (selecting|checking|clicking) (the|this) (check)?box|(check|select|tick) (this|the) (check)?box to (confirm|agree|acknowledg|accept|consent|certif|indicate)|confirm the statement|you (hereby )?(declare|confirm|acknowledge|certify|agree) that you have read|read, understood,? and accepted|have read and accept(ed)? the", re.I)
 ACK_TC = re.compile(r"^\s*acknowledged\s*\*?\s*$|^\s*(please )?(click|check|tick) (on )?the (check ?box|box) (below )?to continue\.?\s*\*?\s*$", re.I)   # 2026-12-07: bare terms boxes (Zillow "Acknowledged", Sands "Please click on the check box below to continue."): ticked only when ATTEST finds nothing on the page
+# applicant 2026-12-16 ~12:00 AM PT, answering "May the bots tick boxes certifying your application is true and complete (Citi, GM,
+# Target and others)?": "Tick certification boxes". A terms / acknowledgement box whose terms certify the application (true and
+# complete, no conflicting obligations, release, verification authorization) is now ticked. Still never ticked here: e-signature
+# boxes (SIGN_BOX), and terms that ask consent to AI / automated review of the application (Visa) - those stay with the applicant.
+CERT_OK = os.environ.get("WD_CERT_OK", "1") != "0"
+AI_REVIEW_CONSENT = re.compile(r"\b(ai|a\.i\.|artificial intelligence|automated (tools?|decision[- ]making|processing|means|systems?)|machine learning)\b[^.]{0,160}\b(review|screen|assess|evaluat|process|analy[sz])\w*\b[^.]{0,120}\b(application|candidacy|candidates?|applicants?)\b", re.I)
 ATTEST = re.compile(r"\bi (hereby )?certify\b|\bcertif(y|ies) that (all|the)? ?(of )?(the )?(information|statements|answers)|represent and warrant|\battest(ation)?\b|true,? (correct|accurate),? and complete|true and (accurate|complete|correct)|correct, true and complete|true, complete and (accurate|correct)|(accurate|correct),? and complete|complete and (accurate|correct)|(accurate|correct|complete),? (true|accurate|correct),? and (complete|accurate|correct)|\bfalsif(y|ied|ication)\b|misrepresentation|release[sd]? .{0,80}\bliabilit|\bhereby authori[sz]e", re.I)
 class Job:
     def __init__(self, item):
@@ -994,7 +1000,10 @@ async def fill_field(page, job, f):
         try: _body = await page.inner_text("body")
         except Exception: _body = ""
         if ATTEST.search(_body):
-            job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> attestation in the terms (certify / warrant / release / authorize): left for the applicant"); job.report["attestation"] = True; return None
+            if CERT_OK and not AI_REVIEW_CONSENT.search(_body):   # applicant 2026-12-16: "Tick certification boxes"
+                job.report.setdefault("cert_ticked", []).append(t[:120]); job.report["attestation_ticked"] = True
+                return keep(t) if await set_check(cb, True) else None
+            job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> attestation in the terms (certify / warrant / release / authorize" + (" + consent to AI review of the application" if AI_REVIEW_CONSENT.search(_body) else "") + "): left for the applicant"); job.report["attestation"] = True; return None
         return keep(t) if await set_check(cb, True) else None
     if kind in ("text", "textarea"):
         v = text_for(key)

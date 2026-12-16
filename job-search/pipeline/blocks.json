@@ -931,5 +931,11 @@
   "until": 1797402704.6858778,
   "code": 429,
   "at": "2026-12-16T05:31:44Z"
+ },
+ "careers.northerntrust.com": {
+  "until": 1797411518.4049923,
+  "code": 429,
+  "at": "2026-12-16T07:58:38Z",
+  "note": "banks lane 20261216n: 429 on https://careers.northerntrust.com/robots.txt (one-hour pause)"
  }
 }
