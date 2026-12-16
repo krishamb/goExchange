@@ -43521,7 +43521,7 @@
   "title": "Director, Enterprise Data Products & Analytics",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Director--Enterprise-Data-Products---Analytics_REF091240W",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Foster City, CA, USA / San Mateo County, CA, USA / California, USA (bay area); 203800-326100 USD. Listed under Pismo (a Visa company). Check on Workday: posting date, and that the role is engineering leadership (enterprise data products) rather than analytics / corporate IT. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10. | Workday bot 2026-12-11 01:58Z: the form requires two consents only you can give - 'I agree that Visa may reach out to me via SMS ...' and 'Visa may use automated tools such as AI to support review of your application ...'. Your answers so far are saved on Visa's Workday; open it, answer those two and submit.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Getro VC board jobs.accel.com (posted 2026-12-10); Foster City, CA, USA / San Mateo County, CA, USA / California, USA (bay area); 203800-326100 USD. Listed under Pismo (a Visa company). Check on Workday: posting date, and that the role is engineering leadership (enterprise data products) rather than analytics / corporate IT. Source: VC lane 2026-12-10. Source: VC lane 2026-12-10. | Workday bot 2026-12-11 01:58Z: the form requires two consents only you can give - 'I agree that Visa may reach out to me via SMS ...' and 'Visa may use automated tools such as AI to support review of your application ...'. Your answers so far are saved on Visa's Workday; open it, answer those two and submit. | 2026-12-16: closed (Visa's Workday page no longer has an Apply button).",
   "id": "df7e99455682",
   "added": "2026-12-10T19:43:29Z",
   "sent": [
@@ -43530,7 +43530,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "bot_hold",
@@ -48943,7 +48944,7 @@
   "title": "Senior Software Engineer (Scala)",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Remote (United States; remote-first company, #LI-REMOTE); $116,000 - $195,000. workday (req JR102798; no Workday request today). Posted 2026-12-09 per Getro only (GGV's board jobs.ggvc.com, created with two other BigCommerce jobs at 12:32Z): the Workday posting date was not checked - confirm it is on or after 2026-11-28 before applying (Getro re-dates some boards: Netflix JR43291 and Cribl showed December Getro dates for postings from June-October). Commerce (BigCommerce / Feedonomics / Makeswift) API Platform team: public API gateway and Storefront GraphQL API, Scala services on the JVM (Pekko HTTP, gRPC) plus some Go; 5+ years backend incl. 3+ in Scala; on-call. Gate ok (earlier BigCommerce applications: Lead Software Engineer-Backend (PHP), Lead Software Engineer - AI). Source: VC lane 2026-12-12b. For the Workday bot: confirm the Workday posting date (>= 2026-11-29) first. Source: vc lane 2026-12-12b. | Workday search 2026-12-13: posted 2 days ago (United States - Remote) | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
+  "note": "Posted 2026-12-09 (workday); Remote (United States; remote-first company, #LI-REMOTE); $116,000 - $195,000. workday (req JR102798; no Workday request today). Posted 2026-12-09 per Getro only (GGV's board jobs.ggvc.com, created with two other BigCommerce jobs at 12:32Z): the Workday posting date was not checked - confirm it is on or after 2026-11-28 before applying (Getro re-dates some boards: Netflix JR43291 and Cribl showed December Getro dates for postings from June-October). Commerce (BigCommerce / Feedonomics / Makeswift) API Platform team: public API gateway and Storefront GraphQL API, Scala services on the JVM (Pekko HTTP, gRPC) plus some Go; 5+ years backend incl. 3+ in Scala; on-call. Gate ok (earlier BigCommerce applications: Lead Software Engineer-Backend (PHP), Lead Software Engineer - AI). Source: VC lane 2026-12-12b. For the Workday bot: confirm the Workday posting date (>= 2026-11-29) first. Source: vc lane 2026-12-12b. | Workday search 2026-12-13: posted 2 days ago (United States - Remote) | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call | 2026-12-16: the Workday bot can't sign in to BigCommerce's Workday site (the saved login failed on Dec 14; not retried to avoid a lockout). Sign in there (or use 'Forgot password') and finish the saved draft.",
   "id": "1a2903b9fff3",
   "added": "2026-12-12T20:12:12Z",
   "sent": [
@@ -56847,7 +56848,7 @@
   "title": "SVP, Product Management",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896",
   "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/SVP--Product-Management_JR102896",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (workday; Workday search Posted 4 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-09 (workday; Workday search Posted 4 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call | 2026-12-16: the Workday bot can't sign in to BigCommerce's Workday site (the saved login failed on Dec 14; not retried to avoid a lockout). Sign in there (or use 'Forgot password') and finish the saved draft.",
   "id": "ac8f08e5cd81",
   "added": "2026-12-13T15:35:26Z",
   "sent": [
@@ -56863,7 +56864,7 @@
   "title": "Manager, Software Engineering",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Manager--Software-Engineering_JR102884",
   "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Manager--Software-Engineering_JR102884",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-11 (workday; Workday search Posted 2 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-11 (workday; Workday search Posted 2 Days Ago, 2026-12-13); 3 Locations (United States - Remote listed); morning Workday lookup 2026-12-13 Source: morning Workday lookup 2026-12-13. | Workday bot 2026-12-13: BigCommerce asks consent to record interviews with Google Gemini AI (AI-use consent) and your target total compensation - your call | 2026-12-16: the Workday bot can't sign in to BigCommerce's Workday site (the saved login failed on Dec 14; not retried to avoid a lockout). Sign in there (or use 'Forgot password') and finish the saved draft.",
   "id": "f8be98545d84",
   "added": "2026-12-13T15:35:26Z",
   "sent": [
@@ -58064,7 +58065,7 @@
   "title": "Lead Product Manager",
   "url": "https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/united-states---remote/lead-product-manager_jr102908",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (workday); Remote (US), #LI-REMOTE; $157,000 - $213,000. workday. Req JR102908. Posted 2026-12-09 per Teal. 7+ years; identity / accounts (OAuth/SSO/RBAC) scope. Source: product lane 20261213b. | BigCommerce asks consent to record interviews with Google Gemini AI - your call",
+  "note": "Posted 2026-12-09 (workday); Remote (US), #LI-REMOTE; $157,000 - $213,000. workday. Req JR102908. Posted 2026-12-09 per Teal. 7+ years; identity / accounts (OAuth/SSO/RBAC) scope. Source: product lane 20261213b. | BigCommerce asks consent to record interviews with Google Gemini AI - your call | 2026-12-16: the Workday bot can't sign in to BigCommerce's Workday site (the saved login failed on Dec 14; not retried to avoid a lockout). Sign in there (or use 'Forgot password') and finish the saved draft.",
   "id": "1e49f108d017",
   "added": "2026-12-13T19:55:22Z",
   "sent": [

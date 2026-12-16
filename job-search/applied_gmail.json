@@ -486,13 +486,15 @@
    "dates": [
     "2026-10-01",
     "2026-10-16",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Core Agent Engineer",
     "Senior Software Development Engineer",
-    "Senior Full Stack Engineer - Agentic Engineering"
+    "Senior Full Stack Engineer - Agentic Engineering",
+    "Mgr, Software Development"
    ],
    "status": "rejected 2026-11-17 (Senior Software Development Engineer): R171470 Senior Software Development Engineer: lot of interest in this role, not moving forward (Workday email Nov 17 12:; rejected 2026-12-07 (Senior Full Stack Engineer - Agentic Engineering, R172779): decided not to move forward"
   },
@@ -8352,10 +8354,11 @@
     "2026-11-04",
     "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director, Clover Engineering \u2013 Merchant Onboarding & Growth",
-    "VP, Global Product Strategy"
+    "VP, Global Product Strategy",
+    "Sr. Director, Product Management, On Prem"
    ],
    "status": "rejected 2026-12-04 (Director, Clover Engineering \u2013 Merchant Onboarding & Growth): Workday email Dec 3 10:51 PM PT - not selected for the next stage"
   },
@@ -9183,9 +9186,10 @@
     "Principal Software Engineer \u2013 Core OS, Vehicle Compute",
     "Principal Platform Engineer, Cloud Platform",
     "Senior AI/ML Engineer",
-    "Staff/Principal Engineer, SaaS & Cloud Platform"
+    "Staff/Principal Engineer, SaaS & Cloud Platform",
+    "Staff ML Systems Engineer"
    ],
-   "count": 9,
+   "count": 10,
    "note": "also filed as 'General Motors (GM)' (generalmotorsgm); Oct 18: one company"
   },
   "generalmotorsgm": {
@@ -20796,10 +20800,13 @@
   "target": {
    "name": "Target",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-16"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience)"
+   ],
    "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration"
   },
   "taskclan": {
@@ -22244,12 +22251,19 @@
    "name": "Unity",
    "dates": [
     "2026-10-01",
-    "2026-10-13"
+    "2026-10-13",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 9,
    "roles": [
     "Sr. Machine Learning Engineer",
-    "Principal Engineer, Enterprise AI \u2014 Technical Fellow Office"
+    "Principal Engineer, Enterprise AI \u2014 Technical Fellow Office",
+    "Senior Technical Product Manager, XR Graphics",
+    "Senior Backend Engineer, Ads Privacy",
+    "Senior Machine Learning Engineer, Unity AI",
+    "Staff Machine Learning Engineer - Game AI",
+    "Senior Software Engineer, Data & ML",
+    "Senior Machine Learning Engineer, Game AI"
    ]
   },
   "unitytechnologies": {
@@ -22845,12 +22859,18 @@
    "dates": [
     "2026-09-30",
     "2026-10-15",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 8,
    "roles": [
     "Manager, Data & AI Review Enablement",
-    "Staff SW Engineer"
+    "Staff SW Engineer",
+    "Sr. Director, Global Acceptance Product & Strategy",
+    "Director, Data Product Management",
+    "Director, FX and Cross-Border Product and Platform Architecture",
+    "Director, Global B2B Payments",
+    "Sr. Product Manager, Global Loyalty Rewards"
    ],
    "status": "rejected 2026-10-21 (Staff SW Engineer)",
    "note": "Nov 16 (11:48 AM PT): Visa People Team - the Director, Platform Engineering posting is being closed because the interview process moves to in-person interviews at the Foster City office; the position stays open and the automated rejection that followed (11:49 AM PT) is not a decision; candidates still interested will be asked to submit a new application once the updated position is posted"
@@ -25350,11 +25370,13 @@
   "qualys": {
    "name": "Qualys",
    "dates": [
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Principal AI Platform Architect"
+    "Principal AI Platform Architect",
+    "Lead Software Engineer"
    ]
   },
   "kyndryl": {

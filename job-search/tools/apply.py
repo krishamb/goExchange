@@ -1674,7 +1674,7 @@ def sponsor_claim(t):
     s=(t or "").lower()
     if re.search(r"^\s*no\b|\b(do|does|will|would|shall)( not|n.?t)\b.{0,25}\b(need|require)|\bnever\b.{0,25}\b(need|require)|\bnot (need|require)|\bwithout\b|\bno (visa |employer |company |immigration )?sponsorship|\bnot (currently )?(on|hold\w*|hav\w*) (a |an |any )?(temporary|visa|h-?1)|\bnot required\b|\bnot applicable\b|^\s*n/?a\b", s): return False
     if re.search(r"\b(need|needs|needing|require|requires|requiring|may need|may require|would need|would require|with)\b.{0,30}\bsponsor|\bsponsorship (is )?(needed|required)\b", s): return True
-    return bool(re.search(r"\b(h-?1b?|f-?1|opt|stem opt|cpt|tn|l-?1|e-?3|j-?1|o-?1|h-?4)\b", s)) and not re.search(r"citizen|green card|permanent", s)
+    return bool(re.search(r"\b(h-?1b?|f-?1|opt(?![-\s]?(?:in|out)\b)|stem opt|cpt|tn|l-?1|e-?3|j-?1|o-?1|h-?4)\b", s)) and not re.search(r"citizen|green card|permanent", s)   # 2026-12-16 Visa: 'Opt-In' / 'Opt-Out' consent options are not the OPT work status
 def race_bad(t):
     """A race/ethnicity option the applicant (Asian, not Hispanic or Latino) must never pick: another race, 'Two or more',
     'Other' or 'Hispanic or Latino'. Asian options and negated / decline options stay usable. (Oct 16 Howden: a 'State ...'
