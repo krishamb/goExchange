@@ -1372,5 +1372,17 @@
   "title": "Senior Product Manager, AI Clinical Care",
   "at": "2026-12-16T22:33:51Z",
   "why": "Ashby publishedAt 2026-10-15 (Built In re-dated it)"
+ },
+ "https://jobs.ashbyhq.com/pilot-fiber/33f07ddf-aad5-4de3-9a7a-c7de78b33064": {
+  "company": "Pilot Fiber",
+  "title": "Platform Engineer",
+  "at": "2026-12-16T22:59:38Z",
+  "why": "bare-metal Kubernetes / CI-CD / on-call platform role (DevOps-SRE rule)"
+ },
+ "https://job-boards.greenhouse.io/databricks/jobs/8984921002": {
+  "company": "Databricks",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-16T22:59:38Z",
+  "why": "Databricks turned down two forward deployed engineer applications this month (Senior FDE Retail; AI Engineer - Forward Deployed)"
  }
 }
