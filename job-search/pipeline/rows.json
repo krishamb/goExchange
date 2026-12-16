@@ -66550,5 +66550,17 @@
   "id": "13ae9dd8ae5c",
   "added": "2026-12-16T21:36:55Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse-manual",
+  "company": "ServiceTrade",
+  "title": "Senior Software Engineer, AI",
+  "url": "https://job-boards.greenhouse.io/servicetrade/jobs/8237289003",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse-manual); location as posted; pay not stated. 2026-12-16: the bot fills everything except the 'desired compensation' dropdown, which won't take a value from the bot; pick $200K+ (your range is $250K-$325K) and submit Source: greenhouse h1216i (bot could not set the compensation dropdown).",
+  "id": "1aa7b3e4cb98",
+  "added": "2026-12-16T21:45:27Z",
+  "sent": []
  }
 ]
