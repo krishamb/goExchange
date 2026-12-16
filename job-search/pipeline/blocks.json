@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797427920.0783906
+  "t": 1797435074.0087826
  },
  "remotive.com_last": {
   "at_ts": 1797424944.2976222
@@ -9,10 +9,10 @@
   "at_ts": 1797424953.81093
  },
  "myworkdayjobs.com": {
-  "until": 1797433578.5283685,
+  "until": 1797438626.784012,
   "code": 429,
-  "at": "2026-12-16T14:06:18Z",
-  "host": "keybank.wd5.myworkdayjobs.com"
+  "at": "2026-12-16T15:30:26Z",
+  "host": "keybank.wd5.myworkdayjobs.com (job API, 3rd refusal today)"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797404770.0617628,
+  "until": 1797438673.8717248,
   "code": 429,
-  "at": "2026-12-16T06:06:10Z"
+  "at": "2026-12-16T15:31:13Z"
  },
  "www.genesys.com": {
   "until": 1796158320,

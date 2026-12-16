@@ -62746,7 +62746,7 @@
   "title": "Director of Admin Experiences",
   "url": "https://corporate.visa.com/en/jobs/REF089610W",
   "apply_url": "",
-  "note": "Posted 2026-12-13 (workday); Foster City, CA (Visa HQ; Visa requires at least 3 days a week in the office; Bay Area); $173,200 - $326,100. Product leadership: Director of Admin Experiences for Visa Client Platforms (one admin platform for onboarding, compliance, identity, contracting, fee management and support tooling). Not a people manager, but leads a team of product managers; asks 10+ yrs (BS). Workday-hosted: Visa requisition REF089610W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = the source's date: eFinancialCareers datePosted 2026-12-13T07:10Z; Dice 2026-12-13. CAUTION: REF089610W is about 2,000 below Visa's REF091547W (posted 2026-12-15), so the requisition is older; confirm on Workday that it was posted on or after 2026-12-01. Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). Dice card typed Recruiter (eFinancialCareers feed); the title rule had dropped it (no engineering / product word in the title). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF089610W). Source: Dice lane 20261215.",
+  "note": "Posted 2026-12-13 (workday); Foster City, CA (Visa HQ; Visa requires at least 3 days a week in the office; Bay Area); $173,200 - $326,100. Product leadership: Director of Admin Experiences for Visa Client Platforms (one admin platform for onboarding, compliance, identity, contracting, fee management and support tooling). Not a people manager, but leads a team of product managers; asks 10+ yrs (BS). Workday-hosted: Visa requisition REF089610W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = the source's date: eFinancialCareers datePosted 2026-12-13T07:10Z; Dice 2026-12-13. CAUTION: REF089610W is about 2,000 below Visa's REF091547W (posted 2026-12-15), so the requisition is older; confirm on Workday that it was posted on or after 2026-12-01. Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). Dice card typed Recruiter (eFinancialCareers feed); the title rule had dropped it (no engineering / product word in the title). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF089610W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page.",
   "id": "fa6cc9a3c829",
   "added": "2026-12-15T19:21:35Z",
   "sent": [
@@ -62774,7 +62774,7 @@
   "title": "Sr. Manager, Visa Pay API Platform",
   "url": "https://corporate.visa.com/en/jobs/REF091547W",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); San Francisco, CA (Visa requires at least 3 days a week in the office; Bay Area); $180,600 - $289,300. Product management. The posting says 'Product Manager will lead the Visa Pay API platform': API product strategy, platform requirements and solution architecture for wallets, financial institutions and partners. It also includes client integration / solutioning work. Asks 8+ yrs (BS); travel 5-10%. Workday-hosted: Visa requisition REF091547W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = eFinancialCareers datePosted 2026-12-15T07:07Z (Dice 2026-12-15 13:26Z). Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). The Dice card is typed Recruiter (eFinancialCareers feed). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF091547W). Source: Dice lane 20261215.",
+  "note": "Posted 2026-12-15 (workday); San Francisco, CA (Visa requires at least 3 days a week in the office; Bay Area); $180,600 - $289,300. Product management. The posting says 'Product Manager will lead the Visa Pay API platform': API product strategy, platform requirements and solution architecture for wallets, financial institutions and partners. It also includes client integration / solutioning work. Asks 8+ yrs (BS); travel 5-10%. Workday-hosted: Visa requisition REF091547W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = eFinancialCareers datePosted 2026-12-15T07:07Z (Dice 2026-12-15 13:26Z). Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). The Dice card is typed Recruiter (eFinancialCareers feed). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF091547W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page.",
   "id": "c08c0b16abbd",
   "added": "2026-12-15T19:21:35Z",
   "sent": [
@@ -64335,13 +64335,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "KeyBank",
   "title": "AI Business Enablement Lead",
   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Remote-United-States/AI-Business-Enablement-Lead_R-43778-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-14; remote (US) (Remote, United States / Remote, United States); pay up to $216K; Workday (bot). Source: Workday wd1215b (resume 06:34Z). | Check the posting at the next Workday window before the bot applies: the title may be a business-side AI adoption role rather than engineering.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-14; remote (US) (Remote, United States / Remote, United States); pay up to $216K; Workday (bot). Source: Workday wd1215b (resume 06:34Z). | Check the posting at the next Workday window before the bot applies: the title may be a business-side AI adoption role rather than engineering. | 2026-12-16: Workday's job API kept refusing, so the description was never read. Open it and apply only if it's an engineering / AI platform leadership role (not business-side AI adoption).",
   "id": "76c57a39047c",
   "added": "2026-12-16T06:38:18Z",
   "sent": []
@@ -65316,7 +65316,9 @@
   "note": "Posting date not shown (lever); location as posted; pay not stated. Posted 2026-12-16 (Built In); remote (US; Lever lists Miami, workplace remote); pay not stated. Endpoint (Windows) agent systems software at Iru (device management / security platform). Source: Built In bi1216g, matched to Iru's Lever board. Source: hourly bi1216g (kept-vs-rows, employer boards).",
   "id": "2bdb4b044d15",
   "added": "2026-12-16T14:35:40Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65328,7 +65330,9 @@
   "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-15 (Ashby); remote (United States); pay not stated. SOVRA has a second Senior PM posting from the same day (97fd921d); only one is queued. Source: Built In bi1216g, matched to SOVRA's Ashby board. Source: hourly bi1216g (kept-vs-rows, employer boards).",
   "id": "28b6e8362267",
   "added": "2026-12-16T14:35:40Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
+  ]
  },
  {
   "route": "apply_myself",
@@ -65353,5 +65357,47 @@
   "id": "b425ab3a31c8",
   "added": "2026-12-16T14:35:40Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "teamworks",
+  "title": "Manager, Engineering (Football)",
+  "url": "https://jobs.ashbyhq.com/teamworks/d234b910-f065-4641-8ffc-2cf419162577",
+  "apply_url": "https://jobs.ashbyhq.com/teamworks/d234b910-f065-4641-8ffc-2cf419162577/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $185K \u2013 $200K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly a1216h (kept-vs-rows).",
+  "id": "5a6281e5728e",
+  "added": "2026-12-16T15:34:22Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "pearl",
+  "title": "Engineering Manager, Pearl Voice",
+  "url": "https://jobs.ashbyhq.com/pearl/b67266fe-72a0-4e70-98b1-1499f1a41252",
+  "apply_url": "https://jobs.ashbyhq.com/pearl/b67266fe-72a0-4e70-98b1-1499f1a41252/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; pay not stated.  Source: hourly a1216h (kept-vs-rows).",
+  "id": "a17590e1197c",
+  "added": "2026-12-16T15:34:22Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "chainalysis-careers",
+  "title": "Senior Blockchain Engineer, Protocols",
+  "url": "https://jobs.ashbyhq.com/chainalysis-careers/9446c281-6889-48e6-9719-689d83d0c64d",
+  "apply_url": "https://jobs.ashbyhq.com/chainalysis-careers/9446c281-6889-48e6-9719-689d83d0c64d/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $238K \u2013 $275K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly a1216h (kept-vs-rows).",
+  "id": "0d6193dabaf8",
+  "added": "2026-12-16T15:34:22Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
+  ]
  }
 ]

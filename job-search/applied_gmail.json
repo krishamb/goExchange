@@ -4530,7 +4530,10 @@
     "Staff Software Engineer, Full Stack (Practice Management Team)",
     "Staff Software Engineer"
    ],
-   "status": "rejected 2026-10-08"
+   "status": "rejected 2026-10-08 | 2026-12-16 7:02 AM PT: rejected (Staff Software Engineer): email",
+   "rejected_roles": [
+    "Staff Software Engineer"
+   ]
   },
   "chartahealth": {
    "name": "Charta Health",
