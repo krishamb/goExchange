@@ -65627,5 +65627,77 @@
   "id": "768e2dc3d39d",
   "added": "2026-12-16T18:34:52Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Crate and Barrel",
+  "title": "Manager, Software Engineering CRM MarTech",
+  "url": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Manager--Software-Engineering-CRM-MarTech_R26743",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Remote (US) (posting: 'This position is fully remote'; Dice lists Illinois); not stated. Engineering manager (people leader) for the Customer 360 platform: customer identity resolution, unified profiles, consent and preferences, audience building and the promotions engine (APIs, event-driven integrations, Pub/Sub, Kafka, BigQuery); 10+ yrs incl. 3+ in engineering management. Workday req R26743 (link from Dice's apply data; not opened: no Workday requests today). Posted = Dice's date 2026-12-16T16:00Z (employer date not checked). CHECK FIRST: the sister role on the same team, Lead Software Engineer, Customer Identity & 360 (R26745), was dropped 2026-12-14 because its Workday location is 'Remote - Illinois' (remote limited to one state); drop this one too if Workday shows the same. Crate and Barrel's Workday form stopped at an authorization statement on 2026-12-12 (Developer Platform role). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d.",
+  "id": "8df879e4fd5a",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Equinix",
+  "title": "Principal Engineer, Product Software",
+  "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Principal-Engineer--Product-Software_JR-165310",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Redwood City, CA (Equinix GHQ; hybrid per careers.equinix.com; Bay Area); $218,000 - $328,000. Principal engineer in Equinix's Global Product organization (careers.equinix.com record: cost center 'Global Product - Exec', job profile 'Product Software Arch and Eng Principal', remote type Hybrid, flagged as a software engineering job): architecture and technical leadership across products, roadmap alignment with product management, build-vs-buy, cloud / DevOps direction; 10+ yrs. Workday req JR-165310 (Workday link from Equinix's careers site; Workday not opened today). Posted = Dice's date 2026-12-16T16:07Z; Equinix's careers page shows no date, and the req number is newer than JR-164181 (Workday posting date 2026-12-01). Equinix's Staff Engineer, Product Software (JR-163994) is already listed (2026-12-10). Gate: (True, 'ok (no cap / level rule this run, 4 prior)'). Source: dice lane 20261216d.",
+  "id": "dcad44eb20ac",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Verizon",
+  "title": "Distinguished Agentic AI Engineer",
+  "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Distinguished-Agentic-AI-Engineer_R-1104871",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); San Francisco, CA (hybrid: at least 3 days a week in the office; Bay Area); $150,500 - $263,000. Leads a small team of expert AI engineers who help Verizon's engineering teams with agentic AI orchestration, integration, evaluation and testing on its highest-priority AI programs, and pilots new agentic AI tools for Verizon's agent ecosystem; 8+ yrs (7+ in software / AI engineering); prior Staff / Principal / Distinguished experience preferred. Workday req R-1104871 (link from Dice's apply data; not opened: no Workday requests today). Posted = Dice's date 2026-12-16T15:58Z (employer date not checked: mycareer.verizon.com answered with a Cloudflare challenge). Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 20261216d.",
+  "id": "b179116f2ece",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Workiva",
+  "title": "Staff Software Engineer",
+  "url": "https://workiva.wd503.myworkdayjobs.com/careers/job/Staff-Software-Engineer_R12942",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Remote (US) (Workiva: office or remote anywhere in the country of employment); $149,000 - $240,000. Staff software engineer and technical lead for a product team (product discovery, design and delivery, incident leadership, mentoring); 6 yrs; team not named in the posting. Workday req R12942 (link from Dice's apply data; not opened: no Workday requests today). Posted = Dice's date 2026-12-16T09:56Z (employer date not checked). Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 20261216d.",
+  "id": "8d9b0ccc9e46",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "Rivian",
+  "title": "Sr. AI Infrastructure/Platform Engineer",
+  "url": "https://www.dice.com/job-detail/160ce97b-6ee7-40d8-817d-72c22332d73a",
+  "apply_url": "https://careers.rivian.com/careers-home/jobs/41605",
+  "note": "Posted 2026-12-14 (icims); Palo Alto, CA (607 Hansen; also Irvine, CA; Bay Area); $146,900 - $183,600 (Palo Alto). Rivian's AI Infrastructure team: cloud infrastructure and IaC, deployment workflows and shared services for AI applications (internal model gateway, provider integrations, agent runtimes, MCP tools), reliability, security and inference cost; no years stated. Employer date from Rivian's own careers page (iCIMS / Jibe req 41605: datePosted 2026-12-14T21:33Z). Apply on careers.rivian.com (the posting says Rivian does not accept applications from third-party application services). Rivian's ML Infrastructure Engineer, Data Pipeline is already listed (2026-12-14). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d.",
+  "id": "81c3bbb9e983",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Fiserv",
+  "title": "AI - Canonical Data & Integration Engineer",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/AI---Canonical-Data---Integration-Engineer_R-10408538",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (workday); Sunnyvale, CA (Dice On-Site; Bay Area); $183,000 - $290,400. Unleveled title kept under the Bay Area rule (pay max $290,400 >= $180K; 8+ yrs plus 3+ yrs technical leadership); Fiserv's only unleveled engineering role on file. Canonical data models, entity resolution, lineage and integration across enterprise systems; retrieval / context pipelines for AI agents; CDC and streaming. Employer date from careers.fiserv.com (postedDate 2026-12-14, created 2026-12-09); Workday req R-10408538 (Workday link from Fiserv's careers site; Workday not opened today). Dice listed it through eFinancialCareers (id 25085762). Fiserv's AI - Identity and Access Management role is already reviewed out (security-only). Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261216d.",
+  "id": "7fd087bac0dc",
+  "added": "2026-12-16T19:13:53Z",
+  "sent": []
  }
 ]

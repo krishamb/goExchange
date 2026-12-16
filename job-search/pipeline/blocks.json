@@ -3,7 +3,7 @@
   "t": 1797442311.7138278
  },
  "remotive.com_last": {
-  "at_ts": 1797424944.2976222
+  "at_ts": 1797447651.7747798
  },
  "jobicy.com_last": {
   "at_ts": 1797438603.7186642
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797424986.587311
+  "at_ts": 1797447659.439555
  },
  "li_last": {
   "t": 1797400868.5146224
@@ -90,10 +90,10 @@
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
  },
  "climatebase.org": {
-  "until": 1796159040.4995193,
+  "until": 1797451257.2758465,
   "code": 403,
-  "at": "2026-11-30T21:04:00Z",
-  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+  "at": "2026-12-16T19:00:57Z",
+  "note": "ashlev lane 20261216d: 403 on https://climatebase.org/robots.txt (one-hour pause)"
  },
  "jobs.polymer.co": {
   "until": 1796159040.4995193,
@@ -180,10 +180,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1797364808.9834096,
+  "until": 1797451265.327912,
   "code": 403,
-  "at": "2026-12-15T19:00:08Z",
-  "note": "refused the VC lane agent 20261215 (WebFetch of https://startup.jobs/job-boards/getro-jobs, board discovery)"
+  "at": "2026-12-16T19:01:05Z",
+  "note": "ashlev lane 20261216d: 403 on https://startup.jobs/?q=head+of+engineering (one-hour pause)"
  },
  "careers.amperecomputing.com": {
   "until": 1796584185.6981063,
@@ -211,10 +211,10 @@
   "note": "ashbylever lane 20261206: one funding-roundup page read (board discovery) refused"
  },
  "vcbeast.com": {
-  "until": 1796669788.2939725,
+  "until": 1797451146.8929882,
   "code": 429,
-  "at": "2026-12-06T18:56:28Z",
-  "note": "ashbylever lane 20261206: one funding-roundup page read (board discovery) refused"
+  "at": "2026-12-16T18:59:06Z",
+  "note": "ashlev lane 20261216d: 429 on https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-04 (one-hour pause)"
  },
  "growthlist.co": {
   "until": 1796670288.9871228,
@@ -353,10 +353,10 @@
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  },
  "explore.jobs.netflix.net": {
-  "until": 1797296843.9037158,
+  "until": 1797451439.659439,
   "code": 429,
-  "at": "2026-12-15T00:07:23Z",
-  "note": "leadership lane 20261214d: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=100&sort_by=timestamp&query=&location="
+  "at": "2026-12-16T19:03:59Z",
+  "note": "refused the leadership lane 20261216d (extras.py)"
  },
  "careers.qualcomm.com": {
   "until": 1797366243.6628492,
@@ -949,5 +949,23 @@
   "code": "challenge",
   "at": "2026-12-16T08:08:30Z",
   "note": "banks lane 20261216n: challenge on https://careers.ice.com/sitemap.xml (one-hour pause)"
+ },
+ "hiring.cafe": {
+  "until": 1797451254.1238403,
+  "code": 403,
+  "at": "2026-12-16T19:00:54Z",
+  "note": "ashlev lane 20261216d: 403 on https://hiring.cafe/robots.txt (one-hour pause)"
+ },
+ "aijobs.net": {
+  "until": 1797451255.9731407,
+  "code": 403,
+  "at": "2026-12-16T19:00:55Z",
+  "note": "ashlev lane 20261216d: 403 on https://aijobs.net/robots.txt (one-hour pause)"
+ },
+ "mycareer.verizon.com": {
+  "until": 1797451802.2422538,
+  "code": 403,
+  "at": "2026-12-16T19:10:02Z",
+  "note": "dice lane 20261216d: Cloudflare managed challenge (403) on one job search read (/jobs/?search=...); not bypassed (one-hour pause)"
  }
 }

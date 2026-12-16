@@ -28,6 +28,8 @@ ALIAS = {"kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "
          "chimefinancial": "chime",
          "cashapp": "block", "blockcashapp": "block", "squareinc": "block", "blockinc": "block",
          "veeamsoftware": "veeam",
+         "unitymicroelectronicsinc": "unity", "unitymicroelectronics": "unity",   # 2026-12-16: Dice names Unity Technologies "Unity Microelectronics Inc." (dice lane)
+         "unitytechnologies": "unity",
          "kobie": "kobiemarketing", "beyondtrustsoftware": "beyondtrust",
          "snapchat": "snap", "wex": "wexinc", "empowerannuityinsurancecompanyofamerica": "empower",
          "fordmotor": "ford",
