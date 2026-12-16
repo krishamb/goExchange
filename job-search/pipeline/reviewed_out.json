@@ -1384,5 +1384,35 @@
   "title": "Forward Deployed Engineer",
   "at": "2026-12-16T22:59:38Z",
   "why": "Databricks turned down two forward deployed engineer applications this month (Senior FDE Retail; AI Engineer - Forward Deployed)"
+ },
+ "https://jobs.ashbyhq.com/amplitude/f8fa9a4c-82a6-4ce3-9b39-8786e74aca32": {
+  "company": "amplitude",
+  "title": "Staff Secruity Software Engineer ",
+  "at": "2026-12-16T23:27Z",
+  "why": "security-only role (Staff Security Software Engineer)"
+ },
+ "https://jobs.lever.co/EnergyVault/ce1c39c6-ac40-4de1-b9de-b705e4135b77": {
+  "company": "EnergyVault",
+  "title": "Lead Commissioning Engineer",
+  "at": "2026-12-16T23:27Z",
+  "why": "energy-storage commissioning (field hardware), not software"
+ },
+ "builtin:AgilityFeat|Senior Node.js Backend Developer (SIP/PSTN)": {
+  "company": "AgilityFeat",
+  "title": "Senior Node.js Backend Developer (SIP/PSTN)",
+  "at": "2026-12-16T23:27Z",
+  "why": "nearshore staffing / consulting firm; Virginia"
+ },
+ "builtin:Bamboo Insurance|Lead Software Engineer - BillingCenter": {
+  "company": "Bamboo Insurance",
+  "title": "Lead Software Engineer - BillingCenter",
+  "at": "2026-12-16T23:27Z",
+  "why": "Guidewire BillingCenter configuration (business systems)"
+ },
+ "builtin:Logic20/20|Senior Manager, Agentic AI & Generative AI Solutions": {
+  "company": "Logic20/20",
+  "title": "Senior Manager, Agentic AI & Generative AI Solutions",
+  "at": "2026-12-16T23:27Z",
+  "why": "consulting firm; Seattle; pay max under $200K"
  }
 }

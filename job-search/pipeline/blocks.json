@@ -6,13 +6,13 @@
   "at_ts": 1797447651.7747798
  },
  "jobicy.com_last": {
-  "at_ts": 1797449420.0471973
+  "at_ts": 1797463438.124536
  },
  "myworkdayjobs.com": {
-  "until": 1797449420.7163699,
+  "until": 1797467399.3351989,
   "code": 429,
-  "at": "2026-12-16T18:30:20Z",
-  "host": "visa.wd5.myworkdayjobs.com (jobs search POST; job-detail GET still worked)"
+  "at": "2026-12-16T23:29:59Z",
+  "host": "disney.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,

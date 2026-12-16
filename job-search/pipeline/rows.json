@@ -66222,7 +66222,9 @@
   "note": "Posted 2026-12-15 (ashby); United States - Remote (Ashby workplaceType Remote); not stated. Posted 2026-12-15 (Pearl's own Ashby publishedAt, saved main-session sweep a1216k). Pearl (FDA-cleared dental AI) Senior Software Engineer for the revenue-cycle products: services that check insurance eligibility / benefits with payers and write them into practice-management systems, agentic workflows with human review; Node.js / TypeScript, React, PostgreSQL, AWS, Kafka / SQS; 5+ years asked. The hourly Ashby sweep never keeps it: harvest.py's title rule reads 'Verification' as hardware verification. Pearl: no prior application. Found on careers.crosscut.vc (Getro). Source: VC lane 2026-12-16d. Source: vc lane 20261216d.",
   "id": "8c9a58f34ab1",
   "added": "2026-12-16T20:34:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-16T23:28:42Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -66609,7 +66611,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $170K \u2013 $300K \u2022 Offers Equity.  Source: hourly a1216o (kept-vs-rows).",
   "id": "67a88bbf68b3",
   "added": "2026-12-16T22:34:20Z",
-  "sent": []
+  "sent": [
+   "2026-12-16T23:28:42Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -66669,6 +66673,60 @@
   "note": "Posting date not shown (employer-site); Remote (US or Canada); pay not stated. Undated: the page has no date; the employer last reposted it on HN on 2026-12-02. 5+ years; pay not stated. Source: startups lane 20261216e.",
   "id": "fdc96294b981",
   "added": "2026-12-16T23:04:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "vibeiq",
+  "title": "Staff Software Engineer, Multi-Agent",
+  "url": "https://jobs.ashbyhq.com/vibeiq/f65b2828-30ff-44fd-a13d-38fd04b0032f",
+  "apply_url": "https://jobs.ashbyhq.com/vibeiq/f65b2828-30ff-44fd-a13d-38fd04b0032f/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $180K \u2013 $220K \u2022 Offers Equity.  Source: hourly a1216p.",
+  "id": "e6b741fc8756",
+  "added": "2026-12-16T23:27:47Z",
+  "sent": [
+   "2026-12-16T23:28:42Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "meridianlink",
+  "title": "Staff Software Engineer - Core Lending Platform",
+  "url": "https://jobs.ashbyhq.com/meridianlink/47991366-348b-475b-968a-09c7b41c154d",
+  "apply_url": "https://jobs.ashbyhq.com/meridianlink/47991366-348b-475b-968a-09c7b41c154d/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $126K \u2013 $197K \u2022 Offers Bonus.  Source: hourly a1216p.",
+  "id": "62722e8cef4f",
+  "added": "2026-12-16T23:27:47Z",
+  "sent": [
+   "2026-12-16T23:28:42Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "rillet",
+  "title": "Staff Applied AI Engineer, Agent Platform",
+  "url": "https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+  "apply_url": "https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $240K \u2013 $350K \u2022 Offers Equity.  Source: hourly a1216p.",
+  "id": "d739c4219799",
+  "added": "2026-12-16T23:27:47Z",
+  "sent": [
+   "2026-12-16T23:28:42Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "maxinsights",
+  "title": "Member of Technical Staff (Infrastructure)",
+  "url": "https://jobs.ashbyhq.com/maxinsights/ae01e20b-353b-4580-bf37-fe0f24cdec55",
+  "apply_url": "https://jobs.ashbyhq.com/maxinsights/ae01e20b-353b-4580-bf37-fe0f24cdec55/application",
+  "note": "Posted 2026-11-21 (ashby); location as posted; pay not stated.  Source: hourly a1216p.",
+  "id": "8ee7cf0726f4",
+  "added": "2026-12-16T23:27:47Z",
   "sent": []
  }
 ]
