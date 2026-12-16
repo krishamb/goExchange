@@ -66610,5 +66610,65 @@
   "id": "67a88bbf68b3",
   "added": "2026-12-16T22:34:20Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "ArtCraft (Storyteller.ai)",
+  "title": "Senior Backend Engineer",
+  "url": "https://news.ycombinator.com/item?id=50741134",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (email); San Francisco, CA (on-site); $180K - $275K + equity. Posted 2026-12-03 05:30Z (the employer's own hiring post in the December 2026 HN 'Who is hiring?' thread; no separate careers page). ArtCraft (getartcraft.com, Storyteller.ai): open-source creative / AI media tooling. 'Senior Backend Engineers | SF (Onsite) | 180 - 275k + Equity'. Apply by email to hn@storyteller.ai (the hiring address in the post) with your GitHub link, following the post's instructions. Pay max $275K. | Apply by email as the employer's HN post says (hn@storyteller.ai). Source: startups lane 20261216e.",
+  "id": "6beae1f54750",
+  "added": "2026-12-16T23:04:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Helix",
+  "title": "Senior Software Engineer, Privacy",
+  "url": "https://jobs.gem.com/helix/am9icG9zdDo--bYepF8BNJvM4cuVSxev",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (gem); United States - Remote (#LI-Remote); $161,500 - $219,625 base + 15% bonus + equity. Posted 2026-12-15 (Gem first_published_at 2026-12-15T16:12Z, public Gem job-board API data read by the leadership lane at 19:06Z today; no new request). Helix (population genomics / clinical genomics platform). Data, Operations & Governance team: data-governance and privacy-compliance tooling, data catalogs and classification, operational data models and pipelines, auditable data use (HIPAA / GDPR); 5+ years; AI-agent-heavy workflow. Data / privacy platform engineering, not a security-only role. Helix also posted the same role twice more: a lower US tier ($156,000 - $198,000, https://jobs.gem.com/helix/am9icG9zdDp0Tvjnl3mnlXyVpqBj2jgx) and a Mexico City one: apply once, on this higher-range US posting. Gem boards are not covered by any sweep. Source: startups lane 20261216e.",
+  "id": "d19c8ba21ea6",
+  "added": "2026-12-16T23:04:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Instrumental",
+  "title": "Senior Software Engineer - Application",
+  "url": "https://jobs.gem.com/instrumental-inc-/am9icG9zdDrDPo_j-EtiAZw01T-nFvxm",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (gem); Palo Alto, CA (Gem location type: hybrid); $179,000 - $233,000 (Bay Area base range). Posted 2026-12-02 (Gem first_published_at 2026-12-02T23:12Z, public Gem API data read by the leadership lane today; no new request). Instrumental: AI for electronics-manufacturing quality (customers NVIDIA, Cisco, Meta; AI-server manufacturers). Senior engineer on the product Application team (owns application initiatives end to end: user needs, design, build, release); 5+ years. Software role, not manufacturing / hardware. Gem board not covered by any sweep. Source: startups lane 20261216e.",
+  "id": "adeed6200412",
+  "added": "2026-12-16T23:04:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Orthogonal",
+  "title": "Senior Software Engineer",
+  "url": "https://www.ycombinator.com/companies/orthogonal/jobs/QsUMfz7-senior-software-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-02 (yc); San Francisco, CA (on-site; based in SF or willing to relocate); not stated (generous equity). Posted about 2026-12-02 (its public YC job page showed 'created 14 days' ago at 22:45Z Dec 16; YC gives only a relative age). YC W26, 3-person team, $4.3M seed led by Pantera: discovery / orchestration / payment layer for AI agents. One of the first engineering hires, full-stack IC (TypeScript backend on Vercel, Next.js, Postgres); 5+ years at a high-growth company; leads projects and mentors; payments / crypto a plus; US citizen / visa holders only. No Ashby / Lever / Greenhouse board (probed 2026-12-08.10): apply through Work at a Startup with your YC account. | No ATS board: apply on YC Work at a Startup with your YC account. Source: startups lane 20261216e.",
+  "id": "bc1ebb62798d",
+  "added": "2026-12-16T23:04:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "employer-site",
+  "company": "Relevant Healthcare",
+  "title": "Lead Engineer",
+  "url": "https://relevant.healthcare/jobs/lead-engineer/",
+  "apply_url": "",
+  "note": "Posting date not shown (employer-site); Remote (US or Canada); pay not stated. Undated: the page has no date; the employer last reposted it on HN on 2026-12-02. 5+ years; pay not stated. Source: startups lane 20261216e.",
+  "id": "fdc96294b981",
+  "added": "2026-12-16T23:04:35Z",
+  "sent": []
  }
 ]

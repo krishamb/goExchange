@@ -1917,10 +1917,14 @@
   "assemblyai": {
    "name": "AssemblyAI",
    "dates": [
-    "2026-10-11"
+    "2026-10-11",
+    "2026-12-16"
    ],
-   "count": 1,
-   "status": "rejected 2026-10-19"
+   "count": 2,
+   "status": "rejected 2026-10-19",
+   "roles": [
+    "Senior Software Engineer, Billing & Accounts"
+   ]
   },
   "assemblyhealth": {
    "name": "Assembly Health",

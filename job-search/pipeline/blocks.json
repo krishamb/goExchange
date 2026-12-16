@@ -1529,5 +1529,11 @@
   "code": 403,
   "at": "2026-12-16T20:49:08Z",
   "note": "digibank lane 20261216: 403 on https://www.iwoca.co.uk/careers (one-hour pause)"
+ },
+ "www.ycombinator.com": {
+  "until": 1797465610.9622598,
+  "code": 429,
+  "at": "2026-12-16T23:00:10Z",
+  "note": "startups lane 20261216e: 429 on https://www.ycombinator.com/companies/agave/jobs (one-hour pause)"
  }
 }
