@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797367763.5107272,
+  "until": 1797384901.9428096,
   "code": 429,
-  "at": "2026-12-15T19:49:23Z",
-  "note": "moved-boards lane 20261215: 429 on https://apply.workable.com/api/v1/widget/accounts/payabli?details=true (one-hour pause)"
+  "at": "2026-12-16T00:35:01Z",
+  "note": "refused the web3lead lane agent 20261216 (https://apply.workable.com/api/v1/widget/accounts/anza-xyz) Workable public widget"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
