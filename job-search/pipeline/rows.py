@@ -31,11 +31,46 @@ def save(r): json.dump(r, open(ROWS, "w"), indent=1, ensure_ascii=True)
 def rid(x): return hashlib.sha1(((x.get("url") or "") + "|" + (x.get("company") or "") + "|" + (x.get("title") or "")).lower().encode()).hexdigest()[:12]
 
 import re
-_RANK = [r"\b(chief|cto|ceo|cio|cdo|caio)\b|chief technology", r"\b(svp|evp|vp|vice president)\b", r"\bhead of\b|\bhead,", r"\bsenior director\b|\bsr\.? director\b",
-         r"\bdirector\b", r"\bmanager\b", r"\bdistinguished\b|\bfellow\b", r"\bprincipal\b|\barchitect\b", r"\bstaff\b", r"\blead\b", r"\bsenior\b|\bsr\b"]   # leadership (incl. managers) before ICs
+_RANK = [r"\b(chief|cto|ceo|cio|cdo|caio)\b|chief technology", r"\bhead of\b|\bhead,", r"\b(svp|evp|vp|vice president)\b",
+         r"\bsenior director\b|\bsr\.? director\b", r"\bdirector\b", r"\bmanager\b", r"\btech(nical)? lead\b|\blead\b",
+         r"\bstaff\b|\bprincipal\b|\bdistinguished\b|\bfellow\b|\barchitect\b", r"\bsenior\b|\bsr\b"]
+# applicant 2026-12-16 ~3:50 PM PT: "Target CTO->Head of Eng->VP->Director->Engineering Manager->Tech Lead / Staff Eng Roles first"
+# (Head of now ahead of VP; tech lead ahead of staff / principal ICs), then "Finance->Crypto->AI": within a level, finance
+# companies first, then crypto, then AI, then the rest (industry_rank below; used by the auto pages and the files).
+_FIN = re.compile(r"\b(bank|banking|capital|financial|finance|fintech|payments?|lending|loans?|credit|insur\w*|invest\w*|wealth|"
+                  r"asset management|trading|brokerage|treasury|securities|mortgage|fund admin\w*|accounting|erp|billing|tax|"
+                  r"stripe|plaid|ramp|brex|mercury|affirm|chime|robinhood|sofi|block|square|marqeta|adyen|carta|addepar|betterment|"
+                  r"wealthfront|current|novo|jeeves|relay financial|lemfi|rillet|taktile|hanover park|concourse|mosaic|greenboard|"
+                  r"ambrook|modern ?treasury|lithic|alloy|socure|sardine|prove|clear street|tastytrade|citi\w*|jpmorgan\w*|goldman|"
+                  r"blackrock|blackstone|apollo|fidelity|wells fargo|capital one|visa|mastercard|fiserv|wex|s&p global|moody'?s|nasdaq|"
+                  r"cme group|ss&c|broadridge|morningstar|ethos|lemonade|root|hippo|cover|valon|maxima|basis|numeric|campfire|dualentry|"
+                  r"pilot|rho|meow|arc|tally|upgrade|dave|varo|aspiration|acorns|stash|public|webull|ally|discover|synchrony|amex|"
+                  r"intuit|bill\.com|navan|expensify|airbase|tipalti|melio|paddle|chargebee|anrok|avalara|vertex|zip|klarna|upstart|"
+                  r"pagaya|blend|better|figure|nubank|revolut|wise|remitly|flywire|payoneer|checkout|rapyd|nuvei|toast|trustly|"
+                  r"pinwheel|argyle|atomic|unit|column|increase|treasury prime|synctera|bond|galileo|i2c|form3|moov|dwolla|"
+                  r"hightouch finance|arcadia|forage|fundbox|kabbage|bluevine|ondeck|kapitus|parafin|wayflyer|clearco|"
+                  r"addi|kredivo|qonto|finom|iwoca|allica|zopa|wealthsimple|erebor|flex|neon|alpaca)\b", re.I)
+_CRYPTO = re.compile(r"\b(crypto\w*|blockchain|web3|digital assets?|stablecoins?|defi|tokeni[sz]\w*|bitcoin|ethereum|solana|"
+                     r"on-?chain|wallets?|kraken|paxos|circle|chainalysis|trm|anchorage|fireblocks|gemini|consensys|alchemy|phantom|"
+                     r"uniswap|polymarket|kalshi|bitgo|bullish|galaxy|ledger|moonpay|zerohash|zero hash|fortress|eigen\w*|"
+                     r"aptos|sui|mysten|near|avalanche|ava labs|chainlink|polygon|offchain|optimism|base|magic eden|opensea|"
+                     r"dydx|jump|wintermute|figure markets|securitize|ondo|superstate|agora|bridge|mesh|ripple|stellar|"
+                     r"coinbase|binance|okx|crypto\.com|robinhood crypto|paxos labs|bvnk|lightspark|strike|river|swan)\b", re.I)
+_AI = re.compile(r"\b(ai|a\.i\.|ml|machine learning|llms?|genai|gen ai|generative|agents?|agentic|models?|inference|"
+                 r"deep learning|nlp|computer vision|intelligence|openai|anthropic|cohere|mistral|perplexity|scale|"
+                 r"labs?)\b", re.I)
+def industry_rank(x):
+    """applicant 2026-12-16 "Finance->Crypto->AI": 0 = finance, 1 = crypto, 2 = AI, 3 = other (company, title and note text)."""
+    t = " ".join(str(x.get(k) or "") for k in ("company", "title", "note"))
+    if _CRYPTO.search(t): return 1 if not _FIN.search(x.get("company") or "") else 0
+    if _FIN.search(t): return 0
+    if _AI.search(t): return 2
+    return 3
 def rank(title):
     """Seniority order for the files (leadership first): 0 = chief / CTO ... 9 = senior IC, 10 = other."""
     t = (title or "").lower()
+    if re.search(r"\bproduct manag", t) and not any(re.search(rx, t) for rx in _RANK[:5]):
+        t = re.sub(r"\bproduct manag\w*", "product", t)   # 2026-12-16: a product manager ranks by its other words (staff / senior), after engineering managers
     return next((i for i, rx in enumerate(_RANK) if re.search(rx, t)), len(_RANK))
 
 def applied(x):

@@ -977,3 +977,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-16 ~2:35 PM PT (applicant): "No Alpaca Role, Please block them". Alpaca (any Alpaca company: Alpaca Markets,
   Alpaca Health, Alpaca Research) is on the never-apply list (gates.EXTRA_NEVER, tools/apply.py NEVER_APPLY); its boards
   are out of boards.json and its open rows are dropped.
+
+- 2026-12-16 ~3:50 PM PT (applicant): "Target CTO->Head of Eng->VP->Director->Engineering Manager->Tech Lead / Staff Eng Roles
+  first" then "Finance->Crypto->AI".
+  * Search and apply in that order: chief / CTO, Head of Engineering (head of), VP, Senior Director / Director, Engineering
+    Manager, Tech Lead, then Staff / Principal ICs; senior ICs and product managers after them. Within a level: finance
+    companies first, then crypto / digital assets, then AI, then the rest.
+  * rows.py _RANK reordered (head of ahead of VP, tech lead ahead of staff; a plain product manager ranks by its other words)
+    and rows.industry_rank() added; rows_clickrun.py priority = level x 10 + industry, so the auto pages list roles in this order.
+  * Lanes: leadership lanes search finance, then crypto, then AI companies, top titles first.

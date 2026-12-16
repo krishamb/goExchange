@@ -29,7 +29,8 @@ for x in R.load():
     ts = calendar.timegm(time.strptime(m.group(1), "%Y-%m-%d")) if m else calendar.timegm(time.strptime(x["added"], "%Y-%m-%dT%H:%M:%SZ"))
     loc = re.search(r"\); ([^;]+);", x.get("note") or "")
     q.append({"ats": x.get("ats") or "ashby", "company": x["company"], "title": x["title"], "url": x["url"], "loc": (loc.group(1) if loc else "")[:60],
-              "posted_ts": ts, "priority": len(R._RANK) - R.rank(x["title"]), "tag": x["id"],
+              "posted_ts": ts, "priority": (len(R._RANK) - R.rank(x["title"])) * 10 + (3 - R.industry_rank(x)),   # 2026-12-16: level first, then finance > crypto > AI
+              "tag": x["id"],
               "level_rule": "relaxed (RULES.md: Senior / Staff / Principal IC and leadership all qualify)"})
 stamp = time.strftime("%Y-%m-%d_%H%MZ", time.gmtime())
 qp = os.path.join(R.SC, f"clickrun_queue_{stamp}.json"); json.dump(q, open(qp, "w"), indent=1)
