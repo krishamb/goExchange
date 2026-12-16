@@ -71,7 +71,7 @@ def _never():
     import ast
     return re.compile(ast.literal_eval(m.group(1)), re.I)
 NEVER = _never()
-EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca", re.I)   # applicant 2026-11-25
+EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca|alpaca", re.I)   # applicant 2026-11-25; alpaca: applicant 2026-12-16 ("No Alpaca Role, Please block them")
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
 APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex", re.I)
 # 2026-12-14: Dropbox (max 3 applications per 30 days; its email declined Principal PM, Tigris Agent Cloud as over the limit).

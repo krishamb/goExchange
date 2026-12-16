@@ -6056,7 +6056,7 @@
     "Senior Engineering Manager - Managed Tables",
     "AI Engineer - Forward Deployed Engineering (AI FDE)"
    ],
-   "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application; rejected 2026-12-08 (Senior Forward Deployed Engineer (Retail)): Databricks Recruiting email 12:31 PM PT: not moving forward",
+   "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application; rejected 2026-12-08 (Senior Forward Deployed Engineer (Retail)): Databricks Recruiting email 12:31 PM PT: not moving forward; rejected 2026-12-16 (AI Engineer - Forward Deployed): application update: decided not to move forward",
    "rejected": true
   },
   "datacor": {
@@ -6083,7 +6083,7 @@
     "Senior Software Engineer - Distributed Systems (Continuous Profiler)",
     "Staff Product Manager, Developer Products"
    ],
-   "status": "rejected 2026-10-18 (again, Continuous Profiler role)"
+   "status": "rejected 2026-10-18 (again, Continuous Profiler role); rejected 2026-12-16 (Staff Product Manager, Developer Products): application update: decided not to move forward"
   },
   "dataminr": {
    "name": "Dataminr",
@@ -12776,7 +12776,7 @@
     "Senior Software Engineer, Processing",
     "Senior Software Engineer, Product Platform"
    ],
-   "status": "rejected 2026-11-10 (Engineering Manager, Privacy): Lithic (Privacy.com) email: not selected for the next stage"
+   "status": "rejected 2026-11-10 (Engineering Manager, Privacy): Lithic (Privacy.com) email: not selected for the next stage; rejected 2026-12-16 (Senior Product Manager, Privacy): application update: decided not to move forward"
   },
   "litmus": {
    "name": "Litmus",
@@ -34809,6 +34809,16 @@
    "count": 1,
    "roles": [
     "Sr. Manager, Engineering"
+   ]
+  },
+  "crossfit": {
+   "name": "CrossFit",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Product & Design"
    ]
   }
  }

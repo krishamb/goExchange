@@ -974,3 +974,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-16 ~12:20 PM PT (applicant, answering "Widen the posting-date window from 14 to 30 days for today?"):
   "Keep 14 days". The 14-day employer-date window stays for every source, including the 200-a-day push.
   Applicant-named company lists keep their standing exception: any open role that fits counts, whatever its posting date.
+- 2026-12-16 ~2:35 PM PT (applicant): "No Alpaca Role, Please block them". Alpaca (any Alpaca company: Alpaca Markets,
+  Alpaca Health, Alpaca Research) is on the never-apply list (gates.EXTRA_NEVER, tools/apply.py NEVER_APPLY); its boards
+  are out of boards.json and its open rows are dropped.
