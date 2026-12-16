@@ -1240,5 +1240,17 @@
   "title": "Senior Product Manager - Flexible Credentials",
   "at": "2026-12-16T20:25:42Z",
   "why": "employer date 2026-11-18, older than 14 days"
+ },
+ "https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f": {
+  "company": "Root Insurance",
+  "title": "Lead Platform Engineer",
+  "at": "2026-12-16T20:34:33Z",
+  "why": "AWS / Terraform / CI-CD platform lead (DevOps rule)"
+ },
+ "https://job-boards.greenhouse.io/squarespace/jobs/8463363": {
+  "company": "Squarespace",
+  "title": "Senior Product Manager, Email & Partner Products",
+  "at": "2026-12-16T20:34:33Z",
+  "why": "same team as the Staff PM role sent to the bot; applying at the Staff level only"
  }
 }

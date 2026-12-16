@@ -55995,7 +55995,7 @@
   "title": "(USA) Senior Director, Product Management - Offsite Ads",
   "url": "https://careers.walmart.com/us/en/jobs/R-2579054",
   "apply_url": "",
-  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2579054 (employer date not shown; Hoboken, NJ; Sunnyvale, CA; unknown; Sunnyvale $208,000 - $416,000 (Hoboken $192,000 - $384,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2579054. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / Hoboken, NJ, USA (Getro: onsite; bay area); $192,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "2026-12-14: Walmart's Workday form ends with a terms box under text that certifies the application and authorizes background checks (an attestation the bots never tick), so apply on Walmart's site | Employer posting: https://careers.walmart.com/us/en/jobs/R-2579054 (employer date not shown; Hoboken, NJ; Sunnyvale, CA; unknown; Sunnyvale $208,000 - $416,000 (Hoboken $192,000 - $384,000)). Listing that led here: https://careers.walmart.com/us/en/jobs/R-2579054. | Posted 2026-12-10 (company site); Sunnyvale, CA, USA / Hoboken, NJ, USA (Getro: onsite; bay area); $192,000 - $416,000. Posted 2026-12-10 (Getro created; the employer's own date was not readable today). Walmart role listed on Getro under Jet (a Walmart company); careers.walmart.com front end for Walmart's Workday: Walmart's Workday form ends with a Terms box under certification / background-authorization text (RULES 2026-12-07: an attestation, so apply by hand). Pick the Sunnyvale location. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a. | 2026-12-16: Walmart's own posting start date is 2026-12-15 (confirmed by the VC lane), so it is in the 14-day window: https://careers.walmart.com/us/en/jobs/R-2727988",
   "id": "af477ad46288",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -66003,7 +66003,7 @@
   "title": "(USA) Staff, Product Manager - Offsite Ads - Creator Offerings",
   "url": "https://builtin.com/job/usa-staff-product-manager-offsite-ads-creator-offerings/13376485",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (builtin); Sunnyvale, CA or Hoboken, NJ (hybrid; take Sunnyvale); $132,000 - $286,000. Built In shows 2026-12-15; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Sunnyvale, CA or Hoboken, NJ (hybrid; take Sunnyvale) $132,000 - $286,000 Source: builtin lane 20261216d (undated).",
+  "note": "Posted 2026-12-15 (builtin); Sunnyvale, CA or Hoboken, NJ (hybrid; take Sunnyvale); $132,000 - $286,000. Built In shows 2026-12-15; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Sunnyvale, CA or Hoboken, NJ (hybrid; take Sunnyvale) $132,000 - $286,000 Source: builtin lane 20261216d (undated). | 2026-12-16: Walmart's own posting start date is 2026-12-15 (confirmed by the VC lane), so it is in the 14-day window: https://careers.walmart.com/us/en/jobs/R-2727988",
   "id": "9f399bfe7390",
   "added": "2026-12-16T19:53:38Z",
   "sent": []
@@ -66175,5 +66175,89 @@
   "sent": [
    "ASHBY_AUTO_2026-12-16_2026Z_WIN.html"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "hirebridge",
+  "company": "Tripleseat Software",
+  "title": "Senior Engineering Manager, Platform",
+  "url": "https://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=613292&cid=7905&locvalue=1019",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (hirebridge); Remote (open to candidates eligible to work in the United States; hybrid near Concord, MA; onboarding in Concord, occasional office visits); $160,000 - $185,000. Posted 2026-12-15 (the employer's Hirebridge posting, JSON-LD datePosted). Tripleseat (event-management SaaS for hospitality venues; Level Equity portfolio) Senior Engineering Manager, Platform, reporting to the Senior Director, Cloud and Platform: leads the platform team (Ruby on Rails, React, MySQL / PostgreSQL, AWS, Terraform reviews with the cloud team) and still writes code; 8+ years building software with 3+ years leading engineering teams asked. No prior application. Found on portfoliocareers.levelequity.com (Getro). Source: VC lane 2026-12-16d. Source: vc lane 20261216d.",
+  "id": "367ad9249e7c",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Sharp Performance",
+  "title": "Staff Software Engineer, AI & Platform Engineering",
+  "url": "https://ats.rippling.com/sharp-performance/jobs/9384ee71-9025-4a3b-b1ff-f58791725b98",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (rippling); Remote (United States); remote-first company; $200,000 - $225,000. Posted 2026-12-15 (Rippling job post createdOn 2026-12-15T07:22 PT). Sharp Performance (Series A; confidential coaching platform for first responders, 100+ public-safety agencies) Staff Software Engineer, AI & Platform Engineering: sets technical direction for the platform and AI-assisted engineering across squads; 8+ years asked with recent Staff / Lead experience; AWS, containers, CI/CD, relational databases. No prior application. Found on jobs.svangel.com (Getro). Source: VC lane 2026-12-16d. Source: vc lane 20261216d.",
+  "id": "262942d54e67",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Squarespace",
+  "title": "Staff Product Manager, Email & Partner Products",
+  "url": "https://job-boards.greenhouse.io/squarespace/jobs/8463359",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (greenhouse); New York, NY (NYC headquarters preferred; the posting says remote work within the U.S. is available for the right candidate); $170,000 - $299,000. Posted 2026-12-14 (Squarespace's own Greenhouse first_published, saved main-session sweep h1216f). Staff PM owning growth and new initiatives across Squarespace's email (Google Workspace partnership), partner and AI-powered products; reports to a Senior Group PM; 8+ years of product management asked. The hourly Greenhouse sweep dropped it as a New York on-site role (no workplace type; its remote check does not match 'Remote work within the U.S.'). Squarespace: 1 prior application (Staff Software Engineer, Revenue Systems, a different role). Found on jobs.accel.com and jobs.hydeparkvp.com (Getro shows it as New York on-site). Source: VC lane 2026-12-16d. Source: vc lane 20261216d. | 2026-12-16: the bot filled every field but Squarespace shows a CAPTCHA at submit; apply yourself (NYC HQ preferred, remote US available)",
+  "id": "08ad6fb9de25",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Pearl",
+  "title": "Senior Software Engineer, Insurance Verification",
+  "url": "https://jobs.ashbyhq.com/pearl/cb983691-fae6-4130-b78e-c46b5d5353d7",
+  "apply_url": "https://jobs.ashbyhq.com/pearl/cb983691-fae6-4130-b78e-c46b5d5353d7/application",
+  "note": "Posted 2026-12-15 (ashby); United States - Remote (Ashby workplaceType Remote); not stated. Posted 2026-12-15 (Pearl's own Ashby publishedAt, saved main-session sweep a1216k). Pearl (FDA-cleared dental AI) Senior Software Engineer for the revenue-cycle products: services that check insurance eligibility / benefits with payers and write them into practice-management systems, agentic workflows with human review; Node.js / TypeScript, React, PostgreSQL, AWS, Kafka / SQS; 5+ years asked. The hourly Ashby sweep never keeps it: harvest.py's title rule reads 'Verification' as hardware verification. Pearl: no prior application. Found on careers.crosscut.vc (Getro). Source: VC lane 2026-12-16d. Source: vc lane 20261216d.",
+  "id": "8c9a58f34ab1",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Zillow",
+  "title": "Senior Product Manager",
+  "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Product-Manager_P752361-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Remote - USA; $144,100 - $242,300. workday (no Workday request today; confirm the posting date and team on Workday). Posted 2026-12-16 (Getro created 2026-12-16T14:30Z on portfoliojobs.tcv.com - the source's date per the brief's Workday rule; Zillow's Getro feed shows no bulk re-import and its requisition number P752361 is newer than P752293, first seen 2026-12-12). Product area not shown on Getro. Zillow: 7 prior applications, none this title (closest: Senior PM, Onboarding & Activation (Follow Up Boss)). Source: VC lane 2026-12-16d. Source: vc lane 20261216d.",
+  "id": "6323f1b2c1ff",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Seated",
+  "title": "Director of Product",
+  "url": "https://www.linkedin.com/jobs/view/director-of-product-at-seated-4500336090",
+  "apply_url": "",
+  "note": "Posting date not shown (linkedin); New York, NY (on-site; New York leadership counts on-site); $200,000 - $250,000 (Getro). Only posted on LinkedIn; no employer date could be read, so check it's recent before applying; New York, NY (on-site; New York leadership counts on-site) $200,000 - $250,000 (Getro) Source: vc lane 20261216d.",
+  "id": "8b5a959d1413",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "netflix",
+  "company": "Netflix",
+  "title": "Software Engineer 5 - Ads Creative Infrastructure",
+  "url": "https://explore.jobs.netflix.net/careers/job/790318524298",
+  "apply_url": "",
+  "note": "Posting date not shown (netflix); Los Gatos, CA (Onsite); $388,000 - $558,000 (Getro). Netflix's own posting says Job Posting Date Dec 8 (the job record dates from Sep 17); Los Gatos, CA (Onsite) $388,000 - $558,000 (Getro) Source: vc lane 20261216d.",
+  "id": "46159cda54d1",
+  "added": "2026-12-16T20:34:33Z",
+  "sent": []
  }
 ]
