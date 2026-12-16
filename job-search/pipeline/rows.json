@@ -65757,7 +65757,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $190K \u2013 $230K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Multiple Ranges.  Source: hourly a1216l (kept-vs-rows).",
   "id": "8efc23838588",
   "added": "2026-12-16T19:34:41Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_2018Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65769,7 +65771,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $165K \u2013 $250K \u2022 Offers Equity.  Source: hourly a1216l (kept-vs-rows).",
   "id": "938d0be85995",
   "added": "2026-12-16T19:34:41Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_2018Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65781,7 +65785,9 @@
   "note": "Posted 2026-12-16 (ashby); location as posted; $250K \u2013 $359.3K.  Source: hourly a1216l (kept-vs-rows).",
   "id": "933dfcb83650",
   "added": "2026-12-16T19:34:41Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_2018Z_WIN.html"
+  ]
  },
  {
   "route": "one_click",
@@ -65829,7 +65835,9 @@
   "note": "Posted 2026-12-15 (lever); Remote (US); pay not stated. Posted 2026-12-15 (Lever createdAt; board crossfit is not in boards.json). Director of product for CrossFit's digital products across the Affiliate, Sport and Education lines: leads product managers and product designers and owns one line hands-on; 8+ years of product management, 3+ years leading product / design teams. Lever location 'Remote', country US. No pay stated. Built In's title filter had dropped it on 'Design'. Built In card 13506828. Source: builtin lane 20261216d.",
   "id": "f536a9aac9ec",
   "added": "2026-12-16T19:53:37Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_2018Z_WIN.html"
+  ]
  },
  {
   "route": "bot_hold",
@@ -66083,5 +66091,19 @@
   "id": "c285087ccc0f",
   "added": "2026-12-16T20:08:23Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Restaurant365",
+  "title": "Staff Forward Deployed Engineer",
+  "url": "https://jobs.lever.co/restaurant365/ec383849-68d2-4c02-9944-01439b3d3954",
+  "apply_url": "https://jobs.lever.co/restaurant365/ec383849-68d2-4c02-9944-01439b3d3954/apply",
+  "note": "Posted 2026-12-16 (lever); Irvine, CA / Austin, TX / San Francisco Bay Area, CA / Denver, CO (hybrid: on site Tuesday and Wednesday); $217,200 - $271,500. Lever createdAt 2026-12-16 17:43Z. Bay Area hybrid (one of four listed offices; two office days a week, plus two days a week on site with restaurant operators). 8+ years asked; owns delivery of AI / back-office software for restaurant operators from discovery to production and mentors other FDEs. Restaurant365 (restaurant accounting / operations SaaS, 50,000+ locations). New board (lever restaurant365, not in boards.json; link on restaurant365.com/careers via the Working Nomads remote-friendly directory). Source: remote lane 20261216e.",
+  "id": "f44ec3550cc3",
+  "added": "2026-12-16T20:18:18Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-16_2018Z_WIN.html"
+  ]
  }
 ]

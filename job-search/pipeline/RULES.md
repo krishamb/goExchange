@@ -962,3 +962,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   the 2026-12-12 lesson (2) "decline AI-use consents at review" is superseded: approve them (TIAA re-queued). Still never answered
   by a bot: AI-USE DECLARATIONS about the applicant's own conduct ("did you use AI to write this application", "I certify no AI was
   used"), e-signatures / typed names, and references (ZOLL asked for 3 professional references: applicant's).
+
+- 2026-12-16 ~20:18Z: boards-api.greenhouse.io answered 429 on the fourth one-off named-board sweep in 45 minutes
+  (full sweep h1216g 1,686 boards at 19:29Z, then go1216 117, gn1216 31, gb1216 26 and gr1216 30 boards). HARVEST_ONLY
+  sweeps are exempt from the gh_last clock but still count against Greenhouse's limit: after a full sweep, wait at
+  least 30 minutes before a named-board sweep and run at most one of them per hour. New boards found by agents can
+  simply wait for the next full sweep (it reads boards.json).
+- 2026-12-16 (applicant ~11:30 AM PT): "Aggressively start applying today till 200 Jobs applied across NY, SF bay area.
+  Fully Remote". Same location rules (New York hybrid any level, New York leadership on-site too, Bay Area, remote US).
+  The 14-day posting window is the applicant's own rule (2026-12-08); asked whether to widen it to 30 days for today.

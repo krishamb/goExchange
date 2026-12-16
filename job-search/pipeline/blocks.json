@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797438673.8717248,
+  "until": 1797455901.3195698,
   "code": 429,
-  "at": "2026-12-16T15:31:13Z"
+  "at": "2026-12-16T20:18:21Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1463,5 +1463,53 @@
   "code": 403,
   "at": "2026-12-16T20:06:52Z",
   "note": "remote lane 20261216e: 403 on https://www.springboard.com/careers (one-hour pause)"
+ },
+ "github.com": {
+  "until": 1797455476.6391833,
+  "code": 403,
+  "at": "2026-12-16T20:11:16Z",
+  "note": "remote lane 20261216e: 403 on https://github.com/careers (one-hour pause); 249-byte body, most likely the agent proxy GitHub-access policy, not a GitHub rate limit (a careers-page read for the GitHub company entry in a remote-company directory)"
+ },
+ "www.exploretock.com": {
+  "until": 1797455478.3179784,
+  "code": 403,
+  "at": "2026-12-16T20:11:18Z",
+  "note": "remote lane 20261216e: 403 on https://www.exploretock.com/careers (one-hour pause)"
+ },
+ "truveris.com": {
+  "until": 1797455479.043925,
+  "code": 403,
+  "at": "2026-12-16T20:11:19Z",
+  "note": "remote lane 20261216e: 403 on https://truveris.com/careers (one-hour pause)"
+ },
+ "unsplash.com": {
+  "until": 1797455479.5850396,
+  "code": 401,
+  "at": "2026-12-16T20:11:19Z",
+  "note": "remote lane 20261216e: 401 on https://unsplash.com/careers (one-hour pause)"
+ },
+ "vidiq.com": {
+  "until": 1797455480.7353954,
+  "code": 403,
+  "at": "2026-12-16T20:11:20Z",
+  "note": "remote lane 20261216e: 403 on https://vidiq.com/careers (one-hour pause)"
+ },
+ "about.x.com": {
+  "until": 1797455482.8216274,
+  "code": 403,
+  "at": "2026-12-16T20:11:22Z",
+  "note": "remote lane 20261216e: 403 on https://about.x.com/careers (one-hour pause)"
+ },
+ "www.yesmagazine.org": {
+  "until": 1797455483.057249,
+  "code": 403,
+  "at": "2026-12-16T20:11:23Z",
+  "note": "remote lane 20261216e: 403 on https://www.yesmagazine.org/careers (one-hour pause)"
+ },
+ "www.classic.com": {
+  "until": 1797455558.6188345,
+  "code": 403,
+  "at": "2026-12-16T20:12:38Z",
+  "note": "remote lane 20261216e: 403 on https://www.classic.com/careers (one-hour pause)"
  }
 }
