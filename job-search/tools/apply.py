@@ -261,6 +261,7 @@ TEXT_RULES=[
  (r"^(street |home |mailing )?address", P["location"]),
  (r"(how|where) did you (first |initially )?(hear|learn|find out|come across)|hear about (us|this|the)|hear of (us|this)", "LinkedIn"),   # 'How did you hear about Hex? (eg LinkedIn, Friend, ...)': the source, not the profile URL
  (r"^\s*linked[il]n (profile|url|profile url)\b(?!.*(tell us|describe|explain|share an example|walk us through))", P["linkedin"]),   # CircleCI (Dec 3): a 200-character label that starts "LinkedIn Profile (Due to an industry-wide increase in fraudulent applications ...)"
+ (r"^\s*please (link|provide|share|enter|add|include)( a| your)?( valid| current)? linked[il]n( profile| url| profile url)?\b", P["linkedin"]),   # 2026-12-16 Squarespace: "Please link a valid LinkedIn Profile with photo included. ..." (over 120 characters, so the general LinkedIn rule skipped it)
  (r"^(?!.{120,})(?!.*(tell us|describe|what happened|words or (less|fewer)|explain|share an example|a time (when|you)|walk us through)).*(linkedin|linkedln)", P["linkedin"]),(r"^(?!.{120,})(?!.*(tell us|describe|what happened|words or (less|fewer)|explain|share an example|a time (when|you)|walk us through)).*(github|git (repo|repository|profile)|url to your git)", P["github"]),(r"^(?!.{120,})(?!.*(tell us|describe|what happened|words or (less|fewer)|explain|share an example|a time (when|you)|walk us through))(?!.*(passcode|pass code|password|passphrase|access code)).*(portfolio|website|personal site)", P["github"]),   # 2026-11-16: never a link in an essay-style question (DataGrail's 'customer websites ... 150 words' essay got the GitHub URL)
  (r"current (company|employer)|most recent (company|employer)|^company$|^employer$", P["org"]),
  (r"^(?!.*\b(how|describe|explain|tell us|ways?)\b).*(current (title|role)|job title|^title$)", "CTO & Technical Co-Founder / Principal Architect"),
@@ -2200,7 +2201,7 @@ async def run():
             ctx=await b.new_context(user_agent=UA,viewport={"width":1280,"height":(860 if ASSIST else 2000)},locale="en-US",timezone_id="America/Los_Angeles")
             ctx.set_default_timeout(8000)
             CUR_JOB["src"]=job.get("src"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume"))
-            r=await run_one(ctx,job["ats"],job["url"],job["tag"],job.get("answers",{}),job.get("company"),job.get("title"))
+            r=await run_one(ctx,job["ats"],job["url"],job["tag"],(job.get("answers") or {}),job.get("company"),job.get("title"))
             if not r.get("submitted") and any(("uploadFile" in (e or "")) or ("Resume/CV is required" in (e or "")) for e in (r.get("errors") or [])):
                 # Greenhouse's uploader sometimes fails to initialise: load the whole form again once
                 print(f"RETRY {job['tag']}: resume uploader error, reloading the form and pasting the resume text (Enter manually)",flush=True)
@@ -2208,7 +2209,7 @@ async def run():
                 CUR_JOB["manual_resume"]=True
                 ctx=await b.new_context(user_agent=UA,viewport={"width":1280,"height":(860 if ASSIST else 2000)},locale="en-US",timezone_id="America/Los_Angeles")
                 ctx.set_default_timeout(8000)
-                r=await run_one(ctx,job["ats"],job["url"],job["tag"],job.get("answers",{}),job.get("company"),job.get("title"))
+                r=await run_one(ctx,job["ats"],job["url"],job["tag"],(job.get("answers") or {}),job.get("company"),job.get("title"))
             summary.append({k:r.get(k) for k in ("tag","ats","url","submitted","result","unanswered","captcha_present","errors","code_required","code_source")})
             print(json.dumps(summary[-1]),flush=True)
             await ctx.close()

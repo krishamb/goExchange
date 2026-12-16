@@ -65399,5 +65399,53 @@
   "sent": [
    "ASHBY_AUTO_2026-12-16_1534Z_WIN.html"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "RapidSOS",
+  "title": "Senior Software Engineer, AI",
+  "url": "https://job-boards.greenhouse.io/rapidsos/jobs/5314908007",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $160,000 - $190,000.  Source: greenhouse h1216e (kept-vs-rows).",
+  "id": "1d95f8b8ee6a",
+  "added": "2026-12-16T15:35:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Madison Reed",
+  "title": "Senior Staff Engineer, Omnichannel Platform (AI-Native)",
+  "url": "https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8490584?gh_jid=8490584",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $220,000-$230,000.  Source: greenhouse h1216e (kept-vs-rows).",
+  "id": "56c1a4179e88",
+  "added": "2026-12-16T15:35:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Madison Reed",
+  "title": "Senior Staff Engineer, E-commerce (AI-Native)",
+  "url": "https://app.careerpuck.com/job-board/madisonreedcolorbar/job/8490583?gh_jid=8490583",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $220,000-$230,000.  Source: greenhouse h1216e (kept-vs-rows).",
+  "id": "1e6f36ebe6aa",
+  "added": "2026-12-16T15:35:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Cresta",
+  "title": "Strategic Team Lead, Forward-Deployed Product Management",
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/5512468008",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $270k-$300k.  Source: greenhouse h1216e (kept-vs-rows).",
+  "id": "c2b6856d4eb0",
+  "added": "2026-12-16T15:35:37Z",
+  "sent": []
  }
 ]
