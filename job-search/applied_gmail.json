@@ -32433,7 +32433,11 @@
    "count": 1,
    "roles": [
     "Senior Technical Product Manager"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Technical Product Manager"
+   ],
+   "status": "2026-12-15 5:11 PM PT: rejected (Senior Technical Product Manager): ngrok email"
   },
   "picnicdelivery": {
    "name": "Picnic Delivery",

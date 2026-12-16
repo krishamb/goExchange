@@ -63509,5 +63509,41 @@
   "id": "0ab9a879cae9",
   "added": "2026-12-16T00:57:48Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "fireworks",
+  "title": "Member of Technical Staff, Sandbox",
+  "url": "https://jobs.ashbyhq.com/fireworks/3f4238b8-150d-47ea-9a4e-d024f435460d",
+  "apply_url": "https://jobs.ashbyhq.com/fireworks/3f4238b8-150d-47ea-9a4e-d024f435460d/application",
+  "note": "Posted 2026-12-16 (ashby); Hybrid, San Mateo, Greater Seattle Area, New York; $175K \u2013 $220K \u2022 Offers Equity.  Source: hourly a1215w (kept-vs-rows).",
+  "id": "1add39ba97a7",
+  "added": "2026-12-16T01:33:47Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "crux",
+  "title": "Senior Staff Engineer, Compute",
+  "url": "https://jobs.ashbyhq.com/crux/bb506d50-f66c-44cd-8557-da8d645b1c10",
+  "apply_url": "https://jobs.ashbyhq.com/crux/bb506d50-f66c-44cd-8557-da8d645b1c10/application",
+  "note": "Posted 2026-12-16 (ashby); Hybrid, Palo Alto; pay not stated.  Source: hourly a1215w (kept-vs-rows).",
+  "id": "5aaefd5012db",
+  "added": "2026-12-16T01:33:47Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Nominal",
+  "title": "Staff Machine Learning Engineer, Time Series & Statistical Methods",
+  "url": "https://www.builtinsf.com/job/staff-machine-learning-engineer-time-series-statistical-methods/13507851",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (builtin); In-Office, San Francisco, CA (in office); $268,000 - $325,000. Built In listing; Nominal's own job board was not found on Ashby or Lever, so apply from the Built In page's employer link. Source: hourly a1215w (kept-vs-rows).",
+  "id": "3063c6933368",
+  "added": "2026-12-16T01:33:47Z",
+  "sent": []
  }
 ]
