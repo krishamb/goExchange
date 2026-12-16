@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797384901.9428096,
+  "until": 1797413078.4874177,
   "code": 429,
-  "at": "2026-12-16T00:35:01Z",
-  "note": "refused the web3lead lane agent 20261216 (https://apply.workable.com/api/v1/widget/accounts/anza-xyz) Workable public widget"
+  "at": "2026-12-16T08:24:38Z",
+  "note": "refused the cryptoweb3 lane agent 20261216n (https://apply.workable.com/api/v1/widget/accounts/anza-xyz?details=true) Workable widget API"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -419,10 +419,10 @@
   "note": "dice lane 20261214d (fintech): one PayPal Eightfold API read refused"
  },
  "careers.bankofamerica.com": {
-  "until": 1797150222.22131,
+  "until": 1797412037.5499852,
   "code": 403,
-  "at": "2026-12-12T08:23:42Z",
-  "note": "fintech lane 20261212a: 403 on robots.txt (first request)"
+  "at": "2026-12-16T08:07:17Z",
+  "note": "banks lane 20261216n: 403 on https://careers.bankofamerica.com/robots.txt (one-hour pause)"
  },
  "1password.com": {
   "until": 1797155724.2436395,
@@ -937,5 +937,17 @@
   "code": 429,
   "at": "2026-12-16T07:58:38Z",
   "note": "banks lane 20261216n: 429 on https://careers.northerntrust.com/robots.txt (one-hour pause)"
+ },
+ "jobs.cmegroup.com": {
+  "until": 1797412033.8722863,
+  "code": 403,
+  "at": "2026-12-16T08:07:13Z",
+  "note": "banks lane 20261216n: 403 on https://jobs.cmegroup.com/robots.txt (one-hour pause)"
+ },
+ "careers.ice.com": {
+  "until": 1797412110.0674396,
+  "code": "challenge",
+  "at": "2026-12-16T08:08:30Z",
+  "note": "banks lane 20261216n: challenge on https://careers.ice.com/sitemap.xml (one-hour pause)"
  }
 }

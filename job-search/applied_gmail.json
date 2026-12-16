@@ -7626,12 +7626,14 @@
    "dates": [
     "2026-10-10",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Data Engineer",
-    "Platform Engineering Leader"
+    "Platform Engineering Leader",
+    "Product Engineer"
    ],
    "status": "rejected 2026-10-16 (Senior Data Engineer): moving forward with candidates who more closely match"
   },
@@ -20543,14 +20545,18 @@
    "dates": [
     "2026-10-10",
     "2026-10-20",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
-   "count": 5,
+   "count": 8,
    "roles": [
     "Senior Engineering Manager",
     "Staff Software Engineer, AI Inference",
     "Staff Software Engineer, Search & Retrieval Infrastructure",
-    "Staff Software Engineer, FinOps"
+    "Staff Software Engineer, FinOps",
+    "Senior Software Engineer, Applied AI",
+    "Senior Software Engineer, Internal Tools",
+    "Software Engineer, Distributed Systems"
    ]
   },
   "symphonycorporation": {
