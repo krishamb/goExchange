@@ -247,7 +247,7 @@
  },
  "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04": {
   "company": "Applied",
-  "title": "Software Engineer – Data Intelligence (Sunnyvale, CA)",
+  "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
   "at": "2026-12-15T10:33Z",
   "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
  },
@@ -784,5 +784,17 @@
   "title": "Senior Software Engineer (Backend) - Consumer Intelligence & Engagement",
   "at": "2026-12-16",
   "why": "locations: Missouri / Canada / India / Europe / APAC; no remote-US or Bay Area option"
+ },
+ "https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851": {
+  "company": "Trust Wallet",
+  "title": "Senior Data Engineer",
+  "at": "2026-12-16 hourly a1216b",
+  "why": "posting asks 3+ years (under the 5-year floor); 'Remote - Global'"
+ },
+ "https://www.builtinnyc.com/job/j-p-morgan-wealth-management-vice-president-ai-strategy-portfolio-prioritization/13542374": {
+  "company": "JPMorganChase",
+  "title": "J.P. Morgan Wealth Management - Vice President, AI Strategy & Portfolio Prioritization",
+  "at": "2026-12-16 hourly bi1216b",
+  "why": "JPMorgan New York roles are on-site (5-day office policy); plain bank VP strategy role, not engineering leadership"
  }
 }

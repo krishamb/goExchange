@@ -64019,13 +64019,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Citi",
   "title": "Head of Treasury and FP&A Technology - Managing Director",
   "url": "https://jobs.citi.com/job/new-york/head-of-treasury-and-fp-and-a-technology-managing-director/287/104638355792",
   "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Head-of-Treasury-and-FP-A-Technology---Managing-Director_261013773/apply",
-  "note": "Posted 2026-12-15 (workday); hybrid (Citi page: Job Type: Hybrid), New York, NY; $300,000 - $500,000. Managing Director: leads a 1,400-person technology organization with a $200M+ budget, covering Treasury (liquidity, funding, FTP, IRRBB, LCR/NSFR/2052a reporting) and FP&A technology; modernization using data, automation and AI. Req 261013773 on citi.wd5 (Workday bot). Not in rows.json (the Citi NY rows already there are different roles). Source: finlead lane 20261216 (finance AI leadership). Queued for the Workday bot after the 01:47Z pause (batch 1215g).",
+  "note": "Posted 2026-12-15 (workday); hybrid (Citi page: Job Type: Hybrid), New York, NY; $300,000 - $500,000. Managing Director: leads a 1,400-person technology organization with a $200M+ budget, covering Treasury (liquidity, funding, FTP, IRRBB, LCR/NSFR/2052a reporting) and FP&A technology; modernization using data, automation and AI. Req 261013773 on citi.wd5 (Workday bot). Not in rows.json (the Citi NY rows already there are different roles). Source: finlead lane 20261216 (finance AI leadership). Queued for the Workday bot after the 01:47Z pause (batch 1215g). | 2026-12-16: the Workday bot found no Apply button on Citi's page (the posting may need you signed in to Citi's Candidate Home, or it may have closed). Apply on Citi's site; NY hybrid MD role, allowed by your 2026-12-16 leadership rule.",
   "id": "d04f228af0b8",
   "added": "2026-12-16T00:57:10Z",
   "sent": [
