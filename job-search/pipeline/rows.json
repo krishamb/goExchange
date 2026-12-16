@@ -63317,5 +63317,17 @@
   "id": "9db392621f72",
   "added": "2026-12-16T00:40:04Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "pinpoint",
+  "company": "KAST",
+  "title": "Product Manager - AI",
+  "url": "https://careers.kast.xyz/en/postings/d3e9f0db-3d25-4d34-8b20-3eab5bbc91fe",
+  "apply_url": "https://careers.kast.xyz/en/postings/d3e9f0db-3d25-4d34-8b20-3eab5bbc91fe/applications/new",
+  "note": "Posted 2026-12-15 (pinpoint); hybrid, New York, NY (Pinpoint workplace_type: Hybrid; JSON-LD applicantLocationRequirements: United States); $190,000 - $255,000 / year (stated). web3lead lane 20261216. KAST is a crypto-native stablecoin card / neobank, so New York hybrid is allowed at any level. Employer posting date 2026-12-15T08:44Z from the page's JSON-LD datePosted. Pinpoint postings.json gives workplace_type 'hybrid' for the New York copy; London has its own copy. Full time. Owns strategy and execution for user-facing AI products (AI chat, MCP integrations, autonomous agents); asks for hands-on experience shipping LLM / agentic / RAG products. Found on the Solana and Electric Capital Getro boards (created 2026-12-15). Pinpoint is not a bot ATS, so the applicant applies on KAST's site. LinkedIn applicant count not checked (no LinkedIn requests). Gates ok (0 prior). Not in rows.json, reviewed_out.json or earlier lane files. Source: web3lead lane 20261216.",
+  "id": "cd0f653aeb82",
+  "added": "2026-12-16T00:44:40Z",
+  "sent": []
  }
 ]
