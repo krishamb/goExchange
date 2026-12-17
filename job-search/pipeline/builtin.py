@@ -5,7 +5,7 @@ remote/dev-engineering/expert-leader (default set below; Bay Area = builtin.com/
 Built In SF pages are https://www.builtinsf.com/jobs/<category>/<level>). Cards give id, title, company, location;
 cards pass harvest.py's title rules and gates.allow, then the job page's JobPosting JSON-LD gives datePosted,
 location requirements, pay and the employer's site. Rows -> <scratchpad>/harvest/bi_<tag>.json. Seen card ids are kept
-in bi_seen.json (repo) so a row is screened once. Sequential, 2 s apart; the first refusal pauses the host 24 h."""
+in bi_seen.json (repo) so a row is screened once. Sequential, 2 s apart; the first refusal pauses the host 1 h (applicant 2026-12-14: "Do not pause anything")."""
 import json, os, re, sys, time, html, urllib.request, urllib.error, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
@@ -52,7 +52,7 @@ def get(u):
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            REFUSED.add(h); save_block(h, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); print("  REFUSED", e.code, h, "- paused 24 h")
+            REFUSED.add(h); save_block(h, {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}); print("  REFUSED", e.code, h, "- paused 1 h")
         return None
     except Exception: return None
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()

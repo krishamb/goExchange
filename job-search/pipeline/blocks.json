@@ -6,13 +6,13 @@
   "at_ts": 1797546590.2926452
  },
  "jobicy.com_last": {
-  "at_ts": 1797539402.8340578
+  "at_ts": 1797550266.526361
  },
  "myworkdayjobs.com": {
-  "until": 1797544640.0173724,
+  "until": 1797553722.0727663,
   "code": 429,
-  "at": "2026-12-17T20:57:20Z",
-  "host": "mizuho.wd1.myworkdayjobs.com"
+  "at": "2026-12-17T23:28:42Z",
+  "host": "draftkings.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797528528.985132
+  "at_ts": 1797550304.9970446
  },
  "li_last": {
   "t": 1797488497.708936
@@ -39,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797507046.4724734,
+  "until": 1797553908.578975,
   "code": 403,
-  "at": "2026-12-17T10:30:46Z"
+  "at": "2026-12-17T23:31:48Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -138,11 +138,9 @@
   "why": "resolver lane 2 20261217a: 403 on a weworkremotely.com job page (one-hour pause)"
  },
  "builtin.com": {
-  "until": 1797279933.0055718,
-  "code": 403,
-  "at": "2026-12-14T04:26:04Z",
-  "note": "resolve lane 4 20261214b: Cloudflare \"Just a moment\" challenge (403) on https://builtin.com/company/swiftly (company profile path); a /job/ page answered 200 one minute earlier. Main session: decide whether its Built In sweeps honour this pause.",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "until": 1797553982.1959383,
+  "code": 429,
+  "at": "2026-12-17T23:33:02Z"
  },
  "lensa.com": {
   "until": 1796430926.7033303,
