@@ -69367,13 +69367,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Mastercard",
   "title": "Vice President, Product Management, Data and Analytics",
   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Product-Management_R-282392",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-16; New York (leadership) (Purchase, New York / O'Fallon, Missouri / Arlington, Virginia / 3 Locations); pay up to $397K; Workday (bot). Source: Workday search wd1217a.",
+  "note": "Mastercard's form asks whether you are engaged in outside employment or activity you'd continue if hired (Hyperion AI), and whether in your current role you negotiate or sign contracts with Mastercard: only you can answer those. Everything else was filled; the bot stopped before submitting. | Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-16; New York (leadership) (Purchase, New York / O'Fallon, Missouri / Arlington, Virginia / 3 Locations); pay up to $397K; Workday (bot). Source: Workday search wd1217a.",
   "id": "4bceaeb5ca38",
   "added": "2026-12-17T15:46:06Z",
   "sent": []

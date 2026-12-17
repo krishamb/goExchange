@@ -105,3 +105,22 @@ account; tell them you are a US citizen if they reply).
   It is a promise about your own conduct in interviews, and declining it disqualifies the application.
 - Employer AI screening (Visa): "Visa may use automated tools such as AI to review your application; you can opt out"
   is answered without opting out (Visa says opting out does not affect eligibility either way).
+
+## Found in the 2026-12-17 audit (work-authorization answers on submitted applications)
+
+Every saved bot report (Greenhouse, Workday, Oracle) was checked for work-authorization, U.S.-person,
+sponsorship and clearance questions. Seven submitted applications carried a wrong answer. The rules are
+fixed and tested offline; submitted answers cannot be edited, so the fix is to tell the recruiter.
+
+| Company | Role | Where | Problem | Suggested action |
+|---------|------|-------|---------|------------------|
+| Okta | 4 roles applied Dec 3 (jobs 8243997, 8243128, 8212358, 8359929) | Greenhouse | "Are you a U.S. Person (U.S. Citizen, National, Lawful Permanent Resident, Asylee, or Refugee)?" answered **No**. | Okta is past the 10-per-45-days limit, so no re-apply; if an Okta recruiter writes, say you are a U.S. citizen. |
+| Okta | Senior Data Engineering Manager (Dec 10, job 8448771) | Greenhouse | Same U.S.-person **No**. | Same as above. |
+| Corelight | Principal Product Manager - Threat Detection (Dec 13) | Greenhouse | "Do you currently have unrestricted authorization to work in the country where this position is located, without requiring current or future employer sponsorship?" answered **No** (the sponsorship rule matched first). | Re-apply with the corrected answer, or email the recruiter. |
+| LeoLabs | Senior Radar Containerization Software Engineer (Dec 10) | Greenhouse | "Are you a U.S. citizen who is eligible to obtain and maintain a U.S. personnel security clearance?" answered **No** (generic clearance rule). Rejected Dec 11. | None (closed). |
+
+Checked and correct: Twilio and Telnyx (sanctioned-country citizenship, No), ZenBusiness, Housecall Pro,
+NVIDIA, Netskope, BlackRock, Thermo Fisher and Target (sponsorship / work permit, No), Cisco and Salesforce
+export-control (Iran, Cuba, North Korea or Syria, No). The Salesforce x4 and FICO Workday drafts that got
+"unrestricted right to work" / "U.S. citizen or national" **No** on Dec 17 were declined at review, never submitted,
+and are being re-run with the fixed rules.

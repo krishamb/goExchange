@@ -3155,15 +3155,17 @@
    "name": "BlackRock",
    "dates": [
     "2026-10-25",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "AI Platform & Application Engineer - Vice President",
     "Aladdin Product Manager - Wealth Management Technology, Director",
     "Senior Technical Product Manager - Portfolio Management,  Vice President",
     "Index Fixed Income Algo Engineer, Vice President",
-    "Senior Backend Engineer - Aladdin Engineering, VP"
+    "Senior Backend Engineer - Aladdin Engineering, VP",
+    "Aladdin Product Management Whole Portfolio technology Team, Director"
    ],
    "status": "2026-12-16 7:32 AM PT: rejected (one role; the email does not name which): email"
   },
@@ -4717,9 +4719,10 @@
    "dates": [
     "2026-10-02",
     "2026-12-09",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-17"
    ],
-   "count": 9,
+   "count": 10,
    "rejected": "2026-10-02/04",
    "roles": [
     "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)",
@@ -4731,7 +4734,8 @@
     "Lead Backend Engineer,  Studio (Hybrid)",
     "Lead Backend Engineer, AI Defense (Hybrid)",
     "Principal Software Engineer, AI Defense (Hybrid)",
-    "Lead Backend Engineer, Studio (Hybrid)"
+    "Lead Backend Engineer, Studio (Hybrid)",
+    "Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing"
    ],
    "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security). | 2026-12-15 1:05 PM PT: rejected (Lead Backend Engineer, Studio (Hybrid)): Cisco email: not moving forward (Req. 2029193) | 2026-12-15 1:39 PM PT: rejected (Software Engineer Technical Leader, Tokenomics, Req. 2032720): Cisco email",
    "rejected_roles": [
@@ -8183,9 +8187,13 @@
   "fico": {
    "name": "FICO",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-17"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Director/Senior Director - Product Management \u2013 Next-Best-Action (NBA)/Customer Management"
+   ]
   },
   "fictiv": {
    "name": "Fictiv",
@@ -18646,16 +18654,21 @@
     "2026-10-16",
     "2026-10-29",
     "2026-11-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-17"
    ],
    "roles": [
     "LMTS (Lead Member of Technical Staff)",
     "Senior Manager - Software Engineering",
     "Senior Software Engineer- Infrastructure & Distributed Systems",
     "Director, Software Engineering",
-    "Head of Technology and AI Innovation - Life Sciences"
+    "Head of Technology and AI Innovation - Life Sciences",
+    "Senior Director, Software Engineering - MeshMesh",
+    "Sr. Manager/Director, Product Management, Agent Fabric Adoption (MuleSoft)",
+    "Principal Software Engineer - Edge Network",
+    "Senior Product Manager, AI-Native Customer Insights & Feedback"
    ],
-   "count": 5,
+   "count": 9,
    "aliases": [
     "MuleSoft",
     "MuleSoft (Salesforce)",

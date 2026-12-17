@@ -1070,3 +1070,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17 14:51Z: Greenhouse boards-api answered 429 again about halfway through full sweep h1217c (3 h after the 11:43Z
   429), at the default 4 workers. Next full sweeps run with HARVEST_GH_WORKERS=2 and >= 3 h apart; if a half-sweep is
   refused, the next one starts from the other half (HARVEST_ONLY with the unread boards) rather than repeating the first half.
+- 2026-12-17 audit of every saved bot report (tools: $SC/tools/rule_test.py runs the rule section of tools/apply.py offline):
+  * Wrong answers on SUBMITTED applications: Okta x5 ("Are you a U.S. Person ...?" -> No), Corelight Principal PM
+    ("unrestricted authorization ... without requiring sponsorship?" -> No; the sponsorship rule matched first),
+    LeoLabs ("U.S. citizen eligible to obtain and maintain a security clearance?" -> No; rejected Dec 11). Logged in
+    FLAGGED_APPLICATIONS.md.
+  * Fixed in CHOICE_RULES (top): US person / citizen-or-national -> Yes; unrestricted right to work / unrestricted
+    authorization -> Yes; eligible to obtain (and maintain) a security clearance -> Yes (US citizen, never held one,
+    eligible - same fact as the Oct "Clearable" rules). Holding an active clearance stays No.
+  * Before approving any Workday review, check every work-authorization / sponsorship / US-person / clearance answer.
