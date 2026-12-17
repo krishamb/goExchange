@@ -4255,7 +4255,8 @@
     "AI/ML Engineering Manager",
     "Senior Forward Deployed Engineer"
    ],
-   "status": "rejected 2026-10-27 (AI/ML Engineering Manager)"
+   "status": "rejected 2026-10-27 (AI/ML Engineering Manager); rejected 2026-12-17 (Senior Forward Deployed Engineer): Caylent email 10:34 AM PT",
+   "rejected": true
   },
   "cdw": {
    "name": "cdw",
@@ -6859,7 +6860,8 @@
     "Principal Software Engineer",
     "Senior Product Manager, IT Device Identification and Support"
    ],
-   "status": "rejected 2026-10-16; rejected 2026-11-04 (Senior AI/ML Engineer): email: decided not to move forward; rejected 2026-11-20 (Principal Data Engineer): Dragos email: not moving forward to the next step"
+   "status": "rejected 2026-10-16; rejected 2026-11-04 (Senior AI/ML Engineer): email: decided not to move forward; rejected 2026-11-20 (Principal Data Engineer): Dragos email: not moving forward to the next step; rejected 2026-12-17 (Engineering Manager, Vulnerability Management): Dragos email 11:21 AM PT",
+   "rejected": true
   },
   "drata": {
    "name": "Drata",
@@ -18436,7 +18438,8 @@
     "Architect, Front-End/Client Engineering",
     "Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform"
    ],
-   "status": "rejected 2026-10-08; again 2026-10-21 (Engineering Manager, Ad Serving)"
+   "status": "rejected 2026-10-08; again 2026-10-21 (Engineering Manager, Ad Serving); rejected 2026-12-17 (Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform): Roku email 11:27 AM PT",
+   "rejected": true
   },
   "rootinsurance": {
    "name": "Root Insurance",
@@ -32144,7 +32147,9 @@
    "roles": [
     "Senior or Staff Software Engineer, Lab Software #5021"
    ],
-   "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 17:50Z"
+   "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 17:50Z",
+   "status": "rejected 2026-12-17 (Senior or Staff Software Engineer, Lab...): GRAIL email via Lever 10:41 AM PT",
+   "rejected": true
   },
   "swiftlynxai": {
    "name": "SwiftLynx AI",
