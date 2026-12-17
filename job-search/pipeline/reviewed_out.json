@@ -1882,5 +1882,29 @@
   "title": "Applied AI Architect, Enterprise",
   "at": "2026-12-17T22:34Z",
   "why": "customer-facing pre-sales technical advisory role"
+ },
+ "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352987": {
+  "company": "Oracle",
+  "title": "Senior Core Infrastructure Engineer",
+  "at": "2026-12-17T22:47Z",
+  "why": "Oracle is at the 10-per-company limit"
+ },
+ "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506854": {
+  "company": "onsemi",
+  "title": "Sr. Manager, Backend Sourcing",
+  "at": "2026-12-17T22:47Z",
+  "why": "sourcing / procurement role, not engineering"
+ },
+ "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75940": {
+  "company": "Ford Motor Company",
+  "title": "Senior Audio Validation Engineer",
+  "at": "2026-12-17T22:47Z",
+  "why": "automotive audio validation (hardware), and Ford's form needs a typed-name signature"
+ },
+ "https://jobs.smartrecruiters.com/Mirantis/744000167595489-senior-hpc-networking-engineer": {
+  "company": "Mirantis",
+  "title": "Senior HPC Networking Engineer",
+  "at": "2026-12-17T22:47Z",
+  "why": "HPC data-center networking is out"
  }
 }

@@ -69875,9 +69875,21 @@
   "title": "Engineering Manager",
   "url": "https://www.vizientinc.com/",
   "apply_url": "",
-  "note": "Posting date not shown (other); location as posted; $214.4K/yr (as listed in the alert).  Source: TalentHop email 2026-12-17.",
+  "note": "Posting date not shown (other); location as posted; $214.4K/yr (as listed in the alert).  Source: TalentHop email 2026-12-17. Remote (US). Its links were not opened: search 'Engineering Manager' on Vizient's careers site (Workday behind it; the bot's lookup got a 429) and check the posting date there (14-day rule) before applying. One earlier Vizient application (AI/ML Engineer Team Lead, Nov 2).",
   "id": "97539c6269ee",
   "added": "2026-12-17T22:40:02Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Akamai Technologies",
+  "title": "Principal Product Manager Lead",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4385",
+  "apply_url": "",
+  "note": "Posting date not shown (oracle); location as posted; pay not stated. Posted 2026-12-17; remote (US) (United States / Cambridge, MA, US); pay up to $287K; Oracle Recruiting Cloud (bot). Source: oracle orc1217x. | Akamai's Oracle career site emails a verification code before applying, and on all four earlier bot attempts (Dec 7-15) the code never reached Gmail: apply on Akamai's careers site yourself (job 4385). One earlier Akamai application (Senior Architect - Compute Virtualization).",
+  "id": "d69cf019c629",
+  "added": "2026-12-17T22:47:58Z",
   "sent": []
  }
 ]
