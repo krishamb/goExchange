@@ -76,5 +76,12 @@
   "site": "CX_1",
   "fin": false,
   "note": "added 2026-12-15: its one-time-code email did not arrive on 12-14."
+ },
+ {
+  "host": "hdpc.fa.us2.oraclecloud.com",
+  "site": "LateralHiring",
+  "company": "Goldman Sachs",
+  "fin": true,
+  "note": "2026-12-17 mded lane: Goldman Sachs higher.gs.com roles live on this Oracle tenant"
  }
 ]
