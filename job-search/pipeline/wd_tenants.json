@@ -1,1326 +1,193 @@
 [
- {
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-  "tenant": "salesforce",
-  "site": "External_Career_Site",
-  "company": "Salesforce",
-  "company_site_name": "100 Salesforce, Inc."
- },
- {
-  "url": "https://unitytech.wd1.myworkdayjobs.com/Unity",
-  "tenant": "unitytech",
-  "site": "Unity",
-  "company": "Unity",
-  "company_site_name": "LE230 Unity Software Limited"
- },
- {
-  "url": "https://workday.wd5.myworkdayjobs.com/Workday",
-  "tenant": "workday",
-  "site": "Workday",
-  "company": "Workday"
- },
- {
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-  "tenant": "nvidia",
-  "site": "NVIDIAExternalCareerSite",
-  "company": "NVIDIA",
-  "company_site_name": "IL00 Mellanox Technologies, Ltd."
- },
- {
-  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT",
-  "tenant": "fiserv",
-  "site": "EXT",
-  "company": "Fiserv",
-  "company_site_name": "Fiserv Solutions LLC"
- },
- {
-  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site",
-  "tenant": "thomsonreuters",
-  "site": "External_Career_Site",
-  "company": "Thomson Reuters"
- },
- {
-  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
-  "tenant": "marvell",
-  "site": "MarvellCareers",
-  "company": "Marvell",
-  "company_site_name": "31 MSI - (Marvell Semiconductor Inc.) US"
- },
- {
-  "url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi",
-  "tenant": "quantiphi",
-  "site": "Careers_at_Quantiphi",
-  "company": "quantiphi",
-  "skip": "consulting services firm"
- },
- {
-  "url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers",
-  "tenant": "connect",
-  "site": "ztsystemscareers",
-  "company": "ZT Systems",
-  "company_site_name": "ZT Group Intl, Inc. dba ZT Systems"
- },
- {
-  "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers",
-  "tenant": "recar",
-  "site": "SLATEcareers",
-  "company": "SLATE",
-  "company_site_name": "Re:Car, Inc"
- },
- {
-  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
-  "tenant": "generalmotors",
-  "site": "Careers_GM",
-  "company": "General Motors",
-  "company_site_name": "General Motors LLC"
- },
- {
-  "url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
-  "tenant": "broadridge",
-  "site": "Careers",
-  "company": "Broadridge",
-  "company_site_name": "22-2640844 BR Securities Processing Solutions Inc"
- },
- {
-  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
-  "tenant": "adobe",
-  "site": "external_experienced",
-  "company": "Adobe",
-  "company_site_name": "ALAU-Adobe Systems Pty Ltd"
- },
- {
-  "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers",
-  "tenant": "genpact",
-  "site": "External_Careers",
-  "company": "genpact",
-  "skip": "consulting / BPO firm"
- },
- {
-  "url": "https://confluentmedical.wd503.myworkdayjobs.com/Confluent_Medical",
-  "tenant": "confluentmedical",
-  "site": "Confluent_Medical",
-  "company": "Confluent Medical"
- },
- {
-  "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
-  "tenant": "zillow",
-  "site": "Zillow_Group_External",
-  "company": "Zillow",
-  "company_site_name": "ZINC Zillow, Inc."
- },
- {
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa",
-  "tenant": "visa",
-  "site": "Visa",
-  "company": "Visa",
-  "company_site_name": "110 Visa U.S.A. Inc."
- },
- {
-  "url": "https://ptc.wd1.myworkdayjobs.com/PTC",
-  "tenant": "ptc",
-  "site": "PTC",
-  "company": "PTC",
-  "company_site_name": "PTC Inc"
- },
- {
-  "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-  "tenant": "mastercard",
-  "site": "CorporateCareers",
-  "company": "Mastercard",
-  "company_site_name": "US: Mastercard Technologies, LLC"
- },
- {
-  "url": "https://lendingclub.wd1.myworkdayjobs.com/External",
-  "tenant": "lendingclub",
-  "site": "External",
-  "company": "LendingClub"
- },
- {
-  "url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers",
-  "tenant": "earlywarning",
-  "site": "earlywarningcareers",
-  "company": "Early Warning"
- },
- {
-  "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers",
-  "tenant": "mufgub",
-  "site": "MUFG-Careers",
-  "company": "MUFG",
-  "company_site_name": "MUFG Bank, Ltd."
- },
- {
-  "url": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers",
-  "tenant": "doubleverify",
-  "site": "DV_Careers",
-  "company": "DoubleVerify"
- },
- {
-  "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-  "tenant": "capitalone",
-  "site": "Capital_One",
-  "company": "Capital One"
- },
- {
-  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
-  "tenant": "cadence",
-  "site": "External_Careers",
-  "company": "Cadence",
-  "company_site_name": "CADENCE US"
- },
- {
-  "url": "https://autodesk.wd1.myworkdayjobs.com/Ext",
-  "tenant": "autodesk",
-  "site": "Ext",
-  "company": "Autodesk"
- },
- {
-  "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise",
-  "tenant": "ameriprise",
-  "site": "Ameriprise",
-  "company": "Ameriprise Financial",
-  "company_site_name": "00015 Ameriprise Financial Services, LLC."
- },
- {
-  "url": "https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers",
-  "tenant": "wealthenhancement",
-  "site": "WEG_Careers",
-  "company": "Wealth Enhancement Group",
-  "company_site_name": "Wealth Enhancement Group, LLC"
- },
- {
-  "url": "https://stblaw.wd1.myworkdayjobs.com/careers",
-  "tenant": "stblaw",
-  "site": "careers",
-  "company": "stblaw",
-  "skip": "law firm"
- },
- {
-  "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers",
-  "tenant": "paloaltonetworks",
-  "site": "panwexternalcareers",
-  "company": "Palo Alto Networks"
- },
- {
-  "url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle",
-  "tenant": "carlyle",
-  "site": "Carlyle",
-  "company": "Carlyle",
-  "company_site_name": "6ZWPF CARLYLE INTERNATIONAL"
- },
- {
-  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal",
-  "tenant": "walmart",
-  "site": "WalmartExternal",
-  "company": "Walmart"
- },
- {
-  "url": "https://valeris.wd108.myworkdayjobs.com/Valeris",
-  "tenant": "valeris",
-  "site": "Valeris",
-  "company": "Valeris",
-  "company_site_name": "Valeris, Inc."
- },
- {
-  "url": "https://toryburch.wd1.myworkdayjobs.com/toryburchcareers",
-  "tenant": "toryburch",
-  "site": "toryburchcareers",
-  "company": "Tory Burch",
-  "company_site_name": "Tory Burch LLC"
- },
- {
-  "url": "https://snapchat.wd1.myworkdayjobs.com/snap",
-  "tenant": "snapchat",
-  "site": "snap",
-  "company": "Snap",
-  "company_site_name": "Quick Click Information Technology Limited, Taiwan Branch"
- },
- {
-  "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
-  "tenant": "nasdaq",
-  "site": "Global_External_Site",
-  "company": "Nasdaq",
-  "company_site_name": "NOIP Nasdaq Corporate Solutions (India) Private Limited"
- },
- {
-  "url": "https://ms.wd5.myworkdayjobs.com/External",
-  "tenant": "ms",
-  "site": "External",
-  "company": "ms",
-  "skip": "Morgan Stanley (never apply)"
- },
- {
-  "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
-  "tenant": "illumina",
-  "site": "illumina-careers",
-  "company": "Illumina",
-  "company_site_name": "GB01 Illumina Cambridge, Ltd"
- },
- {
-  "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers",
-  "tenant": "factset",
-  "site": "FactSetCareers",
-  "company": "FactSet",
-  "company_site_name": "20035 FactSet Europe Limited"
- },
- {
-  "url": "https://citi.wd5.myworkdayjobs.com/2",
-  "tenant": "citi",
-  "site": "2",
-  "company": "Citi",
-  "company_site_name": "00002 Citibank, N.A."
- },
- {
-  "url": "https://target.wd5.myworkdayjobs.com/targetcareers",
-  "tenant": "target",
-  "site": "targetcareers",
-  "company": "Target",
-  "company_site_name": "1072-28 Target India (Non-USA)"
- },
- {
-  "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
-  "tenant": "slrconsulting",
-  "site": "SLRCareers",
-  "company": "SLR Consulting",
-  "company_site_name": "SLR International Corporation"
- },
- {
-  "url": "https://roswellpark.wd5.myworkdayjobs.com/ExternalCareers",
-  "tenant": "roswellpark",
-  "site": "ExternalCareers",
-  "company": "Roswell Park Comprehensive Cancer Center",
-  "company_site_name": "10 Roswell Park Cancer Institute"
- },
- {
-  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE",
-  "tenant": "roche",
-  "site": "ROG-A2O-GENE",
-  "company": "Roche"
- },
- {
-  "url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT",
-  "tenant": "proceptbiorobotics",
-  "site": "PROCEPT",
-  "company": "PROCEPT BioRobotics"
- },
- {
-  "url": "https://postman.wd108.myworkdayjobs.com/careers",
-  "tenant": "postman",
-  "site": "careers",
-  "company": "Postman",
-  "company_site_name": "Postman, Inc."
- },
- {
-  "url": "https://pax8inc.wd12.myworkdayjobs.com/Pax8Careers",
-  "tenant": "pax8inc",
-  "site": "Pax8Careers",
-  "company": "Pax8"
- },
- {
-  "url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems",
-  "tenant": "outsystems",
-  "site": "OutSystems",
-  "company": "OutSystems",
-  "company_site_name": "Outsystems India Private Limited",
-  "skip": "2026-12-16: 429 on the first request twice (00:46Z, 02:19Z); skipped so the sweep reaches the other tenants"
- },
- {
-  "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12",
-  "tenant": "modmed",
-  "site": "ModMed12",
-  "company": "ModMed",
-  "company_site_name": "Modernizing Medicine, Inc."
- },
- {
-  "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas",
-  "tenant": "mizuho",
-  "site": "mizuhoamericas",
-  "company": "Mizuho",
-  "company_site_name": "Mizuho Americas Services LLC"
- },
- {
-  "url": "https://lplfinancial.wd1.myworkdayjobs.com/External",
-  "tenant": "lplfinancial",
-  "site": "External",
-  "company": "LPL Financial",
-  "company_site_name": "LPL Financial Corp"
- },
- {
-  "url": "https://levistraussandco.wd5.myworkdayjobs.com/External",
-  "tenant": "levistraussandco",
-  "site": "External",
-  "company": "Levi Strauss & Co."
- },
- {
-  "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
-  "tenant": "keybank",
-  "site": "External_Career_Site",
-  "company": "KeyBank",
-  "company_site_name": "0100 KeyBank National Association"
- },
- {
-  "url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site",
-  "tenant": "kcura",
-  "site": "External_Career_Site",
-  "company": "Relativity"
- },
- {
-  "url": "https://invesco.wd1.myworkdayjobs.com/IVZ",
-  "tenant": "invesco",
-  "site": "IVZ",
-  "company": "Invesco",
-  "company_site_name": "5220 Invesco (India) Private Limited"
- },
- {
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
-  "tenant": "hitachi",
-  "site": "hitachi",
-  "company": "Hitachi",
-  "company_site_name": "HITACHI ENERGY CANADA INC."
- },
- {
-  "url": "https://geico.wd1.myworkdayjobs.com/External",
-  "tenant": "geico",
-  "site": "External",
-  "company": "GEICO"
- },
- {
-  "url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC",
-  "tenant": "gapinc",
-  "site": "GAPINC",
-  "company": "Gap Inc."
- },
- {
-  "url": "https://fenwick.wd1.myworkdayjobs.com/Fenwick_External_Careers",
-  "tenant": "fenwick",
-  "site": "Fenwick_External_Careers",
-  "company": "fenwick",
-  "skip": "law firm"
- },
- {
-  "url": "https://exelixis.wd1.myworkdayjobs.com/Exel",
-  "tenant": "exelixis",
-  "site": "Exel",
-  "company": "Exelixis"
- },
- {
-  "url": "https://dowjones.wd1.myworkdayjobs.com/New_York_Post_Careers",
-  "tenant": "dowjones",
-  "site": "New_York_Post_Careers",
-  "company": "Dow Jones",
-  "company_site_name": "NYP Holdings, Inc"
- },
- {
-  "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
-  "tenant": "crowdstrike",
-  "site": "crowdstrikecareers",
-  "company": "CrowdStrike"
- },
- {
-  "url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors",
-  "tenant": "collectorsuniverse",
-  "site": "collectors",
-  "company": "Collectors"
- },
- {
-  "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers",
-  "tenant": "cohesity",
-  "site": "Cohesity_Careers",
-  "company": "Cohesity"
- },
- {
-  "url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers",
-  "tenant": "cna",
-  "site": "CNA_Careers",
-  "company": "CNA",
-  "company_site_name": "01460 Continental Casualty Company"
- },
- {
-  "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career",
-  "tenant": "cloudera",
-  "site": "External_Career",
-  "company": "Cloudera"
- },
- {
-  "url": "https://bullhorn.wd1.myworkdayjobs.com/BullhornCareers",
-  "tenant": "bullhorn",
-  "site": "BullhornCareers",
-  "company": "Bullhorn"
- },
- {
-  "url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers",
-  "tenant": "aaaie",
-  "site": "CSAACareers",
-  "company": "AAA",
-  "company_site_name": "501 CSAA Insurance Services, Inc."
- },
- {
-  "url": "https://verawholehealth.wd1.myworkdayjobs.com/External",
-  "tenant": "verawholehealth",
-  "site": "External",
-  "company": "Vera Whole Health"
- },
- {
-  "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers",
-  "tenant": "synchronyfinancial",
-  "site": "careers",
-  "company": "Synchrony",
-  "company_site_name": "Synchrony International Services Private Limited"
- },
- {
-  "url": "https://statestreet.wd1.myworkdayjobs.com/Global",
-  "tenant": "statestreet",
-  "site": "Global",
-  "company": "State Street",
-  "company_site_name": "2001 SSB&T"
- },
- {
-  "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers",
-  "tenant": "pwc",
-  "site": "US_Experienced_Careers",
-  "company": "pwc",
-  "note": "2026-12-03 applicant: 'Managing Director PWC' roles requested (consulting skip lifted for PwC only)",
-  "company_site_name": "PwC US Group LLP"
- },
- {
-  "url": "https://mtb.wd5.myworkdayjobs.com/MTB",
-  "tenant": "mtb",
-  "site": "MTB",
-  "company": "M&T Bank",
-  "company_site_name": "001 Manufacturers and Traders Trust Co"
- },
- {
-  "url": "https://magnitudesoftware.wd1.myworkdayjobs.com/External",
-  "tenant": "magnitudesoftware",
-  "site": "External",
-  "company": "Magnitude Software",
-  "company_site_name": "insightsoftware International Pvt. Ltd."
- },
- {
-  "url": "https://k2services.wd503.myworkdayjobs.com/Opensity",
-  "tenant": "k2services",
-  "site": "Opensity",
-  "company": "k2services",
-  "skip": "staffing / services firm"
- },
- {
-  "url": "https://gmh.wd12.myworkdayjobs.com/external_careers",
-  "tenant": "gmh",
-  "site": "external_careers",
-  "company": "GMH"
- },
- {
-  "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers",
-  "tenant": "gilead",
-  "site": "gileadcareers",
-  "company": "Gilead Sciences"
- },
- {
-  "url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers",
-  "tenant": "formfactor",
-  "site": "FFI-Careers",
-  "company": "FormFactor",
-  "company_site_name": "FormFactor, Inc."
- },
- {
-  "url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers",
-  "tenant": "firstam",
-  "site": "firstamericancareers",
-  "company": "First American",
-  "company_site_name": "95-2563019 First American Trust, F.S.B."
- },
- {
-  "url": "https://destinationpet.wd5.myworkdayjobs.com/DPEC",
-  "tenant": "destinationpet",
-  "site": "DPEC",
-  "company": "Destination Pet"
- },
- {
-  "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
-  "tenant": "cvshealth",
-  "site": "CVS_Health_Careers",
-  "company": "CVS Health",
-  "company_site_name": "4062 Aetna Resources, LLC",
-  "skip": "2026-12-16: 429 on the first request twice (03:16Z, 05:34Z); skipped so the sweep reaches the other tenants. CVS applications end at an applicant-only box anyway."
- },
- {
-  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
-  "tenant": "cisco",
-  "site": "Cisco_Careers",
-  "company": "Cisco",
-  "company_site_name": "020 Cisco Systems, Inc."
- },
- {
-  "url": "https://baldwin.wd1.myworkdayjobs.com/Baldwin",
-  "tenant": "baldwin",
-  "site": "Baldwin",
-  "company": "The Baldwin Group",
-  "company_site_name": "Baldwin Group Colleague, Inc.",
-  "skip": "2026-12-16: 429 on the first request twice (06:37Z, 07:38Z); skipped so the sweep reaches the other tenants (insurance brokerage, low yield)."
- },
- {
-  "url": "https://asurion.wd5.myworkdayjobs.com/AsurionCareers_US",
-  "tenant": "asurion",
-  "site": "AsurionCareers_US",
-  "company": "Asurion"
- },
- {
-  "url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks",
-  "tenant": "extremenetworks",
-  "site": "Extreme_Networks",
-  "company": "Extreme Networks",
-  "company_site_name": "300 Extreme Networks India Private Ltd \u2013 TN"
- },
- {
-  "url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma",
-  "tenant": "jsrglobal",
-  "site": "KBI_Biopharma",
-  "company": "KBI Biopharma",
-  "company_site_name": "KBI Biopharma, Inc."
- },
- {
-  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance",
-  "tenant": "creditacceptance",
-  "site": "Credit_Acceptance",
-  "company": "Credit Acceptance",
-  "company_site_name": "Credit Acceptance Corporation"
- },
- {
-  "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH",
-  "tenant": "invitationhomes",
-  "site": "INVH",
-  "company": "Invitation Homes",
-  "company_site_name": "1KD THR Property Management LP"
- },
- {
-  "url": "https://labcorp.wd1.myworkdayjobs.com/External",
-  "tenant": "labcorp",
-  "site": "External",
-  "company": "Labcorp",
-  "company_site_name": "IPL Labcorp Laboratories India Private Limited"
- },
- {
-  "url": "https://wexinc.wd5.myworkdayjobs.com/wexinc",
-  "tenant": "wexinc",
-  "site": "wexinc",
-  "company": "WEX",
-  "company_site_name": "WEX Inc"
- },
- {
-  "url": "https://centene.wd5.myworkdayjobs.com/centene_external",
-  "tenant": "centene",
-  "site": "centene_external",
-  "company": "Centene",
-  "company_site_name": "Centene Management Company LLC"
- },
- {
-  "url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers",
-  "tenant": "vetsource",
-  "site": "vetsource_careers",
-  "company": "Vetsource"
- },
- {
-  "url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site",
-  "tenant": "vhr-osvhr",
-  "site": "OSV_External_Career_Site",
-  "company": "OneSource Virtual"
- },
- {
-  "url": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint",
-  "tenant": "sailpoint",
-  "site": "SailPoint",
-  "company": "SailPoint",
-  "company_site_name": "SailPoint Technologies, Inc."
- },
- {
-  "url": "https://guidewire.wd5.myworkdayjobs.com/external",
-  "tenant": "guidewire",
-  "site": "external",
-  "company": "Guidewire Software",
-  "company_site_name": "Guidewire Software Solutions India Private Limited - Bengaluru"
- },
- {
-  "url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site",
-  "tenant": "omnissa",
-  "site": "Omnissa_External_Career_Site",
-  "company": "Omnissa",
-  "company_site_name": "Omnissa, LLC"
- },
- {
-  "tenant": "zoom",
-  "company_site_name": "",
-  "url": "https://zoom.wd5.myworkdayjobs.com/Zoom",
-  "company": "Zoom",
-  "site": "Zoom"
- },
- {
-  "tenant": "equinix",
-  "company_site_name": "00102 Equinix Canada Ltd.",
-  "url": "https://equinix.wd1.myworkdayjobs.com/External",
-  "company": "Equinix",
-  "site": "External"
- },
- {
-  "tenant": "globalhr",
-  "company_site_name": "",
-  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway",
-  "company": "RTX",
-  "site": "REC_RTX_Ext_Gateway"
- },
- {
-  "tenant": "bigcommerce",
-  "company_site_name": "Commerce.com US, Inc.",
-  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce",
-  "company": "BigCommerce",
-  "site": "Commerce"
- },
- {
-  "url": "https://akamai.wd1.myworkdayjobs.com/akamai_careers",
-  "tenant": "akamai",
-  "site": "akamai_careers",
-  "company": "Akamai Technologies",
-  "added": "2026-12-14 (Built In / Dice leads)"
- },
- {
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
-  "tenant": "motorolasolutions",
-  "site": "Careers",
-  "company": "Motorola Solutions",
-  "added": "2026-12-14 (Built In / Dice leads)",
-  "company_site_name": "100000 Motorola Solutions, Inc."
- },
- {
-  "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
-  "tenant": "highmarkhealth",
-  "site": "highmark",
-  "company": "Highmark Health",
-  "added": "2026-12-14 (Built In / Dice leads)",
-  "company_site_name": "Highmark Health"
- },
- {
-  "url": "https://arcticwolf.wd1.myworkdayjobs.com/External",
-  "tenant": "arcticwolf",
-  "site": "External",
-  "company": "Arctic Wolf",
-  "added": "2026-12-14 (Built In / Dice leads)",
-  "company_site_name": "Arctic Wolf Networks Canada, Inc."
- },
- {
-  "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers",
-  "tenant": "mckesson",
-  "site": "External_Careers",
-  "company": "McKesson",
-  "added": "2026-12-14 (Built In / Dice leads)",
-  "company_site_name": "MCD McKesson Canada Corporation / La Corporation McKesson Canada"
- },
- {
-  "url": "https://bullish.wd3.myworkdayjobs.com/Bullish",
-  "tenant": "bullish",
-  "site": "Bullish",
-  "company": "Bullish",
-  "company_site_name": "Bullish UK Services Ltd"
- },
- {
-  "url": "https://circle.wd1.myworkdayjobs.com/Circle",
-  "tenant": "circle",
-  "site": "Circle",
-  "company": "Circle",
-  "company_site_name": "Circle Internet Management Services LLC"
- },
- {
-  "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
-  "tenant": "homedepot",
-  "site": "CareerDepot",
-  "company": "The Home Depot",
-  "company_site_name": "1225 HOME DEPOT MANAGEMENT COMPANY, LLC"
- },
- {
-  "url": "https://workiva.wd503.myworkdayjobs.com/careers",
-  "tenant": "workiva",
-  "site": "careers",
-  "company": "Workiva",
-  "note": "2026-12-16 Workday-site agent; evidence: https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/Senior-Staff-Software-Engineer_R11993 | Senior Staff Software Engineer (USA - Remote)",
-  "company_site_name": "Workiva Inc."
- },
- {
-  "url": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers",
-  "tenant": "blackline",
-  "site": "blacklinecareers",
-  "company": "BlackLine",
-  "note": "2026-12-16 Workday-site agent; evidence: https://blackline.wd108.myworkdayjobs.com/blacklinecareers/job/new-york/staff-software-engineer--ai_001446-1/apply | Staff Software Engineer, AI (New York)",
-  "company_site_name": "BlackLine Systems Development and Services (India)"
- },
- {
-  "url": "https://openlane.wd115.myworkdayjobs.com/OPENLANE_Careers",
-  "tenant": "openlane",
-  "site": "OPENLANE_Careers",
-  "company": "OPENLANE",
-  "note": "2026-12-16 Workday-site agent; evidence: https://openlane.wd115.myworkdayjobs.com/en-US/OPENLANE_Careers/job/Principal-Product-Manager--Remote-_R-255222 | Principal Product Manager (Remote)"
- },
- {
-  "url": "https://datasite.wd1.myworkdayjobs.com/datasite",
-  "tenant": "datasite",
-  "site": "datasite",
-  "company": "Datasite (incl. Grata, BlueFlame AI)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://datasite.wd1.myworkdayjobs.com/en-US/datasite/job/VP--Engineering---Platform-Infrastructure---Operations_R36303 | VP, Engineering - Platform Infrastruct",
-  "company_site_name": "110 Datasite LLC"
- },
- {
-  "url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers",
-  "tenant": "duckcreek",
-  "site": "duckcreekcareers",
-  "company": "Duck Creek Technologies",
-  "note": "2026-12-16 Workday-site agent; evidence: https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55294/apply/applyManually | Sr. Director, Engineeri",
-  "company_site_name": "LE008 Duck Creek Technologies India LLP"
- },
- {
-  "url": "https://cotality.wd115.myworkdayjobs.com/global",
-  "tenant": "cotality",
-  "site": "global",
-  "company": "Cotality (formerly CoreLogic)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://cotality.wd115.myworkdayjobs.com/en-US/global/job/Milwaukee-WI/Director-of-Data-Engineering---Platforms_REQ17143 | Director of Data Engineering & Platfo",
-  "company_site_name": "330779353 CoreLogic Solutions, LLC"
- },
- {
-  "url": "https://fico.wd1.myworkdayjobs.com/External",
-  "tenant": "fico",
-  "site": "External",
-  "company": "FICO",
-  "note": "2026-12-16 Workday-site agent; evidence: https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-united-states/software-engineering---sr-director_31779 | Software Engineering - Sr. Director (Wor",
-  "company_site_name": "1 Fair Isaac Corporation"
- },
- {
-  "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies",
-  "tenant": "ssctech",
-  "site": "SSCTechnologies",
-  "company": "SS&C Technologies",
-  "note": "2026-12-16 Workday-site agent; evidence: https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/New-York-NY/Product-Manager_R42140 | Senior Principal Product Manager, GenAI Distribution Solutions (N",
-  "company_site_name": "Intralinks, Inc."
- },
- {
-  "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
-  "tenant": "spgi",
-  "site": "SPGI_Careers",
-  "company": "S&P Global",
-  "note": "2026-12-16 Workday-site agent; evidence: https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Engineering---Inbound-Data_330089-1 | Head of Engineering - Inbound Data (New York)",
-  "company_site_name": "1118 S&P OPCO LLC"
- },
- {
-  "url": "https://wk.wd3.myworkdayjobs.com/External",
-  "tenant": "wk",
-  "site": "External",
-  "company": "Wolters Kluwer",
-  "note": "2026-12-16 Workday-site agent; evidence: https://wk.wd3.myworkdayjobs.com/External/job/USA---New-York-City-NY/Product-Management-Director_R0054805 | Product Management Director (New York City)",
-  "company_site_name": "Enablon SAS"
- },
- {
-  "url": "https://relx.wd3.myworkdayjobs.com/relx",
-  "tenant": "relx",
-  "site": "relx",
-  "company": "RELX (LexisNexis, Elsevier)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Director-of-Product-Management--Innovation_R121472-1 | Director of Product Management, Innovation (Elsevier, N",
-  "company_site_name": "RELX India (Pvt) Ltd Risk div Company"
- },
- {
-  "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
-  "tenant": "blackrock",
-  "site": "BlackRock_Professional",
-  "company": "BlackRock",
-  "note": "2026-12-16 Workday-site agent; evidence: https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/San-Francisco-CA/Director--Head-of-SMA-Portfolio-Management-Engineering_R258099 | Direc"
- },
- {
-  "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
-  "tenant": "blackstone",
-  "site": "Blackstone_Careers",
-  "company": "Blackstone",
-  "note": "2026-12-16 Workday-site agent; evidence: https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Software-Engineering-Manager--VP---Private-Wealth-Technology_43593-1 | Software E"
- },
- {
-  "url": "https://athene.wd5.myworkdayjobs.com/Apollo_Careers",
-  "tenant": "athene",
-  "site": "Apollo_Careers",
-  "company": "Apollo Global Management (Athene)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://athene.wd5.myworkdayjobs.com/Apollo_Careers/job/New-York-New-York/Risk-Engineer-Lead--Investment-Engineering_R254990 | Risk Engineer Lead, Investment En"
- },
- {
-  "url": "https://aresmgmt.wd1.myworkdayjobs.com/External",
-  "tenant": "aresmgmt",
-  "site": "External",
-  "company": "Ares Management",
-  "note": "2026-12-16 Workday-site agent; evidence: https://aresmgmt.wd1.myworkdayjobs.com/en-US/External/job/Senior-Associate--AI-Engineering_R8773 | Vice President, AI Engineer (New York)"
- },
- {
-  "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers",
-  "tenant": "capgroup",
-  "site": "capitalgroupcareers",
-  "company": "Capital Group",
-  "note": "2026-12-16 Workday-site agent; evidence: https://capgroup.wd1.myworkdayjobs.com/en-US/capitalgroupcareers/job/Principal-Product-Manager--AI-Strategy-and-Product-Development-for-Investment-Research_JR77"
- },
- {
-  "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers",
-  "tenant": "fmr",
-  "site": "FidelityCareers",
-  "company": "Fidelity Investments",
-  "note": "2026-12-16 Workday-site agent; evidence: https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Director--Quant-Development_2138285 | Director, Quant Development (Jersey City, NJ)",
-  "company_site_name": "Fidelity Technology Group, LLC"
- },
- {
-  "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
-  "tenant": "wf",
-  "site": "WellsFargoJobs",
-  "company": "Wells Fargo",
-  "note": "2026-12-16 Workday-site agent; evidence: https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Engineering-Manager_R-568041 | Engineering Manager",
-  "company_site_name": "B10 Wells Fargo Bank, N. A."
- },
- {
-  "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers",
-  "tenant": "cmegroup",
-  "site": "cme_careers",
-  "company": "CME Group",
-  "note": "2026-12-16 Workday-site agent; evidence: https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Principle-Enterprise-Architect_34812-1 | Principal Enterprise Architect"
- },
- {
-  "url": "https://finra.wd1.myworkdayjobs.com/FINRA",
-  "tenant": "finra",
-  "site": "FINRA",
-  "company": "FINRA",
-  "note": "2026-12-16 Workday-site agent; evidence: https://finra.wd1.myworkdayjobs.com/en-US/FINRA/job/Staff-Software-Engineer---Java_R-010236 | Staff Software Engineer - Java (New York, hybrid)"
- },
- {
-  "url": "https://alkami.wd12.myworkdayjobs.com/Alkami",
-  "tenant": "alkami",
-  "site": "Alkami",
-  "company": "Alkami Technology",
-  "note": "2026-12-16 Workday-site agent; evidence: https://alkami.wd12.myworkdayjobs.com/Alkami/job/US-Remote/Staff-Software-Engineer--MANTL-_JR-000909 | Staff Software Engineer (MANTL) (US Remote)"
- },
- {
-  "url": "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers",
-  "tenant": "remitly",
-  "site": "Remitly_Careers",
-  "company": "Remitly",
-  "note": "2026-12-16 Workday-site agent; evidence: https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Senior-AI-Software-Engineer--High-Value-Send_R_106188-1 | Staff Software Engineer, High Value Send"
- },
- {
-  "url": "https://empowerretirement.wd5.myworkdayjobs.com/personalcapital",
-  "tenant": "empowerretirement",
-  "site": "personalcapital",
-  "company": "Empower (Personal Capital)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://empowerretirement.wd5.myworkdayjobs.com/en-US/personalcapital/job/CA-Redwood-City/Senior-Java-Engineer_R0028335-2 | Senior Java Engineer (Redwood City, "
- },
- {
-  "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
-  "tenant": "morningstar",
-  "site": "morningstar",
-  "company": "Morningstar",
-  "note": "2026-12-16 Workday-site agent; evidence: https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Sr-Engineering-Manager--Enterprise-Automation_REQ-052827-3 | Sr. Engineering Manager, Enterprise",
-  "company_site_name": "I10_MstarIndiaPvtLtd Morningstar India Private Ltd. (Delhi) Legal Entity"
- },
- {
-  "url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers",
-  "tenant": "alteryx",
-  "site": "AlteryxCareers",
-  "company": "Alteryx",
-  "note": "2026-12-16 Workday-site agent; evidence: https://alteryx.wd108.myworkdayjobs.com/en-US/AlteryxCareers/job/Lead-Product-Manager---USA-REMOTE-_R12090 | Lead Product Manager (USA REMOTE)"
- },
- {
-  "url": "https://alation.wd503.myworkdayjobs.com/ExternalSite",
-  "tenant": "alation",
-  "site": "ExternalSite",
-  "company": "Alation",
-  "note": "2026-12-16 Workday-site agent; evidence: https://alation.wd503.myworkdayjobs.com/ExternalSite/job/USA-REMOTE/Senior-Staff-Forward-Deployed-Engineer_R10000800 | Senior Staff Forward Deployed Engineer (U"
- },
- {
-  "url": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers",
-  "tenant": "liveramp",
-  "site": "LiveRampCareers",
-  "company": "LiveRamp",
-  "note": "2026-12-16 Workday-site agent; evidence: https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers/job/San-Francisco/Staff-Full-Stack-Software-Engineer_JR011958-1/apply | Sr. Backend Engineer - Activation",
-  "skip": "403 on every request (Dec 17 15:42Z and 17:28Z) while other tenants answer"
- },
- {
-  "url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
-  "tenant": "automationanywhere",
-  "site": "AutomationAnywhereJobs",
-  "company": "Automation Anywhere",
-  "note": "2026-12-16 Workday-site agent; evidence: https://automationanywhere.wd5.myworkdayjobs.com/en-US/AutomationAnywhereJobs/job/Staff-Engineer_JR1573-1 | Staff Engineer"
- },
- {
-  "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore",
-  "tenant": "uniphore",
-  "site": "Uniphore",
-  "company": "Uniphore",
-  "note": "2026-12-16 Workday-site agent; evidence: https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/Staff-AI-Scientist_JR101121 | Staff AI Scientist (Palo Alto)"
- },
- {
-  "url": "https://thetradedesk.wd5.myworkdayjobs.com/TTDExternalSite",
-  "tenant": "thetradedesk",
-  "site": "TTDExternalSite",
-  "company": "The Trade Desk",
-  "note": "2026-12-16 Workday-site agent; evidence: https://thetradedesk.wd5.myworkdayjobs.com/TTDExternalSite/job/New-York/Senior-Manager--Marketplace-Technical-Strategy_REQ-3669-1 | Senior Manager, Marketplace "
- },
- {
-  "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
-  "tenant": "osv-rubicon",
-  "site": "MagniteCareers",
-  "company": "Magnite",
-  "note": "2026-12-16 Workday-site agent; evidence: https://osv-rubicon.wd5.myworkdayjobs.com/en-US/MagniteCareers/job/New-York---New-York/Senior-Big-Data-Engineer_R-01358 | Senior Big Data Engineer (New York)"
- },
- {
-  "url": "https://integralads.wd1.myworkdayjobs.com/IAScareers",
-  "tenant": "integralads",
-  "site": "IAScareers",
-  "company": "Integral Ad Science",
-  "note": "2026-12-16 Workday-site agent; evidence: https://integralads.wd1.myworkdayjobs.com/en-US/IAScareers/job/Staff-Machine-Learning-Engineer_R-101555 | Staff Machine Learning Engineer (New York; SF also lis"
- },
- {
-  "url": "https://comscore.wd5.myworkdayjobs.com/external",
-  "tenant": "comscore",
-  "site": "external",
-  "company": "Comscore",
-  "note": "2026-12-16 Workday-site agent; evidence: https://comscore.wd5.myworkdayjobs.com/external/job/NY---NYC-Penn/Principal-Product-Manager---Creator---Social_REQ1778 | Principal Product Manager - Creator & S"
- },
- {
-  "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers",
-  "tenant": "tempus",
-  "site": "Tempus_Careers",
-  "company": "Tempus AI",
-  "note": "2026-12-16 Workday-site agent; evidence: https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314 | (Staff) Senior Machine Learning En"
- },
- {
-  "url": "https://merative.wd12.myworkdayjobs.com/external_career_site",
-  "tenant": "merative",
-  "site": "external_career_site",
-  "company": "Merative",
-  "note": "2026-12-16 Workday-site agent; evidence: https://merative.wd12.myworkdayjobs.com/external_career_site/job/remote--united-states/principal-product-manager--radiology_jr01819 | Principal Product Manager "
- },
- {
-  "url": "https://netflix.wd108.myworkdayjobs.com/Netflix",
-  "tenant": "netflix",
-  "site": "Netflix",
-  "company": "Netflix",
-  "note": "2026-12-16 Workday-site agent; evidence: https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Staff-Data-Engineer--L6----Ads_JR42273 | Staff Data Engineer (L6) - Ads (USA - Remote)"
- },
- {
-  "url": "https://ouryahoo.wd5.myworkdayjobs.com/careers",
-  "tenant": "ouryahoo",
-  "site": "careers",
-  "company": "Yahoo",
-  "note": "2026-12-16 Workday-site agent; evidence: https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/Principal-Engineer---Data-Intelligence_JR0027286-1 | Principal Engineer - Data Intelligence"
- },
- {
-  "url": "https://disney.wd5.myworkdayjobs.com/disneycareer",
-  "tenant": "disney",
-  "site": "disneycareer",
-  "company": "The Walt Disney Company (Disney Entertainment, ESPN)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://disney.wd5.myworkdayjobs.com/disneycareer/job/New-York-NY-USA/Principal-Media-Streaming-Engineer_10144180 | Principal Media Streaming Engineer (New York"
- },
- {
-  "url": "https://warnerbros.wd5.myworkdayjobs.com/global",
-  "tenant": "warnerbros",
-  "site": "global",
-  "company": "Warner Bros. Discovery",
-  "note": "2026-12-16 Workday-site agent; evidence: https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Staff-Machine-Learning-Engineer----Search_R000106532 | Staff Machine Learning Engineer - Search (Seatt"
- },
- {
-  "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers",
-  "tenant": "comcast",
-  "site": "Comcast_Careers",
-  "company": "Comcast (NBCUniversal, FreeWheel)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/ny---new-york-1407-broadway-floor-12/principal-software-engineer_r443817 | Principal Software Engine"
- },
- {
-  "url": "https://fox.wd1.myworkdayjobs.com/Domestic",
-  "tenant": "fox",
-  "site": "Domestic",
-  "company": "Fox Corporation (incl. Tubi)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Senior-Staff-Orchestration-Engineer_R50033977 | Senior Staff Orchestration Engineer"
- },
- {
-  "url": "https://condenast.wd115.myworkdayjobs.com/CondeCareers",
-  "tenant": "condenast",
-  "site": "CondeCareers",
-  "company": "Conde Nast",
-  "note": "2026-12-16 Workday-site agent; evidence: https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Director--Engineering--Front-End_R-24563-1 | Director, Engineering, Front End (New York)"
- },
- {
-  "url": "https://meredith.wd5.myworkdayjobs.com/EXT",
-  "tenant": "meredith",
-  "site": "EXT",
-  "company": "People Inc. (formerly Dotdash Meredith)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://meredith.wd5.myworkdayjobs.com/en-US/EXT/job/New-York-NY---225-Liberty-Street/Principal-Product-Manager_JR15748/apply/autofillWithResume | Principal Pro"
- },
- {
-  "url": "https://umusic.wd5.myworkdayjobs.com/UMGUS",
-  "tenant": "umusic",
-  "site": "UMGUS",
-  "company": "Universal Music Group",
-  "note": "2026-12-16 Workday-site agent; evidence: https://umusic.wd5.myworkdayjobs.com/UMGUS/job/New-York-New-York/Senior-Manager--Data-Engineering_UMG-27136/apply | Senior Manager, Data Engineering (New York)"
- },
- {
-  "url": "https://activision.wd1.myworkdayjobs.com/External",
-  "tenant": "activision",
-  "site": "External",
-  "company": "Activision Blizzard",
-  "note": "2026-12-16 Workday-site agent; evidence: https://activision.wd1.myworkdayjobs.com/en-US/External/job/San-Francisco/Staff-Software-Engineer--Full-Stack---Activision-Blizzard-Media_R026313-1/apply | Staf"
- },
- {
-  "url": "https://pixar.wd501.myworkdayjobs.com/Pixar_External_Career_Site",
-  "tenant": "pixar",
-  "site": "Pixar_External_Career_Site",
-  "company": "Pixar",
-  "note": "2026-12-16 Workday-site agent; evidence: https://pixar.wd501.myworkdayjobs.com/Pixar_External_Career_Site | career-site search page (result listed Staff Engineer, Storage Metadata and Context - Emeryvi"
- },
- {
-  "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers",
-  "tenant": "sonyglobal",
-  "site": "SonyGlobalCareers",
-  "company": "Sony (incl. Sony Interactive Entertainment)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/NA--San-Mateo-40/Principal-Technical-Program-Manager_JR-118447 | Principal Technical Progra"
- },
- {
-  "url": "https://twitter.wd5.myworkdayjobs.com/X",
-  "tenant": "twitter",
-  "site": "X",
-  "company": "X Corp",
-  "note": "2026-12-16 Workday-site agent; evidence: https://twitter.wd5.myworkdayjobs.com/en-US/X/job/New-York-City-NY/Senior-Staff-Software-Engineer---Core-Services_R100062/apply/applyManually | Senior Staff Sof"
- },
- {
-  "url": "https://expedia.wd108.myworkdayjobs.com/search",
-  "tenant": "expedia",
-  "site": "search",
-  "company": "Expedia Group",
-  "note": "2026-12-16 Workday-site agent; evidence: https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Sr-Software-Development-Engineer_R-111345 | Sr. Software Development Engineer"
- },
- {
-  "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
-  "tenant": "etsy",
-  "site": "Etsy_Careers",
-  "company": "Etsy",
-  "note": "2026-12-16 Workday-site agent; evidence: https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Senior-Staff-Machine-Learning-Engineer_JR5413-1 | Senior Staff Machine Learning Engineer (Brooklyn or "
- },
- {
-  "url": "https://turo.wd12.myworkdayjobs.com/Turo_careers",
-  "tenant": "turo",
-  "site": "Turo_careers",
-  "company": "Turo",
-  "note": "2026-12-16 Workday-site agent; evidence: https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/Group-Product-Manager--Core-Experience_R-102645 | Group Product Manager, Core Experience (San Francis"
- },
- {
-  "url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External",
-  "tenant": "shipt",
-  "site": "Shipt_External",
-  "company": "Shipt",
-  "note": "2026-12-16 Workday-site agent; evidence: https://shipt.wd1.myworkdayjobs.com/en-US/Shipt_External/job/Staff-Machine-Learning-Engineer_R4230 | Staff Machine Learning Engineer (San Francisco)"
- },
- {
-  "url": "https://grubhub.wd1.myworkdayjobs.com/External",
-  "tenant": "grubhub",
-  "site": "External",
-  "company": "Grubhub",
-  "note": "2026-12-16 Workday-site agent; evidence: https://grubhub.wd1.myworkdayjobs.com/en-US/External/job/Director-of-Engineering_JR1000000407 | Director of Engineering (New York)"
- },
- {
-  "url": "https://wonder.wd1.myworkdayjobs.com/WG",
-  "tenant": "wonder",
-  "site": "WG",
-  "company": "Wonder",
-  "note": "2026-12-16 Workday-site agent; evidence: https://wonder.wd1.myworkdayjobs.com/WG/job/New-York-NY/Senior-Staff-Software-Engineer_JR101334-2 | Senior Staff Software Engineer (New York)"
- },
- {
-  "url": "https://draftkings.wd1.myworkdayjobs.com/DraftKings",
-  "tenant": "draftkings",
-  "site": "DraftKings",
-  "company": "DraftKings",
-  "note": "2026-12-16 Workday-site agent; evidence: https://draftkings.wd1.myworkdayjobs.com/draftkings/job/remote---us/software-engineering-manager_jr14484-1 | Software Engineering Manager (Remote - US)"
- },
- {
-  "url": "https://livenation.wd1.myworkdayjobs.com/LNExternalSite",
-  "tenant": "livenation",
-  "site": "LNExternalSite",
-  "company": "Live Nation / Ticketmaster",
-  "note": "2026-12-16 Workday-site agent; evidence: https://livenation.wd1.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Georgia/Director--Data-Engineering_JR-70350 | Director, Data Engineering (Wor"
- },
- {
-  "url": "https://redhat.wd5.myworkdayjobs.com/Jobs",
-  "tenant": "redhat",
-  "site": "Jobs",
-  "company": "Red Hat",
-  "note": "2026-12-16 Workday-site agent; evidence: https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Principal-Data-Scientist_R-058399 | Principal Data Scientist (telecommute, anywhere in US)"
- },
- {
-  "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-  "tenant": "broadcom",
-  "site": "External_Career",
-  "company": "Broadcom (VMware)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/Principal-Kubernetes-Software-Engineer_R025637 | Principal Kubernetes Software Engineer (Palo A"
- },
- {
-  "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs",
-  "tenant": "ffive",
-  "site": "f5jobs",
-  "company": "F5",
-  "note": "2026-12-16 Workday-site agent; evidence: https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Principal-Software-Engineer--Distributed-Cloud_RP1034227 | Principal Software Engineer, Distributed Cloud ("
- },
- {
-  "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers",
-  "tenant": "proofpoint",
-  "site": "ProofpointCareers",
-  "company": "Proofpoint",
-  "note": "2026-12-16 Workday-site agent; evidence: https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Staff-Business-Analytics-Engineer_R14928 | Staff Business Analytics Engineer (Sunnyvale HQ)"
- },
- {
-  "url": "https://mymoose.wd1.myworkdayjobs.com/careers",
-  "tenant": "mymoose",
-  "site": "careers",
-  "company": "Rapid7",
-  "note": "2026-12-16 Workday-site agent; evidence: https://mymoose.wd1.myworkdayjobs.com/en-US/careers/job/Principal-AI-Engineer---Agent-Memory---Context-Engineering_R12698 | Principal AI Engineer - Agent Memory"
- },
- {
-  "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
-  "tenant": "zendesk",
-  "site": "zendesk",
-  "company": "Zendesk",
-  "note": "2026-12-16 Workday-site agent; evidence: https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Principal-Product-Manager_R35027-1 | Principal Product Manager"
- },
- {
-  "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers",
-  "tenant": "ringcentral",
-  "site": "RingCentral_Careers",
-  "company": "RingCentral",
-  "note": "2026-12-16 Workday-site agent; evidence: https://ringcentral.wd1.myworkdayjobs.com/en-US/RingCentral_Careers/job/Belmont-California/Senior-Principal-Product-Manager_R078470/apply/useMyLastApplication |"
- },
- {
-  "url": "https://genesys.wd1.myworkdayjobs.com/Genesys",
-  "tenant": "genesys",
-  "site": "Genesys",
-  "company": "Genesys",
-  "note": "2026-12-16 Workday-site agent; evidence: https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Texas-USA/Senior-Principal--AI-Software-Engineer--Agentic---Industry-Solutions_JR111418-2/apply/autofill"
- },
- {
-  "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan",
-  "tenant": "servicetitan",
-  "site": "ServiceTitan",
-  "company": "ServiceTitan",
-  "note": "2026-12-16 Workday-site agent; evidence: https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Principal-Software-Engineer--Platform--DevEx-_JR115781 | Principal Software Engineer, Plat"
- },
- {
-  "url": "https://calix.wd1.myworkdayjobs.com/External",
-  "tenant": "calix",
-  "site": "External",
-  "company": "Calix",
-  "note": "2026-12-16 Workday-site agent; evidence: https://calix.wd1.myworkdayjobs.com/en-US/External/job/Staff-Enterprise-AI-Engineer---Agentic-Workflows---Productivity_R-11778 | Staff Enterprise AI Engineer - "
- },
- {
-  "url": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite",
-  "tenant": "web",
-  "site": "ExternalCareerSite",
-  "company": "Newfold Digital (Bluehost, Web.com)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/United-States---Remote/Principal-Product-Manager--AI-Applications_R15575 | Principal Product Manager, A"
- },
- {
-  "url": "https://stord.wd503.myworkdayjobs.com/Stord_External_Career",
-  "tenant": "stord",
-  "site": "Stord_External_Career",
-  "company": "Stord",
-  "note": "2026-12-16 Workday-site agent; evidence: https://stord.wd503.myworkdayjobs.com/stord_external_career/job/remote-united-states/director-of-data_jr101649 | Director of Data (Remote - United States)"
- },
- {
-  "url": "https://phreesia.wd1.myworkdayjobs.com/Phreesia",
-  "tenant": "phreesia",
-  "site": "Phreesia",
-  "company": "Phreesia",
-  "note": "2026-12-16 Workday-site agent; evidence: https://phreesia.wd1.myworkdayjobs.com/en-US/Phreesia/job/Staff-Principal-Engineer_R4891-1 | Staff/Principal Engineer (Remote - United States)"
- },
- {
-  "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US",
-  "tenant": "availity",
-  "site": "Availity_Careers_US",
-  "company": "Availity",
-  "note": "2026-12-16 Workday-site agent; evidence: https://availity.wd1.myworkdayjobs.com/en-US/Availity_Careers_US/job/Director--Product-Management--PDM--Remote-_R0008391 | Director, Product Management, PDM (Re"
- },
- {
-  "url": "https://zelis.wd115.myworkdayjobs.com/zeliscareers",
-  "tenant": "zelis",
-  "site": "zeliscareers",
-  "company": "Zelis",
-  "note": "2026-12-16 Workday-site agent; evidence: https://zelis.wd115.myworkdayjobs.com/en-US/zeliscareers/job/us-nj-remote/lead-product-manager--ai-platform_jr111775/apply/autofillWithResume | Lead Product Man"
- },
- {
-  "url": "https://evolent.wd1.myworkdayjobs.com/External",
-  "tenant": "evolent",
-  "site": "External",
-  "company": "Evolent",
-  "note": "2026-12-16 Workday-site agent; evidence: https://evolent.wd1.myworkdayjobs.com/en-US/External/job/Director--Product-Management--AI-Platform-_JR-916628 | Director, Product Management (AI Platform)"
- },
- {
-  "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site",
-  "tenant": "humana",
-  "site": "Humana_External_Career_Site",
-  "company": "Humana",
-  "note": "2026-12-16 Workday-site agent; evidence: https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Principal-Product-Manager--AI_R-425568 | Principal Product Manager, AI (New York amon"
- },
- {
-  "url": "https://irhythmtech.wd5.myworkdayjobs.com/irhythm",
-  "tenant": "irhythmtech",
-  "site": "irhythm",
-  "company": "iRhythm Technologies",
-  "note": "2026-12-16 Workday-site agent; evidence: https://irhythmtech.wd5.myworkdayjobs.com/en-GB/irhythm/job/Remote---US/Director--AI-Platform---Transformation_JR1774 | Director, AI Platform & Transformation ("
- },
- {
-  "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring",
-  "tenant": "teladoc",
-  "site": "teladochealth_is_hiring",
-  "company": "Teladoc Health",
-  "note": "2026-12-16 Workday-site agent; evidence: https://teladoc.wd503.myworkdayjobs.com/en-US/teladochealth_is_hiring/job/Principal-Product-Manager--Member-Experience_JR21171 | Principal Product Manager, Memb"
- },
- {
-  "url": "https://lilly.wd5.myworkdayjobs.com/LLY",
-  "tenant": "lilly",
-  "site": "LLY",
-  "company": "Eli Lilly (Silicon Valley tech hub)",
-  "note": "2026-12-16 Workday-site agent; evidence: https://lilly.wd5.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Senior-Director--Software-Engineering---Silicon-Valley-Hub_R-106275/apply/useMyLastApplica"
- },
- {
-  "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external",
-  "tenant": "cccis",
-  "site": "broadbean_external",
-  "company": "CCC Intelligent Solutions",
-  "note": "2026-12-16 Workday-site agent; evidence: https://cccis.wd1.myworkdayjobs.com/en-US/broadbean_external/job/Principal-Product-Manager--Agentic-Operations_0014934 | Principal Product Manager, Agentic Oper"
- },
- {
-  "url": "https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia",
-  "tenant": "outfrontmedia",
-  "site": "outfrontmedia",
-  "company": "OUTFRONT Media",
-  "note": "2026-12-16 Workday-site agent; evidence: https://outfrontmedia.wd1.myworkdayjobs.com/en-US/outfrontmedia/job/Director-of-Product-Management--Core-Systems_R-004554 | Director of Product Management, Core"
- },
- {
-  "url": "https://hummingbird.wd1.myworkdayjobs.com/hummingbird",
-  "tenant": "hummingbird",
-  "site": "hummingbird",
-  "company": "Hummingbird Healthcare"
- },
- {
-  "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities",
-  "tenant": "horizonmedia",
-  "site": "CareerOpportunities",
-  "company": "Horizon Media"
- },
- {
-  "url": "https://independencepetgroup.wd12.myworkdayjobs.com/Careers",
-  "tenant": "independencepetgroup",
-  "site": "Careers",
-  "company": "Independence Pet Holdings"
- },
- {
-  "url": "https://archgroup.wd1.myworkdayjobs.com/careers",
-  "tenant": "archgroup",
-  "site": "careers",
-  "company": "Arch Capital Group"
- },
- {
-  "url": "https://risepoint.wd503.myworkdayjobs.com/Risepoint",
-  "tenant": "risepoint",
-  "site": "Risepoint",
-  "company": "Risepoint"
- }
+{"url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "tenant": "salesforce", "site": "External_Career_Site", "company": "Salesforce", "company_site_name": "100 Salesforce, Inc."},
+{"url": "https://unitytech.wd1.myworkdayjobs.com/Unity", "tenant": "unitytech", "site": "Unity", "company": "Unity", "company_site_name": "LE230 Unity Software Limited"},
+{"url": "https://workday.wd5.myworkdayjobs.com/Workday", "tenant": "workday", "site": "Workday", "company": "Workday"},
+{"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite", "tenant": "nvidia", "site": "NVIDIAExternalCareerSite", "company": "NVIDIA", "company_site_name": "IL00 Mellanox Technologies, Ltd."},
+{"url": "https://fiserv.wd5.myworkdayjobs.com/EXT", "tenant": "fiserv", "site": "EXT", "company": "Fiserv", "company_site_name": "Fiserv Solutions LLC"},
+{"url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site", "tenant": "thomsonreuters", "site": "External_Career_Site", "company": "Thomson Reuters"},
+{"url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers", "tenant": "marvell", "site": "MarvellCareers", "company": "Marvell", "company_site_name": "31 MSI - (Marvell Semiconductor Inc.) US"},
+{"url": "https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi", "tenant": "quantiphi", "site": "Careers_at_Quantiphi", "company": "quantiphi", "skip": "consulting services firm"},
+{"url": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers", "tenant": "connect", "site": "ztsystemscareers", "company": "ZT Systems", "company_site_name": "ZT Group Intl, Inc. dba ZT Systems"},
+{"url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers", "tenant": "recar", "site": "SLATEcareers", "company": "SLATE", "company_site_name": "Re:Car, Inc"},
+{"url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM", "tenant": "generalmotors", "site": "Careers_GM", "company": "General Motors", "company_site_name": "General Motors LLC"},
+{"url": "https://broadridge.wd5.myworkdayjobs.com/Careers", "tenant": "broadridge", "site": "Careers", "company": "Broadridge", "company_site_name": "22-2640844 BR Securities Processing Solutions Inc"},
+{"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced", "tenant": "adobe", "site": "external_experienced", "company": "Adobe", "company_site_name": "ALAU-Adobe Systems Pty Ltd"},
+{"url": "https://genpact.wd108.myworkdayjobs.com/External_Careers", "tenant": "genpact", "site": "External_Careers", "company": "genpact", "skip": "consulting / BPO firm"},
+{"url": "https://confluentmedical.wd503.myworkdayjobs.com/Confluent_Medical", "tenant": "confluentmedical", "site": "Confluent_Medical", "company": "Confluent Medical"},
+{"url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External", "tenant": "zillow", "site": "Zillow_Group_External", "company": "Zillow", "company_site_name": "ZINC Zillow, Inc."},
+{"url": "https://visa.wd5.myworkdayjobs.com/Visa", "tenant": "visa", "site": "Visa", "company": "Visa", "company_site_name": "110 Visa U.S.A. Inc."},
+{"url": "https://ptc.wd1.myworkdayjobs.com/PTC", "tenant": "ptc", "site": "PTC", "company": "PTC", "company_site_name": "PTC Inc"},
+{"url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers", "tenant": "mastercard", "site": "CorporateCareers", "company": "Mastercard", "company_site_name": "US: Mastercard Technologies, LLC"},
+{"url": "https://lendingclub.wd1.myworkdayjobs.com/External", "tenant": "lendingclub", "site": "External", "company": "LendingClub"},
+{"url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers", "tenant": "earlywarning", "site": "earlywarningcareers", "company": "Early Warning"},
+{"url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers", "tenant": "mufgub", "site": "MUFG-Careers", "company": "MUFG", "company_site_name": "MUFG Bank, Ltd."},
+{"url": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers", "tenant": "doubleverify", "site": "DV_Careers", "company": "DoubleVerify"},
+{"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One", "tenant": "capitalone", "site": "Capital_One", "company": "Capital One"},
+{"url": "https://cadence.wd1.myworkdayjobs.com/External_Careers", "tenant": "cadence", "site": "External_Careers", "company": "Cadence", "company_site_name": "CADENCE US"},
+{"url": "https://autodesk.wd1.myworkdayjobs.com/Ext", "tenant": "autodesk", "site": "Ext", "company": "Autodesk"},
+{"url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise", "tenant": "ameriprise", "site": "Ameriprise", "company": "Ameriprise Financial", "company_site_name": "00015 Ameriprise Financial Services, LLC."},
+{"url": "https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers", "tenant": "wealthenhancement", "site": "WEG_Careers", "company": "Wealth Enhancement Group", "company_site_name": "Wealth Enhancement Group, LLC"},
+{"url": "https://stblaw.wd1.myworkdayjobs.com/careers", "tenant": "stblaw", "site": "careers", "company": "stblaw", "skip": "law firm"},
+{"url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers", "tenant": "paloaltonetworks", "site": "panwexternalcareers", "company": "Palo Alto Networks"},
+{"url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle", "tenant": "carlyle", "site": "Carlyle", "company": "Carlyle", "company_site_name": "6ZWPF CARLYLE INTERNATIONAL"},
+{"url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal", "tenant": "walmart", "site": "WalmartExternal", "company": "Walmart"},
+{"url": "https://valeris.wd108.myworkdayjobs.com/Valeris", "tenant": "valeris", "site": "Valeris", "company": "Valeris", "company_site_name": "Valeris, Inc."},
+{"url": "https://toryburch.wd1.myworkdayjobs.com/toryburchcareers", "tenant": "toryburch", "site": "toryburchcareers", "company": "Tory Burch", "company_site_name": "Tory Burch LLC"},
+{"url": "https://snapchat.wd1.myworkdayjobs.com/snap", "tenant": "snapchat", "site": "snap", "company": "Snap", "company_site_name": "Quick Click Information Technology Limited, Taiwan Branch"},
+{"url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site", "tenant": "nasdaq", "site": "Global_External_Site", "company": "Nasdaq", "company_site_name": "NOIP Nasdaq Corporate Solutions (India) Private Limited"},
+{"url": "https://ms.wd5.myworkdayjobs.com/External", "tenant": "ms", "site": "External", "company": "ms", "skip": "Morgan Stanley (never apply)"},
+{"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers", "tenant": "illumina", "site": "illumina-careers", "company": "Illumina", "company_site_name": "GB01 Illumina Cambridge, Ltd"},
+{"url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers", "tenant": "factset", "site": "FactSetCareers", "company": "FactSet", "company_site_name": "20035 FactSet Europe Limited"},
+{"url": "https://citi.wd5.myworkdayjobs.com/2", "tenant": "citi", "site": "2", "company": "Citi", "company_site_name": "00002 Citibank, N.A."},
+{"url": "https://target.wd5.myworkdayjobs.com/targetcareers", "tenant": "target", "site": "targetcareers", "company": "Target", "company_site_name": "1072-28 Target India (Non-USA)"},
+{"url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers", "tenant": "slrconsulting", "site": "SLRCareers", "company": "SLR Consulting", "company_site_name": "SLR International Corporation"},
+{"url": "https://roswellpark.wd5.myworkdayjobs.com/ExternalCareers", "tenant": "roswellpark", "site": "ExternalCareers", "company": "Roswell Park Comprehensive Cancer Center", "company_site_name": "10 Roswell Park Cancer Institute"},
+{"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE", "tenant": "roche", "site": "ROG-A2O-GENE", "company": "Roche"},
+{"url": "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT", "tenant": "proceptbiorobotics", "site": "PROCEPT", "company": "PROCEPT BioRobotics"},
+{"url": "https://postman.wd108.myworkdayjobs.com/careers", "tenant": "postman", "site": "careers", "company": "Postman", "company_site_name": "Postman, Inc."},
+{"url": "https://pax8inc.wd12.myworkdayjobs.com/Pax8Careers", "tenant": "pax8inc", "site": "Pax8Careers", "company": "Pax8"},
+{"url": "https://outsystems.wd503.myworkdayjobs.com/OutSystems", "tenant": "outsystems", "site": "OutSystems", "company": "OutSystems", "company_site_name": "Outsystems India Private Limited", "skip": "2026-12-16: 429 on the first request twice (00:46Z, 02:19Z); skipped so the sweep reaches the other tenants"},
+{"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12", "tenant": "modmed", "site": "ModMed12", "company": "ModMed", "company_site_name": "Modernizing Medicine, Inc."},
+{"url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas", "tenant": "mizuho", "site": "mizuhoamericas", "company": "Mizuho", "company_site_name": "Mizuho Americas Services LLC"},
+{"url": "https://lplfinancial.wd1.myworkdayjobs.com/External", "tenant": "lplfinancial", "site": "External", "company": "LPL Financial", "company_site_name": "LPL Financial Corp"},
+{"url": "https://levistraussandco.wd5.myworkdayjobs.com/External", "tenant": "levistraussandco", "site": "External", "company": "Levi Strauss & Co."},
+{"url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site", "tenant": "keybank", "site": "External_Career_Site", "company": "KeyBank", "company_site_name": "0100 KeyBank National Association"},
+{"url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site", "tenant": "kcura", "site": "External_Career_Site", "company": "Relativity"},
+{"url": "https://invesco.wd1.myworkdayjobs.com/IVZ", "tenant": "invesco", "site": "IVZ", "company": "Invesco", "company_site_name": "5220 Invesco (India) Private Limited"},
+{"url": "https://hitachi.wd1.myworkdayjobs.com/hitachi", "tenant": "hitachi", "site": "hitachi", "company": "Hitachi", "company_site_name": "HITACHI ENERGY CANADA INC."},
+{"url": "https://geico.wd1.myworkdayjobs.com/External", "tenant": "geico", "site": "External", "company": "GEICO"},
+{"url": "https://gapinc.wd1.myworkdayjobs.com/GAPINC", "tenant": "gapinc", "site": "GAPINC", "company": "Gap Inc."},
+{"url": "https://fenwick.wd1.myworkdayjobs.com/Fenwick_External_Careers", "tenant": "fenwick", "site": "Fenwick_External_Careers", "company": "fenwick", "skip": "law firm"},
+{"url": "https://exelixis.wd1.myworkdayjobs.com/Exel", "tenant": "exelixis", "site": "Exel", "company": "Exelixis"},
+{"url": "https://dowjones.wd1.myworkdayjobs.com/New_York_Post_Careers", "tenant": "dowjones", "site": "New_York_Post_Careers", "company": "Dow Jones", "company_site_name": "NYP Holdings, Inc"},
+{"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers", "tenant": "crowdstrike", "site": "crowdstrikecareers", "company": "CrowdStrike"},
+{"url": "https://collectorsuniverse.wd1.myworkdayjobs.com/collectors", "tenant": "collectorsuniverse", "site": "collectors", "company": "Collectors"},
+{"url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers", "tenant": "cohesity", "site": "Cohesity_Careers", "company": "Cohesity"},
+{"url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers", "tenant": "cna", "site": "CNA_Careers", "company": "CNA", "company_site_name": "01460 Continental Casualty Company"},
+{"url": "https://cloudera.wd5.myworkdayjobs.com/External_Career", "tenant": "cloudera", "site": "External_Career", "company": "Cloudera"},
+{"url": "https://bullhorn.wd1.myworkdayjobs.com/BullhornCareers", "tenant": "bullhorn", "site": "BullhornCareers", "company": "Bullhorn"},
+{"url": "https://aaaie.wd1.myworkdayjobs.com/CSAACareers", "tenant": "aaaie", "site": "CSAACareers", "company": "AAA", "company_site_name": "501 CSAA Insurance Services, Inc."},
+{"url": "https://verawholehealth.wd1.myworkdayjobs.com/External", "tenant": "verawholehealth", "site": "External", "company": "Vera Whole Health"},
+{"url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers", "tenant": "synchronyfinancial", "site": "careers", "company": "Synchrony", "company_site_name": "Synchrony International Services Private Limited"},
+{"url": "https://statestreet.wd1.myworkdayjobs.com/Global", "tenant": "statestreet", "site": "Global", "company": "State Street", "company_site_name": "2001 SSB&T"},
+{"url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers", "tenant": "pwc", "site": "US_Experienced_Careers", "company": "pwc", "note": "2026-12-03 applicant: 'Managing Director PWC' roles requested (consulting skip lifted for PwC only)", "company_site_name": "PwC US Group LLP"},
+{"url": "https://mtb.wd5.myworkdayjobs.com/MTB", "tenant": "mtb", "site": "MTB", "company": "M&T Bank", "company_site_name": "001 Manufacturers and Traders Trust Co"},
+{"url": "https://magnitudesoftware.wd1.myworkdayjobs.com/External", "tenant": "magnitudesoftware", "site": "External", "company": "Magnitude Software", "company_site_name": "insightsoftware International Pvt. Ltd."},
+{"url": "https://k2services.wd503.myworkdayjobs.com/Opensity", "tenant": "k2services", "site": "Opensity", "company": "k2services", "skip": "staffing / services firm"},
+{"url": "https://gmh.wd12.myworkdayjobs.com/external_careers", "tenant": "gmh", "site": "external_careers", "company": "GMH"},
+{"url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers", "tenant": "gilead", "site": "gileadcareers", "company": "Gilead Sciences"},
+{"url": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers", "tenant": "formfactor", "site": "FFI-Careers", "company": "FormFactor", "company_site_name": "FormFactor, Inc."},
+{"url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers", "tenant": "firstam", "site": "firstamericancareers", "company": "First American", "company_site_name": "95-2563019 First American Trust, F.S.B."},
+{"url": "https://destinationpet.wd5.myworkdayjobs.com/DPEC", "tenant": "destinationpet", "site": "DPEC", "company": "Destination Pet"},
+{"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers", "tenant": "cvshealth", "site": "CVS_Health_Careers", "company": "CVS Health", "company_site_name": "4062 Aetna Resources, LLC", "skip": "2026-12-16: 429 on the first request twice (03:16Z, 05:34Z); skipped so the sweep reaches the other tenants. CVS applications end at an applicant-only box anyway."},
+{"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers", "tenant": "cisco", "site": "Cisco_Careers", "company": "Cisco", "company_site_name": "020 Cisco Systems, Inc."},
+{"url": "https://baldwin.wd1.myworkdayjobs.com/Baldwin", "tenant": "baldwin", "site": "Baldwin", "company": "The Baldwin Group", "company_site_name": "Baldwin Group Colleague, Inc.", "skip": "2026-12-16: 429 on the first request twice (06:37Z, 07:38Z); skipped so the sweep reaches the other tenants (insurance brokerage, low yield)."},
+{"url": "https://asurion.wd5.myworkdayjobs.com/AsurionCareers_US", "tenant": "asurion", "site": "AsurionCareers_US", "company": "Asurion"},
+{"url": "https://extremenetworks.wd503.myworkdayjobs.com/Extreme_Networks", "tenant": "extremenetworks", "site": "Extreme_Networks", "company": "Extreme Networks", "company_site_name": "300 Extreme Networks India Private Ltd \u2013 TN"},
+{"url": "https://jsrglobal.wd1.myworkdayjobs.com/KBI_Biopharma", "tenant": "jsrglobal", "site": "KBI_Biopharma", "company": "KBI Biopharma", "company_site_name": "KBI Biopharma, Inc."},
+{"url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance", "tenant": "creditacceptance", "site": "Credit_Acceptance", "company": "Credit Acceptance", "company_site_name": "Credit Acceptance Corporation"},
+{"url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH", "tenant": "invitationhomes", "site": "INVH", "company": "Invitation Homes", "company_site_name": "1KD THR Property Management LP"},
+{"url": "https://labcorp.wd1.myworkdayjobs.com/External", "tenant": "labcorp", "site": "External", "company": "Labcorp", "company_site_name": "IPL Labcorp Laboratories India Private Limited"},
+{"url": "https://wexinc.wd5.myworkdayjobs.com/wexinc", "tenant": "wexinc", "site": "wexinc", "company": "WEX", "company_site_name": "WEX Inc"},
+{"url": "https://centene.wd5.myworkdayjobs.com/centene_external", "tenant": "centene", "site": "centene_external", "company": "Centene", "company_site_name": "Centene Management Company LLC"},
+{"url": "https://vetsource.wd504.myworkdayjobs.com/vetsource_careers", "tenant": "vetsource", "site": "vetsource_careers", "company": "Vetsource"},
+{"url": "https://vhr-osvhr.wd1.myworkdayjobs.com/OSV_External_Career_Site", "tenant": "vhr-osvhr", "site": "OSV_External_Career_Site", "company": "OneSource Virtual"},
+{"url": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint", "tenant": "sailpoint", "site": "SailPoint", "company": "SailPoint", "company_site_name": "SailPoint Technologies, Inc."},
+{"url": "https://guidewire.wd5.myworkdayjobs.com/external", "tenant": "guidewire", "site": "external", "company": "Guidewire Software", "company_site_name": "Guidewire Software Solutions India Private Limited - Bengaluru"},
+{"url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site", "tenant": "omnissa", "site": "Omnissa_External_Career_Site", "company": "Omnissa", "company_site_name": "Omnissa, LLC"},
+{"tenant": "zoom", "company_site_name": "", "url": "https://zoom.wd5.myworkdayjobs.com/Zoom", "company": "Zoom", "site": "Zoom"},
+{"tenant": "equinix", "company_site_name": "00102 Equinix Canada Ltd.", "url": "https://equinix.wd1.myworkdayjobs.com/External", "company": "Equinix", "site": "External"},
+{"tenant": "globalhr", "company_site_name": "", "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway", "company": "RTX", "site": "REC_RTX_Ext_Gateway"},
+{"tenant": "bigcommerce", "company_site_name": "Commerce.com US, Inc.", "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce", "company": "BigCommerce", "site": "Commerce"},
+{"url": "https://akamai.wd1.myworkdayjobs.com/akamai_careers", "tenant": "akamai", "site": "akamai_careers", "company": "Akamai Technologies", "added": "2026-12-14 (Built In / Dice leads)"},
+{"url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers", "tenant": "motorolasolutions", "site": "Careers", "company": "Motorola Solutions", "added": "2026-12-14 (Built In / Dice leads)", "company_site_name": "100000 Motorola Solutions, Inc."},
+{"url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark", "tenant": "highmarkhealth", "site": "highmark", "company": "Highmark Health", "added": "2026-12-14 (Built In / Dice leads)", "company_site_name": "Highmark Health"},
+{"url": "https://arcticwolf.wd1.myworkdayjobs.com/External", "tenant": "arcticwolf", "site": "External", "company": "Arctic Wolf", "added": "2026-12-14 (Built In / Dice leads)", "company_site_name": "Arctic Wolf Networks Canada, Inc."},
+{"url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers", "tenant": "mckesson", "site": "External_Careers", "company": "McKesson", "added": "2026-12-14 (Built In / Dice leads)", "company_site_name": "MCD McKesson Canada Corporation / La Corporation McKesson Canada"},
+{"url": "https://bullish.wd3.myworkdayjobs.com/Bullish", "tenant": "bullish", "site": "Bullish", "company": "Bullish", "company_site_name": "Bullish UK Services Ltd"},
+{"url": "https://circle.wd1.myworkdayjobs.com/Circle", "tenant": "circle", "site": "Circle", "company": "Circle", "company_site_name": "Circle Internet Management Services LLC"},
+{"url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot", "tenant": "homedepot", "site": "CareerDepot", "company": "The Home Depot", "company_site_name": "1225 HOME DEPOT MANAGEMENT COMPANY, LLC"},
+{"url": "https://workiva.wd503.myworkdayjobs.com/careers", "tenant": "workiva", "site": "careers", "company": "Workiva", "note": "2026-12-16 Workday-site agent; evidence: https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/Senior-Staff-Software-Engineer_R11993 | Senior Staff Software Engineer (USA - Remote)", "company_site_name": "Workiva Inc."},
+{"url": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers", "tenant": "blackline", "site": "blacklinecareers", "company": "BlackLine", "note": "2026-12-16 Workday-site agent; evidence: https://blackline.wd108.myworkdayjobs.com/blacklinecareers/job/new-york/staff-software-engineer--ai_001446-1/apply | Staff Software Engineer, AI (New York)", "company_site_name": "BlackLine Systems Development and Services (India)"},
+{"url": "https://openlane.wd115.myworkdayjobs.com/OPENLANE_Careers", "tenant": "openlane", "site": "OPENLANE_Careers", "company": "OPENLANE", "note": "2026-12-16 Workday-site agent; evidence: https://openlane.wd115.myworkdayjobs.com/en-US/OPENLANE_Careers/job/Principal-Product-Manager--Remote-_R-255222 | Principal Product Manager (Remote)"},
+{"url": "https://datasite.wd1.myworkdayjobs.com/datasite", "tenant": "datasite", "site": "datasite", "company": "Datasite (incl. Grata, BlueFlame AI)", "note": "2026-12-16 Workday-site agent; evidence: https://datasite.wd1.myworkdayjobs.com/en-US/datasite/job/VP--Engineering---Platform-Infrastructure---Operations_R36303 | VP, Engineering - Platform Infrastruct", "company_site_name": "110 Datasite LLC"},
+{"url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers", "tenant": "duckcreek", "site": "duckcreekcareers", "company": "Duck Creek Technologies", "note": "2026-12-16 Workday-site agent; evidence: https://duckcreek.wd1.myworkdayjobs.com/en-US/duckcreekcareers/job/Bay-Area-CA/Sr-Director--Engineering_REQID55294/apply/applyManually | Sr. Director, Engineeri", "company_site_name": "LE008 Duck Creek Technologies India LLP"},
+{"url": "https://cotality.wd115.myworkdayjobs.com/global", "tenant": "cotality", "site": "global", "company": "Cotality (formerly CoreLogic)", "note": "2026-12-16 Workday-site agent; evidence: https://cotality.wd115.myworkdayjobs.com/en-US/global/job/Milwaukee-WI/Director-of-Data-Engineering---Platforms_REQ17143 | Director of Data Engineering & Platfo", "company_site_name": "330779353 CoreLogic Solutions, LLC"},
+{"url": "https://fico.wd1.myworkdayjobs.com/External", "tenant": "fico", "site": "External", "company": "FICO", "note": "2026-12-16 Workday-site agent; evidence: https://fico.wd1.myworkdayjobs.com/external/job/work-from-home-united-states/software-engineering---sr-director_31779 | Software Engineering - Sr. Director (Wor", "company_site_name": "1 Fair Isaac Corporation"},
+{"url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies", "tenant": "ssctech", "site": "SSCTechnologies", "company": "SS&C Technologies", "note": "2026-12-16 Workday-site agent; evidence: https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/New-York-NY/Product-Manager_R42140 | Senior Principal Product Manager, GenAI Distribution Solutions (N", "company_site_name": "Intralinks, Inc."},
+{"url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers", "tenant": "spgi", "site": "SPGI_Careers", "company": "S&P Global", "note": "2026-12-16 Workday-site agent; evidence: https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Head-of-Engineering---Inbound-Data_330089-1 | Head of Engineering - Inbound Data (New York)", "company_site_name": "1118 S&P OPCO LLC"},
+{"url": "https://wk.wd3.myworkdayjobs.com/External", "tenant": "wk", "site": "External", "company": "Wolters Kluwer", "note": "2026-12-16 Workday-site agent; evidence: https://wk.wd3.myworkdayjobs.com/External/job/USA---New-York-City-NY/Product-Management-Director_R0054805 | Product Management Director (New York City)", "company_site_name": "Enablon SAS"},
+{"url": "https://relx.wd3.myworkdayjobs.com/relx", "tenant": "relx", "site": "relx", "company": "RELX (LexisNexis, Elsevier)", "note": "2026-12-16 Workday-site agent; evidence: https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Director-of-Product-Management--Innovation_R121472-1 | Director of Product Management, Innovation (Elsevier, N", "company_site_name": "RELX India (Pvt) Ltd Risk div Company"},
+{"url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional", "tenant": "blackrock", "site": "BlackRock_Professional", "company": "BlackRock", "note": "2026-12-16 Workday-site agent; evidence: https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/San-Francisco-CA/Director--Head-of-SMA-Portfolio-Management-Engineering_R258099 | Direc"},
+{"url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers", "tenant": "blackstone", "site": "Blackstone_Careers", "company": "Blackstone", "note": "2026-12-16 Workday-site agent; evidence: https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Software-Engineering-Manager--VP---Private-Wealth-Technology_43593-1 | Software E"},
+{"url": "https://athene.wd5.myworkdayjobs.com/Apollo_Careers", "tenant": "athene", "site": "Apollo_Careers", "company": "Apollo Global Management (Athene)", "note": "2026-12-16 Workday-site agent; evidence: https://athene.wd5.myworkdayjobs.com/Apollo_Careers/job/New-York-New-York/Risk-Engineer-Lead--Investment-Engineering_R254990 | Risk Engineer Lead, Investment En"},
+{"url": "https://aresmgmt.wd1.myworkdayjobs.com/External", "tenant": "aresmgmt", "site": "External", "company": "Ares Management", "note": "2026-12-16 Workday-site agent; evidence: https://aresmgmt.wd1.myworkdayjobs.com/en-US/External/job/Senior-Associate--AI-Engineering_R8773 | Vice President, AI Engineer (New York)"},
+{"url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers", "tenant": "capgroup", "site": "capitalgroupcareers", "company": "Capital Group", "note": "2026-12-16 Workday-site agent; evidence: https://capgroup.wd1.myworkdayjobs.com/en-US/capitalgroupcareers/job/Principal-Product-Manager--AI-Strategy-and-Product-Development-for-Investment-Research_JR77"},
+{"url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers", "tenant": "fmr", "site": "FidelityCareers", "company": "Fidelity Investments", "note": "2026-12-16 Workday-site agent; evidence: https://fmr.wd1.myworkdayjobs.com/en-US/FidelityCareers/job/Director--Quant-Development_2138285 | Director, Quant Development (Jersey City, NJ)", "company_site_name": "Fidelity Technology Group, LLC"},
+{"url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs", "tenant": "wf", "site": "WellsFargoJobs", "company": "Wells Fargo", "note": "2026-12-16 Workday-site agent; evidence: https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Engineering-Manager_R-568041 | Engineering Manager", "company_site_name": "B10 Wells Fargo Bank, N. A."},
+{"url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers", "tenant": "cmegroup", "site": "cme_careers", "company": "CME Group", "note": "2026-12-16 Workday-site agent; evidence: https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Principle-Enterprise-Architect_34812-1 | Principal Enterprise Architect"},
+{"url": "https://finra.wd1.myworkdayjobs.com/FINRA", "tenant": "finra", "site": "FINRA", "company": "FINRA", "note": "2026-12-16 Workday-site agent; evidence: https://finra.wd1.myworkdayjobs.com/en-US/FINRA/job/Staff-Software-Engineer---Java_R-010236 | Staff Software Engineer - Java (New York, hybrid)"},
+{"url": "https://alkami.wd12.myworkdayjobs.com/Alkami", "tenant": "alkami", "site": "Alkami", "company": "Alkami Technology", "note": "2026-12-16 Workday-site agent; evidence: https://alkami.wd12.myworkdayjobs.com/Alkami/job/US-Remote/Staff-Software-Engineer--MANTL-_JR-000909 | Staff Software Engineer (MANTL) (US Remote)"},
+{"url": "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers", "tenant": "remitly", "site": "Remitly_Careers", "company": "Remitly", "note": "2026-12-16 Workday-site agent; evidence: https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Senior-AI-Software-Engineer--High-Value-Send_R_106188-1 | Staff Software Engineer, High Value Send"},
+{"url": "https://empowerretirement.wd5.myworkdayjobs.com/personalcapital", "tenant": "empowerretirement", "site": "personalcapital", "company": "Empower (Personal Capital)", "note": "2026-12-16 Workday-site agent; evidence: https://empowerretirement.wd5.myworkdayjobs.com/en-US/personalcapital/job/CA-Redwood-City/Senior-Java-Engineer_R0028335-2 | Senior Java Engineer (Redwood City, "},
+{"url": "https://morningstar.wd5.myworkdayjobs.com/morningstar", "tenant": "morningstar", "site": "morningstar", "company": "Morningstar", "note": "2026-12-16 Workday-site agent; evidence: https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Sr-Engineering-Manager--Enterprise-Automation_REQ-052827-3 | Sr. Engineering Manager, Enterprise", "company_site_name": "I10_MstarIndiaPvtLtd Morningstar India Private Ltd. (Delhi) Legal Entity"},
+{"url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers", "tenant": "alteryx", "site": "AlteryxCareers", "company": "Alteryx", "note": "2026-12-16 Workday-site agent; evidence: https://alteryx.wd108.myworkdayjobs.com/en-US/AlteryxCareers/job/Lead-Product-Manager---USA-REMOTE-_R12090 | Lead Product Manager (USA REMOTE)"},
+{"url": "https://alation.wd503.myworkdayjobs.com/ExternalSite", "tenant": "alation", "site": "ExternalSite", "company": "Alation", "note": "2026-12-16 Workday-site agent; evidence: https://alation.wd503.myworkdayjobs.com/ExternalSite/job/USA-REMOTE/Senior-Staff-Forward-Deployed-Engineer_R10000800 | Senior Staff Forward Deployed Engineer (U"},
+{"url": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers", "tenant": "liveramp", "site": "LiveRampCareers", "company": "LiveRamp", "note": "2026-12-16 Workday-site agent; evidence: https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers/job/San-Francisco/Staff-Full-Stack-Software-Engineer_JR011958-1/apply | Sr. Backend Engineer - Activation", "skip": "403 on every request (Dec 17 15:42Z and 17:28Z) while other tenants answer"},
+{"url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs", "tenant": "automationanywhere", "site": "AutomationAnywhereJobs", "company": "Automation Anywhere", "note": "2026-12-16 Workday-site agent; evidence: https://automationanywhere.wd5.myworkdayjobs.com/en-US/AutomationAnywhereJobs/job/Staff-Engineer_JR1573-1 | Staff Engineer"},
+{"url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore", "tenant": "uniphore", "site": "Uniphore", "company": "Uniphore", "note": "2026-12-16 Workday-site agent; evidence: https://uniphore.wd503.myworkdayjobs.com/en-US/Uniphore/job/Staff-AI-Scientist_JR101121 | Staff AI Scientist (Palo Alto)"},
+{"url": "https://thetradedesk.wd5.myworkdayjobs.com/TTDExternalSite", "tenant": "thetradedesk", "site": "TTDExternalSite", "company": "The Trade Desk", "note": "2026-12-16 Workday-site agent; evidence: https://thetradedesk.wd5.myworkdayjobs.com/TTDExternalSite/job/New-York/Senior-Manager--Marketplace-Technical-Strategy_REQ-3669-1 | Senior Manager, Marketplace "},
+{"url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers", "tenant": "osv-rubicon", "site": "MagniteCareers", "company": "Magnite", "note": "2026-12-16 Workday-site agent; evidence: https://osv-rubicon.wd5.myworkdayjobs.com/en-US/MagniteCareers/job/New-York---New-York/Senior-Big-Data-Engineer_R-01358 | Senior Big Data Engineer (New York)"},
+{"url": "https://integralads.wd1.myworkdayjobs.com/IAScareers", "tenant": "integralads", "site": "IAScareers", "company": "Integral Ad Science", "note": "2026-12-16 Workday-site agent; evidence: https://integralads.wd1.myworkdayjobs.com/en-US/IAScareers/job/Staff-Machine-Learning-Engineer_R-101555 | Staff Machine Learning Engineer (New York; SF also lis"},
+{"url": "https://comscore.wd5.myworkdayjobs.com/external", "tenant": "comscore", "site": "external", "company": "Comscore", "note": "2026-12-16 Workday-site agent; evidence: https://comscore.wd5.myworkdayjobs.com/external/job/NY---NYC-Penn/Principal-Product-Manager---Creator---Social_REQ1778 | Principal Product Manager - Creator & S"},
+{"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers", "tenant": "tempus", "site": "Tempus_Careers", "company": "Tempus AI", "note": "2026-12-16 Workday-site agent; evidence: https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314 | (Staff) Senior Machine Learning En"},
+{"url": "https://merative.wd12.myworkdayjobs.com/external_career_site", "tenant": "merative", "site": "external_career_site", "company": "Merative", "note": "2026-12-16 Workday-site agent; evidence: https://merative.wd12.myworkdayjobs.com/external_career_site/job/remote--united-states/principal-product-manager--radiology_jr01819 | Principal Product Manager "},
+{"url": "https://netflix.wd108.myworkdayjobs.com/Netflix", "tenant": "netflix", "site": "Netflix", "company": "Netflix", "note": "2026-12-16 Workday-site agent; evidence: https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Staff-Data-Engineer--L6----Ads_JR42273 | Staff Data Engineer (L6) - Ads (USA - Remote)"},
+{"url": "https://ouryahoo.wd5.myworkdayjobs.com/careers", "tenant": "ouryahoo", "site": "careers", "company": "Yahoo", "note": "2026-12-16 Workday-site agent; evidence: https://ouryahoo.wd5.myworkdayjobs.com/en-US/careers/job/Principal-Engineer---Data-Intelligence_JR0027286-1 | Principal Engineer - Data Intelligence"},
+{"url": "https://disney.wd5.myworkdayjobs.com/disneycareer", "tenant": "disney", "site": "disneycareer", "company": "The Walt Disney Company (Disney Entertainment, ESPN)", "note": "2026-12-16 Workday-site agent; evidence: https://disney.wd5.myworkdayjobs.com/disneycareer/job/New-York-NY-USA/Principal-Media-Streaming-Engineer_10144180 | Principal Media Streaming Engineer (New York"},
+{"url": "https://warnerbros.wd5.myworkdayjobs.com/global", "tenant": "warnerbros", "site": "global", "company": "Warner Bros. Discovery", "note": "2026-12-16 Workday-site agent; evidence: https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/Staff-Machine-Learning-Engineer----Search_R000106532 | Staff Machine Learning Engineer - Search (Seatt"},
+{"url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers", "tenant": "comcast", "site": "Comcast_Careers", "company": "Comcast (NBCUniversal, FreeWheel)", "note": "2026-12-16 Workday-site agent; evidence: https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/ny---new-york-1407-broadway-floor-12/principal-software-engineer_r443817 | Principal Software Engine"},
+{"url": "https://fox.wd1.myworkdayjobs.com/Domestic", "tenant": "fox", "site": "Domestic", "company": "Fox Corporation (incl. Tubi)", "note": "2026-12-16 Workday-site agent; evidence: https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/Senior-Staff-Orchestration-Engineer_R50033977 | Senior Staff Orchestration Engineer"},
+{"url": "https://condenast.wd115.myworkdayjobs.com/CondeCareers", "tenant": "condenast", "site": "CondeCareers", "company": "Conde Nast", "note": "2026-12-16 Workday-site agent; evidence: https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Director--Engineering--Front-End_R-24563-1 | Director, Engineering, Front End (New York)"},
+{"url": "https://meredith.wd5.myworkdayjobs.com/EXT", "tenant": "meredith", "site": "EXT", "company": "People Inc. (formerly Dotdash Meredith)", "note": "2026-12-16 Workday-site agent; evidence: https://meredith.wd5.myworkdayjobs.com/en-US/EXT/job/New-York-NY---225-Liberty-Street/Principal-Product-Manager_JR15748/apply/autofillWithResume | Principal Pro"},
+{"url": "https://umusic.wd5.myworkdayjobs.com/UMGUS", "tenant": "umusic", "site": "UMGUS", "company": "Universal Music Group", "note": "2026-12-16 Workday-site agent; evidence: https://umusic.wd5.myworkdayjobs.com/UMGUS/job/New-York-New-York/Senior-Manager--Data-Engineering_UMG-27136/apply | Senior Manager, Data Engineering (New York)", "company_site_name": "600 UMG Recordings Inc"},
+{"url": "https://activision.wd1.myworkdayjobs.com/External", "tenant": "activision", "site": "External", "company": "Activision Blizzard", "note": "2026-12-16 Workday-site agent; evidence: https://activision.wd1.myworkdayjobs.com/en-US/External/job/San-Francisco/Staff-Software-Engineer--Full-Stack---Activision-Blizzard-Media_R026313-1/apply | Staf"},
+{"url": "https://pixar.wd501.myworkdayjobs.com/Pixar_External_Career_Site", "tenant": "pixar", "site": "Pixar_External_Career_Site", "company": "Pixar", "note": "2026-12-16 Workday-site agent; evidence: https://pixar.wd501.myworkdayjobs.com/Pixar_External_Career_Site | career-site search page (result listed Staff Engineer, Storage Metadata and Context - Emeryvi"},
+{"url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers", "tenant": "sonyglobal", "site": "SonyGlobalCareers", "company": "Sony (incl. Sony Interactive Entertainment)", "note": "2026-12-16 Workday-site agent; evidence: https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/NA--San-Mateo-40/Principal-Technical-Program-Manager_JR-118447 | Principal Technical Progra", "company_site_name": "Sony Music Publishing (US) LLC"},
+{"url": "https://twitter.wd5.myworkdayjobs.com/X", "tenant": "twitter", "site": "X", "company": "X Corp", "note": "2026-12-16 Workday-site agent; evidence: https://twitter.wd5.myworkdayjobs.com/en-US/X/job/New-York-City-NY/Senior-Staff-Software-Engineer---Core-Services_R100062/apply/applyManually | Senior Staff Sof"},
+{"url": "https://expedia.wd108.myworkdayjobs.com/search", "tenant": "expedia", "site": "search", "company": "Expedia Group", "note": "2026-12-16 Workday-site agent; evidence: https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Sr-Software-Development-Engineer_R-111345 | Sr. Software Development Engineer"},
+{"url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers", "tenant": "etsy", "site": "Etsy_Careers", "company": "Etsy", "note": "2026-12-16 Workday-site agent; evidence: https://etsy.wd5.myworkdayjobs.com/en-US/Etsy_Careers/job/Senior-Staff-Machine-Learning-Engineer_JR5413-1 | Senior Staff Machine Learning Engineer (Brooklyn or ", "company_site_name": "Etsy, Inc."},
+{"url": "https://turo.wd12.myworkdayjobs.com/Turo_careers", "tenant": "turo", "site": "Turo_careers", "company": "Turo", "note": "2026-12-16 Workday-site agent; evidence: https://turo.wd12.myworkdayjobs.com/en-US/Turo_careers/job/Group-Product-Manager--Core-Experience_R-102645 | Group Product Manager, Core Experience (San Francis"},
+{"url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External", "tenant": "shipt", "site": "Shipt_External", "company": "Shipt", "note": "2026-12-16 Workday-site agent; evidence: https://shipt.wd1.myworkdayjobs.com/en-US/Shipt_External/job/Staff-Machine-Learning-Engineer_R4230 | Staff Machine Learning Engineer (San Francisco)", "company_site_name": "Shipt, Inc."},
+{"url": "https://grubhub.wd1.myworkdayjobs.com/External", "tenant": "grubhub", "site": "External", "company": "Grubhub", "note": "2026-12-16 Workday-site agent; evidence: https://grubhub.wd1.myworkdayjobs.com/en-US/External/job/Director-of-Engineering_JR1000000407 | Director of Engineering (New York)"},
+{"url": "https://wonder.wd1.myworkdayjobs.com/WG", "tenant": "wonder", "site": "WG", "company": "Wonder", "note": "2026-12-16 Workday-site agent; evidence: https://wonder.wd1.myworkdayjobs.com/WG/job/New-York-NY/Senior-Staff-Software-Engineer_JR101334-2 | Senior Staff Software Engineer (New York)"},
+{"url": "https://draftkings.wd1.myworkdayjobs.com/DraftKings", "tenant": "draftkings", "site": "DraftKings", "company": "DraftKings", "note": "2026-12-16 Workday-site agent; evidence: https://draftkings.wd1.myworkdayjobs.com/draftkings/job/remote---us/software-engineering-manager_jr14484-1 | Software Engineering Manager (Remote - US)", "company_site_name": "DK Crown Holdings Inc."},
+{"url": "https://livenation.wd1.myworkdayjobs.com/LNExternalSite", "tenant": "livenation", "site": "LNExternalSite", "company": "Live Nation / Ticketmaster", "note": "2026-12-16 Workday-site agent; evidence: https://livenation.wd1.myworkdayjobs.com/en-US/LNExternalSite/job/Work-From-Home---Georgia/Director--Data-Engineering_JR-70350 | Director, Data Engineering (Wor"},
+{"url": "https://redhat.wd5.myworkdayjobs.com/Jobs", "tenant": "redhat", "site": "Jobs", "company": "Red Hat", "note": "2026-12-16 Workday-site agent; evidence: https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Principal-Data-Scientist_R-058399 | Principal Data Scientist (telecommute, anywhere in US)", "company_site_name": "Red Hat, LLC"},
+{"url": "https://broadcom.wd1.myworkdayjobs.com/External_Career", "tenant": "broadcom", "site": "External_Career", "company": "Broadcom (VMware)", "note": "2026-12-16 Workday-site agent; evidence: https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/Principal-Kubernetes-Software-Engineer_R025637 | Principal Kubernetes Software Engineer (Palo A", "company_site_name": "8413 LSI Corporation"},
+{"url": "https://ffive.wd5.myworkdayjobs.com/f5jobs", "tenant": "ffive", "site": "f5jobs", "company": "F5", "note": "2026-12-16 Workday-site agent; evidence: https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Principal-Software-Engineer--Distributed-Cloud_RP1034227 | Principal Software Engineer, Distributed Cloud (", "company_site_name": "225 F5 Networks Canada ULC"},
+{"url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers", "tenant": "proofpoint", "site": "ProofpointCareers", "company": "Proofpoint", "note": "2026-12-16 Workday-site agent; evidence: https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Staff-Business-Analytics-Engineer_R14928 | Staff Business Analytics Engineer (Sunnyvale HQ)"},
+{"url": "https://mymoose.wd1.myworkdayjobs.com/careers", "tenant": "mymoose", "site": "careers", "company": "Rapid7", "note": "2026-12-16 Workday-site agent; evidence: https://mymoose.wd1.myworkdayjobs.com/en-US/careers/job/Principal-AI-Engineer---Agent-Memory---Context-Engineering_R12698 | Principal AI Engineer - Agent Memory", "company_site_name": "X4V Rapid7 LLC"},
+{"url": "https://zendesk.wd1.myworkdayjobs.com/zendesk", "tenant": "zendesk", "site": "zendesk", "company": "Zendesk", "note": "2026-12-16 Workday-site agent; evidence: https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Principal-Product-Manager_R35027-1 | Principal Product Manager"},
+{"url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers", "tenant": "ringcentral", "site": "RingCentral_Careers", "company": "RingCentral", "note": "2026-12-16 Workday-site agent; evidence: https://ringcentral.wd1.myworkdayjobs.com/en-US/RingCentral_Careers/job/Belmont-California/Senior-Principal-Product-Manager_R078470/apply/useMyLastApplication |"},
+{"url": "https://genesys.wd1.myworkdayjobs.com/Genesys", "tenant": "genesys", "site": "Genesys", "company": "Genesys", "note": "2026-12-16 Workday-site agent; evidence: https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Texas-USA/Senior-Principal--AI-Software-Engineer--Agentic---Industry-Solutions_JR111418-2/apply/autofill", "company_site_name": "8100 United States - Genesys Cloud Services, Inc."},
+{"url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan", "tenant": "servicetitan", "site": "ServiceTitan", "company": "ServiceTitan", "note": "2026-12-16 Workday-site agent; evidence: https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Principal-Software-Engineer--Platform--DevEx-_JR115781 | Principal Software Engineer, Plat"},
+{"url": "https://calix.wd1.myworkdayjobs.com/External", "tenant": "calix", "site": "External", "company": "Calix", "note": "2026-12-16 Workday-site agent; evidence: https://calix.wd1.myworkdayjobs.com/en-US/External/job/Staff-Enterprise-AI-Engineer---Agentic-Workflows---Productivity_R-11778 | Staff Enterprise AI Engineer - "},
+{"url": "https://web.wd1.myworkdayjobs.com/ExternalCareerSite", "tenant": "web", "site": "ExternalCareerSite", "company": "Newfold Digital (Bluehost, Web.com)", "note": "2026-12-16 Workday-site agent; evidence: https://web.wd1.myworkdayjobs.com/ExternalCareerSite/job/United-States---Remote/Principal-Product-Manager--AI-Applications_R15575 | Principal Product Manager, A", "company_site_name": "Newfold Digital, Inc."},
+{"url": "https://stord.wd503.myworkdayjobs.com/Stord_External_Career", "tenant": "stord", "site": "Stord_External_Career", "company": "Stord", "note": "2026-12-16 Workday-site agent; evidence: https://stord.wd503.myworkdayjobs.com/stord_external_career/job/remote-united-states/director-of-data_jr101649 | Director of Data (Remote - United States)"},
+{"url": "https://phreesia.wd1.myworkdayjobs.com/Phreesia", "tenant": "phreesia", "site": "Phreesia", "company": "Phreesia", "note": "2026-12-16 Workday-site agent; evidence: https://phreesia.wd1.myworkdayjobs.com/en-US/Phreesia/job/Staff-Principal-Engineer_R4891-1 | Staff/Principal Engineer (Remote - United States)"},
+{"url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US", "tenant": "availity", "site": "Availity_Careers_US", "company": "Availity", "note": "2026-12-16 Workday-site agent; evidence: https://availity.wd1.myworkdayjobs.com/en-US/Availity_Careers_US/job/Director--Product-Management--PDM--Remote-_R0008391 | Director, Product Management, PDM (Re"},
+{"url": "https://zelis.wd115.myworkdayjobs.com/zeliscareers", "tenant": "zelis", "site": "zeliscareers", "company": "Zelis", "note": "2026-12-16 Workday-site agent; evidence: https://zelis.wd115.myworkdayjobs.com/en-US/zeliscareers/job/us-nj-remote/lead-product-manager--ai-platform_jr111775/apply/autofillWithResume | Lead Product Man", "company_site_name": "LE018 Zelis Healthcare, LLC"},
+{"url": "https://evolent.wd1.myworkdayjobs.com/External", "tenant": "evolent", "site": "External", "company": "Evolent", "note": "2026-12-16 Workday-site agent; evidence: https://evolent.wd1.myworkdayjobs.com/en-US/External/job/Director--Product-Management--AI-Platform-_JR-916628 | Director, Product Management (AI Platform)", "company_site_name": "Evolent Health International Private Limited"},
+{"url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site", "tenant": "humana", "site": "Humana_External_Career_Site", "company": "Humana", "note": "2026-12-16 Workday-site agent; evidence: https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Principal-Product-Manager--AI_R-425568 | Principal Product Manager, AI (New York amon"},
+{"url": "https://irhythmtech.wd5.myworkdayjobs.com/irhythm", "tenant": "irhythmtech", "site": "irhythm", "company": "iRhythm Technologies", "note": "2026-12-16 Workday-site agent; evidence: https://irhythmtech.wd5.myworkdayjobs.com/en-GB/irhythm/job/Remote---US/Director--AI-Platform---Transformation_JR1774 | Director, AI Platform & Transformation ("},
+{"url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring", "tenant": "teladoc", "site": "teladochealth_is_hiring", "company": "Teladoc Health", "note": "2026-12-16 Workday-site agent; evidence: https://teladoc.wd503.myworkdayjobs.com/en-US/teladochealth_is_hiring/job/Principal-Product-Manager--Member-Experience_JR21171 | Principal Product Manager, Memb", "company_site_name": "Teladoc Health India Private Limited"},
+{"url": "https://lilly.wd5.myworkdayjobs.com/LLY", "tenant": "lilly", "site": "LLY", "company": "Eli Lilly (Silicon Valley tech hub)", "note": "2026-12-16 Workday-site agent; evidence: https://lilly.wd5.myworkdayjobs.com/en-US/LLY/job/US-San-Francisco-CA/Senior-Director--Software-Engineering---Silicon-Valley-Hub_R-106275/apply/useMyLastApplica"},
+{"url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external", "tenant": "cccis", "site": "broadbean_external", "company": "CCC Intelligent Solutions", "note": "2026-12-16 Workday-site agent; evidence: https://cccis.wd1.myworkdayjobs.com/en-US/broadbean_external/job/Principal-Product-Manager--Agentic-Operations_0014934 | Principal Product Manager, Agentic Oper", "company_site_name": "40 CCC Intelligent Solutions Inc."},
+{"url": "https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia", "tenant": "outfrontmedia", "site": "outfrontmedia", "company": "OUTFRONT Media", "note": "2026-12-16 Workday-site agent; evidence: https://outfrontmedia.wd1.myworkdayjobs.com/en-US/outfrontmedia/job/Director-of-Product-Management--Core-Systems_R-004554 | Director of Product Management, Core", "company_site_name": "OUTFRONT Media, LLC"},
+{"url": "https://hummingbird.wd1.myworkdayjobs.com/hummingbird", "tenant": "hummingbird", "site": "hummingbird", "company": "Hummingbird Healthcare"},
+{"url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities", "tenant": "horizonmedia", "site": "CareerOpportunities", "company": "Horizon Media"},
+{"url": "https://independencepetgroup.wd12.myworkdayjobs.com/Careers", "tenant": "independencepetgroup", "site": "Careers", "company": "Independence Pet Holdings"},
+{"url": "https://archgroup.wd1.myworkdayjobs.com/careers", "tenant": "archgroup", "site": "careers", "company": "Arch Capital Group"},
+{"url": "https://risepoint.wd503.myworkdayjobs.com/Risepoint", "tenant": "risepoint", "site": "Risepoint", "company": "Risepoint"}
 ]

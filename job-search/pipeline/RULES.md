@@ -1087,3 +1087,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   unread all day. harvest.py now (a) starts the Greenhouse list where the last refused sweep stopped (blocks.json gh_next,
   printed at the end of each sweep) and (b) takes HARVEST_GH_DELAY=<seconds> between requests. Default sweep from now on:
   HARVEST_GH_WORKERS=1 HARVEST_GH_DELAY=1.5 (about an hour for every board).
+- 2026-12-17 ~18:05Z: Visa's Workday answered 429 after about 11 ad-hoc search requests in 2 minutes (title and requisition
+  lookups). Ad-hoc Workday lookups: at most 3 per tenant per run, 10 s apart; requisition-number searches return nothing on Visa.

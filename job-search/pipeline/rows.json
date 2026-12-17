@@ -63191,13 +63191,14 @@
   "title": "Director of Admin Experiences",
   "url": "https://corporate.visa.com/en/jobs/REF089610W",
   "apply_url": "",
-  "note": "Posted 2026-12-13 (workday); Foster City, CA (Visa HQ; Visa requires at least 3 days a week in the office; Bay Area); $173,200 - $326,100. Product leadership: Director of Admin Experiences for Visa Client Platforms (one admin platform for onboarding, compliance, identity, contracting, fee management and support tooling). Not a people manager, but leads a team of product managers; asks 10+ yrs (BS). Workday-hosted: Visa requisition REF089610W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = the source's date: eFinancialCareers datePosted 2026-12-13T07:10Z; Dice 2026-12-13. CAUTION: REF089610W is about 2,000 below Visa's REF091547W (posted 2026-12-15), so the requisition is older; confirm on Workday that it was posted on or after 2026-12-01. Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). Dice card typed Recruiter (eFinancialCareers feed); the title rule had dropped it (no engineering / product word in the title). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF089610W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page.",
+  "note": "Posted 2026-12-13 (workday); Foster City, CA (Visa HQ; Visa requires at least 3 days a week in the office; Bay Area); $173,200 - $326,100. Product leadership: Director of Admin Experiences for Visa Client Platforms (one admin platform for onboarding, compliance, identity, contracting, fee management and support tooling). Not a people manager, but leads a team of product managers; asks 10+ yrs (BS). Workday-hosted: Visa requisition REF089610W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = the source's date: eFinancialCareers datePosted 2026-12-13T07:10Z; Dice 2026-12-13. CAUTION: REF089610W is about 2,000 below Visa's REF091547W (posted 2026-12-15), so the requisition is older; confirm on Workday that it was posted on or after 2026-12-01. Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). Dice card typed Recruiter (eFinancialCareers feed); the title rule had dropped it (no engineering / product word in the title). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF089610W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page. | 2026-12-17T17:59:09Z: dropped - not on Visa's Workday any more (title and requisition REF089610W searches, 2026-12-17): likely closed.",
   "id": "fa6cc9a3c829",
   "added": "2026-12-15T19:21:35Z",
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -63221,13 +63222,14 @@
   "title": "Sr. Manager, Visa Pay API Platform",
   "url": "https://corporate.visa.com/en/jobs/REF091547W",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); San Francisco, CA (Visa requires at least 3 days a week in the office; Bay Area); $180,600 - $289,300. Product management. The posting says 'Product Manager will lead the Visa Pay API platform': API product strategy, platform requirements and solution architecture for wallets, financial institutions and partners. It also includes client integration / solutioning work. Asks 8+ yrs (BS); travel 5-10%. Workday-hosted: Visa requisition REF091547W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = eFinancialCareers datePosted 2026-12-15T07:07Z (Dice 2026-12-15 13:26Z). Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). The Dice card is typed Recruiter (eFinancialCareers feed). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF091547W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page.",
+  "note": "Posted 2026-12-15 (workday); San Francisco, CA (Visa requires at least 3 days a week in the office; Bay Area); $180,600 - $289,300. Product management. The posting says 'Product Manager will lead the Visa Pay API platform': API product strategy, platform requirements and solution architecture for wallets, financial institutions and partners. It also includes client integration / solutioning work. Asks 8+ yrs (BS); travel 5-10%. Workday-hosted: Visa requisition REF091547W (tenant visa.wd5, site Visa). The Workday path was not looked up (no Workday requests today), so the url is Visa's own careers page for that REF. posted = eFinancialCareers datePosted 2026-12-15T07:07Z (Dice 2026-12-15 13:26Z). Visa's Workday form asked SMS and AI-review consents on 2026-12-11; those answers are the applicant's. Visa before this file: 3 applied + 4 listed (this file adds 2). The Dice card is typed Recruiter (eFinancialCareers feed). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Visa's Workday form asks for SMS and AI-review consents that only you can give (seen 2026-12-11), so the bot can't finish it. Confirm the posting date on Visa's page (requisition REF091547W). Source: Dice lane 20261215. | 2026-12-16: the bots now answer Visa's SMS (Opt-Out) and AI-review (Opt-In) questions, but Workday's job API kept refusing, so the Workday link wasn't found; apply on Visa's careers page. | 2026-12-17T17:59:09Z: dropped - not on Visa's Workday any more (title and requisition REF091547W searches, 2026-12-17): likely closed.",
   "id": "c08c0b16abbd",
   "added": "2026-12-15T19:21:35Z",
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -65720,12 +65722,13 @@
   "title": "Manager, Orchestration & Integration Product Management",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/Manager--Orchestration---Integration-Product-Management_REF084915W-2",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Foster City, CA (hybrid, 3 days in office); $131,600 - $233,700. Platform PM: API orchestration, lifecycle flow and partner integration for Visa's VIA C&S platform; 5+ yrs. REF084915W-2 is a repost of an older requisition; date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give.",
+  "note": "Posted 2026-12-16 (workday); Foster City, CA (hybrid, 3 days in office); $131,600 - $233,700. Platform PM: API orchestration, lifecycle flow and partner integration for Visa's VIA C&S platform; 5+ yrs. REF084915W-2 is a repost of an older requisition; date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give. | 2026-12-17T17:59:09Z: dropped - not found on Visa's Workday by title (2026-12-17): likely closed.",
   "id": "295dcf0db64f",
   "added": "2026-12-16T08:29:29Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -65734,21 +65737,22 @@
   "title": "Product Manager, GTM & Personalization",
   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Product-Manager--GTM---Personalization_REF091280W",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (workday); Foster City, CA (hybrid, 3 days in office); $156,800 - $251,100. Global Data Office / AI Transformation, Products & Practice team (AI/ML products); 5+ yrs. Date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give.",
+  "note": "Posted 2026-12-11 (workday); Foster City, CA (hybrid, 3 days in office); $156,800 - $251,100. Global Data Office / AI Transformation, Products & Practice team (AI/ML products); 5+ yrs. Date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give. | 2026-12-17T17:59:09Z: dropped - second unleveled Visa PM title (one per company) and go-to-market leaning; the reconciliation PM was taken instead.",
   "id": "a2090a56f1f6",
   "added": "2026-12-16T08:29:29Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": true
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Visa",
   "title": "Product Manager, AI/ML Reconciliation Platforms",
-  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/Manager_REF091174W",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Manager_REF091174W",
   "apply_url": "",
-  "note": "Posted 2026-12-05 (workday); Foster City, CA (hybrid, 3 days in office); $156,800 - $251,100. AI/ML reconciliation platform PM (bank statements, payment networks, ledgers, ERP / treasury data); 5+ yrs. Workday title reads 'Manager'. Date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give.",
+  "note": "Posted 2026-12-05 (workday); Foster City, CA (hybrid, 3 days in office); $156,800 - $251,100. AI/ML reconciliation platform PM (bank statements, payment networks, ledgers, ERP / treasury data); 5+ yrs. Workday title reads 'Manager'. Date = eFinancialCareers listing date. Source: banks lane 20261216n. | Visa's Workday terms ask your consent to SMS contact and to automated (AI) review of your application, which only you can give. | 2026-12-17T17:59:09Z: found on Visa's Workday (Foster City, CA + 1 location, posted 13 days ago); to the Workday bot (SMS opt-out and AI-review consent are standing answers).",
   "id": "7770bbcd17d4",
   "added": "2026-12-16T08:29:29Z",
   "sent": [
@@ -69526,6 +69530,54 @@
   "note": "Posted 2026-12-17 (builtin); location as posted; pay not stated.  Source: hourly Built In bi1217j.",
   "id": "9d750626fe02",
   "added": "2026-12-17T17:32:38Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Etsy",
+  "title": "Senior Product Manager, Audience and Signals (Martech)",
+  "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Senior-Product-Manager--Audience-and-Signals--Martech-_JR6155-1",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; remote (US) (Brooklyn, New York / Brooklyn, New York); pay not stated; Workday (bot). Source: Workday search wd1217a (resume).",
+  "id": "1586645de68f",
+  "added": "2026-12-17T17:57:05Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Shipt",
+  "title": "Senior Software Engineer",
+  "url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/Birmingham-AL/Senior-Software-Engineer_R4383",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; SF Bay Area (Birmingham, AL / San Francisco, CA / 2 Locations); pay not stated; Workday (bot). Source: Workday search wd1217a (resume).",
+  "id": "68d5e6116df6",
+  "added": "2026-12-17T17:57:05Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Rapid7",
+  "title": "Senior Director, Software Engineering (US remote)",
+  "url": "https://mymoose.wd1.myworkdayjobs.com/careers/job/US---CA---Remote/Senior-Director--Software-Engineering--US-remote-_R12540",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; remote (US) (US - CA - Remote / US - CA - Remote); pay not stated; Workday (bot). Source: Workday search wd1217a (resume).",
+  "id": "45c1e945645f",
+  "added": "2026-12-17T17:57:05Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Genesys",
+  "title": "Principal, AI Software Engineer\u2013 Agentic & Industry Solutions",
+  "url": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/North-Carolina-USA/Senior-Principal--AI-Software-Engineer--Agentic---Industry-Solutions_JR111418-2",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; remote (US) (North Carolina, USA / United States / 2 Locations); pay up to $291K; Workday (bot). Source: Workday search wd1217a (resume).",
+  "id": "ee274360a20e",
+  "added": "2026-12-17T17:57:05Z",
   "sent": []
  }
 ]

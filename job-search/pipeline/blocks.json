@@ -9,11 +9,11 @@
   "at_ts": 1797528473.7100732
  },
  "myworkdayjobs.com": {
-  "until": 1797528525.983664,
-  "code": 403,
-  "at": "2026-12-17T17:28:15Z",
-  "host": "liveramp.wd5.myworkdayjobs.com",
-  "cleared": "2026-12-17T17:30Z: the 403 was LiveRamp's tenant only (skipped now)"
+  "until": 1797533914.8289824,
+  "code": 429,
+  "at": "2026-12-17T17:58:34Z",
+  "host": "visa.wd5.myworkdayjobs.com",
+  "why": "ad-hoc Visa title/requisition lookups (about 11 searches in 2 minutes)"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
