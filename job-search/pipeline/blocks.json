@@ -6,13 +6,14 @@
   "at_ts": 1797521630.7677004
  },
  "jobicy.com_last": {
-  "at_ts": 1797514190.4515648
+  "at_ts": 1797528473.7100732
  },
  "myworkdayjobs.com": {
-  "until": 1797525722.8540971,
+  "until": 1797528525.983664,
   "code": 403,
-  "at": "2026-12-17T15:42:02Z",
-  "host": "liveramp.wd5.myworkdayjobs.com"
+  "at": "2026-12-17T17:28:15Z",
+  "host": "liveramp.wd5.myworkdayjobs.com",
+  "cleared": "2026-12-17T17:30Z: the 403 was LiveRamp's tenant only (skipped now)"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
@@ -25,7 +26,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797503442.9933672
+  "at_ts": 1797528528.985132
  },
  "li_last": {
   "t": 1797488497.708936
@@ -1662,5 +1663,9 @@
  "jobs.fidelity.com": {
   "until": 1797502329.734898,
   "why": "403 Cloudflare challenge 2026-12-17 09:13Z"
+ },
+ "liveramp.wd5.myworkdayjobs.com": {
+  "until": 1797532126.9836662,
+  "why": "403 Dec 17 17:28Z"
  }
 }

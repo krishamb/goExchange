@@ -1079,3 +1079,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     authorization -> Yes; eligible to obtain (and maintain) a security clearance -> Yes (US citizen, never held one,
     eligible - same fact as the Oct "Clearable" rules). Holding an active clearance stays No.
   * Before approving any Workday review, check every work-authorization / sponsorship / US-person / clearance answer.
+- 2026-12-17: Upstart caps candidates at 3 applications per 60 days ("you have reached that limit, so we will not be able to
+  move forward with your most recent application"). Upstart is blocked until mid-February regardless of the 10-per-45-days gate.
+- 2026-12-17: removed 12 Ashby/Lever boards that returned 404 on three consecutive hourly sweeps (a1217h-j): ashby:ventuals, ashby:futureproofing, ashby:carnot-ai, ashby:collegevine.com, lever:silverfin, ashby:paires, ashby:meetpace, ashby:tzafon, ashby:hilberts, ashby:cassihome, ashby:flashbots.net, ashby:whatnot.

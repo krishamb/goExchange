@@ -7227,7 +7227,8 @@
     "Senior Platform Engineer - Developer Productivity",
     "Senior Product Manager - Self service cloud"
    ],
-   "status": "rejected 2026-10-30 (Sr. Director, Enterprise Data): not moving forward"
+   "status": "rejected 2026-10-30 (Sr. Director, Enterprise Data): not moving forward; rejected 2026-12-17 (Senior Product Manager - Self service cloud): Elastic email 7:45 AM PT",
+   "rejected": true
   },
   "elasticdash": {
    "company": "elasticdash",
@@ -8266,7 +8267,8 @@
     "Product Manager, Wayfinding",
     "Director, Product Management - Design Systems"
    ],
-   "status": "rejected 2026-12-07 (Manager, Software Engineering - UX Platform): Figma email 6:17 PM PT: not moving forward"
+   "status": "rejected 2026-12-07 (Manager, Software Engineering - UX Platform): Figma email 6:17 PM PT: not moving forward; rejected 2026-12-17 (Director, Product): Figma email 8:15 AM PT",
+   "rejected": true
   },
   "figure": {
    "name": "Figure",
@@ -10410,7 +10412,9 @@
     "Principal Core Infrastructure Engineer",
     "Senior Software Engineer",
     "Principal Software Engineer - Data Platform"
-   ]
+   ],
+   "status": "rejected 2026-12-17 (current opening, role not named): Highnote email 8:55 AM PT",
+   "rejected": true
   },
   "hightouch": {
    "name": "Hightouch",
@@ -21803,10 +21807,11 @@
     "Senior Principal/Principal Software Engineer",
     "Senior Engineering Manager, Core Segments"
    ],
-   "status": "rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-22 (Senior Manager, Software Engineering - Toast IQ) | rejected 2026-12-11 (Staff Software Engineer): Toast email 11:45 AM PT, not moving forward | 2026-12-15 8:45 AM PT: rejected (Principal Machine Learning Engineer, Vision AI)",
+   "status": "rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-21 (Principal Software Engineer, Tech Lead, Retail; role recorded from the rejection email); rejected 2026-10-22 (Senior Manager, Software Engineering - Toast IQ) | rejected 2026-12-11 (Staff Software Engineer): Toast email 11:45 AM PT, not moving forward | 2026-12-15 8:45 AM PT: rejected (Principal Machine Learning Engineer, Vision AI); rejected 2026-12-17 (Staff Software Engineer, IQ): Toast email 8:15 AM PT",
    "rejected_roles": [
     "Principal Machine Learning Engineer, Vision AI"
-   ]
+   ],
+   "rejected": true
   },
   "togetherai": {
    "name": "Together AI",
@@ -22496,7 +22501,7 @@
     "Principal Software Engineer",
     "Principal Software Engineer, Capital Marketplace"
    ],
-   "status": "rejected 2026-10-27 (Senior Engineering Manager, Servicing): the role went to a candidate already in final rounds"
+   "status": "rejected 2026-10-27 (Senior Engineering Manager, Servicing): the role went to a candidate already in final rounds; 2026-12-17 9:00 AM PT: Upstart limits candidates to 3 applications per 60 days; recent applications beyond that were not moved forward (3 emails); rejected 2026-12-17 (Sr. Manager, Software Engineering - Machine Learning Simulations)"
   },
   "upwave": {
    "name": "Upwave",
@@ -32560,7 +32565,9 @@
    "count": 1,
    "roles": [
     "Senior Product Manager (Technical)"
-   ]
+   ],
+   "status": "rejected 2026-12-17 (Senior Product Manager (Technical)): Zinnia email 8:15 AM PT, moving forward with others",
+   "rejected": true
   },
   "insurity": {
    "name": "Insurity",
