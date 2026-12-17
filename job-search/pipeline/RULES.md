@@ -1007,3 +1007,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Apply for everything else". Anchorage Digital added to gates.EXTRA_NEVER (company name or its anchorage job-board slug); Morgan
   Stanley is already never-apply and Ripple is interviewing. The other ~55 named firms are a named list (any posting age): lanes
   charterA (trust banks / digital-asset firms) and charterB (deposit banks / fintech lenders).
+- 2026-12-17 ~01:05Z: LinkedIn through web search does not work: search engines only index old LinkedIn job pages (2021-2024 job
+  IDs; December 2026 postings are ~4.50e9 and never appear), and hiring posts / mirrors lag 4-9 months (lane lisearch 20261217b,
+  ~70 searches, 0 verified rows). The cloud's only LinkedIn route stays li.py's one guest search a day. Suggested to the applicant:
+  daily LinkedIn job-alert emails (read-only from Gmail, then resolved to the employer's own posting).
