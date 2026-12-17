@@ -34888,6 +34888,16 @@
    "roles": [
     "Director, Digital Technology Engineering"
    ]
+  },
+  "openzeppelin": {
+   "name": "OpenZeppelin",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Protocol Engineer - Midnight"
+   ]
   }
  }
 }
