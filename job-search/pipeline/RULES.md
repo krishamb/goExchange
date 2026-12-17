@@ -1100,3 +1100,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     contractor?" -> No (former-worker family, Shipt).
   * "Do you have authorization to work in more than one country?" was answered No (Genesys): the applicant's citizenship on file
     is U.S. only; told the applicant so they can correct it.
+- 2026-12-17 19:50Z: a paced Greenhouse sweep (1 worker, 1.5 s apart) was refused (429) after 2 boards - the 4th refusal today.
+  boards-api now looks blocked for hours, not rate-limited per burst. Back off 6 h (next: 01:50Z Dec 18, 3 s apart, continuing
+  from gh_next). Applying through job-boards.greenhouse.io is a different host and was not refused today.
