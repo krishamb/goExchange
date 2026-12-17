@@ -69747,5 +69747,101 @@
   "id": "d46a95793fef",
   "added": "2026-12-17T20:58:29Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Cape",
+  "title": "Senior Software Engineer, Backend",
+  "url": "https://jobs.ashbyhq.com/Cape/3488bc24-2c00-4e3b-b1e5-ef6db4a575a3",
+  "apply_url": "https://jobs.ashbyhq.com/Cape/3488bc24-2c00-4e3b-b1e5-ef6db4a575a3/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217n.",
+  "id": "6ad9cc9178b8",
+  "added": "2026-12-17T21:33:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "rillet",
+  "title": "Staff Software Engineer, Platform Engineering",
+  "url": "https://jobs.ashbyhq.com/rillet/69c10b2e-62cd-4439-af10-92089b9fe87d",
+  "apply_url": "https://jobs.ashbyhq.com/rillet/69c10b2e-62cd-4439-af10-92089b9fe87d/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $240K \u2013 $350K \u2022 Offers Equity.  Source: hourly a1217n.",
+  "id": "fa77858dc9b5",
+  "added": "2026-12-17T21:33:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "lilt-corporate",
+  "title": "Lead Product Manager, Enterprise Agentic Platform",
+  "url": "https://jobs.ashbyhq.com/lilt-corporate/cfbe979d-d305-4834-8afa-625546c1cd85",
+  "apply_url": "https://jobs.ashbyhq.com/lilt-corporate/cfbe979d-d305-4834-8afa-625546c1cd85/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $144K \u2013 $200K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217n.",
+  "id": "04907c13d363",
+  "added": "2026-12-17T21:33:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "workwhilejobs",
+  "title": "Software Engineer, Backend (Worker Experience & Fintech)",
+  "url": "https://jobs.ashbyhq.com/workwhilejobs/ddfcba4d-4ddf-4102-a18e-45e9cdaaa963",
+  "apply_url": "https://jobs.ashbyhq.com/workwhilejobs/ddfcba4d-4ddf-4102-a18e-45e9cdaaa963/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $185K \u2013 $215K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217n.",
+  "id": "96d2be6d1143",
+  "added": "2026-12-17T21:33:56Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "AbsenceSoft",
+  "title": "Manager, Software Engineering",
+  "url": "https://builtin.com/job/manager-software-engineering/13730032",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 204000-255000.  Source: hourly Built In bi1217n.",
+  "id": "c37e561867de",
+  "added": "2026-12-17T21:33:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "AnswerRocket",
+  "title": "Principal AI & Data Engineer",
+  "url": "https://builtin.com/job/principal-ai-data-engineer/13730016",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; pay not stated.  Source: hourly Built In bi1217n.",
+  "id": "66fdacdf1bdd",
+  "added": "2026-12-17T21:33:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "athenahealth",
+  "title": "Executive Director, AI Engineering - Productivity Solutions",
+  "url": "https://builtin.com/job/executive-director-ai-engineering-productivity-solutions/13729293",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 216000-366000.  Source: hourly Built In bi1217n.",
+  "id": "5213114408ad",
+  "added": "2026-12-17T21:33:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "athenahealth",
+  "title": "Architect - Enterprise AI",
+  "url": "https://builtin.com/job/architect-enterprise-ai/13729285",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 190000-324000.  Source: hourly Built In bi1217n.",
+  "id": "b052f8e0544c",
+  "added": "2026-12-17T21:33:57Z",
+  "sent": []
  }
 ]
