@@ -1064,3 +1064,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Remote roles limited to named states that exclude California (CVS work-at-home lists) are not remote for the applicant:
     the Workday bot refuses them; list them for the applicant only when New York is one of the states (NY relocation is OK).
   * Gmail search: newer_than:Nm means N MONTHS; use after:<unix seconds> to look for codes from the last few minutes.
+- 2026-12-17 11:43Z: Greenhouse boards-api answered 429 halfway through full sweep h1217b, started 7,080 s after h1217a
+  (with ~8 single-job API lookups plus 3 Greenhouse bot runs in between). Host paused to 12:42Z. Next full sweep no
+  earlier than ~14:45Z (3 h); at night keep >= 3 h between full sweeps and batch single-job lookups into the sweep.
