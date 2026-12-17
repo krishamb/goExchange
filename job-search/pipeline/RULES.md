@@ -1051,3 +1051,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   morning Workday sweep, not at night; both hosts paused 1 h. Also: the cloud container now restarts at every scheduled wake
   (uptime 0 at 05:29Z, 06:16Z, 06:29Z, 07:29Z), killing nohup jobs, so finish bot runs and agents inside the turn and re-launch
   anything scheduled for later (li_*.sh, gh_sweep_*.sh) at the start of each check-in.
+- 2026-12-17 ~1:15 AM PT (bot answers learned tonight; all derived from the applicant's facts):
+  * Top of a pay range ("top amount of your target compensation range") = 325000; the start stays 250000.
+  * "Is your US work authorization subject to an expiration date / time-limited?" = No (US citizen).
+  * "Do you have a software development or QA background?" = Yes (career-long software engineer).
+  * "I understand employment is dependent on successful completion of a background check" = Yes (acknowledgment).
+  * Former-employee follow-ups ("If you were formerly employed at X, provide ... former worker record") = No / N/A.
+  * Still the applicant's: leadership essay / scenario questions (CIS VP: velocity +30%, first-30-days quality review),
+    self-ratings (Upstart Lakehouse rating), "Did AI complete this application?" (Censys), anti-bot questions
+    ("pick the correctly capitalized option", "what is two plus two"), Fiserv's "ever employed by a Fiserv / First Data client",
+    BNY's PCAOB bar / state-and-local political contributions / "Do any of the following apply to you?".
+  * Remote roles limited to named states that exclude California (CVS work-at-home lists) are not remote for the applicant:
+    the Workday bot refuses them; list them for the applicant only when New York is one of the states (NY relocation is OK).
+  * Gmail search: newer_than:Nm means N MONTHS; use after:<unix seconds> to look for codes from the last few minutes.

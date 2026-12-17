@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797493013.5342822
+  "t": 1797500205.5538824
  },
  "remotive.com_last": {
   "at_ts": 1797497276.53419
@@ -1659,5 +1659,9 @@
   "code": 403,
   "at": "2026-12-17T08:14:12Z",
   "note": "resolver lane 3 20261217a: 403 on https://jobs.netflix.com/search (one-hour pause)"
+ },
+ "jobs.fidelity.com": {
+  "until": 1797502329.734898,
+  "why": "403 Cloudflare challenge 2026-12-17 09:13Z"
  }
 }
