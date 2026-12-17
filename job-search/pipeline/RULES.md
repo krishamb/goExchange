@@ -1082,3 +1082,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17: Upstart caps candidates at 3 applications per 60 days ("you have reached that limit, so we will not be able to
   move forward with your most recent application"). Upstart is blocked until mid-February regardless of the 10-per-45-days gate.
 - 2026-12-17: removed 12 Ashby/Lever boards that returned 404 on three consecutive hourly sweeps (a1217h-j): ashby:ventuals, ashby:futureproofing, ashby:carnot-ai, ashby:collegevine.com, lever:silverfin, ashby:paires, ashby:meetpace, ashby:tzafon, ashby:hilberts, ashby:cassihome, ashby:flashbots.net, ashby:whatnot.
+- 2026-12-17 Greenhouse boards-api: three full sweeps were refused (429) part-way (11:43Z, 14:51Z at 4 workers; 17:52Z at
+  2 workers after only 88 of 1,910 boards). Each refused sweep re-read the same first boards, so the rest of the list went
+  unread all day. harvest.py now (a) starts the Greenhouse list where the last refused sweep stopped (blocks.json gh_next,
+  printed at the end of each sweep) and (b) takes HARVEST_GH_DELAY=<seconds> between requests. Default sweep from now on:
+  HARVEST_GH_WORKERS=1 HARVEST_GH_DELAY=1.5 (about an hour for every board).

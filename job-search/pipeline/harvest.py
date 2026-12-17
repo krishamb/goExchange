@@ -180,8 +180,11 @@ def lever(slug):
                         locs=[c.get("location") or ""] + list(c.get("allLocations") or []), remote=(j.get("workplaceType") == "remote"), wp=j.get("workplaceType") or "",
                         emp=c.get("commitment") or "", pay=pay, jd=txt(j.get("descriptionPlain") or j.get("description"))[:6000]))
     return out
+GH_DELAY = float(os.environ.get("HARVEST_GH_DELAY") or 0)   # 2026-12-17: seconds between Greenhouse requests (paced sweep after the 429s)
 def greenhouse(slug):
+    if GH_DELAY and not paused("boards-api.greenhouse.io"): time.sleep(GH_DELAY)
     d = get(f"https://boards-api.greenhouse.io/v1/boards/{urllib.parse.quote(urllib.parse.unquote(slug))}/jobs?content=true", 60)
+    if d is not None or not paused("boards-api.greenhouse.io"): GH_READ.add(slug)   # 2026-12-17: rotation bookkeeping (see GH_ROT); a refused / paused host reads nothing
     out = []
     for j in (d or {}).get("jobs", []) or []:
         jd = txt(j.get("content"))
@@ -224,6 +227,14 @@ except Exception: ADDED = {}
 if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}
 if os.environ.get("HARVEST_ONLY"): _only = {x.strip().lower() for x in os.environ["HARVEST_ONLY"].split(",")}; B = {a: [x for x in v if x.lower() in _only] for a, v in B.items()}   # one-off re-sweep of named boards
 B = {a: [x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}] for a, v in B.items()}   # never-read boards (RULES.md)
+GH_READ = set()
+# 2026-12-17: three sweeps in a row (h1217b/c/d) were refused (429) part-way and each re-read the same first boards, so the tail
+# of the list went unread all day. The Greenhouse list now starts where the last refused sweep stopped (blocks.json "gh_next").
+GH_ROT = 0
+if "greenhouse" in B and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED") and B["greenhouse"]:
+    GH_ROT = int((BLOCKS.get("gh_next") or {}).get("i", 0)) % len(B["greenhouse"])
+    B["greenhouse"] = B["greenhouse"][GH_ROT:] + B["greenhouse"][:GH_ROT]
+    if GH_ROT: print(f"  greenhouse: starting at board {GH_ROT} of {len(B['greenhouse'])} (where the last refused sweep stopped)", flush=True)
 FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
 jobs, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
@@ -231,6 +242,11 @@ for a in ([] if FROM else ATS):
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
         for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
+    if a == "greenhouse" and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED") and B.get(a):
+        _L = B[a]; _j = next((k for k, x in enumerate(_L) if x not in GH_READ), None)
+        _nx = 0 if _j is None else (GH_ROT + _j) % len(_L)
+        save_block("gh_next", {"i": _nx, "read": len(GH_READ), "of": len(_L), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+        print(f"  greenhouse: read {len(GH_READ)} of {len(_L)} boards; next sweep starts at board {_nx}", flush=True)
 if NOT_FOUND and not FROM:   # 2026-12-17: boards whose API answered 404 (wrong or retired token), for boards.json clean-up
     json.dump(sorted(NOT_FOUND), open(os.path.join(OUTD, f"{tag}_404.json"), "w"), indent=1); print(f"  404 boards: {len(NOT_FOUND)} (harvest/{tag}_404.json)", flush=True)
 if FROM: jobs = json.load(open(FROM))
