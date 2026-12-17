@@ -1003,3 +1003,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     consulting exclusion is lifted for these five firms' MD / ED roles only (audit, tax, assurance, deal advisory, pure risk /
     compliance and sales roles stay out). Locations: New York (hybrid or on-site), Bay Area, remote US.
   * Lane "mded" (SC/lanes/BRIEF_20261217c_mded.md). Note harvest.py STAFF still drops Accenture / Deloitte in the sweeps.
+- 2026-12-16 ~4:50 PM PT (applicant, with the "bank charter race" infographic): "Leave Anchorage Digital, Morgan Stanley, Ripple.,
+  Apply for everything else". Anchorage Digital added to gates.EXTRA_NEVER (company name or its anchorage job-board slug); Morgan
+  Stanley is already never-apply and Ripple is interviewing. The other ~55 named firms are a named list (any posting age): lanes
+  charterA (trust banks / digital-asset firms) and charterB (deposit banks / fintech lenders).

@@ -1547,5 +1547,11 @@
   "code": 403,
   "at": "2026-12-17T00:17:47Z",
   "note": "refused the lead3 lane agent 20261216r (https://ai-jobs.net/robots.txt)"
+ },
+ "group.bnpparibas": {
+  "until": 1797471976.4116163,
+  "code": 403,
+  "at": "2026-12-17T00:46:16Z",
+  "note": "mded lane 20261217c: 403 on https://group.bnpparibas/robots.txt (one-hour pause)"
  }
 }
