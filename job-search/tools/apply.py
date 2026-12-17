@@ -1231,7 +1231,7 @@ CHOICE_RULES=[
  (r"which of these have you worked with hands-on|(worked|experience) with hands-on.{0,40}select all|select all that apply.{0,120}(rag|retrieval|prompt|fine-?tun|agentic|evaluation)", ["Agentic or tool-use systems","Retrieval-augmented generation (RAG)","Evaluation frameworks (offline, human-in-the-loop, or online)","Fine-tuning","Prompting"]),   # all in his record (Hyperion AI: MCP agents, RAG, evals, fine-tuning)
  (r"require sponsorship for employment|sponsorship for employment\??$", ["I will not need sponsorship for employment now or in the future.","I will not need sponsorship","will not need sponsorship","No","no"]),   # US citizen
  (r"do you live in utc|utc ?-6 through utc|time ?zone.{0,40}(utc|cet|central)", ["No","no"]),   # he lives in Pacific time (UTC-7/-8)
- (r"(uses|use) text messag|text messag.{0,80}(interview|application|hiring|recruit)|consent to (receive )?(sms|text)", ["Yes","yes","I consent","Opt in"]),   # applicant: consent -> yes
+ (r"(uses|use) text messag|text messag.{0,80}(interview|application|hiring|recruit)|consent to (receive )?(sms|text)", ["No","NO","No, I do not consent","NO, I do not consent to receive text messages.","I do not consent","Opt-Out","Opt out","Do not agree"]),   # 2026-12-17: email only, no SMS (the Oct 8 'consent -> yes' predates the applicant's email-only rule; Shipt got YES)
  (r"willing to complete an identity verification|identity verification as part of", ["Yes","yes"]),
  (r"right to accept unrestricted employment", ["Yes","yes"]),   # US citizen
  (r"policy may prohibit the employment of relatives|relatives? (currently )?employed (by|at|with)", ["No","no"]),   # no relatives there (DICK'S asked names after a wrong Yes)

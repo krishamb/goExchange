@@ -810,6 +810,8 @@ async def fill_field(page, job, f):
     An answer already present (a resumed draft, or the tenant's saved profile) is kept only when the rules agree with it."""
     fid, lab, kind, cur = f["id"], f["label"], f["kind"], (f["val"] or "").strip()
     key = lab or fid; low = key.lower()
+    if re.search(r"veteranstatus", f"{fid} {f.get('fkit') or ''}", re.I) and not VET_Q.search(lab or ""):   # 2026-12-17 Rapid7: the veteran dropdown is labelled only 'Please make a selection:'
+        key = f"veteran status ({lab or fid})"; low = key.lower()
     box = page.locator(f'[data-fkit-id="{f["fkit"]}"]' if f.get("fkit") else A(f"formField-{fid}")).first   # fkit ids are unique, formField ids can repeat
     btn = box.locator('button[aria-haspopup="listbox"]').first
     def keep(v):

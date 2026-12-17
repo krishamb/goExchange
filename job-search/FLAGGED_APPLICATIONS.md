@@ -124,3 +124,15 @@ NVIDIA, Netskope, BlackRock, Thermo Fisher and Target (sponsorship / work permit
 export-control (Iran, Cuba, North Korea or Syria, No). The Salesforce x4 and FICO Workday drafts that got
 "unrestricted right to work" / "U.S. citizen or national" **No** on Dec 17 were declined at review, never submitted,
 and are being re-run with the fixed rules.
+
+### Text-message consent (2026-12-17 audit)
+
+An October rule answered "consent to text messages about your application" with Yes, against your email-only
+rule. It is fixed (decline). Three submitted applications carry the consent; at most you get recruiting texts,
+which you can stop by replying STOP:
+
+| Company | When | Question |
+|---------|------|----------|
+| Samsara | Dec 3 | "By applying to Samsara, you consent to receive SMS updates" -> I consent |
+| Mitratech | Dec 3 | "Mitratech uses text messaging to help move you through the interview process" -> Yes |
+| Mitratech | Dec 4 | same |

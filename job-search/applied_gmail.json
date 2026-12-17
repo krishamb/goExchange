@@ -7679,12 +7679,14 @@
    "name": "Etsy",
    "dates": [
     "2026-10-16",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Director of Engineering, Machine Learning Recommendations",
-    "Senior Product Manager, Buyer Experience"
+    "Senior Product Manager, Buyer Experience",
+    "Senior Product Manager, Audience and Signals (Martech)"
    ]
   },
   "eudia": {
@@ -9290,13 +9292,15 @@
    "via": "workday-cloud",
    "dates": [
     "2026-10-07",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-17"
    ],
    "roles": [
     "AI CX Agent Principal Software Engineer, Go",
-    "Lead Software Engineer \u2013 Media Services Group"
+    "Lead Software Engineer \u2013 Media Services Group",
+    "Principal, AI Software Engineer\u2013 Agentic & Industry Solutions"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-10-16 (AI CX Agent Principal Software Engineer, Go): reviewed background; moving forward with other candidates"
   },
   "gengis": {
@@ -19359,7 +19363,14 @@
   "shipt": {
    "company": "Shipt",
    "first": "2026-10-02",
-   "via": "workday-cloud"
+   "via": "workday-cloud",
+   "roles": [
+    "Senior Software Engineer"
+   ],
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1
   },
   "shirotechnologies": {
    "name": "Shiro Technologies",
@@ -23020,9 +23031,10 @@
     "2026-09-30",
     "2026-10-15",
     "2026-10-16",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Manager, Data & AI Review Enablement",
     "Staff SW Engineer",
@@ -23030,7 +23042,8 @@
     "Director, Data Product Management",
     "Director, FX and Cross-Border Product and Platform Architecture",
     "Director, Global B2B Payments",
-    "Sr. Product Manager, Global Loyalty Rewards"
+    "Sr. Product Manager, Global Loyalty Rewards",
+    "Product Manager, AI/ML Reconciliation Platforms"
    ],
    "status": "rejected 2026-10-21 (Staff SW Engineer)",
    "note": "Nov 16 (11:48 AM PT): Visa People Team - the Director, Platform Engineering posting is being closed because the interview process moves to in-person interviews at the Foster City office; the position stays open and the automated rejection that followed (11:49 AM PT) is not a decision; candidates still interested will be asked to submit a new application once the updated position is posted"
@@ -31629,11 +31642,13 @@
   "rapid7": {
    "name": "Rapid7",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Principal AI Engineer - Agent Memory & Context Engineering"
+    "Principal AI Engineer - Agent Memory & Context Engineering",
+    "Senior Director, Software Engineering (US remote)"
    ],
    "via": "applicant (Dec 2 Apply Myself list, told 2026-12-04)"
   },

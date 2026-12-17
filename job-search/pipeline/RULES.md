@@ -1089,3 +1089,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   HARVEST_GH_WORKERS=1 HARVEST_GH_DELAY=1.5 (about an hour for every board).
 - 2026-12-17 ~18:05Z: Visa's Workday answered 429 after about 11 ad-hoc search requests in 2 minutes (title and requisition
   lookups). Ad-hoc Workday lookups: at most 3 per tenant per run, 10 s apart; requisition-number searches return nothing on Visa.
+- 2026-12-17 Workday run 1217m-o (Genesys, Etsy, Visa, Rapid7, Shipt submitted):
+  * Text-message consent: the Oct 8 rule "text message ... application -> Yes" contradicted the applicant's email-only rule
+    (Shipt got YES; declined at review). tools/apply.py now declines; audit found Samsara + Mitratech x2 (Dec 3-4) submitted
+    with SMS consent (FLAGGED_APPLICATIONS.md).
+  * apply_workday.py: a dropdown whose field id is veteranStatus is the veteran question even when its label is only
+    "Please make a selection:" (Rapid7).
+  * "Have you spoken with a talent acquisition partner at <company> in the past?" -> No when Gmail and interviewing.json show no
+    recruiter contact with that company (Rapid7). "Have you ever performed services with <company> as an independent
+    contractor?" -> No (former-worker family, Shipt).
+  * "Do you have authorization to work in more than one country?" was answered No (Genesys): the applicant's citizenship on file
+    is U.S. only; told the applicant so they can correct it.
