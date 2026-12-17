@@ -1023,3 +1023,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   each to the employer's own posting (known boards first, then search), apply the usual rules (14-day employer date, location,
   level, gates, 60+ LinkedIn applicants out when the email shows it), and route: Greenhouse / Workday / Oracle -> bots,
   Ashby / Lever -> auto page, the rest -> Apply Myself.
+- 2026-12-16 ~6:40 PM PT (applicant uploaded two updated resumes): "Please use these two different resumes updated going forward for
+  Executive/Director/CTO/VP/Head of Eng/Eng Manager/Head of Software and Principal level / IC/ Architect Roles ( Distinguished Architect )"
+  -> The updated Executive AI Leader resume (headline "CTO / VP Engineering | Hands-on technology leader") now IS the exec resume file and
+  the updated Distinguished Architect AI resume (headline "Distinguished Architect | Chief / Principal Architect") now IS the main resume
+  file, under the same file names in the private bot folder, so apply.py / apply_workday.py / apply_oraclecloud.py / apply_jobvite.py need
+  no change. Previous versions are kept in the private folder's prev_resumes_20261216/. From 02:43Z Dec 17 every bot upload uses them.
+  Mapping (unchanged): exec for CTO / Chief / VP / SVP / EVP / Head of (Engineering, Software, AI...) / Director / Sr Director / ED / MD /
+  Manager (Engineering Manager) / TLM titles; main (Distinguished Architect) for Principal, Staff, Architect, Distinguished, Senior and other
+  IC titles. Batch items may still name "resume": "exec" | "main" explicitly; build batches with that mapping.
+  The applicant re-uploads both files in the Ashby filler's Setup panel (slots "Resume (architect / engineer roles)" and "Executive resume
+  (CTO / VP / Head / Director / Manager)") and on their own Wellfound / job-board profiles; Workday, Oracle and Greenhouse take the file
+  per application from the bots.

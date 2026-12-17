@@ -2201,7 +2201,7 @@ async def run():
                 summary.append(r); print(json.dumps(r),flush=True); continue
             ctx=await b.new_context(user_agent=UA,viewport={"width":1280,"height":(860 if ASSIST else 2000)},locale="en-US",timezone_id="America/Los_Angeles")
             ctx.set_default_timeout(8000)
-            CUR_JOB["src"]=job.get("src"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume"))
+            CUR_JOB["src"]=job.get("src"); CUR_JOB["where"]=job.get("where"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume"))
             r=await run_one(ctx,job["ats"],job["url"],job["tag"],(job.get("answers") or {}),job.get("company"),job.get("title"))
             if not r.get("submitted") and any(("uploadFile" in (e or "")) or ("Resume/CV is required" in (e or "")) for e in (r.get("errors") or [])):
                 # Greenhouse's uploader sometimes fails to initialise: load the whole form again once
@@ -2353,8 +2353,16 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
             JOB_CHOICE_RULES.append((r"if you are not (a )?local( candidate)?,? (do|would) you (require|need) relocation|not (a )?local candidate.{0,40}relocation", ["No","no","N/A"] if _bay else ["Yes","yes"]))
             try: _nyla=bool(re.search(r"New York|\bNYC\b|Los Angeles",_top))
             except Exception: _nyla=False
+            # 2026-12-17 SoFi: the posting's location sat below the first 1,500 characters, so _bay came out False and a commute question
+            # fell to a generic No; the batch item's own "where" (set when the role was screened) also counts
+            _wh=str((CUR_JOB or {}).get("where") or "").lower()
+            if _wh in ("bay","bay area","sf","san francisco"): _bay=True
+            if "new york" in _wh or _wh in ("nyc","ny"): _nyla=True
             if not _bay and not _nyla: JOB_CHOICE_RULES.append((r"^(are you |would you be )?(willing|open|able) to relocate|willing(ness)? to relocate|open to relocation", ["No","no"]))   # applicant relocates only for NYC / LA hybrid roles
-            if _bay or _nyla: JOB_CHOICE_RULES.append((r"(able|willing) to work (in|from|at) the office location (specified|listed|in the job)|able to work in the (office|location) (specified|listed)", ["Yes","yes"]))   # MarketAxess (Oct 16): Bay Area any mode / NYC or LA hybrid are the applicant's office cities
+            if _bay or _nyla: JOB_CHOICE_RULES.append((r"(able|willing) to work (in|from|at) the office location (specified|listed|in the job)|able to work in the (office|location) (specified|listed)", ["Yes","yes"]))
+            # 2026-12-17 SoFi: "Are you currently located within, or planning to relocate to be within, a reasonable commute of any of this job's
+            # listed hiring locations?" fell to a generic No; the applicant lives in the Bay Area (Bay Area roles) or will relocate (New York roles)
+            if _bay or _nyla: JOB_CHOICE_RULES.append((r"reasonable commut\w*.{0,60}(hiring |listed |job.?s |office )?locations?|located within,? or (planning|willing|able) to relocate|(live|located|based|reside) within (a )?(reasonable )?commut\w* (distance )?of", ["Yes","yes"]))   # MarketAxess (Oct 16): Bay Area any mode / NYC or LA hybrid are the applicant's office cities
             # Exiger (Oct 22): "This is a 2x a week in office hybrid role. Our offices are located in Mclean VA, Richmond, VA, and NYC. Are you okay
             # with this?" hit the generic "located in <other place>" No. Hybrid of at most 3 days that names one of his office cities is a Yes.
             _hyb = r"^(?!.*\b([4-5]|four|five)\s*(x|days?)\b)(?=.*\b(in.?office|hybrid|in.?person|on.?site)\b)(?=.*\b(%s)\b).*\b(okay|ok|comfortable|fine|able|willing|agree)\b"
