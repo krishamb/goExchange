@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797471355.9501438
+  "t": 1797478614.2208738
  },
  "remotive.com_last": {
   "at_ts": 1797471021.3510816
  },
  "jobicy.com_last": {
-  "at_ts": 1797463438.124536
+  "at_ts": 1797476531.6395726
  },
  "myworkdayjobs.com": {
   "until": 1797475750.3472645,
@@ -1571,5 +1571,9 @@
   "code": 429,
   "at": "2026-12-17T01:03:15Z",
   "note": "charterB lane 20261217e: 429 on https://www.remotefront.com/companies/Avant (one-hour pause)"
+ },
+ "roche.wd3.myworkdayjobs.com": {
+  "until": 1797483063.1305685,
+  "why": "429 on one Workday job search (Genentech role lookup) 2026-12-17 03:53Z"
  }
 }

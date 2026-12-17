@@ -3063,12 +3063,14 @@
    "name": "BitGo",
    "dates": [
     "2026-10-15",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Data Engineer",
-    "Senior Software Engineer - Accounting & Ledger Systems"
+    "Senior Software Engineer - Accounting & Ledger Systems",
+    "Principal Product Manager - Accounting Platform (Product Minded Auditor)"
    ]
   },
   "bitmovin": {
@@ -10384,13 +10386,15 @@
    "via": "cloud_greenhouse (ventureloop member feed)",
    "dates": [
     "2026-12-03T03:29:12Z",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Principal Software Engineer",
     "Principal Core Infrastructure Engineer",
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Principal Software Engineer - Data Platform"
    ]
   },
   "hightouch": {
@@ -15356,13 +15360,15 @@
     "2026-09-29",
     "2026-10-16",
     "2026-11-22",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior AI Full-Stack / Applications Engineer",
     "Director, Model Risk \u2014 AI & Fraud",
-    "Head of US Derivatives Trading Technology"
+    "Head of US Derivatives Trading Technology",
+    "Staff Machine Learning Engineer \u2014 Risk & AI"
    ],
    "status": "rejected 2026-10-29 (Senior AI Full-Stack / Applications Engineer): Greenhouse notice: moving forward with other candidates who more closely fit current needs. | 2026-12-14 6:05 PM PT: applicant applied (Greenhouse confirmation)"
   },
@@ -19792,11 +19798,16 @@
     "2026-12-15",
     "2026-12-16"
    ],
-   "count": 4,
+   "count": 9,
    "roles": [
     "Senior Director, AI Enterprise Transformation",
     "Staff Software Engineer, Data Platforms - Cost Optimization",
-    "Software Engineering Manager, AI Platform Engineering"
+    "Software Engineering Manager, AI Platform Engineering",
+    "Principal Software Engineer, Cloud Networking Platform",
+    "Staff Software Engineer, AI Developer Experience",
+    "Principal Software Engineer, Data Platform \u2014 Data Trust & AI Context",
+    "Principal Product Manager",
+    "Senior Product Manager"
    ],
    "status": "rejected 2026-10-07; rejected 2026-11-11 (Senior Engineering Manager, Data): Email 2026-11-11: moving forward with other candidates"
   },
@@ -20391,9 +20402,10 @@
     "2026-12-03",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Solutions Architect, AI",
     "Engineering Manager, Stream Analytics",
@@ -20401,7 +20413,8 @@
     "Software Engineer, Terminal Developer Productivity",
     "Staff Software Engineer, Core Infrastructure",
     "Product Lead, Authorization Boost",
-    "Staff Product Manager, Experimental Projects"
+    "Staff Product Manager, Experimental Projects",
+    "Full Stack Engineer, Bridge"
    ],
    "status": "rejected 2026-12-10 (Android Engineer, Terminal, US): Stripe email 5:07 AM PT, going in a direction that better fits their needs; rejected 2026-12-16 (Engineering Manager, Stream Analytics): 'going in a direction that better fits our needs' (email 2026-12-16 22:57Z)"
   },
@@ -20802,15 +20815,17 @@
    "dates": [
     "2026-10-16",
     "2026-12-03",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ],
    "roles": [
     "Forward Deployed Engineer",
     "Engineering Manager, Control Plane",
     "Engineering Manager",
-    "Director, Production Engineering"
+    "Director, Production Engineering",
+    "Group Product Manager, On-Prem"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-10-19; rejected 2026-12-08 (Engineering Manager): Tailscale (Greenhouse) email 9:45 AM PT: moving forward with other candidates",
    "rejected": true
   },
@@ -22432,7 +22447,7 @@
     "2026-12-05",
     "2026-12-16"
    ],
-   "count": 6,
+   "count": 9,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
@@ -22440,7 +22455,10 @@
     "Principal Engineer, LLM",
     "Senior Software Engineer, Home Lending",
     "Director of Product, Machine Learning & Decisioning Platforms",
-    "Sr. Manager, Software Engineering - Machine Learning Simulations"
+    "Sr. Manager, Software Engineering - Machine Learning Simulations",
+    "Principal Software Engineer, Core Pricing",
+    "Principal Software Engineer",
+    "Principal Software Engineer, Capital Marketplace"
    ],
    "status": "rejected 2026-10-27 (Senior Engineering Manager, Servicing): the role went to a candidate already in final rounds"
   },
@@ -24028,9 +24046,10 @@
     "2026-10-16",
     "2026-12-03",
     "2026-12-10",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Senior Software Engineer, Provider Engagement",
     "Senior Platform Engineering Manager",
@@ -24038,7 +24057,8 @@
     "Staff Software Engineer, Care Access Network",
     "Staff Software Engineer, Appointment Management",
     "Staff Software Engineer, Zo",
-    "Senior Staff Software Engineer, Practice Solutions"
+    "Senior Staff Software Engineer, Practice Solutions",
+    "Senior Software Engineer, Zo"
    ],
    "status": "rejected 2026-10-23 (Zocdoc application)"
   },

@@ -67507,13 +67507,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "OKX",
   "title": "Staff/Sr Staff Software Engineer, Payment",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8209786003",
   "apply_url": "",
-  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $268,333 - $313,055. OKX (crypto exchange; Bay Area counts at any senior level). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $268,333 - $313,055. OKX (crypto exchange; Bay Area counts at any senior level). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | 2026-12-17 bot: OKX asks whether you can conduct professional business communication in Mandarin (partners and documents); apply only if you can",
   "id": "0eff5b44b54d",
   "added": "2026-12-17T01:14:33Z",
   "sent": []
@@ -67543,13 +67543,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "OKX",
   "title": "Staff Engineer, Machine Learning & Data Infrastructure",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8187581003",
   "apply_url": "",
-  "note": "Posted 2026-11-04 (greenhouse); San Jose, CA (Bay Area); not stated. Leads architecture of ML serving / feature / data infrastructure for OKX risk and fraud systems (Databricks, Spark). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "note": "Posted 2026-11-04 (greenhouse); San Jose, CA (Bay Area); not stated. Leads architecture of ML serving / feature / data infrastructure for OKX risk and fraud systems (Databricks, Spark). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | 2026-12-17 bot: OKX asks whether you can conduct professional business communication in Mandarin (partners and documents); apply only if you can",
   "id": "1b87233f04b0",
   "added": "2026-12-17T01:14:33Z",
   "sent": []
@@ -67712,25 +67712,25 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "OKX",
   "title": "Sr Software Engineer, Card",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
   "apply_url": "",
-  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. OKX Card (payments). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. OKX Card (payments). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | 2026-12-17 bot: OKX asks whether you can conduct professional business communication in Mandarin (partners and documents); apply only if you can",
   "id": "25c1c1f089ac",
   "added": "2026-12-17T01:14:33Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "OKX",
   "title": "Sr. Software Engineer, Machine Learning & Data Infrastructure",
   "url": "https://job-boards.greenhouse.io/okx/jobs/8187582003",
   "apply_url": "",
-  "note": "Posted 2026-11-14 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. ML / data infrastructure for risk. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "note": "Posted 2026-11-14 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. ML / data infrastructure for risk. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | 2026-12-17 bot: OKX asks whether you can conduct professional business communication in Mandarin (partners and documents); apply only if you can",
   "id": "64e404905beb",
   "added": "2026-12-17T01:14:33Z",
   "sent": []
@@ -68055,6 +68055,126 @@
   "note": "Posted 2026-12-15 (workday); New York City, NY; Mountain View, CA; San Francisco, CA; Walnut Creek, CA (and 39 other US offices); Hybrid Eligible; $132,500-$338,300 (California); $122,700-$338,300 (New York) base, Accenture's posted range. Accenture (applicant asked for all Accenture roles for their background, Dec 16): Responsible AI engineering (AI & Data, AI Infrastructure & Governance): architects and ships production AI / agentic platforms with governance built in (LLMOps / MLOps, multi-cloud, multi-agent orchestration, safety / fairness evaluation), leads large onshore / offshore teams; matches the applicant's model-evaluation, responsible-AI and platform background Source: acn 20261217f (Accenture top 9 -> Workday bot).",
   "id": "146505136dec",
   "added": "2026-12-17T02:47:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "CMG (Capital Markets Gateway)",
+  "title": "Engineering Manager",
+  "url": "https://builtin.com/job/engineering-manager/13688712",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 200000-220000. Built In 2026-12-17, remote US, $200-220K; equity capital markets fintech. Employer site not in our sweeps: apply via the Built In listing (check the employer's posting date) Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "d2db38266d6d",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "TopDog Law",
+  "title": "Senior Software Engineer",
+  "url": "https://builtin.com/job/senior-software-engineer/13687382",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 156000-186800. Built In 2026-12-17, remote US, $156-186.8K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "9b552abe5be1",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Finance of America Companies",
+  "title": "Software Developer Senior, Agentic",
+  "url": "https://builtin.com/job/software-developer-senior-agentic/13687006",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 160000-200000. Built In 2026-12-17, remote US, $160-200K; agentic AI at a lender. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "5c49b3978422",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Genentech",
+  "title": "Senior Software Engineer, Data Platform Engineering",
+  "url": "https://www.builtinsf.com/job/senior-software-engineer-data-platform-engineering/13690880",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 142500-264700. Built In 2026-12-17, South San Francisco on-site, $142.5-264.7K. Genentech's Workday (Roche site) refused one lookup (429); apply via Built In or Genentech careers Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "737766d9ec30",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Verizon",
+  "title": "Head of Agentic AI Architecture",
+  "url": "https://www.builtinsf.com/job/head-agentic-ai-architecture/13691366",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 150500-263000. Built In 2026-12-17, San Francisco in-office, $150.5-263K. Leadership. Apply via the Built In listing or Verizon careers Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "52455f6eda22",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "LawnStarter",
+  "title": "Lead Product Manager, AI Agents.",
+  "url": "https://builtin.com/job/lead-product-manager-ai-agents/13690714",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 170000-225000. Built In 2026-12-17, remote US, $170-225K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "02f54fc66899",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "The Standard",
+  "title": "Senior Product Manager - Enterprise Data Products",
+  "url": "https://builtin.com/job/senior-product-manager-enterprise-data-products/13686497",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 137000-233000. Built In 2026-12-17, remote US, $137-233K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "f49d21b8c29c",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Teladoc Health",
+  "title": "Principal Product Manager, Member Experience",
+  "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Principal-Product-Manager--Member-Experience_JR21171",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); location as posted; 200000-230000. Built In 2026-12-17 -> Teladoc Workday JR21171, USA any location (remote), posted today, $200-230K Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "b4ad5c736ba7",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse-manual",
+  "company": "Amae Health",
+  "title": "Staff Applied AI/ML Engineer - Clinical",
+  "url": "https://job-boards.greenhouse.io/amaehealth/jobs/4552432009",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse-manual); location as posted; $185,000 to $210,000. Greenhouse bot 2026-12-17 filled the form but Amae Health asks questions only you can answer: years of professional Python and SQL, models taken to production, clinical / healthcare research experience, data types modeled Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "86e44dbfe8b8",
+  "added": "2026-12-17T03:51:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse-manual",
+  "company": "Amae Health",
+  "title": "Staff Software Engineer - Applications",
+  "url": "https://job-boards.greenhouse.io/amaehealth/jobs/4552409009",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse-manual); location as posted; $185,000 to $210,000. Greenhouse bot 2026-12-17 filled the form but Amae Health asks questions only you can answer: years of professional Python and SQL, clinical / healthcare research experience and similar Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "id": "1a48d3e9a980",
+  "added": "2026-12-17T03:51:03Z",
   "sent": []
  }
 ]
