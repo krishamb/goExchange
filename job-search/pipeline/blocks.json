@@ -1553,5 +1553,11 @@
   "code": 403,
   "at": "2026-12-17T00:46:16Z",
   "note": "mded lane 20261217c: 403 on https://group.bnpparibas/robots.txt (one-hour pause)"
+ },
+ "apply.deloitte.com": {
+  "until": 1797471986.3686697,
+  "code": 406,
+  "at": "2026-12-17T00:46:26Z",
+  "note": "mded lane 20261217c: 406 on https://apply.deloitte.com/careers/sitemap_index.xml (one-hour pause)"
  }
 }
