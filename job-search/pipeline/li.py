@@ -40,13 +40,13 @@ HIST = [t for t in BLOCKS.get("li_hist", {}).get("t", []) if time.time() - t < 8
 if not FROM and time.time() - float(BLOCKS.get("li_last", {}).get("t", 0)) < 120 * 60: raise SystemExit("li: less than 2 hours since the last LinkedIn request")
 if not FROM and len(HIST) >= 1: raise SystemExit("li: already a LinkedIn request in the last 24 h")   # 2026-12-07: a 2nd search 4.6 h after a good one drew a 429 -> 1 per 24 h
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def loc_ok("):src.index("STAFF = re.compile(")], ns)
 loc_ok = ns["loc_ok"]
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
 
-rot = int(BLOCKS.get("li_rot", {}).get("i", 0)) % len(QUERIES)
+rot = (int(os.environ["LI_ROT_I"]) if FROM and os.environ.get("LI_ROT_I") else int(BLOCKS.get("li_rot", {}).get("i", 0))) % len(QUERIES)   # 2026-12-17: LI_ROT_I re-parses a saved page with the query it was fetched with (the rotation has moved on since)
 kw, (loc, geo), wt = QUERIES[rot]
 q = {"keywords": kw, "location": loc, "geoId": geo, "f_TPR": "r86400", "position": "1", "pageNum": "0"}
 if wt: q["f_WT"] = wt
@@ -108,7 +108,9 @@ for c in cards:
     if not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t): W("title"); continue
     if ns["STAFF"].search(co): W("staffing"); continue
     if ns["FRONTIER"].search(co.strip()) and not ns["FIN"].search(t): W("frontier lab: finance roles only"); continue
-    ok, lw = loc_ok([c["loc"]], wt == "2", "Remote" if wt == "2" else "")
+    _wp = "Remote" if wt == "2" else ""
+    if ns["NY_LEAD"].search(t) and re.search(r"new york|\bnyc\b|brooklyn|manhattan", c["loc"] or "", re.I) and not _wp: _wp = "hybrid"   # applicant 2026-12-16: New York leadership roles count on-site too (as in harvest.py)
+    ok, lw = loc_ok([c["loc"]], wt == "2", _wp)
     if not ok: W("location: " + lw); continue
     ok, gw = g.allow(co, t, extra=keep)
     if not ok: W("gate: " + gw.split("(")[0].strip()); continue

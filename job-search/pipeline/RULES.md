@@ -1035,3 +1035,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   The applicant re-uploads both files in the Ashby filler's Setup panel (slots "Resume (architect / engineer roles)" and "Executive resume
   (CTO / VP / Head / Director / Manager)") and on their own Wellfound / job-board profiles; Workday, Oracle and Greenhouse take the file
   per application from the bots.
+- 2026-12-16 ~9:45 PM PT (applicant, answering "Have you ever signed an NDA, non-solicit or non-compete, including offer letters
+  and handbooks?"): first tapped "Yes" by mistake, then "No NDA ... Sorry my mistake" -> the applicant has NEVER entered into a
+  non-disclosure, non-solicit or non-compete agreement or understanding of any kind. Answer "No" to such questions (Accenture asks
+  it on every application; wd_batch_1217c carries it as a per-item answer). The Accenture "restrictions on employment discussions"
+  question stays "No" and its AI-screening question stays "continue with AI" (applicant consents to AI screening).
+- 2026-12-17 06:25Z: li.py applied no New York leadership rule (harvest.py turns NY leadership into "hybrid"), so tonight's NY
+  leadership query dropped NY on-site Director / CTO cards as "on-site / hybrid outside the Bay Area". Fixed (li.py now borrows
+  NY_LEAD from harvest.py). LI_ROT_I=<i> with LI_FROM re-parses a saved page with the query it was fetched with (the rotation has
+  moved on by then; without it the re-parse used the remote query and called every card remote). Re-screen li1217b kept 5:
+  Pfizer Sr Director Data & Analytics Architecture and Core3 CTO -> Apply Myself; Capital One (at the limit), Archer SVP
+  Full-Stack Engineer (an IC title at a financial firm in New York) and 1872 Consulting (staffing) out.
