@@ -69449,5 +69449,53 @@
   "id": "6585a428eb11",
   "added": "2026-12-17T16:16:06Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "clickhouse",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698",
+  "apply_url": "https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $200K \u2013 $270K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217i.",
+  "id": "54062efeb28a",
+  "added": "2026-12-17T16:28:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "gc-ai",
+  "title": "MTS Software Factory",
+  "url": "https://jobs.ashbyhq.com/gc-ai/7fafc91c-d3b3-4c1c-a2ac-9aa1b02cda86",
+  "apply_url": "https://jobs.ashbyhq.com/gc-ai/7fafc91c-d3b3-4c1c-a2ac-9aa1b02cda86/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217i.",
+  "id": "10630a995cdd",
+  "added": "2026-12-17T16:28:15Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "GE Vernova",
+  "title": "Principal AI/ML Architect",
+  "url": "https://builtin.com/job/principal-ai-ml-architect/13717640",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i.",
+  "id": "08017b26e6a0",
+  "added": "2026-12-17T16:28:16Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "GE Vernova",
+  "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
+  "url": "https://builtin.com/job/sr-staff-technical-product-manager-ai-collaboration-within-m365/13717629",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i.",
+  "id": "43f746136a6b",
+  "added": "2026-12-17T16:28:16Z",
+  "sent": []
  }
 ]
