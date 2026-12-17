@@ -33805,7 +33805,9 @@
    "count": 1,
    "roles": [
     "Director of Product Management, Solutions"
-   ]
+   ],
+   "status": "rejected 2026-12-17 (role not named in the email): Courier Health email 9:30 AM PT, moving forward with other candidates",
+   "rejected": true
   },
   "bunkerhillhealth": {
    "name": "Bunkerhill Health",
