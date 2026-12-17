@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797498156.0845718,
-  "why": "429 on the public Workable widget API (lawnstarter) from resolver lane 4, 2026-12-17 08:03Z",
+  "until": 1797523667.7660155,
   "code": 429,
-  "at": "2026-12-17T08:02:36Z"
+  "at": "2026-12-17T15:07:47Z",
+  "note": "builtin lane 20261217g: 429 on https://apply.workable.com/api/v1/widget/accounts/lawnstarter"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
