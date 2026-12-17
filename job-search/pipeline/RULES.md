@@ -989,3 +989,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-16 ~4:00 PM PT: Grafana Labs' Greenhouse form asks "Which of the following best describes you?" with options "I am an AI
   or automated program" / "I am a human being". That is a human check: the bot leaves it unanswered and the role goes to Apply
   Myself (never answer it for the applicant).
+- 2026-12-16 ~4:10 PM PT (applicant): "Apply to all C++ Roles, Engineering Manager, Head of Software, Head of Engineering,
+  Engineering Manager, CTO, VP, Head of Eng, Director, Senior Director on separate agent."
+  * C++ roles are in scope at every senior level (Senior / Staff / Principal / Lead C++ and systems-software engineers, C++
+    engineering managers and directors) in every industry, same location / pay / level rules; firmware, embedded, drivers,
+    hardware / FPGA, robotics, automotive, avionics, clearance, gameplay and mobile C++ stay out.
+  * Lane "cpplead" (SC/lanes/BRIEF_20261217a_cpplead.md): C++ everywhere + engineering leadership outside finance / crypto / AI
+    (lane "lead3" covers finance / crypto / AI leadership).
