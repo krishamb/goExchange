@@ -2519,11 +2519,13 @@
    "name": "Babylist",
    "dates": [
     "2026-10-08",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Product Manager, AI (AI Builder)"
+    "Staff Product Manager, AI (AI Builder)",
+    "Senior Product Manager, Shopping"
    ],
    "status": "rejected 2026-10-12 (Staff Machine Learning Engineer): moving forward with other candidates"
   },
@@ -9326,10 +9328,11 @@
     "Engineering Manager, Advertising Technology",
     "Engineering Manager, Broadcast Augmentation"
    ],
-   "status": "rejected 2026-10-21 (Staff Software Engineer, Fan Engagement) | 2026-12-16 6:18 AM PT: rejected (Staff Product Manager, Positional Tracking): email | 2026-12-16 10:15 AM PT: duplicate application noticed; the first one is still under review (Engineering Manager, Broadcast Augmentation): email",
+   "status": "rejected 2026-10-21 (Staff Software Engineer, Fan Engagement) | 2026-12-16 6:18 AM PT: rejected (Staff Product Manager, Positional Tracking): email | 2026-12-16 10:15 AM PT: duplicate application noticed; the first one is still under review (Engineering Manager, Broadcast Augmentation): email; rejected 2026-12-17 (Engineering Manager, Advertising Technology): Genius Sports email 12:29 PM PT",
    "rejected_roles": [
     "Staff Product Manager, Positional Tracking"
-   ]
+   ],
+   "rejected": true
   },
   "genpact": {
    "name": "Genpact",

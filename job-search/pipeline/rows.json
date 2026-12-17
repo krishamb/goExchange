@@ -69675,5 +69675,29 @@
   "id": "a0e941ad8e99",
   "added": "2026-12-17T19:34:30Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Babylist",
+  "title": "Senior Product Manager, Shopping",
+  "url": "https://job-boards.greenhouse.io/babylist/jobs/6266961004",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; pay not stated. Posted 2026-12-17 (jobicy; the employer page shows no date); remote (US) per the feed, Greenhouse location 'United States'; $209,700-$251,700. Source: hourly feeds fd1217m (job id read from Babylist's Greenhouse board page). Source: hourly feeds fd1217m.",
+  "id": "8b4b825af473",
+  "added": "2026-12-17T20:36:02Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Thatch",
+  "title": "Head of Data",
+  "url": "https://builtin.com/job/head-data/13728675",
+  "apply_url": "",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-17 (Built In); remote or SF / NY / Austin; $230K-$290K. Thatch's Greenhouse board page listed no jobs here (2026-12-17), so apply from Thatch's careers site or Built In and confirm the employer's date. Source: hourly Built In bi1217m. Source: hourly Built In bi1217m.",
+  "id": "dbd61fd417a8",
+  "added": "2026-12-17T20:36:02Z",
+  "sent": []
  }
 ]

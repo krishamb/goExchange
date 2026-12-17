@@ -1792,5 +1792,41 @@
   "title": "Staff Software Engineer, Robotics",
   "at": "2026-12-17T19:34:29Z",
   "why": "robotics role"
+ },
+ "https://jobs.ashbyhq.com/focus/27c7ac04-d629-45e8-b713-4eedb4288749": {
+  "company": "Focus",
+  "title": "Staff Software Engineer",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "government digital-services contractor (client delivery for state and federal agencies)"
+ },
+ "https://jobs.ashbyhq.com/harvey/92c7241b-1e79-404d-a79d-e19756630f77": {
+  "company": "Harvey",
+  "title": "Engineering Manager, Product - SF",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "per-company limit (Harvey)"
+ },
+ "https://jobs.lever.co/matchgroup/fa696018-5711-485d-85cc-66e624f55011": {
+  "company": "Match Group",
+  "title": "Principal Engineer, Red Team",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "security-only (red team), New York"
+ },
+ "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect": {
+  "company": "EDB",
+  "title": "Senior IT Infrastructure Architect",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "corporate IT infrastructure"
+ },
+ "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team": {
+  "company": "Cresta",
+  "title": "Senior Software Engineer, Backend - Platform Team",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "jobicy re-dated an old listing (id 146081); employer date likely outside 14 days"
+ },
+ "https://jobicy.com/jobs/162553-principal-software-engineer-observability-telemetry-data": {
+  "company": "Smartsheet",
+  "title": "Principal Software Engineer - Observability & Telemetry Data",
+  "at": "2026-12-17T20:36:02Z",
+  "why": "employer posting is Bellevue, WA (the feed's remote label is contradicted)"
  }
 }
