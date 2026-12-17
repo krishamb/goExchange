@@ -1016,3 +1016,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   New York, Bay Area, remote US; risk, security-only, business-development, creative and industry-consulting roles stay out).
   Accenture's Dec 3-16 US postings (82, saved by the mded lane) held one fit: AI-Enabled Process Excellence Associate Director -
   Health (NYC / SF) -> Apply Myself.
+- 2026-12-16 ~5:40 PM PT (applicant): "I'll set up alerts" -> the applicant is creating daily LinkedIn job-alert emails (CTO, Head of
+  Engineering, VP Engineering, Director of Engineering, Engineering Manager, C++; New York / SF Bay Area / Remote US; past 24 h).
+  Every hourly check-in: Gmail search from:jobalerts-noreply@linkedin.com (also from:jobs-listings@linkedin.com) newer than the
+  last check, read read-only, take company + title + location from each card, never follow the email's tracking links, resolve
+  each to the employer's own posting (known boards first, then search), apply the usual rules (14-day employer date, location,
+  level, gates, 60+ LinkedIn applicants out when the email shows it), and route: Greenhouse / Workday / Oracle -> bots,
+  Ashby / Lever -> auto page, the rest -> Apply Myself.
