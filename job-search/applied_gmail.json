@@ -2990,7 +2990,7 @@
     "Software Development Manager"
    ],
    "count": 3,
-   "status": "closed 2026-11-30 (Staff Software Development Engineer): BeyondTrust via Greenhouse: position filled (not a turn-down of the applicant)"
+   "status": "closed 2026-11-30 (Staff Software Development Engineer): BeyondTrust via Greenhouse: position filled (not a turn-down of the applicant); closed 2026-12-17 (position filled)"
   },
   "bigcommerce": {
    "name": "BigCommerce",
@@ -18218,7 +18218,7 @@
     "Senior Staff Software Engineer",
     "Senior Software Engineer, RippleX (Platform)"
    ],
-   "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others; 2026-12-07: recruiter invited the applicant to a 30-min introductory call (Senior Staff Software Engineer); applicant to pick 3+ times in the GoodTime link"
+   "status": "rejected 2026-10-08 (Staff Software Engineer): after careful consideration, moving forward with others; rejected 2026-10-15 (Senior Staff Software Engineer, Financial Crimes): after careful consideration, moving forward with others; 2026-12-07: recruiter invited the applicant to a 30-min introductory call (Senior Staff Software Engineer); applicant to pick 3+ times in the GoodTime link; rejected 2026-12-17 (Staff Software Engineer)"
   },
   "risepoint": {
    "name": "risepoint",
@@ -19204,7 +19204,8 @@
    "roles": [
     "Senior Full Stack Engineer",
     "Principal Data Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-17 (Principal Data Engineer)"
   },
   "serova": {
    "name": "Serova",
@@ -22662,7 +22663,7 @@
     "Tech Lead - Connector Framework",
     "Staff Engineer, Graph & Graph APIs"
    ],
-   "status": "rejected 2026-12-11 (Technical Lead Manager, Forward Deployed Engineering): Veeam email 11:19 AM PT, not moving forward | 2026-12-16 9:15 AM PT: rejected (Staff Software Engineer, Graph & Graph APIs): email | 2026-12-16 9:45 AM PT: rejected (Staff Software Engineer, Connectors (DPSM)): email",
+   "status": "rejected 2026-12-11 (Technical Lead Manager, Forward Deployed Engineering): Veeam email 11:19 AM PT, not moving forward | 2026-12-16 9:15 AM PT: rejected (Staff Software Engineer, Graph & Graph APIs): email | 2026-12-16 9:45 AM PT: rejected (Staff Software Engineer, Connectors (DPSM)): email; rejected 2026-12-17 (Senior Software Engineer, Connector Framework)",
    "rejected_roles": [
     "Staff Software Engineer, Graph & Graph APIs",
     "Staff Software Engineer, Connectors (DPSM)"
