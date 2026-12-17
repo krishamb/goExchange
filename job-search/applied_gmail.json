@@ -34844,6 +34844,16 @@
    "roles": [
     "Senior Product Engineer"
    ]
+  },
+  "firstcitizensbank": {
+   "name": "First Citizens Bank",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Digital Technology Engineering"
+   ]
   }
  }
 }

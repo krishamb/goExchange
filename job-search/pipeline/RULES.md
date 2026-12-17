@@ -1011,3 +1011,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   IDs; December 2026 postings are ~4.50e9 and never appear), and hiring posts / mirrors lag 4-9 months (lane lisearch 20261217b,
   ~70 searches, 0 verified rows). The cloud's only LinkedIn route stays li.py's one guest search a day. Suggested to the applicant:
   daily LinkedIn job-alert emails (read-only from Gmail, then resolved to the employer's own posting).
+- 2026-12-16 ~5:35 PM PT (applicant): "It can be Director Level or Senior Manager Level in Accenture" -> at Accenture, Senior
+  Manager, Associate Director, Director and Managing Director roles in technology / AI / data practices count (same locations:
+  New York, Bay Area, remote US; risk, security-only, business-development, creative and industry-consulting roles stay out).
+  Accenture's Dec 3-16 US postings (82, saved by the mded lane) held one fit: AI-Enabled Process Excellence Associate Director -
+  Health (NYC / SF) -> Apply Myself.

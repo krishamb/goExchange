@@ -1504,5 +1504,65 @@
   "title": "Director, Product Development, Relational Fundraising",
   "at": "2026-12-17T00:36Z",
   "why": "nonprofit fundraising program development, not software product"
+ },
+ "https://jobs.ashbyhq.com/triumph-arcade/4c99d4fa-516f-460e-8037-ec2553b6e196": {
+  "company": "triumph-arcade",
+  "title": "Senior Software Engineer, Rips (Web)",
+  "at": "2026-12-17T01:33Z",
+  "why": "web front-end role"
+ },
+ "builtin:D-Wave Systems|Senior Application Developer (US) [607]": {
+  "company": "D-Wave Systems",
+  "title": "Senior Application Developer (US) [607]",
+  "at": "2026-12-17T01:33Z",
+  "why": "quantum application development for customers (customer-facing); pay max $186K"
+ },
+ "builtin:Salesforce|Principal Software Engineer - Edge Network": {
+  "company": "Salesforce",
+  "title": "Principal Software Engineer - Edge Network",
+  "at": "2026-12-17T01:33Z",
+  "why": "Salesforce over the 10-per-company limit"
+ },
+ "builtin:Salesforce|Senior Director, Software Engineering - MeshMesh": {
+  "company": "Salesforce",
+  "title": "Senior Director, Software Engineering - MeshMesh",
+  "at": "2026-12-17T01:33Z",
+  "why": "Salesforce over the 10-per-company limit"
+ },
+ "builtin:Revolution Medicines|Senior Staff Digital Platform Engineer": {
+  "company": "Revolution Medicines",
+  "title": "Senior Staff Digital Platform Engineer",
+  "at": "2026-12-17T01:33Z",
+  "why": "biotech digital platform (corporate IT)"
+ },
+ "builtin:Embedding VC|Senior/Staff Software Engineer, Agent": {
+  "company": "Embedding VC",
+  "title": "Senior/Staff Software Engineer, Agent",
+  "at": "2026-12-17T01:33Z",
+  "why": "VC job-board listing without an employer posting; Canada / Fremont"
+ },
+ "builtin:Robots & Pencils|Principal AI Architect": {
+  "company": "Robots & Pencils",
+  "title": "Principal AI Architect",
+  "at": "2026-12-17T01:33Z",
+  "why": "consulting / staffing firm"
+ },
+ "builtin:Salesforce|Sr. Manager/Director, Product Management, Agent Fabric Adoption (MuleSoft)": {
+  "company": "Salesforce",
+  "title": "Sr. Manager/Director, Product Management, Agent Fabric Adoption (MuleSoft)",
+  "at": "2026-12-17T01:33Z",
+  "why": "Salesforce over the 10-per-company limit"
+ },
+ "builtin:Salesforce|Senior Product Manager, AI-Native Customer Insights & Feedback": {
+  "company": "Salesforce",
+  "title": "Senior Product Manager, AI-Native Customer Insights & Feedback",
+  "at": "2026-12-17T01:33Z",
+  "why": "Salesforce over the 10-per-company limit"
+ },
+ "builtin:Ultra Clean Technology|Technical Sr Director, Chemistry Delivery Solutions": {
+  "company": "Ultra Clean Technology",
+  "title": "Technical Sr Director, Chemistry Delivery Solutions",
+  "at": "2026-12-17T01:33Z",
+  "why": "chemistry / semiconductor equipment, not software"
  }
 }
