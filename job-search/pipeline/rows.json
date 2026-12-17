@@ -21426,7 +21426,8 @@
   ],
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "Workday req R1103698; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US; $144.2K - $288.4K; Dice showed 2026-12-02. Ledger: two other CVS roles applied (Senior Manager SDE, Lead Director SDE) - different roles."
+  "fresh_note": "Workday req R1103698; Workday is paused here until 2026-12-05 06:42Z, so it was not requested (not re-checked). Remote US; $144.2K - $288.4K; Dice showed 2026-12-02. Ledger: two other CVS roles applied (Senior Manager SDE, Lead Director SDE) - different roles.",
+  "dropped": "2026-12-17T08:21Z: closed (employer posting found by resolver lane 2026-12-17: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Principal-Software-Development-Engineer_R1103698)"
  },
  {
   "route": "apply_myself",
@@ -26440,13 +26441,13 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "other",
   "company": "FranklinCovey",
   "title": "Director of Engineering",
-  "url": "https://builtin.com/job/director-engineering/12893949",
+  "url": "https://apply.clearcompany.com/franklincovey?jobId=4f02121c-48a1-5122-ae47-35495a1b0cf2",
   "apply_url": "",
   "builtin_url": "https://builtin.com/job/director-engineering/12893949",
-  "note": "Posted 2026-12-05 (Built In); remote (US); $207,000-$250,000. Leadership: Director of Engineering for its software platform. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
+  "note": "Employer posting: https://apply.clearcompany.com/franklincovey?jobId=4f02121c-48a1-5122-ae47-35495a1b0cf2 (Posted 2026-12-04 (employer); Remote (US), nationwide; remote; $207,000 - $250,000 base + 15% variable). Listing that led here: https://builtin.com/job/director-engineering/12893949. | Posted 2026-12-05 (Built In); remote (US); $207,000-$250,000. Leadership: Director of Engineering for its software platform. Built In hides the employer link from signed-out visitors: use Apply on Built In (signed in). Source: Built In lane 2026-12-05 00:4xZ.",
   "id": "cebb0751ec2b",
   "added": "2026-12-05T00:49:11Z",
   "sent": [
@@ -26462,7 +26463,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/director-engineering/12893949",
+  "posted": "2026-12-04"
  },
  {
   "route": "apply_myself",
@@ -26688,13 +26691,13 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workday",
   "company": "Center for Internet Security",
   "title": "Vice President of Software Engineering - Remote",
-  "url": "https://builtin.com/job/vice-president-software-engineering-remote/12909592",
+  "url": "https://cisecurity.wd1.myworkdayjobs.com/en-US/CIS_External_Career_Site/job/Vice-President-of-Software-Engineering---Remote_JR100236",
   "apply_url": "",
   "builtin_url": "https://builtin.com/job/vice-president-software-engineering-remote/12909592",
-  "note": "Posted 2026-12-05 (Built In); remote (US); $191,100-$344,000. Leadership. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 04:5xZ.",
+  "note": "CIS's form asks five essay questions only you should answer: a significant technical contribution in the last 12 months; how you'd assess developer software quality in your first 30 days; what evidence you'd request in 90 days on engineering health; how you'd raise engineering velocity 30% while keeping quality; how you'd integrate AI across the development lifecycle. Your pay range there: start 250000, top 325000. The bot filled everything else and stopped before submitting. | Employer posting: https://cisecurity.wd1.myworkdayjobs.com/en-US/CIS_External_Career_Site/job/Vice-President-of-Software-Engineering---Remote_JR100236 (employer date not shown; Remote (US); remote; $191,100 - $344,000 (philanthropy.org copy of the CIS posting)). Listing that led here: https://builtin.com/job/vice-president-software-engineering-remote/12909592. | Posted 2026-12-05 (Built In); remote (US); $191,100-$344,000. Leadership. Use Apply on Built In (signed in). Source: Built In lane 2026-12-05 04:5xZ.",
   "id": "b692efc1cae1",
   "added": "2026-12-05T04:54:17Z",
   "sent": [
@@ -26709,7 +26712,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/vice-president-software-engineering-remote/12909592"
  },
  {
   "route": "apply_myself",
@@ -27019,7 +27023,7 @@
   "title": "Senior Engineering Manager",
   "url": "https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job",
   "apply_url": "https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job",
-  "note": "Posted 2026-12-04 (icims); United States (remote); $166,000 - $346,000. Web search (RemoteRocketship index 2026-12-04). Indeed's own careers site (iCIMS): leads multiple engineering teams, sets technical direction, develops engineering leaders. Not opened by this lane (no Indeed host is fetched); confirm remote eligibility on the page. Gates OK (3 prior Indeed roles, none the same). Source: leadership lane 2026-12-05.",
+  "note": "Employer posting: https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job (Posted 2026-12-04 (employer); US-Remote; remote; $166,000 - $346,000 (Indeed pay tiers 1-5; tier 1 $166K-248K, tier 5 $230K-346K)). Listing that led here: https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job. | Posted 2026-12-04 (icims); United States (remote); $166,000 - $346,000. Web search (RemoteRocketship index 2026-12-04). Indeed's own careers site (iCIMS): leads multiple engineering teams, sets technical direction, develops engineering leaders. Not opened by this lane (no Indeed host is fetched); confirm remote eligibility on the page. Gates OK (3 prior Indeed roles, none the same). Source: leadership lane 2026-12-05.",
   "id": "6d1576bae5d3",
   "added": "2026-12-05T19:15:45Z",
   "sent": [
@@ -27035,7 +27039,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://careers-indeed.icims.com/jobs/50130/senior-engineering-manager/job",
+  "posted": "2026-12-04"
  },
  {
   "route": "apply_myself",
@@ -34230,7 +34236,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://vetsez.breezy.hr/p/a76be1b5e5fb01-ruby-api-senior-developer-remote-opportunity)"
  },
  {
   "route": "apply_myself",
@@ -34535,7 +34542,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:22Z: closed (Oracle site says the job is closed)"
  },
  {
   "route": "apply_myself",
@@ -34602,12 +34610,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "other",
   "company": "NorthWinds Technology Solutions",
   "title": "Manager, Product Engineering",
-  "url": "https://builtin.com/job/manager-product-engineering/12823641",
+  "url": "https://recruiting.ultipro.com/DEL1009/JobBoard/f8d0fddb-e8bc-4f98-8761-f8b9c6082a70/OpportunityDetail?opportunityId=1eafd96b-df6a-4a47-be68-0212ba75350a",
   "apply_url": "https://recruiting.ultipro.com/DEL1009/JobBoard/f8d0fddb-e8bc-4f98-8761-f8b9c6082a70/OpportunityDetail?opportunityId=1eafd96b-df6a-4a47-be68-0212ba75350a",
-  "note": "Posted 2026-12-04 (builtin); Remote (US); Roanoke, VA / Naperville, IL / Stevens Point, WI listed; pay not stated. Leads one of six agile product teams (engineers and QA, with a Product Owner and Tech Lead) on Keyspring, the dental-insurance administration SaaS NorthWinds builds for Delta Dental companies (AWS, Java / Spring Boot, Angular); 5+ yrs OO development and databases, 3+ yrs cloud, managing experience preferred; also tracks delivery against SOWs with Customer Success. Full-time remote. Pay not stated. No Greenhouse / Ashby / Lever board found for the employer; apply through Built In. No prior applications. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
+  "note": "Employer posting: https://recruiting.ultipro.com/DEL1009/JobBoard/f8d0fddb-e8bc-4f98-8761-f8b9c6082a70/OpportunityDetail?opportunityId=1eafd96b-df6a-4a47-be68-0212ba75350a (Posted 2026-12-03 (employer); Stevens Point, WI / Roanoke, VA / Naperville, IL (Built In: remote US); remote; not stated). Listing that led here: https://builtin.com/job/manager-product-engineering/12823641. | Posted 2026-12-04 (builtin); Remote (US); Roanoke, VA / Naperville, IL / Stevens Point, WI listed; pay not stated. Leads one of six agile product teams (engineers and QA, with a Product Owner and Tech Lead) on Keyspring, the dental-insurance administration SaaS NorthWinds builds for Delta Dental companies (AWS, Java / Spring Boot, Angular); 5+ yrs OO development and databases, 3+ yrs cloud, managing experience preferred; also tracks delivery against SOWs with Customer Success. Full-time remote. Pay not stated. No Greenhouse / Ashby / Lever board found for the employer; apply through Built In. No prior applications. Built In lane 2026-12-06 (re-screen of the 30-day listings; card never screened by a sweep before).. Source: daily Built In lane 2026-12-06, hand-reviewed.",
   "id": "8ce1fd8d9ae5",
   "added": "2026-12-06T19:33:18Z",
   "sent": [
@@ -34622,7 +34630,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/manager-product-engineering/12823641",
+  "posted": "2026-12-03"
  },
  {
   "route": "apply_myself",
@@ -35479,11 +35489,11 @@
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin",
+  "ats": "other",
   "company": "TruTec",
   "title": "Staff Software Engineer",
-  "url": "https://www.linkedin.com/jobs/view/4498951277/",
-  "note": "LinkedIn 2026-12-06 (San Francisco, CA); pre-seed AI construction-takeoff startup (Pear VC); about $140K-$200K (Dice, founding-engineer posting). Apply via the LinkedIn link. Source: LinkedIn search li1207a (public, past 24 h).",
+  "url": "https://trutec.ai/careers/staff-software-engineer",
+  "note": "Employer posting: https://trutec.ai/careers/staff-software-engineer (employer date not shown; San Francisco Bay Area (hybrid); remote for exceptional people; hybrid; $200K - $320K base + meaningful equity). Listing that led here: https://www.linkedin.com/jobs/view/4498951277/. | LinkedIn 2026-12-06 (San Francisco, CA); pre-seed AI construction-takeoff startup (Pear VC); about $140K-$200K (Dice, founding-engineer posting). Apply via the LinkedIn link. Source: LinkedIn search li1207a (public, past 24 h).",
   "apply_url": "https://www.linkedin.com/jobs/view/4498951277/",
   "id": "fd46dafb71c8",
   "added": "2026-12-07T00:26:00Z",
@@ -35499,7 +35509,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/4498951277/"
  },
  {
   "route": "apply_myself",
@@ -36510,7 +36521,7 @@
   "title": "Director of Engineering, Infrastructure & Security",
   "url": "https://job-boards.greenhouse.io/censys/jobs/8966012002",
   "apply_url": "https://job-boards.greenhouse.io/censys/jobs/8966012002",
-  "note": "Posted 2026-12-07 (greenhouse); Remote (US or Canada): 'located remotely but requires you to be in the United States or Canada'; $185,000 - $245,000 (SF / Seattle / NYC); $155,000 - $210,000 other US locations; + bonus and equity. First published 2026-12-07 19:50Z (Greenhouse API). Leads a multi-team infrastructure org: on-prem infrastructure and networking (three colo data centers), cloud SRE (GCP), application security and FinOps; grows Staff engineers into managers, owns infra spend. Not security-only (infra / networking / SRE / FinOps plus AppSec), so it fits the Director of Engineering / Infrastructure target; the title tripped the 'security' word in harvest.py's filter, which is why no sweep routed it. No clearance language. Gates OK (5 prior Censys roles, all different; no rejections). Cap: ~3 in the last 45 days, 0 open rows. batchcheck.py: 0 flagged. Source: Greenhouse h1207bq (23:28Z) + Ashby/Lever a1207bq (23:28Z) / a1208br (00:27Z) saved sweeps, 30-day leadership re-screen (no requests) + one boards-api job lookup (the saved text stopped mid-way through the location paragraph). Greenhouse bot 2026-12-08: the form asks 'Did AI complete this application?' (an AI-use question only you can answer). Source: leadership sweep 2026-12-08.",
+  "note": "Censys' form (title now 'Director of Engineering, Infrastructure & Reliability') asks 'Did AI complete this application?', a declaration about your own conduct that the bots never answer; everything else was filled. | Posted 2026-12-07 (greenhouse); Remote (US or Canada): 'located remotely but requires you to be in the United States or Canada'; $185,000 - $245,000 (SF / Seattle / NYC); $155,000 - $210,000 other US locations; + bonus and equity. First published 2026-12-07 19:50Z (Greenhouse API). Leads a multi-team infrastructure org: on-prem infrastructure and networking (three colo data centers), cloud SRE (GCP), application security and FinOps; grows Staff engineers into managers, owns infra spend. Not security-only (infra / networking / SRE / FinOps plus AppSec), so it fits the Director of Engineering / Infrastructure target; the title tripped the 'security' word in harvest.py's filter, which is why no sweep routed it. No clearance language. Gates OK (5 prior Censys roles, all different; no rejections). Cap: ~3 in the last 45 days, 0 open rows. batchcheck.py: 0 flagged. Source: Greenhouse h1207bq (23:28Z) + Ashby/Lever a1207bq (23:28Z) / a1208br (00:27Z) saved sweeps, 30-day leadership re-screen (no requests) + one boards-api job lookup (the saved text stopped mid-way through the location paragraph). Greenhouse bot 2026-12-08: the form asks 'Did AI complete this application?' (an AI-use question only you can answer). Source: leadership sweep 2026-12-08.",
   "id": "cefe92120608",
   "added": "2026-12-08T00:49:12Z",
   "sent": [
@@ -37233,32 +37244,36 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "workday",
   "company": "Snap",
   "title": "Staff Software Engineer, Spam and Abuse",
-  "url": "https://wellfound.com/jobs?job_listing_slug=5174583-staff-software-engineer-spam-and-abuse",
+  "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Santa-Monica---2900-31st-St/Staff-Software-Engineer--Spam-and-Abuse_R0047349-1",
   "apply_url": "https://snapchat.wd1.myworkdayjobs.com/snap",
-  "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $229K-$343K; 9+ yrs; leads the Spam & Abuse team (account protection: spam, bots, account takeover). Snap applies through Workday (snapchat.wd1, site snap): the Workday bot searches the title there after the pause (2026-12-08T23:26Z). Snap: 3 earlier applications (no turn-down; one role closed). 2026-12-14: Snap: candidate-account creation failed for the bot on 12-14.",
+  "note": "Employer posting: https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Santa-Monica---2900-31st-St/Staff-Software-Engineer--Spam-and-Abuse_R0047349-1 (employer date not shown; Santa Monica, CA / Bellevue, WA / Sunnyvale, CA (take Sunnyvale); onsite; $229K-$343K (Wellfound) / $195K-$343K (another copy)). Listing that led here: https://wellfound.com/jobs?job_listing_slug=5174583-staff-software-engineer-spam-and-abuse. | Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $229K-$343K; 9+ yrs; leads the Spam & Abuse team (account protection: spam, bots, account takeover). Snap applies through Workday (snapchat.wd1, site snap): the Workday bot searches the title there after the pause (2026-12-08T23:26Z). Snap: 3 earlier applications (no turn-down; one role closed). 2026-12-14: Snap: candidate-account creation failed for the bot on 12-14.",
   "id": "38752fe35337",
   "added": "2026-12-08T13:38:33Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "listing_url": "https://wellfound.com/jobs?job_listing_slug=5174583-staff-software-engineer-spam-and-abuse",
+  "dropped": "2026-12-17T08:19Z: probably older than 14 days: Snap's own listing shows no date and the only dated copy says 2026-10-28"
  },
  {
   "route": "apply_myself",
-  "ats": "google",
+  "ats": "other",
   "company": "Google",
   "title": "Senior Staff Software Engineer (capacity planning, AI/ML compute infrastructure)",
-  "url": "https://wellfound.com/jobs?job_listing_slug=5182906-senior-staff-software-engineer",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer",
   "apply_url": "",
-  "note": "Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $262K-$364K; 10+ yrs; leads capacity planning and resource management for Google's compute infrastructure (AI/ML accelerators, cloud). Apply on Google Careers (search the title; needs your Google sign-in). Google: last application 2026-10-12.",
+  "note": "Employer posting: https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer (employer date not shown; Sunnyvale, CA, USA; onsite; $262,000 - $364,000 + 25% bonus target + equity). Listing that led here: https://wellfound.com/jobs?job_listing_slug=5182906-senior-staff-software-engineer. | Wellfound alert 2026-12-08 04:40 AM PT; Sunnyvale, in office (Bay Area); $262K-$364K; 10+ yrs; leads capacity planning and resource management for Google's compute infrastructure (AI/ML accelerators, cloud). Apply on Google Careers (search the title; needs your Google sign-in). Google: last application 2026-10-12.",
   "id": "595bea8a3cf6",
   "added": "2026-12-08T13:38:33Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "listing_url": "https://wellfound.com/jobs?job_listing_slug=5182906-senior-staff-software-engineer",
+  "dropped": "2026-12-17T08:19Z: Google is over the 10-per-company limit (15 in 45 days)"
  },
  {
   "route": "one_click",
@@ -37274,12 +37289,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Zero Hash",
   "title": "Engineering Manager, Web Automation & Open Banking Infrastructure",
-  "url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
+  "url": "https://zero-hash.breezy.hr/p/0316a5d4e2bd-engineering-manager-web-automation-open-banking-infrastructure",
   "apply_url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
-  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
+  "note": "Employer posting: https://zero-hash.breezy.hr/p/0316a5d4e2bd-engineering-manager-web-automation-open-banking-infrastructure (Posted 2026-12-17 (employer); New York, NY / Chicago, IL / United States; unknown; not stated). Listing that led here: https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010. | Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "e00a7c788f8d",
   "added": "2026-12-08T15:39:27Z",
   "sent": [
@@ -37289,16 +37304,19 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
+  "posted": "2026-12-17",
+  "dropped": "2026-12-17T08:21Z: Engineering Manager in New York / Chicago, not marked remote, at a crypto-infrastructure firm: NY non-leadership roles at financial firms are out"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Zero Hash",
   "title": "Senior Software Engineer, Fiat Payments & Banking Infrastructure",
-  "url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
+  "url": "https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure",
   "apply_url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
-  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
+  "note": "Employer posting: https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure (Posted 2026-12-17 (employer); United States (fully remote, no location restrictions); remote; not stated). Listing that led here: https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018. | Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "56348fb3ffec",
   "added": "2026-12-08T15:39:27Z",
   "sent": [
@@ -37308,7 +37326,9 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
+  "posted": "2026-12-17"
  },
  {
   "route": "apply_myself",
@@ -37488,13 +37508,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Upgrade",
   "title": "Senior/Principal Backend Software Engineer (Decisioning)",
-  "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "url": "https://job-boards.greenhouse.io/upgrade/jobs/4761764005",
   "apply_url": "",
-  "note": "Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Upgrade (consumer credit / fintech; remote role allowed). Find the posting on Upgrade's careers page (its board was not in the saved sweeps).",
+  "note": "Employer posting: https://job-boards.greenhouse.io/upgrade/jobs/4761764005 (employer date not shown; UNVERIFIED: a search summary says this posting is open only to candidates in Canada; We Work Remotely listed it as remote US; remote; not stated). Listing that led here: https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs. | Posted 2026-12-08 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found). Upgrade (consumer credit / fintech; remote role allowed). Find the posting on Upgrade's careers page (its board was not in the saved sweeps).",
   "id": "ba65ec5d33d7",
   "added": "2026-12-08T18:41:40Z",
   "sent": [
@@ -37506,7 +37526,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://weworkremotely.com/remote-jobs/upgrade-senior-principal-backend-software-engineer-decisioning?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "dropped": "2026-12-17T08:22Z: closed (Greenhouse job 4761764005 returns 404)"
  },
  {
   "route": "apply_myself",
@@ -39015,13 +39037,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Commerce",
   "title": "Senior Software Engineer (Scala)",
-  "url": "https://builtin.com/job/senior-software-engineer-scala/13004788",
+  "url": "https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $116,000 - $195,000. Commerce (parent of BigCommerce, Feedonomics, Makeswift): API Platform team, Scala services (some Go) for merchant traffic and the public API. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cp. Source: hourly sweep 1209cp.",
+  "note": "Employer posting: https://bigcommerce.wd12.myworkdayjobs.com/Commerce/job/United-States---Remote/Senior-Software-Engineer--Scala-_JR102798 (Posted 2026-12-09 (employer); United States - Remote; remote; $116,000 - $195,000 + equity). Listing that led here: https://builtin.com/job/senior-software-engineer-scala/13004788. | Posted 2026-12-09 (builtin); Remote, Remote (US); $116,000 - $195,000. Commerce (parent of BigCommerce, Feedonomics, Makeswift): API Platform team, Scala services (some Go) for merchant traffic and the public API. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 1 of 10. Source: hourly Built In run bi1209cp. Source: hourly sweep 1209cp.",
   "id": "a83ddfe9cdfe",
   "added": "2026-12-09T00:43:42Z",
   "sent": [
@@ -39032,7 +39054,10 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-software-engineer-scala/13004788",
+  "posted": "2026-12-09",
+  "dropped": "2026-12-17T08:19Z: duplicate of row 1a2903b9fff3 (same BigCommerce Workday posting)"
  },
  {
   "route": "one_click",
@@ -39529,13 +39554,13 @@
   "dropped": true
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "The Home Depot",
   "title": "Senior Software Engineer Booking Platform",
-  "url": "https://builtin.com/job/senior-software-engineer-booking-platform/13027281",
+  "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Senior-Software-Engineer-Booking-Platform_Req200437-1",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote, Remote (US); $80,000 - $180,000. The Home Depot booking platform (services scheduling); Built In lists USA remote with Georgia; pay range tops out at exactly $180,000. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cu. Source: hourly sweep 1209cu.",
+  "note": "Employer posting: https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Senior-Software-Engineer-Booking-Platform_Req200437-1 (Posted 2026-12-07 (employer); Remote (Georgia virtual, GA01; Atlanta listed); remote; $80,000 - $180,000). Listing that led here: https://builtin.com/job/senior-software-engineer-booking-platform/13027281. | Posted 2026-12-09 (builtin); Remote, Remote (US); $80,000 - $180,000. The Home Depot booking platform (services scheduling); Built In lists USA remote with Georgia; pay range tops out at exactly $180,000. Built In only (employer link hidden when signed out): next Built In Click Run. Company total incl. this row: 2 of 10. Source: hourly Built In run bi1209cu. Source: hourly sweep 1209cu.",
   "id": "fe3dbb03cc30",
   "added": "2026-12-09T05:45:45Z",
   "sent": [
@@ -39546,7 +39571,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-software-engineer-booking-platform/13027281",
+  "posted": "2026-12-07"
  },
  {
   "route": "bot_hold",
@@ -40084,13 +40111,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Credit Acceptance Corporation",
   "title": "Senior Software Engineer",
-  "url": "https://builtin.com/job/senior-software-engineer/13054992",
+  "url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer_R14283",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote (USA; Fremont / Oakland, CA listed); pay not stated. Auto-finance lender: remote, so it qualifies under the financial-institution rule. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
+  "note": "Employer posting: https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance/job/Michigan---Southfield-Office---Hybrid/Senior-Software-Engineer_R14283 (Posted 2026-12-10 (employer); 3 hubs: Southfield, MI / Bellevue, WA / SF Bay Area (Fremont / Oakland), hybrid; hybrid; not stated). Listing that led here: https://builtin.com/job/senior-software-engineer/13054992. | Posted 2026-12-09 (builtin); Remote (USA; Fremont / Oakland, CA listed); pay not stated. Auto-finance lender: remote, so it qualifies under the financial-institution rule. Built In only (employer link hidden when signed out): next Built In Click Run. Source: hourly Built In run bi1209db.",
   "id": "8c18279388fa",
   "added": "2026-12-09T11:29:56Z",
   "sent": [
@@ -40101,7 +40128,10 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-software-engineer/13054992",
+  "posted": "2026-12-10",
+  "dropped": "2026-12-17T08:21Z: duplicate of row c0d0fc354d0f (Credit Acceptance R14283)"
  },
  {
   "route": "apply_myself",
@@ -44650,10 +44680,10 @@
  {
   "company": "SailPoint",
   "title": "Manager, Engineering",
-  "url": "https://builtin.com/job/manager-engineering/13171388",
-  "ats": "builtin",
-  "route": "apply_myself",
-  "note": "Posted 2026-12-11 (Built In); remote (US); $140500-236826. SailPoint applies through Workday (sailpoint.wd1): the Workday bot can take it after the 2026-12-12T02:05Z pause if its job link is found; the posting says interviews are in person. Source: hourly Built In run bi1210at.",
+  "url": "https://sailpoint.wd1.myworkdayjobs.com/en-US/SailPoint/job/Manager--Engineering_R013980",
+  "ats": "workday",
+  "route": "bot_hold",
+  "note": "Employer posting: https://sailpoint.wd1.myworkdayjobs.com/en-US/SailPoint/job/Manager--Engineering_R013980 (employer date not shown; 2 locations (not named in the snippet); Built In: remote (US); unknown; $140,500 - $236,826 (Built In)). Listing that led here: https://builtin.com/job/manager-engineering/13171388. | Posted 2026-12-11 (Built In); remote (US); $140500-236826. SailPoint applies through Workday (sailpoint.wd1): the Workday bot can take it after the 2026-12-12T02:05Z pause if its job link is found; the posting says interviews are in person. Source: hourly Built In run bi1210at.",
   "id": "d844ab0417ee",
   "added": "2026-12-11T03:55:24Z",
   "sent": [
@@ -44664,7 +44694,9 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "listing_url": "https://builtin.com/job/manager-engineering/13171388",
+  "dropped": "2026-12-17T08:34Z: closed (Workday says the job is closed)"
  },
  {
   "company": "Kinomatic",
@@ -44719,10 +44751,10 @@
  {
   "company": "Surgical Information Systems",
   "title": "VP & Head of Data, AI, ad ML",
-  "url": "",
-  "ats": "linkedin",
+  "url": "https://recruiting.ultipro.com/SUR1003SRGI/JobBoard/8c80bbae-4c43-4329-a6ad-26bf40795404/OpportunityDetail?opportunityId=5506753f-9848-4fc9-8706-a7819645ad2b",
+  "ats": "other",
   "route": "apply_myself",
-  "note": "Posted 2026-12-10 (LinkedIn); VP-level data / AI / ML leadership at a surgical-software company (Quincy, MA; listed remote). LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
+  "note": "Employer posting: https://recruiting.ultipro.com/SUR1003SRGI/JobBoard/8c80bbae-4c43-4329-a6ad-26bf40795404/OpportunityDetail?opportunityId=5506753f-9848-4fc9-8706-a7819645ad2b (Posted 2026-12-10 (employer); Alpharetta, GA (HQ) / Quincy, MA (remote); remote; not stated). Listing that led here: . | Posted 2026-12-10 (LinkedIn); VP-level data / AI / ML leadership at a surgical-software company (Quincy, MA; listed remote). LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
   "id": "42a73e210d0c",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
@@ -44733,7 +44765,9 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "listing_url": "",
+  "posted": "2026-12-10"
  },
  {
   "company": "LeadingResponse",
@@ -44876,10 +44910,10 @@
  {
   "company": "Google",
   "title": "Director, Engineering, AI Data Infrastructure, Google Cloud",
-  "url": "",
-  "ats": "linkedin",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/112052854880903878-director-engineering-ai-data-infrastructure-google-cloud",
+  "ats": "other",
   "route": "apply_myself",
-  "note": "Posted 2026-12-10 (LinkedIn); Director, Engineering, AI Data Infrastructure (Mountain View, Bay Area). Apply on Google Careers (sign-in needed). LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
+  "note": "Employer posting: https://www.google.com/about/careers/applications/jobs/results/112052854880903878-director-engineering-ai-data-infrastructure-google-cloud (employer date not shown; Mountain View, CA, USA; unknown; $307,000 - $427,000 + 30% bonus target + equity). Listing that led here: . | Posted 2026-12-10 (LinkedIn); Director, Engineering, AI Data Infrastructure (Mountain View, Bay Area). Apply on Google Careers (sign-in needed). LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
   "id": "40e98831c521",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
@@ -44890,7 +44924,9 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "listing_url": "",
+  "dropped": "2026-12-17T08:21Z: Google is over the 10-per-company limit (15 in 45 days)"
  },
  {
   "company": "Archer",
@@ -44898,7 +44934,7 @@
   "url": "",
   "ats": "linkedin",
   "route": "apply_myself",
-  "note": "Posted 2026-12-10 (LinkedIn); Applied AI/ML Director - AI Agents and Agentic Systems (Palo Alto, Bay Area) - confirm which Archer (aviation or risk software) on its careers page. LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
+  "note": "This is really JPMorganChase's 'Applied AI ML Director - AGENT BUILDER PLATFORM' (Corporate AI ML Technology, Agent SDK), Palo Alto, $223,250-$325,000. Apply on JPMorganChase's careers site (search 'Agent Builder'); its site shows bots a CAPTCHA and was down at 08:03Z. | Posted 2026-12-10 (LinkedIn); Applied AI/ML Director - AI Agents and Agentic Systems (Palo Alto, Bay Area) - confirm which Archer (aviation or risk software) on its careers page. LinkedIn lead from the 9 PM search: find the employer's own posting and apply there. Source: li1210a.",
   "id": "389870608086",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
@@ -45083,10 +45119,10 @@
  {
   "company": "Fitch Ratings",
   "title": "Clould AI Platform Architect, Director",
-  "url": "",
-  "ats": "linkedin",
+  "url": "https://careers.fitch.group/job/New-York-Clould-AI-Platform-Architect%2C-Director-NY-10001/1444809833/",
+  "ats": "other",
   "route": "apply_myself",
-  "note": "Posted 2026-12-10 (LinkedIn); New York, NY, listed as remote; pay not stated. Director-level cloud AI platform architect. Fitch is a financial firm: apply only if the role is remote (or Bay Area) - confirm on careers.fitch.group, where this exact title was not found by web search on 2026-12-11. Source: LinkedIn li1210a (9 PM routine).",
+  "note": "Employer posting: https://careers.fitch.group/job/New-York-Clould-AI-Platform-Architect%2C-Director-NY-10001/1444809833/ (Posted 2026-12-03 (employer); New York, NY; hybrid; $200,000 - $220,000 base (New York)). Listing that led here: . | Posted 2026-12-10 (LinkedIn); New York, NY, listed as remote; pay not stated. Director-level cloud AI platform architect. Fitch is a financial firm: apply only if the role is remote (or Bay Area) - confirm on careers.fitch.group, where this exact title was not found by web search on 2026-12-11. Source: LinkedIn li1210a (9 PM routine).",
   "id": "58055d83d688",
   "added": "2026-12-11T05:06:01Z",
   "sent": [
@@ -45097,7 +45133,9 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "listing_url": "",
+  "posted": "2026-12-03"
  },
  {
   "company": "Uber",
@@ -46467,14 +46505,14 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workday",
   "company": "Leidos",
   "title": "Lead Full Stack Software Developer",
-  "url": "https://builtin.com/job/lead-full-stack-software-developer/13195824",
+  "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Lead-Full-Stack-Software-Developer_R-00198035",
   "apply_url": "https://builtin.com/job/lead-full-stack-software-developer/13195824",
   "location": "Remote (US; Reston, VA preferred)",
   "pay": "$111,150-$200,925",
-  "note": "Posted 2026-12-11 (Built In). Lead full-stack developer building AI features for Leidos's commercial products; remote allowed (Reston HQ preferred, some travel); no clearance stated; 8+ years. Leidos applies through Workday (paused until 6:05 PM PT): apply via Built In's link. Hourly sweep 1211al.",
+  "note": "Leidos' form needs your typed-name signature, which the bots never give | Employer posting: https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Lead-Full-Stack-Software-Developer_R-00198035 (Posted 2026-12-11 (employer); Remote, United States (Richmond, VA listed; Reston HQ preferred); remote; $111,150 - $200,925). Listing that led here: https://builtin.com/job/lead-full-stack-software-developer/13195824. | Posted 2026-12-11 (Built In). Lead full-stack developer building AI features for Leidos's commercial products; remote allowed (Reston HQ preferred, some travel); no clearance stated; 8+ years. Leidos applies through Workday (paused until 6:05 PM PT): apply via Built In's link. Hourly sweep 1211al.",
   "id": "b191cd42860b",
   "added": "2026-12-11T18:55:59Z",
   "sent": [
@@ -46484,7 +46522,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/lead-full-stack-software-developer/13195824",
+  "posted": "2026-12-11"
  },
  {
   "route": "bot_hold",
@@ -48670,13 +48710,13 @@
   "listing_url": "https://builtin.com/job/senior-staff-machine-learning-engineer-voice-ai/12978813"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Tempus AI",
   "title": "(Staff) Senior Machine Learning Engineer",
-  "url": "https://builtin.com/job/staff-senior-machine-learning-scientist/12940023",
+  "url": "https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314",
   "apply_url": "",
-  "note": "Posted 2026-12-07 (builtin); Remote (US) or hybrid Chicago / New York / Redwood City; $200,000 - $260,000. Built In card 12940023 (remote and NYC-hybrid AI & ML senior listings; never read by the hourly sweep). Production LLM / NLP pipelines and platform tooling for ML scientists, with on-call: an engineering role (the Built In URL slug says 'scientist'; the title and duties do not). Earlier Tempus application: Senior Data Engineer. Source: builtin lane 2026-12-12b.",
+  "note": "Employer posting: https://tempus.wd5.myworkdayjobs.com/en-US/Tempus_Careers/job/XMLNAME--Staff--Senior-Machine-Learning-Scientist_JR202601314 (employer date not shown; Remote (US) or hybrid Chicago / New York / Redwood City (Built In); remote; $200,000 - $260,000 (Built In)). Listing that led here: https://builtin.com/job/staff-senior-machine-learning-scientist/12940023. | Posted 2026-12-07 (builtin); Remote (US) or hybrid Chicago / New York / Redwood City; $200,000 - $260,000. Built In card 12940023 (remote and NYC-hybrid AI & ML senior listings; never read by the hourly sweep). Production LLM / NLP pipelines and platform tooling for ML scientists, with on-call: an engineering role (the Built In URL slug says 'scientist'; the title and duties do not). Earlier Tempus application: Senior Data Engineer. Source: builtin lane 2026-12-12b.",
   "id": "23a4cb8698bc",
   "added": "2026-12-12T19:28:01Z",
   "sent": [
@@ -48685,7 +48725,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/staff-senior-machine-learning-scientist/12940023"
  },
  {
   "route": "apply_myself",
@@ -51983,12 +52024,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workable",
   "company": "Valsoft Corporation",
   "title": "Product Manager",
-  "url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "url": "https://apply.workable.com/j/9ADF1669DA",
   "apply_url": "",
-  "note": "Posted 2026-12-12 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
+  "note": "Employer posting: https://apply.workable.com/j/9ADF1669DA (Posted 2026-12-11 (employer); United States (remote); remote; not stated). Listing that led here: https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs. | Posted 2026-12-12 (wwr); remote (remote (US)); pay not stated; found on wwr. Apply from the feed page (no employer link found).",
   "feed_page": "https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
   "id": "c56e2be4da4c",
   "added": "2026-12-13T08:00:28Z",
@@ -51997,7 +52038,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+  "posted": "2026-12-11"
  },
  {
   "route": "bot_hold",
@@ -52745,12 +52788,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "efinancialcareers",
+  "ats": "workday",
   "company": "Fiserv, Inc.",
   "title": "Senior Retail Product Manager",
-  "url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Retail_Product_Manager.id25074385",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Senior-Retail-Product-Manager_R-10408642",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Retail_Product_Manager.id25074385",
-  "note": "Posted 2026-12-11 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $148,000 - $228,000. Dice 2026-12-11 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT: search the title). Senior PM for retail commerce / POS products; 7+ yrs PM plus 5+ yrs retail commerce / POS and eCommerce platforms. Dice listing: https://www.dice.com/job-detail/5016c05c-e034-4839-bd95-46d8593f5807 Source: dice lane 20261213a.",
+  "note": "Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer; the employer link is below | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Senior-Retail-Product-Manager_R-10408642 (Posted 2026-12-09 (employer); Sunnyvale, CA; onsite; $148,000 - $228,000 (eFinancialCareers)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Retail_Product_Manager.id25074385. | Posted 2026-12-11 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $148,000 - $228,000. Dice 2026-12-11 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT: search the title). Senior PM for retail commerce / POS products; 7+ yrs PM plus 5+ yrs retail commerce / POS and eCommerce platforms. Dice listing: https://www.dice.com/job-detail/5016c05c-e034-4839-bd95-46d8593f5807 Source: dice lane 20261213a.",
   "id": "41484d134502",
   "added": "2026-12-13T08:22:13Z",
   "sent": [
@@ -52758,16 +52801,18 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Retail_Product_Manager.id25074385",
+  "posted": "2026-12-09"
  },
  {
   "route": "apply_myself",
-  "ats": "efinancialcareers",
+  "ats": "workday",
   "company": "Fiserv, Inc.",
   "title": "Sr. Product Manager, Restaurants",
-  "url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Restaurants.id25066768",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Sr-Product-Manager--Restaurants--KDS-_R-10401269-1",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Restaurants.id25066768",
-  "note": "Posted 2026-12-09 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $148,000 - $228,000. Dice 2026-12-09 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv Workday: search the title). Senior PM for restaurant menu discovery and ordering flows (single and multi-location operators); 5+ yrs PM. Dice listing: https://www.dice.com/job-detail/1b0fc0ce-25b0-40e6-ad08-52d84da5dda0 Source: dice lane 20261213a.",
+  "note": "Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer; the employer link is below | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Sr-Product-Manager--Restaurants--KDS-_R-10401269-1 (Posted 2026-12-08 (employer); Sunnyvale, CA; onsite; $148,000 - $228,000 (eFinancialCareers)). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Restaurants.id25066768. | Posted 2026-12-09 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $148,000 - $228,000. Dice 2026-12-09 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv Workday: search the title). Senior PM for restaurant menu discovery and ordering flows (single and multi-location operators); 5+ yrs PM. Dice listing: https://www.dice.com/job-detail/1b0fc0ce-25b0-40e6-ad08-52d84da5dda0 Source: dice lane 20261213a.",
   "id": "414d0c3e02cc",
   "added": "2026-12-13T08:22:13Z",
   "sent": [
@@ -52775,16 +52820,18 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Restaurants.id25066768",
+  "posted": "2026-12-08"
  },
  {
   "route": "apply_myself",
-  "ats": "efinancialcareers",
+  "ats": "workday",
   "company": "Fiserv, Inc.",
   "title": "Sr. Product Manager, Card Present Payments",
-  "url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Card_Present_Payments.id25067387",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Sr-Product-Manager--Card-Present-Payments_R-10401275",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Card_Present_Payments.id25067387",
-  "note": "Posted 2026-12-09 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $129,600 - $194,400. Dice 2026-12-09 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv Workday: search the title). Senior PM for card-present payments features (requirements, adoption, production incident diagnosis); 5+ yrs PM. Fiserv before tonight: 2 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/7568cc74-7741-47ac-b8be-8bbef2a5e49f Source: dice lane 20261213a.",
+  "note": "Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer; the employer link is below | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Sr-Product-Manager--Card-Present-Payments_R-10401275 (Posted 2026-12-08 (employer); Sunnyvale, CA; unknown; $129,600 - $194,400). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Card_Present_Payments.id25067387. | Posted 2026-12-09 (efinancialcareers); Sunnyvale, CA (on-site; Bay Area); $129,600 - $194,400. Dice 2026-12-09 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer; Fiserv Workday: search the title). Senior PM for card-present payments features (requirements, adoption, production incident diagnosis); 5+ yrs PM. Fiserv before tonight: 2 applied + 1 listed. Dice listing: https://www.dice.com/job-detail/7568cc74-7741-47ac-b8be-8bbef2a5e49f Source: dice lane 20261213a.",
   "id": "17cf271cb708",
   "added": "2026-12-13T08:22:13Z",
   "sent": [
@@ -52792,7 +52839,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Sr_Product_Manager_Card_Present_Payments.id25067387",
+  "posted": "2026-12-08"
  },
  {
   "route": "apply_myself",
@@ -52813,12 +52862,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "efinancialcareers",
+  "ats": "workday",
   "company": "Progressive Leasing",
   "title": "Senior Product Manager - Digital Self Service (Remote)",
-  "url": "https://www.efinancialcareers.com/jobs-United_States-UT-Salt_Lake_City-Senior_Product_Manager_-_Digital_Self_Service_Remote.id25076909",
+  "url": "https://progleasing.wd5.myworkdayjobs.com/en-US/ProgLeasingCareers/details/Senior-Product-Manager---Digital-Self-Service--Remote-_JR102152",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-UT-Salt_Lake_City-Senior_Product_Manager_-_Digital_Self_Service_Remote.id25076909",
-  "note": "Posted 2026-12-12 (efinancialcareers); Remote (US): 'remotely anywhere in the continental US' (or the Utah / Arizona offices); not stated. Dice 2026-12-12 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer). Senior PM, Digital Self Service at Progressive Leasing (lease-to-own fintech, PROG Holdings); 5-7 yrs software PM. rows.json already holds its Lead / Senior SWE roles (Built In, 2026-12-13), not these PM roles. Dice listing: https://www.dice.com/job-detail/d02d3002-83ba-4b21-a8e3-4dd32c84754d Source: dice lane 20261213a.",
+  "note": "Progressive Leasing's form has an anti-bot question ('select the option that has correct, standard capitalization'), which the bots never answer; everything before it was filled. | Employer posting: https://progleasing.wd5.myworkdayjobs.com/en-US/ProgLeasingCareers/details/Senior-Product-Manager---Digital-Self-Service--Remote-_JR102152 (employer date not shown; Remote (continental US) or the Utah / Arizona offices; remote; not stated). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-UT-Salt_Lake_City-Senior_Product_Manager_-_Digital_Self_Service_Remote.id25076909. | Posted 2026-12-12 (efinancialcareers); Remote (US): 'remotely anywhere in the continental US' (or the Utah / Arizona offices); not stated. Dice 2026-12-12 (eFinancialCareers-fed Dice card: the employer's own posting is not resolved (eFinancialCareers' Apply button is an Appcast tracking link, not followed); the url is the eFinancialCareers job page, whose Apply leads to the employer). Senior PM, Digital Self Service at Progressive Leasing (lease-to-own fintech, PROG Holdings); 5-7 yrs software PM. rows.json already holds its Lead / Senior SWE roles (Built In, 2026-12-13), not these PM roles. Dice listing: https://www.dice.com/job-detail/d02d3002-83ba-4b21-a8e3-4dd32c84754d Source: dice lane 20261213a.",
   "id": "f206863861b2",
   "added": "2026-12-13T08:22:13Z",
   "sent": [
@@ -52826,7 +52875,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.efinancialcareers.com/jobs-United_States-UT-Salt_Lake_City-Senior_Product_Manager_-_Digital_Self_Service_Remote.id25076909"
  },
  {
   "route": "apply_myself",
@@ -56621,12 +56671,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin (employer's own careers)",
+  "ats": "other",
   "company": "LinkedIn",
   "title": "Senior Staff Software Engineer (Uber TL), Distributed Relational Databases",
-  "url": "https://www.linkedin.com/jobs/view/senior-staff-software-engineer-uber-tl-distributed-relational-databases-at-linkedin-4500807680",
+  "url": "https://www.linkedin.com/jobs/view/4500807680",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (linkedin (employer's own careers)); Mountain View, CA, USA (Getro: onsite; bay area); $198,000 - $326,000. Posted 2026-12-11 (Getro created; the employer's own date was not readable today). LinkedIn (the employer; its jobs live on linkedin.com, which lanes do not fetch): Senior Staff Software Engineer (Uber TL), Distributed Relational Databases; Mountain View; $198,000-$326,000 per Getro. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Employer posting: https://www.linkedin.com/jobs/view/4500807680 (Posted 2026-12-11 (employer); Mountain View, CA; onsite; $198,000 - $326,000 + equity). Listing that led here: https://www.linkedin.com/jobs/view/senior-staff-software-engineer-uber-tl-distributed-relational-databases-at-linkedin-4500807680. | Posted 2026-12-11 (linkedin (employer's own careers)); Mountain View, CA, USA (Getro: onsite; bay area); $198,000 - $326,000. Posted 2026-12-11 (Getro created; the employer's own date was not readable today). LinkedIn (the employer; its jobs live on linkedin.com, which lanes do not fetch): Senior Staff Software Engineer (Uber TL), Distributed Relational Databases; Mountain View; $198,000-$326,000 per Getro. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "5310b7c9a9cd",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -56634,16 +56684,18 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/senior-staff-software-engineer-uber-tl-distributed-relational-databases-at-linkedin-4500807680",
+  "posted": "2026-12-11"
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin (employer's own careers)",
+  "ats": "other",
   "company": "LinkedIn",
   "title": "Senior Staff Software Engineer, Trust Engineering",
   "url": "https://www.linkedin.com/jobs/view/senior-staff-software-engineer-trust-engineering-at-linkedin-4498252185",
   "apply_url": "",
-  "note": "Posted 2026-12-11 (linkedin (employer's own careers)); Mountain View, CA, USA (Getro: onsite; bay area); $185,000 - $304,000. Posted 2026-12-11 (Getro created; the employer's own date was not readable today). LinkedIn (the employer): Senior Staff Software Engineer, Trust Engineering (anti-abuse / trust platform engineering, not a security-only role: check); Mountain View; $185,000-$304,000 per Getro. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
+  "note": "Employer posting: https://www.linkedin.com/jobs/view/senior-staff-software-engineer-trust-engineering-at-linkedin-4498252185 (Posted 2026-12-11 (employer); Mountain View, CA; onsite; $185,000 - $304,000 + equity). Listing that led here: https://www.linkedin.com/jobs/view/senior-staff-software-engineer-trust-engineering-at-linkedin-4498252185. | Posted 2026-12-11 (linkedin (employer's own careers)); Mountain View, CA, USA (Getro: onsite; bay area); $185,000 - $304,000. Posted 2026-12-11 (Getro created; the employer's own date was not readable today). LinkedIn (the employer): Senior Staff Software Engineer, Trust Engineering (anti-abuse / trust platform engineering, not a security-only role: check); Mountain View; $185,000-$304,000 per Getro. Found on jobs.accel.com (Getro). Source: VC lane 2026-12-13a. Source: vc lane 20261213a.",
   "id": "0106f3047251",
   "added": "2026-12-13T09:45:28Z",
   "sent": [
@@ -56651,7 +56703,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/senior-staff-software-engineer-trust-engineering-at-linkedin-4498252185",
+  "posted": "2026-12-11"
  },
  {
   "route": "apply_myself",
@@ -56926,12 +56980,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workday",
   "company": "Cable ONE",
   "title": "Product Manager",
-  "url": "https://builtin.com/job/product-manager/13215254",
+  "url": "https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Remote-USA/Product-Manager--Value-Added-Services_R-107883",
   "apply_url": "https://builtin.com/job/product-manager/13215254",
-  "note": "Posted 2026-12-12 (builtin); Remote, USA / USA; pay not stated. Built In hourly 1213ai (product listings) Source: builtin hourly 1213ai.",
+  "note": "Probable match only (Cable ONE 'Product Manager, Value Added Services', R-107883): unleveled PM with no pay shown, so check the title, level and pay before applying | Employer posting: https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Remote-USA/Product-Manager--Value-Added-Services_R-107883 (employer date not shown; Remote-USA; remote; not stated). Listing that led here: https://builtin.com/job/product-manager/13215254. | Posted 2026-12-12 (builtin); Remote, USA / USA; pay not stated. Built In hourly 1213ai (product listings) Source: builtin hourly 1213ai.",
   "id": "0b7a63207377",
   "added": "2026-12-13T09:56:42Z",
   "sent": [
@@ -56939,7 +56993,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/product-manager/13215254"
  },
  {
   "route": "apply_myself",
@@ -57682,12 +57737,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "efinancialcareers",
+  "ats": "workday",
   "company": "Fiserv",
   "title": "Senior Software Engineer",
-  "url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Software_Engineer.id25074183",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Senior-Software-Engineer_R-10393160",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Software_Engineer.id25074183",
-  "note": "Posted 2026-12-11 (efinancialcareers); Sunnyvale, CA (on-site Monday through Friday; Bay Area, Clover); $146,000 - $228,000. Posted 2026-12-11 (Dice / eFinancialCareers date). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Senior full-stack Java engineer on Clover (Fiserv's merchant platform); 10+ yrs. The morning Dice lane listed the card but never read it. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/373b576a-9b71-4676-9ce8-36fe0b575c2c Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
+  "note": "Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer; the employer link is below | Employer posting: https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Senior-Software-Engineer_R-10393160 (Posted 2026-12-09 (employer); Sunnyvale, CA; onsite; $146,000 - $228,000). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Software_Engineer.id25074183. | Posted 2026-12-11 (efinancialcareers); Sunnyvale, CA (on-site Monday through Friday; Bay Area, Clover); $146,000 - $228,000. Posted 2026-12-11 (Dice / eFinancialCareers date). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). Senior full-stack Java engineer on Clover (Fiserv's merchant platform); 10+ yrs. The morning Dice lane listed the card but never read it. Fiserv's own posting is on its Workday site fiserv.wd5.myworkdayjobs.com/EXT (no Workday requests tonight): search the title there before applying. Dice listing: https://www.dice.com/job-detail/373b576a-9b71-4676-9ce8-36fe0b575c2c Fiserv before this file: 2 applied + 4 listed. Source: dice lane 20261213b.",
   "id": "06f0becfb712",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -57695,7 +57750,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.efinancialcareers.com/jobs-United_States-CA-Sunnyvale-Senior_Software_Engineer.id25074183",
+  "posted": "2026-12-09"
  },
  {
   "route": "apply_myself",
@@ -61390,20 +61447,22 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Stord",
   "title": "Head of Product, Delivery Experience",
-  "url": "https://builtin.com/job/head-product-delivery-experience/13350890",
+  "url": "https://stord.wd503.myworkdayjobs.com/Stord_External_Career/job/Remote---GA/Head-of-Product--Delivery-Experience_JR103686",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (builtin); Remote, Remote (US); pay not stated. Built In (bi1214x). Stord's board is not on Greenhouse, Ashby or Lever (probed 2026-12-15); use Built In's Apply button. Check the employer's posting date (Built In sometimes re-dates old jobs). Source: Built In bi1214x.",
+  "note": "Employer posting: https://stord.wd503.myworkdayjobs.com/Stord_External_Career/job/Remote---GA/Head-of-Product--Delivery-Experience_JR103686 (Posted 2026-12-14 (employer); Remote - GA; Remote, United States; remote; not stated). Listing that led here: https://builtin.com/job/head-product-delivery-experience/13350890. | Posted 2026-12-15 (builtin); Remote, Remote (US); pay not stated. Built In (bi1214x). Stord's board is not on Greenhouse, Ashby or Lever (probed 2026-12-15); use Built In's Apply button. Check the employer's posting date (Built In sometimes re-dates old jobs). Source: Built In bi1214x.",
   "id": "eb18f634685b",
   "added": "2026-12-15T00:49:48Z",
   "sent": [
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/head-product-delivery-experience/13350890",
+  "posted": "2026-12-14"
  },
  {
   "route": "apply_myself",
@@ -62006,7 +62065,8 @@
   "added": "2026-12-15T06:01:28Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--AI-Engineering--Remote---eligible-_R1002835-1)"
  },
  {
   "route": "apply_myself",
@@ -62024,31 +62084,35 @@
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin",
+  "ats": "other",
   "company": "NetApp",
   "title": "VP, Engineering (Cloud Storage)",
-  "url": "https://www.linkedin.com/jobs/view/4500306597",
+  "url": "https://jobs.netapp.com/job/San-Jose-VP%2C-Engineering-%28Cloud-Storage%29-CA-95128/1458249600/",
   "apply_url": "",
-  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Jose, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "note": "Employer posting: https://jobs.netapp.com/job/San-Jose-VP%2C-Engineering-%28Cloud-Storage%29-CA-95128/1458249600/ (Posted 2026-12-14 (employer); San Jose, CA (also lists United States); hybrid; not stated). Listing that led here: https://www.linkedin.com/jobs/view/4500306597. | Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-14 (San Jose, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
   "id": "0ca9d5868c5b",
   "added": "2026-12-15T06:01:28Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/4500306597",
+  "posted": "2026-12-14"
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin",
+  "ats": "other",
   "company": "Amazon",
   "title": "Software Development Manager, Kpop DP",
-  "url": "https://www.linkedin.com/jobs/view/4502280490",
+  "url": "https://www.amazon.jobs/en/jobs/10619533/software-development-manager-kpop-dp",
   "apply_url": "",
-  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (Sunnyvale, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "note": "Employer posting: https://www.amazon.jobs/en/jobs/10619533/software-development-manager-kpop-dp (Posted 2026-12-14 (employer); Sunnyvale, CA, USA; onsite; $184,900 - $250,200 base (range listed for Redmond, WA)). Listing that led here: https://www.linkedin.com/jobs/view/4502280490. | Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (Sunnyvale, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
   "id": "c35a557244cb",
   "added": "2026-12-15T06:01:28Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/4502280490",
+  "posted": "2026-12-14"
  },
  {
   "route": "apply_myself",
@@ -62066,17 +62130,19 @@
  },
  {
   "route": "apply_myself",
-  "ats": "linkedin",
+  "ats": "other",
   "company": "Amazon Web Services (AWS)",
   "title": "Senior Manager, Software Dev, Forward Deployed Engineering",
-  "url": "https://www.linkedin.com/jobs/view/4502291185",
+  "url": "https://www.amazon.jobs/en/jobs/10628618/senior-manager-software-dev-forward-deployed-engineering",
   "apply_url": "",
-  "note": "Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (East Palo Alto, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
+  "note": "Employer posting: https://www.amazon.jobs/en/jobs/10628618/senior-manager-software-dev-forward-deployed-engineering (Posted 2026-12-14 (employer); East Palo Alto, CA; Seattle, WA; Boston, MA; Arlington, VA; New York, NY (all on-site); onsite; $253,100 - $342,300 (East Palo Alto); $242,100 - $327,500 (New York); $220,100 - $297,700 (Seattle / Boston / Arlington)). Listing that led here: https://www.linkedin.com/jobs/view/4502291185. | Posting date not shown (linkedin); location as posted; pay not stated. LinkedIn 2026-12-15 (East Palo Alto, CA; bay area); find the employer's own posting | LinkedIn li1215a (2026-12-15 06:00Z): apply on the employer's own careers site (no Greenhouse/Ashby/Lever board; Workday sites are refusing the bot tonight). Source: LinkedIn li1215a.",
   "id": "4ffdb8cfcb79",
   "added": "2026-12-15T06:01:28Z",
   "sent": [
    "2026-12-15T06:03:03Z"
-  ]
+  ],
+  "listing_url": "https://www.linkedin.com/jobs/view/4502291185",
+  "posted": "2026-12-14"
  },
  {
   "route": "apply_myself",
@@ -62195,34 +62261,37 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Hummingbird Healthcare",
   "title": "Distinguished Data Engineer",
-  "url": "https://builtin.com/job/distinguished-data-engineer/13363803",
+  "url": "https://hummingbird.wd1.myworkdayjobs.com/hummingbird/job/US-All-States-Remote/Distinguished-Data-Engineer_JR100972",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (builtin); location as posted; 187500-243750. | 2026-12-15: Built In lists USA plus Miami, FL; confirm it is remote before applying. Source: hourly Built In bi1215e.",
+  "note": "Employer posting: https://hummingbird.wd1.myworkdayjobs.com/hummingbird/job/US-All-States-Remote/Distinguished-Data-Engineer_JR100972 (employer date not shown; US - All States - Remote (Built In also lists Miami, FL); remote; $187,500 - $243,750). Listing that led here: https://builtin.com/job/distinguished-data-engineer/13363803. | Posted 2026-12-15 (builtin); location as posted; 187500-243750. | 2026-12-15: Built In lists USA plus Miami, FL; confirm it is remote before applying. Source: hourly Built In bi1215e.",
   "id": "b3a86a0ba392",
   "added": "2026-12-15T07:33:41Z",
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/distinguished-data-engineer/13363803"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workday",
   "company": "CVS Health",
   "title": "Lead Director, Product Enablement",
-  "url": "https://builtin.com/job/lead-director-product-enablement/13365131",
+  "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Lead-Director--Product-Enablement_R1109290",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (builtin); location as posted; pay not stated. | 2026-12-15: Built In lists work locations in several states (CT, RI, MA, TX, IL, AZ, NY) and Mexico; check that California is eligible and the employer's posting date before applying. Source: hourly Built In bi1215f.",
+  "note": "CVS lists this as work-at-home only for residents of Rhode Island, Arizona, New York, Texas, Illinois, Massachusetts, Florida or Connecticut, not California, so the bot did not apply. It fits only if you'd apply as a New York resident (you've said you'd relocate to NYC for NY roles). | Employer posting: https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Lead-Director--Product-Enablement_R1109290 (Posted 2026-12-14 (employer); Work at Home (US; listed under Rhode Island, multi-location); remote; $144,200 - $288,400 base + bonus + equity). Listing that led here: https://builtin.com/job/lead-director-product-enablement/13365131. | Posted 2026-12-15 (builtin); location as posted; pay not stated. | 2026-12-15: Built In lists work locations in several states (CT, RI, MA, TX, IL, AZ, NY) and Mexico; check that California is eligible and the employer's posting date before applying. Source: hourly Built In bi1215f.",
   "id": "196af3672401",
   "added": "2026-12-15T08:34:35Z",
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/lead-director-product-enablement/13365131",
+  "posted": "2026-12-14"
  },
  {
   "route": "one_click",
@@ -62710,7 +62779,8 @@
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days; staffing / contract (employer posting found by resolver lane 2026-12-17: https://jobs.ashbyhq.com/3y-health/a880a2b2-da36-4ca8-b180-cfddc331c8d9)"
  },
  {
   "route": "one_click",
@@ -62739,7 +62809,8 @@
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://careers-indeed.icims.com/jobs/47837/machine-learning-engineer-technical-fellow/job)"
  },
  {
   "route": "apply_myself",
@@ -62769,7 +62840,8 @@
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://ats.rippling.com/mytra/jobs/1a146fa4-1bd1-4ea3-aff4-c27ef852d31b)"
  },
  {
   "route": "one_click",
@@ -64406,7 +64478,7 @@
   "title": "Director, AI Hub Strategy Lead",
   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83206",
   "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83206",
-  "note": "Posted 2026-12-14 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Posting body titles it Director, Enterprise AI Strategy (AI Hub): sets BNY's enterprise AI strategy, assesses frontier models / agentic systems and new AI products. Strategy rather than engineering: the dice lane on 2026-12-14 left it out as 'strategy'. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "note": "BNY's form asks questions only you can answer: whether the PCAOB has ever suspended or barred you, whether you made US political contributions to state or local candidates or committees in the past two years, 'Do any of the following apply to you?', and salary bands (your range is $250K-$325K). The bot filled everything else; finish on BNY's careers site. | Posted 2026-12-14 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Posting body titles it Director, Enterprise AI Strategy (AI Hub): sets BNY's enterprise AI strategy, assesses frontier models / agentic systems and new AI products. Strategy rather than engineering: the dice lane on 2026-12-14 left it out as 'strategy'. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
   "id": "969f552de939",
   "added": "2026-12-16T00:57:10Z",
   "sent": [
@@ -64436,7 +64508,7 @@
   "title": "Senior Director, Engineering Platform Leader",
   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/79992",
   "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/79992",
-  "note": "Posted 2026-12-10 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Engineering leadership for BNY's Credit Services Platform: accountable for 30-50+ PODs, 500+ developers, platform tech strategy, delivery OKRs. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "note": "BNY's form asks questions only you can answer: whether the PCAOB has ever suspended or barred you, whether you made US political contributions to state or local candidates or committees in the past two years, 'Do any of the following apply to you?', and salary bands (your range is $250K-$325K). The bot filled everything else; finish on BNY's careers site. | Posted 2026-12-10 (oracle); not stated (BNY's workplace field is blank; BNY marks other NY roles Hybrid or On-site), New York, NY; not stated. Engineering leadership for BNY's Credit Services Platform: accountable for 30-50+ PODs, 500+ developers, platform tech strategy, delivery OKRs. Bank NY leadership title (IB_NY_LEAD), so tools/apply.py allows it unless the text says fully on-site. Confirm the work arrangement before applying. Routed Apply Myself like the BNY Oracle rows already in rows.json. New York: the posting does not state hybrid; confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
   "id": "d77808d38a11",
   "added": "2026-12-16T00:57:10Z",
   "sent": [
@@ -64508,7 +64580,7 @@
   "title": "Director, Swaps Lifecycle Development Lead",
   "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5208",
   "apply_url": "",
-  "note": "Posted 2026-12-13 (oracle); New York, NY; $225,000 - $275,000. finlead lane 20261216 (left for the main session): Director-titled development lead at an investment bank; New York workplace not stated on the posting, so confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
+  "note": "Jefferies' form needs a work-history entry the bot could not save twice (its Experience section may also want 'Reason for Leaving'), so finish it on Jefferies' careers site. | Posted 2026-12-13 (oracle); New York, NY; $225,000 - $275,000. finlead lane 20261216 (left for the main session): Director-titled development lead at an investment bank; New York workplace not stated on the posting, so confirm hybrid before applying (NY on-site is out). Source: finlead lane 20261216 (finance AI leadership).",
   "id": "fa3a3e499ba0",
   "added": "2026-12-16T00:57:10Z",
   "sent": [
@@ -64699,18 +64771,20 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workable",
   "company": "ClassWallet",
   "title": "Senior Product Manager, Data & Analytics",
-  "url": "https://builtin.com/job/senior-product-manager-data-analytics/13520397",
+  "url": "https://apply.workable.com/j/6C1195F182",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (builtin); Remote, Remote (USA); pay not stated. Built In listing; ClassWallet's own job board was not found on Ashby or Lever, so apply from the Built In page's employer link. Source: hourly a1215y (kept-vs-rows).",
+  "note": "Employer posting: https://apply.workable.com/j/6C1195F182 (Posted 2026-12-15 (employer); United States (remote); remote; not stated). Listing that led here: https://builtin.com/job/senior-product-manager-data-analytics/13520397. | Posted 2026-12-15 (builtin); Remote, Remote (USA); pay not stated. Built In listing; ClassWallet's own job board was not found on Ashby or Lever, so apply from the Built In page's employer link. Source: hourly a1215y (kept-vs-rows).",
   "id": "63ae8293a8c4",
   "added": "2026-12-16T03:33:27Z",
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-product-manager-data-analytics/13520397",
+  "posted": "2026-12-15"
  },
  {
   "route": "apply_myself",
@@ -65776,17 +65850,19 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "icims",
   "company": "RealPage, Inc.",
   "title": "Principal Product Manager",
-  "url": "https://builtin.com/job/principal-product-manager/13616285",
+  "url": "https://careers-realpagepms.icims.com/jobs/16619/principal-product-manager/job",
   "apply_url": "",
-  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); remote (USA; Texas listed); $106,900-$181,900. Check RealPage's Workday after the 15:06Z pause, else apply from Built In. Source: hourly bi1216g (kept-vs-rows, employer boards).",
+  "note": "Employer posting: https://careers-realpagepms.icims.com/jobs/16619/principal-product-manager/job (Posted 2026-12-15 (employer); US-TX-Remote; remote; $106,900 - $181,900 (expected base $145K)). Listing that led here: https://builtin.com/job/principal-product-manager/13616285. | Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-16 (Built In); remote (USA; Texas listed); $106,900-$181,900. Check RealPage's Workday after the 15:06Z pause, else apply from Built In. Source: hourly bi1216g (kept-vs-rows, employer boards).",
   "id": "b425ab3a31c8",
   "added": "2026-12-16T14:35:40Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/principal-product-manager/13616285",
+  "posted": "2026-12-15"
  },
  {
   "route": "one_click",
@@ -66132,14 +66208,16 @@
   "ats": "icims",
   "company": "Rivian",
   "title": "Sr. AI Infrastructure/Platform Engineer",
-  "url": "https://www.dice.com/job-detail/160ce97b-6ee7-40d8-817d-72c22332d73a",
+  "url": "https://us-careers-rivian.icims.com/jobs/41605/job",
   "apply_url": "https://careers.rivian.com/careers-home/jobs/41605",
-  "note": "Posted 2026-12-14 (icims); Palo Alto, CA (607 Hansen; also Irvine, CA; Bay Area); $146,900 - $183,600 (Palo Alto). Rivian's AI Infrastructure team: cloud infrastructure and IaC, deployment workflows and shared services for AI applications (internal model gateway, provider integrations, agent runtimes, MCP tools), reliability, security and inference cost; no years stated. Employer date from Rivian's own careers page (iCIMS / Jibe req 41605: datePosted 2026-12-14T21:33Z). Apply on careers.rivian.com (the posting says Rivian does not accept applications from third-party application services). Rivian's ML Infrastructure Engineer, Data Pipeline is already listed (2026-12-14). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d.",
+  "note": "Employer posting: https://us-careers-rivian.icims.com/jobs/41605/job (Posted 2026-12-14 (employer); Palo Alto, CA (607 Hansen); Irvine, CA; unknown; $146,900 - $183,600 (Palo Alto); $135,100 - $168,900 (SoCal)). Listing that led here: https://www.dice.com/job-detail/160ce97b-6ee7-40d8-817d-72c22332d73a. | Posted 2026-12-14 (icims); Palo Alto, CA (607 Hansen; also Irvine, CA; Bay Area); $146,900 - $183,600 (Palo Alto). Rivian's AI Infrastructure team: cloud infrastructure and IaC, deployment workflows and shared services for AI applications (internal model gateway, provider integrations, agent runtimes, MCP tools), reliability, security and inference cost; no years stated. Employer date from Rivian's own careers page (iCIMS / Jibe req 41605: datePosted 2026-12-14T21:33Z). Apply on careers.rivian.com (the posting says Rivian does not accept applications from third-party application services). Rivian's ML Infrastructure Engineer, Data Pipeline is already listed (2026-12-14). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261216d.",
   "id": "81c3bbb9e983",
   "added": "2026-12-16T19:13:53Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://www.dice.com/job-detail/160ce97b-6ee7-40d8-817d-72c22332d73a",
+  "posted": "2026-12-14"
  },
  {
   "route": "apply_myself",
@@ -66399,18 +66477,20 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Tempus AI",
   "title": "Director, Product, Agentic R&D",
-  "url": "https://builtin.com/job/director-product-agentic-r-d/13614692",
+  "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Director--Product--Agentic-R-D_JR202601374",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); Hybrid: Redwood City, CA / New York, NY / Chicago / Boston; $170,000 - $240,000. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Hybrid: Redwood City, CA / New York, NY / Chicago / Boston $170,000 - $240,000 Source: builtin lane 20261216d (undated).",
+  "note": "Employer posting: https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Director--Product--Agentic-R-D_JR202601374 (Posted 2026-12-16 (employer); Redwood City, CA / New York, NY / Boston, MA / Chicago, IL; hybrid; $170,000 - $240,000 (per Built In)). Listing that led here: https://builtin.com/job/director-product-agentic-r-d/13614692. | Posted 2026-12-16 (builtin); Hybrid: Redwood City, CA / New York, NY / Chicago / Boston; $170,000 - $240,000. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Hybrid: Redwood City, CA / New York, NY / Chicago / Boston $170,000 - $240,000 Source: builtin lane 20261216d (undated).",
   "id": "3dc248b10e7e",
   "added": "2026-12-16T19:53:38Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/director-product-agentic-r-d/13614692",
+  "posted": "2026-12-16"
  },
  {
   "route": "apply_myself",
@@ -66428,17 +66508,18 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "ServiceNow",
   "title": "Sr Dir, Inbound Product Mgmt - Product Mgmt Mgr - Inbound",
-  "url": "https://builtin.com/job/sr-dir-inbound-product-mgmt-product-mgmt-mgr-inbound/13615258",
+  "url": "https://careers.servicenow.com/jobs/jbr0005002/sr-dir-inbound-product-mgmt-product-mgmt-mgr-inbound/",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); Santa Clara, CA (hybrid); $199,000 - $445,000. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Santa Clara, CA (hybrid) $199,000 - $445,000 Source: builtin lane 20261216d (undated).",
+  "note": "Employer posting: https://careers.servicenow.com/jobs/jbr0005002/sr-dir-inbound-product-mgmt-product-mgmt-mgr-inbound/ (employer date not shown; Santa Clara, CA (hybrid, per Built In); hybrid; $199,000 - $445,000 (per Built In)). Listing that led here: https://builtin.com/job/sr-dir-inbound-product-mgmt-product-mgmt-mgr-inbound/13615258. | Posted 2026-12-16 (builtin); Santa Clara, CA (hybrid); $199,000 - $445,000. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Santa Clara, CA (hybrid) $199,000 - $445,000 Source: builtin lane 20261216d (undated).",
   "id": "7d14c0d493d9",
   "added": "2026-12-16T19:53:38Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/sr-dir-inbound-product-mgmt-product-mgmt-mgr-inbound/13615258"
  },
  {
   "route": "apply_myself",
@@ -66452,7 +66533,8 @@
   "added": "2026-12-16T19:53:38Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://sell2rent.zohorecruit.com/jobs/Careers/552084000017582001/Chief-Technology-Officer---Remote-Americas-time-zones?source=CareerSite)"
  },
  {
   "route": "apply_myself",
@@ -66699,7 +66781,7 @@
   "title": "Staff Product Manager, Email & Partner Products",
   "url": "https://job-boards.greenhouse.io/squarespace/jobs/8463359",
   "apply_url": "",
-  "note": "Posted 2026-12-14 (greenhouse); New York, NY (NYC headquarters preferred; the posting says remote work within the U.S. is available for the right candidate); $170,000 - $299,000. Posted 2026-12-14 (Squarespace's own Greenhouse first_published, saved main-session sweep h1216f). Staff PM owning growth and new initiatives across Squarespace's email (Google Workspace partnership), partner and AI-powered products; reports to a Senior Group PM; 8+ years of product management asked. The hourly Greenhouse sweep dropped it as a New York on-site role (no workplace type; its remote check does not match 'Remote work within the U.S.'). Squarespace: 1 prior application (Staff Software Engineer, Revenue Systems, a different role). Found on jobs.accel.com and jobs.hydeparkvp.com (Getro shows it as New York on-site). Source: VC lane 2026-12-16d. Source: vc lane 20261216d. | 2026-12-16: the bot filled every field but Squarespace shows a CAPTCHA at submit; apply yourself (NYC HQ preferred, remote US available)",
+  "note": "Squarespace's Greenhouse form shows a CAPTCHA at submit, which the bots never solve; everything else was filled. | Posted 2026-12-14 (greenhouse); New York, NY (NYC headquarters preferred; the posting says remote work within the U.S. is available for the right candidate); $170,000 - $299,000. Posted 2026-12-14 (Squarespace's own Greenhouse first_published, saved main-session sweep h1216f). Staff PM owning growth and new initiatives across Squarespace's email (Google Workspace partnership), partner and AI-powered products; reports to a Senior Group PM; 8+ years of product management asked. The hourly Greenhouse sweep dropped it as a New York on-site role (no workplace type; its remote check does not match 'Remote work within the U.S.'). Squarespace: 1 prior application (Staff Software Engineer, Revenue Systems, a different role). Found on jobs.accel.com and jobs.hydeparkvp.com (Getro shows it as New York on-site). Source: VC lane 2026-12-16d. Source: vc lane 20261216d. | 2026-12-16: the bot filled every field but Squarespace shows a CAPTCHA at submit; apply yourself (NYC HQ preferred, remote US available)",
   "id": "08ad6fb9de25",
   "added": "2026-12-16T20:34:33Z",
   "sent": [
@@ -66742,7 +66824,8 @@
   "note": "Posting date not shown (linkedin); New York, NY (on-site; New York leadership counts on-site); $200,000 - $250,000 (Getro). Only posted on LinkedIn; no employer date could be read, so check it's recent before applying; New York, NY (on-site; New York leadership counts on-site) $200,000 - $250,000 (Getro) Source: vc lane 20261216d.",
   "id": "8b5a959d1413",
   "added": "2026-12-16T20:34:33Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://apply.workable.com/seatedapp/jobs/view/599DBCAA63)"
  },
  {
   "route": "apply_myself",
@@ -67022,46 +67105,52 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Wordly",
   "title": "Senior Backend Engineer - Node.js",
-  "url": "https://builtin.com/job/senior-backend-engineer-node-js/13659340",
+  "url": "https://jobs.ashbyhq.com/Wordly.ai%20Careers/29583446-b88c-4722-b813-35ac8051d39e",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); CAN / BRA / ARG / USA / CAN / BRA / ARG / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
+  "note": "Employer posting: https://jobs.ashbyhq.com/Wordly.ai%20Careers/29583446-b88c-4722-b813-35ac8051d39e (Posted 2026-12-16 (employer); United States (remote); also Argentina, Brazil, Canada; remote; not stated). Listing that led here: https://builtin.com/job/senior-backend-engineer-node-js/13659340. | Posted 2026-12-16 (builtin); CAN / BRA / ARG / USA / CAN / BRA / ARG / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
   "id": "468a1847f1b9",
   "added": "2026-12-16T21:36:55Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-backend-engineer-node-js/13659340",
+  "posted": "2026-12-16"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Claroty",
   "title": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
-  "url": "https://builtin.com/job/senior-backend-engineer-python-us-public-sector-us-citizenship-required/13659152",
+  "url": "https://www.comeet.com/jobs/Claroty/F2.004/senior-backend-engineer-python---us-public-sector-us-citizenship-required/BD.678",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); USA / USA; 180000-200000. Built In shows 2026-12-16; find the employer's own posting and check its date. US public-sector team; US citizenship required. Source: builtin bi1216n (employer page not found).",
+  "note": "Employer posting: https://www.comeet.com/jobs/Claroty/F2.004/senior-backend-engineer-python---us-public-sector-us-citizenship-required/BD.678 (employer date not shown; Remote (US-based, EST preferred; Comeet location United States / New York); remote; $180,000 - $200,000). Listing that led here: https://builtin.com/job/senior-backend-engineer-python-us-public-sector-us-citizenship-required/13659152. | Posted 2026-12-16 (builtin); USA / USA; 180000-200000. Built In shows 2026-12-16; find the employer's own posting and check its date. US public-sector team; US citizenship required. Source: builtin bi1216n (employer page not found).",
   "id": "2f1df2cae480",
   "added": "2026-12-16T21:36:55Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-backend-engineer-python-us-public-sector-us-citizenship-required/13659152"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "TrueCommerce",
   "title": "Forward Deployed Engineer Lead",
-  "url": "https://builtin.com/job/forward-deployed-engineer-lead/13657508",
+  "url": "https://recruiting2.ultipro.com/TRU1010TRUEC/JobBoard/d983bb7c-f257-4844-9493-9bc22d4265cd/OpportunityDetail?opportunityId=18a00cf6-f1f8-4bea-a771-8ce6420f224c",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); USA / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
+  "note": "Employer posting: https://recruiting2.ultipro.com/TRU1010TRUEC/JobBoard/d983bb7c-f257-4844-9493-9bc22d4265cd/OpportunityDetail?opportunityId=18a00cf6-f1f8-4bea-a771-8ce6420f224c (Posted 2026-12-16 (employer); Remote - US; remote; not stated). Listing that led here: https://builtin.com/job/forward-deployed-engineer-lead/13657508. | Posted 2026-12-16 (builtin); USA / USA; pay not stated. Built In shows 2026-12-16; find the employer's own posting and check its date. Source: builtin bi1216n (employer page not found).",
   "id": "13ae9dd8ae5c",
   "added": "2026-12-16T21:36:55Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/forward-deployed-engineer-lead/13657508",
+  "posted": "2026-12-16",
+  "dropped": "2026-12-17T08:19Z: corporate IT / business systems: internal order-to-cash automation on NetSuite (resolver lane 3)"
  },
  {
   "route": "apply_myself",
@@ -67079,17 +67168,19 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "rippling",
   "company": "Chess.com",
   "title": "Engineering Manager, ChessKid",
-  "url": "https://builtin.com/job/engineering-manager-chesskid/13666763",
+  "url": "https://ats.rippling.com/chess/jobs/4ef2ef25-22b0-4074-8778-a287e70fcfb7",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (builtin); USA / USA; pay not stated. Built In shows 2026-12-16; I couldn't find the employer's own posting, so check its date before applying. Source: builtin bi1216o (employer page not found).",
+  "note": "Employer posting: https://ats.rippling.com/chess/jobs/4ef2ef25-22b0-4074-8778-a287e70fcfb7 (Posted 2026-12-15 (employer); Remote; remote; not stated). Listing that led here: https://builtin.com/job/engineering-manager-chesskid/13666763. | Posted 2026-12-16 (builtin); USA / USA; pay not stated. Built In shows 2026-12-16; I couldn't find the employer's own posting, so check its date before applying. Source: builtin bi1216o (employer page not found).",
   "id": "6aba946b52a2",
   "added": "2026-12-16T22:33:52Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/engineering-manager-chesskid/13666763",
+  "posted": "2026-12-15"
  },
  {
   "route": "apply_myself",
@@ -67103,7 +67194,8 @@
   "added": "2026-12-16T22:33:52Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://jobs.gem.com/littlebird/am9icG9zdDrOmVuqR5Sy4TSPZbhEQ1ZO)"
  },
  {
   "route": "apply_myself",
@@ -67117,7 +67209,8 @@
   "added": "2026-12-16T22:33:52Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: pay max < $180K (employer posting found by resolver lane 2026-12-17: https://jobs.jobvite.com/tylertech/job/oys4Afwo)"
  },
  {
   "route": "one_click",
@@ -67722,21 +67815,24 @@
   "added": "2026-12-17T01:05:34Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://spokeo.na.teamtailor.com/jobs/564206-data-engineering-manager)"
  },
  {
-  "route": "apply_myself",
-  "ats": "wellfound",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Benjamin",
   "title": "VP, Product",
-  "url": "https://wellfound.com/jobs/5325290-vp-product",
+  "url": "https://job-boards.greenhouse.io/benjamin/jobs/5507725008",
   "apply_url": "",
-  "note": "Posted 2026-12-10 (wellfound); Remote (US; NYC listed); not stated. Wellfound only (cpplead lane 20261217a held list): consumer cash-rewards fintech; apply through your Wellfound account. Source: cpplead lane 20261217a (C++ + leadership outside finance/crypto/AI).",
+  "note": "Employer posting: https://job-boards.greenhouse.io/benjamin/jobs/5507725008 (employer date not shown; Remote (US; NYC listed on Wellfound); remote; not stated). Listing that led here: https://wellfound.com/jobs/5325290-vp-product. | Posted 2026-12-10 (wellfound); Remote (US; NYC listed); not stated. Wellfound only (cpplead lane 20261217a held list): consumer cash-rewards fintech; apply through your Wellfound account. Source: cpplead lane 20261217a (C++ + leadership outside finance/crypto/AI).",
   "id": "e105ef450461",
   "added": "2026-12-17T01:05:34Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://wellfound.com/jobs/5325290-vp-product",
+  "dropped": "2026-12-17T08:22Z: Greenhouse posting's location is Europe (job 5507725008), outside the applicant's areas"
  },
  {
   "route": "apply_myself",
@@ -68609,46 +68705,53 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "one_click",
+  "ats": "lever",
   "company": "CMG (Capital Markets Gateway)",
   "title": "Engineering Manager",
-  "url": "https://builtin.com/job/engineering-manager/13688712",
+  "url": "https://jobs.lever.co/cmgx/f5ce78cf-cf84-470e-88f4-45b25844457a",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 200000-220000. Built In 2026-12-17, remote US, $200-220K; equity capital markets fintech. Employer site not in our sweeps: apply via the Built In listing (check the employer's posting date) Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "note": "Employer posting: https://jobs.lever.co/cmgx/f5ce78cf-cf84-470e-88f4-45b25844457a (Posted 2026-12-11 (employer); United States (remote); remote; $200,000 - $220,000). Listing that led here: https://builtin.com/job/engineering-manager/13688712. | Posted 2026-12-17 (builtin); location as posted; 200000-220000. Built In 2026-12-17, remote US, $200-220K; equity capital markets fintech. Employer site not in our sweeps: apply via the Built In listing (check the employer's posting date) Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
   "id": "d2db38266d6d",
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/engineering-manager/13688712",
+  "posted": "2026-12-11",
+  "dropped": "2026-12-17T08:19Z: duplicate of row 739aed6303b6 (same CMG Lever posting, already on the auto page)"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "rippling",
   "company": "TopDog Law",
   "title": "Senior Software Engineer",
-  "url": "https://builtin.com/job/senior-software-engineer/13687382",
+  "url": "https://ats.rippling.com/topdoglaw/jobs/a526201b-8e89-4d07-ad02-a1f3facab5a0",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 156000-186800. Built In 2026-12-17, remote US, $156-186.8K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "note": "Employer posting: https://ats.rippling.com/topdoglaw/jobs/a526201b-8e89-4d07-ad02-a1f3facab5a0 (Posted 2026-12-15 (employer); Remote (United States); remote; $156,000 - $186,800 base). Listing that led here: https://builtin.com/job/senior-software-engineer/13687382. | Posted 2026-12-17 (builtin); location as posted; 156000-186800. Built In 2026-12-17, remote US, $156-186.8K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
   "id": "9b552abe5be1",
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-software-engineer/13687382",
+  "posted": "2026-12-15"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Finance of America Companies",
   "title": "Software Developer Senior, Agentic",
-  "url": "https://builtin.com/job/software-developer-senior-agentic/13687006",
+  "url": "https://recruiting.ultipro.com/FIN1006FIOA/JobBoard/ea26052b-b8a2-489f-b1dc-3acc6bac391d/OpportunityDetail?opportunityId=4c79ba51-d08a-4557-ae7b-a00d8b2bbfcb",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 160000-200000. Built In 2026-12-17, remote US, $160-200K; agentic AI at a lender. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "note": "Employer posting: https://recruiting.ultipro.com/FIN1006FIOA/JobBoard/ea26052b-b8a2-489f-b1dc-3acc6bac391d/OpportunityDetail?opportunityId=4c79ba51-d08a-4557-ae7b-a00d8b2bbfcb (Posted 2026-12-15 (employer); Remote (US); remote; $160,000 - $200,000). Listing that led here: https://builtin.com/job/software-developer-senior-agentic/13687006. | Posted 2026-12-17 (builtin); location as posted; 160000-200000. Built In 2026-12-17, remote US, $160-200K; agentic AI at a lender. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
   "id": "5c49b3978422",
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/software-developer-senior-agentic/13687006",
+  "posted": "2026-12-15"
  },
  {
   "route": "apply_myself",
@@ -68690,21 +68793,23 @@
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T08:19Z: older than 14 days (employer posting found by resolver lane 2026-12-17: https://apply.workable.com/lawnstarter/jobs/view/3E8B7F71A9)"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "The Standard",
   "title": "Senior Product Manager - Enterprise Data Products",
-  "url": "https://builtin.com/job/senior-product-manager-enterprise-data-products/13686497",
+  "url": "https://standard.wd1.myworkdayjobs.com/en-US/Search/job/Portland-OR/Senior-Product-Manager---Enterprise-Data-Products_REQ007130",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 137000-233000. Built In 2026-12-17, remote US, $137-233K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "note": "Employer posting: https://standard.wd1.myworkdayjobs.com/en-US/Search/job/Portland-OR/Senior-Product-Manager---Enterprise-Data-Products_REQ007130 (employer date not shown; Telecommute (Portland, OR address on the record); remote; $137,000 - $233,000). Listing that led here: https://builtin.com/job/senior-product-manager-enterprise-data-products/13686497. | Posted 2026-12-17 (builtin); location as posted; 137000-233000. Built In 2026-12-17, remote US, $137-233K. Apply via the Built In listing Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
   "id": "f49d21b8c29c",
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/senior-product-manager-enterprise-data-products/13686497"
  },
  {
   "route": "apply_myself",
@@ -68778,17 +68883,19 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "oracle",
   "company": "Akamai Technologies",
   "title": "Principal Software Engineer Lead (Linux Performance)",
-  "url": "https://builtin.com/job/principal-software-engineer-lead-linux-performance/13694198",
+  "url": "https://jobs.akamai.com/en/sites/CX_1/job/4591",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 169300-304700. Built In 2026-12-17, remote US, $169.3-304.7K. Akamai's Workday refused the lookup (429); apply via Built In or Akamai careers (Workday) Source: hourly 1216t (04:36Z).",
+  "note": "Akamai's careers site emails a one-time code before the form opens; the code did not arrive within 5 minutes at 08:22Z, so the bot stopped. Apply on the link below. | Employer posting: https://jobs.akamai.com/en/sites/CX_1/job/4591 (Posted 2026-12-17 (employer); United States (remote); remote; $169,300 - $304,700). Listing that led here: https://builtin.com/job/principal-software-engineer-lead-linux-performance/13694198. | Posted 2026-12-17 (builtin); location as posted; 169300-304700. Built In 2026-12-17, remote US, $169.3-304.7K. Akamai's Workday refused the lookup (429); apply via Built In or Akamai careers (Workday) Source: hourly 1216t (04:36Z).",
   "id": "6ac3671b7012",
   "added": "2026-12-17T04:34:55Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "listing_url": "https://builtin.com/job/principal-software-engineer-lead-linux-performance/13694198",
+  "posted": "2026-12-17"
  },
  {
   "route": "apply_myself",
@@ -68818,15 +68925,17 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Grasshopper Bank",
   "title": "Senior Software Engineer, Core Platform",
-  "url": "https://builtin.com/job/senior-software-engineer-core-platform/13696990",
+  "url": "https://grasshopper.pinpointhq.com/en/postings/95f12b71-fb6d-488b-9965-7c5804626876",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; pay not stated. Built In 2026-12-17, remote US, pay not posted; digital bank (financial firm, remote OK). Apply via the Built In listing Source: hourly 1216u Built In (05:38Z).",
+  "note": "Employer posting: https://grasshopper.pinpointhq.com/en/postings/95f12b71-fb6d-488b-9965-7c5804626876 (Posted 2026-12-17 (employer); Remote; remote; not stated). Listing that led here: https://builtin.com/job/senior-software-engineer-core-platform/13696990. | Posted 2026-12-17 (builtin); location as posted; pay not stated. Built In 2026-12-17, remote US, pay not posted; digital bank (financial firm, remote OK). Apply via the Built In listing Source: hourly 1216u Built In (05:38Z).",
   "id": "e024fd69fce5",
   "added": "2026-12-17T05:38:18Z",
-  "sent": []
+  "sent": [],
+  "listing_url": "https://builtin.com/job/senior-software-engineer-core-platform/13696990",
+  "posted": "2026-12-17"
  },
  {
   "route": "apply_myself",
@@ -68878,27 +68987,31 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workable",
   "company": "Irth Solutions",
   "title": "Product Lead, Damage Prevention",
-  "url": "https://builtin.com/job/product-lead-damage-prevention/13698585",
+  "url": "https://apply.workable.com/irth-solutions/j/DDD3466B72/",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 195000-225000. Built In 2026-12-17, remote US, $195-225K; product lead for utility damage-prevention SaaS. Apply via the Built In listing Source: hourly 1216v Built In (06:34Z).",
+  "note": "Employer posting: https://apply.workable.com/irth-solutions/j/DDD3466B72/ (Posted 2026-12-16 (employer); United States (remote); remote; $195,000 - $225,000 (Built In; the Workable list does not show pay)). Listing that led here: https://builtin.com/job/product-lead-damage-prevention/13698585. | Posted 2026-12-17 (builtin); location as posted; 195000-225000. Built In 2026-12-17, remote US, $195-225K; product lead for utility damage-prevention SaaS. Apply via the Built In listing Source: hourly 1216v Built In (06:34Z).",
   "id": "8c327f373585",
   "added": "2026-12-17T06:33:52Z",
-  "sent": []
+  "sent": [],
+  "listing_url": "https://builtin.com/job/product-lead-damage-prevention/13698585",
+  "posted": "2026-12-16"
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "other",
   "company": "Achieve One",
   "title": "Director, Product Management (Debt Optimizer)",
-  "url": "https://builtin.com/job/director-product-management-debt-optimizer/13700498",
+  "url": "https://careers.achieve.com/job/director-product-management-debt-optimizer-in-multiple-locations-jid-2191",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 210000-240000. Built In 2026-12-17, remote US (Las Vegas listed), $210-240K; digital personal-finance company (finance first). Apply via the Built In listing Source: hourly 1216w Built In (07:38Z).",
+  "note": "Employer posting: https://careers.achieve.com/job/director-product-management-debt-optimizer-in-multiple-locations-jid-2191 (Posted 2026-12-17 (employer); Tempe, AZ / San Mateo, CA / Dallas, TX / Las Vegas, NV / Salt Lake City, UT; hybrid; $210,000 - $240,000 + bonus). Listing that led here: https://builtin.com/job/director-product-management-debt-optimizer/13700498. | Posted 2026-12-17 (builtin); location as posted; 210000-240000. Built In 2026-12-17, remote US (Las Vegas listed), $210-240K; digital personal-finance company (finance first). Apply via the Built In listing Source: hourly 1216w Built In (07:38Z).",
   "id": "8e1d279bd43c",
   "added": "2026-12-17T07:37:52Z",
-  "sent": []
+  "sent": [],
+  "listing_url": "https://builtin.com/job/director-product-management-debt-optimizer/13700498",
+  "posted": "2026-12-17"
  },
  {
   "route": "apply_myself",
@@ -68910,6 +69023,91 @@
   "note": "Posted 2026-12-17 (builtin); location as posted; pay not stated. Built In 2026-12-17, remote US; ServiceChannel (Fortive) manager for AI architecture and internal AI enablement. Apply via the Built In listing or Fortive careers Source: hourly 1216w Built In (07:38Z).",
   "id": "86353ac18759",
   "added": "2026-12-17T07:37:52Z",
+  "sent": [],
+  "dropped": "2026-12-17T08:19Z: corporate IT: internal AI enablement in Fortive's Information Technology department (Power Automate, Copilot Studio)"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "TruTec",
+  "title": "Head of Engineering",
+  "url": "https://trutec.ai/careers/head-of-engineering",
+  "apply_url": "",
+  "note": "Posting date not shown (other); hybrid, San Francisco Bay Area; $220K-$350K. Short application form on TruTec's own careers page; no posting date shown. Found by resolver lane 1 on the same page as the Staff Software Engineer row. Source: resolver lanes 2026-12-17 (extra leads).",
+  "id": "0ac5914de78c",
+  "added": "2026-12-17T08:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "TruTec",
+  "title": "Head of Machine Learning",
+  "url": "https://trutec.ai/careers/head-of-machine-learning",
+  "apply_url": "",
+  "note": "Posting date not shown (other); hybrid, San Francisco Bay Area; $220K-$350K. Short application form on TruTec's own careers page; no posting date shown. Found by resolver lane 1. Source: resolver lanes 2026-12-17 (extra leads).",
+  "id": "14356da83295",
+  "added": "2026-12-17T08:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg",
+  "company": "Surgical Information Systems",
+  "title": "VP AI Transformation",
+  "url": "https://recruiting.ultipro.com/SUR1003SRGI/JobBoard/8c80bbae-4c43-4329-a6ad-26bf40795404/OpportunityDetail?opportunityId=d011ca9a-9720-4349-a3cf-9a3239e25203",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (ukg); remote, Remote (US); pay not stated. UKG Pro board: applying needs a UKG account, so no bot can apply. Found by resolver lane 4. Source: resolver lanes 2026-12-17 (extra leads).",
+  "id": "da8620b81865",
+  "added": "2026-12-17T08:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "CVS Health",
+  "title": "Executive Director, Product Enablement and Experience - Aetna Medicaid",
+  "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Executive-Director--Product-Enablement-and-Experience---Aetna-Medicaid_R1114074",
+  "apply_url": "",
+  "note": "CVS lists this as work-at-home only for residents of Rhode Island, Arizona, New York, Texas, Illinois, Massachusetts, Florida or Connecticut, not California, so the bot did not apply. It fits only if you'd apply as a New York resident (you've said you'd relocate to NYC for NY roles). | Posted 2026-12-09 (workday); remote, Work from home (Hartford, CT / New York, NY listed); pay not stated. Found by resolver lane 3 on CVS's own job board. Source: resolver lanes 2026-12-17 (extra leads).",
+  "id": "11613e0cedc9",
+  "added": "2026-12-17T08:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "fiserv-workday",
+  "company": "Fiserv",
+  "title": "Director, Product Management, Digital",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Digital_R-10408849",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (fiserv-workday); onsite, Sunnyvale, CA; pay not stated. Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer. Found by resolver lane 4. Source: resolver lanes 2026-12-17 (extra leads).",
+  "id": "1607e8871925",
+  "added": "2026-12-17T08:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "ServiceNow",
+  "title": "Distinguished Inbound Product Manager - Product Mgmt Mgr - Inbound",
+  "url": "https://builtin.com/job/distinguished-inbound-product-manager-product-mgmt-mgr-inbound/13702468",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); remote, USA / Salt Lake City, Utah, USA; 202000-453200. Built In only (employer link hidden when signed out). Locations shown: USA / Salt Lake City, Utah; check whether it is remote before applying. ServiceNow's careers site blocks bots. Source: hourly Built In bi1217a.",
+  "id": "f27bc4493c63",
+  "added": "2026-12-17T08:59:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Wells Fargo",
+  "title": "Lead Digital Product Manager",
+  "url": "https://www.builtinsf.com/job/lead-digital-product-manager/13702268",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); Hybrid, USA / San Francisco, California, USA; 119000-224000. Built In only (employer link hidden when signed out). Bank: San Francisco location (Bay Area). Apply on Wells Fargo's careers site. Source: hourly Built In bi1217a.",
+  "id": "b34ed401d2c6",
+  "added": "2026-12-17T08:59:55Z",
   "sent": []
  }
 ]

@@ -10736,10 +10736,13 @@
   "hummingbirdhealthcare": {
    "name": "Hummingbird Healthcare",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-17"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Distinguished Data Engineer"
+   ],
    "status": "rejected 2026-10-09 (Sr. Principal Platform Engineer): after thoughtful review, moving forward with others"
   },
   "huntress": {
@@ -21193,9 +21196,14 @@
   "tempusai": {
    "name": "Tempus AI",
    "dates": [
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-17"
    ],
-   "count": 1
+   "count": 3,
+   "roles": [
+    "Director, Product, Agentic R&D",
+    "(Staff) Senior Machine Learning Engineer"
+   ]
   },
   "tenna": {
    "company": "tenna",
@@ -21416,12 +21424,14 @@
    "name": "The Home Depot",
    "dates": [
     "2026-10-19",
-    "2026-10-30"
+    "2026-10-30",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Software Engineer Manager - Cloud Platform Products (Agentic Workloads)",
-    "Senior AI Engineer (Remote)"
+    "Senior AI Engineer (Remote)",
+    "Senior Software Engineer Booking Platform"
    ],
    "via": "Workday (hand application from the LinkedIn rerun)"
   },
@@ -32543,11 +32553,13 @@
   "disco": {
    "name": "DISCO",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "VP, Product Management"
+    "VP, Product Management",
+    "Head of AI Engineering - US"
    ]
   },
   "mark43": {
@@ -34954,6 +34966,16 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Developer Platform"
+   ]
+  },
+  "thestandard": {
+   "name": "The Standard",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager - Enterprise Data Products"
    ]
   }
  }

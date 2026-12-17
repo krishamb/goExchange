@@ -3,7 +3,7 @@
   "t": 1797493013.5342822
  },
  "remotive.com_last": {
-  "at_ts": 1797471021.3510816
+  "at_ts": 1797497276.53419
  },
  "jobicy.com_last": {
   "at_ts": 1797488979.9847345
@@ -133,10 +133,10 @@
   "note": "careers/open-roles refused a one-off lookup (Rippling Fintech AI lead)"
  },
  "weworkremotely.com": {
-  "until": 1797498328.3280287,
+  "until": 1797499119.3018987,
   "code": 403,
-  "at": "2026-12-17T08:05:28Z",
-  "why": "resolve lane 1 20261217a: 403 on weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1 (one request, apply-link lookup)"
+  "at": "2026-12-17T08:18:39Z",
+  "why": "resolver lane 2 20261217a: 403 on a weworkremotely.com job page (one-hour pause)"
  },
  "builtin.com": {
   "until": 1797279933.0055718,
@@ -786,10 +786,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797498127.812341,
+  "until": 1797498820.189095,
   "code": 429,
-  "at": "2026-12-17T08:02:07Z",
-  "why": "resolve lane 1 20261217a: 429 on https://www.tempus.com/careers/ (one request, Director, Product, Agentic R&D lookup)"
+  "at": "2026-12-17T08:13:40Z",
+  "note": "resolver lane 3 20261217a: 429 on https://www.tempus.com/careers/ (one-hour pause)"
  },
  "www.r1rcm.com": {
   "until": 1797303896.922618,
@@ -1647,5 +1647,17 @@
   "why": "redirects to www.guidewire.com/about/careers, which answered 429 (resolver lane 4, 2026-12-17 08:17Z)",
   "code": 429,
   "at": "2026-12-17T08:12:12Z"
+ },
+ "www.themuse.com": {
+  "until": 1797498792.3985372,
+  "code": 403,
+  "at": "2026-12-17T08:13:12Z",
+  "why": "resolver lane 2 20261217a: 403 on a www.themuse.com job page (one-hour pause)"
+ },
+ "jobs.netflix.com": {
+  "until": 1797498852.1344433,
+  "code": 403,
+  "at": "2026-12-17T08:14:12Z",
+  "note": "resolver lane 3 20261217a: 403 on https://jobs.netflix.com/search (one-hour pause)"
  }
 }
