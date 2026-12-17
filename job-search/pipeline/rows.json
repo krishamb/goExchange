@@ -68176,5 +68176,65 @@
   "id": "1a48d3e9a980",
   "added": "2026-12-17T03:51:03Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "headway",
+  "title": "Staff Product Manager, Product-Led Growth",
+  "url": "https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5",
+  "apply_url": "https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $265K \u2013 $331K \u2022 Offers Equity.  Source: hourly 1216t (04:36Z).",
+  "id": "26b35ef29ce0",
+  "added": "2026-12-17T04:34:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Index Exchange",
+  "title": "Director of Product, Inventory Channels",
+  "url": "https://www.builtinnyc.com/job/director-product-inventory-channels/13694993",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 315000-375000. Built In 2026-12-17, New York hybrid, $315-375K. Leadership. Apply via the Built In listing or Index Exchange careers Source: hourly 1216t (04:36Z).",
+  "id": "f0fb6d84460b",
+  "added": "2026-12-17T04:34:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Akamai Technologies",
+  "title": "Principal Software Engineer Lead (Linux Performance)",
+  "url": "https://builtin.com/job/principal-software-engineer-lead-linux-performance/13694198",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 169300-304700. Built In 2026-12-17, remote US, $169.3-304.7K. Akamai's Workday refused the lookup (429); apply via Built In or Akamai careers (Workday) Source: hourly 1216t (04:36Z).",
+  "id": "6ac3671b7012",
+  "added": "2026-12-17T04:34:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Kele, Inc.",
+  "title": "Senior Software Developer",
+  "url": "https://builtin.com/job/senior-software-developer/13694506",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (builtin); location as posted; pay not stated. Built In 2026-12-17, remote US, pay not stated. Apply via the Built In listing Source: hourly 1216t (04:36Z).",
+  "id": "559d271b6352",
+  "added": "2026-12-17T04:34:55Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Databricks",
+  "title": "Sr. Forward Deployed Engineer (Financial Services)",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8979821002",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $182,000-$250,208. Built In 2026-12-17 lists it as remote US; Databricks posting 8979821002 (New York City), posted 2026-12-16; the posting states no office requirement Source: hourly 1216t (04:36Z).",
+  "id": "a8f7598f29d1",
+  "added": "2026-12-17T04:34:55Z",
+  "sent": []
  }
 ]

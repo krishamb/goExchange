@@ -1575,5 +1575,9 @@
  "roche.wd3.myworkdayjobs.com": {
   "until": 1797483063.1305685,
   "why": "429 on one Workday job search (Genentech role lookup) 2026-12-17 03:53Z"
+ },
+ "akamai.wd1.myworkdayjobs.com": {
+  "until": 1797485695.6065814,
+  "why": "429 on one Workday job search (Akamai role lookup) 2026-12-17 04:35Z"
  }
 }

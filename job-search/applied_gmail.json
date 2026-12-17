@@ -6055,16 +6055,18 @@
     "2026-12-03",
     "2026-12-07",
     "2026-12-10",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Field CTO - America Industries",
     "Sr. Engineering Manager - Notebook Foundations",
     "Engineering Manager - Notebook Dataplane",
     "Senior Forward Deployed Engineer (Retail)",
     "Senior Engineering Manager - Managed Tables",
-    "AI Engineer - Forward Deployed Engineering (AI FDE)"
+    "AI Engineer - Forward Deployed Engineering (AI FDE)",
+    "Sr. Forward Deployed Engineer (Financial Services)"
    ],
    "status": "rejected 2026-09-30 (Staff Software Engineer): after review, decided not to move forward with application; rejected 2026-12-08 (Senior Forward Deployed Engineer (Retail)): Databricks Recruiting email 12:31 PM PT: not moving forward; rejected 2026-12-16 (AI Engineer - Forward Deployed): application update: decided not to move forward",
    "rejected": true
