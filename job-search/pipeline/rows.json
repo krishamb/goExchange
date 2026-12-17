@@ -67183,5 +67183,29 @@
   "id": "6aaa8ac3d3e4",
   "added": "2026-12-17T00:36:54Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "wellfound",
+  "company": "Spokeo",
+  "title": "Data Engineering Manager",
+  "url": "https://wellfound.com/jobs/5164888-data-engineering-manager",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (wellfound); Remote (US): Spokeo is remote-first and hires in AZ, CA, CO, FL, GA, KY, MD, MI, MO, NJ, NV, NC, PA, SC, SD, TX, VA, WA, WY (California included); listing city Pasadena, CA; $172K - $206K. Part B (engineering leadership outside finance / crypto / AI): Spokeo is a consumer people-search / public-records platform. Reports to the Director of Data Engineering; leads a team of data engineers building the AWS analytics platform (PySpark / EMR, Airflow, data lake / warehouse); asks 7+ years in data engineering and 2+ years managing data-engineering teams. Posted on Wellfound only (Spokeo's own posting; no Greenhouse / Ashby / Lever board found; Lever 'spokeo' answered 404), datePosted 2026-12-03T00:55Z (JSON-LD); the Wellfound listing id fits a new December posting. Apply through Wellfound (the applicant's own signed-in account / Wellfound Click Run). LinkedIn applicant count not checked (no LinkedIn requests). Source: cpplead lane 20261217a (C++ + leadership outside finance/crypto/AI).",
+  "id": "474ceeb00b81",
+  "added": "2026-12-17T01:05:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "wellfound",
+  "company": "Benjamin",
+  "title": "VP, Product",
+  "url": "https://wellfound.com/jobs/5325290-vp-product",
+  "apply_url": "",
+  "note": "Posted 2026-12-10 (wellfound); Remote (US; NYC listed); not stated. Wellfound only (cpplead lane 20261217a held list): consumer cash-rewards fintech; apply through your Wellfound account. Source: cpplead lane 20261217a (C++ + leadership outside finance/crypto/AI).",
+  "id": "e105ef450461",
+  "added": "2026-12-17T01:05:34Z",
+  "sent": []
  }
 ]

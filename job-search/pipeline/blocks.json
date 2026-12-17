@@ -1537,10 +1537,10 @@
   "note": "startups lane 20261216e: 429 on https://www.ycombinator.com/companies/agave/jobs (one-hour pause)"
  },
  "jpmc.fa.oraclecloud.com": {
-  "until": 1797469144.8340106,
+  "until": 1797472836.9828947,
   "code": 302,
-  "at": "2026-12-16T23:59:04Z",
-  "note": "lead3 lane 20261216r: the public recruitingCEJobRequisitions API answered 302 with no Location header twice (likely a bot block; it answered 200 to the banks lane at 07:56Z) - one-hour pause"
+  "at": "2026-12-17T01:00:36Z",
+  "note": "mded lane 20261217c: 302 on https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations,requis (one-hour pause) redirect with no Location (bot block)"
  },
  "ai-jobs.net": {
   "until": 1797470267.3839085,
@@ -1559,5 +1559,17 @@
   "code": 406,
   "at": "2026-12-17T00:46:26Z",
   "note": "mded lane 20261217c: 406 on https://apply.deloitte.com/careers/sitemap_index.xml (one-hour pause)"
+ },
+ "jobs.dayforcehcm.com": {
+  "until": 1797472890.2082064,
+  "code": 403,
+  "at": "2026-12-17T01:01:30Z",
+  "note": "charterA lane 20261217d: 403 on https://jobs.dayforcehcm.com/api/geo/ibgllc/jobposting/search (one-hour pause)"
+ },
+ "www.remotefront.com": {
+  "until": 1797472995.4872856,
+  "code": 429,
+  "at": "2026-12-17T01:03:15Z",
+  "note": "charterB lane 20261217e: 429 on https://www.remotefront.com/companies/Avant (one-hour pause)"
  }
 }
