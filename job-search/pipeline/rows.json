@@ -69413,5 +69413,41 @@
   "id": "a4e7947c0943",
   "added": "2026-12-17T15:46:06Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Etched",
+  "title": "Head of Performance Benchmarking",
+  "url": "https://jobs.ashbyhq.com/Etched/356c6ae0-d591-48a2-adf4-05f271b64937",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/356c6ae0-d591-48a2-adf4-05f271b64937/application",
+  "note": "Posted 2026-12-15 (ashby); San Jose, CA (on-site, Santana Row; fully in-person team); not stated. Posted 2026-12-15 (Etched's Ashby publishedAt, saved main-session sweep a1217h). Etched (transformer inference ASICs; on the applicant's AI-infrastructure company list) Head of Performance Benchmarking: hands-on technical lead of a team of kernel and performance engineers; owns large-scale inference benchmarking (every model on Etched hardware, reproducible results), agent-driven kernel optimization, the metrics Etched publishes (tokens/s per user, TTFT, cost per million tokens) and public benchmarks (MLPerf Inference, SemiAnalysis InferenceX, Artificial Analysis); also leads silicon performance characterization and explains results to customers. Must-haves: built / ran inference benchmarks and tuned inference stacks or kernels while leading engineers. Software-side performance leadership (not hardware performance modeling, which the chip rule leaves out). The hourly sweep's title filter dropped it (no engineering word in the title). Etched: 1 earlier application, 2 listed roles (Head of Inference Performance Visibility, Infrastructure Software Engineer). Found on jobs.primary.vc, jobs.somacap.com and jobs.stripes.co (Getro). Source: VC lane 2026-12-17g. Source: vc lane 20261217g.",
+  "id": "94f4f095f0fc",
+  "added": "2026-12-17T16:16:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "recruiterflow",
+  "company": "Nile",
+  "title": "Vice President of Engineering, Distributed Systems",
+  "url": "https://recruiterflow.com/nile/jobs/174",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (recruiterflow); Santa Clara, CA (on-site); not stated. Posted 2026-12-15 (the employer's Recruiterflow posting, JSON-LD datePosted; employer Nile Global Inc). Nile (cloud-managed enterprise network-as-a-service, Zero Trust campus networking) VP of Engineering, Distributed Systems: leads the teams building the cloud control plane (scalable distributed systems on AWS / GCP, provisioning, configuration and policy services), cloud security software and enterprise identity integrations (Entra ID, Okta, SAML / SCIM, RADIUS / 802.1X); 18+ years of software engineering with 10+ years of engineering leadership asked. Getro shows no location for it, so the getro.py pass dropped it on location; the employer page says on-site Santa Clara. No prior application. Found on jobs.8vc.com (Getro, query \"president\"). Source: VC lane 2026-12-17g. Source: vc lane 20261217g.",
+  "id": "db4e14693283",
+  "added": "2026-12-17T16:16:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "deel",
+  "company": "Dfns",
+  "title": "Principal Infrastructure Engineer, US",
+  "url": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (deel); Remote US (remote-first; New York office available); $300,000 - $400,000 base. Posted 2026-12-16 (the employer's Deel job page, JSON-LD datePosted 2026-12-16T21:57Z). Dfns (crypto: digital-asset wallet / custody infrastructure for banks and fintechs; Paris HQ, offices incl. New York) Principal Infrastructure Engineer, reports to the CTO: owns AWS infrastructure, Kubernetes, Terraform / CI-CD, Datadog observability and on-call, AWS Nitro Enclaves for key signing, SOC 2 / ISO 27001 controls. Infrastructure-platform scope with DevOps-style duties (title is not SRE / DevOps). Hiring steps include personality / cognitive assessments and a take-home (applicant's). No prior application. Found on jobs.techstars.com (Getro). Source: VC lane 2026-12-17g. Source: vc lane 20261217g.",
+  "id": "6585a428eb11",
+  "added": "2026-12-17T16:16:06Z",
+  "sent": []
  }
 ]
