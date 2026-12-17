@@ -39,9 +39,10 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797355793.6965733,
+  "until": 1797498394.701528,
   "code": 403,
-  "at": "2026-12-15T16:29:53Z"
+  "at": "2026-12-17T08:06:34Z",
+  "why": "resolve lane 1 20261217a: 403 on himalayas.app/companies/momentive-software/jobs/senior-product-manager (one request)"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -49,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797468825.8696368,
+  "until": 1797498156.0845718,
+  "why": "429 on the public Workable widget API (lawnstarter) from resolver lane 4, 2026-12-17 08:03Z",
   "code": 429,
-  "at": "2026-12-16T23:53:45Z",
-  "note": "legal20 lane 20261216q: 429 on https://apply.workable.com/api/v1/widget/accounts/luminance-1 (one-hour pause)"
+  "at": "2026-12-17T08:02:36Z"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -132,9 +133,10 @@
   "note": "careers/open-roles refused a one-off lookup (Rippling Fintech AI lead)"
  },
  "weworkremotely.com": {
-  "until": 1796666504.0136735,
-  "code": 503,
-  "at": "2026-12-06T18:01:44Z"
+  "until": 1797498328.3280287,
+  "code": 403,
+  "at": "2026-12-17T08:05:28Z",
+  "why": "resolve lane 1 20261217a: 403 on weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1 (one request, apply-link lookup)"
  },
  "builtin.com": {
   "until": 1797279933.0055718,
@@ -247,18 +249,16 @@
   "note": "li_lead lane 20261208 (LinkedIn leadership rows): bot check on https://jobs.marathonpetroleum.com/search/?createNewAlert=false&q=Product+Engineering+Director (MPC careers search)"
  },
  "www.guidewire.com": {
-  "until": 1797279933.0055718,
+  "until": 1797498732.0508022,
+  "why": "second 429 (careers.guidewire.com redirected to www.guidewire.com/about/careers), resolver lane 4, 2026-12-17 08:17Z; first 429 08:04Z on /about/careers/jobs.md",
   "code": 429,
-  "at": "2026-12-14T04:19:46Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 429 on https://careers.guidewire.com/jobs?keywords=HazardHub",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T08:12:12Z"
  },
  "www.therealreal.com": {
-  "until": 1797279933.0055718,
+  "until": 1797498354.4248552,
+  "why": "403 on https://www.therealreal.com/careers (one request, resolver lane 4, 2026-12-17 08:09Z)",
   "code": 403,
-  "at": "2026-12-14T04:23:23Z",
-  "note": "resolve lane 4 20261214b (Built In rows -> employer postings): 403 on https://www.therealreal.com/careers",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T08:05:54Z"
  },
  "therealreal.com": {
   "until": 1796805323.3476737,
@@ -267,10 +267,10 @@
   "by": "research lane (ext_apply) 2026-12-08"
  },
  "apply.careers.microsoft.com": {
-  "until": 1797235582.4949543,
-  "code": 429,
-  "at": "2026-12-13T08:06:22Z",
-  "note": "product lane 20261213a (product / leadership roles): 429 on https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=product%20manager&location=San%20Francisco%2C%20California%2C%20United%20States&s"
+  "until": 1797498595.9283614,
+  "why": "403 'Not authorized for PCSX' on the public jobs API (one request, resolver lane 4, 2026-12-17 08:12Z)",
+  "code": 403,
+  "at": "2026-12-17T08:09:55Z"
  },
  "search-careers.gm.com": {
   "until": 1797279933.0055718,
@@ -298,11 +298,10 @@
   "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  },
  "careers.servicenow.com": {
-  "until": 1797279933.0055718,
+  "until": 1797498299.0280318,
   "code": 403,
-  "at": "2026-12-14T04:08:50Z",
-  "note": "resolver lane 5 20261214b: 403 on https://careers.servicenow.com/jobs/?search=Staff+Machine+Learning+Engineer",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T08:04:59Z",
+  "why": "resolve lane 1 20261217a: 403 on careers.servicenow.com/jobs/jbr0005002/... (one request, Sr Dir Inbound Product Mgmt lookup)"
  },
  "www.coupang.jobs": {
   "until": 1796880307.2451522,
@@ -353,10 +352,10 @@
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  },
  "explore.jobs.netflix.net": {
-  "until": 1797451439.659439,
+  "until": 1797498170.3065124,
   "code": 429,
-  "at": "2026-12-16T19:03:59Z",
-  "note": "refused the leadership lane 20261216d (extras.py)"
+  "at": "2026-12-17T08:02:50Z",
+  "note": "resolver lane 3 20261217a: 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs (one-hour pause)"
  },
  "careers.qualcomm.com": {
   "until": 1797470572.4364932,
@@ -732,11 +731,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.centene.com": {
-  "until": 1797279933.0055718,
+  "until": 1797497889.6006265,
   "code": 403,
-  "at": "2026-12-14T04:10:13Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://jobs.centene.com/us/en/search-results?keywords=Vice%20President%20Engineering%20Member%20Management",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T07:58:09Z",
+  "note": "resolver lane 3 20261217a: 403 Cloudflare challenge on https://jobs.centene.com/us/en/search-results (one-hour pause)"
  },
  "www.uber.com": {
   "until": 1797279933.0055718,
@@ -788,10 +786,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797452432.807422,
+  "until": 1797498127.812341,
   "code": 429,
-  "at": "2026-12-16T19:20:32Z",
-  "note": "builtin lane 20261216d: 429 on https://www.tempus.com/careers"
+  "at": "2026-12-17T08:02:07Z",
+  "why": "resolve lane 1 20261217a: 429 on https://www.tempus.com/careers/ (one request, Director, Product, Agentic R&D lookup)"
  },
  "www.r1rcm.com": {
   "until": 1797303896.922618,
@@ -812,11 +810,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "jobs.circana.com": {
-  "until": 1797279933.0055718,
+  "until": 1797497995.14571,
   "code": 403,
-  "at": "2026-12-14T04:18:23Z",
-  "note": "resolver lane 2 20261214b: 403 on https://jobs.circana.com/api/apply/v2/jobs?domain=circana.com&query=Senior%20Director%20Software%20Engineering",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T07:59:55Z",
+  "why": "resolver lane 2 20261217a: 403 on the jobs.circana.com /api/apply/v2/jobs search (one-hour pause)"
  },
  "www.niche.com": {
   "until": 1797279933.0055718,
@@ -847,11 +844,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "careers.micron.com": {
-  "until": 1797279933.0055718,
+  "until": 1797498044.3069098,
   "code": 403,
-  "at": "2026-12-14T04:19:45Z",
-  "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.micron.com/api/apply/v2/jobs?domain=micron.com&query=ITP%20AI%20Data%20Platform&num=10",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-17T08:00:44Z",
+  "why": "resolve lane 1 20261217a: 403 on careers.micron.com/api/apply/v2/jobs (one request, Senior Director ITP AI Data Platform lookup)"
  },
  "careers.leidos.com": {
   "until": 1797279933.0055718,
@@ -1561,10 +1557,10 @@
   "note": "mded lane 20261217c: 406 on https://apply.deloitte.com/careers/sitemap_index.xml (one-hour pause)"
  },
  "jobs.dayforcehcm.com": {
-  "until": 1797472890.2082064,
+  "until": 1797498610.9980955,
   "code": 403,
-  "at": "2026-12-17T01:01:30Z",
-  "note": "charterA lane 20261217d: 403 on https://jobs.dayforcehcm.com/api/geo/ibgllc/jobposting/search (one-hour pause)"
+  "at": "2026-12-17T08:10:10Z",
+  "why": "resolver lane 2 20261217a: 403 on POST jobs.dayforcehcm.com/api/geo/allianthcm/jobposting/search (one-hour pause)"
  },
  "www.remotefront.com": {
   "until": 1797472995.4872856,
@@ -1579,5 +1575,77 @@
  "akamai.wd1.myworkdayjobs.com": {
   "until": 1797497373.0237584,
   "why": "429 again on a single Workday job search 2026-12-17 07:49Z (second time tonight)"
+ },
+ "www.pfizer.com": {
+  "until": 1797498038.8285067,
+  "code": 403,
+  "at": "2026-12-17T08:00:38Z",
+  "why": "resolver lane 2 20261217a: 403 on a www.pfizer.com/about/careers/job page (one-hour pause)"
+ },
+ "corporate.thryv.com": {
+  "until": 1797498331.7117872,
+  "why": "403 on https://corporate.thryv.com/careers/ (one request, resolver lane 4, 2026-12-17 08:07Z)",
+  "code": 403,
+  "at": "2026-12-17T08:05:31Z"
+ },
+ "circana.eightfold.ai": {
+  "until": 1797498389.9905865,
+  "code": 403,
+  "at": "2026-12-17T08:06:29Z",
+  "note": "resolver lane 3 20261217a: 403 on https://circana.eightfold.ai/api/apply/v2/jobs (one-hour pause)"
+ },
+ "kinomatic.com": {
+  "until": 1797498429.6665125,
+  "code": 403,
+  "at": "2026-12-17T08:07:09Z",
+  "note": "resolver lane 3 20261217a: 403 on https://kinomatic.com/careers/ (one-hour pause)"
+ },
+ "www.kele.com": {
+  "until": 1797498429.6847048,
+  "code": 403,
+  "at": "2026-12-17T08:07:09Z",
+  "note": "resolver lane 3 20261217a: 403 on https://www.kele.com/careers (one-hour pause)"
+ },
+ "www.sparklight.com": {
+  "until": 1797498483.7823844,
+  "code": 429,
+  "at": "2026-12-17T08:08:03Z",
+  "why": "resolver lane 2 20261217a: 429 on www.sparklight.com (cableone.net/careers redirects there) (one-hour pause)"
+ },
+ "visa.wd5.myworkdayjobs.com": {
+  "until": 1797498519.9412515,
+  "code": 429,
+  "at": "2026-12-17T08:08:39Z",
+  "why": "resolver lane 2 20261217a: corporate.visa.com/en/jobs redirected (curl followed) to visa.wd5.myworkdayjobs.com/Visa?q=..., which answered 429 (one-hour pause; one request)"
+ },
+ "longbridge.com": {
+  "until": 1797498601.8539035,
+  "code": 403,
+  "at": "2026-12-17T08:10:01Z",
+  "why": "resolve lane 1 20261217a: 403 on https://longbridge.com/careers (one request, Senior Backend Engineer Trading System lookup)"
+ },
+ "hummingbird.healthcare": {
+  "until": 1797498630.1312969,
+  "why": "403 on https://hummingbird.healthcare/careers (one probe, resolver lane 4, 2026-12-17 08:14Z)",
+  "code": 403,
+  "at": "2026-12-17T08:10:30Z"
+ },
+ "careers.progleasing.com": {
+  "until": 1797498674.5134373,
+  "why": "503 on https://careers.progleasing.com/ (one probe, resolver lane 4, 2026-12-17 08:15Z)",
+  "code": 503,
+  "at": "2026-12-17T08:11:14Z"
+ },
+ "www.progholdings.com": {
+  "until": 1797498696.4246886,
+  "code": 403,
+  "at": "2026-12-17T08:11:36Z",
+  "note": "resolver lane 3 20261217a: 403 on https://www.progholdings.com/careers (one-hour pause)"
+ },
+ "careers.guidewire.com": {
+  "until": 1797498732.0730925,
+  "why": "redirects to www.guidewire.com/about/careers, which answered 429 (resolver lane 4, 2026-12-17 08:17Z)",
+  "code": 429,
+  "at": "2026-12-17T08:12:12Z"
  }
 }

@@ -1029,9 +1029,10 @@
     "2026-09-29",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-16"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Staff Engineer",
     "Head of People AI & Automation",
@@ -1040,7 +1041,8 @@
     "Staff Platform Engineer, Core Cloud Platform",
     "Principal Software Engineer \u2013 Platform Engineering",
     "Principal Cloud DX Software Engineer (CI/CD)",
-    "Senior Engineering Manager, AI"
+    "Senior Engineering Manager, AI",
+    "Director of Engineering, Excel/Plugins"
    ],
    "status": "rejected 2026-12-07 (Head of People AI & Automation): moving forward with other candidates"
   },
@@ -22368,7 +22370,7 @@
     "2026-10-13",
     "2026-12-16"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Sr. Machine Learning Engineer",
     "Principal Engineer, Enterprise AI \u2014 Technical Fellow Office",
@@ -22377,7 +22379,8 @@
     "Senior Machine Learning Engineer, Unity AI",
     "Staff Machine Learning Engineer - Game AI",
     "Senior Software Engineer, Data & ML",
-    "Senior Machine Learning Engineer, Game AI"
+    "Senior Machine Learning Engineer, Game AI",
+    "Sr. Data Engineer"
    ]
   },
   "unitytechnologies": {
@@ -34931,6 +34934,26 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer"
+   ]
+  },
+  "westerndigital": {
+   "name": "Western Digital",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Director, AI Platforms"
+   ]
+  },
+  "crateandbarrel": {
+   "name": "Crate and Barrel",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, Developer Platform"
    ]
   }
  }
