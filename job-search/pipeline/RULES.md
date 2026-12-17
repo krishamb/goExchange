@@ -996,3 +996,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     hardware / FPGA, robotics, automotive, avionics, clearance, gameplay and mobile C++ stay out.
   * Lane "cpplead" (SC/lanes/BRIEF_20261217a_cpplead.md): C++ everywhere + engineering leadership outside finance / crypto / AI
     (lane "lead3" covers finance / crypto / AI leadership).
+- 2026-12-16 ~4:45 PM PT (applicant): "Separate Agent go after Executive Director, Managing Director Roles with Bank, Accenture,
+  Deloitte, Big 4".
+  * Executive Director / Managing Director roles in technology practices (engineering, platform, architecture, AI / ML, data,
+    cloud, digital assets, payments technology, product) count at banks and at Accenture, Deloitte, PwC, EY and KPMG: the
+    consulting exclusion is lifted for these five firms' MD / ED roles only (audit, tax, assurance, deal advisory, pure risk /
+    compliance and sales roles stay out). Locations: New York (hybrid or on-site), Bay Area, remote US.
+  * Lane "mded" (SC/lanes/BRIEF_20261217c_mded.md). Note harvest.py STAFF still drops Accenture / Deloitte in the sweeps.
