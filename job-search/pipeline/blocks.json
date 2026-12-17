@@ -861,10 +861,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "job-boards.greenhouse.io": {
-  "until": 1797367483.1112995,
-  "code": 406,
-  "at": "2026-12-15T19:44:43Z",
-  "note": "moved-boards lane 20261215: 406 on https://job-boards.greenhouse.io/venncity (one-hour pause)"
+  "until": 1797473433.5867712,
+  "code": 403,
+  "at": "2026-12-17T01:10:33Z",
+  "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
   "until": 1797470848.19253,

@@ -4863,11 +4863,12 @@
   "title": "Director of Product, Financial Platform",
   "url": "https://jobs.ashbyhq.com/dave/f6331ba3-e7f6-4586-b3bd-def479580bec",
   "apply_url": "https://jobs.ashbyhq.com/dave/f6331ba3-e7f6-4586-b3bd-def479580bec/application",
-  "note": "Posted 2026-11-04 (ashby); remote, United States; $239K \u2013 $309K \u2022 Offers Equity \u2022 Offers Bonus.  Source: Ashby / Lever boards, posted 15-30 days ago (applicant approved a 30-day window 2026-11-30).",
+  "note": "Posted 2026-11-04 (ashby); remote, United States; $239K \u2013 $309K \u2022 Offers Equity \u2022 Offers Bonus.  Source: Ashby / Lever boards, posted 15-30 days ago (applicant approved a 30-day window 2026-11-30). | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "6c13fd359dcc",
   "added": "2026-11-30T21:15:15Z",
-  "sent": [],
-  "dropped": "2026-11-30 review before the Click Run: product"
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
  },
  {
   "route": "one_click",
@@ -8652,11 +8653,12 @@
   "company": "Bastion",
   "title": "Senior Software Engineer",
   "url": "https://jobs.ashbyhq.com/Bastion/1a867ca6-3142-4ba1-91c6-8877e76c7a76",
-  "note": "60-day review Dec 1",
-  "dropped": "NYC hybrid (SoHo office)",
+  "note": "60-day review Dec 1 | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "4f89ac536c40",
   "added": "2026-12-01T23:21:48Z",
-  "sent": [],
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ],
   "apply_url": ""
  },
  {
@@ -22661,7 +22663,7 @@
   "apply_url": ""
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "greenhouse",
   "company": "SoFi",
   "title": "Principal Software Engineer, Cloud Networking Platform",
@@ -22670,18 +22672,17 @@
   "pay": "",
   "posted": "2026-10-30",
   "level": "staff",
-  "note": "SoFi (bank): Bay Area on-site option (SF / Seattle / Cottonwood Heights). Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself",
+  "note": "SoFi (bank): Bay Area on-site option (SF / Seattle / Cottonwood Heights). Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "d9190d445796",
   "added": "2026-12-04T01:03:39Z",
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": "",
-  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-30)"
+  "apply_url": ""
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "greenhouse",
   "company": "SoFi",
   "title": "Staff Software Engineer, AI Developer Experience",
@@ -22690,18 +22691,17 @@
   "pay": "",
   "posted": "2026-10-30",
   "level": "staff",
-  "note": "SoFi (bank): SF / Seattle. Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself",
+  "note": "SoFi (bank): SF / Seattle. Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "aef223ca4ac7",
   "added": "2026-12-04T01:03:39Z",
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": "",
-  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-30)"
+  "apply_url": ""
  },
  {
-  "route": "apply_myself",
+  "route": "bot_hold",
   "ats": "greenhouse",
   "company": "SoFi",
   "title": "Principal Software Engineer, Data Platform \u2014 Data Trust & AI Context",
@@ -22710,15 +22710,14 @@
   "pay": "",
   "posted": "2026-10-23",
   "level": "staff",
-  "note": "SoFi (bank): SF / Seattle / Cottonwood Heights. Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself",
+  "note": "SoFi (bank): SF / Seattle / Cottonwood Heights. Getro board jobs.uluventures.com; SoFi form: fraud-review consent and FINRA-license questions - answer yourself | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "7816e4d8d7b9",
   "added": "2026-12-04T01:03:39Z",
   "sent": [
    "2026-12-04T01:04:06Z",
    "2026-12-04T05:00:50Z"
   ],
-  "apply_url": "",
-  "dropped": "fresh-list check 2026-12-04: employer posting date before 2026-11-04 (Greenhouse first published 2026-10-23)"
+  "apply_url": ""
  },
  {
   "route": "apply_myself",
@@ -37280,7 +37279,7 @@
   "title": "Engineering Manager, Web Automation & Open Banking Infrastructure",
   "url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
   "apply_url": "https://builtin.com/job/engineering-manager-web-automation-open-banking-infrastructure/12975010",
-  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg.",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "e00a7c788f8d",
   "added": "2026-12-08T15:39:27Z",
   "sent": [
@@ -37290,8 +37289,7 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ],
-  "dropped": "2026-12-14T04:27Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://zero-hash.breezy.hr/p/0316a5d4e2bd-engineering-manager-web-automation-open-banking-infrastructure)"
+  ]
  },
  {
   "route": "apply_myself",
@@ -37300,7 +37298,7 @@
   "title": "Senior Software Engineer, Fiat Payments & Banking Infrastructure",
   "url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
   "apply_url": "https://builtin.com/job/senior-software-engineer-fiat-payments-banking-infrastructure/12975018",
-  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg.",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); pay not stated. Zero Hash (crypto / payments infrastructure; remote role). Zero Hash: 1 earlier application (Senior Blockchain Engineer). Source: hourly Built In run bi1208cg. | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "id": "56348fb3ffec",
   "added": "2026-12-08T15:39:27Z",
   "sent": [
@@ -37310,8 +37308,7 @@
    "2026-12-11T05:05:00Z",
    "2026-12-12T05:06:33Z",
    "2026-12-13T05:03:57Z"
-  ],
-  "dropped": "2026-12-14T04:27Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://zero-hash.breezy.hr/p/00c0277fc9d2-senior-software-engineer-fiat-payments-banking-infrastructure)"
+  ]
  },
  {
   "route": "apply_myself",
@@ -41919,13 +41916,14 @@
   "workplace": "new york hybrid",
   "pay": "$204K \u2013 $280K \u2022 Offers Equity",
   "posted": "2026-11-12",
-  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09).",
+  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "route": "one_click",
   "apply_url": "https://jobs.ashbyhq.com/ramp/415997bf-a1c2-472d-ad54-04bd0d95259b/application",
-  "dropped": "posted 2026-11-12, outside the 14-day window",
   "id": "55032744c502",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
  },
  {
   "company": "rain",
@@ -41970,13 +41968,14 @@
   "workplace": "new york hybrid",
   "pay": "$204K \u2013 $280K \u2022 Offers Equity",
   "posted": "2026-11-10",
-  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09).",
+  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "route": "one_click",
   "apply_url": "https://jobs.ashbyhq.com/ramp/8101bdeb-69ff-4797-838b-7344842b85a4/application",
-  "dropped": "posted 2026-11-10, outside the 14-day window",
   "id": "c19688923da0",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
  },
  {
   "company": "ramp",
@@ -41987,13 +41986,14 @@
   "workplace": "new york hybrid",
   "pay": "$204K \u2013 $280K \u2022 Offers Equity",
   "posted": "2026-11-10",
-  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09).",
+  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09). | Revived 2026-12-17: applicant-named bank-charter list (any posting age).",
   "route": "one_click",
   "apply_url": "https://jobs.ashbyhq.com/ramp/26855617-1697-4fd2-8c33-a5fb11fc4c77/application",
-  "dropped": "posted 2026-11-10, outside the 14-day window",
   "id": "b0f88fa4ff2a",
   "added": "2026-12-10T01:55:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
  },
  {
   "route": "one_click",
@@ -53295,17 +53295,16 @@
   "dropped": "2026-12-14T04:27Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://jobs.lever.co/patch/7ccc9ab9-ddcf-49ef-97d8-359eef4ed1f8)"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Payoneer",
   "title": "Head of Product, PAYO Digital Bank - Stablecoin",
-  "url": "https://builtin.com/job/head-product-payo-digital-bank-stablecoin/12961018",
-  "apply_url": "",
-  "note": "Posted 2026-12-08 (builtin); Remote (US); $220,000 - $320,000. Posted 2026-12-08 (Built In). Built In card 12961018 (hybrid product-management expert-leader listing (14-day)). Head of Product for Payoneer's digital bank / stablecoin product; remote US; 10+ yrs PM incl. 5+ in payments / banking / digital assets. Employer board known in boards.json: greenhouse payoneer (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "url": "https://job-boards.greenhouse.io/payoneer/jobs/8210296",
+  "apply_url": "https://job-boards.greenhouse.io/payoneer/jobs/8210296",
+  "note": "Posted 2026-12-08 (builtin); Remote (US); $220,000 - $320,000. Posted 2026-12-08 (Built In). Built In card 12961018 (hybrid product-management expert-leader listing (14-day)). Head of Product for Payoneer's digital bank / stablecoin product; remote US; 10+ yrs PM incl. 5+ in payments / banking / digital assets. Employer board known in boards.json: greenhouse payoneer (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | Revived 2026-12-17: live on Payoneer's Greenhouse board in the 12-16 23:34Z sweep (charterA lane); applicant-named bank-charter list.",
   "id": "623255137680",
   "added": "2026-12-13T08:50:09Z",
-  "sent": [],
-  "dropped": "2026-12-14T04:06Z: not on Payoneer's Greenhouse board in the 2026-12-14 03:30Z sweep: closed"
+  "sent": []
  },
  {
   "route": "apply_myself",
@@ -67207,5 +67206,699 @@
   "id": "e105ef450461",
   "added": "2026-12-17T01:05:34Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "corgi.insure (own careers site)",
+  "company": "Corgi",
+  "title": "Head of Compute",
+  "url": "https://www.corgi.insure/careers/head-of-compute-ditvll",
+  "apply_url": "",
+  "note": "Posted 2026-10-20 (corgi.insure (own careers site)); San Francisco, CA / New York, NY / Chicago, IL (on-site); $175,000 - $275,000. Engineering department; leads compute economics and solution design for Corgi's new financial products for AI-compute owners/operators (GPU fleets A100-B300, datacenter, TCO; 12+ yrs, 5+ leading teams). Corgi (YC S24 insurer) filed for Corgi Bank, N.A. (OCC, Nov 2026). Bay Area on-site counts; NY on-site counts as leadership. JSON-LD datePosted. Apply form on the Corgi page (no ATS bot). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "12ec023ed850",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dave",
+  "title": "Sr. Director of Product, ExtraCash",
+  "url": "https://jobs.ashbyhq.com/dave/23b08e56-0cfa-4264-94b8-2bf99bd59193",
+  "apply_url": "https://jobs.ashbyhq.com/dave/23b08e56-0cfa-4264-94b8-2bf99bd59193/application",
+  "note": "Posted 2026-09-29 (ashby); United States (Remote); $266K \u2013 $355K \u2022 Offers Equity \u2022 Offers Bonus. Remote US; 10+ yrs PM asked; Dave (neobank, ExtraCash advances). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "cdb4899e8148",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Upgrade",
+  "title": "Director, Product Management - Fraud",
+  "url": "https://jobs.ashbyhq.com/upgrade/6f27928e-d68a-4fa8-a7f3-1cc648704cb1",
+  "apply_url": "https://jobs.ashbyhq.com/upgrade/6f27928e-d68a-4fa8-a7f3-1cc648704cb1/application",
+  "note": "Posted 2026-10-13 (ashby); San Francisco, CA (hybrid, Tue/Thu on site); $220,000 - $240,000 (posting text; Ashby compensation field empty). SF hybrid (on-site Tue/Thu); pay in posting text $220,000-$240,000; 10+ yrs. Upgrade's open roles moved from Greenhouse (board upgrade now empty) to Ashby org 'upgrade' (new board). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "3fe8b2ff9b07",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Director of Product, Machine Learning & Decisioning Platforms",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/8189183",
+  "apply_url": "",
+  "note": "Posted 2026-09-16 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. Upstart (AI lending; Upstart Bank N.A. conditionally approved). Greenhouse board 'upstart' (careers.upstart.com gh_jid link). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "63c0bb33f3f3",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "SoFi",
+  "title": "Software Engineering Manager, AI Platform Engineering",
+  "url": "https://job-boards.greenhouse.io/sofi/jobs/8089614003",
+  "apply_url": "",
+  "note": "Posted 2026-10-30 (greenhouse); CA - San Francisco; WA - Seattle; not in the saved sweep text (cut at 6,000 chars). M3 manager of SoFi's Prism team (internal AI platform for knowledge work); SF / Seattle. SoFi is a national bank (financial-institution rule: Bay Area OK). SoFi forms can ask about FINRA licenses (RULES 2026-12-05: bot may stop there). SoFi reaches 10 with this lane's 3 rows (3 applied + 4 listed, gates.allow cap formula). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "ddc7f6801112",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Senior Engineering Manager - Machine Learning Data Enablement",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/8224520",
+  "apply_url": "",
+  "note": "Posted 2026-09-22 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "3d55de0dfdef",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Sr. Manager, Software Engineering - Machine Learning Simulations",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/8191188",
+  "apply_url": "",
+  "note": "Posted 2026-09-10 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "5c6f8babc936",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ramp",
+  "title": "Software Engineer, Tech Lead, Travel",
+  "url": "https://jobs.ashbyhq.com/ramp/3c43dea1-3cd7-45ab-96f1-4054cfa875ff",
+  "apply_url": "https://jobs.ashbyhq.com/ramp/3c43dea1-3cd7-45ab-96f1-4054cfa875ff/application",
+  "note": "Posted 2026-09-22 (ashby); New York, NY (HQ) (Hybrid); $275K \u2013 $400K \u2022 Offers Equity. NY HQ hybrid; Ramp fintech (NY hybrid counts at any senior level). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "81e0ec2c7c7c",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "kula",
+  "company": "Varo Bank",
+  "title": "Lead Product Manager, Lending",
+  "url": "https://careers.kula.ai/varo-money/33852-lead-product-manager-lending",
+  "apply_url": "",
+  "note": "Posted 2026-04-29 (kula); Remote (United States); $160,000 - $220,000. Varo Bank's board is Kula (careers.kula.ai/varo-money, linked from apply.varomoney.com/careers); 8-10+ yrs PM, 4+ in consumer lending / fintech. JSON-LD datePosted. No bot for Kula. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "23fbdddcfc62",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "kula",
+  "company": "Varo Bank",
+  "title": "Staff Software Engineer, Backend",
+  "url": "https://careers.kula.ai/varo-money/70056-staff-software-engineer-backend",
+  "apply_url": "",
+  "note": "Posted 2026-12-03 (kula); Remote (US; Charlotte NC / New York / San Francisco / Salt Lake City listed); $150,000 - $200,000. 10+ yrs asked. Varo Bank (national bank: financial-institution rule, remote OK). JSON-LD datePosted. No bot for Kula. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "4fe641676bcc",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "SoFi",
+  "title": "Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/sofi/jobs/8008432003",
+  "apply_url": "",
+  "note": "Posted 2026-09-29 (greenhouse); CA - San Francisco; NY - New York City; WA - Seattle; not in the saved sweep text (cut at 6,000 chars). SF / NYC / Seattle (Bay Area counts under the bank rule); 8+ yrs. FINRA-license question possible on SoFi forms. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "21f88a86b187",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Principal Software Engineer, Core Pricing",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/8054276",
+  "apply_url": "",
+  "note": "Posted 2026-07-15 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "b2a78836de3a",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Principal Software Engineer",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/7664787",
+  "apply_url": "",
+  "note": "Posted 2026-06-15 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "cdeb6e3bbe85",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Upstart",
+  "title": "Principal Software Engineer, Capital Marketplace",
+  "url": "https://job-boards.greenhouse.io/upstart/jobs/6708637",
+  "apply_url": "",
+  "note": "Posted 2025-03-14 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs; employer date 2025-03-14 (long-open posting, still on the board in the 23:34Z sweep). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "5943c4d511b4",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Highnote",
+  "title": "Principal Software Engineer - Data Platform",
+  "url": "https://job-boards.greenhouse.io/highnote/jobs/7731358003",
+  "apply_url": "",
+  "note": "Posted 2026-05-11 (greenhouse); San Francisco, California ; $220,000-$275,000. San Francisco hybrid (in office Mon-Thu); 12+ yrs. Different role from the 'Principal Software Engineer' already applied (Highnote: 3 applied, 0 listed). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "f5808d47a999",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Upgrade",
+  "title": "Senior Product Manager, OneCard/Co-Brand",
+  "url": "https://jobs.ashbyhq.com/upgrade/4375c553-98f1-48cc-a2a2-840b2d1370b5",
+  "apply_url": "https://jobs.ashbyhq.com/upgrade/4375c553-98f1-48cc-a2a2-840b2d1370b5/application",
+  "note": "Posted 2026-11-25 (ashby); San Francisco, CA (hybrid, Tue/Thu on site); $170K \u2013 $220K. SF office, on site Tue/Thu; 5+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "651824346e1f",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "SoFi",
+  "title": "Senior Product Manager",
+  "url": "https://job-boards.greenhouse.io/sofi/jobs/8008387003",
+  "apply_url": "",
+  "note": "Posted 2026-09-29 (greenhouse); CA - San Francisco; NY - New York City; WA- Seattle; not in the saved sweep text (cut at 6,000 chars). SF / NYC / Seattle (Bay Area counts under the bank rule); 5+ yrs. FINRA-license question possible on SoFi forms. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "72ec2ca78671",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Upgrade",
+  "title": "Senior Product Manager, Home Improvement",
+  "url": "https://jobs.ashbyhq.com/upgrade/b8f617a7-c0da-4e0b-8c07-fef9b3614370",
+  "apply_url": "https://jobs.ashbyhq.com/upgrade/b8f617a7-c0da-4e0b-8c07-fef9b3614370/application",
+  "note": "Posted 2026-09-18 (ashby); San Francisco, CA (hybrid, Tue/Thu on site); $180K \u2013 $200K. SF hybrid (Tue/Thu on site); 5+ yrs; pay max exactly $200K (above the $180K floor). LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "id": "ec7f489decd0",
+  "added": "2026-12-17T01:14:12Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Galaxy",
+  "title": "Head of Market Data Development and Engineering",
+  "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6238465004",
+  "apply_url": "",
+  "note": "Posted 2026-10-29 (greenhouse); New York, NY (Galaxy HQ; workplace not stated); not stated. Galaxy Digital (financial firm): New York leadership title, so on-site or hybrid both count. Leads market-data development, delivery and engineering for digital and traditional assets across the firm (trading + technology). An older copy of the same role (London / New York, 5986338004, 2026-05-01) is also open; listed once. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "77e0b48d7752",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Fidelity Digital Assets",
+  "title": "VP, Product Strategy - Fidelity Digital Assets",
+  "url": "https://jobs.fidelity.com/en/jobs/2134385/vp-product-strategy-fidelity-digital-assets/",
+  "apply_url": "",
+  "note": "Posted 2026-10-12 (workday); Boston, MA / New York, NY (on-site, most days in office ~75-100%); $130,000 - $264,000 base. Fidelity Digital Assets (trust bank; financial-institution rule): New York leadership title on-site counts. Leads digital-asset product strategy and roadmap and manages a team; 13+ years asked. Workday-hosted (Fidelity careers req 2134385); the jobs.fidelity.com page is the link seen; choose the New York location on the form. Gate: ok (no cap / level rule this run, 0 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "57beff081dea",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Fidelity Digital Assets",
+  "title": "Director, Product Strategy - Digital Assets",
+  "url": "https://jobs.fidelity.com/en/jobs/2129977/director-product-strategy-digital-assets/",
+  "apply_url": "",
+  "note": "Posted 2026-11-20 (workday); New York, NY (on-site, most days in office ~75-100%); $110,000 - $222,000 base. Fidelity Digital Assets: owns the product lifecycle and roadmap for the institutional digital-asset business (wallet / blockchain capabilities); 7-10 years asked. Financial institution: New York Director title counts on-site. Workday-hosted (Fidelity req 2129977); jobs.fidelity.com link. Gate: ok (no cap / level rule this run, 0 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "9074c660fa97",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Galaxy",
+  "title": "Director, Head of Execution",
+  "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6238470004",
+  "apply_url": "",
+  "note": "Posted 2026-10-29 (greenhouse); New York, NY (posting location 'New York, remote'); $220,000 - $250,000 base. Galaxy Digital: leads greenfield algorithmic execution / smart-order-routing systems (low-latency trading systems, 10+ years). Director title in New York counts for a financial firm. Engineering-leadership read of a trading-technology role; drop if the applicant sees it as a trader seat. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "919dcc898556",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Block",
+  "title": "Staff Software Engineer, Cards",
+  "url": "https://job-boards.greenhouse.io/block/jobs/5196194008",
+  "apply_url": "",
+  "note": "Posted 2026-04-30 (greenhouse); Remote / Bay Area, CA (Block is remote-first; also posted for New York 5207148008); $263,600 - $395,400 (all zones). Cash App / Square Cards (debit and credit); 8-12 years asked. Live on 2026-12-17 01:09Z (Block req R0006386, posted 04/30/26). Block's postings say candidates may have up to 9 active applications in a 60-day period; the ledger has 10 Block applications since 2026-10-01 (4+ of them Dec 2-11), so Block may decline new ones as over its limit: check the 60-day count before the bot submits. Gate: ok (no cap / level rule this run, 9 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "f1e9294b2e51",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [],
+  "dropped": "2026-12-17T01:15Z: Block at its 10-per-company limit (and Block's own 9 active applications per 60 days)"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Circle",
+  "title": "Principal Product Manager - Platform",
+  "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR100370",
+  "apply_url": "",
+  "note": "Posted 2026-11-24 (workday); San Francisco (remote-first in US; 25 US locations; #LI-Remote); $197,500 - $240,833. Circle Platform team (shared services). Workday req JR100370 (Workday title 'Principal Product Manager'). 10+ years asked. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | Circle's Workday account-verification email never arrived on Dec 16, so the bot cannot finish: apply on careers.circle.com.",
+  "id": "4b35c2e2215b",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Staff/Sr Staff Software Engineer, Payment",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8209786003",
+  "apply_url": "",
+  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $268,333 - $313,055. OKX (crypto exchange; Bay Area counts at any senior level). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "0eff5b44b54d",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Staff Machine Learning Engineer \u2014 Risk & AI",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8201140003",
+  "apply_url": "",
+  "note": "Posted 2026-11-11 (greenhouse); San Jose, CA (Bay Area); not stated. ML engineering for exchange risk (fraud, scams, account takeover) in a multidisciplinary risk team. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "ecf28b0617c0",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "BitGo",
+  "title": "Principal Product Manager - Accounting Platform (Product Minded Auditor)",
+  "url": "https://job-boards.greenhouse.io/bitgo/jobs/8931374002",
+  "apply_url": "",
+  "note": "Posted 2026-11-05 (greenhouse); Palo Alto, CA (full-time on-site; Bay Area); not stated. BitGo (crypto custody infrastructure, OCC trust charter). The New York copy (8931375002) is full-time on-site, so only the Palo Alto posting is listed. Gate: ok (no cap / level rule this run, 2 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "3d1baf92eb71",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Staff Engineer, Machine Learning & Data Infrastructure",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8187581003",
+  "apply_url": "",
+  "note": "Posted 2026-11-04 (greenhouse); San Jose, CA (Bay Area); not stated. Leads architecture of ML serving / feature / data infrastructure for OKX risk and fraud systems (Databricks, Spark). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "1b87233f04b0",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "MoonPay",
+  "title": "Staff Software Engineer, Identity Platform",
+  "url": "https://jobs.lever.co/moonpay/4e6939de-53c0-4faf-93f9-b6c4c047b7d2",
+  "apply_url": "https://jobs.lever.co/moonpay/4e6939de-53c0-4faf-93f9-b6c4c047b7d2/apply",
+  "note": "Posted 2026-10-20 (lever); United States - Hybrid (MoonPay: work fully remotely or from your nearest office); not stated. Identity platform engineering (platform, not a security-only role). Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "e59ff5186854",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "MoonPay",
+  "title": "Senior/Staff Software Engineer, Developer Platform",
+  "url": "https://jobs.lever.co/moonpay/8d2db84b-1183-4165-acef-0f5e653956e3",
+  "apply_url": "https://jobs.lever.co/moonpay/8d2db84b-1183-4165-acef-0f5e653956e3/apply",
+  "note": "Posted 2026-10-20 (lever); United States - Hybrid (MoonPay: work fully remotely or from your nearest office); not stated. Developer platform for MoonPay partners (APIs, SDKs, sandboxes). Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "6a10b9e00490",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "breezy",
+  "company": "Zero Hash",
+  "title": "Core Architect & Integration Lead \u2014 Applied AI",
+  "url": "https://zero-hash.breezy.hr/p/cd390cdcd5ca-core-architect-integration-lead-applied-ai",
+  "apply_url": "",
+  "note": "Posted 2026-10-14 (Breezy datePosted; re-published 2026-12-16) (breezy); New York, NY (remote within the New York area; also Chicago / London / Amsterdam); not stated. zerohash Applied AI team: architect for signed agent mandates / authority services that move money (x402, AP2). NY remote-within-location counts for a tech-rule company. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "4cbaf2e44cde",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Circle",
+  "title": "Principal Product Manager, Wallets",
+  "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Principal-Product-Manager_JR101164",
+  "apply_url": "",
+  "note": "Posted 2026-10-13 (workday); San Francisco (remote-first in US; #LI-Remote); $197,500 - $240,833. Posting title 'Principal Product Manager' (req JR101164); the description names the Wallets product area (custodial / developer-controlled / agentic wallets). 10+ years asked. Two other Circle 'Principal Product Manager' reqs are listed below with their own areas. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | Circle's Workday account-verification email never arrived on Dec 16, so the bot cannot finish: apply on careers.circle.com.",
+  "id": "ea37bac22167",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "Senior/ Principal Product Manager, Trading(Crypto.com App)",
+  "url": "https://jobs.lever.co/crypto/35c98674-9bbc-476e-a0f9-a1c48705966a",
+  "apply_url": "https://jobs.lever.co/crypto/35c98674-9bbc-476e-a0f9-a1c48705966a/apply",
+  "note": "Posted 2026-10-09 (lever); California (hybrid; Crypto.com's California office is San Francisco) / New York / Chicago; $170,000 - $300,000. Crypto.com (exchange; financial-institution rule: Bay Area at any senior level). Apply for the California (SF) location; the New York option alone would not count for a non-leadership role. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "ba83d970523a",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "Senior/Principal Product Manager, User Onboarding & Growth (Crypto.com App)",
+  "url": "https://jobs.lever.co/crypto/f66cc817-371b-469c-8bc8-52a3f914b6ef",
+  "apply_url": "https://jobs.lever.co/crypto/f66cc817-371b-469c-8bc8-52a3f914b6ef/apply",
+  "note": "Posted 2026-10-09 (lever); California (hybrid; San Francisco office) / New York / Chicago; $170,000 - $300,000. Owns account opening, identity verification and KYC onboarding platform for the Crypto.com app. Apply for the California (SF) location. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "3cf6879ddf5d",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "MoonPay",
+  "title": "Staff Engineer, Agents",
+  "url": "https://jobs.lever.co/moonpay/1891b692-26f1-4bc0-81df-74e753b1e3a3",
+  "apply_url": "https://jobs.lever.co/moonpay/1891b692-26f1-4bc0-81df-74e753b1e3a3/apply",
+  "note": "Posted 2026-09-03 (lever); United States - Remote (time with the New York team); not stated. MoonPay PayBox (agent payments product); remote US. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "c0144e3e37b5",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Circle",
+  "title": "Distinguished Software Engineer",
+  "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Distinguished-Software-Engineer_JR100849",
+  "apply_url": "",
+  "note": "Posted 2026-04-06 (workday); San Francisco (remote-first in US; #LI-Remote); $285,000 - $352,500. Circle engineering-wide technical leader; 15+ years asked. Workday req JR100849. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | Circle's Workday account-verification email never arrived on Dec 16, so the bot cannot finish: apply on careers.circle.com.",
+  "id": "12ad891ddf89",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Block",
+  "title": "Senior Software Engineer, Developer Platform",
+  "url": "https://job-boards.greenhouse.io/block/jobs/5453094008",
+  "apply_url": "",
+  "note": "Posted 2026-10-23 (greenhouse); Remote / Bay Area, CA; $217,800 - $326,800 (zone A). Block developer platform: large automated codebase migrations with AI agents (plan-act-verify loops); 7+ years. Live on 2026-12-17 01:09Z (req R0007207). Block's postings say candidates may have up to 9 active applications in a 60-day period; the ledger has 10 Block applications since 2026-10-01 (4+ of them Dec 2-11), so Block may decline new ones as over its limit: check the 60-day count before the bot submits. Gate: ok (no cap / level rule this run, 9 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "1658cf33c0ec",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [],
+  "dropped": "2026-12-17T01:15Z: Block at its 10-per-company limit (and Block's own 9 active applications per 60 days)"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Block",
+  "title": "Senior Data Engineer, Product",
+  "url": "https://job-boards.greenhouse.io/block/jobs/5442647008",
+  "apply_url": "",
+  "note": "Posted 2026-10-08 (greenhouse); Remote / Bay Area, CA; $198,000 - $297,000 (zone A). Cash App product data engineering; 8-10 years asked. Live on 2026-12-17 01:09Z (req R0007118). Block's postings say candidates may have up to 9 active applications in a 60-day period; the ledger has 10 Block applications since 2026-10-01 (4+ of them Dec 2-11), so Block may decline new ones as over its limit: check the 60-day count before the bot submits. Gate: ok (no cap / level rule this run, 9 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "48ed8827b501",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [],
+  "dropped": "2026-12-17T01:15Z: Block at its 10-per-company limit (and Block's own 9 active applications per 60 days)"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Stripe",
+  "title": "Product Manager -FX, Bridge",
+  "url": "https://job-boards.greenhouse.io/stripe/jobs/8223723",
+  "apply_url": "",
+  "note": "Posted 2026-09-23 (greenhouse); San Francisco or New York (Stripe: at least 50% of the month in the local office); $178,600 - $268,000 base. Bridge (Stripe-owned stablecoin infrastructure; bridge.xyz 'View jobs' goes to stripe.com/jobs?tags=Bridge). FX product for Bridge; 6-10+ years PM preferred. Live 2026-12-17 01:10Z. Stripe ledger: 9 applications (near the 10-per-company limit). Gate: ok (no cap / level rule this run, 8 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "9d3109828d1f",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [],
+  "dropped": "2026-12-17T01:15Z: Stripe at 9 applications: one slot left, used for Full Stack Engineer, Bridge"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Stripe",
+  "title": "Full Stack Engineer, Bridge",
+  "url": "https://job-boards.greenhouse.io/stripe/jobs/8142764",
+  "apply_url": "",
+  "note": "Posted 2026-08-20 (greenhouse); San Francisco or New York (Stripe: at least 50% of the month in the local office); $190,400 - $285,600 base. Bridge (Stripe) full-stack engineering; minimum 6+ years of professional software engineering, so it passes the unleveled rule (Stripe's one unleveled row). Live 2026-12-17 01:10Z. Stripe ledger: 9 applications. Gate: ok (no cap / level rule this run, 8 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "153d2b7367a1",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Sr Software Engineer, Card",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
+  "apply_url": "",
+  "note": "Posted 2026-11-19 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. OKX Card (payments). Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "25c1c1f089ac",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Sr. Software Engineer, Machine Learning & Data Infrastructure",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8187582003",
+  "apply_url": "",
+  "note": "Posted 2026-11-14 (greenhouse); San Jose, CA (Bay Area); $178,888 - $268,333. ML / data infrastructure for risk. Gate: ok (no cap / level rule this run, 3 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "64e404905beb",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Kraken",
+  "title": "Sr Product Manager - Virality, Referrals & KOL",
+  "url": "https://jobs.ashbyhq.com/kraken.com/f1887fed-06e8-404c-815f-8a7918da3c18",
+  "apply_url": "https://jobs.ashbyhq.com/kraken.com/f1887fed-06e8-404c-815f-8a7918da3c18/application",
+  "note": "Posted 2026-11-12 (ashby); United States (remote); $110,400 - $220,800. Kraken consumer growth (exchange; remote US counts). No years stated. Kraken has 6-7 applications plus listed rows: near the 10-per-company limit. Gate: ok (no cap / level rule this run, 7 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "dcf8bf2723df",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "Senior Software Engineer, Prediction Markets Platform",
+  "url": "https://jobs.lever.co/crypto/6c4cb921-2657-477e-91d3-0e72118d8633",
+  "apply_url": "https://jobs.lever.co/crypto/6c4cb921-2657-477e-91d3-0e72118d8633/apply",
+  "note": "Posted 2026-10-27 (lever); San Francisco, CA (hybrid) / New York / Chicago; $200,000 - $230,000. OG.com prediction-market contract creation and settlement platform; 5+ years. Apply for San Francisco. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "463095376d05",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Circle",
+  "title": "Senior Software Engineer",
+  "url": "https://circle.wd1.myworkdayjobs.com/Circle/job/San-Francisco---remote-first-in-US/Senior-Software-Engineer_JR100013-1",
+  "apply_url": "",
+  "note": "Posted 2026-09-29 (workday); San Francisco (remote-first in US; 12 US locations; #LI-Remote); $152,500 - $205,000. Circle in-house blockchain systems (evergreen req JR100013-EG); 6+ years. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age). | Circle's Workday account-verification email never arrived on Dec 16, so the bot cannot finish: apply on careers.circle.com.",
+  "id": "b52134a26fb2",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "(Senior) Product Manager, Fiat & FCM",
+  "url": "https://jobs.lever.co/crypto/097a7b81-68bd-4cc5-a5a4-7eed9c8a0325",
+  "apply_url": "https://jobs.lever.co/crypto/097a7b81-68bd-4cc5-a5a4-7eed9c8a0325/apply",
+  "note": "Posted 2026-09-24 (lever); California (hybrid; San Francisco) / New York / Chicago; $170,000 - $230,000. Payment infrastructure / FCM product; 7-10+ years, people management. Apply for the California (SF) location. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "e04077692f4b",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rain",
+  "title": "Senior Product Manager - Agentic Payments",
+  "url": "https://jobs.ashbyhq.com/rain/ebb80f27-8c49-439c-8b5f-b3c1b889893e",
+  "apply_url": "https://jobs.ashbyhq.com/rain/ebb80f27-8c49-439c-8b5f-b3c1b889893e/application",
+  "note": "Posted 2026-09-24 (ashby); New York, NY (hybrid); $200,000 - $250,000. Rain (stablecoin cards / payments); 8+ years PM on developer-facing platform / API products. NY hybrid counts (crypto infrastructure). Gate: ok (no cap / level rule this run, 2 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "1e65d4132673",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Rain",
+  "title": "Software Engineer - Wallets",
+  "url": "https://jobs.ashbyhq.com/rain/6393bceb-88cf-4806-a51c-401be580c59e",
+  "apply_url": "https://jobs.ashbyhq.com/rain/6393bceb-88cf-4806-a51c-401be580c59e/application",
+  "note": "Posted 2026-09-03 (ashby); Remote; $220,000 - $270,000. Rain's one unleveled role (pay max $270K). The other unleveled Rain engineering roles ask 2-3 years (EVM, Data Engineer) or are NY on-site. Gate: ok (no cap / level rule this run, 2 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "b5d062308f1d",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "OG.com - Senior Product Manager - Fiat Onboarding",
+  "url": "https://jobs.lever.co/crypto/fd1b5ab4-60f7-4aa4-9db1-d7deda6b8143",
+  "apply_url": "https://jobs.lever.co/crypto/fd1b5ab4-60f7-4aa4-9db1-d7deda6b8143/apply",
+  "note": "Posted 2026-08-19 (lever); California (hybrid; San Francisco) / New York / Chicago; $170,000 - $230,000. Signup, KYC, fiat funding and payouts for OG.com. Apply for the California (SF) location. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "8c46810b1715",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "OG.com - Senior Product Manager - Predictions",
+  "url": "https://jobs.lever.co/crypto/f6a19e4d-1150-476a-8566-ea0e7f2fd96a",
+  "apply_url": "https://jobs.lever.co/crypto/f6a19e4d-1150-476a-8566-ea0e7f2fd96a/apply",
+  "note": "Posted 2026-08-06 (lever); California (hybrid; San Francisco) / New York / Chicago; $170,000 - $230,000. Owns the consumer prediction-market trading experience. Apply for the California (SF) location. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "611479bc70ca",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Crypto.com",
+  "title": "Senior Backend Engineer (Sports & Prediction Markets) \u2013 Golang",
+  "url": "https://jobs.lever.co/crypto/38187660-9908-465f-9b89-562dcf10db2c",
+  "apply_url": "https://jobs.lever.co/crypto/38187660-9908-465f-9b89-562dcf10db2c/apply",
+  "note": "Posted 2026-06-15 (lever); United States hybrid: San Francisco / New York / Chicago; $160,000 - $200,000. Golang backend for OG.com sports / prediction markets (CFTC-regulated CDNA). Apply for San Francisco. Gate: ok (no cap / level rule this run, 1 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "babea4abbdc4",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dakota",
+  "title": "Senior Software Engineer, Payments",
+  "url": "https://jobs.ashbyhq.com/dakota/f4901f42-16ff-402f-8120-7e994cc68c02",
+  "apply_url": "https://jobs.ashbyhq.com/dakota/f4901f42-16ff-402f-8120-7e994cc68c02/application",
+  "note": "Posted 2025-09-09 (ashby); United States (fully remote company); not stated. Dakota payments engineering; Golang, 5+ years. Posted 2025 but still open. Gate: ok (no cap / level rule this run, 0 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "a6da1b32b195",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dakota",
+  "title": "Senior Software Engineer, Back-End",
+  "url": "https://jobs.ashbyhq.com/dakota/9f375be2-8859-4449-b63d-3ded85292b5b",
+  "apply_url": "https://jobs.ashbyhq.com/dakota/9f375be2-8859-4449-b63d-3ded85292b5b/application",
+  "note": "Posted 2025-07-03 (ashby); United States (fully remote company); $140,000 - $200,000. Dakota (stablecoin infrastructure / global business banking); Golang, 5+ years. Posted mid-2025 but still open. Gate: ok (no cap / level rule this run, 0 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "c0b9c5ca382f",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Catena Labs",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/catena/30cd0eb7-4292-425f-acae-c201108280b0",
+  "apply_url": "https://jobs.ashbyhq.com/catena/30cd0eb7-4292-425f-acae-c201108280b0/application",
+  "note": "Posted 2026-05-19 (ashby); Remote - United States; not stated. Catena Labs (AI-native financial institution / agent payments); 6+ years full-stack. Gate: ok (no cap / level rule this run, 0 prior). Lane charterA 20261217d (bank-charter named list; any posting age). Source: charterA lane 20261217d (bank-charter list: any posting age).",
+  "id": "f99af61911db",
+  "added": "2026-12-17T01:14:33Z",
+  "sent": [
+   "2026-12-17T01:16:06Z"
+  ]
  }
 ]
