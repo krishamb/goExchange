@@ -1114,3 +1114,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17: Vizient Workday CXS (vizient.wd1, sites Vizient_Careers / External) answered 429 with a Workday page on all
   three tries; tenant/site unconfirmed. Paused that tenant 1 h. Vizient Engineering Manager (remote, $214K, TalentHop alert)
   -> Apply Myself (prior: 1 Vizient application, Nov 2).
+- 2026-12-17 22:48Z: one test request to boards-api answered 200 (three hours after the 4th refusal), so the paced Greenhouse
+  sweep started now as h1217g (1 worker, 3 s apart, from board 90) instead of waiting for 01:50Z Dec 18; the 01:50Z scheduler
+  (gh_sweep_1217f.sh) was stopped. Lesson: after a refusal, probe once at the 1 h mark before choosing a long back-off.
