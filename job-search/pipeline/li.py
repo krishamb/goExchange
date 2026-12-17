@@ -20,6 +20,11 @@ AI = '("Director of AI" OR "Head of Machine Learning" OR "Director of Machine Le
 FINCRYPTO = '("Head of Engineering" OR "CTO" OR "VP Engineering" OR "Director of Engineering") AND (crypto OR blockchain OR payments OR fintech OR stablecoin)'
 US, BAY = ("United States", "103644278"), ("San Francisco Bay Area", "90000084")
 QUERIES = [(LEAD, US, "2"), (LEAD, BAY, ""), (IC, US, "2"), (AI, US, "2"), (IC, BAY, ""), (AI, BAY, ""), (FINCRYPTO, US, "2"), (FINCRYPTO, BAY, "")]
+# 2026-12-16 (applicant: New York leadership, C++ roles, "Sweep linkedin for all the criteria above"): New York leadership and C++ searches
+NYLEAD = '("Head of Engineering" OR "Head of Software" OR "CTO" OR "VP Engineering" OR "VP of Engineering" OR "Senior Director of Engineering" OR "Director of Engineering" OR "Engineering Manager")'
+CPP = '("C++ Engineer" OR "C++ Developer" OR "C++ Software Engineer" OR "Senior C++" OR "Staff C++" OR "Principal C++")'
+NYC = ("New York City Metropolitan Area", "90000070")
+QUERIES += [(NYLEAD, NYC, ""), (CPP, US, "2"), (CPP, BAY, ""), (CPP, NYC, ""), (FINCRYPTO, NYC, "")]
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 BLK = os.path.join(HERE, "blocks.json"); HOST = "www.linkedin.com"
 try: BLOCKS = json.load(open(BLK))

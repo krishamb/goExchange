@@ -31,7 +31,7 @@
   "t": 1797400868.5146224
  },
  "li_rot": {
-  "i": 1
+  "i": 8
  },
  "li_hist": {
   "t": [
@@ -955,10 +955,10 @@
   "note": "ashlev lane 20261216d: 403 on https://hiring.cafe/robots.txt (one-hour pause)"
  },
  "aijobs.net": {
-  "until": 1797451255.9731407,
+  "until": 1797470266.7101393,
   "code": 403,
-  "at": "2026-12-16T19:00:55Z",
-  "note": "ashlev lane 20261216d: 403 on https://aijobs.net/robots.txt (one-hour pause)"
+  "at": "2026-12-17T00:17:46Z",
+  "note": "refused the lead3 lane agent 20261216r (https://aijobs.net/robots.txt)"
  },
  "mycareer.verizon.com": {
   "until": 1797451802.2422538,
@@ -1541,5 +1541,11 @@
   "code": 302,
   "at": "2026-12-16T23:59:04Z",
   "note": "lead3 lane 20261216r: the public recruitingCEJobRequisitions API answered 302 with no Location header twice (likely a bot block; it answered 200 to the banks lane at 07:56Z) - one-hour pause"
+ },
+ "ai-jobs.net": {
+  "until": 1797470267.3839085,
+  "code": 403,
+  "at": "2026-12-17T00:17:47Z",
+  "note": "refused the lead3 lane agent 20261216r (https://ai-jobs.net/robots.txt)"
  }
 }
