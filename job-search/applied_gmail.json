@@ -28694,11 +28694,13 @@
   "stord": {
    "name": "Stord",
    "dates": [
-    "2026-11-13"
+    "2026-11-13",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Manager, Engineering(Platform)"
+    "Senior Manager, Engineering(Platform)",
+    "Head of Product, Delivery Experience"
    ]
   },
   "iovancebiotherapeutics": {

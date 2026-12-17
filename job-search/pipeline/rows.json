@@ -231,7 +231,8 @@
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z",
    "2026-12-05T05:07:36Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "one_click",
@@ -663,7 +664,8 @@
    "2026-12-05T05:07:36Z",
    "2026-12-06T05:09:24Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "apply_myself",
@@ -1240,7 +1242,8 @@
    "2026-11-30T21:21:27Z",
    "2026-12-01T05:03:21Z",
    "2026-12-02T05:05:47Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "bot_hold",
@@ -9916,7 +9919,8 @@
    "2026-12-04T05:00:50Z"
   ],
   "builtin_url": "https://builtin.com/job/game-engineering-director/9672516",
-  "bi_note": "Greenhouse board teamlfg (PlayStation Studios / Sony Interactive Entertainment) job 5668858004, confirmed open by a boards-api board lookup 2026-12-04 06:4xZ (updated 2026-12-02). Leads 30+ engineers incl. co-development on a new live-service IP (Unreal). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Greenhouse board teamlfg (PlayStation Studios / Sony Interactive Entertainment) job 5668858004, confirmed open by a boards-api board lookup 2026-12-04 06:4xZ (updated 2026-12-02). Leads 30+ engineers incl. co-development on a new live-service IP (Unreal). Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "apply_myself",
@@ -11456,7 +11460,8 @@
    "2026-12-06T05:09:24Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "bot_hold",
@@ -11472,7 +11477,8 @@
    "2026-12-03T02:53:44Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "bot_hold",
@@ -11671,7 +11677,8 @@
   "added": "2026-12-03T02:50:32Z",
   "sent": [
    "2026-12-03T02:53:44Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "bot_hold",
@@ -13350,7 +13357,8 @@
    "2026-12-03T02:53:44Z",
    "2026-12-07T05:10:21Z",
    "2026-12-08T05:31:54Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "route": "bot_hold",
@@ -13393,7 +13401,8 @@
   "added": "2026-12-03T02:53:18Z",
   "sent": [
    "2026-12-03T02:53:44Z"
-  ]
+  ],
+  "dropped": "2026-12-17T09:05Z: older than 14 days (applicant 2026-12-16: 'Keep 14 days'); left over from the 60-day window of 2026-12-03"
  },
  {
   "company": "fluidstack",
@@ -67052,7 +67061,8 @@
   "note": "Posted 2026-06-22 (greenhouse); San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States (pick remote US or San Francisco); $200,700 - $250,900 (US, any location). Business lending / credit product; 7+ yrs PM incl. 2+ yrs lending, credit or payments. Greenhouse first_published 2026-06-22T17:36Z; listed 19:30Z Dec 16. Mercury is a fintech, not a bank (its postings say so); ledger: 10 applications overall (dates 09-29, 10-16, 12-03, 12-14, 12-15), roughly 4-5 inside 45 days, so these 6 may reach the 10-in-45-days cap: Heads of Product first. Applicant-named digital-banking list (any posting age counts while open). Source: digital banking list (applicant 12-16).",
   "id": "7bbf4c923186",
   "added": "2026-12-16T20:55:07Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-17T09:05Z: Mercury is over the 10-per-company limit (13 in 45 days)"
  },
  {
   "route": "bot_hold",
@@ -67899,13 +67909,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Upstart",
   "title": "Senior Engineering Manager - Machine Learning Data Enablement",
   "url": "https://job-boards.greenhouse.io/upstart/jobs/8224520",
   "apply_url": "",
-  "note": "Posted 2026-09-22 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
+  "note": "Upstart's form asks you to rate your own knowledge of Lakehouse architectures (Savant / Profound / Strong / Solid / Developing / None) and whether you have years of building ML data platforms (offline training and online inference); it also shows a CAPTCHA. The bots leave self-ratings to you. This is Upstart's 10th application in 45 days. | Posted 2026-09-22 (greenhouse); United States | Remote; not in the saved sweep text (cut at 6,000 chars). Remote US; 8+ yrs. LinkedIn applicant count not checked (no LinkedIn requests). Source: charterB lane 20261217e (bank-charter list: any posting age).",
   "id": "3d55de0dfdef",
   "added": "2026-12-17T01:14:12Z",
   "sent": []
@@ -69108,6 +69118,18 @@
   "note": "Posted 2026-12-17 (builtin); Hybrid, USA / San Francisco, California, USA; 119000-224000. Built In only (employer link hidden when signed out). Bank: San Francisco location (Bay Area). Apply on Wells Fargo's careers site. Source: hourly Built In bi1217a.",
   "id": "b34ed401d2c6",
   "added": "2026-12-17T08:59:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "indeed",
+  "company": "Starfruit Express",
+  "title": "Chief Technology Officer",
+  "url": "https://www.indeed.com/viewjob?jk=0517f6fbb779ea14",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (indeed); remote, Remote; $180,000 - $220,000. From your Indeed CTO alert of 2026-12-17 (posted 2 days earlier). Food supply-chain technology company; the CTO works with the founding leadership and leads engineering. Indeed Easy Apply. Source: Indeed CTO alert 2026-12-17.",
+  "id": "c1412f32c5db",
+  "added": "2026-12-17T09:10:29Z",
   "sent": []
  }
 ]
