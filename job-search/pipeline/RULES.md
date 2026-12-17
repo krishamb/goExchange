@@ -1117,3 +1117,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17 22:48Z: one test request to boards-api answered 200 (three hours after the 4th refusal), so the paced Greenhouse
   sweep started now as h1217g (1 worker, 3 s apart, from board 90) instead of waiting for 01:50Z Dec 18; the 01:50Z scheduler
   (gh_sweep_1217f.sh) was stopped. Lesson: after a refusal, probe once at the 1 h mark before choosing a long back-off.
+- 2026-12-17 23:00Z: h1217g (3 s apart) read boards 90-303 (214) in ~11 min, then boards-api refused (5th today; 1 h pause).
+  Kept 15, new 5: Nextdoor VP Software Engineering - Monetization (remote, $400-500K) submitted by the bot (s183, exec resume);
+  Samsara Applied PM AI Agents (on-site with customers), Fivetran Director Systems Engineering (internal business systems),
+  Motive Sr PM Connected Devices (hardware/firmware) and Reddit (limit) out. Next: gh_sweep_1218a.sh continues from board 304
+  when the pause ends (~00:01Z), 10 s apart (~360 boards an hour at most) to stay under the refusal threshold.
