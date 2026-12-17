@@ -34900,6 +34900,19 @@
    "roles": [
     "Senior Protocol Engineer - Midnight"
    ]
+  },
+  "accenture": {
+   "name": "Accenture",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 4,
+   "roles": [
+    "AI Architect - FDE Associate Director",
+    "Healthcare AI & Data Enterprise Architect Director",
+    "Enterprise AI Architecture Director",
+    "Data Engineering & Data Governance Manager/Senior Manager \u2013 Financial Services"
+   ]
   }
  }
 }
