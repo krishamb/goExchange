@@ -4726,7 +4726,7 @@
     "2026-12-17"
    ],
    "count": 10,
-   "rejected": "2026-10-02/04",
+   "rejected": true,
    "roles": [
     "Full-Stack Software Engineering Manager(Remote) (Req. 2023177)",
     "Software Engineering Technical Leader - Cisco IQ",
@@ -4740,11 +4740,12 @@
     "Lead Backend Engineer, Studio (Hybrid)",
     "Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing"
    ],
-   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security). | 2026-12-15 1:05 PM PT: rejected (Lead Backend Engineer, Studio (Hybrid)): Cisco email: not moving forward (Req. 2029193) | 2026-12-15 1:39 PM PT: rejected (Software Engineer Technical Leader, Tokenomics, Req. 2032720): Cisco email",
+   "status": "rejected 2026-10-20 (Full-Stack Software Engineering Manager (Remote), Req. 2023177) | rejected 2026-12-10 (Software Engineering Technical Leader - Cisco IQ): Cisco email 4:05 PM PT, Req. 2019787 | 2026-12-14: Cisco turned down Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security). | 2026-12-15 1:05 PM PT: rejected (Lead Backend Engineer, Studio (Hybrid)): Cisco email: not moving forward (Req. 2029193) | 2026-12-15 1:39 PM PT: rejected (Software Engineer Technical Leader, Tokenomics, Req. 2032720): Cisco email; rejected 2026-12-17 (AI Operations Engineering Technical Leader (Req. 2031218)): Cisco email 2:27 PM PT",
    "rejected_roles": [
     "Technical Leader, Software Engineering \u2013 Agentic AI Platform (Identity & Security)",
     "Lead Backend Engineer, Studio (Hybrid)",
-    "Software Engineer Technical Leader, Tokenomics"
+    "Software Engineer Technical Leader, Tokenomics",
+    "AI Operations Engineering Technical Leader (Req. 2031218)"
    ]
   },
   "cision": {
@@ -4808,6 +4809,11 @@
    ],
    "count": 1,
    "roles": [
+    "Principal AI Engineer - Innovation"
+   ],
+   "status": "rejected 2026-12-17 (Principal AI Engineer - Innovation): Claritev email 2:09 PM PT",
+   "rejected": true,
+   "rejected_roles": [
     "Principal AI Engineer - Innovation"
    ]
   },
@@ -14169,7 +14175,12 @@
   "motorolasolutions": {
    "company": "Motorola Solutions",
    "first": "2026-10-06",
-   "via": "workday-cloud"
+   "via": "workday-cloud",
+   "status": "rejected 2026-12-17 (AI Manager - Language Models (US Remote) (R69040)): Motorola Solutions email 1:59 PM PT",
+   "rejected": true,
+   "rejected_roles": [
+    "AI Manager - Language Models (US Remote) (R69040)"
+   ]
   },
   "motus": {
    "name": "Motus",
@@ -35035,6 +35046,19 @@
    "count": 1,
    "roles": [
     "Senior Product Manager - Enterprise Data Products"
+   ]
+  },
+  "zoox": {
+   "name": "Zoox",
+   "dates": [],
+   "count": 0,
+   "roles": [
+    "Lead AI Engineer - Enterprise Data & AI"
+   ],
+   "status": "rejected 2026-12-17 (Lead AI Engineer - Enterprise Data & AI): Zoox email 2:15 PM PT (Lever; applied before Zoox joined the never-apply list)",
+   "rejected": true,
+   "rejected_roles": [
+    "Lead AI Engineer - Enterprise Data & AI"
    ]
   }
  }

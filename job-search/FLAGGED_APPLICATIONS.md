@@ -136,3 +136,19 @@ which you can stop by replying STOP:
 | Samsara | Dec 3 | "By applying to Samsara, you consent to receive SMS updates" -> I consent |
 | Mitratech | Dec 3 | "Mitratech uses text messaging to help move you through the interview process" -> Yes |
 | Mitratech | Dec 4 | same |
+
+### Keeping outside work after you're hired (2026-12-17 audit)
+
+Since Dec 14 the rule is that whether you would keep Hyperion AI going after joining is your answer, not the bot's.
+A September rule still answered the multiple-choice version with "No". It is fixed: such questions now stop the bot
+and come to you. One submitted application carries the old answer:
+
+| Company | When | Role | Question -> answer given |
+|---------|------|------|--------------------------|
+| Mastercard | Dec 16 | Vice President, Product Development, Digital Commerce | "Are you currently engaged in any outside employment or activity that you would like to continue if you are hired by Mastercard?" -> No |
+
+If you do plan to keep Hyperion AI going, tell Mastercard's recruiter when they contact you.
+
+GSK (Senior AI/ML Engineer - World Models) asked a related question, about board seats or ownership in a business that
+competes or does business with GSK, or that could affect your work. That application was NOT submitted; it is on your
+Apply Myself list with the draft saved on GSK's Workday.

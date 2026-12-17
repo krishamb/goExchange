@@ -1852,5 +1852,35 @@
   "title": "Head of Fraud Engineering",
   "at": "2026-12-17T21:33:56Z",
   "why": "per-company limit (Mercor)"
+ },
+ "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5": {
+  "company": "Notion",
+  "title": "Applied AI Architect, Enterprise",
+  "at": "2026-12-17T22:34Z",
+  "why": "customer-facing pre-sales technical advisory role (posting says so)"
+ },
+ "https://jobs.lever.co/mainspringenergy/9e1d7a15-2e68-4dd4-a7f8-2a33682da6a6": {
+  "company": "Mainspring Energy",
+  "title": "Senior Engineering Knowledge Management Specialist",
+  "at": "2026-12-17T22:34Z",
+  "why": "knowledge management at an energy-hardware company, not software engineering"
+ },
+ "https://builtin.com/job/senior-software-engineer-manila/13733342": {
+  "company": "Tyler Technologies",
+  "title": "Senior Software Engineer, Manila",
+  "at": "2026-12-17T22:34Z",
+  "why": "based in Manila (outside the US)"
+ },
+ "https://www.builtinsf.com/job/senior-staff-software-engineer-autonomous-pilot-integration-san-mateo/13733694": {
+  "company": "Shield ",
+  "title": "Senior Staff Software Engineer, Autonomous Pilot Integration (San Mateo)",
+  "at": "2026-12-17T22:34Z",
+  "why": "aircraft autonomy (hardware/robotics) is out"
+ },
+ "https://www.builtinsf.com/job/applied-ai-architect-enterprise/13733740": {
+  "company": "Notion",
+  "title": "Applied AI Architect, Enterprise",
+  "at": "2026-12-17T22:34Z",
+  "why": "customer-facing pre-sales technical advisory role"
  }
 }

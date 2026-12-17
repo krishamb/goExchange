@@ -1103,3 +1103,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17 19:50Z: a paced Greenhouse sweep (1 worker, 1.5 s apart) was refused (429) after 2 boards - the 4th refusal today.
   boards-api now looks blocked for hours, not rate-limited per burst. Back off 6 h (next: 01:50Z Dec 18, 3 s apart, continuing
   from gh_next). Applying through job-boards.greenhouse.io is a different host and was not refused today.
+- 2026-12-17 ~2:45 PM PT: GSK's Workday form asked "Do you have any relationships or connections with an individual,
+  business or organization (such as a board position, personal relationship, or ownership) which currently or potentially
+  has a competitive or business relationship with GSK/ViiV and/or ... likely to lower your impartiality ... productivity".
+  The generic personal-relationship No rule caught it. New top CHOICE_RULES entries send to the applicant (__ASK__):
+  (1) board seat / ownership ties to competitive or business relationships; (2) the multiple-choice "outside employment /
+  activity / business / second job that you would like to CONTINUE / keep" (it fell through to the Sept 30 outside-employment
+  No rule; Mastercard VP Product Development Dec 16 was submitted with No -> FLAGGED_APPLICATIONS.md). Plain "are you engaged
+  in outside employment" (no continue) keeps the Sept 30 No. GSK draft declined at review, row noted for Apply Myself.
+- 2026-12-17: Vizient Workday CXS (vizient.wd1, sites Vizient_Careers / External) answered 429 with a Workday page on all
+  three tries; tenant/site unconfirmed. Paused that tenant 1 h. Vizient Engineering Manager (remote, $214K, TalentHop alert)
+  -> Apply Myself (prior: 1 Vizient application, Nov 2).

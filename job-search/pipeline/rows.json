@@ -45878,7 +45878,7 @@
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Senior-AI-ML-Engineer---World-Models_452814",
   "ats": "workday",
   "route": "apply_myself",
-  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); South San Francisco, CA (hybrid, 3 days/week on site; Bay Area); USD 160,050.00 - 266,750.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML world models for R&D (biology, not robotics); hybrid, 3 days on site in South San Francisco; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/3357dd8f-bde3-4585-b97c-144e40fc9a44 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. A confirmation tick box near the end that only you can tick.",
+  "note": "Posted 2026-12-10 (Dice; employer date checked only where noted); South San Francisco, CA (hybrid, 3 days/week on site; Bay Area); USD 160,050.00 - 266,750.00 per year. Source: Dice lane 2026-12-11 (applicant: 'Dice itself I need 100 Jobs'). Workday job link read from the Dice page (not opened: myworkdayjobs.com paused until 2026-12-12T02:05Z); GSK AI/ML world models for R&D (biology, not robotics); hybrid, 3 days on site in South San Francisco; posted 2026-12-10 = Dice's date (employer date not visible: Workday paused); Dice listing https://www.dice.com/job-detail/3357dd8f-bde3-4585-b97c-144e40fc9a44 (Dice date 2026-12-10). Source: Dice lane 2026-12-11 (dice100). Workday bot after 2026-12-12T02:05Z. | Draft saved on GSK's Workday. A confirmation tick box near the end that only you can tick. | 2026-12-17 Workday bot re-run: the terms box is now ticked, but GSK asks 'Do you have any relationships or connections with an individual, business or organization (board position, personal relationship, or ownership) which currently or potentially has a competitive or business relationship with GSK/ViiV and/or where such activity is likely to lower your impartiality, judgment, effectiveness, or productivity...?' - your call (Hyperion AI). The draft is saved on GSK's Workday; answer it and submit.",
   "id": "f432de4cba9c",
   "added": "2026-12-11T07:09:24Z",
   "sent": [
@@ -69842,6 +69842,42 @@
   "note": "Posted 2026-12-17 (builtin); location as posted; 190000-324000.  Source: hourly Built In bi1217n.",
   "id": "b052f8e0544c",
   "added": "2026-12-17T21:33:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "wellth",
+  "title": "Senior Data Engineer",
+  "url": "https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb",
+  "apply_url": "https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217o.",
+  "id": "5de5935cc36c",
+  "added": "2026-12-17T22:34:05Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "rillet",
+  "title": "Staff Product Manager, Agentic Platform",
+  "url": "https://jobs.ashbyhq.com/rillet/d8cfd4d0-5aa0-4dbe-96d9-668dca52ff18",
+  "apply_url": "https://jobs.ashbyhq.com/rillet/d8cfd4d0-5aa0-4dbe-96d9-668dca52ff18/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $240K \u2013 $280K \u2022 Offers Equity.  Source: hourly a1217o.",
+  "id": "25ed4846ac0e",
+  "added": "2026-12-17T22:34:05Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Vizient",
+  "title": "Engineering Manager",
+  "url": "https://www.vizientinc.com/",
+  "apply_url": "",
+  "note": "Posting date not shown (other); location as posted; $214.4K/yr (as listed in the alert).  Source: TalentHop email 2026-12-17.",
+  "id": "97539c6269ee",
+  "added": "2026-12-17T22:40:02Z",
   "sent": []
  }
 ]
