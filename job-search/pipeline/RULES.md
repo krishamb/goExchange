@@ -986,3 +986,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * rows.py _RANK reordered (head of ahead of VP, tech lead ahead of staff; a plain product manager ranks by its other words)
     and rows.industry_rank() added; rows_clickrun.py priority = level x 10 + industry, so the auto pages list roles in this order.
   * Lanes: leadership lanes search finance, then crypto, then AI companies, top titles first.
+- 2026-12-16 ~4:00 PM PT: Grafana Labs' Greenhouse form asks "Which of the following best describes you?" with options "I am an AI
+  or automated program" / "I am a human being". That is a human check: the bot leaves it unanswered and the role goes to Apply
+  Myself (never answer it for the applicant).

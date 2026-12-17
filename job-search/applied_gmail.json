@@ -742,9 +742,10 @@
     "2026-12-03",
     "2026-12-05",
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Senior Machine Learning Engineer, Trust",
     "Engineering Manager, External Search & AI Optimization",
@@ -753,7 +754,8 @@
     "Senior Engineering Manager, Storage",
     "Engineering Manager, Marketing Technology",
     "Engineering Manager, Profile & Community",
-    "Manager, Engineering - Tech Foundations"
+    "Manager, Engineering - Tech Foundations",
+    "Senior Software Engineer, Dev Tools"
    ],
    "status": "rejected 2026-10-19; rejected 2026-11-18 (Senior Staff Software Engineer, Tech Foundations): Gem email (Airbnb Recruiting): qualifications not a match for the role at this time; rejected 2026-12-07 (Engineering Manager, Payments): Gem email 1:26 PM PT: qualifications not a match; rejected 2026-12-08 (Engineering Manager, Marketing Technology): Airbnb Recruiting (Gem) email 4:24 PM PT: qualifications not a match | rejected 2026-12-10 (Engineering Manager, Machine Learning): Airbnb email 8:43 AM PT, qualifications not a match at this time",
    "rejected": true
@@ -7672,9 +7674,13 @@
   "eudia": {
    "name": "Eudia",
    "dates": [
-    "2026-10-12"
+    "2026-10-12",
+    "2026-12-16"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Member of Technical Staff"
+   ]
   },
   "eve": {
    "name": "Eve",
@@ -30924,13 +30930,15 @@
    "name": "Ethos Life",
    "dates": [
     "2026-12-03",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Software Engineer",
     "Staff Machine Learning Engineer",
-    "Senior Director, Product Management, Consumer (Bottom-Funnel)"
+    "Senior Director, Product Management, Consumer (Bottom-Funnel)",
+    "Senior Product Manager, Cross Sell"
    ],
    "rejected_roles": [
     "Staff Machine Learning Engineer"
@@ -34823,6 +34831,16 @@
    "count": 1,
    "roles": [
     "Director, Product & Design"
+   ]
+  },
+  "str": {
+   "name": "STR",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Engineer"
    ]
   }
  }

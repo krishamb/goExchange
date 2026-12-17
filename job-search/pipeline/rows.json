@@ -25470,7 +25470,9 @@
   "note": "Posted 2026-08-12 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
   "id": "f970772bc093",
   "added": "2026-12-04T20:03:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
  },
  {
   "route": "one_click",
@@ -25482,7 +25484,9 @@
   "note": "Posted 2026-04-14 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
   "id": "db71e1ccaf6d",
   "added": "2026-12-04T20:03:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
  },
  {
   "route": "one_click",
@@ -25494,7 +25498,9 @@
   "note": "Posted 2026-04-14 (ashby); San Francisco, CA (on-site); $280K \u2013 $350K \u2022 Offers Equity. Source: applicant's legal-AI company list 2026-12-04.",
   "id": "17ea4ba26f02",
   "added": "2026-12-04T20:03:30Z",
-  "sent": []
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
  },
  {
   "route": "one_click",
@@ -32823,7 +32829,9 @@
   "note": "Posted 2026-07-17 (ashby); San Francisco / Austin / Seattle (on-site); $284K - $334K + equity. Leads the facilities telemetry platform: architecture of ingestion (BACnet / Modbus / OPC UA), time-series storage and the APIs ops / ML / controls teams build on; sets fleet data standards; leads a small team while coding. The unleveled Fluidstack Platform Engineer row is already listed, so Fluidstack's other unleveled roles are left out. Source: applicant's AI-infrastructure company list (2026-12-06; older roles allowed for named lists), hand-reviewed.",
   "id": "665a2476df0b",
   "added": "2026-12-06T08:38:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
  },
  {
   "route": "one_click",
@@ -51364,7 +51372,9 @@
   "note": "Posted 2026-11-19 (ashby); location as posted; pay not stated.  Source: hourly a1213ah (product roles in scope).",
   "id": "82f2cac45267",
   "added": "2026-12-13T08:00:04Z",
-  "sent": []
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
  },
  {
   "route": "one_click",
@@ -65004,7 +65014,8 @@
   "note": "Posted 2026-08-04 (greenhouse); San Francisco (Hybrid); San Mateo, CA (Hybrid); $195,000 - $350,000. Posted 2026-08-04 (greenhouse first_published). Eve's (plaintiff-law AI) one unleveled role: back-end or full-stack product engineering; SF / San Mateo hybrid. Prior Eve applications: Staff Data Engineer, Platform Engineering Leader, Senior Data Engineer (rejected for that role only). Source: named-company list (applicant 2026-12-16, 35 AI companies): any open role, no 14-day window. Source: ailist35 lane 20261216n (applicant's 35-company list).",
   "id": "520efe72491b",
   "added": "2026-12-16T08:13:22Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-17: Eve Product Engineer already applied (ledger)"
  },
  {
   "route": "bot_hold",
@@ -66491,7 +66502,9 @@
   "note": "Posted 2026-08-26 (ashby); New York, NY or Boston, MA (hybrid: Relay hubs work in office Tue-Thu, 3 days a week) - pick New York; $189,000 - $231,000 (most hires at $210,000). Owns a major product area end to end (core banking, risk, AI insights, payroll) for SMB banking; 5+ yrs PM. Ashby publishedAt 2026-08-26T20:12Z; listed in the 20:23Z Dec 16 Ashby sweep (read offline). Relay is a business-banking fintech, not a bank (deposits through partner banks), like Novo / Mercury, but it is not on the brief's named fintech list: New York non-leadership needs the non-bank reading. The other Relay roles are Toronto / Waterloo / Vancouver / Boston. Ledger has an undated-role 'Relay' application of 2026-11-25 (may be a different Relay). Applicant-named digital-banking list (any posting age counts while open). Source: digital banking list (applicant 12-16).",
   "id": "d4e79894d199",
   "added": "2026-12-16T20:55:07Z",
-  "sent": []
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -66727,6 +66740,326 @@
   "note": "Posted 2026-11-21 (ashby); location as posted; pay not stated.  Source: hourly a1216p.",
   "id": "8ee7cf0726f4",
   "added": "2026-12-16T23:27:47Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Evvy",
+  "title": "Head of Engineering",
+  "url": "https://jobs.ashbyhq.com/Evvy/3daa75d8-e14d-464a-a540-0a18ec8392b8",
+  "apply_url": "https://jobs.ashbyhq.com/Evvy/3daa75d8-e14d-464a-a540-0a18ec8392b8/application",
+  "note": "Posted 2026-05-20 (ashby); New York, NY (Ashby workplaceType OnSite; posting text: 'We work from the office 4 days a week (Wednesdays remote)'; NY leadership counts on-site or hybrid); not stated. Posted 2026-05-20 (Evvy's own Ashby publishedAt 2026-05-20T02:07Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25 (applicant: 'Apply to each and everyone'): no posting-date limit. Evvy: precision women's health (vaginal microbiome testing + AI care platform), $40M Series B 2026. Leads technical vision, architecture and the engineering org across patient experiences, AI workflows, clinical and data infrastructure; hands-on, AI-native development. No prior Evvy application or listed row. Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "1694ce89860b",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Crosby",
+  "title": "Head of Data",
+  "url": "https://jobs.ashbyhq.com/crosby/8fc020c0-75c0-4a64-94c0-662bb2a9661a",
+  "apply_url": "https://jobs.ashbyhq.com/crosby/8fc020c0-75c0-4a64-94c0-662bb2a9661a/application",
+  "note": "Posted 2026-03-31 (ashby); New York, NY (Ashby workplaceType OnSite; leadership title, so NY on-site counts per the applicant's 2026-12-16 rule); $220K - $375K. Posted 2026-03-31 (Crosby's own Ashby publishedAt 2026-03-31T15:47Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Crosby: AI-native law firm for commercial contracts ($60M Series B). Owns data strategy across ML, analytics and infrastructure; builds pipelines / storage / tooling for product and model needs; hires and manages a data team spanning data science, analytics and data engineering; 8+ years asked. Department: Engineering. Data-leadership title (the applicant approved a similar Head of Data role on 2026-12-08). Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "e32cffce5c09",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Evvy",
+  "title": "ML Tech Lead",
+  "url": "https://jobs.ashbyhq.com/Evvy/f47b7764-f587-49b0-8768-8f07ddfbc147",
+  "apply_url": "https://jobs.ashbyhq.com/Evvy/f47b7764-f587-49b0-8768-8f07ddfbc147/application",
+  "note": "Posted 2026-05-18 (ashby); New York, NY hybrid (Ashby says OnSite, but the posting says 'We work from the office 4 days a week (Wednesdays remote)'; 'open to remote for an exceptional fit'); not stated. Posted 2026-05-18 (Evvy's own Ashby publishedAt 2026-05-18T14:02Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Hands-on operational and technical lead of the ML team in R&D (reports to the Co-founder & CSO): runs 1:1s, performance, hiring and the roadmap, sets the technical quality bar on methods / models / code, and partners with product and engineering to ship models to production. Not a research-scientist IC (Evvy's separate 'Translational ML Scientist' role was left out). 6-9 years in ML or data science including managing ML ICs. Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "dcf717de055a",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Flagler Health",
+  "title": "Senior Product Manager - RCM",
+  "url": "https://jobs.ashbyhq.com/flaglerhealth/8f6e4acd-8aa5-4e38-b0ac-9f117b8a60ab",
+  "apply_url": "https://jobs.ashbyhq.com/flaglerhealth/8f6e4acd-8aa5-4e38-b0ac-9f117b8a60ab/application",
+  "note": "Posted 2026-08-18 (ashby); Remote (US; Ashby workplaceType Remote, locations 'Remote' + 'NYC Office'; posting: 'NYC preferred. Excellent candidates can work remotely with ability to travel to NYC, client, and RCM offices as needed'); $200K - $240K. Posted 2026-08-18 (Flagler Health's own Ashby publishedAt 2026-08-18T22:54Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Flagler Health: AI clinical operating system for musculoskeletal care ($50M Series B). Owns the revenue-cycle product roadmap: eligibility, prior authorizations, claims / A/R and EHR integrations. harvest.py drops it as 'remote outside the US' only because the location field is a bare 'Remote'. Flagler history: Technical Lead Manager applied 2026-12-11 (different role). Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "358629e8a1f4",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Flagler Health",
+  "title": "Product Manager (Various Levels)",
+  "url": "https://jobs.ashbyhq.com/flaglerhealth/e705e267-95ca-4914-9304-dfb014316359",
+  "apply_url": "https://jobs.ashbyhq.com/flaglerhealth/e705e267-95ca-4914-9304-dfb014316359/application",
+  "note": "Posted 2025-11-11 (ashby); New York, NY hybrid (Ashby workplaceType Hybrid, NYC Office; 'regular and consistent in-person collaboration'); $160K - $230K. Posted 2025-11-11 (Flagler Health's own Ashby publishedAt 2025-11-11T18:48Z; still open on the live board 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. 5+ years of product management, ideally healthcare technology. Flagler history: Technical Lead Manager applied 2026-12-11 (different role). Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "c7e05acc81a0",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Taktile",
+  "title": "Lead Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/taktile/4d8c0eca-e2f8-43b8-a57d-81511334c88e",
+  "apply_url": "https://jobs.ashbyhq.com/taktile/4d8c0eca-e2f8-43b8-a57d-81511334c88e/application",
+  "note": "Posted 2026-02-19 (ashby); New York, NY hybrid (NYC office at least 3 days a week; Ashby workplaceType Hybrid); $240K - $290K + equity. Posted 2026-02-19 (Taktile's own Ashby publishedAt 2026-02-19T22:29Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Taktile: agentic decision platform for banks / insurers ($130M Series C), a tech vendor, not a bank. Hands-on FDE lead: leads production deployments of GenAI agents and decision logic, writes and reviews production Python / SQL, REST API design, mentors FDEs. Taktile history: Director of Forward Deployed Engineering, NORAM applied 2026-11-02 (different role). Taktile's Senior FDE (4-6 yrs) and Sr. Applied AI Engineer (3-6 yrs) were left out as mid-level by the under-5-years rule. Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "88a64d7d56a5",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Plot",
+  "title": "Staff Data Engineer",
+  "url": "https://jobs.ashbyhq.com/plot/b28c9927-47cb-4355-bed9-39c4e48b82a0",
+  "apply_url": "https://jobs.ashbyhq.com/plot/b28c9927-47cb-4355-bed9-39c4e48b82a0/application",
+  "note": "Posted 2026-06-08 (ashby); New York, NY hybrid (Ashby workplaceType Hybrid; the posting text states no office schedule); not stated. Posted 2026-06-08 (Plot's own Ashby publishedAt 2026-06-08T11:48Z; public posting API read 2026-12-16 23:42Z). Named-list lane nyc25: no posting-date limit. Plot: short-form social video intelligence for brands ($10M seed 2026). Owns the core data platform: ingestion -> storage -> analytics for millions of enriched videos, Postgres at scale, read-optimized analytical models, AI-native analytics, RFC-level architecture calls. Plot's 'Senior Backend Engineer' carries the same description but is marked OnSite, so it was left out (NY on-site, non-leadership). Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "d70dd79ad0e3",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Flagler Health",
+  "title": "Senior Fullstack Engineer",
+  "url": "https://jobs.ashbyhq.com/flaglerhealth/27546a91-7cac-47e9-8791-59e699bd5f68",
+  "apply_url": "https://jobs.ashbyhq.com/flaglerhealth/27546a91-7cac-47e9-8791-59e699bd5f68/application",
+  "note": "Posted 2026-08-25 (ashby); New York, NY hybrid (NYC Office, also Vancouver Office; Ashby workplaceType Hybrid; 'Distributed remote team with hybrid offices in NYC and Vancouver'); $190K - $250K. Posted 2026-08-25 (Flagler Health's own Ashby publishedAt 2026-08-25T17:56Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Full-stack TypeScript (Vue 3) product engineering on the MSK care-coordination platform; 5+ years building production web apps. Flagler history: Technical Lead Manager applied 2026-12-11 (different role). Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "5ecf21d3cb07",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Evvy",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Evvy/d7206a5b-612b-4c0f-b636-259027431d0b",
+  "apply_url": "https://jobs.ashbyhq.com/Evvy/d7206a5b-612b-4c0f-b636-259027431d0b/application",
+  "note": "Posted 2026-05-18 (ashby); New York, NY hybrid (Ashby says OnSite, but the posting says 'We work from the office 4 days a week (Wednesdays remote)'); not stated. Posted 2026-05-18 (Evvy's own Ashby publishedAt 2026-05-18T13:46Z; public posting API read 2026-12-16 23:41Z). Named-list lane nyc25: no posting-date limit. Full-stack (Python / Postgres backend, React / TypeScript), AI-native development (Claude Code named in the posting), Product & Engineering department. Source: nyc25 lane 20261216p (applicant-named NYC list: any posting age).",
+  "id": "74da1141bdb3",
+  "added": "2026-12-16T23:48:55Z",
+  "sent": [
+   "2026-12-16T23:51:00Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse_manual",
+  "company": "Form Health",
+  "title": "Data Platform Lead",
+  "url": "https://job-boards.greenhouse.io/formhealth/jobs/5510516008",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse_manual); Remote; pay not stated. Bot filled everything else; Greenhouse form asks a work-style scenario question (how you handle evolving priorities): only you can answer it. Source: Greenhouse bot s166 (needs the applicant).",
+  "id": "d51b54e3ea4e",
+  "added": "2026-12-17T00:01:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse_manual",
+  "company": "Thorn",
+  "title": "Senior Machine Learning Engineer",
+  "url": "https://job-boards.greenhouse.io/thorn/jobs/8989754002",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse_manual); Remote (US-Based, Some Travel Required); pay not stated. Bot filled everything else; Greenhouse form asks which best describes your ML experience (personally owned production ML systems end to end, or contributed): only you can answer. Source: Greenhouse bot s166 (needs the applicant).",
+  "id": "b6de535592d6",
+  "added": "2026-12-17T00:01:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse_manual",
+  "company": "Grafana Labs",
+  "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse_manual); United States (Remote); pay not stated. Bot filled everything else; Greenhouse form asks whether you are 'an AI or automated program' or 'a human being' (a human check): apply yourself. Source: Greenhouse bot s166 (needs the applicant).",
+  "id": "a1244e75a401",
+  "added": "2026-12-17T00:01:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse_manual",
+  "company": "Grafana Labs",
+  "title": "Senior Engineering Manager, Grafana AI",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296896004",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse_manual); United States (Remote); pay not stated. Bot filled everything else; Greenhouse form asks whether you are 'an AI or automated program' or 'a human being' (a human check): apply yourself. Source: Greenhouse bot s166 (needs the applicant).",
+  "id": "81ffd75a8cb0",
+  "added": "2026-12-17T00:01:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Supio",
+  "title": "Lead Product Manager",
+  "url": "https://jobs.gem.com/supio/am9icG9zdDocTMaqMNsgAzuPLwleCeDx",
+  "apply_url": "",
+  "note": "Posted 2026-10-23 (gem); San Francisco hybrid (or Seattle hybrid); $235,000 - $300,000 base. Gem board api.gem.com/job_board/v0/supio (Supio left Greenhouse; job-boards.greenhouse.io/supio answers 404). 10+ yrs PM asked; Tuesdays remote. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "374f8cded5f7",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior/Staff Product Manager, AI Entities",
+  "url": "https://jobs.ashbyhq.com/evenup/731e4f4a-799e-412f-a800-9c52f4a09e43",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/731e4f4a-799e-412f-a800-9c52f4a09e43/application",
+  "note": "Posted 2026-11-21 (ashby); San Francisco hybrid, 3 days/week (or Toronto); $177,650 - $230,000. 7-10+ yrs PM asked. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "09a587b02697",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "dover",
+  "company": "Draftwise",
+  "title": "Product Manager",
+  "url": "https://jobs.dover.com/Draftwise/a5951d9e-af76-4415-9a58-0554e9e3cda6",
+  "apply_url": "",
+  "note": "Posted undated (dover); Remote (United States, Canada); $150,000 - $190,000. Listed on draftwise.com/careers (Dover ATS; the Dover page is script-only and jobs.dover.com refused a lookup, so no posting date). LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "35a683205d49",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Staff Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/evenup/5bf70387-9e8b-48e9-8a67-9db64cb6db6c",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/5bf70387-9e8b-48e9-8a67-9db64cb6db6c/application",
+  "note": "Posted 2026-07-08 (ashby); Remote, or San Francisco hybrid 3 days/week (or Toronto); $212K - $301K. 7+ yrs ML engineering asked; 'open to remote candidates or 3 days a week hybrid'. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "a9f38526b02b",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/evenup/6082b7d1-7146-46d0-b062-844146d7d4c5",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/6082b7d1-7146-46d0-b062-844146d7d4c5/application",
+  "note": "Posted 2026-07-08 (ashby); San Francisco hybrid, 3 days/week (or Toronto); $170K - $250K. 5+ yrs production ML asked. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "e2c63b8cf64c",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior Software Engineer, Backend Foundation",
+  "url": "https://jobs.ashbyhq.com/evenup/d30f77a8-2f07-479e-8616-ff042cd8e261",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/d30f77a8-2f07-479e-8616-ff042cd8e261/application",
+  "note": "Posted 2026-08-21 (ashby); San Francisco hybrid (or Toronto); $190K - $250K (San Francisco tier). 5+ yrs platform / infrastructure asked; summary shows the Toronto CA$ tier, the San Francisco tier is $190K-$250K. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "23231de7cf3c",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior Backend Engineer, Data Sharing",
+  "url": "https://jobs.ashbyhq.com/evenup/e7269a52-7b8c-44b4-89cd-7bdf173525c1",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/e7269a52-7b8c-44b4-89cd-7bdf173525c1/application",
+  "note": "Posted 2026-01-30 (ashby); San Francisco hybrid (or Toronto); $152,660 - $250,000. 5+ yrs asked; evergreen posting (Jan 2026), named list so no date limit. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "df2faabc1ed5",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior Data Engineer, Data Platform",
+  "url": "https://jobs.ashbyhq.com/evenup/685108de-7a6c-4985-8dc6-122087527153",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/685108de-7a6c-4985-8dc6-122087527153/application",
+  "note": "Posted 2026-12-07 (ashby); San Francisco hybrid 3 days/week (Ashby location field says Toronto; the posting has a San Francisco pay tier); $180K - $215K (San Francisco tier). Hybrid from 'one of our office hubs' (SF / Toronto); 4+ yrs asked; the hourly sweep dropped it on the Toronto-only location field. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "ee96af11c7d0",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "EvenUp",
+  "title": "Senior Software Engineer, Builders",
+  "url": "https://jobs.ashbyhq.com/evenup/cf71aee9-e1b2-4a6e-a8a5-a6e93d2f3c2a",
+  "apply_url": "https://jobs.ashbyhq.com/evenup/cf71aee9-e1b2-4a6e-a8a5-a6e93d2f3c2a/application",
+  "note": "Posted 2026-12-09 (ashby); San Francisco hybrid (Ashby location field says Toronto; the posting has a 'San Fransisco, Hybrid' pay tier); $184,728 - $249,926 (San Francisco tier). The hourly sweep dropped it on the Toronto-only location field. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "c4dec93ad864",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": [
+   "2026-12-17T00:02:14Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "dover",
+  "company": "Draftwise",
+  "title": "Senior Back End Software Engineer (US)",
+  "url": "https://jobs.dover.com/Draftwise/9552d59f-8c32-4a1e-bbf4-bc62a7e6d0b3",
+  "apply_url": "",
+  "note": "Posted undated (dover); Remote (United States); $140,000 - $190,000. Listed on draftwise.com/careers (Dover ATS); Java backend, 5+ yrs (aggregator copies say posted mid-2026; still listed on the employer's page today). LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "5711be66705a",
+  "added": "2026-12-17T00:01:54Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Eudia",
+  "title": "Member of Technical Staff",
+  "url": "https://job-boards.greenhouse.io/eudia/jobs/4019475009",
+  "apply_url": "",
+  "note": "Posted 2025-09-05 (greenhouse); Palo Alto, CA; $180K - $210K base. Read from the 23:34Z Greenhouse sweep (h1216j, no request). MTS titles are in (applicant 2026-12-14); the posting asks 2-5 yrs AI/ML engineering (borderline mid-level: your call). The Greenhouse bot needs level_rule 'relaxed (MTS)' for MTS titles. Evergreen posting. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "id": "6ec6815b7f66",
+  "added": "2026-12-17T00:01:54Z",
   "sent": []
  }
 ]

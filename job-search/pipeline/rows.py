@@ -37,34 +37,37 @@ _RANK = [r"\b(chief|cto|ceo|cio|cdo|caio)\b|chief technology", r"\bhead of\b|\bh
 # applicant 2026-12-16 ~3:50 PM PT: "Target CTO->Head of Eng->VP->Director->Engineering Manager->Tech Lead / Staff Eng Roles first"
 # (Head of now ahead of VP; tech lead ahead of staff / principal ICs), then "Finance->Crypto->AI": within a level, finance
 # companies first, then crypto, then AI, then the rest (industry_rank below; used by the auto pages and the files).
-_FIN = re.compile(r"\b(bank|banking|capital|financial|finance|fintech|payments?|lending|loans?|credit|insur\w*|invest\w*|wealth|"
-                  r"asset management|trading|brokerage|treasury|securities|mortgage|fund admin\w*|accounting|erp|billing|tax|"
-                  r"stripe|plaid|ramp|brex|mercury|affirm|chime|robinhood|sofi|block|square|marqeta|adyen|carta|addepar|betterment|"
-                  r"wealthfront|current|novo|jeeves|relay financial|lemfi|rillet|taktile|hanover park|concourse|mosaic|greenboard|"
-                  r"ambrook|modern ?treasury|lithic|alloy|socure|sardine|prove|clear street|tastytrade|citi\w*|jpmorgan\w*|goldman|"
-                  r"blackrock|blackstone|apollo|fidelity|wells fargo|capital one|visa|mastercard|fiserv|wex|s&p global|moody'?s|nasdaq|"
-                  r"cme group|ss&c|broadridge|morningstar|ethos|lemonade|root|hippo|cover|valon|maxima|basis|numeric|campfire|dualentry|"
-                  r"pilot|rho|meow|arc|tally|upgrade|dave|varo|aspiration|acorns|stash|public|webull|ally|discover|synchrony|amex|"
-                  r"intuit|bill\.com|navan|expensify|airbase|tipalti|melio|paddle|chargebee|anrok|avalara|vertex|zip|klarna|upstart|"
-                  r"pagaya|blend|better|figure|nubank|revolut|wise|remitly|flywire|payoneer|checkout|rapyd|nuvei|toast|trustly|"
-                  r"pinwheel|argyle|atomic|unit|column|increase|treasury prime|synctera|bond|galileo|i2c|form3|moov|dwolla|"
-                  r"hightouch finance|arcadia|forage|fundbox|kabbage|bluevine|ondeck|kapitus|parafin|wayflyer|clearco|"
-                  r"addi|kredivo|qonto|finom|iwoca|allica|zopa|wealthsimple|erebor|flex|neon|alpaca)\b", re.I)
-_CRYPTO = re.compile(r"\b(crypto\w*|blockchain|web3|digital assets?|stablecoins?|defi|tokeni[sz]\w*|bitcoin|ethereum|solana|"
-                     r"on-?chain|wallets?|kraken|paxos|circle|chainalysis|trm|anchorage|fireblocks|gemini|consensys|alchemy|phantom|"
-                     r"uniswap|polymarket|kalshi|bitgo|bullish|galaxy|ledger|moonpay|zerohash|zero hash|fortress|eigen\w*|"
-                     r"aptos|sui|mysten|near|avalanche|ava labs|chainlink|polygon|offchain|optimism|base|magic eden|opensea|"
-                     r"dydx|jump|wintermute|figure markets|securitize|ondo|superstate|agora|bridge|mesh|ripple|stellar|"
-                     r"coinbase|binance|okx|crypto\.com|robinhood crypto|paxos labs|bvnk|lightspark|strike|river|swan)\b", re.I)
-_AI = re.compile(r"\b(ai|a\.i\.|ml|machine learning|llms?|genai|gen ai|generative|agents?|agentic|models?|inference|"
-                 r"deep learning|nlp|computer vision|intelligence|openai|anthropic|cohere|mistral|perplexity|scale|"
-                 r"labs?)\b", re.I)
+_FIN_W = re.compile(r"\b(bank|banking|capital|financial|finance|fintech|payments?|lending|loans?|credit|insur\w*|invest\w*|wealth|"
+                    r"asset management|trading|brokerage|treasury|securities|mortgage|fund administration|accounting|billing|tax|"
+                    r"ledger|reconciliation|fraud|risk|underwriting|card issuing|money)\b", re.I)
+_FIN_CO = re.compile(r"^(stripe|plaid|ramp|brex|mercury|affirm|chime|robinhood|sofi|block|square|marqeta|adyen|carta|addepar|betterment|"
+                     r"wealthfront|current|novo|jeeves|relay financial|lemfi|rillet|taktile|hanover park|concourse|mosaic|greenboard|"
+                     r"ambrook|modern ?treasury|moderntreasury|lithic|alloy|socure|sardine|prove|clear street|tastytrade|citi\w*|"
+                     r"jpmorgan\w*|jp morgan\w*|goldman\w*|blackrock|blackstone|apollo|fidelity|wells fargo|capital one|visa|mastercard|"
+                     r"fiserv|wex|s&p global|moody'?s|nasdaq|cme group|ss&c\w*|broadridge|morningstar|ethos( life)?|lemonade|valon|"
+                     r"maxima|basis|numeric|campfire|dualentry|rho|tally|upgrade|dave|varo|acorns|stash|webull|ally|discover|"
+                     r"synchrony|intuit|navan|expensify|tipalti|melio|chargebee|anrok|avalara|klarna|upstart|pagaya|blend|"
+                     r"nubank|revolut|wise|remitly|flywire|payoneer|checkout\.com|rapyd|nuvei|unit|column|increase|synctera|"
+                     r"galileo|moov|dwolla|parafin|wayflyer|addi|kredivo|qonto|finom|iwoca|allica|zopa|wealthsimple|erebor|"
+                     r"flex|getflex|neon|empower\w*|athene|aresmgmt|ares management|capital group|capgroup|fmr|cmegroup|finra|"
+                     r"alkami|spgi|fico|bill|billcom|bill\.com|arcadia|pilot|meow|public|public\.com|ondo finance|paxos)\b", re.I)
+_CRYPTO_W = re.compile(r"\b(crypto\w*|blockchain|web3|digital assets?|stablecoins?|defi|tokeni[sz]\w*|bitcoin|ethereum|solana|"
+                       r"on-?chain|smart contracts?|wallets?|protocol)\b", re.I)
+_CRYPTO_CO = re.compile(r"^(kraken|kraken\.com|paxos labs|circle|chainalysis|trm( labs)?|trm-labs|anchorage\w*|fireblocks|gemini|consensys|"
+                        r"alchemy|phantom|uniswap\w*|polymarket|kalshi|bitgo|bullish|galaxy\w*|ledger|moonpay|zero ?hash|fortress|"
+                        r"eigen\w*|aptos\w*|mysten\w*|ava labs|chainlink\w*|polygon\w*|offchain labs|optimism|magic eden|opensea|"
+                        r"dydx|jump\w*|wintermute|figure( markets)?|securitize|superstate|agora|bridge|mesh|stellar\w*|binance|okx|"
+                        r"crypto\.com|bvnk|lightspark|strike|river|swan|merklescience|merkle science|blockchain\.com|ripple)\b", re.I)
+_AI = re.compile(r"\b(ai|a\.i\.|ml|machine learning|llms?|genai|gen ai|generative|agents?|agentic|inference|deep learning|nlp|"
+                 r"computer vision|applied ai|openai|anthropic|mistral\w*|perplexity|\.ai)\b|ai$|\.ai\b", re.I)
 def industry_rank(x):
-    """applicant 2026-12-16 "Finance->Crypto->AI": 0 = finance, 1 = crypto, 2 = AI, 3 = other (company, title and note text)."""
-    t = " ".join(str(x.get(k) or "") for k in ("company", "title", "note"))
-    if _CRYPTO.search(t): return 1 if not _FIN.search(x.get("company") or "") else 0
-    if _FIN.search(t): return 0
-    if _AI.search(t): return 2
+    """applicant 2026-12-16 "Finance->Crypto->AI": 0 = finance, 1 = crypto, 2 = AI, 3 = other. Judged from the company name and
+    the job title only (row notes carry unrelated words such as "public posting API")."""
+    co = (x.get("company") or "").strip(); ct = co + " " + (x.get("title") or "")
+    if _CRYPTO_CO.search(co): return 1
+    if _FIN_CO.search(co) or _FIN_W.search(ct): return 0
+    if _CRYPTO_W.search(ct): return 1
+    if _AI.search(ct): return 2
     return 3
 def rank(title):
     """Seniority order for the files (leadership first): 0 = chief / CTO ... 9 = senior IC, 10 = other."""

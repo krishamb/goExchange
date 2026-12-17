@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797429026.6183887,
+  "until": 1797468825.8696368,
   "code": 429,
-  "at": "2026-12-16T12:50:26Z",
-  "host": "apply.workable.com"
+  "at": "2026-12-16T23:53:45Z",
+  "note": "legal20 lane 20261216q: 429 on https://apply.workable.com/api/v1/widget/accounts/luminance-1 (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -120,10 +120,10 @@
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
  },
  "jobs.dover.com": {
-  "until": 1796159040.4995193,
-  "code": 503,
-  "at": "2026-11-30T21:04:00Z",
-  "note": "refused a radar agent 2026-11-30 ~21:00Z"
+  "until": 1797468962.2100122,
+  "code": 429,
+  "at": "2026-12-16T23:56:02Z",
+  "note": "legal20 lane 20261216q: 429 on https://jobs.dover.com/.well-known/search?q=Draftwise%20Product%20Manager%20Senior%20Back%20End%20Software%20Engineer (one-hour pause)"
  },
  "www.rippling.com": {
   "until": 1796168550.1516445,
@@ -1535,5 +1535,11 @@
   "code": 429,
   "at": "2026-12-16T23:00:10Z",
   "note": "startups lane 20261216e: 429 on https://www.ycombinator.com/companies/agave/jobs (one-hour pause)"
+ },
+ "jpmc.fa.oraclecloud.com": {
+  "until": 1797469144.8340106,
+  "code": 302,
+  "at": "2026-12-16T23:59:04Z",
+  "note": "lead3 lane 20261216r: the public recruitingCEJobRequisitions API answered 302 with no Location header twice (likely a bot block; it answered 200 to the banks lane at 07:56Z) - one-hour pause"
  }
 }
