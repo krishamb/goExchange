@@ -26540,13 +26540,13 @@
   "posted": "2026-12-04"
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Brainlabs",
   "title": "Senior Software Engineer",
   "url": "https://builtin.com/job/senior-software-engineer/12877283",
-  "apply_url": "",
-  "note": "bi1205a",
+  "apply_url": "https://job-boards.eu.greenhouse.io/brainlabs/jobs/5058445101",
+  "note": "bi1205a | 2026-12-17 am_match: employer posting https://job-boards.eu.greenhouse.io/brainlabs/jobs/5058445101 (remote US) -> Greenhouse bot",
   "dropped": "hand review 2026-12-05: digital media agency (client services)",
   "id": "aa800d38440a",
   "added": "2026-12-05T00:49:11Z",
@@ -53678,13 +53678,13 @@
   "posted": "2026-11-30"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Babylist",
   "title": "Staff Product Manager, AI (AI Builder)",
   "url": "https://builtin.com/job/staff-product-manager-addie-ai-builder/13004912",
-  "apply_url": "",
-  "note": "Posted 2026-12-09 (builtin); Remote (US); $242,300 - $290,700. Posted 2026-12-09 (Built In). Built In card 13004912 (hybrid product-management senior listing (14-day)). Staff PM leading Addie (AI assistant) and its agent platform at Babylist; remote-first (US / Canada); $242K-$291K. Employer board known in boards.json: greenhouse babylist (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "apply_url": "https://job-boards.greenhouse.io/babylist/jobs/6271424004",
+  "note": "Posted 2026-12-09 (builtin); Remote (US); $242,300 - $290,700. Posted 2026-12-09 (Built In). Built In card 13004912 (hybrid product-management senior listing (14-day)). Staff PM leading Addie (AI assistant) and its agent platform at Babylist; remote-first (US / Canada); $242K-$291K. Employer board known in boards.json: greenhouse babylist (not in the saved sweep; the main sweep may find the employer posting). Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | 2026-12-17 am_match: employer posting https://job-boards.greenhouse.io/babylist/jobs/6271424004 (remote US) -> Greenhouse bot",
   "id": "bf55e246358d",
   "added": "2026-12-13T08:50:09Z",
   "sent": [],
@@ -58152,7 +58152,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T07:42:25Z: bank VP-titled product role in New York (IC title at a financial firm; NY non-leadership out)"
  },
  {
   "route": "apply_myself",
@@ -59969,7 +59970,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T07:42:25Z: bank Engineering Manager - VP in New York (not a leadership title; NY non-leadership at a financial firm out)"
  },
  {
   "route": "bot_hold",
@@ -59986,7 +59988,8 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T07:42:25Z: bank VP-titled product role in New York (IC title at a financial firm; NY non-leadership out)"
  },
  {
   "route": "apply_myself",
@@ -63950,7 +63953,8 @@
   "sent": [
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "2026-12-17T07:42:25Z: Instacart at the 10-per-company limit"
  },
  {
   "route": "bot_hold",

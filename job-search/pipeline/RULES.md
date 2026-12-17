@@ -1046,3 +1046,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   moved on by then; without it the re-parse used the remote query and called every card remote). Re-screen li1217b kept 5:
   Pfizer Sr Director Data & Analytics Architecture and Core3 CTO -> Apply Myself; Capital One (at the limit), Archer SVP
   Full-Stack Engineer (an IC title at a financial firm in New York) and 1872 Consulting (staffing) out.
+- 2026-12-17 07:49Z: single Workday job searches (cxs) for Akamai and Roche/Genentech got 429 twice tonight (03:53Z / 04:35Z and
+  again at 07:49Z) while the Workday APPLY flow (Accenture, 9 submitted 06:18-06:46Z) worked. Do one-off Workday lookups in the
+  morning Workday sweep, not at night; both hosts paused 1 h. Also: the cloud container now restarts at every scheduled wake
+  (uptime 0 at 05:29Z, 06:16Z, 06:29Z, 07:29Z), killing nohup jobs, so finish bot runs and agents inside the turn and re-launch
+  anything scheduled for later (li_*.sh, gh_sweep_*.sh) at the start of each check-in.

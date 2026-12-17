@@ -2516,10 +2516,13 @@
   "babylist": {
    "name": "Babylist",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-16"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Staff Product Manager, AI (AI Builder)"
+   ],
    "status": "rejected 2026-10-12 (Staff Machine Learning Engineer): moving forward with other candidates"
   },
   "backblazeexternalwebsite": {
@@ -34918,6 +34921,16 @@
     "AI Platform Engineering Senior Manager",
     "AI Native Software Engineer - Products",
     "Accenture Edge for AWS Tech Practice Leader \u2013 Data and AI"
+   ]
+  },
+  "brainlabs": {
+   "name": "Brainlabs",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer"
    ]
   }
  }
