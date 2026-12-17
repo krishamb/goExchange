@@ -22120,9 +22120,10 @@
     "2026-12-07",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Software Architect - Enterprise AI",
     "Staff Software Engineer, Backend",
@@ -22131,7 +22132,8 @@
     "Staff Platform Engineer",
     "Senior Platform Engineer",
     "Manager, Software Engineering",
-    "Principal Product Manager"
+    "Principal Product Manager",
+    "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk"
    ],
    "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.",
    "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline."

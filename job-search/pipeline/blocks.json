@@ -9,10 +9,10 @@
   "at_ts": 1797463438.124536
  },
  "myworkdayjobs.com": {
-  "until": 1797467399.3351989,
+  "until": 1797471270.7818575,
   "code": 429,
-  "at": "2026-12-16T23:29:59Z",
-  "host": "disney.wd5.myworkdayjobs.com"
+  "at": "2026-12-17T00:34:30Z",
+  "host": "openlane.wd115.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
@@ -359,10 +359,10 @@
   "note": "refused the leadership lane 20261216d (extras.py)"
  },
  "careers.qualcomm.com": {
-  "until": 1797366243.6628492,
+  "until": 1797470572.4364932,
   "code": 403,
-  "at": "2026-12-15T19:24:03Z",
-  "note": "leadership lane 20261215: 403 on https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp&query=director&location=United%20States"
+  "at": "2026-12-17T00:22:52Z",
+  "note": "cpplead lane 20261217a: 403 on https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=100&query=C%2B%2B&location=United%20States&sort_by=timestamp (one-hour pause)"
  },
  "boldstart.vc": {
   "until": 1797015596.2348745,
@@ -867,10 +867,10 @@
   "note": "moved-boards lane 20261215: 406 on https://job-boards.greenhouse.io/venncity (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797365625.44829,
+  "until": 1797470848.19253,
   "code": 429,
-  "at": "2026-12-15T19:13:45Z",
-  "note": "leadership lane 20261215: 429 on https://jobs.workable.com/api/v1/jobs?query=director%20of%20ai&location=United%20States&day_range=3"
+  "at": "2026-12-17T00:27:28Z",
+  "note": "cpplead lane 20261217a: 429 on https://jobs.workable.com/api/v1/jobs?query=engineering%20manager&location=United%20States&day_range=14&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMTdUMDA6NTk6NTkuOT (one-hour pause)"
  },
  "jobs.gusto.com": {
   "until": 1797363257.725276,

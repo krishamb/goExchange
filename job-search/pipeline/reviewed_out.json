@@ -1474,5 +1474,35 @@
   "title": "Outbound PM",
   "at": "2026-12-17T00:01Z",
   "why": "outbound (market-facing) PM, product-marketing side; applicant rules exclude product marketing"
+ },
+ "builtin:Ciena|Director, Enterprise Data Engineering": {
+  "company": "Ciena",
+  "title": "Director, Enterprise Data Engineering",
+  "at": "2026-12-17T00:36Z",
+  "why": "Baltimore, MD (on-site / hybrid outside the Bay Area); enterprise data (corporate)"
+ },
+ "builtin:Vertafore|Sr. AI Engineer": {
+  "company": "Vertafore",
+  "title": "Sr. AI Engineer",
+  "at": "2026-12-17T00:36Z",
+  "why": "Colorado (state-limited, not Bay Area / remote US)"
+ },
+ "builtin:BECU|Sr Product Manager": {
+  "company": "BECU",
+  "title": "Sr Product Manager",
+  "at": "2026-12-17T00:36Z",
+  "why": "Tukwila, WA (credit union; on-site / hybrid outside the Bay Area)"
+ },
+ "builtin:Openforce|Product Manager I": {
+  "company": "Openforce",
+  "title": "Product Manager I",
+  "at": "2026-12-17T00:36Z",
+  "why": "numbered level (Product Manager I)"
+ },
+ "builtin:International Justice Mission|Director, Product Development, Relational Fundraising": {
+  "company": "International Justice Mission",
+  "title": "Director, Product Development, Relational Fundraising",
+  "at": "2026-12-17T00:36Z",
+  "why": "nonprofit fundraising program development, not software product"
  }
 }

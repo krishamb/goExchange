@@ -67061,5 +67061,127 @@
   "id": "6ec6815b7f66",
   "added": "2026-12-17T00:01:54Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Lightspeed Commerce",
+  "title": "Director, Product Management (Payments)",
+  "url": "https://jobs.ashbyhq.com/lightspeedhq/9550543a-7b99-41db-b3b0-d28f822a21d6",
+  "apply_url": "https://jobs.ashbyhq.com/lightspeedhq/9550543a-7b99-41db-b3b0-d28f822a21d6/application",
+  "note": "Posted 2026-12-11 (ashby); Remote, Remote (US): New York, Boston, Portland, New Jersey, Seattle listed; Ashby workplace type Remote; $225K - $255K (Ashby compensation tier). Lightspeed Commerce (POS and payments; Financial Services org). Owns the Payments line of business (GPV, payments penetration, merchant onboarding), leads Group PMs and Senior PMs across North America and EMEA, reports to the VP of Product, Financial Services; asks 2-3+ years at Director level. Ashby publishedAt 2026-12-11T19:41Z for this US copy; a Canada copy of the same role (Toronto / Ottawa, CA$220K-250K) was first published 2026-11-02, and the description text repeats that CAD range. Remote US, not East-Coast-only (Seattle and Portland listed). Ashby org lightspeedhq is not in boards.json (from the 2026-12-11 LastRound directory list; read once through the public posting API). Gates OK (0 prior). Source: lead3 lane 20261216r (finance > crypto > AI leadership).",
+  "id": "0e424c2e1f22",
+  "added": "2026-12-17T00:32:46Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Twilio",
+  "title": "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8396149",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); Remote, Remote US (posting: 'This role will be remote and eligible to be hired country wide'; the pay table has a San Francisco Bay Area tier); $282,240 - $352,800 base (most states); $298,880 - $373,600; $332,080 - $415,100 (SF Bay Area / NYC / Seattle). Defines the AI/ML vision for Identity, Fraud and Risk and a shared ML platform (data, MLOps, model and agent strategy) across Email, Messaging and Voice; 15+ years in ML / data / software engineering incl. senior architect or principal ML engineer roles. Greenhouse first published 2026-12-16 (saved sweep h1216j); the job page was read once on 2026-12-17 to confirm remote eligibility (no Bay Area exclusion, Bay Area pay tier listed). Not routed by the hourly sweep: harvest.py's 2026-12-15 domain-word rule drops it ('Risk' with the role part 'Sr Architect', which has no engineer / product noun); it is an ML architecture role. Twilio: 8 applied + 1 listed, so this row makes 10 of 10. Gates OK. Source: lead3 lane 20261216r (finance > crypto > AI leadership).",
+  "id": "3bfa483d50e7",
+  "added": "2026-12-17T00:32:46Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "PDI Technologies",
+  "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+  "url": "https://jobs.lever.co/pditechnologies/bd15e7ac-b110-4f8d-b4bd-5152b031f504",
+  "apply_url": "https://jobs.lever.co/pditechnologies/bd15e7ac-b110-4f8d-b4bd-5152b031f504/apply",
+  "note": "Posted 2026-12-16 (lever); Remote, Remote US; not stated. Leads the engineering organization (directors, managers, teams) of PDI's Security Solutions segment (security products and services for convenience-retail and petroleum brands), sets its strategy and roadmap, and makes AI-first engineering (Claude Code, Copilot, agentic frameworks) the way every team works. Engineering leadership of a security product line, not a security-engineering IC role; harvest.py dropped it on the word 'Security' (same case as the 2026-12-08 Censys / Airbnb team-name drops). Lever createdAt 2026-12-16 (saved sweep a1216p). PDI: 2 prior applications. Gates OK. Borderline for this lane's finance / crypto / AI focus: main session's call. Source: lead3 lane 20261216r (finance > crypto > AI leadership).",
+  "id": "a8bd6b7a96d7",
+  "added": "2026-12-17T00:32:46Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "withwisdom",
+  "title": "Principal Product Manager (Design)",
+  "url": "https://jobs.ashbyhq.com/withwisdom/f527e59f-dc96-4104-bce5-3348b2d3c200",
+  "apply_url": "https://jobs.ashbyhq.com/withwisdom/f527e59f-dc96-4104-bce5-3348b2d3c200/application",
+  "note": "Posted 2026-12-14 (ashby); Remote, Remote (US or Canada); not stated. Wisdom (dental billing company building AI agents that work alongside its billers; $21M Series A). Owns a major AI-first product area from research to launch and leads the rebuild of the design system; reports to the Head of Product; 8+ years combined product design and product management, recent hands-on AI product work. Caution: the posting wants a PM 'who came up through design' (a product-management title, but design-heavy); harvest.py dropped it on the word 'Design'. Not the ledger's Wisdom-AI (WisdomAI, applied 2026-12-15): a different company, so the company is given as the Ashby org name. Ashby publishedAt 2026-12-14 (saved sweep a1216p). Gates OK. Source: lead3 lane 20261216r (finance > crypto > AI leadership).",
+  "id": "7ab6b02e3547",
+  "added": "2026-12-17T00:32:46Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "gc-ai",
+  "title": "Member of Technical Staff, Data Platform",
+  "url": "https://jobs.ashbyhq.com/gc-ai/7bb77fc2-ce5d-469f-841b-8b5be75939ab",
+  "apply_url": "https://jobs.ashbyhq.com/gc-ai/7bb77fc2-ce5d-469f-841b-8b5be75939ab/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1216q.",
+  "id": "7026c508e433",
+  "added": "2026-12-17T00:36:53Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "jellyfish",
+  "title": "Senior Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/Jellyfish/de24f6d5-5ba3-4078-ae5e-db0202e412e4",
+  "apply_url": "https://jobs.ashbyhq.com/Jellyfish/de24f6d5-5ba3-4078-ae5e-db0202e412e4/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $165K \u2013 $235K \u2022 Offers Equity.  Source: hourly a1216q.",
+  "id": "79fb9df7be51",
+  "added": "2026-12-17T00:36:53Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "union-tech",
+  "title": "Senior Full Stack Software Engineer - San Jose",
+  "url": "https://jobs.ashbyhq.com/union-tech/465892de-26b9-4860-aa29-f3823960153d",
+  "apply_url": "https://jobs.ashbyhq.com/union-tech/465892de-26b9-4860-aa29-f3823960153d/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $148K \u2013 $238K \u2022 Offers Equity.  Source: hourly a1216q.",
+  "id": "51d0d6705f21",
+  "added": "2026-12-17T00:36:53Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "niantic-spatial",
+  "title": "Senior/Staff Product Engineer, Embodied AI",
+  "url": "https://jobs.ashbyhq.com/niantic-spatial/a09075f5-ae36-4b3c-ae4c-d33e2e17a60b",
+  "apply_url": "https://jobs.ashbyhq.com/niantic-spatial/a09075f5-ae36-4b3c-ae4c-d33e2e17a60b/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $207K \u2013 $265K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly a1216q.",
+  "id": "f51b7ca3b168",
+  "added": "2026-12-17T00:36:53Z",
+  "sent": [
+   "2026-12-17T00:37:03Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday_manual",
+  "company": "Workiva",
+  "title": "Lead AI Platform Product Manager",
+  "url": "https://workiva.wd503.myworkdayjobs.com/careers/job/USA---Remote/AI-Platform-Product-Manager_R12835",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (workday_manual); Remote (US); up to $335K. Workday (Workiva): Workiva's account-verification email never arrived on Dec 16, so the bot cannot finish; apply on Workiva's careers site. Source: Workday new sites wdnew1216.",
+  "id": "6aaa8ac3d3e4",
+  "added": "2026-12-17T00:36:54Z",
+  "sent": []
  }
 ]
