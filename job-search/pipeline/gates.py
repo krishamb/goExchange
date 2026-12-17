@@ -160,7 +160,7 @@ def same_company(x, k1, k2, slug="", variants=None):   # 2026-12-15 (vc lane): c
 
 # 2026-12-12 (Dice lane report): a posting URL is compared without tracking parameters but WITH the query parameters that
 # identify the job, so explore.jobs.netflix.net/careers/job?pid=... links (and ?gh_jid= / ?jobId= ones) are not all one posting.
-_JOBQ = re.compile(r"(?:^|&)((?:pid|gh_jid|jobid|job_id|jid|jk|reqid|req_id|requisitionid)=[^&#]+)", re.I)
+_JOBQ = re.compile(r"(?:^|&)((?:pid|gh_jid|jobid|job_id|jid|jk|reqid|req_id|requisitionid|id)=[^&#]+)", re.I)
 def _ukey(u, strip_app=False):
     base, _, q = (u or "").strip().partition("?")
     base = base.rstrip("/").lower()

@@ -4583,14 +4583,16 @@
    "roles": [
     "Senior Machine Learning Engineer",
     "Senior Software Engineer (Ruby/Rails), MVR",
-    "Engineering Manager, Verifications"
+    "Engineering Manager, Verifications",
+    "Director of Product, Mortgage"
    ],
    "dates": [
     "2026-11-04",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline) | 2026-12-14: Checkr Checkr says the role is no longer open to the applicant (closed / not moving forward): Senior Software Engineer (Ruby/Rails), MVR.",
    "rejected_roles": [
     "Senior Software Engineer (Ruby/Rails), MVR"
@@ -9037,13 +9039,16 @@
    "dates": [
     "2026-10-10",
     "2026-10-16",
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "VP, Forward Deployed Lead",
     "Director, Product Manager - Institutional Platform",
-    "Solutions Architect - TradFi & Digital Asset Systems"
+    "Solutions Architect - TradFi & Digital Asset Systems",
+    "Head of Market Data Development and Engineering",
+    "Director, Head of Execution"
    ],
    "status": "rejected 2026-12-14 (Director, Product Manager - Institutional Platform): Galaxy via Greenhouse, moving forward with other candidates | 2026-12-16 6:09 AM PT: rejected (Solutions Architect - TradFi & Digital Asset Systems): email",
    "rejected_roles": [
@@ -16288,9 +16293,13 @@
   "payoneer": {
    "name": "Payoneer",
    "dates": [
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-16"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Head of Product, PAYO Digital Bank - Stablecoin"
+   ]
   },
   "payos": {
    "company": "payos",
@@ -19780,12 +19789,14 @@
     "2026-09-30",
     "2026-10-03",
     "2026-10-07",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Director, AI Enterprise Transformation",
-    "Staff Software Engineer, Data Platforms - Cost Optimization"
+    "Staff Software Engineer, Data Platforms - Cost Optimization",
+    "Software Engineering Manager, AI Platform Engineering"
    ],
    "status": "rejected 2026-10-07; rejected 2026-11-11 (Senior Engineering Manager, Data): Email 2026-11-11: moving forward with other candidates"
   },
@@ -22418,15 +22429,18 @@
     "2026-09-29",
     "2026-09-30",
     "2026-12-03",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 6,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Engineering Manager, Servicing",
     "Principal Engineer, LLM",
-    "Senior Software Engineer, Home Lending"
+    "Senior Software Engineer, Home Lending",
+    "Director of Product, Machine Learning & Decisioning Platforms",
+    "Sr. Manager, Software Engineering - Machine Learning Simulations"
    ],
    "status": "rejected 2026-10-27 (Senior Engineering Manager, Servicing): the role went to a candidate already in final rounds"
   },
