@@ -560,8 +560,8 @@
  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Qualified-Success-Architecture_JR362355-1": {
   "company": "Salesforce",
   "title": "Senior Director, Qualified Success Architecture",
-  "at": "2026-12-15",
-  "why": "Salesforce at the 10-per-company limit (5 applied + 5 listed)"
+  "at": "2026-12-17T15:46Z",
+  "why": "UX / customer-success / revenue-analytics role"
  },
  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management---Hunter_JR369824": {
   "company": "Salesforce",
@@ -674,8 +674,8 @@
  "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Investment-Banking-Managing-Director---Software---Services_10079984-WD-1": {
   "company": "MUFG",
   "title": "Investment Banking Managing Director - Software & Services",
-  "at": "2026-12-16",
-  "why": "investment-banking coverage banker, not engineering"
+  "at": "2026-12-17T15:46Z",
+  "why": "investment-banking coverage MD, not a technology role"
  },
  "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/IT-Staff-Storage-Engineer_R53945": {
   "company": "Cadence",
@@ -776,20 +776,20 @@
  "https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/Sr-Engineer--Network_R-054896": {
   "company": "LPL Financial",
   "title": "Sr Engineer, Network",
-  "at": "2026-12-16 Workday wd1215b",
-  "why": "network engineering (infrastructure networking, out by role type)"
+  "at": "2026-12-17T15:46Z",
+  "why": "network engineering"
  },
  "https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Chicago-IL-USA/Director--Product-Leader---Healthcare-Underwriting_R-8531": {
   "company": "CNA",
   "title": "Director, Product Leader - Healthcare Underwriting",
-  "at": "2026-12-16 Workday wd1215b",
-  "why": "insurance product-line leadership for healthcare underwriting (coverage and pricing), not software/technology product management"
+  "at": "2026-12-17T15:46Z",
+  "why": "insurance underwriting product, not software"
  },
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/GA-Atlanta/Sustainability---Capital-Project-and-Infrastructure---Director_780058WD": {
   "company": "pwc",
   "title": "Sustainability - Capital Project and Infrastructure - Director",
-  "at": "2026-12-16 Workday wd1215b",
-  "why": "consulting firm (out)"
+  "at": "2026-12-17T15:46Z",
+  "why": "procurement / sustainability / activation, not technology"
  },
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Senior-Associate--Full-Stack-AI-Engineer---AWS_767199WD": {
   "company": "pwc",
@@ -1280,14 +1280,14 @@
  "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Director--AI-Learning--Remote-_01895165": {
   "company": "RTX",
   "title": "Director, AI Learning (Remote)",
-  "at": "2026-12-16T20:45:23Z",
-  "why": "AI learning / training director (not engineering or product); remote limited to Connecticut"
+  "at": "2026-12-17T15:46Z",
+  "why": "remote limited to Connecticut; defense"
  },
  "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Senior-Software-Engineering-Manager--Financial-Reporting_Req194951-1": {
   "company": "The Home Depot",
   "title": "Senior Software Engineering Manager, Financial Reporting",
-  "at": "2026-12-16T20:45:23Z",
-  "why": "remote limited to Georgia / Texas or on-site in Atlanta"
+  "at": "2026-12-17T15:46Z",
+  "why": "internal financial-reporting systems (business systems)"
  },
  "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/TEXAS---VIRTUAL---TX01/Distinguished-Engineer---Identity---Access-Management-Architecture--Remote-_Req200497": {
   "company": "The Home Depot",
@@ -1654,5 +1654,77 @@
   "title": "Data Analytics Technical Lead",
   "at": "2026-12-17T15:38Z",
   "why": "analytics / BI lead, unleveled, no pay shown"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/User-Interface-User-Experience-Principal-Architect_JR369126-1": {
+  "company": "Salesforce",
+  "title": "User Interface/User Experience Principal Architect",
+  "at": "2026-12-17T15:46Z",
+  "why": "UX / customer-success / revenue-analytics role"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Revenue-Analytics---Infrastructure_JR371316": {
+  "company": "Salesforce",
+  "title": "Director, Revenue Analytics & Infrastructure",
+  "at": "2026-12-17T15:46Z",
+  "why": "UX / customer-success / revenue-analytics role"
+ },
+ "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Staff-Machine-Learning-Engineer_JOBREQ-2616040": {
+  "company": "Unity",
+  "title": "Staff Machine Learning Engineer",
+  "at": "2026-12-17T15:46Z",
+  "why": "Unity at the 10-per-company limit"
+ },
+ "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-Washington-USA/Machine-Learning-Engineer_JOBREQ-2615890": {
+  "company": "Unity",
+  "title": "Staff Machine Learning Infrastructure Engineer- Online",
+  "at": "2026-12-17T15:46Z",
+  "why": "Unity at the 10-per-company limit"
+ },
+ "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/CyberEngineering-Director_2605724": {
+  "company": "Marvell",
+  "title": "CyberEngineering Director",
+  "at": "2026-12-17T15:46Z",
+  "why": "security engineering leadership"
+ },
+ "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Principal-HPC-Engineer_JR-202625606": {
+  "company": "General Motors",
+  "title": "Principal HPC Engineer",
+  "at": "2026-12-17T15:46Z",
+  "why": "GM at the 10-per-company limit"
+ },
+ "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/New-York-City-New-York/Director--Product-Commercialization_R-296578": {
+  "company": "Mastercard",
+  "title": "Director, Product Commercialization",
+  "at": "2026-12-17T15:46Z",
+  "why": "commercialization (go-to-market)"
+ },
+ "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Director--Demand-Generation--Capital-One-Software--Remote-_R999798-1": {
+  "company": "Capital One",
+  "title": "Director, Demand Generation- Capital One Software (Remote)",
+  "at": "2026-12-17T15:46Z",
+  "why": "demand generation (marketing)"
+ },
+ "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Global-Procurement---Core-Technology-Sourcing-Lead--Director_780673WD": {
+  "company": "pwc",
+  "title": "Global Procurement \u2013 Core Technology Sourcing Lead, Director",
+  "at": "2026-12-17T15:46Z",
+  "why": "procurement / sustainability / activation, not technology"
+ },
+ "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Senior-Director--Platforms---Activation_780331WD-1": {
+  "company": "pwc",
+  "title": "Senior Director, Platforms & Activation",
+  "at": "2026-12-17T15:46Z",
+  "why": "procurement / sustainability / activation, not technology"
+ },
+ "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Director--Product-Performance_1672466-1": {
+  "company": "Centene",
+  "title": "Director, Product Performance",
+  "at": "2026-12-17T15:46Z",
+  "why": "remote limited to Florida"
+ },
+ "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Senior-Director--Network-Platform-Engineering_JR-163544": {
+  "company": "Equinix",
+  "title": "Senior Director, Network Platform Engineering",
+  "at": "2026-12-17T15:46Z",
+  "why": "data-center network platform"
  }
 }
