@@ -1067,3 +1067,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-17 11:43Z: Greenhouse boards-api answered 429 halfway through full sweep h1217b, started 7,080 s after h1217a
   (with ~8 single-job API lookups plus 3 Greenhouse bot runs in between). Host paused to 12:42Z. Next full sweep no
   earlier than ~14:45Z (3 h); at night keep >= 3 h between full sweeps and batch single-job lookups into the sweep.
+- 2026-12-17 14:51Z: Greenhouse boards-api answered 429 again about halfway through full sweep h1217c (3 h after the 11:43Z
+  429), at the default 4 workers. Next full sweeps run with HARVEST_GH_WORKERS=2 and >= 3 h apart; if a half-sweep is
+  refused, the next one starts from the other half (HARVEST_ONLY with the unread boards) rather than repeating the first half.

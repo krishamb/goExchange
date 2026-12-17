@@ -35,8 +35,11 @@ def get(u, t=30):
         if e.code in (401, 403, 406, 429, 503):
             with LOCK:
                 if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 1 h", flush=True)
+        elif e.code == 404:   # 2026-12-17 (ashlev lane): a wrong board token used to look like an empty board; list them per sweep
+            with LOCK: NOT_FOUND.add(u)
         return None
     except Exception: return None
+NOT_FOUND = set()
 import urllib.parse
 
 # 2026-12-04: "Tech Lead Manager" titles (Glean, Scale AI) are engineering (\btech lead)
@@ -228,6 +231,8 @@ for a in ([] if FROM else ATS):
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
         for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
+if NOT_FOUND and not FROM:   # 2026-12-17: boards whose API answered 404 (wrong or retired token), for boards.json clean-up
+    json.dump(sorted(NOT_FOUND), open(os.path.join(OUTD, f"{tag}_404.json"), "w"), indent=1); print(f"  404 boards: {len(NOT_FOUND)} (harvest/{tag}_404.json)", flush=True)
 if FROM: jobs = json.load(open(FROM))
 else: json.dump(jobs, open(os.path.join(OUTD, (f"only_{tag}_raw.json" if (os.environ.get("HARVEST_ONLY") or os.environ.get("HARVEST_ONLY_ADDED")) else f"{tag}_raw.json")), "w"))   # 2026-12-10: a partial (named-board) sweep must not shadow rows.posted()'s newest a*_raw.json / h*_raw.json lookup
 # 2026-11-28: the old scratchpad pipeline (lost in the reset) had already screened every Ashby / Lever posting published
