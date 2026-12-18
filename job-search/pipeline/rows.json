@@ -72660,8 +72660,8 @@
   "company": "Glean",
   "title": "Forward Deployed Product Manager, Manufacturing",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
-  "apply_url": "",
-  "note": "Posted 2026-12-05 (date from Getro) (greenhouse); Remote (US); $170,000 - $280,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 4761010005 belongs to the same id run (Getro batch 2026-12-05) as the three sibling Forward Deployed PM postings the applicant has already applied to: Financial Services 4760897005, Consumer & Retail 4760899005 and Life Sciences 4760878005. This is a software product manager embedded with manufacturing-industry customers, the same role type as those three. Earlier screens dropped it only because harvest's NO list contains the word 'manufacturing', which is meant for manufacturing engineering. Glean has 9 applications in the ledger, so this is the 10th and last slot under the 10-per-company limit. Gate ok. Found on jobs.sapphireventures.com (Getro, remote US). Source: vc lane 2026-12-18e. Source: vc lane 20261218e. | 2026-12-18T23:00:16Z: gleanwork was not in today's Greenhouse sweep range; confirm first_published (Getro says 12-05) before the bot runs it.",
+  "apply_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+  "note": "Posted 2026-12-05 (date from Getro) (greenhouse); Remote (US); $170,000 - $280,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 4761010005 belongs to the same id run (Getro batch 2026-12-05) as the three sibling Forward Deployed PM postings the applicant has already applied to: Financial Services 4760897005, Consumer & Retail 4760899005 and Life Sciences 4760878005. This is a software product manager embedded with manufacturing-industry customers, the same role type as those three. Earlier screens dropped it only because harvest's NO list contains the word 'manufacturing', which is meant for manufacturing engineering. Glean has 9 applications in the ledger, so this is the 10th and last slot under the 10-per-company limit. Gate ok. Found on jobs.sapphireventures.com (Getro, remote US). Source: vc lane 2026-12-18e. Source: vc lane 20261218e. | 2026-12-18T23:00:16Z: gleanwork was not in today's Greenhouse sweep range; confirm first_published (Getro says 12-05) before the bot runs it. | 2026-12-18T23:47:09Z: employer Greenhouse posting found (first_published 2026-12-04); routed to the Greenhouse bot.",
   "id": "cd009ad4e57a",
   "added": "2026-12-18T19:54:08Z",
   "sent": []
@@ -72947,28 +72947,30 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Verana Health",
   "title": "Staff Backend Engineer, Platform",
-  "url": "https://builtin.com/job/staff-backend-engineer-platform/13781611",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 141600-200000.  Source: hourly 1218x.",
+  "url": "https://job-boards.greenhouse.io/veranahealth/jobs/8984036002",
+  "apply_url": "https://job-boards.greenhouse.io/veranahealth/jobs/8984036002",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 141600-200000.  Source: hourly 1218x. | 2026-12-18T23:47:09Z: employer Greenhouse posting found (first_published 2026-12-18); routed to the Greenhouse bot.",
   "id": "4eb21e076147",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/staff-backend-engineer-platform/13781611"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Peregrine Technologies, Inc.",
   "title": "Principal Software Engineer",
-  "url": "https://www.builtinsf.com/job/principal-software-engineer/13783378",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 260000-320000.  Source: hourly 1218x.",
+  "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4765235005",
+  "apply_url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4765235005",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 260000-320000.  Source: hourly 1218x. | 2026-12-18T23:47:09Z: employer Greenhouse posting found (first_published 2026-12-18); routed to the Greenhouse bot.",
   "id": "3496c31da4f5",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://www.builtinsf.com/job/principal-software-engineer/13783378"
  },
  {
   "route": "apply_myself",
@@ -72983,28 +72985,30 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Tekmetric",
   "title": "Senior Product Manager, Payments",
-  "url": "https://builtin.com/job/senior-product-manager-payments/13783786",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1218x.",
+  "url": "https://job-boards.greenhouse.io/tekmetric/jobs/6301526004",
+  "apply_url": "https://job-boards.greenhouse.io/tekmetric/jobs/6301526004",
+  "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1218x. | 2026-12-18T23:47:09Z: employer Greenhouse posting found (first_published 2026-12-18); routed to the Greenhouse bot.",
   "id": "692efe78b518",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-product-manager-payments/13783786"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Tekmetric",
   "title": "Senior Product Manager, Fintech",
-  "url": "https://builtin.com/job/senior-product-manager-fintech/13783785",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1218x.",
+  "url": "https://job-boards.greenhouse.io/tekmetric/jobs/6301534004",
+  "apply_url": "https://job-boards.greenhouse.io/tekmetric/jobs/6301534004",
+  "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1218x. | 2026-12-18T23:47:09Z: employer Greenhouse posting found (first_published 2026-12-18); routed to the Greenhouse bot.",
   "id": "8ec2a8bd1863",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-product-manager-fintech/13783785"
  },
  {
   "route": "apply_myself",

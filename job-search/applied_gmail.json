@@ -9600,9 +9600,10 @@
     "2026-10-17",
     "2026-12-03",
     "2026-12-05",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-18"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Tech Lead Manager, AI Evaluations",
     "Machine Learning Engineer, Enterprise Brain",
@@ -9611,7 +9612,8 @@
     "Tech Lead Manager, Product Growth",
     "Forward Deployed Product Manager, Financial Services",
     "Forward Deployed Product Manager, Consumer & Retail",
-    "Forward Deployed Product Manager, Life Sciences"
+    "Forward Deployed Product Manager, Life Sciences",
+    "Forward Deployed Product Manager, Manufacturing"
    ],
    "status": "rejected 2026-10-29 (Machine Learning Engineer, Enterprise Brain): Gem notice: moving forward with other candidates whose experience more closely aligns."
   },
@@ -16527,13 +16529,15 @@
    "name": "Peregrine Technologies",
    "dates": [
     "2026-09-29",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-18"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Member of Biz Ops & Strategy",
     "Staff Software Engineer, Traffic",
-    "Staff Applied AI Engineer, Toolkit"
+    "Staff Applied AI Engineer, Toolkit",
+    "Principal Software Engineer"
    ],
    "rejected": true,
    "status": "rejected 2026-12-09 (Staff Software Engineer, Traffic): Gmail 17:32Z; rejected 2026-12-14 (Staff Applied AI Engineer, Toolkit): Peregrine, not a strong fit"
@@ -21260,14 +21264,17 @@
    "roles": [
     "Senior Engineering Manager",
     "Senior Product Manager, Growth",
-    "Senior Product Manager, AI"
+    "Senior Product Manager, AI",
+    "Senior Product Manager, Fintech",
+    "Senior Product Manager, Payments"
    ],
    "dates": [
     "2026-12-02",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-18"
    ],
-   "count": 3
+   "count": 5
   },
   "teledyneflir": {
    "name": "Teledyne FLIR",
@@ -22954,14 +22961,16 @@
    "via": "cloud_greenhouse (ventureloop 40d feed)",
    "dates": [
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-18"
    ],
    "roles": [
     "Senior Software Engineer",
     "Senior Director, Data Development",
-    "Senior Software Engineer (Hybrid - New York City or San Francisco)"
+    "Senior Software Engineer (Hybrid - New York City or San Francisco)",
+    "Staff Backend Engineer, Platform"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development); rejected 2026-12-04 (Senior Software Engineer (Hybrid - New York City or San Francisco)): decided not to move forward"
   },
   "verantos": {
