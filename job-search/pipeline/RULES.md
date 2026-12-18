@@ -1167,3 +1167,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Apply Myself (required 'Human Check'). Held: Nucleus Senior PM (asks 4-7 years). Most of the list has no software / product
   openings or only Florida on-site roles. jobs.gusto.com 403 (Cloudflare) paused 1 h. Name clash: the ledger's "Kira" is Kira
   Learning (4 applications); list kirafin.ai as "Kira Financial" so the gate doesn't confuse them.
+- 2026-12-17 ~6:10 PM PT (applicant, after the Florida-startups report): "It is okay Apply to Florida based except GlobalSettlement"
+  -> FLORIDA roles count in ANY work mode (on-site, hybrid, remote), like the Bay Area; Global Settlement stays never-apply.
+  harvest.py loc_ok returns "florida" for Florida / FL / Miami / Fort Lauderdale / Boca Raton / Tampa / Orlando / Palm Beach /
+  Coral Gables / Doral / Tallahassee / Sarasota / Clearwater / Fort Myers / Lake Mary / Aventura ... (city names that also exist
+  elsewhere need ", FL"); the tools that exec the loc_ok slice (builtin, feeds, dice, getro, li, oracle, sr, workday, yc) get it
+  too. Re-screen of today's saved Ashby / Lever / Greenhouse data: Foundation Health Senior SWE (Orlando) -> one_click;
+  CesiumAstro Melbourne FL x5 (GNC / systems / materials / flight-software project) and Applied Intuition (limit, defense) out.
+  Florida list leftovers: Remitian's Staff SWE Payments (Miami hybrid) and BOB's Miami roles appear only on LinkedIn / job
+  sites, not on the employers' own careers pages, so there is no employer posting to apply through.

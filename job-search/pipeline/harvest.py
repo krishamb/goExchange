@@ -73,6 +73,10 @@ NY_LEAD = re.compile(r"\b(chief|cto|cio|ciso|cpo|head of|director|senior vice pr
 def loc_ok(locs, remote, wp):
     s = " / ".join(l for l in locs if l)
     if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
+    # 2026-12-17 ~6 PM PT applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Florida roles count in any
+    # work mode (Global Settlement stays on the never-apply list).
+    if re.search(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", s, re.I) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I):
+        return True, "florida"
     w = (wp or "").lower().replace("-", "").replace(" ", "")
     # 2026-12-09 applicant: "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE ROLES NOW ON" (NY hybrid especially for
     # Head of Eng / CTO / VP Eng / Director roles). New York on-site and New Jersey stay out.
