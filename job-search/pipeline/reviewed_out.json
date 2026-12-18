@@ -98,8 +98,8 @@
  "https://job-boards.greenhouse.io/hanwhadatacenters/jobs/4546941009": {
   "company": "Hanwha Data Centers",
   "title": "Senior Manager, Energy Engineering",
-  "at": "2026-12-15T10:33Z",
-  "why": "hand-reviewed out 2026-12-15 (over the 10-per-company limit, robotics / hardware / AV, biology / chemistry, docs / content, consulting / staffing, numbered level, template, financial-firm NY below Director, or older than 14 days)"
+  "at": "2026-12-18T18:07:25Z",
+  "why": "data-center energy engineering (facilities) (Greenhouse sweep h1218i)"
  },
  "https://job-boards.greenhouse.io/seyond/jobs/6284331004": {
   "company": "Seyond",
@@ -398,8 +398,8 @@
  "https://job-boards.greenhouse.io/nasdaq/jobs/4541522009": {
   "company": "Nasdaq",
   "title": "Lead - Software Engineering",
-  "at": "2026-12-15",
-  "why": "Nasdaq is a financial firm: New York hybrid only at Director and above"
+  "at": "2026-12-18T18:07:25Z",
+  "why": "exchange: New York non-leadership role (other offices out of area) (Greenhouse sweep h1218i)"
  },
  "https://boards.greenhouse.io/zuora/jobs/8485782?gh_jid=8485782": {
   "company": "Zuora",
@@ -1124,8 +1124,8 @@
  "https://job-boards.greenhouse.io/syllo/jobs/4541297009": {
   "company": "Syllo",
   "title": "Senior Product Manager (J.D.)",
-  "at": "2026-12-16T19:34:31Z",
-  "why": "requires a J.D."
+  "at": "2026-12-18T18:07:25Z",
+  "why": "requires a J.D. (law degree) (Greenhouse sweep h1218i)"
  },
  "https://jobs.ashbyhq.com/applied/37fa509c-71ef-4e84-a1d1-6533fb2fc75b": {
   "company": "Applied",
@@ -1800,10 +1800,10 @@
   "why": "government digital-services contractor (client delivery for state and federal agencies)"
  },
  "https://jobs.ashbyhq.com/harvey/92c7241b-1e79-404d-a79d-e19756630f77": {
-  "company": "Harvey",
+  "company": "harvey",
   "title": "Engineering Manager, Product - SF",
-  "at": "2026-12-17T20:36:02Z",
-  "why": "per-company limit (Harvey)"
+  "at": "2026-12-18T17:35:08Z",
+  "why": "harvey is at the 10-per-company limit"
  },
  "https://jobs.lever.co/matchgroup/fa696018-5711-485d-85cc-66e624f55011": {
   "company": "Match Group",
@@ -2384,8 +2384,8 @@
  "https://jobs.ashbyhq.com/headway/64f16aab-5e54-436f-ab1b-c95fa3fb2ffe": {
   "company": "headway",
   "title": "Senior Engineering Manager - Provider",
-  "at": "2026-12-18T08:32:59Z",
-  "why": "held: Headway at the 10-per-company limit (needs the applicant's OK)"
+  "at": "2026-12-18T17:35:08Z",
+  "why": "headway is at the 10-per-company limit (held: needs the applicant's OK)"
  },
  "https://jobs.lever.co/pingwind/3d2f8c60-0f5d-4f19-99c3-7e9a76862c8a": {
   "company": "pingwind",
@@ -2396,8 +2396,8 @@
  "https://jobs.ashbyhq.com/ClassPass/27b2a893-764c-47a1-887f-88f8bd9b2145": {
   "company": "ClassPass",
   "title": "Technical Product Manager",
-  "at": "2026-12-18T08:32:59Z",
-  "why": "TPM is out"
+  "at": "2026-12-18T18:07:25Z",
+  "why": "employer posting date 2026-11-18 (older than the 14-day window); Technical PM itself is in scope"
  },
  "https://jobs.ashbyhq.com/composio/8ac5ca78-da0f-422f-a5e6-41a321fefde3": {
   "company": "composio",
@@ -2536,5 +2536,23 @@
   "title": "Lead Adobe Experience Platform (AEP) Architect",
   "at": "2026-12-18T16:35:09Z",
   "why": "Adobe implementation consultancy (consulting)"
+ },
+ "https://jobs.ashbyhq.com/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87": {
+  "company": "harvey",
+  "title": "Senior/Staff Product Manager, Billing and Insights",
+  "at": "2026-12-18T17:35:08Z",
+  "why": "harvey is at the 10-per-company limit"
+ },
+ "https://jobs.ashbyhq.com/headway/9128c189-029c-416d-a360-ad2c4fa7e7ee": {
+  "company": "headway",
+  "title": "Staff Product Manager, Prescribers",
+  "at": "2026-12-18T17:35:08Z",
+  "why": "headway is at the 10-per-company limit (held: needs the applicant's OK)"
+ },
+ "https://builtin.com/job/senior-full-stack-developer-sora-union/13766891": {
+  "company": "Sora Union",
+  "title": "Senior Full Stack Developer for Sora Union",
+  "at": "2026-12-18T17:35:08Z",
+  "why": "talent agency / staffing"
  }
 }

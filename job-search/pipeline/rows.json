@@ -72329,37 +72329,37 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Restaurant Brands International",
   "title": "Vice President, Engineering",
   "url": "https://rbi.wd3.myworkdayjobs.com/en-US/RBI_External_Career_Site/job/Vice-President--Engineering_R2780",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Miami, FL (in office); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "note": "Posting date not shown (workday); Miami, FL (in office); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
   "id": "afc7440aa443",
   "added": "2026-12-18T13:38:57Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Computrition",
   "title": "VP of Engineering",
   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Computrition-Careers/job/VP-of-Engineering_R53151-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Fully remote (US or Canada); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "note": "Posting date not shown (workday); Fully remote (US or Canada); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
   "id": "fa7429fc5640",
   "added": "2026-12-18T13:38:57Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Lennar",
   "title": "Sr. Software Engineer, Lennar.com",
   "url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Sr-Software-Engineer--Lennarcom_R26_0000000562",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
   "id": "87132851f633",
   "added": "2026-12-18T13:38:57Z",
   "sent": []
@@ -72458,6 +72458,66 @@
   "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-18 (jobicy); remote (remote (US)); pay not stated; found on jobicy. Apply from the feed page (no employer link found). (SeatGeek's own job board is not read by the bots; apply on SeatGeek's careers site.) Source: hourly 1218q (Built In + feeds).",
   "id": "065676a8eb69",
   "added": "2026-12-18T16:35:09Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "speak",
+  "title": "Head of Enterprise Engineering",
+  "url": "https://jobs.ashbyhq.com/speak/00c76b50-dd23-45cb-9efe-79794c6b2a86",
+  "apply_url": "https://jobs.ashbyhq.com/speak/00c76b50-dd23-45cb-9efe-79794c6b2a86/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $230K \u2013 $320K \u2022 Offers Equity.  Source: hourly a1218r (Ashby/Lever).",
+  "id": "8cbf7777e475",
+  "added": "2026-12-18T17:35:08Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "NetVendor",
+  "title": "Engineering Lead",
+  "url": "https://builtin.com/job/engineering-lead/13767380",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In); pay not stated. Remote US; asks 7+ years; property-maintenance vendor-compliance SaaS. Built In dates it 2026-12-18; no employer board found. Source: hourly Built In bi1218r. Source: hourly bi1218r (Built In).",
+  "id": "c4afc5f6c614",
+  "added": "2026-12-18T17:35:09Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Talkspace",
+  "title": "Senior Software Engineer",
+  "url": "https://www.talkspace.com/careers/job?gh_jid=6232210004",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; $146,000 - $180,000.  Source: Greenhouse sweep h1218i.",
+  "id": "36ae60a0220a",
+  "added": "2026-12-18T18:07:25Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Nscale",
+  "title": "Principal Technical Product Manager, Deployment Automation",
+  "url": "https://job-boards.eu.greenhouse.io/nscaleoperationsukltd/jobs/5079832101",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; pay not stated.  Source: Greenhouse sweep h1218i.",
+  "id": "6da734498307",
+  "added": "2026-12-18T18:07:25Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Zuora",
+  "title": "Engineering Manager, Agentic Products",
+  "url": "https://boards.greenhouse.io/zuora/jobs/8485782?gh_jid=8485782",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (greenhouse); location as posted; pay not stated.  Source: Greenhouse sweep h1218i.",
+  "id": "a7cc1a48c4ac",
+  "added": "2026-12-18T18:07:25Z",
   "sent": []
  }
 ]

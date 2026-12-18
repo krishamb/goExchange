@@ -1304,3 +1304,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   kept clear; Workday refused the first lookup (lennar.wd1, 429) at 13:38Z for the 4th hour running. Workday leads Lennar,
   Computrition, RBI (and PTC, already listed) stored as bot_hold with "date unverified": check dates after ~17:00Z (9 AM
   PT), then the Workday bot. Next Greenhouse stretch (board 890) not before ~15:36Z, started inside that check-in.
+- 2026-12-18 17:30Z: Workday refused the first request every hour from ~06:30Z to 17:30Z (429 on lennar.wd1, ptc.wd1,
+  talentmanagementsolution.wd3, rbi.wd3; 403 on autodesk.wd1, vsp.wd1). The unverified wdsearch leads (Lennar, Computrition,
+  RBI, PTC) moved to Apply Myself with "check the posting date". Retry Workday (bot and lookups) no earlier than Saturday
+  morning PT; keep one request per attempt.
+- 2026-12-18 18:07Z Greenhouse sweep h1218i read 154 boards (902-1055) before a 429 (daytime limit is higher than overnight).
+  Bot queue for after the 19:06Z pause end: Zuora EM Agentic Products (Foster City, exec resume), Talkspace Senior SWE (NY
+  remote, $146-180K), Nscale Principal Technical PM Deployment Automation (SF/Seattle/US remote; EU Greenhouse board - the bot
+  may not support job-boards.eu.greenhouse.io; Apply Myself if it fails). Reminder: Technical PRODUCT Manager is in scope
+  (only technical PROGRAM managers are out).
