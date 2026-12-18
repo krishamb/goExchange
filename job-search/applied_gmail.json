@@ -9276,7 +9276,10 @@
    "aliases": [
     "Genentech (Roche)"
    ],
-   "status": "rejected 2026-12-12 (Director of Engineering - Commercial Pharma US Patient Insights, Targeting, Optimization and Measurement): Genentech (Roche Workday) email 3:00 PM PT, moving ahead with other candidates"
+   "status": "rejected 2026-12-18 (Senior Director, Data Management & Analytical Data Science Solutions): Genentech Workday email 3:01 PM PT, moving ahead with other candidates; rejected 2026-12-12 (Director of Engineering - Commercial Pharma US Patient Insights, Targeting, Optimization and Measurement): Genentech (Roche Workday) email 3:00 PM PT, moving ahead with other candidates",
+   "rejected_roles": [
+    "Senior Director, Data Management & Analytical Data Science Solutions"
+   ]
   },
   "generacpowersystems": {
    "name": "Generac Power Systems",
