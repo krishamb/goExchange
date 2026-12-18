@@ -71983,5 +71983,29 @@
   "id": "9f913cfcf676",
   "added": "2026-12-18T06:33:24Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "The D. E. Shaw Group",
+  "title": "Head of Engineering & AI, Healthcare RCM Platform",
+  "url": "https://www.deshaw.com/careers/head-of-engineering-ai-healthcare-rcm-platform-6059",
+  "apply_url": "",
+  "note": "Posted 2026-12-13 (date from LinkedIn, via the JobPilot mirror's first-found date; the employer page shows no posting date) (other); New York, NY (employer page; work mode not stated - the LinkedIn listing shows it as Remote); $250,000 - $350,000 base + annual performance bonus + NewCo equity. Head of Engineering & AI for Cove's new AI-native healthcare revenue-cycle-management (RCM) platform (Cove = D. E. Shaw's buy-and-build private-equity strategy; the hire builds the NewCo platform from inception with the CEO). Owns engineering strategy, roadmap and architecture; AI agents across eligibility, prior authorization, claims, denials, payment posting; shared data / orchestration platform integrating EHRs, clearinghouses, payers; recruits the engineering team; leads technology diligence for acquisitions. Asks 8+ years building software and leading technical teams (head / VP / director of engineering valued), 0-to-1 product building, AI products in production. Financial firm, New York leadership title (Head of): counts hybrid or on-site; LinkedIn shows it as remote. Apply on deshaw.com (Apply button -> apply.deshaw.com form). LinkedIn applicant count unknown (applicant: skip if 60+). Source: liweb lane (LinkedIn through web search; JobPilot mirror listing 'Head of Engineering and AI, Healthcare RCM Platform at The D. E. Shaw Group - Remote', first found 2026-12-13) -> employer careers page. gates.allow: ok (no cap / level rule this run, 0 prior). Source: liweb lane 20261218d (LinkedIn via search). Source: liweb lane 20261218d.",
+  "id": "e65c1e545e64",
+  "added": "2026-12-18T07:08:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Prudentia Sciences",
+  "title": "Senior Manager, Engineering",
+  "url": "https://jobs.ashbyhq.com/prudentia-sciences/7e8718ee-f27e-453e-a45a-f97910f3ef93",
+  "apply_url": "https://jobs.ashbyhq.com/prudentia-sciences/7e8718ee-f27e-453e-a45a-f97910f3ef93/application",
+  "note": "Posted 2026-12-13 (ashby); hybrid, Boston, New York or San Francisco (hybrid); $250,000 - $320,000. Re-posted 2026-12-13 (the earlier posting closed on Dec 14 and was never sent). Source: liweb lane 20261218d. Source: liweb lane 20261218d.",
+  "id": "e3402aa371a2",
+  "added": "2026-12-18T07:08:34Z",
+  "sent": []
  }
 ]

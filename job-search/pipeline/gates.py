@@ -192,7 +192,10 @@ def allow(company, title, url="", extra=()):
     slug = slug_of(url)
     q = [x for x in list(queued()) + list(extra) if same_company(x, k1, k2, slug)]
     q = [x for x in q if not any(same_role(x.get("title"), r) for r in p["roles"])]   # a listed role the applicant has since applied to counts once
-    if any(same_role(title, x.get("title")) for x in q): return False, "same role already queued / listed"
+    # 2026-12-18 (liweb lane, Prudentia): a row dropped because its posting CLOSED (rows.py check) and never sent does not block a
+    # re-post of the same role under a new posting
+    q_block = [x for x in q if not (not x.get("sent") and isinstance(x.get("dropped"), str) and re.search(r"(^|: )closed\b|closed on the employer|no longer on the employer", x["dropped"]))]
+    if any(same_role(title, x.get("title")) for x in q_block): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
     if os.environ.get("GATES_NO_CAP"): return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
     q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot

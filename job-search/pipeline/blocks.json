@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797523667.7660155,
+  "until": 1797580905.3951292,
   "code": 429,
-  "at": "2026-12-17T15:07:47Z",
-  "note": "builtin lane 20261217g: 429 on https://apply.workable.com/api/v1/widget/accounts/lawnstarter"
+  "at": "2026-12-18T07:01:45Z",
+  "note": "liweb lane 20261218d: 429 (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -386,10 +386,10 @@
   "note": "builtin lane 20261211 employer posting lookup: 429 on https://www.workable.com/api/accounts/550255?details=true"
  },
  "careers.nea.com": {
-  "until": 1797276874.314139,
+  "until": 1797580690.309803,
   "code": 403,
-  "at": "2026-12-13T19:34:34Z",
-  "note": "refused the VC lane agent 20261213b (https://careers.nea.com/jobs)"
+  "at": "2026-12-18T06:58:10Z",
+  "note": "vc1 lane 20261218d: 403 on https://careers.nea.com/jobs (one-hour pause)"
  },
  "www.finsmes.com": {
   "until": 1797147839.9831946,
@@ -1015,10 +1015,10 @@
   "note": "bay lane 20261216e: 429 on one careers-page read (https://morphllm.com/careers); one-hour pause"
  },
  "www.stash.com": {
-  "until": 1797453764.9408278,
+  "until": 1797581258.1494677,
   "code": 403,
-  "at": "2026-12-16T19:42:44Z",
-  "note": "nyc lane 20261216e: 403 on https://www.stash.com/careers (one-hour pause)"
+  "at": "2026-12-18T07:07:38Z",
+  "note": "ghsearch lane 20261218d: 403 on a careers page (one-hour pause)"
  },
  "www.arcesium.com": {
   "until": 1797453769.998279,
@@ -1678,15 +1678,45 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797557723.8258016,
+  "until": 1797580815.3574502,
   "code": 403,
-  "at": "2026-12-18T00:35:23Z",
-  "note": "dh34 lane 20261218a (digital-health named list): 403 on https://ats.rippling.com/exacare-inc/jobs (one-hour pause)"
+  "at": "2026-12-18T07:00:15Z",
+  "note": "alerts lane 20261218d: Cloudflare 403 on https://ats.rippling.com/api/v2/board/hammerspace/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
   "code": 429,
   "at": "2026-12-18T00:35:24Z",
   "note": "dh34 lane 20261218a (digital-health named list): 429 on https://careers.joinvoy.com/jobs (one-hour pause)"
+ },
+ "www.terrafirma.ai": {
+  "until": 1797580878.0343728,
+  "code": 403,
+  "at": "2026-12-18T07:01:18Z",
+  "note": "funded lane 20261218d: 403 on https://www.terrafirma.ai (one-hour pause)"
+ },
+ "www.symetra.com": {
+  "until": 1797580949.422185,
+  "code": 403,
+  "at": "2026-12-18T07:02:29Z",
+  "note": "liweb lane 20261218d: 403 (one-hour pause)"
+ },
+ "www.chime.com": {
+  "until": 1797581114.1373599,
+  "code": 403,
+  "at": "2026-12-18T07:05:14Z",
+  "note": "ghsearch lane 20261218d: 403 on a careers page (one-hour pause)"
+ },
+ "kalshi.com": {
+  "until": 1797581115.6714976,
+  "code": 429,
+  "at": "2026-12-18T07:05:15Z",
+  "note": "ghsearch lane 20261218d: 429 on a careers page (one-hour pause)"
+ },
+ "www.earnest.com": {
+  "until": 1797581259.7586966,
+  "code": 403,
+  "at": "2026-12-18T07:07:39Z",
+  "note": "ghsearch lane 20261218d: 403 on a careers page (one-hour pause)"
  }
 }

@@ -1233,3 +1233,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   greenhouse.io requests), wdsearch (Workday / Oracle / Jobvite links from web search; no Workday requests). Wellfound and VentureLoop
   stay unfetched (Wellfound only in the applicant's Chrome); LinkedIn / Indeed only through alert emails and search results.
   Credible Principal PM and Esri Sr C++ submitted by the Greenhouse bot (day 53).
+- 2026-12-18 ~07:10Z liweb lane: 1 row (D. E. Shaw Head of Engineering & AI, Healthcare RCM Platform, New York -> Apply Myself);
+  ~75% of ~45 LinkedIn leads were already listed / applied / gated. The agents share a 200-searches-per-turn WebSearch limit, which
+  this lane hit after ~30 searches (other search lanes will be short too). gates.py fix: a row dropped because its posting CLOSED
+  (never sent) no longer blocks a re-post of the same role (Prudentia Senior Manager, Engineering re-posted Dec 13 -> one_click).
