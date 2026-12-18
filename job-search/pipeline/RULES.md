@@ -1143,3 +1143,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Software Engineer role as the C++/Java application (dropped); TypeScript/JavaScript left out as front-end.
 - 2026-12-18 00:20Z: applicant pasted 34 digital health companies (On My Radar No.399) -> lane dh34 (agent; brief
   BRIEF_20261218a_dh34.md; Hippocratic AI skipped: never-apply).
+- 2026-12-18 00:20-01:26Z dh34 lane (34 digital health companies, applicant list): 38 rows (13 Greenhouse, 25 Ashby).
+  Greenhouse bot s187 submitted 9: Garner Health x5 (Director of Product - Financial Incentives, Manager Engineering, Staff SWE,
+  Senior MLOps Engineer, Senior PM Payment Foundations), TailorCare Director of Product, Medallion Staff SWE + Staff PM
+  Enterprise, Rightway Senior PM PBM Platform. To Apply Myself: Iterative Health x3 (required typed 'Applicant's Statement &
+  Acknowledgement'), TailorCare Lead ML/AI Engineer (years question). 25 Ashby rows -> ASHBY_AUTO_2026-12-18_0046Z.
+  Held for the applicant (lane): Headway at the 10 limit (11 fitting roles); Cohere Health blocked by the never-apply word
+  "cohere" (the AI lab Cohere is on the list; Cohere Health is a different company - editing NEVER_APPLY needs the applicant's
+  OK); senior titles asking 3-4 years; Assort Research Engineer (research title rule).
+- Workday wd_batch_1217r / 1218a (container restart ~00:38Z mid-run; resumed with the 6 left): submitted Cloudera EM Enterprise AI,
+  Equinix Senior Manager Product Software Arch & Eng + Staff SWE AI Infrastructure, Collectors Staff SWE PSA CX, SailPoint Senior
+  Data Platform Engineer, Alation Staff SWE, Pixar Senior SWE Render Pipeline. Credit Acceptance 'Manager II' and Etsy 'Staff ML
+  Engineer I' skipped by the bot's numbered-level guard; CrowdStrike: account sign-in failed -> Apply Myself.

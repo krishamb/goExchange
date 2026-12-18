@@ -843,9 +843,13 @@
   "alation": {
    "name": "Alation",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-17"
    ],
-   "count": 1
+   "count": 2,
+   "roles": [
+    "Staff Software Engineer"
+   ]
   },
   "albert": {
    "name": "Albert",
@@ -5034,13 +5038,15 @@
    "dates": [
     "2026-10-08",
     "2026-10-14",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-17"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Software Engineer, Anywhere Cloud - AI Systems & Runtimes",
     "Global AI Solutions Director - Financial Services",
-    "Director, Global AI Industry Solutions - Financial Services (IC Role)"
+    "Director, Global AI Industry Solutions - Financial Services (IC Role)",
+    "Engineering Manager - Enterprise AI"
    ],
    "status": "rejected 2026-10-18; rejected 2026-12-02 (Director, Global AI Industry Solutions - Financial Services (IC Role), 261465): Cloudera via Workday 12:13 AM PT Dec 2: moving forward with other candidates",
    "rejected": true
@@ -5342,12 +5348,14 @@
    ],
    "dates": [
     "2026-10-08",
-    "2026-10-20"
+    "2026-10-20",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Data Engineer",
-    "Staff Applied AI Engineer"
+    "Staff Applied AI Engineer",
+    "Staff Software Engineer - PSA CX"
    ],
    "note": "both Workday applications (2026-10-08 Senior Data Engineer, 2026-10-20 Staff Applied AI Engineer) answered Yes to \"Are you a customer or dealer associated with PSA, PCGS, WATA, or SGC?\" (rule bug, fixed 2026-10-20 in apply.py); the applicant may want to correct it with Collectors"
   },
@@ -7618,15 +7626,18 @@
     "2026-10-15",
     "2026-12-10",
     "2026-12-13",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 6,
+   "count": 8,
    "roles": [
     "Director, Product Software Architecture and Eng",
     "Vice President, Product Architecture & Security Platforms",
     "Staff Engineer, Product Software",
     "Senior Director Applied Machine Learning",
-    "Principal Engineer, Product Software"
+    "Principal Engineer, Product Software",
+    "Senior Manager, Product Software Arch and Eng",
+    "Staff Software Engineer, AI Infrastructure"
    ],
    "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward | 2026-12-14: Equinix turned down: Senior Director Applied Machine Learning.",
    "rejected_roles": [
@@ -9154,11 +9165,17 @@
    "dates": [
     "2026-09-29",
     "2026-09-30",
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-17"
    ],
-   "count": 3,
+   "count": 8,
    "roles": [
-    "Staff Data Engineer"
+    "Staff Data Engineer",
+    "Director of Product, Financial Incentives",
+    "Manager, Engineering",
+    "Staff Software Engineer",
+    "Senior Machine Learning Operations Engineer",
+    "Senior Product Manager, Payment Foundations"
    ],
    "status": "closed 2026-10-29 (Staff Software Engineer (Developer Experience)): Greenhouse notice: the position has been filled, so not moving forward for this role; encouraged to apply to other openi"
   },
@@ -18198,14 +18215,16 @@
     "2026-10-16",
     "2026-12-03",
     "2026-12-05",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Sr. Software Engineer",
     "Senior Manager, Infrastructure",
     "Senior Software Engineer, Fullstack (Ruby on Rails)",
-    "Senior Product Manager, Advocate"
+    "Senior Product Manager, Advocate",
+    "Senior Product Manager, PBM Platform"
    ],
    "status": "rejected 2026-11-18 (Sr. Software Engineer): Greenhouse email: not moving forward; rejected 2026-12-14 (Senior Manager, Infrastructure): Rightway via Greenhouse, not moving forward"
   },
@@ -18656,11 +18675,13 @@
    "name": "SailPoint",
    "dates": [
     "2026-10-08",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Director, Product Architecture"
+    "Director, Product Architecture",
+    "Senior Data Platform Engineer"
    ]
   },
   "sakurahealth": {
@@ -20862,12 +20883,14 @@
    "name": "TailorCare",
    "dates": [
     "2026-10-21",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior ML/AI Engineer",
-    "VP, Engineering"
+    "VP, Engineering",
+    "Director of Product"
    ],
    "note": "Greenhouse confirmation 2026-10-21T19:25Z; already in ledger (role and date present)",
    "status": "rejected 2026-10-28 (Senior ML/AI Engineer): Not proceeding with candidacy."
@@ -26868,11 +26891,13 @@
   "pixar": {
    "name": "Pixar",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Engineer, Storage Metadata and Context"
+    "Staff Engineer, Storage Metadata and Context",
+    "Senior Software Engineer, Render Pipeline Group"
    ]
   },
   "collectorsuniverse": {
@@ -35077,6 +35102,17 @@
    "count": 1,
    "roles": [
     "Software Engineer (C++/Java)"
+   ]
+  },
+  "medallion": {
+   "name": "Medallion",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 2,
+   "roles": [
+    "Staff Software Engineer",
+    "Staff Product Manager, Enterprise"
    ]
   }
  }

@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797548421.8888824
+  "t": 1797556782.9628308
  },
  "remotive.com_last": {
   "at_ts": 1797546590.2926452
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797552021.8649683,
+  "until": 1797560382.9366937,
   "code": 429,
-  "at": "2026-12-17T23:00:21Z"
+  "at": "2026-12-18T01:19:42Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1666,14 +1666,26 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 304,
-  "read": 214,
+  "i": 432,
+  "read": 128,
   "of": 1910,
-  "at": "2026-12-17T23:00:21Z"
+  "at": "2026-12-18T01:19:42Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
   "why": "429 on the CXS job search (3 site names tried) 2026-12-17 22:32Z; tenant/site name unconfirmed",
   "at": "2026-12-17T22:33:04Z"
+ },
+ "ats.rippling.com": {
+  "until": 1797557723.8258016,
+  "code": 403,
+  "at": "2026-12-18T00:35:23Z",
+  "note": "dh34 lane 20261218a (digital-health named list): 403 on https://ats.rippling.com/exacare-inc/jobs (one-hour pause)"
+ },
+ "careers.joinvoy.com": {
+  "until": 1797557724.0715854,
+  "code": 429,
+  "at": "2026-12-18T00:35:24Z",
+  "note": "dh34 lane 20261218a (digital-health named list): 429 on https://careers.joinvoy.com/jobs (one-hour pause)"
  }
 }
