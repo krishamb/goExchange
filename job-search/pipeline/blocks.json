@@ -9,11 +9,10 @@
   "at_ts": 1797578431.389339
  },
  "myworkdayjobs.com": {
-  "until": 1797579031.6082249,
+  "until": 1797582648.6860135,
   "code": 429,
-  "at": "2026-12-18T06:30:31Z",
-  "host": "cadence.wd1.myworkdayjobs.com",
-  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
+  "at": "2026-12-18T07:30:48Z",
+  "host": "rbi.wd3.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
