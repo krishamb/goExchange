@@ -1134,3 +1134,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   has Mountain View); Applied Compute states pay only in the description; boards.json "kalshi" Greenhouse board is stale.
 - harvest.py every-other-hour Greenhouse rule (gh_last + 7000 s) skipped h1218a at 00:01Z; gh_sweep_1218b.sh waits for it
   (~00:57Z) and continues from board 304, 10 s apart.
+- 2026-12-17 ~4:20 PM PT (applicant, answering "Allow more than one unleveled role per company for Sierra, Applied Compute,
+  Databento and Zeromatter?"): "Allow more per company" -> for THOSE FOUR companies only, more than one unleveled title may be
+  listed (the 10-per-company limit, pay floor, location and role-type rules still apply). Added: Sierra x4 (Payments
+  Infrastructure, Agent - Financial Services, Agent Runtime, Inference; Sierra now at 10 applied + listed), Applied Compute x3,
+  Zeromatter x4 (Machine Learning Engineer left out: perception; Developer Productivity left out: DevOps-type) -> auto page
+  ASHBY_AUTO_2026-12-18_0021Z (11). Databento C++/C# and C++/Rust: the Greenhouse bot's same-role guard refused them as the same
+  Software Engineer role as the C++/Java application (dropped); TypeScript/JavaScript left out as front-end.
+- 2026-12-18 00:20Z: applicant pasted 34 digital health companies (On My Radar No.399) -> lane dh34 (agent; brief
+  BRIEF_20261218a_dh34.md; Hippocratic AI skipped: never-apply).
