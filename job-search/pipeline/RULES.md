@@ -1208,3 +1208,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   since 12-04; 86 older and 23 undated left out); rows marked sent. rows.py check (closed postings) skipped tonight: it
   reads Greenhouse job pages, which would spend the boards-api budget before the 05:16Z sweep stretch. LinkedIn guest
   search waits for its 24 h spacing (~06:22Z).
+- 2026-12-18 05:40Z Greenhouse stretch h1218d: read 140 boards (440-579) before a 429 (boards-api paused to ~06:40Z); 4 kept,
+  none fit (Tailscale FDE Canada/UK only, Qualified Digital x2 Adobe consulting, Rubrik TAM manager). Credible Principal PM
+  and Esri Sr C++ (Built In, both on known Greenhouse boards) get looked up on job-boards after the pause
+  ($SC/tools/gh_lookup_credible_esri.sh) and go to the bot; the next stretch (gh_sweep_1218e) waits for 07:55Z so the hour
+  before it stays clear of that bot run.
