@@ -72485,13 +72485,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Talkspace",
   "title": "Senior Software Engineer",
   "url": "https://www.talkspace.com/careers/job?gh_jid=6232210004",
   "apply_url": "",
-  "note": "Posted 2026-12-18 (greenhouse); location as posted; $146,000 - $180,000.  Source: Greenhouse sweep h1218i.",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; $146,000 - $180,000.  Source: Greenhouse sweep h1218i. | 2026-12-18T19:18:51Z bot stopped: required question 'Talkspace HQ is based in NYC, and this role will be working EST oriented hours. If you are based within NYC you may be required to work two days in office / hybrid. Are you okay with this?' is a schedule commitment only the applicant can answer; everything else was filled.",
   "id": "36ae60a0220a",
   "added": "2026-12-18T18:07:25Z",
   "sent": []
@@ -72518,6 +72518,54 @@
   "note": "Posted 2026-12-15 (greenhouse); location as posted; pay not stated.  Source: Greenhouse sweep h1218i.",
   "id": "a7cc1a48c4ac",
   "added": "2026-12-18T18:07:25Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Superhuman%20Platform%20Inc",
+  "title": "Senior Product Manager, B2B Growth",
+  "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/153eeeda-19c9-40b6-8e12-f9c2a83e2ea5",
+  "apply_url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/153eeeda-19c9-40b6-8e12-f9c2a83e2ea5/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $206K \u2013 $258K.  Source: hourly a1218s (Ashby/Lever).",
+  "id": "5643f0e086ed",
+  "added": "2026-12-18T18:34:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "trustly",
+  "title": "Senior ML Ops Engineer",
+  "url": "https://jobs.ashbyhq.com/trustly/3f10e917-d594-4b9b-9401-7d8977071f68",
+  "apply_url": "https://jobs.ashbyhq.com/trustly/3f10e917-d594-4b9b-9401-7d8977071f68/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $148K \u2013 $222K \u2022 Offers Bonus.  Source: hourly a1218s (Ashby/Lever).",
+  "id": "2f1f0444b92f",
+  "added": "2026-12-18T18:34:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "lancedb",
+  "title": "Senior Software Engineer, Control Plane",
+  "url": "https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1",
+  "apply_url": "https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $180K \u2013 $250K \u2022 Offers Equity.  Source: hourly a1218s (Ashby/Lever).",
+  "id": "4a74128e2a04",
+  "added": "2026-12-18T18:34:54Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "hinge-health",
+  "title": "Senior Full-Stack Software Engineer - Core Product",
+  "url": "https://jobs.ashbyhq.com/hinge-health/029922c4-a481-45b2-81f9-9c4dd76d3f1d",
+  "apply_url": "https://jobs.ashbyhq.com/hinge-health/029922c4-a481-45b2-81f9-9c4dd76d3f1d/application",
+  "note": "Posted 2026-12-15 (ashby); location as posted; $158.4K \u2013 $217K \u2022 Offers Equity.  Source: hourly a1218s (Ashby/Lever).",
+  "id": "59847c7678b4",
+  "added": "2026-12-18T18:34:54Z",
   "sent": []
  }
 ]

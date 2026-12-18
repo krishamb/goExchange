@@ -4722,7 +4722,10 @@
     "Senior Software Engineer, Query",
     "Engineering Manager, Execution"
    ],
-   "status": "rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now; rejected 2026-12-05 (Staff Software Engineer, Delivery Engineering): not the best fit at this time; rejected 2026-12-07 (Staff Software Engineer, On-Prem): not the best fit at this time; rejected 2026-12-08 (Senior Software Engineer, Query): CircleCI (Greenhouse) email 9:32 AM PT: not the best fit at this time"
+   "status": "rejected 2026-12-18 (Engineering Manager, Execution): not the best fit at this time; rejected 2026-10-06 (Staff Software Engineer): experience impressive but not the best fit now; rejected 2026-12-05 (Staff Software Engineer, Delivery Engineering): not the best fit at this time; rejected 2026-12-07 (Staff Software Engineer, On-Prem): not the best fit at this time; rejected 2026-12-08 (Senior Software Engineer, Query): CircleCI (Greenhouse) email 9:32 AM PT: not the best fit at this time",
+   "rejected_roles": [
+    "Engineering Manager, Execution"
+   ]
   },
   "cisco": {
    "name": "Cisco",
@@ -6930,7 +6933,10 @@
     "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
     "Principal Product Manager, Tigris Agent Cloud"
    ],
-   "status": "2026-12-14: Dropbox declined Principal Product Manager, Tigris Agent Cloud (applied 2026-12-13) as over its limit of 3 applications per 30 days; no new Dropbox applications before 2027-01-02"
+   "status": "rejected 2026-12-18 (Staff Infrastructure Software Engineer, Tigris Agent Cloud): reviewed, not moving forward; 2026-12-14: Dropbox declined Principal Product Manager, Tigris Agent Cloud (applied 2026-12-13) as over its limit of 3 applications per 30 days; no new Dropbox applications before 2027-01-02",
+   "rejected_roles": [
+    "Staff Infrastructure Software Engineer, Tigris Agent Cloud"
+   ]
   },
   "drunixsolutioninc": {
    "name": "Drunix Solution Inc",
@@ -15016,16 +15022,18 @@
     "2026-09-29",
     "2026-09-30",
     "2026-10-29",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-18"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Senior Staff Cloud Native Software Engineer",
     "Principal Software Engineer - Fleet Management",
     "Director, HPC Systems Software Engineering",
     "Foundry Engineering Lead",
     "Staff HPC Systems Software Engineer",
-    "Senior Engineer, Storage Services"
+    "Senior Engineer, Storage Services",
+    "Principal Technical Product Manager, Deployment Automation"
    ]
   },
   "nscaleoperationsukltd": {
@@ -24327,15 +24335,17 @@
    "dates": [
     "2026-10-15",
     "2026-10-29",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-18"
    ],
    "roles": [
     "Sr Director, Payments Engineering",
     "Manager, SW Engineering",
     "Sr Forward Deployed Engineer",
-    "Manager, Software Engineering"
+    "Manager, Software Engineering",
+    "Engineering Manager, Agentic Products"
    ],
-   "count": 4,
+   "count": 5,
    "status": "rejected 2026-10-09: pursuing candidates whose experience more closely aligns; rejected 2026-11-03: pursuing candidates whose experience more closely aligns"
   },
   "zwift": {
@@ -28243,6 +28253,10 @@
    ],
    "count": 1,
    "roles": [
+    "Senior ML Engineer"
+   ],
+   "status": "rejected 2026-12-18 (Senior ML Engineer): after the interview process, decided not to move forward",
+   "rejected_roles": [
     "Senior ML Engineer"
    ]
   },
