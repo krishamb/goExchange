@@ -1122,3 +1122,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Samsara Applied PM AI Agents (on-site with customers), Fivetran Director Systems Engineering (internal business systems),
   Motive Sr PM Connected Devices (hardware/firmware) and Reddit (limit) out. Next: gh_sweep_1218a.sh continues from board 304
   when the pause ends (~00:01Z), 10 s apart (~360 boards an hour at most) to stay under the refusal threshold.
+- 2026-12-17 ~4:00 PM PT nov32 lane (32 November-funded companies, applicant list): 27 rows found; 22 kept after the
+  10-per-company limit (Zipline at 9 + 1, Sentry at 10) and one level per team (Kalepa Staff kept, Senior dropped).
+  Greenhouse bot (s184/s185): Zipline Director of Software Engineering - Marketplace, Kalepa Staff Backend x2 (IT, Operations),
+  Databento Software Engineer (C++/Java) submitted. 16 Ashby rows + 4 earlier = 20-role auto page ASHBY_AUTO_2026-12-18_0000Z
+  (built with ROWS_POST_DAYS=0 and a 0.07-day added window: named-list rows have no posting-date limit). Nominal x2 (Gem) to
+  Apply Myself. Greenhouse bot level guard: unleveled titles need level_rule starting with "relaxed" (Databento s184 skip).
+  Agent's open questions for the applicant: lifting one-unleveled-role-per-company for Sierra (~24 SF roles $230-390K),
+  Applied Compute, Databento, Zeromatter; 3 roles asking under 5 years (Nooks PM Deal Agents, Q-CTRL PM, Sentry Sr SWE Issue
+  Detection). Pipeline gaps it found: Zeromatter's Ashby location has no city (hourly sweep drops it; the API postal address
+  has Mountain View); Applied Compute states pay only in the description; boards.json "kalshi" Greenhouse board is stale.
+- harvest.py every-other-hour Greenhouse rule (gh_last + 7000 s) skipped h1218a at 00:01Z; gh_sweep_1218b.sh waits for it
+  (~00:57Z) and continues from board 304, 10 s apart.

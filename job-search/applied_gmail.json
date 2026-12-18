@@ -11775,11 +11775,14 @@
    "name": "Kalepa",
    "dates": [
     "2026-09-30",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
-    "Staff Applied AI Engineer - Kalepa for Underwriting"
+    "Staff Applied AI Engineer - Kalepa for Underwriting",
+    "Staff Backend Software Engineer - Kalepa for IT",
+    "Staff Backend Software Engineer - Kalepa for Operations"
    ]
   },
   "kapitus": {
@@ -24083,9 +24086,10 @@
     "2026-10-15",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-17"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Staff Software Engineer \u2013 Integrations Platform",
     "Senior Data Engineer - Data Platform",
@@ -24094,7 +24098,8 @@
     "Staff Software Engineer - Routing Engine",
     "Sr. Manager, Software Engineering \u2013 Marketplace",
     "Senior Full Stack Software Engineer, Data",
-    "AI Tooling Software Engineer - Data Platform, Autonomy"
+    "AI Tooling Software Engineer - Data Platform, Autonomy",
+    "Director of Software Engineering, Marketplace"
    ],
    "status": "rejected 2026-10-21 (Staff Software Engineer - Integrations Platform); rejected 2026-11-03 (Senior/Staff Linux Kernel Engineer - Avionics SW): not moving forward with candidacy | 2026-12-14: Zipline turned down Staff Software Engineer - Routing Engine.",
    "rejected_roles": [
@@ -35062,6 +35067,16 @@
    "rejected": true,
    "rejected_roles": [
     "Lead AI Engineer - Enterprise Data & AI"
+   ]
+  },
+  "databento": {
+   "name": "Databento",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1,
+   "roles": [
+    "Software Engineer (C++/Java)"
    ]
   }
  }
