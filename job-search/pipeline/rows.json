@@ -60793,13 +60793,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "other",
+  "route": "one_click",
+  "ats": "ashby",
   "company": "Mindbody",
   "title": "Manager, Software Engineering",
-  "url": "https://co.mindbodyonline.com/careers/opportunities/0cc83319-5cf6-4fb3-9fdb-3877df43c950",
-  "apply_url": "",
-  "note": "Posted 2026-12-10 (employer page JSON-LD datePosted) (other); United States - Remote; $164,250 - $219,000. Posted 2026-12-10. Mindbody / ClassPass (Playlist); engineering manager, 3+ years managing a team of 6+; apply on the employer page. Found via a Getro VC board (listed there as ClassPass). Source: leadership lane 20261214c.",
+  "url": "https://jobs.ashbyhq.com/mindbody/0cc83319-5cf6-4fb3-9fdb-3877df43c950",
+  "apply_url": "https://jobs.ashbyhq.com/mindbody/0cc83319-5cf6-4fb3-9fdb-3877df43c950/application",
+  "note": "Posted 2026-12-10 (employer page JSON-LD datePosted) (other); United States - Remote; $164,250 - $219,000. Posted 2026-12-10. Mindbody / ClassPass (Playlist); engineering manager, 3+ years managing a team of 6+; apply on the employer page. Found via a Getro VC board (listed there as ClassPass). Source: leadership lane 20261214c. | 2026-12-18T07:15:16Z employer Ashby posting found (ashdisc lane) -> auto page.",
   "id": "6ab212aa7552",
   "added": "2026-12-14T19:25:21Z",
   "sent": [
@@ -60807,7 +60807,8 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "builtin_url": "https://co.mindbodyonline.com/careers/opportunities/0cc83319-5cf6-4fb3-9fdb-3877df43c950"
  },
  {
   "route": "apply_myself",
@@ -72056,6 +72057,30 @@
   "note": "Posted 2026-12-09 (workday); Remote (United States); not stated in the search result. Posted 2026-12-09 per the posting's structured data (datePosted) as reported in a web-search result on 2026-12-18 (no Workday request made); application deadline 2026-12-31. Director of Product Management for Pax8's Agentic Platform Enablement Experience (APEX): AI / agentic platform product leadership. Pax8 (cloud marketplace, Denver, remote-first). Prior at Pax8: Senior Data Engineer II, Staff Software Engineer (ledger count 3). Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday / Oracle via search).",
   "id": "465b7d19cdb9",
   "added": "2026-12-18T07:10:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Whatnot",
+  "title": "Engineering Manager, Applied AI",
+  "url": "https://jobs.ashbyhq.com/whatnot/4b5b8982-be2b-4645-b145-279da1f57094",
+  "apply_url": "https://jobs.ashbyhq.com/whatnot/4b5b8982-be2b-4645-b145-279da1f57094/application",
+  "note": "Posted 2026-12-17 (ashby); Hub-based (SF Bay Area), San Francisco, CA / New York, NY (hub-based: home or a hub office; must live within commuting distance of the SF or NYC hub); $245K - $300K + equity. Ashby datePosted 2026-12-17 (JSON-LD on the hosted posting page; Whatnot's posting API answers 404, its hosted board jobs.ashbyhq.com/whatnot lists 126 postings). Whatnot (live-shopping marketplace). Leads ML engineers and applied scientists in Applied AI, Whatnot's central ML org: content understanding, user modeling, retrieval and ranking for feeds / search / notifications / ads, plus Trust & Safety and fraud models; offline eval, shadow tests, online A/B. Asks 6+ years shipping ML systems to production incl. 2+ years managing ML engineers / applied scientists. Re-post of the Dec 8 listing (row with posting a2a47ab8, dropped as closed 2026-12-10, never sent); 0 prior Whatnot applications; gate ok. Source: ashdisc lane 20261218d (new Ashby boards).",
+  "id": "d9ec86f09b94",
+  "added": "2026-12-18T07:15:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ClassPass",
+  "title": "Sr Software Engineer - Backend",
+  "url": "https://jobs.ashbyhq.com/ClassPass/df500d6a-0a61-4dfa-9da7-0d6ff5fc0e2c",
+  "apply_url": "https://jobs.ashbyhq.com/ClassPass/df500d6a-0a61-4dfa-9da7-0d6ff5fc0e2c/application",
+  "note": "Posted 2026-12-04 (ashby); Remote, United States - Remote; $150,000 - $205,000 base + performance bonus (stated in the description). Ashby publishedAt 2026-12-04T01:34Z. ClassPass (Playlist: ClassPass + Mindbody; fitness and wellness marketplace). Backend services and APIs in a microservices environment (Java, Kotlin, Python, TypeScript; SQL; New Relic / Kibana); contributes to architecture decisions and mentors. Asks 8+ years building and operating backend systems for large-scale SaaS. New board (ClassPass not in boards.json); 0 prior applications; gate ok. Source: ashdisc lane 20261218d (new Ashby boards).",
+  "id": "e8194f06d1aa",
+  "added": "2026-12-18T07:15:15Z",
   "sent": []
  }
 ]

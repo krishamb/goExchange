@@ -2528,7 +2528,6 @@
   "pragmatike",
   "prefect",
   "projecteleven",
-  "prometheus",
   "promise",
   "prompt",
   "propel",
@@ -2777,7 +2776,6 @@
   "super.com",
   "hopper",
   "tempo-xyz",
-  "anagram",
   "quora",
   "bayesianhealth",
   "vastai",
@@ -3938,7 +3936,6 @@
   "Watershed",
   "pangramlabs",
   "modus",
-  "sabi",
   "ollama",
   "granola",
   "navi",
@@ -4263,7 +4260,9 @@
   "granica",
   "upgrade",
   "continualresearch",
-  "uptimeai"
+  "uptimeai",
+  "ClassPass",
+  "mindbody"
  ],
  "lever": [
   "1inch",
@@ -4787,6 +4786,7 @@
  "ashby_hosted": [
   "evenup",
   "chainlink-labs",
-  "Lime"
+  "Lime",
+  "whatnot"
  ]
 }

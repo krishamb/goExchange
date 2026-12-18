@@ -1257,3 +1257,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Engineering (date unclear). Tip from the lane: several company careers pages embed their Greenhouse jobs (brex.com/careers,
   asana.com/jobs/all, thatch.com/jobs, icapital.com/careers, newrelic.com/careers ...) - one request per company, outside the
   Greenhouse budget; its job-id -> publish-date estimator is in SC/lanes/ghsearch_1218d_tools (ghcal.py).
+- 2026-12-18 ~07:20Z ashdisc lane (new Ashby orgs; search budget gone after 48 searches): 2 one_click rows (Whatnot Engineering
+  Manager, Applied AI - re-post of a closed Dec 8 listing, SF/NYC hub, $245-300K; ClassPass Sr SWE Backend, remote, posted 12-04).
+  Mindbody Manager, Software Engineering moved from apply_myself to one_click (its Ashby posting found). boards.json: +ClassPass,
+  +mindbody (ashby), +whatnot (ashby_hosted: its posting API answers 404, the hosted page lists 126 postings); removed
+  anagram, prometheus, sabi (404 on every sweep). Note: rows.py check reads the posting API, which 404s for hosted-only orgs
+  (Whatnot) and can mark live roles closed.
