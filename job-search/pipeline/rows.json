@@ -70090,18 +70090,19 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Thatch",
   "title": "Head of Data",
-  "url": "https://builtin.com/job/head-data/13728675",
+  "url": "https://job-boards.greenhouse.io/thatch/jobs/5505549008",
   "apply_url": "",
-  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-17 (Built In); remote or SF / NY / Austin; $230K-$290K. Thatch's Greenhouse board page listed no jobs here (2026-12-17), so apply from Thatch's careers site or Built In and confirm the employer's date. Source: hourly Built In bi1217m. Source: hourly Built In bi1217m.",
+  "note": "Posting date not shown (builtin); location as posted; pay not stated. Posted 2026-12-17 (Built In); remote or SF / NY / Austin; $230K-$290K. Thatch's Greenhouse board page listed no jobs here (2026-12-17), so apply from Thatch's careers site or Built In and confirm the employer's date. Source: hourly Built In bi1217m. Source: hourly Built In bi1217m. | 2026-12-18T07:14:48Z employer Greenhouse posting found (ghsearch lane): queued for the Greenhouse bot after the 07:55Z sweep stretch.",
   "id": "dbd61fd417a8",
   "added": "2026-12-17T20:36:02Z",
   "sent": [
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/head-data/13728675"
  },
  {
   "route": "bot_hold",
@@ -71471,18 +71472,19 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "Payoneer",
   "title": "Senior Software Engineer",
-  "url": "https://www.builtinnyc.com/job/senior-software-engineer/13737085",
+  "url": "https://job-boards.greenhouse.io/payoneer/jobs/8488429",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 200000-280000.  Source: hourly a1218a. | Built In hourly 1218a: the employer's own posting was not looked up; apply from Built In or the employer's careers site (Payoneer hires through Greenhouse: search the title on Payoneer's careers page).",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 200000-280000.  Source: hourly a1218a. | Built In hourly 1218a: the employer's own posting was not looked up; apply from Built In or the employer's careers site (Payoneer hires through Greenhouse: search the title on Payoneer's careers page). | 2026-12-18T07:14:48Z employer Greenhouse posting found (ghsearch lane): queued for the Greenhouse bot after the 07:55Z sweep stretch.",
   "id": "727f407dd415",
   "added": "2026-12-18T01:01:55Z",
   "sent": [
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinnyc.com/job/senior-software-engineer/13737085"
  },
  {
   "route": "apply_myself",

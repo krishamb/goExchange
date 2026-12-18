@@ -1718,5 +1718,11 @@
   "code": 403,
   "at": "2026-12-18T07:07:39Z",
   "note": "ghsearch lane 20261218d: 403 on a careers page (one-hour pause)"
+ },
+ "www.blueorigin.com": {
+  "until": 1797581596.2830539,
+  "code": 429,
+  "at": "2026-12-18T07:13:16Z",
+  "note": "funded lane 20261218d: 429 on https://www.blueorigin.com/careers (one-hour pause)"
  }
 }

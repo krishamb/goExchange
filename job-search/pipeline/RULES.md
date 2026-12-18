@@ -1249,3 +1249,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Computrition, iRhythm, VSP, Lennar). Hertz and DTCC added to orc_tenants.json. apply.py MIN_LEVEL_BELOW now reads "Dir" / "Mgr"
   as Director / Manager (Hertz "Dir Software Engineering" had been skipped as below level). Hertz then stopped at Oracle's typed
   "Full Name" e-signature -> Apply Myself (draft saved). Pax8 waits for the Workday pause (07:30Z).
+- 2026-12-18 ~07:20Z ghsearch lane: 0 rows (search results reach Greenhouse postings only up to ~11-30; shared search budget gone
+  after 19 searches). Found the employer Greenhouse links of two listed Built In rows -> moved to bot_hold for the post-stretch bot
+  run: Thatch Head of Data (thatch/jobs/5505549008, first published 12-17) and Payoneer Senior Software Engineer (payoneer/jobs/8488429,
+  NY). Boards added to boards.json greenhouse: tipaltisolutions, collectivei, hillpointe, vultronai, openmined,
+  firmpilotailawfirmmarketing. Held: Microsoft AI Principal PM Health (frontier-lab rule: finance roles only), Hillpointe Director of
+  Engineering (date unclear). Tip from the lane: several company careers pages embed their Greenhouse jobs (brex.com/careers,
+  asana.com/jobs/all, thatch.com/jobs, icapital.com/careers, newrelic.com/careers ...) - one request per company, outside the
+  Greenhouse budget; its job-id -> publish-date estimator is in SC/lanes/ghsearch_1218d_tools (ghcal.py).
