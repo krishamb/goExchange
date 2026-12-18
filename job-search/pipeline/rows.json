@@ -72661,7 +72661,7 @@
   "title": "Forward Deployed Product Manager, Manufacturing",
   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
   "apply_url": "",
-  "note": "Posted 2026-12-05 (date from Getro) (greenhouse); Remote (US); $170,000 - $280,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 4761010005 belongs to the same id run (Getro batch 2026-12-05) as the three sibling Forward Deployed PM postings the applicant has already applied to: Financial Services 4760897005, Consumer & Retail 4760899005 and Life Sciences 4760878005. This is a software product manager embedded with manufacturing-industry customers, the same role type as those three. Earlier screens dropped it only because harvest's NO list contains the word 'manufacturing', which is meant for manufacturing engineering. Glean has 9 applications in the ledger, so this is the 10th and last slot under the 10-per-company limit. Gate ok. Found on jobs.sapphireventures.com (Getro, remote US). Source: vc lane 2026-12-18e. Source: vc lane 20261218e.",
+  "note": "Posted 2026-12-05 (date from Getro) (greenhouse); Remote (US); $170,000 - $280,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 4761010005 belongs to the same id run (Getro batch 2026-12-05) as the three sibling Forward Deployed PM postings the applicant has already applied to: Financial Services 4760897005, Consumer & Retail 4760899005 and Life Sciences 4760878005. This is a software product manager embedded with manufacturing-industry customers, the same role type as those three. Earlier screens dropped it only because harvest's NO list contains the word 'manufacturing', which is meant for manufacturing engineering. Glean has 9 applications in the ledger, so this is the 10th and last slot under the 10-per-company limit. Gate ok. Found on jobs.sapphireventures.com (Getro, remote US). Source: vc lane 2026-12-18e. Source: vc lane 20261218e. | 2026-12-18T23:00:16Z: gleanwork was not in today's Greenhouse sweep range; confirm first_published (Getro says 12-05) before the bot runs it.",
   "id": "cd009ad4e57a",
   "added": "2026-12-18T19:54:08Z",
   "sent": []
@@ -72872,6 +72872,54 @@
   "note": "Posted 2026-12-18 (builtin); location as posted; 252000-315000.  Source: hourly 1218w.",
   "id": "83866acbf1d8",
   "added": "2026-12-18T22:32:55Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "EvolutionIQ",
+  "title": "Principal Software Engineer (CCC Core Casualty)",
+  "url": "https://job-boards.greenhouse.io/evolutioniq/jobs/6301578004",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; pay not stated.  Source: gh sweep h1218j.",
+  "id": "175c23db1069",
+  "added": "2026-12-18T22:47:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Steer",
+  "title": "Principal Engineer, Agentic AI",
+  "url": "https://job-boards.greenhouse.io/steercrm/jobs/5331160007",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; pay not stated.  Source: gh sweep h1218j. | 2026-12-18T23:00:16Z Greenhouse bot filled the form and stopped on 2 required questions: an essay on how you think about the use of AI in engineering (yours to write) and 'Where are you located?' (pick 'US - CA').",
+  "id": "db210ad1694c",
+  "added": "2026-12-18T22:47:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Terzo",
+  "title": "Senior/Staff Software Engineer, Agent Platform (Remote)",
+  "url": "https://job-boards.greenhouse.io/terzo/jobs/4559879009",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; $205,000 to $255,000,.  Source: gh sweep h1218j.",
+  "id": "62d78f1187a2",
+  "added": "2026-12-18T22:47:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Peloton",
+  "title": "Senior Software Engineer",
+  "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8494989",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (greenhouse); location as posted; $193,461.00 - $234,196.00.  Source: gh sweep h1218j.",
+  "id": "572bd4b2ea7a",
+  "added": "2026-12-18T22:47:33Z",
   "sent": []
  }
 ]

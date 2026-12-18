@@ -7837,7 +7837,14 @@
   "evolutioniq": {
    "company": "evolutioniq",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Principal Software Engineer (CCC Core Casualty)"
+   ],
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1
   },
   "evolve": {
    "name": "Evolve",
@@ -16486,11 +16493,13 @@
   "peloton": {
    "name": "Peloton",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-18"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Backend Software Engineer (E-Commerce)"
+    "Senior Backend Software Engineer (E-Commerce)",
+    "Senior Software Engineer"
    ],
    "status": "rejected 2026-10-17 (Senior Backend Software Engineer (E-Commerce)): not moving forward with application"
   },
@@ -21417,11 +21426,13 @@
   "terzo": {
    "name": "Terzo",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-18"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "(Sr/Staff) Platform Engineer"
+    "(Sr/Staff) Platform Engineer",
+    "Senior/Staff Software Engineer, Agent Platform (Remote)"
    ]
   },
   "tesseralabs": {
@@ -25430,11 +25441,13 @@
   "vannevarlabs": {
    "name": "Vannevar Labs",
    "dates": [
-    "2026-10-30"
+    "2026-10-30",
+    "2026-12-18"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Staff Data Engineer"
    ]
   },
   "parallelwireless": {

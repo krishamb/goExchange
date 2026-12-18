@@ -1313,3 +1313,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   remote, $146-180K), Nscale Principal Technical PM Deployment Automation (SF/Seattle/US remote; EU Greenhouse board - the bot
   may not support job-boards.eu.greenhouse.io; Apply Myself if it fails). Reminder: Technical PRODUCT Manager is in scope
   (only technical PROGRAM managers are out).
+- 2026-12-18 ~3:00 PM PT (main session): harvest.py's New York hybrid inference (Greenhouse / Lever give no workplace type, so a
+  NYC role is hybrid when its description says so) no longer counts technical phrases as a work schedule: "hybrid retrieval /
+  search / cloud / model / RAG / inference / ..." are skipped (Prophet's "structured and hybrid retrieval" had made an office
+  role look hybrid). Peloton-style "Hybrid work from ... office" still counts.
+- 2026-12-18 Greenhouse sweep h1218j (20:18-22:46Z, 10 s apart, 1 worker) read 868 boards before the 429; next stretch starts at
+  board 6 no earlier than ~00:43Z Dec 19. The Greenhouse bot (embed pages only, no boards-api) ran fine right after the 429.
