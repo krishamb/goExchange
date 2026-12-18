@@ -72375,5 +72375,29 @@
   "id": "0a0bc018d507",
   "added": "2026-12-18T14:34:16Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Replicant",
+  "title": "Engineering Manager, Agent Engineering",
+  "url": "https://jobs.ashbyhq.com/Replicant/4dd9ddaf-0af5-4639-ad29-f93849fcfcba",
+  "apply_url": "https://jobs.ashbyhq.com/Replicant/4dd9ddaf-0af5-4639-ad29-f93849fcfcba/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly a1218p (Ashby/Lever).",
+  "id": "4377757b869e",
+  "added": "2026-12-18T15:34:19Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "arcadia",
+  "title": "Senior Director of Data Engineering",
+  "url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06",
+  "apply_url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06/apply",
+  "note": "Posted 2026-12-18 (lever); location as posted; $200000 - $240000.  Source: hourly a1218p (Ashby/Lever).",
+  "id": "96a60b00837e",
+  "added": "2026-12-18T15:34:19Z",
+  "sent": []
  }
 ]
