@@ -6,7 +6,7 @@
   "at_ts": 1797618595.2586029
  },
  "jobicy.com_last": {
-  "at_ts": 1797611395.019573
+  "at_ts": 1797622449.7146382
  },
  "myworkdayjobs.com": {
   "until": 1797618606.6185932,
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797600615.012589
+  "at_ts": 1797622457.0185976
  },
  "li_last": {
   "t": 1797575374.183557
@@ -415,10 +415,10 @@
   "note": "refused the leadership lane 20261217g (lanefetch json)"
  },
  "careers.bankofamerica.com": {
-  "until": 1797412037.5499852,
+  "until": 1797626135.0265462,
   "code": 403,
-  "at": "2026-12-16T08:07:17Z",
-  "note": "banks lane 20261216n: 403 on https://careers.bankofamerica.com/robots.txt (one-hour pause)"
+  "at": "2026-12-18T19:35:35Z",
+  "note": "leadership lane 20261218e: 403 on a careers.bankofamerica.com job-detail page (one-hour pause)"
  },
  "1password.com": {
   "until": 1797155724.2436395,

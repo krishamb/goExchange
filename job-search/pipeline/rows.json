@@ -72530,7 +72530,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; $206K \u2013 $258K.  Source: hourly a1218s (Ashby/Lever).",
   "id": "5643f0e086ed",
   "added": "2026-12-18T18:34:54Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72542,7 +72544,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; $148K \u2013 $222K \u2022 Offers Bonus.  Source: hourly a1218s (Ashby/Lever).",
   "id": "2f1f0444b92f",
   "added": "2026-12-18T18:34:54Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72554,7 +72558,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; $180K \u2013 $250K \u2022 Offers Equity.  Source: hourly a1218s (Ashby/Lever).",
   "id": "4a74128e2a04",
   "added": "2026-12-18T18:34:54Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72566,6 +72572,50 @@
   "note": "Posted 2026-12-15 (ashby); location as posted; $158.4K \u2013 $217K \u2022 Offers Equity.  Source: hourly a1218s (Ashby/Lever).",
   "id": "59847c7678b4",
   "added": "2026-12-18T18:34:54Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "campus",
+  "title": "VP, Product",
+  "url": "https://jobs.ashbyhq.com/campus/086483e5-9f47-47d4-be03-9096567ac7b5",
+  "apply_url": "https://jobs.ashbyhq.com/campus/086483e5-9f47-47d4-be03-9096567ac7b5/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly a1218t.",
+  "id": "8126c80817ab",
+  "added": "2026-12-18T19:35:27Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "prosper",
+  "title": "Product Manager (Customer Service Tools)",
+  "url": "https://jobs.ashbyhq.com/prosper/90ded084-3827-41dd-9e25-cb4fb5bee4b4",
+  "apply_url": "https://jobs.ashbyhq.com/prosper/90ded084-3827-41dd-9e25-cb4fb5bee4b4/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly a1218t.",
+  "id": "c5c9ac3a743d",
+  "added": "2026-12-18T19:35:27Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "regscale",
+  "title": "Senior Product Manager",
+  "url": "https://jobs.ashbyhq.com/RegScale/7d54cf6f-e131-47db-a2aa-1add56185bfc",
+  "apply_url": "https://jobs.ashbyhq.com/RegScale/7d54cf6f-e131-47db-a2aa-1add56185bfc/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly a1218t.",
+  "id": "b9bef00a45ab",
+  "added": "2026-12-18T19:35:27Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_1935Z"
+  ]
  }
 ]
