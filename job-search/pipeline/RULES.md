@@ -1198,3 +1198,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Exaforce, Sublime (no openings), Corma (general form only). Horizon3.ai at the limit: 26 fitting roles held in
   SC/lanes/sec20_20261218c_held.json. Cogent Storage Infrastructure refused by the same-role gate (kept); Cogent / C1 second
   unleveled roles and Straiker AI Engineer (4+ years) held.
+- 2026-12-18 03:18Z: the paced Greenhouse sweep h1218c got a 429 after only 8 boards (boards-api pause to 04:18Z). In the hour
+  before it this session read 3 pages on job-boards.greenhouse.io (BetterHelp listing + 2 job pages), the bot submitted
+  BetterHelp, and the sec20 agent read 6 job-boards listing pages: job-boards.greenhouse.io traffic appears to share the
+  boards-api budget. Keep job-boards page reads (and agent board reads) out of the 1 h before a scheduled sweep stretch.
+  Next stretch gh_sweep_1218d waits for gh_last + 7030 s (~05:16Z), from board 440.
