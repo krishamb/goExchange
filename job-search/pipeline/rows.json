@@ -72701,5 +72701,29 @@
   "id": "b3a45f56746d",
   "added": "2026-12-18T19:54:27Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "DTCC",
+  "title": "Systems Engineering Director",
+  "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215379",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (DTCC Oracle Recruiting Cloud PostedDate, read 2026-12-18 ~19:30Z) (oraclecloud); Tampa, FL (Florida counts in any work mode; DTCC hybrid model: 3 days on site, 2 remote); Jersey City NJ and Dallas TX also listed; not stated. DTCC (post-trade market infrastructure; financial institution, Florida leadership title counts). Director over the CDTS 2.0 SBA engineering team: people leadership plus the platform's health, resiliency, security and technology currency (application / framework upgrades, vulnerability remediation, non-functional improvements, lasting fixes for production issues); leads the maintenance & support (PSE) team and production application support; 10+ years, Java / Spring Boot / REST, Oracle / PostgreSQL, AWS, MQ / Kafka middleware, Director-level people management. BORDERLINE: sustainment / production-support engineering leadership inside DTCC's IT group - drop it if the applicant counts production support as SRE / ops. Oracle bot route (DTCC tenant added to orc_tenants.json by the wdsearch lane). DTCC: 0 applied, 0 listed. gates.allow OK (GATES_NO_CAP). Leadership lane 2026-12-18e (oracle.py 3-day run, confirmed by lead_oracle.py). Source: leadership lane 20261218e. | 2026-12-18T19:59:28Z Oracle bot filled page 1 and stopped on 4 questions: 'Are you presently employed on a part-time or after hours basis in any capacity in the securities industry?' and 'Have you previously been offered employment by DTCC that was subsequently rescinded?' (only the applicant can answer), plus salary range (your $250-325K answer = '$225,001.00 plus') and a 'Please specify' source follow-up ('Other').",
+  "id": "42d6949537e7",
+  "added": "2026-12-18T19:56:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Citi",
+  "title": "Product Manager (Payments) SVP, New York",
+  "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Product-Manager--Payments--SVP--New-York_261016433",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); New York, NY (hybrid per Citi's posting, 'Job Type: Hybrid'; the Built In card says In-Office); $163,600 - $245,400. Posted 2026-12-18 by Citi's own careers site (jobs.citi.com/job/new-york/product-manager-payments-svp-new-york/287/104770967344: 'Posted: Dec. 18, 2026', JSON-LD datePosted 2026-12-18, anticipated posting close Dec 25, 2026; Citi Job ID 261016433). The Workday link above is the apply target shown on that page (Workday not requested; Workday bot candidate once Workday answers again, otherwise Apply Myself). Payments Core Platform Modernization: owns product services for Clearing - Payments Modernization (USD clearing, SWIFT ISO 20022, Fedwire / FedNow / CHIPS / RTP; tokenized-deposit and blockchain payments awareness a plus); job family Product Management and Development; 10+ years of product management. Bank + New York: counts under the NY leadership rule because the brief lists SVP among executive titles (it is Citi's corporate title on a senior product role, not a people-manager role - flagging in case the applicant reads SVP-on-IC like the plain-VP exclusion). Citi: 5 applications in the ledger and about 9 open Citi rows already listed (gate passes; check the 10-per-company limit). Found by an extra Built In NYC leadership pass (builtinnyc product-management/expert-leader, any work mode), card 13772409. Source: builtin lane 20261218e. | 2026-12-18T20:01:56Z: Workday has refused the bots' requests since 06:30Z Dec 18, so this Citi Workday role goes to Apply Myself; Citi page: posted Dec 18, closes Dec 25, Job ID 261016433, hybrid.",
+  "id": "141e8180c2ce",
+  "added": "2026-12-18T20:01:56Z",
+  "sent": []
  }
 ]

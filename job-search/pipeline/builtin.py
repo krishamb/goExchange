@@ -21,10 +21,11 @@ PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
           "https://builtin.com/jobs/remote/ai-machine-learning/senior", "https://builtin.com/jobs/remote/ai-machine-learning/expert-leader",
           "https://www.builtinsf.com/jobs/ai-machine-learning/senior", "https://www.builtinsf.com/jobs/ai-machine-learning/expert-leader",
           "https://www.builtinnyc.com/jobs/hybrid/ai-machine-learning/senior", "https://www.builtinnyc.com/jobs/hybrid/dev-engineering/senior",
+          "https://www.builtinnyc.com/jobs/ai-machine-learning/expert-leader",   # 2026-12-18 Built In lane: NY AI/ML leadership in any work mode (was not read at all)
           # 2026-12-13 applicant: product management is in scope (Built In lane: product listings)
           "https://builtin.com/jobs/remote/product-management/senior", "https://builtin.com/jobs/remote/product-management/expert-leader",
           "https://www.builtinsf.com/jobs/product-management/senior", "https://www.builtinsf.com/jobs/product-management/expert-leader",
-          "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/hybrid/product-management/expert-leader",
+          "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/product-management/expert-leader",   # 2026-12-18: NY leadership counts in any work mode, so the all-mode leader list (it includes hybrid)
           # 2026-12-18 applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Built In national search filtered to Florida
           "https://builtin.com/jobs/dev-engineering/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/dev-engineering/senior?state=Florida&country=USA",
           "https://builtin.com/jobs/product-management/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/product-management/senior?state=Florida&country=USA",

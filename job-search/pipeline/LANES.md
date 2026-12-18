@@ -38,7 +38,7 @@ roles a lane finds go to the bot; Ashby / Lever roles go to the one-click file; 
 - lever: `python3 harvest.py l<MMDD> 7 lever` (HARVEST_UNLEVELED=1), review, route one_click.
 - vc: `GATES_NO_CAP=1 HARVEST_ALL=1 python3 getro.py v<MMDD> 1440` (about an hour; saves at the end), review; Greenhouse-hosted ->
   greenhouse_bot, Ashby / Lever -> one_click, others -> apply_myself.
-- builtin: `BI_DAYS=0 BI_LEAD=1 python3 builtin.py b<MMDD>L` (leadership, any age) and `python3 builtin.py b<MMDD>`
+- builtin: `GATES_NO_CAP=1 BI_DAYS=0 BI_LEAD=1 python3 builtin.py b<MMDD>L` (leadership, any age) and `GATES_NO_CAP=1 python3 builtin.py b<MMDD>` (GATES_NO_CAP=1, 2026-12-18: builtin.py marks a card seen before the gate, so a cap refusal would hide it from the hourly sweep for good)
   (IC, recent); resolve each to the employer's own posting (bi_resolve.py) and route by its ATS.
 - dice: Dice Easy Apply needs the applicant's own Dice login, so no bot. Public, signed-out Dice search results only
   (check robots.txt first; leadership and Senior / Staff / Principal titles, remote US or Bay Area, posted in the last

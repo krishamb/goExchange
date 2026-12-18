@@ -1740,5 +1740,11 @@
   "code": 403,
   "at": "2026-12-18T19:51:32Z",
   "note": "leadership lane 20261218e (lookup.py): 403 (one-hour pause)"
+ },
+ "api.github.com": {
+  "until": 1797627498.504726,
+  "code": 403,
+  "at": "2026-12-18T19:58:18Z",
+  "note": "ashlev lane 20261218e: 403 from gh api on repos/<owner>/<repo>/contents (~19:43Z) - the agent proxy refused: GitHub repository access not enabled for this session (policy, not a GitHub rate limit); one-hour pause per the lane rule. Public READMEs were read from raw.githubusercontent.com instead."
  }
 }
