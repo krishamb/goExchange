@@ -1290,3 +1290,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   leads are checked 1-2 per hour (tools/wd_detail_1218.py skips done and 404 postings, tries wd3 and Autodesk last).
   Dropped after the check: Visa Sr Director Client Eng (30+ days), iRhythm Director AI Platform (30+ days), Dataminr Sr
   Director AI Eng (404), Pax8 Director PM (closed), Databricks Staff PM Serverless Workspaces (Greenhouse first_published Feb).
+- 2026-12-18 ~11:30Z: the container restarts during idle gaps between turns (uptime 0 min at the 11:29Z check-in), so
+  background jobs queued to wait for a later time die. Start waiting jobs only inside a turn that stays open until they
+  finish, or do them at the next check-in. Greenhouse sweep h1218f read only 22 boards (859-880) before a 429 at ~11:33Z
+  (the 09:43Z lookups + 09:47Z bot run were < 2 h earlier); next stretch from board 881 after 12:33Z. Workday: VSP (403)
+  and Autodesk (403) refuse automated lookups -> both to Apply Myself (check the posting date); Lennar, PTC, Computrition
+  and RBI still to check. Built In 1218l: Payoneer Senior SWE Blockchain (Solana), NY hybrid $200-280K -> look up on
+  Payoneer's Greenhouse board and send to the bot after the pause.

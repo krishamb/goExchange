@@ -72267,5 +72267,29 @@
   "id": "1d40836cd39b",
   "added": "2026-12-18T08:32:47Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Autodesk",
+  "title": "Director, Software Engineering",
+  "url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext/job/Director--Software-Engineering_26WD100272-1",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); US remote / flexible (per search summary); not stated. | 2026-12-18 Workday refuses automated lookups for this employer (403), so the posting date could not be checked: confirm it is from the last 14 days before applying. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday 403 tenants).",
+  "id": "5002fd7b1425",
+  "added": "2026-12-18T11:38:20Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "VSP Vision",
+  "title": "Senior Manager, Software Engineering",
+  "url": "https://vsp.wd1.myworkdayjobs.com/VSPVisionCareers/job/Remote-US/Senior-Manager--Software-Engineer_R-9770",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); Remote (US); not stated. | 2026-12-18 Workday refuses automated lookups for this employer (403), so the posting date could not be checked: confirm it is from the last 14 days before applying. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday 403 tenants).",
+  "id": "ca0ecf7505e2",
+  "added": "2026-12-18T11:38:20Z",
+  "sent": []
  }
 ]
