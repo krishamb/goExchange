@@ -43576,11 +43576,11 @@
   "title": "Forward Deployed Engineer",
   "url": "https://jobs.ashbyhq.com/narrative/829905d1-4a8e-4d9a-87ac-01ca29430670",
   "apply_url": "https://jobs.ashbyhq.com/narrative/829905d1-4a8e-4d9a-87ac-01ca29430670/application",
-  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-02 (ashby); Remote (US); New York City office; $150K - $300K base + equity (stated in the description). Forward Deployed Engineer writing production code (TypeScript, React, Node, Postgres, LLM pipelines) to get regulated customers (fintech / banking, health, defense) live on Narrative's review / compliance platform. Customer-heavy: works on calls and on site with customers' risk / compliance teams, travels about once a month, gives demos and pilots - review before a Click Run if customer-facing FDE work is unwanted. 'Remote-first in the US, with an office in New York.' Pay appears only in the description text (Ashby compensation field empty, so harvest.py's unleveled check missed it); kept on the stated maximum ($300K >= $200K). Posted 2026-12-02T22:05Z (Ashby publishedAt). Narrative raised $30M (AlleyWatch NYC daily funding report, 2026-12-02); board ashby:narrative found today, this is its only posting. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10.",
+  "note": "Posting date not shown (ashby); location as posted; pay not stated. Posted 2026-12-02 (ashby); Remote (US); New York City office; $150K - $300K base + equity (stated in the description). Forward Deployed Engineer writing production code (TypeScript, React, Node, Postgres, LLM pipelines) to get regulated customers (fintech / banking, health, defense) live on Narrative's review / compliance platform. Customer-heavy: works on calls and on site with customers' risk / compliance teams, travels about once a month, gives demos and pilots - review before a Click Run if customer-facing FDE work is unwanted. 'Remote-first in the US, with an office in New York.' Pay appears only in the description text (Ashby compensation field empty, so harvest.py's unleveled check missed it); kept on the stated maximum ($300K >= $200K). Posted 2026-12-02T22:05Z (Ashby publishedAt). Narrative raised $30M (AlleyWatch NYC daily funding report, 2026-12-02); board ashby:narrative found today, this is its only posting. gates.allow (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: Ashby/Lever discovery lane 2026-12-10. Source: Ashby/Lever discovery lane 2026-12-10. | 2026-12-18T07:17:59Z re-posted by the employer on 2026-12-15 and live at 06:31Z (funded lane): restored. NYC hybrid, $180-230K; duties include demos / pilots / customer success (FDE).",
   "id": "01427fc50073",
   "added": "2026-12-10T19:21:30Z",
   "sent": [],
-  "dropped": "closed on the employer ashby board (checked 2026-12-12T05:00:04Z)"
+  "dropped": null
  },
  {
   "route": "apply_myself",
@@ -72093,6 +72093,66 @@
   "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards).",
   "id": "686187d36930",
   "added": "2026-12-18T07:17:08Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Runlayer",
+  "title": "Integrations Engineer",
+  "url": "https://jobs.ashbyhq.com/runlayer/1289165a-c5d0-4475-89de-9d355eade9e2",
+  "apply_url": "https://jobs.ashbyhq.com/runlayer/1289165a-c5d0-4475-89de-9d355eade9e2/application",
+  "note": "Posted 2026-12-16 (ashby); NYC / Remote (US Timezones) / SF (hybrid); not stated. Funding: Runlayer raised a $90M Series B (announced 2026-12-10; led by ICONIQ with Headline, Khosla, Felicis). Unleveled title kept under the Bay Area rule: SF is a listed location and the posting asks '5+ years building integrations, SDKs, or developer-platform connectors' (the hourly sweep missed it: harvest.py's years regex needs the word 'experience'). Runlayer's applied roles (Engineering Manager, 2 Founding PMs, MTS Infrastructure) include no unleveled title, so this is its one unleveled role. Product engineering (connectors / SDKs / MCP servers, on-call for integrations), not customer-facing. Posted date = Ashby publishedAt. Source: funded lane 20261218d (December-funded startups).",
+  "id": "07f88a137963",
+  "added": "2026-12-18T07:17:59Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Adaption",
+  "title": "Inference Engineer",
+  "url": "https://jobs.ashbyhq.com/adaption/8dae2814-dcde-4dd4-ae08-720825b8ae7e",
+  "apply_url": "https://jobs.ashbyhq.com/adaption/8dae2814-dcde-4dd4-ae08-720825b8ae7e/application",
+  "note": "Posted 2026-12-16 (ashby); hybrid, San Francisco (hybrid); pay not stated. Found by the funded lane's re-screen of the 06:31Z sweep data with the widened years check (5+ years). Source: funded lane 20261218d. Source: funded lane 20261218d (December-funded startups).",
+  "id": "329673155c5b",
+  "added": "2026-12-18T07:17:59Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Databricks",
+  "title": "Staff Product Manager, Serverless Workspaces",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8420607002",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (date from Getro) (greenhouse); San Francisco, CA (Getro: on-site); $181,700 - $249,800. Date from Getro (General Catalyst board, filed under Neon, which Databricks bought). Getro first saw this posting and four Sr. PM postings in the same minute (2026-12-16T13:03Z) under a new careers-page path, so Databricks' own first-posted date may be older: check it on the Greenhouse job before the bot runs (no greenhouse.io requests tonight). Employer page (pay from there): https://www.databricks.com/company/careers/university-recruiting---product/staff-product-manager-serverless-workspaces-8420607002 . Databricks has 9 applications in the ledger, so this uses the last slot under the 10-per-company limit. Held for the same reason: Sr. PM Lakebase/Lakehouse (8811265002), Sr. PM Compute Platform (8200462002), Sr. PM Databricks AI (8136071002), Sr. PM Databricks Repos (8326513002), all SF, $156.6K-$215.25K. Source: vc1 lane 2026-12-18d. Source: vc1 lane 20261218d (top-VC Getro boards).",
+  "id": "314729ae3489",
+  "added": "2026-12-18T07:20:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Opentrons",
+  "title": "Staff Software Engineer - Authorship Tools / AI",
+  "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-authorship-tools-ai-at-opentrons-labworks-inc-4496479355",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (date from Getro) (linkedin); Long Island City, New York, NY (hybrid, on site at least 3 days a week; must live in NY, NJ or CT); $180,000 - $215,000. Opentrons Labworks (lab automation; Khosla board). Builds the protocol-authoring web platform, including its AI features. Reports to the Director of Software Engineering. Asks for 10+ years building web applications. Not a robotics autonomy, perception or controls role. New York hybrid counts at every level, and the residence rule means relocating to New York. Getro has only the LinkedIn link. Opentrons is not on Lever or Ashby (both return 404); its own careers site and Greenhouse were not checked tonight. Work mode and pay come from the description Getro holds. No prior application. Source: vc1 lane 2026-12-18d. Source: vc1 lane 20261218d (top-VC Getro boards).",
+  "id": "8ba76aa065cd",
+  "added": "2026-12-18T07:20:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Arrcus",
+  "title": "Network Infrastructure Software Development- Principal Engineer",
+  "url": "https://www.linkedin.com/jobs/view/network-infrastructure-software-development-principal-engineer-at-arrcus-inc-4499651450",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (date from Getro) (linkedin); San Jose, CA (Getro: on-site); not stated. Arrcus (network operating system and routing software; General Catalyst board). Getro has only the LinkedIn link and no description. Arrcus is not on Lever or Ashby (both return 404); its careers site and Greenhouse were not checked tonight. No prior application. Source: vc1 lane 2026-12-18d. Source: vc1 lane 20261218d (top-VC Getro boards).",
+  "id": "63aa5ea5bdbe",
+  "added": "2026-12-18T07:20:01Z",
   "sent": []
  }
 ]

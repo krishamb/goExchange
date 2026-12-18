@@ -186,7 +186,8 @@ def allow(company, title, url="", extra=()):
     if APP_LIMIT.search(blob): return False, "company application limit reached"
     u0 = _ukey(url)
     if u0 and any(u0 in (_ukey(x.get("url")), _ukey(x.get("apply_url"), True))
-                  for x in list(queued()) + list(extra)):
+                  for x in list(queued()) + list(extra)
+                  if not (not x.get("sent") and isinstance(x.get("dropped"), str) and re.search(r"(^|: )closed\b|closed on the employer|no longer on the employer", x["dropped"]))):   # 2026-12-18: a closed-then-re-posted URL (Narrative FDE) is not blocked by its old closed row
         return False, "same role already queued / listed (same posting URL)"   # catches company-name aliases (e.g. an ATS slug)
     if k1 in INTERVIEWING or k2 in INTERVIEWING: return False, "interviewing with the applicant"
     nolimit = k2 in NO_LIMIT or k1 in NO_LIMIT   # applicant 2026-11-22: lift limits for NVIDIA / frontier labs (a rejection of one role does not block the others)

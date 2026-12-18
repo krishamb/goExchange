@@ -202,8 +202,8 @@ def greenhouse(slug):
 # maximum >= $200K, or 6+ years of experience asked. Junior, founding, MTS and co-founder titles stay out; rows carry
 # "unleveled": true and are reviewed by hand before they are routed.
 UNLEV = bool(os.environ.get("HARVEST_UNLEVELED"))
-JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern\w*|apprentice\w*|associate|trainee|student|founding|co-?founder|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
-YRS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?(?:\s+of)?(?:\s+[\w/&.-]+){0,6}?\s+(?:experience|exp\b)", re.I)
+JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern(?:s|ships?)?|apprentice\w*|associate|trainee|student|founding|co-?founder|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
+YRS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?(?:\s+of)?(?:(?:\s+[\w/&.-]+){0,6}?\s+(?:experience|exp\b)|\s+(?:of\s+)?(?:building|leading|managing|developing|designing|shipping|working|writing|delivering|in|with|as|at|on)\b)", re.I)   # 2026-12-18: "5+ years building integrations" counts (funded lane)
 def senior_signal(j):
     pm = pay_max(j.get("pay"))
     if pm and pm >= 200000: return True

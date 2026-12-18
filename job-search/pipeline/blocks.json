@@ -674,10 +674,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "wefunder.com": {
-  "until": 1797454689.4015002,
+  "until": 1797581872.4713182,
   "code": 403,
-  "at": "2026-12-16T19:58:09Z",
-  "note": "bay lane 20261216e: 403 on one careers-page read (http://wefunder.com/careers); one-hour pause"
+  "at": "2026-12-18T07:17:52Z",
+  "note": "yc lane 20261218d: 403 on https://wefunder.com/careers (one-hour pause)"
  },
  "www.vectorshift.ai": {
   "until": 1797279933.0055718,
@@ -1724,5 +1724,11 @@
   "code": 429,
   "at": "2026-12-18T07:13:16Z",
   "note": "funded lane 20261218d: 429 on https://www.blueorigin.com/careers (one-hour pause)"
+ },
+ "dripos.com": {
+  "until": 1797581874.7138638,
+  "code": 429,
+  "at": "2026-12-18T07:17:54Z",
+  "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  }
 }
