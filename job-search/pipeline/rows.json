@@ -72315,5 +72315,53 @@
   "id": "88ea739ddf0e",
   "added": "2026-12-18T12:39:00Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Cerby, Inc.",
+  "title": "Staff Backend Engineer \u2013 Access Management",
+  "url": "https://himalayas.app/companies/cerby-inc/jobs/staff-backend-engineer-access-management",
+  "apply_url": "",
+  "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-18 (himalayas); remote (remote (US)); pay not stated; found on himalayas. Apply from the feed page (no employer link found). Source: hourly fd1218n (Himalayas feed).",
+  "id": "6dc1e30a1161",
+  "added": "2026-12-18T13:35:39Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Restaurant Brands International",
+  "title": "Vice President, Engineering",
+  "url": "https://rbi.wd3.myworkdayjobs.com/en-US/RBI_External_Career_Site/job/Vice-President--Engineering_R2780",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); Miami, FL (in office); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "id": "afc7440aa443",
+  "added": "2026-12-18T13:38:57Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Computrition",
+  "title": "VP of Engineering",
+  "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Computrition-Careers/job/VP-of-Engineering_R53151-1",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); Fully remote (US or Canada); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "id": "fa7429fc5640",
+  "added": "2026-12-18T13:38:57Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Lennar",
+  "title": "Sr. Software Engineer, Lennar.com",
+  "url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Sr-Software-Engineer--Lennarcom_R26_0000000562",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified).",
+  "id": "87132851f633",
+  "added": "2026-12-18T13:38:57Z",
+  "sent": []
  }
 ]

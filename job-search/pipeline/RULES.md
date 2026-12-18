@@ -1300,3 +1300,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-18 12:35Z Greenhouse s192: Payoneer Senior SWE, Blockchain (Solana) (NY hybrid, $200-280K, first_published
   2026-12-18) submitted -> Friday 3. Workday 429 again at 12:38Z (lennar.wd1); next Workday try 13:38Z. Next Greenhouse
   sweep stretch (board 881) not before 13:35Z (the bot ran at 12:35Z); start it inside the 13:29Z check-in.
+- 2026-12-18 13:39Z: overnight throttling. Greenhouse boards-api refused after 9 boards (881-889) even with the hour before
+  kept clear; Workday refused the first lookup (lennar.wd1, 429) at 13:38Z for the 4th hour running. Workday leads Lennar,
+  Computrition, RBI (and PTC, already listed) stored as bot_hold with "date unverified": check dates after ~17:00Z (9 AM
+  PT), then the Workday bot. Next Greenhouse stretch (board 890) not before ~15:36Z, started inside that check-in.
