@@ -72031,5 +72031,29 @@
   "id": "6a44264ab4ba",
   "added": "2026-12-18T07:09:15Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Hertz",
+  "title": "Dir Software Engineering",
+  "url": "https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44845",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (oraclecloud); Estero, FL (Hertz HQ; work mode not stated - Florida counts in any mode); starts around $190,000 (max not stated). Posted 2026-12-09 (Oracle Recruiting Cloud ExternalPostedStartDate, read from the employer's posting 2026-12-18 ~07:10Z). Director, Software Engineering - Billing Platform (job function: Product Engineering): global billing modernization, payment-gateway integrations (Adyen / Stripe / Cybersource / Worldpay), reconciliation / settlement / GL flows; owns delivery, on-call, PCI DSS posture; 10+ yrs software engineering incl. 6+ yrs leading teams, production billing / payment systems. Payments-platform leadership (finance first). Hertz's Oracle tenant (fa-evlf-saasfaprod1, site CX_1) is not in orc_tenants.json; found through a web-search result for a closed Hertz Sr Director role (job 31405), this posting from the tenant's own listing. Hertz: 0 prior applications. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday / Oracle via search). | 2026-12-18T07:13:01Z Oracle bot filled all 4 pages (draft saved on Hertz's Oracle site); the last page needs your typed 'Full Name' e-signature, which only you can give. Billing Platform director (payments integrations), Estero, FL.",
+  "id": "8f6335bd445a",
+  "added": "2026-12-18T07:10:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Pax8",
+  "title": "Director of Product Management",
+  "url": "https://pax8inc.wd12.myworkdayjobs.com/en-US/Pax8Careers/job/Director-of-Product-Management_R-102270-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-09 (workday); Remote (United States); not stated in the search result. Posted 2026-12-09 per the posting's structured data (datePosted) as reported in a web-search result on 2026-12-18 (no Workday request made); application deadline 2026-12-31. Director of Product Management for Pax8's Agentic Platform Enablement Experience (APEX): AI / agentic platform product leadership. Pax8 (cloud marketplace, Denver, remote-first). Prior at Pax8: Senior Data Engineer II, Staff Software Engineer (ledger count 3). Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday / Oracle via search).",
+  "id": "465b7d19cdb9",
+  "added": "2026-12-18T07:10:56Z",
+  "sent": []
  }
 ]

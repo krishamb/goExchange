@@ -1244,3 +1244,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   FirmPilot, Indeed Easy Apply; Indeed removed a "Sorwell Group" CTO post with a caution notice) - not routed. gates.py _words now
   expands common abbreviations (ML, MLE, SWE, SDE, Sr, PM, VP, SVP, EVP, Mgr, Dir, Eng) so "Staff ML Software Engineer" and
   "Staff Machine Learning Engineer" count as the same role (Indeed Staff MLE: rejected before for that role).
+- 2026-12-18 ~07:13Z wdsearch lane: 2 bot rows (Hertz Dir Software Engineering, Oracle CX_1, Estero FL, posted 12-09; Pax8 Director
+  of PM, Workday, remote, posted 12-09) + 8 Workday leads held for a date check (RBI VP Eng Miami, Visa Sr Dir, Autodesk, Dataminr,
+  Computrition, iRhythm, VSP, Lennar). Hertz and DTCC added to orc_tenants.json. apply.py MIN_LEVEL_BELOW now reads "Dir" / "Mgr"
+  as Director / Manager (Hertz "Dir Software Engineering" had been skipped as below level). Hertz then stopped at Oracle's typed
+  "Full Name" e-signature -> Apply Myself (draft saved). Pax8 waits for the Workday pause (07:30Z).

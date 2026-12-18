@@ -83,5 +83,19 @@
   "company": "Goldman Sachs",
   "fin": true,
   "note": "2026-12-17 mded lane: Goldman Sachs higher.gs.com roles live on this Oracle tenant"
+ },
+ {
+  "host": "fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Hertz",
+  "fin": false,
+  "note": "2026-12-18 wdsearch lane"
+ },
+ {
+  "host": "ebxr.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "company": "DTCC",
+  "fin": true,
+  "note": "2026-12-18 wdsearch lane (Tampa office)"
  }
 ]
