@@ -1186,3 +1186,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-18 ~02:55Z: applicant pasted 20 AI security companies -> lane sec20 (agent; brief BRIEF_20261218c_sec20.md). Security
   companies' product engineering / AI / platform / leadership / PM roles count; security-operations, research and
   customer-facing roles stay out; Horizon3.ai at the limit.
+- 2026-12-18 ~03:00Z: Workday bot fix: ModMed's certification text ends "*** BY TYPING MY FULL NAME BELOW, I hereby acknowledge
+  ..." (a typed-name e-signature) and the bot had typed "United States" into it (declined at review; nothing submitted).
+  apply_workday.py TYPED_SIGN_Q now leaves any typed-name / electronic-signature text field empty (clearing a draft value) and
+  reports it; the row goes to Apply Myself. Zelis VP Engineering submitted (Workday; St. Petersburg FL among its 5 locations).

@@ -787,6 +787,7 @@ async def date_field(page, box, lab):
     d = today
     return await set_date(page, box, d.month, d.day, d.year)
 
+TYPED_SIGN_Q = re.compile(r"by typing (my|your) (full |legal )?name|typ(e|ing) (in )?(your|my) (full |legal )?name (below|here|in the (box|field)|as (your|my|an?) (electronic |e-)?signature|to sign)|name (typed )?(below|here) (serves|acts|constitutes|will serve) as (my|your|an?) (electronic |e-|legal )?signature|\belectronic signature\b|\be-?signature\b", re.I)   # 2026-12-18 (ModMed)
 SIGN_BOX = re.compile(r"checking the box is equivalent to a handwritten signature|same authority as my original signature|equivalent to (my|a) (handwritten|written) signature|^\s*confirm consent\s*\*?\s*$", re.I)   # Crowe (Oct 17): a bare "Confirm Consent" box under the page's Terms and Conditions (accuracy, references, I-9, EEO)
 NO_AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote)|\b(did not|didn.t|have not|haven.t|never) (use|used|utilize|utilized)\b.{0,40}(\bai\b|artificial intelligence|generative|chatgpt)|(without|no) (the )?(use|help|assistance) of (any )?(ai\b|artificial intelligence|generative|chatgpt|automated tools)|my own (independent )?work|not (to )?(use|used) (any )?(ai\b|artificial intelligence|generative)", re.I)   # a no-AI / personally-completed certification is never signed by the bot
 DISC = re.compile(r"non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|yes, i (have|had) (a |an )?(disabilit|relative|family|conflict|financial|non-?compete|criminal|conviction)|^\s*i have a disability", re.I)   # 'Yes, I have read the Terms' is an acknowledgement, not a disclosure
@@ -1007,6 +1008,14 @@ async def fill_field(page, job, f):
                 return keep(t) if await set_check(cb, True) else None
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> attestation in the terms (certify / warrant / release / authorize" + (" + consent to AI review of the application" if AI_REVIEW_CONSENT.search(_body) else "") + "): left for the applicant"); job.report["attestation"] = True; return None
         return keep(t) if await set_check(cb, True) else None
+    if kind in ("text", "textarea") and TYPED_SIGN_Q.search(key or ""):
+        # 2026-12-18 ModMed: "*** BY TYPING MY FULL NAME BELOW, I hereby acknowledge ..." is a typed-name e-signature: the
+        # applicant signs it himself (RULES.md: never sign e-signatures). A value left by an earlier draft is cleared.
+        if cur:
+            try: await fill(page, box.locator("textarea, input").first, "")
+            except Exception: pass
+        job.report.setdefault("rule_conflicts", []).append(f"{key[:120]} -> typed-name signature left for the applicant"); job.report["esignature"] = True
+        return None
     if kind in ("text", "textarea"):
         v = text_for(key)
         if re.search(r"twitter|facebook|instagram|tiktok|\bx\.com\b|^x( profile| account| url)?\b", low) or re.search(r"twitter|facebook", fid, re.I):

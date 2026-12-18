@@ -2951,10 +2951,13 @@
    "name": "BetterHelp",
    "dates": [
     "2026-09-29",
-    "2026-09-30"
+    "2026-09-30",
+    "2026-12-17"
    ],
-   "count": 2,
-   "roles": [],
+   "count": 3,
+   "roles": [
+    "Staff Data Engineer"
+   ],
    "status": "rejected 2026-10-03 (Staff Machine Learning Engineer): thanked for patience; decided to move forward with others"
   },
   "betterhelpcom": {
@@ -28478,11 +28481,13 @@
   "zelis": {
    "name": "Zelis",
    "dates": [
-    "2026-11-10"
+    "2026-11-10",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Director, Cloud Engineering - Hands On Technical Leader"
+    "Director, Cloud Engineering - Hands On Technical Leader",
+    "VP, Engineering"
    ]
   },
   "theknotworldwide": {

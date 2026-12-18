@@ -16743,7 +16743,7 @@
   "title": "Staff Cloud Engineer, ML Ops",
   "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
   "apply_url": "",
-  "note": "Posted 2026-11-18; remote (US) (Boca Raton, FL / Boca Raton, FL); pay not stated; Workday (bot).",
+  "note": "Posted 2026-11-18; remote (US) (Boca Raton, FL / Boca Raton, FL); pay not stated; Workday (bot). | 2026-12-18T02:57:52Z dropped: posted 2026-11-18 (older than 14 days).",
   "id": "9b3ac562e748",
   "added": "2026-12-03T03:55:36Z",
   "sent": [
@@ -16753,7 +16753,7 @@
    "2026-12-06T05:09:24Z",
    "2026-12-07T05:10:21Z"
   ],
-  "dropped": "location: the form says hybrid from the Boca Raton, FL headquarters (not remote US / Bay Area); Workday bot 2026-12-07, review declined"
+  "dropped": true
  },
  {
   "route": "bot_hold",
@@ -71194,13 +71194,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "ModMed",
   "title": "Senior Software Engineer, APIs & Interoperability",
   "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Senior-Software-Engineer--APIs---Interoperability_R5146-1",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (workday); location as posted; pay not stated.  Source: Built In Florida pass biFL1218.",
+  "note": "Posted 2026-12-17 (workday); location as posted; pay not stated.  Source: Built In Florida pass biFL1218. | 2026-12-18T02:57:52Z Workday bot filled the form (draft saved on ModMed's Workday) but the certification ends '*** BY TYPING MY FULL NAME BELOW, I hereby acknowledge ...': a typed-name signature only you can give. Boca Raton, FL hybrid; 8+ years asked.",
   "id": "8eaa62a8261c",
   "added": "2026-12-18T02:48:29Z",
   "sent": []
