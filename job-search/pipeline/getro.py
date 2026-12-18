@@ -37,7 +37,7 @@ except Exception: BLOCKS = {}
 def save_block(key, val):   # merge-on-write: other sweeps may have written blocks.json since this one started
     try: cur = json.load(open(BLK))
     except Exception: cur = {}
-    cur[key] = val; BLOCKS[key] = val; json.dump(cur, open(BLK, "w"), indent=1)
+    cur[key] = val; BLOCKS[key] = val; (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 src = open(os.path.join(HERE, "harvest.py")).read()
 ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):

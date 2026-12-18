@@ -1213,3 +1213,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and Esri Sr C++ (Built In, both on known Greenhouse boards) get looked up on job-boards after the pause
   ($SC/tools/gh_lookup_credible_esri.sh) and go to the bot; the next stretch (gh_sweep_1218e) waits for 07:55Z so the hour
   before it stays clear of that bot run.
+- 2026-12-18 ~06:31Z INCIDENT: blocks.json was found with 2 keys (li_hist, myworkdayjobs.com) instead of 284: li.py,
+  wd_titles.py and the hourly sweep wrote it within seconds of each other, and every writer did
+  json.dump(cur, open(BLK, "w")) (truncate, then write) after `try: cur = json.load(...) except: cur = {}`, so a writer that read
+  the file mid-write started from {} and wiped it. Restored from the last commit + tonight's keys (li_last 06:29:34Z, li_rot 10).
+  Fix: all 16 pipeline writers now write blocks.json atomically (tmp file + os.replace), so a reader never sees a partial file.
+- 2026-12-18 06:29Z LinkedIn guest search li1218a (query 9, C++ remote US): 60 cards, 22 kept: Esri Sr C++ resolved to Greenhouse
+  (bot), GTS DeFi trading systems / Cerence Principal SWE edge voice SDK / Cadence Lead EDA SWE (C++) -> Apply Myself (LinkedIn
+  links); the rest defense / clearance / hardware / robotics / embedded / at-limit (Oracle) or staffing. Cadence's Workday lookup
+  got a 429 (myworkdayjobs.com paused to 07:30Z). Credible Principal PM found on job-boards (credible/jobs/8498111).

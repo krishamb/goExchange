@@ -35,7 +35,7 @@ def paused(host):
 def pause(host, code, note):
     b = _blocks()   # merge into the file as it is on disk (other agents write it too)
     b[host] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": note}
-    json.dump(b, open(BLK, "w"), indent=1)
+    (json.dump(b, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 
 LAST, REFUSED = {}, set()
 def fetch(url, as_json=True):

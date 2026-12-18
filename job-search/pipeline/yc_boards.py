@@ -34,7 +34,7 @@ def pause(h, code):
         try: cur = json.load(open(BLK))
         except Exception: cur = {}
         cur[h] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "by": "yc_boards.py"}
-        json.dump(cur, open(BLK, "w"), indent=1)
+        (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 def get(url):
     return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read())
 

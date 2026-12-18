@@ -71911,5 +71911,65 @@
   "sent": [
    "2026-12-18T05:00:25Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "GTS",
+  "title": "Senior DeFi Trading Systems Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4493442329",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (other); remote, New York, NY (remote on LinkedIn); pay not stated. LinkedIn search 2026-12-18 (listed 2026-12-17): DeFi trading systems at GTS (market maker; crypto). The card says remote with New York listed; confirm on the posting that it is remote (New York on-site is out for non-leadership trading roles), and skip it if LinkedIn shows 60+ applicants. Find GTS's own posting from the LinkedIn listing. Source: LinkedIn li1218a (C++ remote query).",
+  "id": "46ca4e9df4ee",
+  "added": "2026-12-18T06:31:49Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Cerence AI",
+  "title": "Principal Software Engineer \u2013 Edge Voice SDK & Developer Platform",
+  "url": "https://www.linkedin.com/jobs/view/4501697869",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (other); remote, Remote (US); pay not stated. LinkedIn search 2026-12-18 (listed 2026-12-17): edge voice SDK and developer platform (Cerence: in-car voice AI). Apply on Cerence's careers site; skip it if LinkedIn shows 60+ applicants. Source: LinkedIn li1218a (C++ remote query).",
+  "id": "04fea58a51d0",
+  "added": "2026-12-18T06:31:49Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Cadence",
+  "title": "Lead EDA Software Engineer (C++, Characterization)",
+  "url": "https://www.linkedin.com/jobs/view/4414701698",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (other); San Jose, CA; pay not stated. LinkedIn search 2026-12-18 (listed 2026-12-17, but LinkedIn's listing id is older, so check the posting date is after Dec 4). C++ EDA library-characterization software. Cadence's Workday site refused the lookup tonight (paused 1 h); apply on Cadence's careers site. Source: LinkedIn li1218a (C++ remote query).",
+  "id": "fec15ef816d7",
+  "added": "2026-12-18T06:31:49Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Credible",
+  "title": "Principal Product Manager, Emerging Verticals",
+  "url": "https://job-boards.greenhouse.io/credible/jobs/8498111",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); remote, Remote, United States; pay not stated. Built In 2026-12-18 -> Credible's Greenhouse board (consumer-finance marketplace). Source: Built In -> Greenhouse (Credible, Esri).",
+  "id": "a90a8829b30d",
+  "added": "2026-12-18T06:31:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Esri",
+  "title": "Sr. C++ Software Developer \u2013 ArcGIS AllSource",
+  "url": "https://job-boards.greenhouse.io/embed/job_app?for=esri&token=5327959007",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (greenhouse); remote, Remote (US); $123,136 - $202,488. Built In + LinkedIn 2026-12-17 -> Esri Greenhouse job 5327959007 (esri.com careers). Asks US citizenship and the ability to obtain a clearance (applicant: eligible, none held); TS/SCI listed as preferred. Source: Built In -> Greenhouse (Credible, Esri).",
+  "id": "b0a3bdebd84f",
+  "added": "2026-12-18T06:31:58Z",
+  "sent": []
  }
 ]

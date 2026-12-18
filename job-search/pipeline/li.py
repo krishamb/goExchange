@@ -32,7 +32,7 @@ except Exception: BLOCKS = {}
 def save_block(key, val):
     try: cur = json.load(open(BLK))
     except Exception: cur = {}
-    cur[key] = val; BLOCKS[key] = val; json.dump(cur, open(BLK, "w"), indent=1)
+    cur[key] = val; BLOCKS[key] = val; (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 FROM = os.environ.get("LI_FROM")   # parse a saved search page (no request, no pause / rotation change)
 if not FROM and time.time() < float(BLOCKS.get(HOST, {}).get("until", 0)):
     raise SystemExit(f"li: {HOST} paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[HOST]['until'])))}")

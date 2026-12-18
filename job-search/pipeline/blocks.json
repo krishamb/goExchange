@@ -9,10 +9,11 @@
   "at_ts": 1797564583.6797233
  },
  "myworkdayjobs.com": {
-  "until": 1797553722.0727663,
+  "until": 1797579031.6082249,
   "code": 429,
-  "at": "2026-12-17T23:28:42Z",
-  "host": "draftkings.wd1.myworkdayjobs.com"
+  "at": "2026-12-18T06:30:31Z",
+  "host": "cadence.wd1.myworkdayjobs.com",
+  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
  },
  "www.linkedin.com": {
   "until": 1797404468.929819,
@@ -28,14 +29,14 @@
   "at_ts": 1797550304.9970446
  },
  "li_last": {
-  "t": 1797488497.708936
+  "t": 1797575374.183557
  },
  "li_rot": {
-  "i": 9
+  "i": 10
  },
  "li_hist": {
   "t": [
-   1797488497.7124226
+   1797575374.183557
   ]
  },
  "himalayas.app": {

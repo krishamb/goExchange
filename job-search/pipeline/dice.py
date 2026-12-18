@@ -95,7 +95,7 @@ def paused(h):
     return False
 def save_block(h, code, note):   # merge-on-write: other lanes write blocks.json too
     cur = _blocks(); cur[h] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": note}
-    json.dump(cur, open(BLK, "w"), indent=1)
+    (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 REFUSED, SPENT, LAST, COUNT = set(), set(), {}, {}
 CHALLENGE = re.compile(r"px-captcha|perimeterx|datadome|cf-chl|challenge-platform|are you a robot|access denied|verify you are human|request unsuccessful", re.I)
 ROBOTS = None

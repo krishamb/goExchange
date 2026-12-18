@@ -65,7 +65,7 @@ for x in todo:
         if e.code in (301, 302, 303, 307, 308): loc = urllib.parse.urljoin(bu, e.headers.get("Location") or "")
         elif e.code in (401, 403, 406, 429, 503):
             cur = json.load(open(BLK)); cur["builtin.com"] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-            json.dump(cur, open(BLK, "w"), indent=1); print("  REFUSED", e.code, "builtin.com - paused 24 h; stopping", flush=True); break
+            (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file); print("  REFUSED", e.code, "builtin.com - paused 24 h; stopping", flush=True); break
     except Exception as e: code = type(e).__name__
     host = (urllib.parse.urlsplit(loc).hostname or "").lower() if loc else ""
     if loc and (FORBID.search(host) or "builtin.com" in host): loc_c = ""   # never a forbidden host; a Built In page is no employer link

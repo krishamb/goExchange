@@ -43,7 +43,7 @@ for w in phrases:
             except Exception: cur = {}
             cur[FAMILY] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": host,
                            "note": "wd_titles.py refusal; every Workday tenant paused 24 h"}
-            json.dump(cur, open(BLK, "w"), indent=1); print("REFUSED", e.code, host, "- Workday paused 24 h"); break
+            (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file); print("REFUSED", e.code, host, "- Workday paused 1 h"); break
         print("HTTP", e.code, "for", repr(w)); continue
     except Exception as e:
         print("error", type(e).__name__, "for", repr(w)); continue
