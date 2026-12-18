@@ -72057,7 +72057,8 @@
   "note": "Posted 2026-12-09 (workday); Remote (United States); not stated in the search result. Posted 2026-12-09 per the posting's structured data (datePosted) as reported in a web-search result on 2026-12-18 (no Workday request made); application deadline 2026-12-31. Director of Product Management for Pax8's Agentic Platform Enablement Experience (APEX): AI / agentic platform product leadership. Pax8 (cloud marketplace, Denver, remote-first). Prior at Pax8: Senior Data Engineer II, Staff Software Engineer (ledger count 3). Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday / Oracle via search).",
   "id": "465b7d19cdb9",
   "added": "2026-12-18T07:10:56Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-18T08:31:16Z: closed (Workday bot: job closed)"
  },
  {
   "route": "one_click",
@@ -72252,6 +72253,18 @@
   "note": "Posted 2026-12-18 (builtin); Remote US (Built In); pay not stated. Built In lists remote with USA among ITA/GBR/DEU/IND; FDE architect for telecom data & network AI - check it is US-remote and not pre-sales. Built In dates it 2026-12-18; check the employer's own date before applying. Source: hourly Built In sweep bi1218h. Source: hourly bi1218h (Built In).",
   "id": "cddf0eb61d64",
   "added": "2026-12-18T07:26:36Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "composio",
+  "title": "Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e",
+  "apply_url": "https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $200K \u2013 $400K.  Source: hourly a1218i (Ashby/Lever).",
+  "id": "1d40836cd39b",
+  "added": "2026-12-18T08:32:47Z",
   "sent": []
  }
 ]
