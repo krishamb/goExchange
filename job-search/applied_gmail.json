@@ -11424,8 +11424,11 @@
     "Staff Software Engineer",
     "Senior Staff Distributed Systems Engineer"
    ],
-   "status": "rejected 2026-10-18 (position filled); rejected 2026-12-08 (Staff Software Engineer): IonQ email 4:20 AM PT: moving forward with other candidates",
-   "rejected": true
+   "status": "rejected 2026-10-18 (position filled); rejected 2026-12-08 (Staff Software Engineer): IonQ email 4:20 AM PT: moving forward with other candidates; rejected 2026-12-17 (Senior Staff Distributed Systems Engineer): IonQ email 4:18 PM PT",
+   "rejected": true,
+   "rejected_roles": [
+    "Senior Staff Distributed Systems Engineer"
+   ]
   },
   "ir": {
    "company": "ir",
@@ -14664,9 +14667,11 @@
     "Staff AI Agent Product Manager"
    ],
    "rejected_roles": [
-    "Senior Product Manager, Short Drama Monetization"
+    "Senior Product Manager, Short Drama Monetization",
+    "Staff Machine Learning Engineer, Recommendation & AI Platform"
    ],
-   "status": "2026-12-15 4:13 PM PT: rejected (Senior Product Manager, Short Drama Monetization): NewsBreak email"
+   "status": "2026-12-15 4:13 PM PT: rejected (Senior Product Manager, Short Drama Monetization): NewsBreak email; rejected 2026-12-17 (Staff Machine Learning Engineer, Recommendation & AI Platform): NewsBreak email 4:34 PM PT",
+   "rejected": true
   },
   "newtglobal": {
    "name": "Newt Global",
@@ -22471,6 +22476,11 @@
     "Senior Software Engineer, Data & ML",
     "Senior Machine Learning Engineer, Game AI",
     "Sr. Data Engineer"
+   ],
+   "status": "rejected 2026-12-17 (Senior Software Engineer, Data & ML): Unity email 4:42 PM PT",
+   "rejected": true,
+   "rejected_roles": [
+    "Senior Software Engineer, Data & ML"
    ]
   },
   "unitytechnologies": {
