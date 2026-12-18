@@ -1162,3 +1162,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Greenhouse bot stopped at the typed name-and-date certification (rule None since 2026-11-09) -> Apply Myself; Staff Software
   Engineer refused (rejected before for that role); Sr. SWE Data Platform ($160K) and Sr. FDE ($175K) under the pay floor.
 - 2026-12-18 ~01:40Z: applicant pasted 24 Florida early-stage startups -> lane fl24 (agent; brief BRIEF_20261218b_fl24.md).
+- 2026-12-18 ~02:00Z fl24 lane (24 Florida startups): 2 rows - Dispatch Senior Fullstack Engineer (Ashby, NY/SF/remote, posted
+  2025-06-30, standing posting) -> one_click; Nucleus Security Principal PM, AI & Query Platform (JazzHR, remote, $225-240K) ->
+  Apply Myself (required 'Human Check'). Held: Nucleus Senior PM (asks 4-7 years). Most of the list has no software / product
+  openings or only Florida on-site roles. jobs.gusto.com 403 (Cloudflare) paused 1 h. Name clash: the ledger's "Kira" is Kira
+  Learning (4 applications); list kirafin.ai as "Kira Financial" so the gate doesn't confuse them.

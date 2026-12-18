@@ -866,10 +866,10 @@
   "note": "cpplead lane 20261217a: 429 on https://jobs.workable.com/api/v1/jobs?query=engineering%20manager&location=United%20States&day_range=14&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTItMTdUMDA6NTk6NTkuOT (one-hour pause)"
  },
  "jobs.gusto.com": {
-  "until": 1797363257.725276,
+  "until": 1797562482.587072,
   "code": 403,
-  "at": "2026-12-14T19:34:17Z",
-  "note": "refused the VC lane agent 20261214c (https://jobs.gusto.com/postings/anyware-robotics-sr-robotics-infrastructure-engineer-1ff7443f-978b-496e-acc6-be43f5194f1)"
+  "at": "2026-12-18T01:54:42Z",
+  "note": "fl24 lane 20261218b (Florida named list): 403 on https://jobs.gusto.com/boards/dermasensor-inc-9c670196-4b2a-4a12-8ba8-2928bf20ee6d (one-hour pause)"
  },
  "careers.appliedmaterials.com": {
   "until": 1797365418.5814674,

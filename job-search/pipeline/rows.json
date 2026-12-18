@@ -71095,5 +71095,29 @@
   "id": "41dc97019276",
   "added": "2026-12-18T01:45:31Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Nucleus Security",
+  "title": "Principal Product Manager, AI & Query Platform",
+  "url": "https://nucleussecurity.applytojob.com/apply/uVIyf3LWee/Principal-Product-Manager-AI-Query-Platform",
+  "apply_url": "",
+  "note": "Posted 2026-11-04 (jazzhr); Remote (US) - JazzHR: TELECOMMUTE, applicant location US ('Remote, FL' is the company's home state); $225,000 - $240,003 base (JazzHR JSON-LD). Posted 2026-11-04 (jazzhr). Nucleus Security (vulnerability / exposure management platform, Florida). Owns product strategy and roadmap for the AI & Query Platform team: natural-language query and data exploration over security data, AI agents (tool calling, retrieval, MCP), evaluation of nondeterministic AI features; 5+ yrs PM on technical B2B / enterprise products. JazzHR JSON-LD datePosted 2026-11-04, validThrough 2027-02-02. The form has a required 'Human Check' (yours to complete). Already listed at Nucleus: Staff Agentic Data Engineer, Staff Agentic SWE - US Ticketing Team Lead, Staff Agentic SWE - US Discover Team Lead (and Senior Agentic Full Stack, dropped for pay). fl24 list (applicant-named Florida startups: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: fl24 lane (24 Florida startups).",
+  "id": "ca02b6172076",
+  "added": "2026-12-18T01:58:57Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Dispatch",
+  "title": "Senior Fullstack Engineer",
+  "url": "https://jobs.ashbyhq.com/Dispatch/b191dde0-ea97-419b-b7a0-74152f13483c",
+  "apply_url": "https://jobs.ashbyhq.com/Dispatch/b191dde0-ea97-419b-b7a0-74152f13483c/application",
+  "note": "Posted 2025-06-30 (ashby); New York, NY / San Francisco, CA / Remote (US) - Ashby lists New York with San Francisco and Remote as secondary locations; offices in SF and NY for in-person work; not stated. Posted 2025-06-30 (ashby). Dispatch (wealth-tech client-data orchestration for independent financial advisors; LinkedIn dispatch-io). Lead full-stack IC on the early product (React, Node, Fastify): self-service onboarding, data blending / deconfliction, digital account opening; 7+ yrs engineering. Ashby publishedAt 2025-06-30 and still listed on 2026-12-18 (old posting; named list has no date limit). Prior at Dispatch: VP of Engineering (Ashby row sent 2026-12-12). Left out: Fullstack Engineer and Backend Engineer (unleveled, ask 4-6 yrs, no pay). fl24 list (applicant-named Florida startups: no posting-date limit). gates.allow: ok (no cap / level rule this run, 1 prior). Source: fl24 lane (24 Florida startups).",
+  "id": "28bfa85b34ab",
+  "added": "2026-12-18T01:58:57Z",
+  "sent": []
  }
 ]
