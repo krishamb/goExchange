@@ -7675,12 +7675,14 @@
    "first": "2026-10-05",
    "via": "cloud_greenhouse",
    "dates": [
-    "2026-10-09"
+    "2026-10-09",
+    "2026-12-17"
    ],
    "roles": [
-    "Software Development Engineer II- Back End"
+    "Software Development Engineer II- Back End",
+    "Sr. C++ Software Developer \u2013 ArcGIS AllSource"
    ],
-   "count": 1,
+   "count": 2,
    "status": "rejected 2026-10-09"
   },
   "essity": {
@@ -28601,11 +28603,13 @@
   "credible": {
    "name": "Credible",
    "dates": [
-    "2026-11-12"
+    "2026-11-12",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Director of Architecture and Infrastructure"
+    "Director of Architecture and Infrastructure",
+    "Principal Product Manager, Emerging Verticals"
    ]
   },
   "signetjewelers": {

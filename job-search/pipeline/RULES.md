@@ -1222,3 +1222,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (bot), GTS DeFi trading systems / Cerence Principal SWE edge voice SDK / Cadence Lead EDA SWE (C++) -> Apply Myself (LinkedIn
   links); the rest defense / clearance / hardware / robotics / embedded / at-limit (Oracle) or staffing. Cadence's Workday lookup
   got a 429 (myworkdayjobs.com paused to 07:30Z). Credible Principal PM found on job-boards (credible/jobs/8498111).
+- 2026-12-18 ~06:50Z (applicant ~10:45 PM PT: "On an separate Agent, I need fresh Ashby list where I have not applied yet based upon
+  my gmail, upto the Ashby file attached ... Target Engineering Manager, Architect, Staff Engineering, CTO, VP, AI leader, Head of
+  Engineering, Head of AI, Head of Software, Director, Senior Director, Tech Lead. On another Agent, Apply to all the other jobs
+  sweeping through linkedin, indeed. Another agent wellsfound, VC Boards, start-ups, Ventureloop, YC Combinator. I need 10 Agents
+  ... target 200 today"): 10 lanes, briefs SC/lanes/BRIEF_20261218d_<lane>.md + COMMON_20261218d.md: ashfresh (fresh Ashby /
+  Lever list minus Gmail confirmations and the applicant's 0000Z page), ashdisc (new Ashby orgs), liweb (LinkedIn through web
+  search only), alerts (Indeed / Google / Wellfound / RemoteHunter alert emails, read-only), vc1 (top VC Getro boards), vc2 (fintech
+  and crypto VC boards), yc (public YC pages), funded (December-funded startups), ghsearch (Greenhouse links from web search; no
+  greenhouse.io requests), wdsearch (Workday / Oracle / Jobvite links from web search; no Workday requests). Wellfound and VentureLoop
+  stay unfetched (Wellfound only in the applicant's Chrome); LinkedIn / Indeed only through alert emails and search results.
+  Credible Principal PM and Esri Sr C++ submitted by the Greenhouse bot (day 53).
