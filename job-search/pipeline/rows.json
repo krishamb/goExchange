@@ -72725,5 +72725,41 @@
   "id": "141e8180c2ce",
   "added": "2026-12-18T20:01:56Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "resend",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
+  "apply_url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly 1218u.",
+  "id": "87891daa5045",
+  "added": "2026-12-18T20:32:30Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ditto",
+  "title": "Software Engineer, Networking",
+  "url": "https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db",
+  "apply_url": "https://jobs.ashbyhq.com/ditto/b0dcef02-36a6-434f-aaf3-0f8f689554db/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $175K \u2013 $272K.  Source: hourly 1218u.",
+  "id": "5c84433500e9",
+  "added": "2026-12-18T20:32:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Clearwater Analytics (CWAN)",
+  "title": "Sr. Product Manager",
+  "url": "https://www.builtinnyc.com/job/sr-product-manager/13775056",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 179400-243136.  Source: hourly 1218u builtin.",
+  "id": "831be056d558",
+  "added": "2026-12-18T20:32:39Z",
+  "sent": []
  }
 ]

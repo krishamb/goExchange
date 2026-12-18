@@ -16091,7 +16091,10 @@
    "roles": [
     "Enterprise Agent Product Manager - Shippers & Manufacturers Lead"
    ],
-   "status": "rejected 2026-10-03: decided not to proceed with candidacy"
+   "status": "rejected 2026-12-18 (Enterprise Agent Product Manager - Shippers & Manufacturers Lead): Greenhouse email 12:15 PM PT: not proceeding with candidacy; rejected 2026-10-03: decided not to proceed with candidacy",
+   "rejected_roles": [
+    "Enterprise Agent Product Manager - Shippers & Manufacturers Lead"
+   ]
   },
   "pally": {
    "name": "Pally",
@@ -19963,7 +19966,10 @@
     "Principal Product Manager",
     "Senior Product Manager"
    ],
-   "status": "rejected 2026-10-07; rejected 2026-11-11 (Senior Engineering Manager, Data): Email 2026-11-11: moving forward with other candidates"
+   "status": "rejected 2026-12-18 (Principal Software Engineer, Data Platform \u2014 Data Trust & AI Context): SoFi email 12:27 PM PT: moving forward with candidates who more closely align; rejected 2026-10-07; rejected 2026-11-11 (Senior Engineering Manager, Data): Email 2026-11-11: moving forward with other candidates",
+   "rejected_roles": [
+    "Principal Software Engineer, Data Platform \u2014 Data Trust & AI Context"
+   ]
   },
   "sofico": {
    "name": "Sofico",
@@ -34988,6 +34994,10 @@
    ],
    "count": 1,
    "roles": [
+    "Director of Product, Marketplace"
+   ],
+   "status": "rejected 2026-12-18 (Director of Product, Marketplace): Gem email 12:24 PM PT: decided to move forward with other candidates; ",
+   "rejected_roles": [
     "Director of Product, Marketplace"
    ]
   },
