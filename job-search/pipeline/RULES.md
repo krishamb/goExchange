@@ -1268,3 +1268,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Paradigm): boards saturated; 1 row (Qualcomm Sr Full Stack SWE, CAD Infrastructure, Santa Clara, $176-263K, 12-16 -> Apply Myself,
   Eightfold site). Chime is at the limit (11 distinct roles in the ledger). Held out: True Anomaly (defense), Bestow Senior PM II
   (numbered level). Consider-based boards (QED, Fin Capital, Pantera, Initialized, GV, Costanoa) not read.
+- 2026-12-18 ~07:25Z night lanes all routed (applicant 2026-12-18 ~06:50Z: "fresh Ashby list where I have not applied yet
+  based upon my gmail, upto the Ashby file attached ... 10 Agents"):
+  * The attached ASHBY_AUTO_2026-12-18_0000Z page (20 roles) is recorded in applied_gmail.json as applied on 2026-12-17 (PT).
+  * ashfresh lane: 25 roles + 4 others -> ASHBY_FRESH_2026-12-18_0725Z (29; leadership first). 65 live roles from earlier pages
+    whose run status is unknown (Ashby leaves no Gmail confirmation) -> ASHBY_EARLIER_PAGES_2026-12-18_0725Z; the filler's
+    per-browser done map skips any role it already submitted, so that page is safe to run.
+  * Indeed: the applicant re-applied to Sanctuary Computer Head of Technology (2026-12-18 07:13Z) -> ledger.
+  * vc1: Databricks Staff PM Serverless Workspaces -> GH bot after the stretch (last Databricks slot; check its Greenhouse date);
+    Fortinet Principal SWE (FortiSwitch kernel/driver) out; Opentrons, Arrcus -> Apply Myself.
+  * yc: held Numeral SWE Infrastructure (2nd unleveled), Luminal Head of Quant Compute (quant, not eng leadership), Multifactor
+    Senior SWE Agent Infra (3+ yrs), CollectWise Senior SWE ML (NYC, no hybrid stated).
+  * boards.json: removed "Clera"/"clera" (never-apply). gates.ALIAS: embedding-vc board = OpenArt.
+  * Built In's apply gate stays unused (bi_resolve.py is not run); Built In finds without a known board go to Apply Myself.

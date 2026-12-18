@@ -60722,11 +60722,11 @@
   "title": "Head of AI Platform Engineering",
   "url": "https://jobs.ashbyhq.com/Distyl/271310ae-d4b9-47af-b4ef-7705895237f4",
   "apply_url": "https://jobs.ashbyhq.com/Distyl/271310ae-d4b9-47af-b4ef-7705895237f4/application",
-  "note": "Posted 2026-12-14 (Ashby publishedAt 2026-12-14T14:28Z, a1214q sweep) (ashby); San Francisco / New York (Hybrid); $300K - $400K + equity. Posted 2026-12-14. Head of Platform & Infra: builds and leads the team behind Distyl's agentic platform and developer tooling. Known Ashby board (distyl); not yet in rows.json (posted after the morning sweeps). Distyl: 3 prior applications + 2 listed. Source: leadership lane 20261214c.",
+  "note": "Posted 2026-12-14 (Ashby publishedAt 2026-12-14T14:28Z, a1214q sweep) (ashby); San Francisco / New York (Hybrid); $300K - $400K + equity. Posted 2026-12-14. Head of Platform & Infra: builds and leads the team behind Distyl's agentic platform and developer tooling. Known Ashby board (distyl); not yet in rows.json (posted after the morning sweeps). Distyl: 3 prior applications + 2 listed. Source: leadership lane 20261214c. | 2026-12-18T07:23:51Z ashfresh lane: live again (Ashby publishedAt 2026-12-16 (re-published; first posted 2026-12-14); Hybrid; re-opened posting: rows.json dropped it as closed on 2026-12-15 and it is live aga); restored for the fresh page.",
   "id": "44ab54802050",
   "added": "2026-12-14T19:25:21Z",
   "sent": [],
-  "dropped": "2026-12-15T05:00Z: closed (no longer on the employer's ashby board in the saved sweep a1215b_raw.json, h1215b_raw.json)"
+  "dropped": null
  },
  {
   "route": "one_click",
@@ -67932,13 +67932,13 @@
   "title": "Staff Machine Learning Engineer",
   "url": "https://jobs.ashbyhq.com/evenup/5bf70387-9e8b-48e9-8a67-9db64cb6db6c",
   "apply_url": "https://jobs.ashbyhq.com/evenup/5bf70387-9e8b-48e9-8a67-9db64cb6db6c/application",
-  "note": "Posted 2026-07-08 (ashby); Remote, or San Francisco hybrid 3 days/week (or Toronto); $212K - $301K. 7+ yrs ML engineering asked; 'open to remote candidates or 3 days a week hybrid'. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age).",
+  "note": "Posted 2026-07-08 (ashby); Remote, or San Francisco hybrid 3 days/week (or Toronto); $212K - $301K. 7+ yrs ML engineering asked; 'open to remote candidates or 3 days a week hybrid'. EvenUp's Ashby board is read from its hosted page (posting API answers 404); posted = the posting's JSON-LD datePosted. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age). | 2026-12-18T07:25:47Z ashfresh lane: live on the employer's board (hosted page / posting API), restored for the held page.",
   "id": "a9f38526b02b",
   "added": "2026-12-17T00:01:54Z",
   "sent": [
    "2026-12-17T00:02:14Z"
   ],
-  "dropped": "closed on the employer ashby board (checked 2026-12-17T04:59:57Z)"
+  "dropped": null
  },
  {
   "route": "one_click",
@@ -72153,6 +72153,105 @@
   "note": "Posted 2026-12-14 (date from Getro) (linkedin); San Jose, CA (Getro: on-site); not stated. Arrcus (network operating system and routing software; General Catalyst board). Getro has only the LinkedIn link and no description. Arrcus is not on Lever or Ashby (both return 404); its careers site and Greenhouse were not checked tonight. No prior application. Source: vc1 lane 2026-12-18d. Source: vc1 lane 20261218d (top-VC Getro boards).",
   "id": "63aa5ea5bdbe",
   "added": "2026-12-18T07:20:01Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ServiceTitan",
+  "title": "Manager, Software Engineering - Contact Center Pro",
+  "url": "https://jobs.ashbyhq.com/ServiceTitan/dcf3f0c2-b96d-4569-bd58-9342d19b9466",
+  "apply_url": "https://jobs.ashbyhq.com/ServiceTitan/dcf3f0c2-b96d-4569-bd58-9342d19b9466/application",
+  "note": "Posted 2026-12-14 (ashby); United States Remote; $185.3K \u2013 $297.4K \u2022 Multiple Ranges. Ashby publishedAt 2026-12-14; Remote; NEW: never on an auto page; not in rows.json Source: ashfresh lane 20261218d (fresh Ashby/Lever list).",
+  "id": "68589e1eb6ff",
+  "added": "2026-12-18T07:23:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "foundationhealthcareers",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2",
+  "apply_url": "https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1218h (Ashby/Lever).",
+  "id": "d4b315f44c24",
+  "added": "2026-12-18T07:25:00Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "plaud",
+  "title": "Backend Engineer, API & Real-time Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
+  "apply_url": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569/application",
+  "note": "Posted 2026-12-14 (ashby); location as posted; pay not stated.  Source: hourly a1218h (Ashby/Lever).",
+  "id": "696ee6f6ffd9",
+  "added": "2026-12-18T07:25:00Z",
+  "sent": [],
+  "dropped": "2026-12-18T07:25:11Z: second unleveled role at Plaud (Backend Engineer - Palo Alto already applied); one unleveled role per company"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ClassPass",
+  "title": "Engineering Manager, Commercial Growth",
+  "url": "https://jobs.ashbyhq.com/ClassPass/39744f18-0b11-4e3d-987b-12fdff4a4e9c",
+  "apply_url": "https://jobs.ashbyhq.com/ClassPass/39744f18-0b11-4e3d-987b-12fdff4a4e9c/application",
+  "note": "Posted 2026-11-30 (ashby); location as posted; $165K \u2013 $219K \u2022 Offers Bonus.  Source: hourly a1218h (Ashby/Lever).",
+  "id": "fc23b1330493",
+  "added": "2026-12-18T07:25:00Z",
+  "sent": [],
+  "dropped": "2026-12-18T07:25:11Z: employer posting date 2026-11-30 (Ashby publishedAt) is older than the 14-day window"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "reactor",
+  "title": "Platform Engineer",
+  "url": "https://jobs.ashbyhq.com/reactor/4ed9e19a-ce61-4db1-a7b8-022f71d749d5",
+  "apply_url": "https://jobs.ashbyhq.com/reactor/4ed9e19a-ce61-4db1-a7b8-022f71d749d5/application",
+  "note": "Posted 2026-11-24 (ashby); location as posted; pay not stated.  Source: hourly a1218h (Ashby/Lever).",
+  "id": "7028749fc5e0",
+  "added": "2026-12-18T07:25:00Z",
+  "sent": [],
+  "dropped": "2026-12-18T07:25:11Z: employer posting date 2026-11-24 (Ashby publishedAt) is older than the 14-day window"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Belle",
+  "title": "Sr. Product Engineer - Growth & Member Experience",
+  "url": "https://builtin.com/job/sr-product-engineer-growth-member-experience/13753070",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In); pay not stated. Built In lists it as remote US (Austin, Chicago, Seattle, Raleigh, Boston offices); no employer posting found on known boards. Built In dates it 2026-12-18; check the employer's own date before applying. Source: hourly Built In sweep bi1218h. Source: hourly bi1218h (Built In).",
+  "id": "e564cc3d207e",
+  "added": "2026-12-18T07:26:36Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Lockheed Martin",
+  "title": "A/AI Machine Learning Engineering Sr - E3",
+  "url": "https://builtin.com/job/ai-machine-learning-engineering-sr-e3/13752271",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In); 110300-227600. Built In lists remote US (incl. Orlando FL); check the posting for clearance terms (ability to obtain is fine; an active clearance is out). Built In dates it 2026-12-18; check the employer's own date before applying. Source: hourly Built In sweep bi1218h. Source: hourly bi1218h (Built In).",
+  "id": "57fb751a376c",
+  "added": "2026-12-18T07:26:36Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Mavenir",
+  "title": "Principal FDE Architect, Data & Network AI",
+  "url": "https://builtin.com/job/principal-fde-architect-data-network-ai/13752770",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In); pay not stated. Built In lists remote with USA among ITA/GBR/DEU/IND; FDE architect for telecom data & network AI - check it is US-remote and not pre-sales. Built In dates it 2026-12-18; check the employer's own date before applying. Source: hourly Built In sweep bi1218h. Source: hourly bi1218h (Built In).",
+  "id": "cddf0eb61d64",
+  "added": "2026-12-18T07:26:36Z",
   "sent": []
  }
 ]

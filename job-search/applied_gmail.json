@@ -11054,18 +11054,22 @@
    "dates": [
     "2026-10-08",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17",
+    "2026-12-17"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Senior Engineering Manager",
     "Senior Backend Engineer",
     "Senior Product Manager, Customer Operations",
-    "Staff Infrastructure Engineer"
+    "Staff Infrastructure Engineer",
+    "Senior Engineering Manager, Risk Engineering",
+    "Lead Product Manager, Agentic Commerce"
    ],
    "status": "rejected 2026-10-08 (Senior Engineering Manager): proceeding with candidates who better align",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "independencepetholdings": {
    "name": "Independence Pet Holdings",
@@ -12290,15 +12294,17 @@
    "name": "LangChain",
    "dates": [
     "2026-10-08",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Software Engineering Manager, Database (SmithDB)",
-    "Software Engineering Manager, AI Observability & Evals Platform (SF)"
+    "Software Engineering Manager, AI Observability & Evals Platform (SF)",
+    "Senior Backend Engineer, Enterprise Readiness & Identity"
    ],
    "status": "rejected 2026-10-09 (Software Engineering Manager, Database (SmithDB)): after careful consideration, moving forward with others",
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "lantern": {
    "company": "Lantern",
@@ -18246,12 +18252,17 @@
   "rillet": {
    "name": "Rillet",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-17",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Engineering Manager"
-   ]
+    "Engineering Manager",
+    "Staff Product Manager, Agentic Platform",
+    "Senior Software Engineer, New Verticals"
+   ],
+   "via": "; auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "riotgames": {
    "name": "Riot Games",
@@ -18839,13 +18850,14 @@
   "sanctuarycomputer": {
    "name": "Sanctuary Computer",
    "dates": [
-    "2026-10-18"
+    "2026-10-18",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
     "Head of Technology"
    ],
-   "via": "Wellfound (site confirmation: application sent)"
+   "via": "Wellfound (site confirmation: application sent); Indeed Apply 2026-12-18 07:13Z (applied by the applicant; same Head of Technology role re-applied; Sanctuary Computer then sent an Indeed message)"
   },
   "sardine": {
    "company": "sardine",
@@ -19247,14 +19259,25 @@
    "dates": [
     "2026-10-05",
     "2026-11-05",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-17",
+    "2026-12-17",
+    "2026-12-17",
+    "2026-12-17",
+    "2026-12-17"
    ],
-   "count": 3,
+   "count": 8,
    "note": "prior Ashby queue (applied-before per user)",
    "roles": [
     "Engineering Manager, Data Platform",
-    "Staff Software Engineer, AI Platform"
-   ]
+    "Staff Software Engineer, AI Platform",
+    "Engineering Manager, Growth",
+    "Staff Software Engineer, Platform & Infrastructure",
+    "Senior Staff Software Engineer, Platform",
+    "Staff Software Engineer, Issues",
+    "Senior Software Engineer, Billing Platform"
+   ],
+   "via": "; auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "septerna": {
    "name": "Septerna",
@@ -29797,15 +29820,17 @@
    "name": "prudentia-sciences",
    "dates": [
     "2026-11-23",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Software Engineer (Full Stack)",
     "Senior Software Engineer (Full Stack)",
-    "Principal AI/ML Engineer"
+    "Principal AI/ML Engineer",
+    "Principal Applied AI Engineer"
    ],
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "unify": {
    "name": "unify",
@@ -33042,13 +33067,16 @@
   "nooks": {
    "name": "Nooks",
    "dates": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Engineering Manager"
+    "Engineering Manager",
+    "Software Engineer"
    ],
-   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
+   "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
+   "via": "; auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "growtherapy": {
    "name": "Grow Therapy",
@@ -34598,13 +34626,15 @@
   "whop": {
    "name": "whop",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Member of Technical Staff - Economic Intelligence"
+    "Member of Technical Staff - Economic Intelligence",
+    "Member of Technical Staff"
    ],
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   },
   "sanfranciscodata": {
    "name": "San Francisco Data",
@@ -35136,6 +35166,56 @@
     "Staff Software Engineer",
     "Staff Product Manager, Enterprise"
    ]
+  },
+  "wellth": {
+   "name": "wellth",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Data Engineer"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
+  },
+  "sierra": {
+   "name": "Sierra",
+   "dates": [
+    "2026-12-17",
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   "count": 3,
+   "roles": [
+    "Product Manager, Agent Development - Financial Services",
+    "Product Manager, Agent Development - Public Sector",
+    "Product Manager, Agent Development"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
+  },
+  "appliedcompute": {
+   "name": "Applied Compute",
+   "dates": [
+    "2026-12-17"
+   ],
+   "count": 1,
+   "roles": [
+    "Inference Infrastructure Engineer"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
+  },
+  "zeromatter": {
+   "name": "Zeromatter",
+   "dates": [
+    "2026-12-17",
+    "2026-12-17"
+   ],
+   "count": 2,
+   "roles": [
+    "ML Infra Engineer",
+    "Product Manager"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
   }
  }
 }
