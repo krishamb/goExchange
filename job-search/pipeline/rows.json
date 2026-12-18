@@ -72082,5 +72082,17 @@
   "id": "e8194f06d1aa",
   "added": "2026-12-18T07:15:15Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Qualcomm",
+  "title": "Senior Full Stack Software Engineer \u2013 CAD Infrastructure Team",
+  "url": "https://careers.qualcomm.com/careers/job/446719899054",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards).",
+  "id": "686187d36930",
+  "added": "2026-12-18T07:17:08Z",
+  "sent": []
  }
 ]

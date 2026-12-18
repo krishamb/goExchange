@@ -1263,3 +1263,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   +mindbody (ashby), +whatnot (ashby_hosted: its posting API answers 404, the hosted page lists 126 postings); removed
   anagram, prometheus, sabi (404 on every sweep). Note: rows.py check reads the posting API, which 404s for hosted-only orgs
   (Whatnot) and can mark live roles closed.
+- 2026-12-18 ~07:25Z vc2 lane (fintech / crypto VC boards: Nyca, Portage, Multicoin, Electric, Dragonfly, Polychain, Variant,
+  Framework, Solana, Craft, Lux, 8VC, Menlo, Emergence, Flourish, Fintech Collective, BTV, F-Prime, Oak HC/FT, MassMutual, Blumberg,
+  Paradigm): boards saturated; 1 row (Qualcomm Sr Full Stack SWE, CAD Infrastructure, Santa Clara, $176-263K, 12-16 -> Apply Myself,
+  Eightfold site). Chime is at the limit (11 distinct roles in the ledger). Held out: True Anomaly (defense), Bestow Senior PM II
+  (numbered level). Consider-based boards (QED, Fin Capital, Pantera, Initialized, GV, Costanoa) not read.
