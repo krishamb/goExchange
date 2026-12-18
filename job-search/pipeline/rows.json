@@ -72736,7 +72736,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly 1218u.",
   "id": "87891daa5045",
   "added": "2026-12-18T20:32:30Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72748,7 +72750,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; $175K \u2013 $272K.  Source: hourly 1218u.",
   "id": "5c84433500e9",
   "added": "2026-12-18T20:32:30Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -72772,6 +72776,102 @@
   "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin.",
   "id": "e1f7b0292a2b",
   "added": "2026-12-18T21:32:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "shield",
+  "title": "Sr. Staff Software Engineer - Legal Technology",
+  "url": "https://jobs.ashbyhq.com/shield/9fd8f922-a811-46bd-bcff-8d7979a93249",
+  "apply_url": "https://jobs.ashbyhq.com/shield/9fd8f922-a811-46bd-bcff-8d7979a93249/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $194,880 \u2013 $292,320 \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly 1218w.",
+  "id": "477bf5cca9e7",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Spring Health",
+  "title": "AI Transformation Director, Enterprise",
+  "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/a2a9baea-80ea-48d5-9da1-49c1892e5fd8",
+  "apply_url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/a2a9baea-80ea-48d5-9da1-49c1892e5fd8/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $208,000 \u2013 $258,060 \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly 1218w.",
+  "id": "9e07e8bf8d2c",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "1password",
+  "title": "Senior Developer, Machine Identity",
+  "url": "https://jobs.ashbyhq.com/1password/1bf5a045-3f1a-44b7-a7d3-e7dae6bc3a16",
+  "apply_url": "https://jobs.ashbyhq.com/1password/1bf5a045-3f1a-44b7-a7d3-e7dae6bc3a16/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly 1218w.",
+  "id": "639a2e751420",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "snowflake",
+  "title": "Senior Manager, Product Management- Openflow",
+  "url": "https://jobs.ashbyhq.com/snowflake/8b2a06a3-762c-4cdd-b744-f86c9e8938a8",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/8b2a06a3-762c-4cdd-b744-f86c9e8938a8/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $264K \u2013 $330K.  Source: hourly 1218w.",
+  "id": "e46459c2dc78",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "parasail",
+  "title": "Principal Product Manager, AI Infrastructure",
+  "url": "https://jobs.ashbyhq.com/parasail/aed28948-56f8-4eee-9dfb-e02bae13f3d3",
+  "apply_url": "https://jobs.ashbyhq.com/parasail/aed28948-56f8-4eee-9dfb-e02bae13f3d3/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: hourly 1218w.",
+  "id": "aad5a6e955da",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ambrook",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/ambrook/cf1b3228-5523-420a-85ff-4a4429f520c6",
+  "apply_url": "https://jobs.ashbyhq.com/ambrook/cf1b3228-5523-420a-85ff-4a4429f520c6/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $220K \u2013 $260K \u2022 Offers Equity.  Source: hourly 1218w.",
+  "id": "eda3eb7ec2b5",
+  "added": "2026-12-18T22:32:55Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-18_2233Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Datadog",
+  "title": "Staff Software Engineer - Infrastructure Experiences",
+  "url": "https://www.builtinnyc.com/job/staff-software-engineer-infrastructure-experiences/13780296",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 252000-315000.  Source: hourly 1218w.",
+  "id": "83866acbf1d8",
+  "added": "2026-12-18T22:32:55Z",
   "sent": []
  }
 ]
