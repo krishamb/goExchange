@@ -26,6 +26,8 @@ def save_block(key, val):
     try: cur = json.load(open(BLK))
     except Exception: cur = {}
     cur[key] = val; BLOCKS[key] = val; json.dump(cur, open(BLK, "w"), indent=1)
+FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # 2026-12-18: same as harvest.py loc_ok (applicant: Florida in any work mode)
+NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
@@ -79,6 +81,7 @@ for t in TEN:
                 bay = ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I))
                 if bay and not ("HYBRID" in wt and not ns["BAY"].search(r.get("PrimaryLocation") or "")): place = "SF Bay Area"
                 elif remote and us: place = "remote (US)"
+                elif FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
                 else: W("location: " + ("non-US" if not us else "on-site / hybrid outside the Bay Area")); continue
                 pm = pay_max(body)
                 if pm and pm < 180000: W("pay below floor"); continue

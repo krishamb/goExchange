@@ -1176,3 +1176,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   CesiumAstro Melbourne FL x5 (GNC / systems / materials / flight-software project) and Applied Intuition (limit, defense) out.
   Florida list leftovers: Remitian's Staff SWE Payments (Miami hybrid) and BOB's Miami roles appear only on LinkedIn / job
   sites, not on the employers' own careers pages, so there is no employer posting to apply through.
+- 2026-12-18 ~02:45Z (Florida follow-through): builtin.py now also reads Built In's national search filtered to Florida
+  (dev-engineering / product-management / ai-machine-learning expert-leader + senior, data-analytics expert-leader;
+  ?state=Florida&country=USA, listing URLs join with "&") and accepts Florida locations in any work mode; workday.py, oracle.py and
+  sr.py accept Florida as a place too (feeds.py, dice.py and yc.py already use harvest.py loc_ok). BI_IGNORE_SEEN=1 re-screens
+  cards seen before (one-off). One-off pass biFL1218 (30 days): 47 rows, 10 kept -> Zelis VP Engineering + ModMed Senior SWE APIs
+  (Workday bot), 8 Apply Myself (Valuetainment CTO HireMetrics, Raymond James x2, ServiceNow x2, JPMorgan Payments PM VP,
+  Elevance Distinguished Engineer, Lennar Staff Data Engineer); 27 left out recorded in reviewed_out.json.
+- 2026-12-18 ~02:55Z: applicant pasted 20 AI security companies -> lane sec20 (agent; brief BRIEF_20261218c_sec20.md). Security
+  companies' product engineering / AI / platform / leadership / PM roles count; security-operations, research and
+  customer-facing roles stay out; Horizon3.ai at the limit.

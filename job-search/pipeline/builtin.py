@@ -24,7 +24,12 @@ PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
           # 2026-12-13 applicant: product management is in scope (Built In lane: product listings)
           "https://builtin.com/jobs/remote/product-management/senior", "https://builtin.com/jobs/remote/product-management/expert-leader",
           "https://www.builtinsf.com/jobs/product-management/senior", "https://www.builtinsf.com/jobs/product-management/expert-leader",
-          "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/hybrid/product-management/expert-leader"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
+          "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/hybrid/product-management/expert-leader",
+          # 2026-12-18 applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Built In national search filtered to Florida
+          "https://builtin.com/jobs/dev-engineering/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/dev-engineering/senior?state=Florida&country=USA",
+          "https://builtin.com/jobs/product-management/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/product-management/senior?state=Florida&country=USA",
+          "https://builtin.com/jobs/ai-machine-learning/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/ai-machine-learning/senior?state=Florida&country=USA",
+          "https://builtin.com/jobs/data-analytics/expert-leader?state=Florida&country=USA"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
 DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
 LEAD = re.compile(r"\b(chief product|cpo|cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
@@ -42,6 +47,7 @@ src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE", "NY_LEAD"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
+FLORIDA = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # same as harvest.py loc_ok (2026-12-18)
 def get(u):
     h = urllib.parse.urlsplit(u).hostname
     if h in REFUSED or time.time() < float(BLOCKS.get(h, {}).get("until", 0)): return None
@@ -61,7 +67,7 @@ cards, why = {}, {}
 def W(k): why[k] = why.get(k, 0) + 1
 for base in PATHS:
     for p in range(1, MAXPAGES + 1):
-        h = get(f"{base}?daysSinceUpdated={DAYS if DAYS != '0' else '30'}&page={p}")
+        h = get(f"{base}{'&' if '?' in base else '?'}daysSinceUpdated={DAYS if DAYS != '0' else '30'}&page={p}")
         if not h: break
         parts = re.split(r'(?=<div[^>]+id="job-card-\d+")', h)[1:]
         if not parts: break
@@ -79,7 +85,7 @@ for base in PATHS:
 print(f"cards {len(cards)} from {len(PATHS)} listings")
 rows = []
 for c in cards.values():
-    if c["id"] in seen: W("seen before"); continue
+    if c["id"] in seen and not os.environ.get("BI_IGNORE_SEEN"): W("seen before"); continue
     t, co = c["title"], c["company"]
     if not t or not co: W("unparsed card"); continue
     if LEAD and not LEAD.search(t): W("title (not leadership)"); continue   # left unmarked: the hourly sweep still screens it
@@ -112,7 +118,8 @@ for c in cards.values():
     ny_hybrid = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I)
                      and (c.get("wp") == "Hybrid" or re.search(r"\bhybrid (schedule|work|model|role|position|environment|arrangement)\b|\b[1-4] days (a|per) week in (the |our )?office", txt(jp.get("description")), re.I)))
     ny_lead = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I) and ns["NY_LEAD"].search(jp.get("title") or t))   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" (on-site too)
-    if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead: W("location: on-site / hybrid outside the Bay Area and New York hybrid"); continue
+    florida = bool(FLORIDA.search(s)) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I)   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
+    if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead and not florida: W("location: on-site / hybrid outside the Bay Area, New York and Florida"); continue
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue

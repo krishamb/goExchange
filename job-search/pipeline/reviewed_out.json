@@ -2074,5 +2074,167 @@
   "title": "Staff Software Project Engineer",
   "at": "2026-12-18T02:17Z",
   "why": "satellite hardware / GNC / flight systems engineering is out"
+ },
+ "https://builtin.com/job/head-data-management/13343917": {
+  "company": "Corient",
+  "title": "Head of Data Management",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: data governance / MDM leadership (not engineering)"
+ },
+ "https://builtin.com/job/director-data-and-analytics-self-service-cloud/13290013": {
+  "company": "Elastic",
+  "title": "Director of Data and Analytics, Self Service Cloud",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: business analytics and executive reporting (not engineering)"
+ },
+ "https://builtin.com/job/head-engineering/13366335": {
+  "company": "Calliere",
+  "title": "Head of Engineering",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: recruiting firm posting for a client (staffing)"
+ },
+ "https://builtin.com/job/senior-software-engineer/13744864": {
+  "company": "Acosta Group",
+  "title": "Senior Software Engineer",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: internal / business web apps in C#/ASP.NET (corporate IT)"
+ },
+ "https://builtin.com/job/electronic-trading-algo-developer-kdb-q-assistant-vice-president-and-vice-president/13340400": {
+  "company": "Citi",
+  "title": "Electronic Trading, Algo Developer, KDB+/q, Assistant Vice President and Vice President",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: bank AVP individual-contributor role (KDB+/q algo developer)"
+ },
+ "https://builtin.com/job/lead-engineer-ai-delivery-aws/13743925": {
+  "company": "PwC",
+  "title": "Lead Engineer, AI Delivery [AWS]",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: PwC engineer (Big 4: only MD / ED tech roles)"
+ },
+ "https://builtin.com/job/senior-engineer-ai-delivery-aws/13743919": {
+  "company": "PwC",
+  "title": "Senior Engineer, AI Delivery [AWS]",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: PwC engineer (Big 4: only MD / ED tech roles)"
+ },
+ "https://builtin.com/job/aml-and-sanctions-ai-engineer-senior-manager/13209796": {
+  "company": "PwC",
+  "title": "AML and Sanctions- AI Engineer- Senior Manager",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: PwC Senior Manager, AML / sanctions (Big 4 risk consulting)"
+ },
+ "https://builtin.com/job/lead-engineer-growth/13333817": {
+  "company": "Circle (circle.so)",
+  "title": "Lead Engineer, Growth",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: growth engineering"
+ },
+ "https://builtin.com/job/sr-software-engineer-i-evaluation-services-scala/12845624": {
+  "company": "NinjaTrader",
+  "title": "Sr. Software Engineer I, Evaluation Services (Scala)",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: numbered level (Sr. Software Engineer I)"
+ },
+ "https://builtin.com/job/global-head-ai-data-and-martech/13198200": {
+  "company": "Nokia",
+  "title": "Global Head of AI, Data and Martech",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: internal marketing technology (corporate IT); dropped 2026-12-13 too"
+ },
+ "https://builtin.com/job/vp-product-services/13162682": {
+  "company": "Coleridge",
+  "title": "VP Product & Services",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: already listed as Coleridge Initiative (2026-12-13)"
+ },
+ "https://builtin.com/job/principle-product-manager/13003489": {
+  "company": "ConnectWise",
+  "title": "Principal Product Manager",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: employer posting from 2026-09-21 (older than 14 days)"
+ },
+ "https://builtin.com/job/vice-president-product-connectivity/13000808": {
+  "company": "Conservice",
+  "title": "Vice President of Product (Connectivity)",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: Salt Lake City hybrid"
+ },
+ "https://builtin.com/job/manager-commercial-lines-product-management-and-corporate-underwriting/13024787": {
+  "company": "Frankenmuth Insurance",
+  "title": "Manager, Commercial Lines Product Management and Corporate Underwriting",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: insurance product management (not software)"
+ },
+ "https://builtin.com/job/senior-product-manager-berkeley-heights/13744579": {
+  "company": "Photon",
+  "title": "Senior Product Manager | Berkeley Heights",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: IT services firm; New Jersey"
+ },
+ "https://builtin.com/job/lead-forward-deployed-engineer-agentic-ai-dallas-tx/12931196": {
+  "company": "Photon",
+  "title": "Lead Forward Deployed Engineer - Agentic AI - Dallas, TX",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: IT services firm (Photon)"
+ },
+ "https://builtin.com/job/ai-builder-senior-product-manager/12723581": {
+  "company": "WEX Inc.",
+  "title": "Senior Product Manager, AI Builder",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: WEX at the 10-per-company limit"
+ },
+ "https://builtin.com/job/principal-ai-architect/13684066": {
+  "company": "Robots & Pencils",
+  "title": "Principal AI Architect",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: digital agency / consultancy"
+ },
+ "https://builtin.com/job/ai-strategy-manager/13074941": {
+  "company": "CPC, LLC",
+  "title": "AI Strategy Manager",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: AI strategy (not engineering)"
+ },
+ "https://builtin.com/job/member-technical-staff-model-training-infra-platform/12866947": {
+  "company": "Weekday, Inc.",
+  "title": "Member of Technical Staff, Model Training (infra & platform)",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: recruiting platform posting for clients"
+ },
+ "https://builtin.com/job/principal-enterprise-data-ai-architect/12803801": {
+  "company": "Raymond James",
+  "title": "Principal Enterprise Data & AI Architect",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: posted 2026-12-03 (older than 14 days)"
+ },
+ "https://builtin.com/job/portfolio-manager-agentic-systems/12620781": {
+  "company": "WorldQuant",
+  "title": "Portfolio Manager, Agentic Systems",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: portfolio manager (not engineering)"
+ },
+ "https://builtin.com/job/director-innovation-ai/12618058": {
+  "company": "Hilton Grand Vacations",
+  "title": "Director Innovation & AI",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: posted 2026-12-01 (older than 14 days)"
+ },
+ "https://builtin.com/job/lead-architect-ai-agentic-platforms/12847722": {
+  "company": "Bounteous",
+  "title": "Lead Architect, AI & Agentic Platforms",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: digital consultancy"
+ },
+ "https://builtin.com/job/team-lead-data-engineering-banking/13021316": {
+  "company": "ITTConnect",
+  "title": "Team Lead - Data Engineering (Banking)",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: staffing firm"
+ },
+ "https://builtin.com/job/vice-president-business-technology-engineering-remote/12723916": {
+  "company": "CrowdStrike",
+  "title": "Vice President, Business Technology Engineering (Remote)",
+  "at": "2026-12-18T02:48:29Z",
+  "why": "Florida Built In pass: posted 2026-12-02 and corporate IT (business technology)"
  }
 }
