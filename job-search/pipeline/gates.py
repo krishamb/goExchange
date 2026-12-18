@@ -106,7 +106,14 @@ def level(title):
         if re.search(rx, t): return name
     return "other"
 
-def _words(t): return set(re.findall(r"[a-z0-9]+", re.sub(r"^\s*\d{4}-\d{2}(?:-\d{2})?\s+", "", (t or "").lower()))) - {"the", "of", "and", "for", "a", "an", "to", "in", "remote", "us", "usa", "-"}   # 2026-12-04: a leading date ("2026-11 Senior/Staff ...", Vectara) is ignored
+_ABBR = {"ml": ("machine", "learning"), "mle": ("machine", "learning", "engineer"), "swe": ("software", "engineer"), "sr": ("senior",),
+         "pm": ("product", "manager"), "vp": ("vice", "president"), "svp": ("senior", "vice", "president"), "evp": ("executive", "vice", "president"),
+         "mgr": ("manager",), "dir": ("director",), "eng": ("engineering",), "sde": ("software", "development", "engineer")}   # 2026-12-18 (alerts lane: Indeed "Staff ML Software Engineer" vs "Staff Machine Learning Engineer")
+def _words(t):
+    w = re.findall(r"[a-z0-9]+", re.sub(r"^\s*\d{4}-\d{2}(?:-\d{2})?\s+", "", (t or "").lower()))   # 2026-12-04: a leading date ("2026-11 Senior/Staff ...", Vectara) is ignored
+    out = set()
+    for x in w: out.update(_ABBR.get(x, (x,)))   # common abbreviations count as their words
+    return out - {"the", "of", "and", "for", "a", "an", "to", "in", "remote", "us", "usa", "-"}
 def same_role(a, b):
     wa, wb = _words(a), _words(b)
     return bool(wa and wb) and (wa == wb or len(wa & wb) / max(1, len(wa | wb)) >= 0.8)

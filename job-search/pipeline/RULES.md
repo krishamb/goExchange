@@ -1237,3 +1237,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ~75% of ~45 LinkedIn leads were already listed / applied / gated. The agents share a 200-searches-per-turn WebSearch limit, which
   this lane hit after ~30 searches (other search lanes will be short too). gates.py fix: a row dropped because its posting CLOSED
   (never sent) no longer blocks a re-post of the same role (Prudentia Senior Manager, Engineering re-posted Dec 13 -> one_click).
+- 2026-12-18 ~07:15Z alerts lane (Indeed / Google / Wellfound / RemoteHunter / TalentHop / Built In / Ladders / ZipRecruiter / a16z
+  newsletter emails, Dec 14-18; no LinkedIn alert emails arrived): 2 rows -> FirmPilot CTO (Miami, $227-298K; FirmPilot's Greenhouse
+  board firmpilotailawfirmmarketing has it: read once after the 07:55Z stretch and send to the bot) and TikHub Full Stack SWE
+  (San Jose, $160-230K; confirm full-time). Likely copied CTO postings held (Iron Forge Development, Funders App: same text as
+  FirmPilot, Indeed Easy Apply; Indeed removed a "Sorwell Group" CTO post with a caution notice) - not routed. gates.py _words now
+  expands common abbreviations (ML, MLE, SWE, SDE, Sr, PM, VP, SVP, EVP, Mgr, Dir, Eng) so "Staff ML Software Engineer" and
+  "Staff Machine Learning Engineer" count as the same role (Indeed Staff MLE: rejected before for that role).

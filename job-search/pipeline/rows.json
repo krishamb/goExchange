@@ -72007,5 +72007,29 @@
   "id": "e3402aa371a2",
   "added": "2026-12-18T07:08:34Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "indeed",
+  "company": "FirmPilot",
+  "title": "Chief Technology Officer",
+  "url": "https://www.indeed.com/viewjob?jk=1b03284c058f0b39",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (indeed); Miami, FL; $227,000 - $298,000 a year (Indeed). Date from an Indeed alert: 'Just posted' in the CTO-in-United-States alert of 2026-12-14 06:06Z. Indeed dates can be re-dates; no employer date checked. Florida counts in any work mode (applicant, 2026-12-17). FirmPilot makes an AI marketing platform for law firms. The Indeed snippet describes executive leadership of technology strategy and operations and the technology team, overseeing security and cloud. Employer board: Greenhouse 'firmpilotailawfirmmarketing'. The 12-14c leadership lane found it through web search. It is NOT in boards.json, and the job id is not resolved: no greenhouse.io requests tonight, and the shared web-search budget ran out. Reading that one board would move this role to the Greenhouse bot. Caution: the same job-description text reappeared on Indeed on 12-17 under 'Iron Forge Development' and 'Funders App'. Those two are held as likely copies, so confirm this role on FirmPilot's own board before applying. gates.allow OK (0 prior). Source: alerts lane 1218d (Indeed job alert). Source: alerts lane 20261218d (job-alert emails).",
+  "id": "d5b7868fe28a",
+  "added": "2026-12-18T07:09:15Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "TikHub",
+  "title": "Full Stack Software Engineer",
+  "url": "https://tikhub.io/careers",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (other); on-site, San Jose, CA 95113 (Indeed: office, in person); $160,000 - $230,000 a year (Indeed). Date from an Indeed match email of 2026-12-14. The employer paid to send that match, and it shows no posting date; the employer's page is undated too. Indeed lists the role as full-time, office / in person in San Jose, on-call schedule, Bachelor's required, with health insurance and a 401(k) match. TikHub's own careers page (tikhub.io/careers) lists 'Full-Stack Engineer - Remote - Full-time / Part-time / Freelance': React/Next.js + Python/FastAPI for its social-media data API marketplace. That page shows no pay and uses one application form for every role. Confirm it is the full-time San Jose role before applying. One unleveled role at this company. gates.allow OK (0 prior). Source: alerts lane 1218d (Indeed match). Source: alerts lane 20261218d (job-alert emails).",
+  "id": "6a44264ab4ba",
+  "added": "2026-12-18T07:09:15Z",
+  "sent": []
  }
 ]
