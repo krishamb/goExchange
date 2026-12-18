@@ -1281,3 +1281,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     Senior SWE Agent Infra (3+ yrs), CollectWise Senior SWE ML (NYC, no hybrid stated).
   * boards.json: removed "Clera"/"clera" (never-apply). gates.ALIAS: embedding-vc board = OpenArt.
   * Built In's apply gate stays unused (bi_resolve.py is not run); Built In finds without a known board go to Apply Myself.
+- 2026-12-18 ~08:20Z (applicant uploaded the 4 Dec 16 auto pages 1534Z/1926Z/2018Z/2327Z + the 0000Z page: "Give me one Ashby
+  File. The file I had attached is the last one I ran."): those pages' 18 roles not yet in the ledger are recorded as applied
+  on 2026-12-16 (CrossFit and Iru were already there from Lever confirmations). One combined page ASHBY_ONE_2026-12-18_0824Z
+  (91 roles = the fresh 29 + the 65 earlier-page roles, minus the roles on the uploaded pages) replaces the two 07:25Z pages.

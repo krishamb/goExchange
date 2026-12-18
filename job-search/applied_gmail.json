@@ -13669,15 +13669,17 @@
    "dates": [
     "2026-10-08",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 4,
-   "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7)",
+   "count": 5,
+   "via": "Gmail reconciliation 2026-10-19 (read-only search since Oct 7); ASHBY_AUTO_2026-12-16_2327Z (applicant: ran this page, uploaded 2026-12-18)",
    "roles": [
     "AI Architect - Internal Business Applications",
     "Staff Software Engineer",
     "Sr Database Engineer",
-    "Sr. Product Manager - Task Automation (FinTech)"
+    "Sr. Product Manager - Task Automation (FinTech)",
+    "Staff Software Engineer - Core Lending Platform"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -17000,13 +17002,15 @@
   "polymarket": {
    "name": "Polymarket",
    "dates": [
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Backend Engineer"
+    "Staff Backend Engineer",
+    "Director, Data Analytics"
    ],
-   "via": "applied by the applicant on the 48h Ashby page (applicant said so on Oct 17)"
+   "via": "applied by the applicant on the 48h Ashby page (applicant said so on Oct 17); ASHBY_AUTO_2026-12-16_1926Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "pomelocare": {
    "name": "Pomelo Care",
@@ -18254,15 +18258,19 @@
    "dates": [
     "2026-10-08",
     "2026-12-17",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-16"
    ],
-   "count": 3,
+   "count": 5,
    "roles": [
     "Engineering Manager",
     "Staff Product Manager, Agentic Platform",
-    "Senior Software Engineer, New Verticals"
+    "Senior Software Engineer, New Verticals",
+    "Staff Applied AI Engineer, Agent Platform",
+    "Senior Software Engineer, Agent Platform"
    ],
-   "via": "; auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
+   "via": "; auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z); ASHBY_AUTO_2026-12-16_2327Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "riotgames": {
    "name": "Riot Games",
@@ -18567,7 +18575,7 @@
   "rula": {
    "company": "rula",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse",
+   "via": "cloud_greenhouse; ASHBY_AUTO_2026-12-16_1926Z (applicant: ran this page, uploaded 2026-12-18)",
    "roles": [
     "Sr. Software Engineer - RCM",
     "Staff Software Engineer",
@@ -18575,14 +18583,16 @@
     "Senior Forward Deployed Engineer, Applied AI",
     "Sr. Software Engineer - MarTech (Remote)",
     "Sr. Product Manager - Operational Efficiency",
-    "Staff Product Manager, Employer"
+    "Staff Product Manager, Employer",
+    "Sr. Product Manager - Provider Experience"
    ],
    "dates": [
     "2026-11-24",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 7,
+   "count": 8,
    "name": "Rula",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
   },
@@ -19896,16 +19906,18 @@
     "2026-10-04",
     "2026-11-05",
     "2026-12-06",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Engineering Manager - AIM Virtualization",
     "Staff Software Engineer - Billing Platform",
     "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
-    "Senior Software Engineer- Openflow"
+    "Senior Software Engineer- Openflow",
+    "Senior Manager, Data Engineering"
    ],
-   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied)"
+   "via": "applicant Click Run page (114-role page of 2026-12-06 06:25Z; applicant reported all 114 applied); ASHBY_AUTO_2026-12-16_2018Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "sofi": {
    "name": "SoFi",
@@ -21137,12 +21149,15 @@
   "teamworks": {
    "name": "Teamworks",
    "dates": [
-    "2026-10-11"
+    "2026-10-11",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Software Engineer (AMS)"
-   ]
+    "Senior Software Engineer (AMS)",
+    "Manager, Engineering (Football)"
+   ],
+   "via": "; ASHBY_AUTO_2026-12-16_1534Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "tebra": {
    "name": "Tebra",
@@ -25540,16 +25555,18 @@
    "name": "vCluster Labs",
    "dates": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Platform Engineer, Agentic Infrastructure",
-    "Engineering Manager"
+    "Engineering Manager",
+    "Engineering Manager (vMetal)"
    ],
    "status": "rejected 2026-10-16 (Staff Software Engineer (Backend) - North America): after reviewing application, not moving forward",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); ASHBY_AUTO_2026-12-16_2018Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "hso": {
    "name": "HSO",
@@ -26045,12 +26062,15 @@
   "anrok": {
    "name": "Anrok",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Engineering Manager, Product and Agentic Platform"
-   ]
+    "Engineering Manager, Product and Agentic Platform",
+    "Software Engineer"
+   ],
+   "via": "; ASHBY_AUTO_2026-12-16_2018Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "ro": {
    "name": "Ro",
@@ -33153,15 +33173,17 @@
    "name": "aurora-operations-inc",
    "dates": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer - Core Services",
-    "Staff Product Manager, Vehicle"
+    "Staff Product Manager, Vehicle",
+    "Staff Software Engineer, Full Stack \u2013 Aurora Services"
    ],
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)",
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); ASHBY_AUTO_2026-12-16_1926Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "paxos": {
    "name": "paxos",
@@ -34849,13 +34871,15 @@
   "yobi": {
    "name": "Yobi",
    "dates": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Data Engineer - Platform"
+    "Data Engineer - Platform",
+    "Software Engineer - Platform (Lead)"
    ],
-   "via": "applicant (Ashby auto page)"
+   "via": "applicant (Ashby auto page); ASHBY_AUTO_2026-12-16_1926Z (applicant: ran this page, uploaded 2026-12-18)"
   },
   "tensec": {
    "name": "Tensec",
@@ -35216,6 +35240,74 @@
     "Product Manager"
    ],
    "via": "auto page (Ashby/Lever filler in the applicant's Chrome); auto page ASHBY_AUTO_2026-12-18_0000Z (applicant: applied every role up to this page, said 2026-12-18 ~06:50Z)"
+  },
+  "vibeiq": {
+   "name": "vibeiq",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Software Engineer, Multi-Agent"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_2327Z (applicant: ran this page, uploaded 2026-12-18)"
+  },
+  "pearl": {
+   "name": "Pearl",
+   "dates": [
+    "2026-12-16",
+    "2026-12-16"
+   ],
+   "count": 2,
+   "roles": [
+    "Senior Software Engineer, Insurance Verification",
+    "Engineering Manager, Pearl Voice"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_2327Z (applicant: ran this page, uploaded 2026-12-18); ASHBY_AUTO_2026-12-16_1534Z (applicant: ran this page, uploaded 2026-12-18)"
+  },
+  "restaurant365": {
+   "name": "Restaurant365",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Forward Deployed Engineer"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_2018Z (applicant: ran this page, uploaded 2026-12-18)"
+  },
+  "schemata": {
+   "name": "Schemata",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Full Stack Engineer, Product"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_1926Z (applicant: ran this page, uploaded 2026-12-18)"
+  },
+  "sovra": {
+   "name": "SOVRA",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_1534Z (applicant: ran this page, uploaded 2026-12-18)"
+  },
+  "chainalysiscareers": {
+   "name": "chainalysis-careers",
+   "dates": [
+    "2026-12-16"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Blockchain Engineer, Protocols"
+   ],
+   "via": "auto page (Ashby/Lever filler in the applicant's Chrome); ASHBY_AUTO_2026-12-16_1534Z (applicant: ran this page, uploaded 2026-12-18)"
   }
  }
 }
