@@ -1190,3 +1190,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ..." (a typed-name e-signature) and the bot had typed "United States" into it (declined at review; nothing submitted).
   apply_workday.py TYPED_SIGN_Q now leaves any typed-name / electronic-signature text field empty (clearing a draft value) and
   reports it; the row goes to Apply Myself. Zelis VP Engineering submitted (Workday; St. Petersburg FL among its 5 locations).
+- 2026-12-18 ~03:10Z sec20 lane (20 AI security companies): 8 rows -> 7 one_click (Socket EM + FDE, C1 Sr PM Core IGA + Software
+  Engineer, Armadin MTS Platform + Distributed Systems, Cogent SWE Backend) + Straiker MTS apply_myself (email application). Auto
+  page ASHBY_AUTO_2026-12-18_0309Z (10 roles with Nextech VP Software Development, Column FD Product Lead, Jump Sr PM) sent.
+  Out: XBOW (US roles East Coast remote only), Torq / Noma / MIND / Irregular / Upwind (engineering in Israel or Europe; US roles
+  sales or SRE), 7AI (Boston hybrid), Aikido, Obsidian (1-3 years), HiddenLayer (government DevOps), Harmonic (London),
+  Exaforce, Sublime (no openings), Corma (general form only). Horizon3.ai at the limit: 26 fitting roles held in
+  SC/lanes/sec20_20261218c_held.json. Cogent Storage Infrastructure refused by the same-role gate (kept); Cogent / C1 second
+  unleveled roles and Straiker AI Engineer (4+ years) held.

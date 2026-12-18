@@ -71300,5 +71300,113 @@
   "id": "b95cee7207d0",
   "added": "2026-12-18T02:48:29Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "BNY",
+  "title": "Vice President, Full-Stack Engineer",
+  "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/82177",
+  "apply_url": "",
+  "note": "Posting date not shown (oracle); location as posted; pay not stated. Posted 2026-12-09; Florida (Lake Mary, FL, United States / Lake Mary, FL, US); pay not stated; Oracle Recruiting Cloud (bot). Source: Oracle Florida pass orcFL1218. | 2026-12-18T03:06:37Z Lake Mary, FL (Florida allowed 2026-12-17). BNY's Oracle forms ask questions only you can answer (PCAOB independence, political contributions, salary currency; seen 2026-12-13), so apply on BNY's site.",
+  "id": "3e44fe3826c0",
+  "added": "2026-12-18T03:06:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Socket",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/socket/1e5693c0-24d3-4a8d-8c99-04ac4b289e78",
+  "apply_url": "https://jobs.ashbyhq.com/socket/1e5693c0-24d3-4a8d-8c99-04ac4b289e78/application",
+  "note": "Posted 2026-07-29 (ashby); Remote (United States) - Socket is remote-first (quarterly team off-sites); not stated. Posted 2026-07-29 (ashby). Socket (AI-powered software supply-chain security, socket.dev). Leads and grows the engineering team while staying close to architecture and technical trade-offs; product sense, talks to customers; TypeScript/JavaScript ecosystem a plus; experience managing remote, globally distributed teams. Ashby publishedAt 2026-07-29, still listed 2026-12-18. sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "22d10d317759",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "C1",
+  "title": "Senior Product Manager - Core IGA",
+  "url": "https://jobs.ashbyhq.com/C1/1521592b-6fb5-4105-b75f-6bb361ca1806",
+  "apply_url": "https://jobs.ashbyhq.com/C1/1521592b-6fb5-4105-b75f-6bb361ca1806/application",
+  "note": "Posted 2026-07-31 (ashby); San Francisco, CA (hybrid, SF office); $180K - $210K. Posted 2026-07-31 (ashby). C1 (c1.ai, AI-native identity security; formerly ConductorOne). Owns a core area of the Identity Governance & Administration (IGA) platform: strategy, roadmap execution, customer outcomes; 5+ yrs product management on enterprise SaaS, IGA / IAM domain expertise. Product management is in (applicant 2026-12-13). Salary range $180K-$210K stated in the posting. sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "e0cf00e0ec1a",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Armadin",
+  "title": "Member of Technical Staff - Platform",
+  "url": "https://jobs.ashbyhq.com/armadin/7c0004c8-134d-4b39-a9f1-dd273a556939",
+  "apply_url": "https://jobs.ashbyhq.com/armadin/7c0004c8-134d-4b39-a9f1-dd273a556939/application",
+  "note": "Posted 2026-10-16 (ashby); Palo Alto, CA (on-site, Bay Area); not stated. Posted 2026-10-16 (ashby). Armadin (AI-native exposure and threat platform led by Kevin Mandia). Enterprise platform foundations: identity and access management, multi-tenancy, enterprise integrations, extensibility, scaling across organizations and regions; 5+ yrs building and scaling complex, data-heavy production systems. MTS titles are in (applicant 2026-12-14). Prior at Armadin: 4 applied (Technical Lead Manager - Platform, MTS - Agent, Forward Deployed Engineer, MTS - Infrastructure); 6 with this lane's two rows (limit 10). sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 4 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "59cd52c897f2",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Armadin",
+  "title": "Member of Technical Staff - Distributed Systems",
+  "url": "https://jobs.ashbyhq.com/armadin/ad08ec3f-c29d-4b02-873e-73e06d16aa52",
+  "apply_url": "https://jobs.ashbyhq.com/armadin/ad08ec3f-c29d-4b02-873e-73e06d16aa52/application",
+  "note": "Posted 2026-10-05 (ashby); Palo Alto, CA (on-site, in-person in the Palo Alto office); not stated. Posted 2026-10-05 (ashby). Armadin (AI-native exposure and threat platform led by Kevin Mandia). Architects the services, pipelines and storage engines behind the platform and its autonomous agents: high-throughput, low-latency infrastructure, consistency / concurrency / fault tolerance, owns production reliability and cost; no years stated. MTS titles are in (applicant 2026-12-14). Prior at Armadin: 4 applied; 6 with this lane's two rows (limit 10). sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 4 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "32c04fc4fe1c",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Cogent Security",
+  "title": "Software Engineer - Backend",
+  "url": "https://jobs.ashbyhq.com/cogent-security/8ed91823-a59b-469a-a6ed-51d33c34ddb9",
+  "apply_url": "https://jobs.ashbyhq.com/cogent-security/8ed91823-a59b-469a-a6ed-51d33c34ddb9/application",
+  "note": "Posted 2026-09-14 (ashby); San Francisco, CA (hybrid; New York, NY also listed); $100,000 - $300,000 base (standard range for the posting). Posted 2026-09-14 (ashby). Cogent Security (applied AI lab building agents for vulnerability management). The posting seeks 'Backend Senior and Staff Engineers': backend and integration-platform subsystems for the agent platform, scaling for customer and data growth; 5+ yrs as a hands-on engineer and technical leader; Python / Go. Unleveled title allowed: Bay Area, stated pay max $300K >= $180K and 5+ yrs asked; Cogent's one unleveled role this run (Software Engineer - Applied AI and - Fullstack held). Prior at Cogent: 2 applied (Data Platform (Staff+), Infrastructure (Senior+)) + 2 listed (Senior PM AI Platform, Senior PM Enterprise); 5 with this row. sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 2 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "84cc4a47f029",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "C1",
+  "title": "Software Engineer",
+  "url": "https://jobs.ashbyhq.com/C1/f36ac694-67ce-4452-b970-dc0cd0467a84",
+  "apply_url": "https://jobs.ashbyhq.com/C1/f36ac694-67ce-4452-b970-dc0cd0467a84/application",
+  "note": "Posted 2026-06-26 (ashby); San Francisco, CA (hybrid, in-office SF); $180K - $250K + equity. Posted 2026-06-26 (ashby). C1 (c1.ai, AI-native identity security; formerly ConductorOne). Generalist product engineering end to end (data model, API, UI, rollout) on a horizontal identity platform for companies and AI agents; posting: 'we hire across levels .. usually maps to a strong senior level or above'. Unleveled title allowed: Bay Area, stated pay max $250K >= $180K; C1's one unleveled role (the same Software Engineer posting also exists for New York City hybrid, 2026-11-05, jobs.ashbyhq.com/C1/eea62edd-8bf4-4a05-97d1-79bf7e012aeb, and Portland, out of area). sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "cbf0c3952c49",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Socket",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/socket/0a24dd34-159f-4c30-b662-5abf20f2d8a1",
+  "apply_url": "https://jobs.ashbyhq.com/socket/0a24dd34-159f-4c30-b662-5abf20f2d8a1/application",
+  "note": "Posted 2025-11-25 (ashby); Remote (United States); 20-30% travel for customer on-site engagements; $125K - $200K + equity. Posted 2025-11-25 (ashby; standing posting, still listed 2026-12-18). Socket (AI-powered software supply-chain security). Technical bridge between enterprise customers and engineering: custom code, scripts and integrations, custom SAST / CVE rules and policies, onboarding sessions; 5+ yrs software development. FDE counts (brief); customer-facing implementation work with 20-30% travel. Unleveled title allowed: remote, stated pay max $200K >= $200K; Socket's one unleveled role. sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18).",
+  "id": "f57293a68e8e",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Straiker",
+  "title": "Member of Technical Staff",
+  "url": "https://cdn.prod.website-files.com/67e35850d44d18d58bb24073/6ac46bed465fb84ede51b8ab_Straiker-JD_Member-of-Technical-Staff.pdf",
+  "apply_url": "",
+  "note": "Posted 2026-10-06 (email); Mountain View, CA (hybrid); not stated. Posted 2026-10-06 (straiker.ai/careers shows 'Posted on Oct 06, 2026'). Straiker (guardrails / runtime security for agentic AI apps); this role is in Straiker Labs (Frontier Lab Engineering): builds the simulation and evaluation infrastructure - resettable cyber environments with isolated concurrent execution on Kubernetes, state capture / telemetry / verifiers, researcher-facing APIs and data pipelines; 5+ yrs, strong Python, hands-on Kubernetes. No ATS: the job description is a PDF linked from https://www.straiker.ai/careers and applications go by email to the company address recruiting@straiker.ai (CV plus a short note on relevant work). MTS titles are in (applicant 2026-12-14). sec20 list (applicant-named AI security companies: no posting-date limit). gates.allow: ok (no cap / level rule this run, 0 prior). Source: sec20 lane (applicant list: 20 AI security companies, 2026-12-18). | 2026-12-18T03:10:03Z Straiker has no job system: the posting is a PDF and applications go by email to Straiker's recruiting address with your CV and a short note (Mountain View hybrid, 5+ years).",
+  "id": "17332255d96b",
+  "added": "2026-12-18T03:09:37Z",
+  "sent": []
  }
 ]
