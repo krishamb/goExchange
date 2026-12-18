@@ -2493,7 +2493,10 @@
     "Director, Software Engineering - Resale, Upgrades & Marketplace",
     "Sr. Manager, Software Engineering - Add-Ons & Ancillary Revenue"
    ],
-   "status": "rejected 2026-11-13 (Lead Software Engineer - Fullstack): Moving forward with other candidates"
+   "status": "rejected 2026-12-18 (Sr. Director, Software Engineering - B2B): AEG email 1:33 PM PT, not moving forward; rejected 2026-11-13 (Lead Software Engineer - Fullstack): Moving forward with other candidates",
+   "rejected_roles": [
+    "Sr. Director, Software Engineering - B2B"
+   ]
   },
   "azx": {
    "company": "azx",
@@ -8168,7 +8171,7 @@
     "Software Engineering Manager",
     "Staff Software Engineer, AI Systems"
    ],
-   "status": "closed 2026-10-29 (Senior Software Engineer): opening filled; not moving forward (role filled, not a rejection of the applicant)"
+   "status": "rejected 2026-12-18 (role not named; latest application 2026-12-03): Greenhouse email 2:23 PM PT, not moving forward; closed 2026-10-29 (Senior Software Engineer): opening filled; not moving forward (role filled, not a rejection of the applicant)"
   },
   "felixtechnologies": {
    "name": "F\u00e9lix Technologies",
