@@ -1203,3 +1203,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   BetterHelp, and the sec20 agent read 6 job-boards listing pages: job-boards.greenhouse.io traffic appears to share the
   boards-api budget. Keep job-boards page reads (and agent board reads) out of the 1 h before a scheduled sweep stretch.
   Next stretch gh_sweep_1218d waits for gh_last + 7030 s (~05:16Z), from board 440.
+- 2026-12-18 05:00Z 9 PM PT routine (Thursday Dec 17 PT): day count 51 (39 companies). Sent LEADERSHIP_LIST_2026-12-18_0500Z
+  (55 exec, 66 director, 5 crypto, 44 lead) and ALL_ROLES_2026-12-18_0500Z (409 Apply Myself rows found in 7 days, posted
+  since 12-04; 86 older and 23 undated left out); rows marked sent. rows.py check (closed postings) skipped tonight: it
+  reads Greenhouse job pages, which would spend the boards-api budget before the 05:16Z sweep stretch. LinkedIn guest
+  search waits for its 24 h spacing (~06:22Z).
