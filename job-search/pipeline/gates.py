@@ -174,6 +174,7 @@ def allow(company, title, url="", extra=()):
     global VARIANTS_OF; VARIANTS_OF = {norm(v) for v in name_variants(company)}
     blob = " ".join([company or "", title or "", url or ""])
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
+    if re.fullmatch(r"\s*cohere(\s*(ai|inc\.?|technologies|labs))?\s*", company or "", re.I): return False, "never-apply list"   # 2026-12-17: Cohere (AI lab) stays blocked even when a title starts with "Health"; Cohere Health is allowed (applicant)
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
     if APP_LIMIT.search(blob): return False, "company application limit reached"
     u0 = _ukey(url)

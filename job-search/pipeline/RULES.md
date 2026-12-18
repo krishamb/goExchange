@@ -1155,3 +1155,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Equinix Senior Manager Product Software Arch & Eng + Staff SWE AI Infrastructure, Collectors Staff SWE PSA CX, SailPoint Senior
   Data Platform Engineer, Alation Staff SWE, Pixar Senior SWE Render Pipeline. Credit Acceptance 'Manager II' and Etsy 'Staff ML
   Engineer I' skipped by the bot's numbered-level guard; CrowdStrike: account sign-in failed -> Apply Myself.
+- 2026-12-17 ~5:35 PM PT (applicant, answering "Allow Cohere Health? It's blocked only because Cohere, the AI lab, is on your
+  never-apply list"): "Allow Cohere Health" -> NEVER_APPLY's cohere entry now reads cohere(?!\s*health) (tools/apply.py; also the
+  frontier-lab NO_LIMIT_CO list), and gates.allow blocks a company named exactly Cohere / Cohere AI / Cohere Inc. so a "Health..."
+  title can't slip the AI lab through. Cohere Health (4 earlier applications): Staff Software Architect ($190-225K, remote) ->
+  Greenhouse bot stopped at the typed name-and-date certification (rule None since 2026-11-09) -> Apply Myself; Staff Software
+  Engineer refused (rejected before for that role); Sr. SWE Data Platform ($160K) and Sr. FDE ($175K) under the pay floor.
+- 2026-12-18 ~01:40Z: applicant pasted 24 Florida early-stage startups -> lane fl24 (agent; brief BRIEF_20261218b_fl24.md).
