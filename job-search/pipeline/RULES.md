@@ -1285,3 +1285,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   File. The file I had attached is the last one I ran."): those pages' 18 roles not yet in the ledger are recorded as applied
   on 2026-12-16 (CrossFit and Iru were already there from Lever confirmations). One combined page ASHBY_ONE_2026-12-18_0824Z
   (91 roles = the fresh 29 + the 65 earlier-page roles, minus the roles on the uploaded pages) replaces the two 07:25Z pages.
+- 2026-12-18 ~10:30Z container restart killed the background jobs (Workday date check, hourly 1218k, gh_sweep_1218f); all
+  restarted. Workday keeps refusing after 1-2 requests per hour (429 wd3/wd1 tenants, 403 Autodesk): the held wdsearch
+  leads are checked 1-2 per hour (tools/wd_detail_1218.py skips done and 404 postings, tries wd3 and Autodesk last).
+  Dropped after the check: Visa Sr Director Client Eng (30+ days), iRhythm Director AI Platform (30+ days), Dataminr Sr
+  Director AI Eng (404), Pax8 Director PM (closed), Databricks Staff PM Serverless Workspaces (Greenhouse first_published Feb).
