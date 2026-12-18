@@ -1297,3 +1297,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and Autodesk (403) refuse automated lookups -> both to Apply Myself (check the posting date); Lennar, PTC, Computrition
   and RBI still to check. Built In 1218l: Payoneer Senior SWE Blockchain (Solana), NY hybrid $200-280K -> look up on
   Payoneer's Greenhouse board and send to the bot after the pause.
+- 2026-12-18 12:35Z Greenhouse s192: Payoneer Senior SWE, Blockchain (Solana) (NY hybrid, $200-280K, first_published
+  2026-12-18) submitted -> Friday 3. Workday 429 again at 12:38Z (lennar.wd1); next Workday try 13:38Z. Next Greenhouse
+  sweep stretch (board 881) not before 13:35Z (the bot ran at 12:35Z); start it inside the 13:29Z check-in.

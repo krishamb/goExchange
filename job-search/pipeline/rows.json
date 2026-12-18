@@ -72291,5 +72291,29 @@
   "id": "ca0ecf7505e2",
   "added": "2026-12-18T11:38:20Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Payoneer",
+  "title": "Senior Software Engineer, Blockchain (Solana)",
+  "url": "https://job-boards.greenhouse.io/payoneer/jobs/8488431",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); New York, US (hybrid per Built In); $200,000 - $280,000. Greenhouse first_published 2026-12-18; Built In NYC lists it hybrid, $200-280K; Payoneer is a payments company (not a bank). Source: hourly Built In bi1218l. Source: hourly bi1218l (Payoneer Greenhouse).",
+  "id": "91f6dd7a7667",
+  "added": "2026-12-18T12:34:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Workday",
+  "title": "Senior Software Development Engineer - C1.ai",
+  "url": "https://www.builtinsf.com/job/senior-software-development-engineer-c1-ai/13758967",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); San Francisco, CA (Built In); $148,200 - $264,000. Workday's own careers site runs on Workday (workday.wd5.myworkdayjobs.com); our Workday lookups are being refused tonight, so the posting could not be matched for the bot. Built In dates it 2026-12-18. Source: hourly Built In bi1218m. Source: hourly bi1218m (Built In).",
+  "id": "88ea739ddf0e",
+  "added": "2026-12-18T12:39:00Z",
+  "sent": []
  }
 ]
