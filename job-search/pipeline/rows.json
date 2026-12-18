@@ -72617,5 +72617,89 @@
   "sent": [
    "ASHBY_AUTO_2026-12-18_1935Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Walmart",
+  "title": "Principal, Product Manager - Search, Ranking, & Recommendations",
+  "url": "https://careers.walmart.com/us/en/jobs/R-2732927",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Sunnyvale, CA (809 11th Ave; on-site, Bay Area); $143,000 - $286,000. Posted 2026-12-17 (careers.walmart.com job record: jobPostingStartDate 2026-12-17, recruitingStartDate 2026-12-16, so a new requisition, not a re-post). Walmart Global Tech principal IC product manager for search, ranking and recommendations, leading strategy across several related products. Asks for 9 years of product management with a BS, or 11 years. Regular / permanent, salaried. Walmart applies through its Workday site (req R-2732927); no Workday request was made today. Walmart load: 5 applied + 2 listed, so this makes 8. Found on jobs.accel.com (Getro lists it under 'Jet'; Getro created 2026-12-18T14:14Z in one batch with older Walmart reqs). Source: vc lane 2026-12-18e. Source: vc lane 20261218e. | 2026-12-18T19:54:36Z: Workday has refused the bots' requests since 06:30Z Dec 18, so this Workday role goes to Apply Myself (as with today's other Workday leads); check the posting date on the employer's page.",
+  "id": "d8cdb133e65b",
+  "added": "2026-12-18T19:54:08Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Vannevar Labs",
+  "title": "Staff Data Engineer",
+  "url": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5330609007",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (date from Getro) (greenhouse); Remote (US); $160,000 - $240,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 5330609007 is 8 below True Anomaly 5330617007, which Paradigm's board shows created 2026-12-17T18:35Z, so the posting looks new. Builds production collection and ingestion pipelines for Vannevar's defense AI products and asks for 8+ years of backend engineering. Requires U.S. Person status and the ability to obtain a security clearance; no active clearance is asked, and the applicant is eligible (RULES 2026-12-17). Remote with WeWork access. The vannevarlabs board is already in boards.json. Vannevar Labs: 1 prior application (Senior Software Engineer); gate ok. Found on jobs.generalcatalyst.com (Getro; description read on Getro's job page). Source: vc lane 2026-12-18e. Source: vc lane 20261218e.",
+  "id": "0276e653ef87",
+  "added": "2026-12-18T19:54:08Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Landing",
+  "title": "Staff Product Manager, Guest Experience",
+  "url": "https://landing.applytojob.com/apply/slbaEoFNpB/Staff-Product-Manager-Guest-Experience",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (jazzhr); San Francisco, CA 94105 (on-site: the form asks 'Are you able to work daily in person at our office in San Francisco?'); $280,000 base + up to $30,000 annual bonus ($310,000 OTE) + stock options. Posted 2026-12-16 (JazzHR page JSON-LD datePosted). Landing rents furnished apartments by the month (Greycroft portfolio). This role owns the guest experience and works directly with the CPO and founders. Years of experience not stated ('Experienced'). The JazzHR form also asks citizenship / work eligibility, a desired base-salary band and the most recent role. No prior Landing application; gate ok. Found on jobs.greycroft.com and jobs.foundry.vc (Getro, created 2026-12-17). Source: vc lane 2026-12-18e. Source: vc lane 20261218e.",
+  "id": "97e5b7d66b5c",
+  "added": "2026-12-18T19:54:08Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Glean",
+  "title": "Forward Deployed Product Manager, Manufacturing",
+  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+  "apply_url": "",
+  "note": "Posted 2026-12-05 (date from Getro) (greenhouse); Remote (US); $170,000 - $280,000. Date unconfirmed (source re-dates): no greenhouse.io requests this run, so check first_published before the bot runs. Greenhouse id 4761010005 belongs to the same id run (Getro batch 2026-12-05) as the three sibling Forward Deployed PM postings the applicant has already applied to: Financial Services 4760897005, Consumer & Retail 4760899005 and Life Sciences 4760878005. This is a software product manager embedded with manufacturing-industry customers, the same role type as those three. Earlier screens dropped it only because harvest's NO list contains the word 'manufacturing', which is meant for manufacturing engineering. Glean has 9 applications in the ledger, so this is the 10th and last slot under the 10-per-company limit. Gate ok. Found on jobs.sapphireventures.com (Getro, remote US). Source: vc lane 2026-12-18e. Source: vc lane 20261218e.",
+  "id": "cd009ad4e57a",
+  "added": "2026-12-18T19:54:08Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "avature",
+  "company": "MetLife",
+  "title": "Principal Data Engineer",
+  "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Principal-Data-Engineer/21294",
+  "apply_url": "",
+  "note": "Posted 2026-12-04 (avature); Tampa, FL (hybrid: at least 3 days a week in the office); $179,195.54 - $205,900. Principal data engineer on MetLife's data platform (moving Oracle warehouses and legacy applications to cloud-native services, hybrid cloud / data-lake architecture, ML pipelines and MLOps); 12 yrs with a bachelor's or 8 with a master's; grade 13T. Employer date from MetLife's own careers page (Posted Date 04-Dec-2026, Job ID 21294, JSON-LD datePosted 2026-12-04; read 19:5xZ). Dice listed it 2026-12-17 through eFinancialCareers (id 25090495), whose page links this MetLife posting. Insurer: Florida counts in any work mode. MetLife: 1 earlier application, no open rows. Apply on metlifecareers.com (Avature). Dice listing: https://www.dice.com/job-detail/d0032ff5-306d-4b8c-9fec-64d1665858b9 Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 20261218e.",
+  "id": "34d65df587f8",
+  "added": "2026-12-18T19:54:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Raymond James",
+  "title": "Lead Java Developer",
+  "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Lead-Java-Developer_R-0014257",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); St. Petersburg, FL (hybrid: 2-3 office days a week, 10-12 a month, at the corporate office); not stated. Hands-on lead engineer for Raymond James's Wealth Management technology team: owns the technical architecture and development of its applications and data platforms (on-prem and cloud), writes code, leads POCs, mentors senior and junior engineers; 6-10 yrs; no visa sponsorship. Workday req R-0014257 (link from Dice's apply data; Workday not opened: no Workday requests this run). Posted = Dice's date 2026-12-17T16:13Z; employer date not checked (Dice re-dates some postings: check the Workday posting date before the bot runs). Different role from Raymond James's Principal Engineer, Java Technology and Principal Engineer, AWS Data Cloud (Built In rows of 2026-12-18; Raymond James: 0 applications, 2 open rows). Broker-dealer: Florida counts in any work mode. Dice listing: https://www.dice.com/job-detail/06f2e964-7bf5-447c-a47d-5313a1e6a4f8 Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261218e. | 2026-12-18T19:54:36Z: Workday has refused the bots' requests since 06:30Z Dec 18, so this Workday role goes to Apply Myself (as with today's other Workday leads); check the posting date on the employer's page.",
+  "id": "a33293c477a6",
+  "added": "2026-12-18T19:54:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "NetApp",
+  "title": "Software Engineer",
+  "url": "https://jobs.netapp.com/job/San-Jose-Software-Engineer-CA-95128/1458979000/",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (successfactors); San Jose, CA (Dice: on-site; Bay Area); $227,800 - $338,800. Unleveled title kept under the Bay Area rule (pay max $338,800 >= $180K); the posting text names the role DataPelago's Principal Architect: technical lead for the data-processing platform NetApp acquired (multimodal ingestion and chunking, hybrid / GraphRAG retrieval, embedding management, low-latency context optimization for AI), POCs to productization. NetApp's only unleveled role on file (its 6 open rows and 3 applications are manager / director / VP / distinguished titles; with this row 8 of the 10-per-company limit). Employer date from jobs.netapp.com (microdata datePosted 2026-12-15; requisition 137435); Dice 2026-12-18T03:56Z. Apply on jobs.netapp.com (SuccessFactors). Dice listing: https://www.dice.com/job-detail/b41f4ba2-a862-4de7-86e5-c16c0c02bd4b Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261218e.",
+  "id": "b3a45f56746d",
+  "added": "2026-12-18T19:54:27Z",
+  "sent": []
  }
 ]

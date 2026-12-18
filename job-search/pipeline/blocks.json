@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797580905.3951292,
+  "until": 1797626297.0550292,
   "code": 429,
-  "at": "2026-12-18T07:01:45Z",
-  "note": "liweb lane 20261218d: 429 (one-hour pause)"
+  "at": "2026-12-18T19:38:17Z",
+  "note": "leadership lane 20261218e (lookup.py): 429 (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -349,10 +349,10 @@
   "note": "ashlev lane 20261209: one ranking-list page read (board discovery) refused"
  },
  "explore.jobs.netflix.net": {
-  "until": 1797522285.8158164,
+  "until": 1797626720.2343836,
   "code": 429,
-  "at": "2026-12-17T14:44:45Z",
-  "note": "refused the leadership lane 20261217g (extras.py)"
+  "at": "2026-12-18T19:45:20Z",
+  "note": "refused the leadership lane 20261218e (extras.py)"
  },
  "careers.qualcomm.com": {
   "until": 1797470572.4364932,
@@ -721,11 +721,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.citadel.com": {
-  "until": 1797279933.0055718,
+  "until": 1797627092.9562047,
   "code": 403,
-  "at": "2026-12-14T02:14:26Z",
-  "note": "cpp lane 20261214a: 403 on https://www.citadel.com/careers/open-opportunities/?experience-filter=experienced-professionals&sort_order=DESC&per_page",
-  "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
+  "at": "2026-12-18T19:51:32Z",
+  "note": "leadership lane 20261218e (lookup.py): 403 (one-hour pause)"
  },
  "jobs.centene.com": {
   "until": 1797497889.6006265,
@@ -924,10 +923,10 @@
   "at": "2026-12-16T05:31:44Z"
  },
  "careers.northerntrust.com": {
-  "until": 1797411518.4049923,
+  "until": 1797626683.9591177,
   "code": 429,
-  "at": "2026-12-16T07:58:38Z",
-  "note": "banks lane 20261216n: 429 on https://careers.northerntrust.com/robots.txt (one-hour pause)"
+  "at": "2026-12-18T19:44:43Z",
+  "note": "refused the leadership lane 20261218e (extras.py)"
  },
  "jobs.cmegroup.com": {
   "until": 1797412033.8722863,
@@ -1677,10 +1676,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797580815.3574502,
+  "until": 1797626736.4019914,
   "code": 403,
-  "at": "2026-12-18T07:00:15Z",
-  "note": "alerts lane 20261218d: Cloudflare 403 on https://ats.rippling.com/api/v2/board/hammerspace/jobs (one-hour pause)"
+  "at": "2026-12-18T19:45:36Z",
+  "note": "vc lane 20261218e: 403 on https://ats.rippling.com/rippling/jobs/ca0e0fad-019c-4a52-850d-2e6588aa5ff8 (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1729,5 +1728,17 @@
   "code": 429,
   "at": "2026-12-18T07:17:54Z",
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
+ },
+ "jobs.globalpayments.com": {
+  "until": 1797626709.9290953,
+  "code": 403,
+  "at": "2026-12-18T19:45:09Z",
+  "note": "refused the leadership lane 20261218e (extras.py)"
+ },
+ "www.citadelsecurities.com": {
+  "until": 1797627092.7279055,
+  "code": 403,
+  "at": "2026-12-18T19:51:32Z",
+  "note": "leadership lane 20261218e (lookup.py): 403 (one-hour pause)"
  }
 }

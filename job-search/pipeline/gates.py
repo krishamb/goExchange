@@ -37,6 +37,7 @@ ALIAS = {"kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "
          "rulahealth": "rula",   # 2026-12-09 dice lane: Dice lists Rula as "Rula Health"; its Ashby rows are keyed rula (a listed MarTech role came back as new)
          "everpureformerlypurestorage": "everpure", "purestorage": "everpure",
          "embeddingvc": "openart",   # 2026-12-18 (ashfresh lane): the embedding-vc Ashby board hosts OpenArt's postings
+         "root": "rootinsurance",   # 2026-12-18 (dice lane): "Root Inc." / "Root" is Root Insurance (reviewed and applied under that name)
          "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):
