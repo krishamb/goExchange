@@ -25597,7 +25597,11 @@
     "Staff Software Engineer - R37 (Platform Engineering)",
     "VP, Data Integration"
    ],
-   "via": "applicant (Apply Myself list, 2026-12-04)"
+   "via": "applicant (Apply Myself list, 2026-12-04)",
+   "rejected_roles": [
+    "Staff Software Engineer - R37 (Platform Engineering)"
+   ],
+   "status": "rejected 2026-12-19 (Staff Software Engineer - R37): R1 Workday email 12:57 AM PT, pursuing other candidates; "
   },
   "payolisolar": {
    "name": "Payoli Solar",
