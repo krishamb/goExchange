@@ -7647,9 +7647,10 @@
     "2026-12-10",
     "2026-12-13",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Director, Product Software Architecture and Eng",
     "Vice President, Product Architecture & Security Platforms",
@@ -7657,7 +7658,8 @@
     "Senior Director Applied Machine Learning",
     "Principal Engineer, Product Software",
     "Senior Manager, Product Software Arch and Eng",
-    "Staff Software Engineer, AI Infrastructure"
+    "Staff Software Engineer, AI Infrastructure",
+    "Sr Principal Product Manager, AI Infrastructure"
    ],
    "status": "rejected 2026-10-15 (Director, Product Software Architecture and Eng): application update: decided not to move forward; rejected 2026-10-16 (Vice President, Product Architecture & Security Platforms): application update: decided not to move forward | 2026-12-14: Equinix turned down: Senior Director Applied Machine Learning.",
    "rejected_roles": [
@@ -9362,14 +9364,16 @@
    "dates": [
     "2026-10-07",
     "2026-10-15",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "roles": [
     "AI CX Agent Principal Software Engineer, Go",
     "Lead Software Engineer \u2013 Media Services Group",
-    "Principal, AI Software Engineer\u2013 Agentic & Industry Solutions"
+    "Principal, AI Software Engineer\u2013 Agentic & Industry Solutions",
+    "Senior Director, Product Management \u2013 Identity & Access Management"
    ],
-   "count": 3,
+   "count": 4,
    "status": "rejected 2026-12-18 (Principal, AI Software Engineer \u2013 Agentic & Industry Solutions (JR111418)): reviewed background, not moving forward; rejected 2026-10-16 (AI CX Agent Principal Software Engineer, Go): reviewed background; moving forward with other candidates",
    "rejected_roles": [
     "Principal, AI Software Engineer \u2013 Agentic & Industry Solutions"
@@ -18368,11 +18372,13 @@
    "name": "risepoint",
    "dates": [
     "2026-10-08",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-18"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Senior Director, Partner Data"
+    "Senior Director, Partner Data",
+    "Director, Enterprise Architecture"
    ]
   },
   "ritchiebros": {
@@ -20248,13 +20254,15 @@
    "dates": [
     "2026-10-02",
     "2026-10-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Software Engineering Lead",
     "Director, Product Management",
-    "Director, Product Management, Trade Intelligence and Supplier Risk"
+    "Director, Product Management, Trade Intelligence and Supplier Risk",
+    "Head of Applied AI Solutions"
    ],
    "status": "rejected 2026-10-16 (Software Engineering Lead): not selected for this position"
   },
@@ -21392,12 +21400,14 @@
    "name": "Tempus AI",
    "dates": [
     "2026-10-10",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director, Product, Agentic R&D",
-    "(Staff) Senior Machine Learning Engineer"
+    "(Staff) Senior Machine Learning Engineer",
+    "Senior Software Engineer, Eval Engine"
    ]
   },
   "tenna": {
@@ -22329,13 +22339,15 @@
    "name": "Turo",
    "dates": [
     "2026-10-15",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-18"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Platform Engineering",
     "Staff Software Engineer, Search Platform - Backend",
-    "Senior Product Manager, Host"
+    "Senior Product Manager, Host",
+    "Senior Software Engineer, Host Pricing"
    ],
    "status": "rejected 2026-10-18 (both roles) | 2026-12-16 12:38 AM PT: rejected (Senior Product Manager, Host): email",
    "rejected_roles": [
@@ -22514,13 +22526,15 @@
    "dates": [
     "2026-10-10",
     "2026-10-15",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-18"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Inference Engineer",
     "Senior Inference Engineer",
-    "Sr. AI Engineer"
+    "Sr. AI Engineer",
+    "VP, Product Management"
    ]
   },
   "unitedbiosource": {
@@ -35443,6 +35457,28 @@
    "roles": [
     "Lead Software Engineer"
    ]
+  },
+  "icapital": {
+   "name": "iCapital",
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Technology Delivery - Senior Vice President"
+   ],
+   "status": " applied 2026-12-18 (Head of Technology Delivery - Senior Vice President): Greenhouse confirmation email 10:06 PM PT (applicant applied);"
+  },
+  "jbrclinicalresearch": {
+   "name": "JBR Clinical Research",
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1,
+   "roles": [
+    "Head of Data & AI"
+   ],
+   "status": " applied 2026-12-18 (Head of Data & AI): UKG / UltiPro confirmation email 10:11 PM PT (applicant applied);"
   }
  }
 }

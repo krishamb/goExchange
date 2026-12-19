@@ -114,6 +114,7 @@ for c in cards.values():
     if pmax and str(val.get("unitText") or "YEAR").upper() in ("HOUR", "DAY", "WEEK", "MONTH"): W("hourly / contract pay"); continue
     if pmax and float(pmax) < 1000: W("hourly / contract pay"); continue   # a bare 30-90 range is an hourly rate
     if pmax and str(val.get("unitText") or "YEAR").upper() == "YEAR" and float(pmax) < 180000: W("pay below floor"); continue
+    if pmax and str(val.get("unitText") or "YEAR").upper() == "YEAR" and g.vp_pay_low(t, pmax): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT
     s = " / ".join(l for l in locs if l)
     # 2026-12-10: New York HYBRID counts (applicant 2026-12-09 / 12-10: "No Full NY ONSITE Roles, Only Hybrid"); New Jersey and NY on-site stay out
     ny_hybrid = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I)

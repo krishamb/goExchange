@@ -295,6 +295,7 @@ for j in jobs:
     if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
     pm = pay_max(j["pay"])
     if pm is not None and pm < 180000: W("pay below floor"); continue
+    if g.vp_pay_low(t, pm): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT
     if STAFF.search(j["company"] + " " + j["board"]): W("staffing / aggregator"); continue
     # HARVEST_FRONTIER_ALL=1 (applicant 2026-12-13, "apply to Open AI or put it in separate Ashby list"): a named-board run (HARVEST_ONLY=openai)
     # keeps every fitting role at the lab, not only finance roles; the other rules (title, level, location, pay, 14 days, ledger) still apply

@@ -177,6 +177,19 @@ def _ukey(u, strip_app=False):
     keep = "&".join(sorted(m.group(1).lower() for m in _JOBQ.finditer(q)))
     return base + ("?" + keep if keep else "")
 
+# Applicant 2026-12-18 ~10:10 PM PT: "If VP level salary is listed less than 250,000$ do not apply. VP level in investment bank
+# means that you are a senior developer." A VP-titled role (VP / SVP / EVP / AVP / Vice President) whose stated maximum pay is
+# under $250K is out; a bank VP is an individual-contributor (senior developer) title, never leadership (NY_LEAD already
+# excludes a bank's plain VP / AVP).
+VP_TITLE = re.compile(r"(?i)\b(vp|svp|evp|avp|vice[- ]president)\b")
+VP_PAY_FLOOR = 250000
+def vp_pay_low(title, pay_max):
+    """True when a VP-titled role lists a maximum pay under $250K (unstated pay passes)."""
+    try: pm = float(pay_max) if pay_max not in (None, "") else None
+    except (TypeError, ValueError): pm = None
+    return bool(pm and pm >= 1000 and pm < VP_PAY_FLOOR and VP_TITLE.search(title or ""))
+
+
 def allow(company, title, url="", extra=()):
     """extra: rows the calling sweep already kept in this run (dicts with company / title), counted like queued rows."""
     k1, k2 = norm(company), key(company)

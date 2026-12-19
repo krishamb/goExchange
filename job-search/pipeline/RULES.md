@@ -1328,3 +1328,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Thomson Reuters' Workday never arrived while the bots waited: those roles are Apply Myself.
 - 2026-12-19: 61 one_click rows already on Dec 17-18 auto pages had no sent marker (pages built outside clickrun_ids.py);
   they now carry sent = [page name]. 'sent' is always a list (rows.py mark-sent appends to it).
+- 2026-12-18 ~10:10 PM PT (applicant): "Apply to all NY Hybrid Executive, Senior Director, Director, VP, Head of Engineering, Head of
+  AI Roles. Skip Morgan Stanley. If VP level salary is listed less than 250,000$ do not apply. VP level in investment bank means
+  that you are a senior developer." -> gates.vp_pay_low(title, pay_max): a VP / SVP / EVP / AVP / Vice President title whose stated
+  maximum pay is under $250K is out (harvest.py, workday.py, builtin.py log it as "VP pay under $250K"; unstated pay passes). A bank's
+  plain VP / AVP title is an individual-contributor (senior developer) role, never leadership (New York bank non-leadership stays
+  out). BlackRock "Product Strategist, Vice President - XFT Client Systems" (up to $215K) dropped from Workday batch 1219c. New York
+  leadership web lane nylead_20261219b started (no greenhouse.io / Workday requests).
+- 2026-12-18 ~10:05 PM PT (applicant): "ON a separate Agent, Update everywhere I do not need any sponsership, I am eligible to work
+  in this country, I am a US Citizen. you are filling wrong info in greenhouse." and "When I did Apply myself, leadership Roles, It is
+  filling wrong information" -> an agent is auditing every bot and the Chrome auto-fill userscript (ashby_fill) for sponsorship /
+  work-authorization / citizenship answers. Workday forms reviewed tonight showed authorized Yes / sponsorship No.

@@ -113,6 +113,7 @@ for t in TEN:
             else: W("location: " + ("non-US" if ns["NONUS"].search(locs) and not us else "on-site / hybrid outside the Bay Area")); continue
             pm = pay_max(body)
             if pm and pm < 180000: W("pay below floor"); continue
+            if g.vp_pay_low(ti, pm): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT
             if re.search(r"\b(active (secret|ts|top secret)|security clearance (is )?required|ts/sci|polygraph)\b", body, re.I): W("clearance"); continue
             ok, gw = g.allow(co, ti, extra=keep)
             if not ok: W("gate (in-run cap): " + gw.split("(")[0].strip()); continue

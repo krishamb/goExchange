@@ -15,9 +15,9 @@
   "host": "labcorp.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
-  "until": 1797404468.929819,
+  "until": 1797665602.7641113,
   "code": 429,
-  "at": "2026-12-16T06:01:08Z"
+  "at": "2026-12-19T06:33:22Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -28,14 +28,14 @@
   "at_ts": 1797647201.7055333
  },
  "li_last": {
-  "t": 1797575374.183557
+  "t": 1797662002.4307902
  },
  "li_rot": {
-  "i": 10
+  "i": 11
  },
  "li_hist": {
   "t": [
-   1797575374.183557
+   1797662002.4342752
   ]
  },
  "himalayas.app": {
@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797644670.916353,
+  "until": 1797666270,
   "code": 429,
-  "at": "2026-12-19T00:44:30Z",
-  "note": "leadweb lane 20261219a: 429 on https://apply.workable.com/api/v1/widget/accounts/articore-group?details=true (one-hour pause)"
+  "at": "2026-12-19T06:44:30Z",
+  "note": "co21 lane 20261219c: 429 on https://apply.workable.com/api/v1/widget/accounts/natilus"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -859,10 +859,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797643661.8541586,
+  "until": 1797665159.914428,
   "code": 429,
-  "at": "2026-12-19T00:27:41Z",
-  "note": "leadweb lane 20261219a: 429 on https://jobs.workable.com/api/v1/jobs?query=head%20of%20product&location=United%20States&day_range=14&pageToken=eyJzZWFyY2hBdCI6IjIwMjYtMTIt (one-hour pause)"
+  "at": "2026-12-19T06:25:59Z",
+  "note": "nylead lane 20261219b: 429 on https://jobs.workable.com/api/v1/jobs?query=head+of+engineering&location=New+York%2C+New+York%2C+United+States&day_range=14 (one-hour pause)"
  },
  "jobs.gusto.com": {
   "until": 1797562482.587072,
@@ -1675,10 +1675,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797643987.3079286,
+  "until": 1797666574.0744567,
   "code": 403,
-  "at": "2026-12-19T00:33:07Z",
-  "note": "leadweb lane 20261219a: 403 on https://ats.rippling.com/theguarantors-open-positions/jobs/3ee64fec-67bf-4325-aaca-4d16c76ac05b (one-hour pause)"
+  "at": "2026-12-19T06:49:34Z",
+  "note": "hc15 lane 20261219d: 403 on https://ats.rippling.com/eolas-medical/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1757,5 +1757,17 @@
   "code": 403,
   "at": "2026-12-19T00:50:07Z",
   "note": "leadweb lane 20261219a: 403 on https://ukg.eightfold.ai/api/apply/v2/jobs?domain=ukg.com&query=director%20engineering&start=0&num=10&sort_by=timestamp (one-hour pause)"
+ },
+ "careers.elcompanies.com": {
+  "until": 1797666366.3769443,
+  "code": 401,
+  "at": "2026-12-19T06:46:06Z",
+  "note": "nylead lane 20261219b: 401 on https://careers.elcompanies.com/widgets (one-hour pause)"
+ },
+ "revolutpeople.com": {
+  "until": 1797666611.3715296,
+  "code": 403,
+  "at": "2026-12-19T06:50:11Z",
+  "note": "hc15 lane 20261219d: 403 on https://revolutpeople.com/flok-health/public/careers/ (one-hour pause)"
  }
 }
