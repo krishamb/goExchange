@@ -204,16 +204,16 @@
   "note": "AWS WAF JavaScript challenge (bot check, HTTP 202) on the home page to the lists3 lane agent (one request; www.dnotitia.com redirects to us.dnotitia.com); not solved, host paused 24 h"
  },
  "www.startuphub.ai": {
-  "until": 1797522139.8097386,
+  "until": 1797712491.72175,
   "code": 403,
-  "at": "2026-12-17T14:42:19Z",
-  "note": "ashlev lane 20261217g: 403 on https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-9-2026.md (one-hour pause)"
+  "at": "2026-12-19T19:34:51Z",
+  "note": "ashlev lane 20261219g: 403 on https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026.md (one-hour pause)"
  },
  "vcbeast.com": {
-  "until": 1797451146.8929882,
+  "until": 1797712503.2170587,
   "code": 429,
-  "at": "2026-12-16T18:59:06Z",
-  "note": "ashlev lane 20261216d: 429 on https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-04 (one-hour pause)"
+  "at": "2026-12-19T19:35:03Z",
+  "note": "ashlev lane 20261219g: 429 on https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-18 (WebFetch) (one-hour pause)"
  },
  "growthlist.co": {
   "until": 1796670288.9871228,
@@ -923,10 +923,10 @@
   "at": "2026-12-16T05:31:44Z"
  },
  "careers.northerntrust.com": {
-  "until": 1797626683.9591177,
+  "until": 1797712835.4188826,
   "code": 429,
-  "at": "2026-12-18T19:44:43Z",
-  "note": "refused the leadership lane 20261218e (extras.py)"
+  "at": "2026-12-19T19:40:35Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "jobs.cmegroup.com": {
   "until": 1797412033.8722863,
