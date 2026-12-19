@@ -1412,3 +1412,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   A 4-day Gmail check confirmed the earlier "verification email never arrived" cases (Akamai, Thomson Reuters, CCC, Phreesia)
   were genuine. When printing bot result text, mask phone numbers as well as emails:
   sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/<email>/g; s/\+?1? ?\(?[0-9]{3}\)?[ .-]?[0-9]{3}[ .-]?[0-9]{4}/<phone>/g'
+- 2026-12-19 15:40Z: record_bot.py now reads Oracle bot batches (orc_batch_*.json) so Oracle submissions are recorded. A 168-hour
+  backfill run double-counted six companies already recorded under another ledger key (c3/c3ai, endor/endorlabs,
+  lightning/lightningai, ethos/ethoslife, jazzx/jazzxai, unconventional/unconventionalai): the ledger was restored to
+  commit 24392f4 and only Nokia re-recorded. Run record_bot.py with a short window (the hours since the last run) only.
