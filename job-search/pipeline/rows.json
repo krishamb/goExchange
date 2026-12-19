@@ -61171,7 +61171,9 @@
   "note": "Posted 2026-12-14 (Ashby publishedAt 2026-12-14T14:28Z, a1214q sweep) (ashby); San Francisco / New York (Hybrid); $300K - $400K + equity. Posted 2026-12-14. Head of Platform & Infra: builds and leads the team behind Distyl's agentic platform and developer tooling. Known Ashby board (distyl); not yet in rows.json (posted after the morning sweeps). Distyl: 3 prior applications + 2 listed. Source: leadership lane 20261214c. | 2026-12-18T07:23:51Z ashfresh lane: live again (Ashby publishedAt 2026-12-16 (re-published; first posted 2026-12-14); Hybrid; re-opened posting: rows.json dropped it as closed on 2026-12-15 and it is live aga); restored for the fresh page.",
   "id": "44ab54802050",
   "added": "2026-12-14T19:25:21Z",
-  "sent": [],
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ],
   "dropped": null
  },
  {
@@ -75370,7 +75372,9 @@
   "note": "Posted 2026-12-18 (Plaid's own Ashby publishedAt 2026-12-18T21:49Z, read from the saved hourly sweep a1219n_raw 13:31Z) (ashby); New York City Office, Hybrid (Ashby workplace type); New York hybrid counts at every level for a non-bank fintech; $216K - $329.4K + equity. Fintech (finance first at EM level). Tech-lead manager of Plaid's full-stack Account Verification team (Auth, Identity and Balance merged into one end-to-end product across Plaid Link, APIs, the Dashboard and backend services): owns people and technical direction, stays hands-on (architecture, code reviews, ships code), sets the technical strategy, hires and grows engineers, makes agentic AI development the team default. Asks 2+ years of engineering management and 8+ years of software engineering, full-stack (React/TypeScript plus backend services and APIs). Hidden from the hourly sweep: harvest.py's title rule drops the word 'Verification' (a team name, like Twilio Verify). Plaid: 9 applied (ledger count), 0 listed, so this would be its 10th (at the 10-per-company limit). Plaid is a fintech software company, not a bank / broker-dealer / exchange / asset manager, so New York hybrid counts at every level. gates.allow OK (GATES_NO_CAP, 8 prior roles). Leadership lane 2026-12-19f (offline re-screen, no requests). Source: dice + leadership lanes 20261219f.",
   "id": "995eef63cc35",
   "added": "2026-12-19T14:36:21Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -75394,6 +75398,158 @@
   "note": "Posted 2026-12-18 (oraclecloud); On-site: Sunnyvale, CA (Bay Area) or Dallas, TX (Nokia's record: workplace Onsite, primary Dallas, other work location Sunnyvale; Built In shows it as remote); not stated. Posted 2026-12-18 by Nokia's own Oracle Recruiting Cloud record (requisition 43152, ExternalPostedStartDate 2026-12-18T23:20Z; site CX_1 on fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com - Oracle bot candidate, otherwise Apply Myself). Wavefront team, Optical Modules Group: design / validate / operate ML models on manufacturing, engineering and test data (yield, product performance, quality) for PIC / ASIC / pluggable optics. FLAG: ML applied to hardware-manufacturing data - the applicant may read it as a hardware-domain role. Built In card 13797962 (listed 2026-12-19, shown as remote). Found by an extra builtin-lane pass over Built In listings builtin.py does not read (remote dev-engineering, all levels). Oracle Recruiting Cloud (Nokia CX_1) posted 2026-12-18; on-site Sunnyvale or Dallas (Built In says remote); ML on optical-module manufacturing and test data. Source: builtin lane 20261219f. | Apply Myself (2026-12-19T15:01:42Z): Nokia's Oracle site sends a one-time code by email, and it never reached Gmail while the bot waited (as with Akamai's). Apply on jobs.nokia.com (job 43152); Sunnyvale on-site option.",
   "id": "b6834f9c5401",
   "added": "2026-12-19T14:56:05Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ClassDojo",
+  "title": "Head of Analytics Engineering",
+  "url": "https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2",
+  "apply_url": "https://jobs.ashbyhq.com/ClassDojo/a56caa1c-dc5d-4636-b4c6-2a02878c67e2/application",
+  "note": "Posted 2026-12-17 (ashby); Remote (US); $242,500 - $320,000 (Getro; not on the Ashby posting). Posted 2026-12-17 (ClassDojo's Ashby publishedAt in the saved main-session sweep a1219n; Getro: Uncork board, 12-19). Hands-on player-manager leading a senior team of four analytics engineers (70-80% building models / pipelines), one shared roadmap with the data platform engineers, owns core-metric definitions and personal-data handling in the warehouse. Asks 10+ years in data / analytics engineering incl. 3+ leading analytics-engineering teams. The hourly sweep drops it because harvest.py's title rule excludes 'Analytics Engineering' (a rule meant for mid-level SQL roles); this is data-engineering leadership. ClassDojo: 1 applied + 1 listed. Known Ashby board: not re-read. Source: vc lane 20261219f.",
+  "id": "6223e6f415bb",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NewsBreak",
+  "title": "Founding Product Director, L4M",
+  "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4737254006",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (date from Getro) (greenhouse); Mountain View, CA (on-site per Getro; Bay Area); $235,000 - $345,000 (Getro). Date unconfirmed (source re-dates): no greenhouse.io requests this run. Getro (Francisco Partners board) shows 2026-12-18 and the arch lane's saved-sweep index (arch_1219e_data/gh_idx.json, no request) gives first_published 2026-12-18 for this job id; check first_published before the bot runs. Director-level product leadership; harvest.py's title rule drops 'Founding', but NewsBreak's 'Founding Product Director' titles are director roles (Founding Product Director, NDot AI went to the bot on 2026-12-14; different team, so the same-role gate passes). NewsBreak: 9 applied, so this would be the 10th (the limit). Board newsbreak is in boards.json. Source: vc lane 20261219f.",
+  "id": "e0fc09a3623d",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "FIS",
+  "title": "Principal Product Manager, High Value & Global Payments",
+  "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Principal-Product-Manager--High-Value---Global-Payments_JR0311237",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Jacksonville, FL (347 Riverside Ave; Florida counts in any work mode); not stated. Posted 2026-12-17 (postedDate on FIS's own careers site, careers.fisglobal.com search record; Getro: B Capital board, filed under 'Bond' with only a LinkedIn link, re-dated 12-19). Workday req JR0311237 (link from FIS's site; no Workday request this run). Leads strategy, modernization and growth of FIS's high-value and global payments portfolio (payments product leadership). FIS's Workday tenant (fis.wd5, site SearchJobs) is NOT in wd_tenants.json. FIS: 1 prior application (Senior/Staff Software Engineer, rejected: blocks only that role); gate ok. Source: vc lane 20261219f.",
+  "id": "aef53559b98f",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "FIS",
+  "title": "Engineer Lead - Agent Factory",
+  "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Engineer-Lead---Agent-Factory_JR0310117",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (workday); Jacksonville, FL (347 Riverside Ave; Florida counts in any work mode); not stated. Posted 2026-12-15 (postedDate on FIS's own careers site, careers.fisglobal.com search record; Getro: B Capital board under 'Bond', LinkedIn link, re-dated 12-19). Workday req JR0310117 (no Workday request this run). Software Engineer Lead giving technical leadership in designing and building AI agents and automation (FIS 'Agent Factory'): guides engineers, works with architecture and business partners; back-end services, TypeScript / Node.js, AI coding harnesses. FIS lists it as 'Experienced'. FIS tenant fis.wd5 / SearchJobs is not in wd_tenants.json. FIS: 1 prior (rejected Senior/Staff SWE; other roles fine); gate ok. Source: vc lane 20261219f.",
+  "id": "6688d55dc967",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg",
+  "company": "One Inc",
+  "title": "Principal Product Manager, Fraud and Payments",
+  "url": "https://oneinc.rec.pro.ukg.net/ONE1500ONEI/JobBoard/cab513e3-84a7-4143-9bd8-dcb9e005acfe/OpportunityDetail?opportunityId=10f02a32-dc19-4ecd-8fa0-73d056899a58",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (ukg); Remote (US); $175,000 - $200,000 (Getro). Posted 2026-12-14 (PostedDate in the employer's UKG Pro job record; Getro: MassMutual Ventures board, where it is mislabeled under a Chinese company name). One Inc (digital payments for insurance carriers: ClaimsPay / PremiumPay, $120B+ annual volume). Principal PM, reports to the SVP Payment Platforms and Fintech Services; owns payment-fraud prevention and payment-security product capabilities (real-time risk evaluation, payee verification, card-network / regulatory requirements). Asks 7-10 years building payment fraud / risk / payment-security products. Full time, US Remote. One Inc: 0 applied. UKG ATS (no bot): Apply Myself. Source: vc lane 20261219f.",
+  "id": "4454eb7f6866",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "kula",
+  "company": "Invoca",
+  "title": "Architect, Developer Platform",
+  "url": "https://careers.kula.ai/invoca/71196",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (kula); Remote (US); listed for San Francisco, Los Angeles, Denver, Austin, Chicago, New York, Seattle; $280,000 - $420,000. Posted 2026-12-19 (the employer's Kula ATS page, JSON-LD datePosted; Getro: Accel board). Invoca (AI revenue-execution / conversation-intelligence platform) Platform Architect in Infrastructure & Security: owns the architecture of the developer platform for an 'agentic development environment' - golden paths for build / test / ship / run, CI/CD and progressive delivery, Kubernetes + GitOps deployment architecture (with SRE), internal developer portal, policy-as-code; works beside the Infrastructure & Security Architect as the platform's architectural product owner. Asks 10+ years in software / platform engineering. Platform architecture, not an SRE title. Invoca: 1 applied + 1 listed. Kula ATS (no bot): Apply Myself. Source: vc lane 20261219f.",
+  "id": "e9a84b032dde",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "FIS",
+  "title": "Senior Product Manager, Money Movement Experience & Developer Platform",
+  "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/US-FL-JAX-347/Senior-Product-Manager--Money-Movement-Experience---Developer-Platform_JR0311241",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Jacksonville, FL (347 Riverside Ave; Florida counts in any work mode); not stated. Posted 2026-12-17 (postedDate on FIS's own careers site, careers.fisglobal.com search record; Getro: B Capital board under 'Bond', LinkedIn link, re-dated 12-19). Workday req JR0311241 (no Workday request this run). Leads strategy and roadmap for a unified developer platform for FIS payment solutions (developer portals, APIs, integration). FIS tenant fis.wd5 / SearchJobs is not in wd_tenants.json. FIS: 1 prior (rejected Senior/Staff SWE; other roles fine); gate ok. Source: vc lane 20261219f.",
+  "id": "b32c926ba73e",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Norm Ai",
+  "title": "Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/norm/aa2c5279-8461-4a75-9916-f1a189e4c6be",
+  "apply_url": "https://jobs.ashbyhq.com/norm/aa2c5279-8461-4a75-9916-f1a189e4c6be/application",
+  "note": "Posted 2026-12-17 (ashby); New York, NY (hybrid); $205,000 - $325,000 (Getro). Posted 2026-12-17 (Norm's Ashby publishedAt in the saved main-session sweep a1219n; Getro: Basis Set board). Unleveled title kept on pay (stated max $325K >= $200K; New York hybrid at a non-financial company). Applied AI team: builds AI-agent systems for document-heavy legal work (contract review, diligence, fund formation) with Norm Law attorneys and enterprise clients, prototype to production, runs technical sessions with client engineers - an FDE-style IC role. First unleveled Norm role (the 4 listed Norm rows are leveled); Norm: 0 applied + 4 listed. Known Ashby board (norm): not re-read; the hourly sweep did not keep it (reason not visible). Source: vc lane 20261219f.",
+  "id": "ce6bbf8e312b",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Palantir Technologies",
+  "title": "Software Engineer - Connectivity Platform and Product",
+  "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+  "apply_url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b/apply",
+  "note": "Posted 2026-12-17 (lever); New York, NY (hybrid); $135,000 - $200,000. Posted 2026-12-17 (Palantir's Lever createdAt in the saved main-session sweep a1219n; Getro: Uncork board). Unleveled title kept on pay: stated max $200K meets the >= $200K line exactly (New York hybrid, non-financial company); the $135K floor of the range suggests Palantir hires several levels into this title, so a borderline call. Connectivity team: data integration into Foundry (databases, enterprise apps, streaming) and write-back, frameworks / infrastructure incl. AI agents, ~75% backend / 25% frontend, works with FDEs. No clearance in the posting text. Palantir: 0 applied. Known Lever board: not re-read; the hourly sweep did not keep it. Source: vc lane 20261219f.",
+  "id": "10cb37ac21ca",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "CrowdStrike",
+  "title": "Sr. AI Agent Developer (Remote)",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-AI-Agent-Developer--Remote-_R30940",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (date from Getro) (workday); Remote (USA - Remote - CA); not stated on Getro. Workday req R30940 (no Workday request this run). Date unconfirmed (source re-dates): Getro (Accel board) stamped ~20 CrowdStrike reqs R30175-R31225 with 2026-12-14 in one batch; two of them (R30905, R31094) are already routed with that same date, so check the Workday posting date first. Getro shows no description (functions: Software Engineering, Data Science). AI-agent development, not a security-analyst title. CrowdStrike: 4 applied + 3 listed. RULES 2026-12-18: CrowdStrike's Workday account sign-in failed once, so this may end on Apply Myself. Source: vc lane 20261219f. | Apply Myself (2026-12-19T15:43:27Z): CrowdStrike's Workday site would not let the bots sign in (Dec 14-18: account verification email never arrived); sign in on CrowdStrike's careers site (an account may already exist under your email; use 'Forgot password') and apply. Date is Getro's 2026-12-14 (batch import): check it.",
+  "id": "66c4f7c57d33",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Daisy",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/daisy-inc/d67547ec-4fc0-4826-800e-e1f89eebb7fa",
+  "apply_url": "https://jobs.ashbyhq.com/daisy-inc/d67547ec-4fc0-4826-800e-e1f89eebb7fa/application",
+  "note": "Posted 2026-12-18 (ashby); New York, NY (hybrid); not stated. Posted 2026-12-18 (Daisy's Ashby publishedAt; org daisy-inc read today through the public posting API - NOT in boards.json, see ashby_new_boards; also on joindaisy.com/careers/d67547ec-.. and the Fintech Collective Getro board). Daisy: AI-native property management for NYC HOAs / co-ops / condos. Full-stack product engineering with AI coding agents; asks 8+ years as a full-stack / software / product engineer. New York hybrid at a non-financial company. Daisy: 0 applied. (Daisy's Forward Deployed Engineer, posted the same day, asks 3+ years: left out.) Source: vc lane 20261219f.",
+  "id": "1e39d74a2d14",
+  "added": "2026-12-19T15:43:26Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_1600Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "The simPRO Group",
+  "title": "Product Manager",
+  "url": "https://simpro.wd3.myworkdayjobs.com/Simpro_External_Careers/job/Miami-Office/Product-Manager_JR102317",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (date from Getro) (workday); Miami, FL (Miami office; Florida counts in any work mode); not stated. Workday req JR102317 (no Workday request this run). Date unconfirmed (source re-dates): Getro (Level Equity board) shows 2026-12-16; check the Workday posting date. simPRO (field-service management software). Plain Product Manager title (in scope); years and pay not visible without the Workday posting. simPRO: 0 applied. Tenant simpro.wd3 / Simpro_External_Careers is not in wd_tenants.json. Source: vc lane 20261219f. | Apply Myself (2026-12-19T16:00:15Z): simPRO's Workday form asks you to type your full name to acknowledge its background-check terms (a typed-name signature only you can give). Workday date 2026-12-15, Miami office (Montreal also listed).",
+  "id": "2a69648eb5b6",
+  "added": "2026-12-19T15:43:26Z",
   "sent": []
  }
 ]

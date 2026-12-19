@@ -24617,11 +24617,15 @@
   "fis": {
    "name": "FIS",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-19"
    ],
-   "count": 1,
+   "count": 4,
    "roles": [
-    "Senior/Staff Software Engineer"
+    "Senior/Staff Software Engineer",
+    "Principal Product Manager, High Value & Global Payments",
+    "Engineer Lead - Agent Factory",
+    "Senior Product Manager, Money Movement Experience & Developer Platform"
    ],
    "status": "rejected 2026-10-31 (Senior/Staff Software Engineer): pursuing other candidates more aligned with requirements"
   },
