@@ -1339,3 +1339,21 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   in this country, I am a US Citizen. you are filling wrong info in greenhouse." and "When I did Apply myself, leadership Roles, It is
   filling wrong information" -> an agent is auditing every bot and the Chrome auto-fill userscript (ashby_fill) for sponsorship /
   work-authorization / citizenship answers. Workday forms reviewed tonight showed authorized Yes / sponsorship No.
+- 2026-12-19 (agent, for the applicant's 2026-12-18 ~10:05 PM PT instruction "ON a separate Agent, Update everywhere I do not need any
+  sponsorship, I am eligible to work in this country, I am a US Citizen"): facts used everywhere: U.S. citizen; authorized to work in
+  the US for any employer, never expiring; no sponsorship of any kind now or in the future; a U.S. person; status "U.S. Citizen"; no
+  other citizenship; clearance unchanged (eligible, holds none). Cause of the wrong answers in Chrome: the userscript's rule tables were
+  last exported 2026-10-30 (--reuse-rules keeps them), so none of the Dec 17 fixes reached it; it answered "Are you a U.S. Person
+  (...)?" No, "unrestricted authorization ... without requiring sponsorship?" No, "work authorization subject to an expiration date?"
+  Yes, "Are you a dual citizen?" Yes, "Do you NOT require sponsorship?" No, "U.S. citizen eligible for a clearance?" No, "employer
+  support to obtain or maintain authorization?" Yes, FICO's export-control "U.S. citizen or national ...?" No.
+  * tools/apply.py WORKAUTH_TEXT / WORKAUTH_CHOICE (after CHOICE_RULES) are put in front of TEXT_RULES / CHOICE_RULES, so every bot
+    (Greenhouse, Workday, Oracle, Jobvite, Dice) answers these first; they read the question's main ask, never the notes after it
+    (Okta's "Candidates who require visa sponsorship are not U.S. Persons", F5's "Answer no if you are a U.S. citizen ..."). New
+    status_claim mask: no option claiming permanent resident / visa holder / non-U.S. citizen; Greenhouse radios and Jobvite Yes/No
+    lists now apply the work-authorization masks too. Another-country-only questions keep the old answers (not authorized there).
+  * ashby_fill: build.py exports those tables as AKF_AUTH on every build (no private data, also with --reuse-rules); core.js and
+    generic.js try them before AKF_RULES and drop sponsorship / non-citizen options on every site. Userscript v2026.12.19.1.
+  * Audit of 913 submitted applications (Dec 1-19) with work-authorization questions: 9 wrong (Okta x5, Corelight, LeoLabs - already
+    flagged Dec 17 - plus Systems & Technology Research "Are you a Dual citizen?" Yes and Censys "citizenship outside the US?"
+    "United States"); 904 right.

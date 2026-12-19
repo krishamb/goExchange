@@ -276,7 +276,7 @@ function attrKey(el, q) {   // ... or by its autocomplete / name / id attributes
 // ---------------- rules (the exported tables, same order and matching as core.js / apply.py) ----------------
 function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...), undefined when no rule matches
   const l = (label || '').toLowerCase();
-  const rules = kind === 'text' ? JOB.textRules.concat(L.TEXT) : JOB.choiceRules.concat(L.CHOICE);
+  const rules = kind === 'text' ? JOB.textRules.concat(L.AUTH_TEXT || [], L.TEXT) : JOB.choiceRules.concat(L.AUTH_CHOICE || [], L.CHOICE);   // work authorization first (core.js AUTH_*, 2026-12-18)
   for (const [re, upper, v] of rules) {
     if (re.test(l) || (upper && re.test(label))) {
       if (JOB.why && typeof v === 'string' && v === R.WHY_US) return JOB.why;
@@ -321,7 +321,7 @@ function mask(texts, q) {   // options the applicant's rules never pick (apply.p
     if (LOC_Q.test(q) && /santa clara/i.test(t) && !/california|\bca\b|united states|\busa?\b/i.test(t)) return '';
     if (RACE_LBL.test(q) && raceBad(t)) return '';
     if (CLEAR_LBL.test(q) && clearanceClaim(t)) return '';
-    if (AUTH_LBL.test(q) && sponsorClaim(t)) return '';
+    if (L.authBad ? L.authBad(t, q) : (AUTH_LBL.test(q) && sponsorClaim(t))) return '';   // 2026-12-18: core.js authBad also drops 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder' ... (U.S. citizen)
     if (/\bcountry\b|nationality/i.test(q) && /minor outlying|virgin islands/i.test(t)) return '';
     return t;
   });

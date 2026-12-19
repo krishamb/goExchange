@@ -15,6 +15,7 @@ g = {"re": re, "json": json, "datetime": datetime, "os": os, "time": time, "P": 
      "JOB_CHOICE_RULES": [], "JOB_TEXT_RULES": [], "JOB_WHY": "", "__builtins__": __builtins__}
 exec(src[src.index("first,last="):src.index("\n", src.index("first,last="))], g)
 exec(src[src.index("TEXT_RULES=["):src.index("\n]\n", src.index("CHOICE_RULES=[")) + 3], g)
+_i = src.index("\n_WA_F="); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", _i) + 1)], g)   # the work-authorization tables, put in front (2026-12-18)
 for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NOT_MINE=", "STACK_TRUE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
 i = src.index("WHY_BY_CAT={"); exec(src[i:src.index("\n}\n", i) + 3], g)

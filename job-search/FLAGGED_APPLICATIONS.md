@@ -125,6 +125,17 @@ export-control (Iran, Cuba, North Korea or Syria, No). The Salesforce x4 and FIC
 "unrestricted right to work" / "U.S. citizen or national" **No** on Dec 17 were declined at review, never submitted,
 and are being re-run with the fixed rules.
 
+### Found in the 2026-12-19 audit (after "I do not need any sponsorship ... I am a US Citizen", Dec 18)
+
+913 submitted applications (Dec 1-19) had work-authorization questions: the 7 above plus 2 more were wrong, 904
+were right. The Chrome auto-fill (userscript) still had the October rules, so it gave the same kinds of wrong
+answers on forms you filled yourself; v2026.12.19.1 fixes it (update the userscript in Chrome).
+
+| Company | Role | Where | Problem | Suggested action |
+|---------|------|-------|---------|------------------|
+| Systems & Technology Research | Senior Product Engineer (Dec 17, job 4736874006) | Greenhouse | "Are you a Dual citizen?" answered **Yes** (the catch-all 'citizen' rule), and "If you are a dual citizen, which other country ...?" answered "US Citizen". | If they reach out, say you are a U.S. citizen only. |
+| Censys | Senior Machine Learning Engineer (Dec 3, job 8731027002) | Greenhouse | "Do you have citizenship outside of the US? If so, please indicate which country" answered "United States" (should be No). | None needed unless asked; U.S. citizen only. |
+
 ### Text-message consent (2026-12-17 audit)
 
 An October rule answered "consent to text messages about your application" with Yes, against your email-only

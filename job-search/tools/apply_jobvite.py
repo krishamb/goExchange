@@ -202,6 +202,9 @@ def usable(texts, label):
     # answers of 'Were you referred ...? No, I was not referred / Yes, I was referred'
     yn = any(re.match(r"\s*(yes|no)\b", t or "", re.I) for t in texts)
     out = list(texts) if yn else mask_hear(texts, label)
+    if yn:   # 2026-12-18: the work-authorization masks still apply on a Yes/No list ('Yes, but I will require sponsorship', 'Yes - Permanent Resident': the applicant is a U.S. citizen)
+        auth, status = G["AUTH_LBL"].search(label or ""), G.get("STATUS_LBL") and G["STATUS_LBL"].search(label or "")
+        out = ["" if t and ((auth and G["sponsor_claim"](t)) or (status and G["status_claim"](t))) else t for t in out]
     if VET_Q.search(label or ""): out = ["" if VET_BAD.search(t or "") else t for t in out]
     if DIS_Q.search(label or ""): out = ["" if DIS_BAD.search(t or "") else t for t in out]
     return out

@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-16.2';
+const VERSION = '2026-12-19.1';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -87,6 +87,13 @@ const P = new Proxy({}, { get: (_, k) => (['email', 'phone', 'street', 'zip'].in
 // ---------------- rules (same order and matching as apply.py's pick) ----------------
 const compile = rules => rules.map(([p, v]) => [new RegExp(p), /[A-Z]/.test(p), v]);
 const TEXT = compile(R.TEXT_RULES), CHOICE = compile(R.CHOICE_RULES);
+// work authorization FIRST (applicant 2026-12-18 ~10:05 PM PT: U.S. citizen, authorized to work in the US for any employer, no
+// sponsorship of any kind now or in the future, status "U.S. Citizen"): tools/apply.py's WORKAUTH_TEXT / WORKAUTH_CHOICE, which
+// build.py exports as AKF_AUTH on every build (no private data, so also with --reuse-rules). They are tried before every other
+// rule: the exported AKF_RULES above can be older than apply.py (they were from 2026-10-30 and answered "Are you a U.S. Person
+// (...)?" No, "Is your work authorization subject to an expiration date?" Yes, "Are you a dual citizen?" Yes ...).
+const AUTH = (typeof AKF_AUTH !== 'undefined' && AKF_AUTH) || { TEXT_RULES: [], CHOICE_RULES: [] };
+const AUTH_TEXT = compile(AUTH.TEXT_RULES), AUTH_CHOICE = compile(AUTH.CHOICE_RULES);
 const rx = (p, f) => new RegExp(p, f || '');
 const PERSONAL_Q = rx(...R.PERSONAL_Q), TECH_Q = rx(...R.TECH_Q), NOT_MINE = rx(...R.NOT_MINE);
 const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
@@ -95,7 +102,7 @@ const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
 const JOB = { why: '', textRules: [], choiceRules: [], bay: false };
 function pick(label, kind) {
   const l = (label || '').toLowerCase();
-  const rules = kind === 'text' ? JOB.textRules.concat(TEXT) : JOB.choiceRules.concat(CHOICE);
+  const rules = kind === 'text' ? JOB.textRules.concat(AUTH_TEXT, TEXT) : JOB.choiceRules.concat(AUTH_CHOICE, CHOICE);
   for (const [re, upper, v] of rules) {
     if (re.test(l) || (upper && re.test(label))) {
       if (JOB.why && typeof v === 'string' && v === R.WHY_US) return JOB.why;
@@ -104,6 +111,25 @@ function pick(label, kind) {
   }
   return null;
 }
+// options a work-authorization / citizenship question never takes (tools/apply.py sponsor_claim / status_claim, the same tests):
+// 'Yes, but I will need sponsorship', 'H-1B / OPT', 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder', 'not authorized to work'.
+// Used here for Ashby / Lever radios, menus and lists, and by generic.js (mask) on every other ATS.
+const AUTH_LBL = /authori[sz]|sponsor|\bvisa\b|immigration|work permit|right to work|eligib\w* to work|citizenship|legally (able|eligible|permitted|allowed)/i;
+const STATUS_LBL = /authori[sz]|sponsor|\bvisa\b|immigration|work permit|right to work|eligib\w* to work|citizen|legally (able|eligible|permitted|allowed)|u\.?s\.? person|permanent resident|export|work status/i;
+function sponsorClaim(t) {
+  const s = (t || '').toLowerCase();
+  if (/^\s*no\b|\b(do|does|will|would|shall)( not|n.?t)\b.{0,25}\b(need|require)|\bnever\b.{0,25}\b(need|require)|\bnot (need|require)|\bwithout\b|\bno (visa |employer |company |immigration )?sponsorship|\bnot (currently )?(on|hold\w*|hav\w*) (a |an |any )?(temporary|visa|h-?1)|\bnot required\b|\bnot applicable\b|^\s*n\/?a\b/.test(s)) return false;
+  if (/\b(need|needs|needing|require|requires|requiring|may need|may require|would need|would require|with)\b.{0,30}\bsponsor|\bsponsorship (is )?(needed|required)\b/.test(s)) return true;
+  return /\b(h-?1b?|f-?1|opt(?![-\s]?(?:in|out)\b)|stem opt|cpt|tn|l-?1|e-?3|j-?1|o-?1|h-?4)\b/.test(s) && !/citizen|green card|permanent/.test(s);
+}
+function statusClaim(t) {
+  const s = (t || '').toLowerCase();
+  if (/\bnon[- ]?(u\.?\s?s\.?[- ]?|us[- ]|united states |american )?citizen|\bnot (a |an )?(u\.?\s?s\.?|us|united states|american) (citizen|person|national)\b|\bforeign (national|citizen|person)\b|\bnot (legally |currently |yet )?(authori[sz]ed|eligible|permitted) to work\b|\b(un|not )able to (legally |lawfully )?work\b/.test(s)) return true;
+  if (/^\s*(no|n\/?a|na|none)\b|\bnot applicable\b|\bcitizen|\b(not|never|don'?t|do not|does not|without)\b/.test(s)) return false;
+  return /\bgreen card|\bpermanent resident|\blawful permanent|\b(refugee|asylee|asylum)\b|\bvisa holder|\b(on|hold\w*|have|with) (a |an )?(valid )?(work |employment |temporary |student |dependent )?visas?\b|\bwork visa\b|\btemporary\b|\bead\b|employment authori[sz]ation (card|document)|\b(tps|daca)\b/.test(s);
+}
+const authBad = (t, q) => !!t && ((AUTH_LBL.test(q || '') && sponsorClaim(t)) || (STATUS_LBL.test(q || '') && statusClaim(t)));
+const authMask = (texts, q) => texts.map(t => authBad(t, q) ? '' : t);
 function techAnswer(label) {
   let l = (label || '').toLowerCase();
   if (PERSONAL_Q.test(l) || !TECH_Q.test(l)) return null;
@@ -428,12 +454,12 @@ async function answerCombo(e, q, input, rep) {
   const toggle = e.querySelector('button[class*="toggle"]');
   touch(input); if (toggle) press(toggle); else press(input);
   let opts = await waitFor(optionsNow, 5000, 250) || [];
-  let texts = opts.map(o => clean(o.innerText)).map(t => (HEAR_Q.test(q) && HEAR_BAD.test(t)) ? '' : t);
+  let texts = authMask(opts.map(o => clean(o.innerText)).map(t => (HEAR_Q.test(q) && HEAR_BAD.test(t)) ? '' : t), q);
   let i = bestIndex(texts, prefs);
   if (i < 0) {   // long lists render part of their options: type the first preference to filter
     setValue(input, prefs[0].slice(0, 20));
     opts = await waitFor(optionsNow, 5000, 250) || [];
-    texts = opts.map(o => clean(o.innerText)); i = bestIndex(texts, prefs);
+    texts = authMask(opts.map(o => clean(o.innerText)), q); i = bestIndex(texts, prefs);
   }
   if (i < 0) { input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); leave(input, false); unedit(input); rep.options[q] = texts.slice(0, 15); return false; }
   if (!await pickOption(e, input, opts[i], texts[i])) rep.notes.push(`${q.slice(0, 50)}: picked '${texts[i].slice(0, 30)}' but the list did not take it`);
@@ -479,7 +505,7 @@ async function answerRadio(e, q, rep) {
   const p1 = pick(q, 'choice') || pick(q + ' ' + descOf(e), 'choice'), p2 = pick(opts.join(' '), 'choice');
   if (p1 && p1[0] === '__ASK__') { rep.ask.push(q); return false; }
   const cands = [p1, p2 && p2[0] !== '__ASK__' ? p2 : null].filter(Boolean);
-  let texts = opts.slice();
+  let texts = authMask(opts.slice(), q);
   if (HEAR_Q.test(q)) texts = texts.map(t => HEAR_BAD.test(t) ? '' : t);
   let i = -1;
   for (const prefs of cands) { i = bestIndex(texts, prefs.filter(p => typeof p === 'string')); if (i >= 0) break; }
@@ -516,7 +542,7 @@ async function answerCheckboxes(e, q, rep) {
   let want = pick(q, 'choice') || pick(q + ' ' + descOf(e), 'choice') || (isSrc ? ['LinkedIn', 'Company Website', 'Careers page', 'Job Board', 'Other'] : null);
   if (want && want[0] === '__ASK__') { rep.ask.push(q); return false; }
   if (!want) { rep.options[q] = labs.slice(0, 12); return false; }
-  let i = bestIndex(members.map(m => m[1]), want.filter(p => typeof p === 'string'));
+  let i = bestIndex(authMask(members.map(m => m[1]), q), want.filter(p => typeof p === 'string'));
   if (i < 0 && isSrc) i = Math.max(0, members.findIndex(m => /other/i.test(m[1])));
   if (i < 0) { rep.options[q] = labs.slice(0, 12); return false; }
   const ok = await check(members[i][0]);
@@ -535,7 +561,7 @@ async function answerSelect(e, q, sel, rep) {
   if (sel.value) return true;
   const prefs = pick(q, 'choice'); if (!prefs || prefs[0] === '__ASK__') return false;
   const texts = [...sel.options].map(o => clean(o.text));
-  const i = bestIndex(texts, prefs); if (i < 0) return false;
+  const i = bestIndex(authMask(texts, q), prefs); if (i < 0) return false;
   touch(sel); edited(sel); sel.value = sel.options[i].value; sel.dispatchEvent(new Event('change', { bubbles: true })); leave(sel, false);
   rep.filled.push([q, texts[i]]); return true;
 }
@@ -1256,7 +1282,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

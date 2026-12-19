@@ -19,6 +19,24 @@ if sys.argv[1:2] == ["--reuse-rules"]:   # the private profile / answers files a
     rules = "\n".join(old[:i + 1]) + "\n"
 else:
     rules = subprocess.run([sys.executable, os.path.join(HERE, "export_rules.py"), sys.argv[1], sys.argv[2]], capture_output=True, text=True, check=True).stdout
+def jsre(p):   # export_rules.py's Python -> JavaScript regex source
+    q = p.replace("(?P<", "(?<").replace("\\Z", "$").replace("\\A", "^")
+    return re.sub(r"\(\?P=(\w+)\)", r"\\k<\1>", q).replace("(?i)", "")
+def auth_rules():
+    """tools/apply.py's work-authorization tables (WORKAUTH_TEXT / WORKAUTH_CHOICE: U.S. citizen, no sponsorship, status U.S.
+    Citizen; applicant 2026-12-18) as AKF_AUTH, which core.js / generic.js try before AKF_RULES. They hold no private data, so
+    every build refreshes them from apply.py, also with --reuse-rules (whose AKF_RULES line can be weeks older)."""
+    import json
+    src = open(os.path.join(os.path.dirname(HERE), "tools", "apply.py")).read()
+    i = src.index("\n_WA_F="); g = {"re": re}
+    exec(src[i:src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", i)], g)
+    for p, _ in g["WORKAUTH_TEXT"] + g["WORKAUTH_CHOICE"]:
+        if re.search(r"[A-Z]", p): sys.exit("refusing: a WORKAUTH pattern has capitals (pick() would also try it on the original label): " + p[:80])
+    out = {"TEXT_RULES": [[jsre(p), v] for p, v in g["WORKAUTH_TEXT"]], "CHOICE_RULES": [[jsre(p), v] for p, v in g["WORKAUTH_CHOICE"]],
+           "EXPORTED": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}
+    return ("/* work-authorization rules from tools/apply.py (WORKAUTH_TEXT / WORKAUTH_CHOICE), tried before AKF_RULES; no private data */\n"
+            "const AKF_AUTH = " + json.dumps(out, ensure_ascii=False) + ";\n")
+rules += auth_rules()
 core = open(os.path.join(HERE, "core.js")).read()
 generic = open(os.path.join(HERE, "generic.js")).read()
 wfdata = open(os.path.join(HERE, "wf_data.js")).read()
