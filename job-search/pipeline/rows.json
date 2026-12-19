@@ -75238,5 +75238,41 @@
   "id": "e491e15dde77",
   "added": "2026-12-19T07:31:03Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "breezy",
+  "company": "U.S. Digital Response",
+  "title": "Chief Technology & AI Officer",
+  "url": "https://us-digital-response.breezy.hr/p/61c5c9c245f1-chief-technology-ai-officer",
+  "apply_url": "https://us-digital-response.breezy.hr/p/61c5c9c245f1-chief-technology-ai-officer",
+  "note": "Posted 2026-12-19 (breezy); remote, Remote (US); $263,470 - $277,500. Breezy HR published 2026-12-19T01:14Z (us-digital-response.breezy.hr/json). Nonprofit (~30 staff + 13,000 volunteer technologists) modernizing state, local and tribal government digital services; C-level technology and AI leadership. USDR is closed Dec 21 - Jan 1 and starts reviewing applicants in early January. No bot handles Breezy forms: apply on the Breezy page (executive resume). Found on Built In (13800214). Source: hourly Built In bi1219l.",
+  "id": "dcde887a5803",
+  "added": "2026-12-19T11:33:23Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Walmart",
+  "title": "(USA) Senior, Software Engineer",
+  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Crossman-Integrity-Building-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Senior--Software-Engineer_R-2587447-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); Sunnyvale, CA (2 locations); pay not stated. Walmart Workday 'Posted Yesterday' (search 2026-12-19 11:33Z), req R-2587447; Built In 13800011 (Advertising Technology, Sunnyvale / Bentonville). Workday bot run 1219f. Source: Walmart Workday search 1219.",
+  "id": "da75985c5b73",
+  "added": "2026-12-19T11:33:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Walmart",
+  "title": "(USA) Senior, Software Engineer (Sunnyvale Tech Corners)",
+  "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-SUNNYVALE-TECH-CORNERS-BLDG-6-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Senior--Software-Engineer_R-2725563-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Sunnyvale, CA; pay not stated. Walmart Workday 'Posted 2 Days Ago' (search 2026-12-19 11:33Z), req R-2725563. Workday bot run 1219f. Source: Walmart Workday search 1219.",
+  "id": "cc9c6195a2cd",
+  "added": "2026-12-19T11:33:53Z",
+  "sent": []
  }
 ]
