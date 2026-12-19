@@ -674,8 +674,8 @@
  "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Investment-Banking-Managing-Director---Software---Services_10079984-WD-1": {
   "company": "MUFG",
   "title": "Investment Banking Managing Director - Software & Services",
-  "at": "2026-12-17T15:46Z",
-  "why": "investment-banking coverage MD, not a technology role"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "already listed or reviewed"
  },
  "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/IT-Staff-Storage-Engineer_R53945": {
   "company": "Cadence",
@@ -776,20 +776,20 @@
  "https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/Sr-Engineer--Network_R-054896": {
   "company": "LPL Financial",
   "title": "Sr Engineer, Network",
-  "at": "2026-12-17T15:46Z",
-  "why": "network engineering"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "already listed or reviewed"
  },
  "https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Chicago-IL-USA/Director--Product-Leader---Healthcare-Underwriting_R-8531": {
   "company": "CNA",
   "title": "Director, Product Leader - Healthcare Underwriting",
-  "at": "2026-12-17T15:46Z",
-  "why": "insurance underwriting product, not software"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "already listed or reviewed"
  },
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/GA-Atlanta/Sustainability---Capital-Project-and-Infrastructure---Director_780058WD": {
   "company": "pwc",
   "title": "Sustainability - Capital Project and Infrastructure - Director",
-  "at": "2026-12-17T15:46Z",
-  "why": "procurement / sustainability / activation, not technology"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
  },
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Senior-Associate--Full-Stack-AI-Engineer---AWS_767199WD": {
   "company": "pwc",
@@ -1658,8 +1658,8 @@
  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/User-Interface-User-Experience-Principal-Architect_JR369126-1": {
   "company": "Salesforce",
   "title": "User Interface/User Experience Principal Architect",
-  "at": "2026-12-17T15:46Z",
-  "why": "UX / customer-success / revenue-analytics role"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Salesforce at the 10-per-company limit"
  },
  "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Revenue-Analytics---Infrastructure_JR371316": {
   "company": "Salesforce",
@@ -1670,20 +1670,20 @@
  "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Staff-Machine-Learning-Engineer_JOBREQ-2616040": {
   "company": "Unity",
   "title": "Staff Machine Learning Engineer",
-  "at": "2026-12-17T15:46Z",
+  "at": "2026-12-19T01:01:14Z",
   "why": "Unity at the 10-per-company limit"
  },
  "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-Washington-USA/Machine-Learning-Engineer_JOBREQ-2615890": {
   "company": "Unity",
   "title": "Staff Machine Learning Infrastructure Engineer- Online",
-  "at": "2026-12-17T15:46Z",
+  "at": "2026-12-19T01:01:14Z",
   "why": "Unity at the 10-per-company limit"
  },
  "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/CyberEngineering-Director_2605724": {
   "company": "Marvell",
   "title": "CyberEngineering Director",
-  "at": "2026-12-17T15:46Z",
-  "why": "security engineering leadership"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "already listed or reviewed"
  },
  "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Principal-HPC-Engineer_JR-202625606": {
   "company": "General Motors",
@@ -1706,14 +1706,14 @@
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Global-Procurement---Core-Technology-Sourcing-Lead--Director_780673WD": {
   "company": "pwc",
   "title": "Global Procurement \u2013 Core Technology Sourcing Lead, Director",
-  "at": "2026-12-17T15:46Z",
-  "why": "procurement / sustainability / activation, not technology"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
  },
  "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Senior-Director--Platforms---Activation_780331WD-1": {
   "company": "pwc",
   "title": "Senior Director, Platforms & Activation",
-  "at": "2026-12-17T15:46Z",
-  "why": "procurement / sustainability / activation, not technology"
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
  },
  "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Director--Product-Performance_1672466-1": {
   "company": "Centene",
@@ -2824,5 +2824,143 @@
   "title": "Senior Software Engineer, Service Infrastructure - Compute & Observability",
   "at": "2026-12-19T00:26:45Z",
   "why": "Block at the 10-per-company limit"
+ },
+ "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Manager--Software-Engineering---Telemetry-Platform_JR350150": {
+  "company": "Salesforce",
+  "title": "Technical Product Manager, Internal Developer Platform",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Salesforce at the 10-per-company limit"
+ },
+ "https://unitytech.wd1.myworkdayjobs.com/Unity/job/San-Francisco-CA-USA/Staff-Technical-Product-Manager--Runtime-AI_JOBREQ-2616703": {
+  "company": "Unity",
+  "title": "Staff Technical Product Manager, Runtime AI",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Unity at the 10-per-company limit"
+ },
+ "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Sr-Collaboration-Engineer_JR-0110663-1": {
+  "company": "Workday",
+  "title": "Sr. Collaboration Engineer",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "corporate IT (collaboration tools)"
+ },
+ "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Commercial-Systems-Data-Migration-Lead_JREQ205067": {
+  "company": "Thomson Reuters",
+  "title": "Director, Commercial Systems Data Migration Lead",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "business systems data migration (corporate IT rule)"
+ },
+ "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Senior-Engineering-Manager--OFI---Commercial-Software_JR-202625742": {
+  "company": "General Motors",
+  "title": "Senior Engineering Manager (OFI), Commercial Software",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "General Motors at the 10-per-company limit"
+ },
+ "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-MBA-University-Graduate---Product-Manager_R171900": {
+  "company": "Adobe",
+  "title": "2027 MBA University Graduate - Product Manager",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "MBA graduate program (junior)"
+ },
+ "https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Senior-Manager---Platforms-and-Production--Visa-Economic-Empowerment-Institute--VEEI-_REF091920W": {
+  "company": "Visa",
+  "title": "Senior Manager - Platforms and Production, Visa Economic Empowerment Institute (VEEI)",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "held: Visa 10th-slot question pending with the applicant"
+ },
+ "https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Product-Manager-Issuer-Digital-Products_REF088764W": {
+  "company": "Visa",
+  "title": "Product Manager, Digital & AI Experiences",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "held: Visa 10th-slot question pending with the applicant"
+ },
+ "https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Visa-Pay-Sr-Product-Manager_REF091631W": {
+  "company": "Visa",
+  "title": "Visa Pay Sr. Product Manager",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "held: Visa 10th-slot question pending with the applicant"
+ },
+ "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2": {
+  "company": "Capital One",
+  "title": "Staff Engineer, Director (IC)",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "bank IC 'Director' title outside Bay Area / remote (NY bank IC rule)"
+ },
+ "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Sr-Staff-Software-Technical-Product-Manager---AI_43905-JOB": {
+  "company": "Illumina",
+  "title": "Sr. Staff Software Technical Product Manager - Genomic AI",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "genomics AI product (biology rule)"
+ },
+ "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Principal-Software-Engineer---Cloud-Engineer_R32080": {
+  "company": "FactSet",
+  "title": "Principal Software Engineer - Cloud Engineer",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "India (Hyderabad); 'FL 7,8,9,11' floor numbers were misread as Florida"
+ },
+ "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Domain-Information-Architect_R33050": {
+  "company": "FactSet",
+  "title": "Domain Information Architect",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "India (Hyderabad); 'FL 7,8,9,11' floor numbers were misread as Florida"
+ },
+ "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Java-Developer--Assistant-Vice-President-and-Vice-President_261015152": {
+  "company": "Citi",
+  "title": "Java Developer, Assistant Vice President and Vice President",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "bank AVP / VP individual-contributor role in NY / TX / NJ"
+ },
+ "https://proceptbiorobotics.wd108.myworkdayjobs.com/PROCEPT/job/California---San-Jose/Senior-Clinical-Product-Manager_2026-R384": {
+  "company": "PROCEPT BioRobotics",
+  "title": "Senior Clinical Product Manager",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "clinical / medical-device product (clinical rule)"
+ },
+ "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/Senior-Software-Engineer--Digital-Experience_JR1000162": {
+  "company": "Postman",
+  "title": "Senior Software Engineer, Digital Experience",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Digital Experience = marketing website / front-end engineering"
+ },
+ "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Technical-Product-Manager-Lead--Senior-Manager--Commercial-Technology---Innovation_779761WD": {
+  "company": "pwc",
+  "title": "Technical Product Manager Lead- Senior Manager- Commercial Technology & Innovation",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
+ },
+ "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Lead-Engineer--AI-Delivery--AWS-_781156WD": {
+  "company": "pwc",
+  "title": "Lead Engineer, AI Delivery [AWS]",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
+ },
+ "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/GA-Atlanta/Sustainability---Capital-Project-and-Infrastructure---Senior-Manager_776198WD": {
+  "company": "pwc",
+  "title": "Sustainability - Capital Project and Infrastructure - Senior Manager",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "PwC Senior Manager / Lead Engineer: only MD / ED technology roles count at Big 4 firms"
+ },
+ "https://mtb.wd5.myworkdayjobs.com/MTB/job/Remote-USA/Lead-Encryption-Engineer_R92882": {
+  "company": "M&T Bank",
+  "title": "Lead Encryption Engineer",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "security-only (encryption engineering)"
+ },
+ "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Director--Thermal-Engineering_JR100685": {
+  "company": "FormFactor",
+  "title": "Director, Advanced Product Engineering",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "hardware (thermal engineering)"
+ },
+ "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/McLean-Virginia-US/Technical-Architect--Value-Platforms---Splunk--Remote-_2034538-1": {
+  "company": "Cisco",
+  "title": "Technical Architect, Value Platforms - Splunk (Remote)",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Cisco at the 10-per-company limit"
+ },
+ "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Director--AI-Customer-Escalations_2032970": {
+  "company": "Cisco",
+  "title": "Director, AI Customer Escalations",
+  "at": "2026-12-19T01:01:14Z",
+  "why": "Cisco at the 10-per-company limit"
  }
 }
