@@ -73772,5 +73772,31 @@
   "added": "2026-12-19T03:34:24Z",
   "sent": [],
   "updated": "2026-12-19T03:34:33Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Akamai Technologies",
+  "title": "Senior Software Engineer (Virtualization)",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4881",
+  "apply_url": "",
+  "note": "Posting date not shown (oracle); location as posted; pay not stated. Posted 2026-12-18; remote (US) (United States / Cambridge, MA, US); pay up to $219K; Oracle Recruiting Cloud (bot). Source: Oracle sweep orc1219a. | Apply Myself (2026-12-19): Akamai's Oracle careers site asked for an emailed one-time code that never arrived while the bot waited; apply on Akamai's site (remote US, $219K max, compute-platform virtualization software).",
+  "id": "bc08a8c2aec2",
+  "added": "2026-12-19T03:43:30Z",
+  "sent": [],
+  "updated": "2026-12-19T03:48:44Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP IT Business Systeme",
+  "title": "Head of Product Management - Ariba Sourcing",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167968310-head-of-product-management-ariba-sourcing",
+  "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167968310-head-of-product-management-ariba-sourcing?oga=true",
+  "note": "Posting date not shown (smartrecruiters); location as posted; pay not stated. Posted 2026-12-18; SF Bay Area (Palo Alto, CA, United States); pay not stated; SmartRecruiters. Source: SmartRecruiters sweep sr1219a. | SmartRecruiters (no bot): apply on SAP's careers site (Palo Alto).",
+  "id": "6b9747cbeb1c",
+  "added": "2026-12-19T03:43:30Z",
+  "sent": [],
+  "updated": "2026-12-19T03:48:44Z"
  }
 ]

@@ -1529,10 +1529,9 @@
   "note": "startups lane 20261216e: 429 on https://www.ycombinator.com/companies/agave/jobs (one-hour pause)"
  },
  "jpmc.fa.oraclecloud.com": {
-  "until": 1797644628.6758544,
-  "code": 302,
-  "at": "2026-12-19T00:43:48Z",
-  "note": "leadweb lane 20261219a: 302 on https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?...keyword=director software engineering (redirect w (one-hour pause)"
+  "until": 1797655108.6222222,
+  "code": 503,
+  "at": "2026-12-19T03:38:28Z"
  },
  "ai-jobs.net": {
   "until": 1797470267.3839085,
