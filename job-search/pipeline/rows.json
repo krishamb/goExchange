@@ -18266,7 +18266,7 @@
   "title": "Engineering Manager/Technical Lead - Application Platform",
   "url": "https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352",
   "apply_url": "https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352",
-  "note": "2026-12-14: Guidewire's careers host is paused for the bots; apply on Guidewire's site | Employer posting: https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352 (employer date not shown; San Mateo, CA; hybrid; $173,000 - $259,000). Listing that led here: https://www.linkedin.com/jobs/view/4414636130. | LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found)",
+  "note": "2026-12-14: Guidewire's careers host is paused for the bots; apply on Guidewire's site | Employer posting: https://www.guidewire.com/about/careers/jobs/engineering-manager-technical-lead----application-platform-jr_14352 (employer date not shown; San Mateo, CA; hybrid; $173,000 - $259,000). Listing that led here: https://www.linkedin.com/jobs/view/4414636130. | LinkedIn 2026-12-02 (San Mateo, CA; bay area); LinkedIn listing; apply on the employer's site (no Ashby / Lever / Greenhouse board found) | Dropped 2026-12-19T08:53:49Z: LinkedIn dates it 2026-12-02, outside the 7-day window.",
   "id": "f958e6ad9caf",
   "added": "2026-12-03T06:55:42Z",
   "sent": [
@@ -18284,7 +18284,8 @@
   "employer_posted": "",
   "open_check": "unknown",
   "fresh_note": "LinkedIn row (not requested). Employer posting found by web search: guidewire.com job JR_14352 (Workday-backed), hybrid San Mateo, $173K - $259K. Aggregator copies date it 2026-08-05 (not the employer's date) and JR_14352 is older than Guidewire's current JR_15xxx requisitions, so it is probably more than a month old - check the date before applying.",
-  "listing_url": "https://www.linkedin.com/jobs/view/4414636130"
+  "listing_url": "https://www.linkedin.com/jobs/view/4414636130",
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -69739,14 +69740,15 @@
   "title": "Senior Software Engineer, Data Platform Engineering",
   "url": "https://www.builtinsf.com/job/senior-software-engineer-data-platform-engineering/13690880",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 142500-264700. Built In 2026-12-17, South San Francisco on-site, $142.5-264.7K. Genentech's Workday (Roche site) refused one lookup (429); apply via Built In or Genentech careers Source: hourly 1216s Built In + h1216l Amae (03:55Z).",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 142500-264700. Built In 2026-12-17, South San Francisco on-site, $142.5-264.7K. Genentech's Workday (Roche site) refused one lookup (429); apply via Built In or Genentech careers Source: hourly 1216s Built In + h1216l Amae (03:55Z). | Dropped 2026-12-19T08:53:49Z: Genentech (Roche) is on the interviewing list (blocked).",
   "id": "737766d9ec30",
   "added": "2026-12-17T03:51:03Z",
   "sent": [
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -70329,7 +70331,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $260,900 \u2013 $429,600 \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly a1217h.",
   "id": "554ca3990f94",
   "added": "2026-12-17T15:38:16Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1616Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70353,7 +70357,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217h.",
   "id": "b77125829486",
   "added": "2026-12-17T15:38:16Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1616Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -70464,7 +70470,9 @@
   "note": "Posted 2026-12-15 (ashby); San Jose, CA (on-site, Santana Row; fully in-person team); not stated. Posted 2026-12-15 (Etched's Ashby publishedAt, saved main-session sweep a1217h). Etched (transformer inference ASICs; on the applicant's AI-infrastructure company list) Head of Performance Benchmarking: hands-on technical lead of a team of kernel and performance engineers; owns large-scale inference benchmarking (every model on Etched hardware, reproducible results), agent-driven kernel optimization, the metrics Etched publishes (tokens/s per user, TTFT, cost per million tokens) and public benchmarks (MLPerf Inference, SemiAnalysis InferenceX, Artificial Analysis); also leads silicon performance characterization and explains results to customers. Must-haves: built / ran inference benchmarks and tuned inference stacks or kernels while leading engineers. Software-side performance leadership (not hardware performance modeling, which the chip rule leaves out). The hourly sweep's title filter dropped it (no engineering word in the title). Etched: 1 earlier application, 2 listed roles (Head of Inference Performance Visibility, Infrastructure Software Engineer). Found on jobs.primary.vc, jobs.somacap.com and jobs.stripes.co (Getro). Source: VC lane 2026-12-17g. Source: vc lane 20261217g.",
   "id": "94f4f095f0fc",
   "added": "2026-12-17T16:16:06Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1616Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -70506,7 +70514,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $200K \u2013 $270K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217i.",
   "id": "54062efeb28a",
   "added": "2026-12-17T16:28:15Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70518,7 +70528,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217i.",
   "id": "10630a995cdd",
   "added": "2026-12-17T16:28:15Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -70560,7 +70572,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $215K \u2013 $245K \u2022 Offers Equity.  Source: hourly a1217j.",
   "id": "0d3c0ee3ecf3",
   "added": "2026-12-17T17:32:38Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -70635,7 +70649,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $150K \u2013 $220K \u2022 Offers Equity.  Source: hourly a1217k.",
   "id": "deb6f9785227",
   "added": "2026-12-17T18:34:58Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70647,7 +70663,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $170K \u2013 $300K \u2022 Offers Equity.  Source: hourly a1217k.",
   "id": "10668a4fbdf6",
   "added": "2026-12-17T18:34:58Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70659,7 +70677,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217k.",
   "id": "74d73e9b0c7a",
   "added": "2026-12-17T18:34:58Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70671,7 +70691,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $180K \u2013 $260K \u2022 Offers Equity.  Source: hourly a1217k.",
   "id": "bcc92ce331b5",
   "added": "2026-12-17T18:34:58Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_1835Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -70713,7 +70735,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $200K \u2013 $400K \u2022 Offers Equity.  Source: hourly a1217l.",
   "id": "dcb75d2c79c6",
   "added": "2026-12-17T19:34:30Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70725,7 +70749,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $250K \u2013 $300K \u2022 Offers Equity.  Source: hourly a1217l.",
   "id": "a0e941ad8e99",
   "added": "2026-12-17T19:34:30Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -70815,7 +70841,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; pay not stated.  Source: hourly a1217n.",
   "id": "6ad9cc9178b8",
   "added": "2026-12-17T21:33:56Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70827,7 +70855,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $240K \u2013 $350K \u2022 Offers Equity.  Source: hourly a1217n.",
   "id": "fa77858dc9b5",
   "added": "2026-12-17T21:33:56Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70839,7 +70869,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $144K \u2013 $200K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217n.",
   "id": "04907c13d363",
   "added": "2026-12-17T21:33:56Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "one_click",
@@ -70851,7 +70883,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $185K \u2013 $215K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly a1217n.",
   "id": "96d2be6d1143",
   "added": "2026-12-17T21:33:56Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-17_2134Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -72429,12 +72463,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "workday",
   "company": "Raymond James",
   "title": "Principal Engineer, Java Technology",
   "url": "https://builtin.com/job/principal-engineer-java-technology/13327573",
-  "apply_url": "",
-  "note": "St. Petersburg, FL, hybrid (10-12 office days a month). Posted 2026-12-14 on Built In; 10-12+ years asked; no visa sponsorship (US citizen, fine). Apply on the Raymond James careers site (no bot found). (Florida Built In pass 2026-12-18T02:48:40Z)",
+  "apply_url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Principal-Engineer--Java-Technology_R-0014211",
+  "note": "St. Petersburg, FL, hybrid (10-12 office days a month). Posted 2026-12-14 on Built In; 10-12+ years asked; no visa sponsorship (US citizen, fine). Apply on the Raymond James careers site (no bot found). (Florida Built In pass 2026-12-18T02:48:40Z) | 2026-12-19T08:36:31Z: employer posting found on Raymond James's Workday (R-0014211, posted 2026-12-14); Workday bot run 1219d. | Apply Myself (2026-12-19T08:51:48Z): the Workday bot filled Raymond James's form but it asks whether you will work on-site 2-3 days a week in St. Petersburg, FL (its 'Yes' options say you live within commuting distance or will relocate: only you can answer), and its desired-pay menu tops out below your $250K floor. Pick your answers on Raymond James's Workday and submit; the Hispanic/Latino self-ID question is No.",
   "id": "66c81282c0b1",
   "added": "2026-12-18T02:48:29Z",
   "sent": [
@@ -72449,13 +72483,14 @@
   "title": "Principal Engineer, AWS Data Cloud",
   "url": "https://builtin.com/job/principal-engineer-aws-data-cloud/13202619",
   "apply_url": "",
-  "note": "St. Petersburg, FL, hybrid (2-3 office days a week). Posted 2026-12-11 on Built In; Risk Data Platform with AI agents; 10+ years. Apply on the Raymond James careers site (no bot found). (Florida Built In pass 2026-12-18T02:48:40Z)",
+  "note": "St. Petersburg, FL, hybrid (2-3 office days a week). Posted 2026-12-11 on Built In; Risk Data Platform with AI agents; 10+ years. Apply on the Raymond James careers site (no bot found). (Florida Built In pass 2026-12-18T02:48:40Z) | Dropped 2026-12-19T08:36:31Z: Raymond James's Workday dates it 2026-12-11, outside the 7-day window.",
   "id": "ff1e07e96bcb",
   "added": "2026-12-18T02:48:29Z",
   "sent": [
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -73548,7 +73583,7 @@
   "title": "Lead Java Developer",
   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Lead-Java-Developer_R-0014257",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (workday); St. Petersburg, FL (hybrid: 2-3 office days a week, 10-12 a month, at the corporate office); not stated. Hands-on lead engineer for Raymond James's Wealth Management technology team: owns the technical architecture and development of its applications and data platforms (on-prem and cloud), writes code, leads POCs, mentors senior and junior engineers; 6-10 yrs; no visa sponsorship. Workday req R-0014257 (link from Dice's apply data; Workday not opened: no Workday requests this run). Posted = Dice's date 2026-12-17T16:13Z; employer date not checked (Dice re-dates some postings: check the Workday posting date before the bot runs). Different role from Raymond James's Principal Engineer, Java Technology and Principal Engineer, AWS Data Cloud (Built In rows of 2026-12-18; Raymond James: 0 applications, 2 open rows). Broker-dealer: Florida counts in any work mode. Dice listing: https://www.dice.com/job-detail/06f2e964-7bf5-447c-a47d-5313a1e6a4f8 Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261218e. | 2026-12-18T19:54:36Z: Workday has refused the bots' requests since 06:30Z Dec 18, so this Workday role goes to Apply Myself (as with today's other Workday leads); check the posting date on the employer's page.",
+  "note": "Posted 2026-12-17 (workday); St. Petersburg, FL (hybrid: 2-3 office days a week, 10-12 a month, at the corporate office); not stated. Hands-on lead engineer for Raymond James's Wealth Management technology team: owns the technical architecture and development of its applications and data platforms (on-prem and cloud), writes code, leads POCs, mentors senior and junior engineers; 6-10 yrs; no visa sponsorship. Workday req R-0014257 (link from Dice's apply data; Workday not opened: no Workday requests this run). Posted = Dice's date 2026-12-17T16:13Z; employer date not checked (Dice re-dates some postings: check the Workday posting date before the bot runs). Different role from Raymond James's Principal Engineer, Java Technology and Principal Engineer, AWS Data Cloud (Built In rows of 2026-12-18; Raymond James: 0 applications, 2 open rows). Broker-dealer: Florida counts in any work mode. Dice listing: https://www.dice.com/job-detail/06f2e964-7bf5-447c-a47d-5313a1e6a4f8 Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261218e. | 2026-12-18T19:54:36Z: Workday has refused the bots' requests since 06:30Z Dec 18, so this Workday role goes to Apply Myself (as with today's other Workday leads); check the posting date on the employer's page. | Apply Myself (2026-12-19T08:51:48Z): the Workday bot filled Raymond James's form but it asks whether you will work on-site 2-3 days a week in St. Petersburg, FL (its 'Yes' options say you live within commuting distance or will relocate: only you can answer), and its desired-pay menu tops out below your $250K floor. Pick your answers on Raymond James's Workday and submit; the Hispanic/Latino self-ID question is No.",
   "id": "a33293c477a6",
   "added": "2026-12-18T19:54:27Z",
   "sent": [
@@ -74578,12 +74613,13 @@
   "title": "Senior Data AI Engineer",
   "url": "https://www.builtinnyc.com/job/senior-data-ai-engineer/13787630",
   "apply_url": "",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin.",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | Dropped 2026-12-19T08:54:19Z: ION's Lever posting (2026-12-18) pays $600-$795 a day (a consulting / contract rate) and is New York hybrid, non-leadership at a trading-software firm.",
   "id": "25b5bb3bbc85",
   "added": "2026-12-19T01:31:48Z",
   "sent": [
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": true
  },
  {
   "route": "apply_myself",

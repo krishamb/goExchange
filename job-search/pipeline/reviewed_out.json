@@ -3292,5 +3292,11 @@
   "title": "Senior Staff Software Engineer, Search & Recommendation",
   "at": "2026-12-19T07:31:03Z",
   "why": "employer posting date 2026-09-28 (the job feed re-dated it), older than the 7-day window"
+ },
+ "https://builtin.com/job/senior-software-engineer-contingent/13798575": {
+  "company": "Cryoport",
+  "title": "Senior Software Engineer (Contingent)",
+  "at": "2026-12-19T08:34:42Z",
+  "why": "contingent (contract) worker role; no contract roles"
  }
 }

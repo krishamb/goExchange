@@ -23398,16 +23398,18 @@
    "dates": [
     "2026-10-15",
     "2026-10-29",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
    ],
    "roles": [
     "(USA) Senior Manager, Software Engineering",
     "(USA) Senior, Machine Learning Engineer",
     "(USA) Staff, Software Engineer",
     "Senior Manager, Software Engineering | Sunnyvale/Bentonville",
-    "(USA) Distinguished, Software Engineer"
+    "(USA) Distinguished, Software Engineer",
+    "Principal, Product Manager - Search, Ranking, & Recommendations"
    ],
-   "count": 5,
+   "count": 6,
    "status": "rejected 2026-11-13 ((USA) Staff, Software Engineer): Workday: not moving forward (R-2688051, applied 2026-10-29)"
   },
   "wasabitechnologies": {
@@ -35239,7 +35241,12 @@
     "AI Platform Engineering Senior Manager",
     "AI Native Software Engineer - Products",
     "Accenture Edge for AWS Tech Practice Leader \u2013 Data and AI"
-   ]
+   ],
+   "rejected_roles": [
+    "AI Architect - FDE Associate Director",
+    "AI Native Software Engineer - Products"
+   ],
+   "status": "rejected 2026-12-19 (AI Architect - FDE Associate Director; AI Native Software Engineer - Products): Accenture Workday emails 12:06 AM PT, unable to move forward; "
   },
   "brainlabs": {
    "name": "Brainlabs",
