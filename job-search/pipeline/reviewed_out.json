@@ -3358,5 +3358,29 @@
   "title": "Director, Software Engineering - Pleasanton, CA",
   "at": "2026-12-19T20:19:41Z",
   "why": "medical-device software leadership whose scope includes embedded / RTOS firmware and device drivers (hardware / embedded is out)"
+ },
+ "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215049": {
+  "company": "DTCC",
+  "title": "Senior SIEM Engineer",
+  "at": "2026-12-19T20:33:04Z",
+  "why": "security monitoring (SIEM) engineering: security-only is out"
+ },
+ "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/212033": {
+  "company": "DTCC",
+  "title": "Lead Systems Engineer",
+  "at": "2026-12-19T20:33:04Z",
+  "why": "Kafka platform administration in DTCC's IT infrastructure group (infrastructure operations, not software engineering)"
+ },
+ "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42496": {
+  "company": "Florida Blue",
+  "title": "Enterprise Business Architect (Jacksonville, FL)",
+  "at": "2026-12-19T20:33:04Z",
+  "why": "business-process architecture at a health insurer (business systems), up to $194K"
+ },
+ "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26825": {
+  "company": "Pearson",
+  "title": "Director, Content Developer",
+  "at": "2026-12-19T20:33:04Z",
+  "why": "educational content development, not engineering or product management"
  }
 }

@@ -97,5 +97,47 @@
   "company": "DTCC",
   "fin": true,
   "note": "2026-12-18 wdsearch lane (Tampa office)"
+ },
+ {
+  "host": "hdid.fa.us2.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Jefferies",
+  "fin": true
+ },
+ {
+  "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_2001",
+  "company": "Chubb",
+  "fin": true
+ },
+ {
+  "host": "ebwg.fa.us2.oraclecloud.com",
+  "site": "CX",
+  "company": "ACI Worldwide",
+  "fin": false
+ },
+ {
+  "host": "fa-etum-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "floridablue",
+  "company": "Florida Blue",
+  "fin": true
+ },
+ {
+  "host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Mayo Clinic",
+  "fin": false
+ },
+ {
+  "host": "hccz.fa.em3.oraclecloud.com",
+  "site": "CX_2",
+  "company": "Pearson",
+  "fin": false
+ },
+ {
+  "host": "icbpjb.fa.ocs.oraclecloud.com",
+  "site": "LazardProfessionalCareers",
+  "company": "Lazard",
+  "fin": true
  }
 ]
