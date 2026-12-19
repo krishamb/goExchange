@@ -73206,10 +73206,11 @@
   "title": "Vice President, Engineering",
   "url": "https://rbi.wd3.myworkdayjobs.com/en-US/RBI_External_Career_Site/job/Vice-President--Engineering_R2780",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Miami, FL (in office); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
+  "note": "Posting date not shown (workday); Miami, FL (in office); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying. | Dropped 2026-12-19T10:30:19Z: RBI's Workday dates it 2026-06-05 ('Posted 30+ Days Ago'), far outside the 7-day window.",
   "id": "afc7440aa443",
   "added": "2026-12-18T13:38:57Z",
-  "sent": []
+  "sent": [],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -73218,7 +73219,7 @@
   "title": "VP of Engineering",
   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/Computrition-Careers/job/VP-of-Engineering_R53151-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Fully remote (US or Canada); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
+  "note": "Posting date not shown (workday); Fully remote (US or Canada); not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying. | 2026-12-19T10:30:19Z: Computrition (talentmanagementsolution.wd3)'s Workday site answers the cloud machine with HTTP 403, so the bots cannot read or apply; check the posting date on the employer's page (7-day window: posted 2026-12-12 or later) before applying yourself.",
   "id": "fa7429fc5640",
   "added": "2026-12-18T13:38:57Z",
   "sent": []
@@ -73230,7 +73231,7 @@
   "title": "Sr. Software Engineer, Lennar.com",
   "url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Sr-Software-Engineer--Lennarcom_R26_0000000562",
   "apply_url": "",
-  "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying.",
+  "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying. | 2026-12-19T10:30:19Z: Lennar (lennar.wd1)'s Workday site answers the cloud machine with HTTP 403, so the bots cannot read or apply; check the posting date on the employer's page (7-day window: posted 2026-12-12 or later) before applying yourself.",
   "id": "87132851f633",
   "added": "2026-12-18T13:38:57Z",
   "sent": []

@@ -1375,3 +1375,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ("No, I do not ...") stay usable. The "desired annual compensation" menu rule no longer prefers "$220,000" (an old floor): a pay menu
   without a $250K+ option is left for the applicant. No earlier submitted report had an in-progress degree. Raymond James x2
   (St. Petersburg FL hybrid) went to Apply Myself (on-site commitment + pay menu below the floor).
+- 2026-12-19 10:35Z (Saturday overnight): the machine restarted at 09:29Z and 10:29Z (each check-in), killing the Greenhouse
+  stretch started at 09:12Z (~100 boards read, results lost); its restart read 16 boards (767-782) before a 429 at 09:32Z.
+  Next stretch from board 783 after 11:30Z, started INSIDE the 11:29Z check-in and watched in-turn until it ends; the
+  Consensys KYC PM and Recorded Future DRP PM Greenhouse lookups (Jobicy leads) go first in that turn. Workday: lennar.wd1
+  and talentmanagementsolution.wd3 (Computrition) answer HTTP 403 (each paused every tenant 1 h: 08:53Z, 10:34Z) -> never
+  look them up again; apply yourself. RBI's VP Engineering dates to 2026-06-05 (dropped). Raymond James x2 went to Apply
+  Myself (St. Petersburg on-site commitment + pay menu below the floor). Keep ONE Workday request per attempt overnight.
