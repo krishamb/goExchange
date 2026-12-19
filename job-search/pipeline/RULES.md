@@ -1319,3 +1319,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   role look hybrid). Peloton-style "Hybrid work from ... office" still counts.
 - 2026-12-18 Greenhouse sweep h1218j (20:18-22:46Z, 10 s apart, 1 worker) read 868 boards before the 429; next stretch starts at
   board 6 no earlier than ~00:43Z Dec 19. The Greenhouse bot (embed pages only, no boards-api) ran fine right after the 429.
+- 2026-12-19 05:16Z 9 PM PT routine (Friday Dec 18 PT): day count 25 (21 companies; Citi, Payoneer, Tekmetric and Gap x2 each).
+  Sent LEADERSHIP_LIST_2026-12-19_0516Z (54 exec, 69 director, 7 crypto, 46 lead) and ALL_ROLES_2026-12-19_0516Z (422 Apply
+  Myself rows found in 7 days, posted since 12-05; 113 older and 46 undated left out); rows marked sent. Workday leadership
+  search wdlead1219: Labcorp's tenant (labcorp.wd1) 429s on its first request twice in a row and each 429 pauses every Workday
+  tenant for 1 h, so it is in the wdlead1219 done list (skipped); resumed 04:59Z. Greenhouse stretch h1219b read boards
+  320-643 (429 04:54:45Z), next stretch after ~06:52Z from board 644. Code emails from Akamai's Oracle site (CX_1) and
+  Thomson Reuters' Workday never arrived while the bots waited: those roles are Apply Myself.
+- 2026-12-19: 61 one_click rows already on Dec 17-18 auto pages had no sent marker (pages built outside clickrun_ids.py);
+  they now carry sent = [page name]. 'sent' is always a list (rows.py mark-sent appends to it).
