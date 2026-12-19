@@ -1422,3 +1422,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   -> auto page ASHBY_AUTO_2026-12-19_1600Z (6). NewsBreak Founding Product Director (Greenhouse) submitted -> Saturday 9.
   Greenhouse stretch h1219g read 52 boards (1014-1065), 429 at ~16:14Z; next stretch from board 1066 after ~18:11Z (start it
   inside the 18:29Z check-in, kept open). Nasdaq Lead SWE (exchange, non-leadership, NY/Atlanta/Philadelphia/DC) left out.
+- 2026-12-19 ~12:45 PM PT: Greenhouse boards-api throttling got stricter through the day: stretches read 163, 68, 52, 61 and then
+  only 14 boards (h1219i, 20 s spacing, 429 at 20:24Z) before a 429. Slower spacing did not help; the limit looks like a long
+  window on our address, not a burst limit. Next stretch at least 4 h after the last 429 (not the usual 2 h), 10 s spacing.
+- 2026-12-19 ~1:20 PM PT: Cigna's Workday form asks "If you become employed by The Cigna Group, will you be engaged or involved
+  in any other business or employment other than with The Cigna Group?" The outside-business guard missed this wording and
+  the bot answered No; both Cigna forms were declined at review and listed for the applicant (Hyperion AI is theirs to
+  answer). tools/apply.py: the None guard (TEXT and CHOICE rules) now also covers "if you become employed / if hired ...
+  any other business or employment" and "will you be engaged / involved ... other business / employment".
+- Workday source question: a queue item's "src" containing "company-site" / "careers" makes the bot pick the employer's
+  careers-site option (Cigna offered only Agency / Career Site / Recruiter / Referred by Employee).
+- Jobvite bot recorded by record_bot.py (jv_batch_*.json); per-item "answers" fill pre-screen menus from saved facts
+  (Imagine Learning: start 2 weeks from offer, full-time, travel up to 25% -> "Up to 30%" band, minimum base $250K band).

@@ -21120,13 +21120,15 @@
     "2026-10-08",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience)",
     "Sr. Manager, Data Analytics \u2013 Experimentation & Product Analytics",
-    "Sr Product Manager - Digital eCommerce & Emerging Experiences"
+    "Sr Product Manager - Digital eCommerce & Emerging Experiences",
+    "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)"
    ],
    "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration"
   },
@@ -27068,10 +27070,11 @@
     "2026-11-03",
     "2026-12-19"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Software Development Director",
-    "Sr. Software Development Engineer - Energy & Commodities"
+    "Sr. Software Development Engineer - Energy & Commodities",
+    "Staff Software Development Engineer - Energy & Commodities"
    ]
   },
   "pixar": {
