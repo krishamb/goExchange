@@ -73093,52 +73093,56 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Workday",
   "title": "Senior Manager, Forward Deployed Engineering - Data Cloud",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Manager--Forward-Deployed-Engineering_JR-0111288",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-15; SF Bay Area (USA, CA, Pleasanton / USA, CA, Pleasanton); pay up to $314K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-15; SF Bay Area (USA, CA, Pleasanton / USA, CA, Pleasanton); pay up to $314K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): The Workday bot could not create an account or sign in on Workday's own careers site. Apply directly there.",
   "id": "2e90384b5d5b",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Fiserv",
   "title": "VP, Product Management, A.I. Solutions",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/VP--Product-Management--AI-Solutions_R-10380468",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; SF Bay Area (Sunnyvale, California / Sunnyvale, California); pay up to $402K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; SF Bay Area (Sunnyvale, California / Sunnyvale, California); pay up to $402K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): Workday bot filled the whole form and saved a draft; it stopped at one question only you can answer: have you ever worked for a company that is a Fiserv or First Data client? Answer it on Fiserv's Candidate Home and submit.",
   "id": "d8e1cdcc48ab",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Thomson Reuters",
   "title": "Vice President, Product Management - Government",
   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Vice-President--Product-Management---Government_JREQ205659",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York (leadership) (United States of America, New York, New York / United States of America, Frisco, Texas / U); pay up to $409K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York (leadership) (United States of America, New York, New York / United States of America, Frisco, Texas / U); pay up to $409K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): Thomson Reuters' Workday sent no account-verification email, so the bot could not sign in. Verify the account (use 'resend verification') on Thomson Reuters' careers site, then apply.",
   "id": "d03954d3620a",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Thomson Reuters",
   "title": "Lead Inference Engineer",
   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Lead-Senior-Inference-Engineer_JREQ205578-2",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; remote (US) (United States of America, Eagan, Minnesota / United States of America, Frisco, Texas / Uni); pay up to $237K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; remote (US) (United States of America, Eagan, Minnesota / United States of America, Frisco, Texas / Uni); pay up to $237K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): Thomson Reuters' Workday sent no account-verification email, so the bot could not sign in. Verify the account (use 'resend verification') on Thomson Reuters' careers site, then apply.",
   "id": "42be05c57336",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
   "route": "bot_hold",
@@ -73165,28 +73169,30 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Sr. Director, Product Management - Capital Markets & Analytics",
   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Director--Product-Management---Capital-Markets---Analytics_R1007969-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York (leadership) (McLean, VA / Cambridge, MA / Richmond, VA / New York, NY / 4 Locations); pay up to $336K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York (leadership) (McLean, VA / Cambridge, MA / Richmond, VA / New York, NY / 4 Locations); pay up to $336K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): Workday bot saved a draft; it stopped at one question only you can answer: do you have a second job, outside business, advisory or board role you will keep while at Capital One? Answer it on Capital One's Candidate Home and submit.",
   "id": "dfab6406700d",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Capital One",
   "title": "Sr. Staff Data Engineer (Remote -Eligible)",
   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Staff-Data-Engineer--Remote--Eligible-_R1002715-1",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; remote (US) (McLean, VA / US Remote / Richmond, VA / New York, NY / 4 Locations); pay up to $392K; Workday (bot). Source: workday leadership search wdlead1219.",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; remote (US) (McLean, VA / US Remote / Richmond, VA / New York, NY / 4 Locations); pay up to $392K; Workday (bot). Source: workday leadership search wdlead1219. | Apply Myself (2026-12-19): Workday bot saved a draft; it stopped at the same second-job / outside-business question as the Sr. Director role. Answer it on Capital One's Candidate Home and submit.",
   "id": "997c18f1ee43",
   "added": "2026-12-19T01:01:14Z",
-  "sent": []
+  "sent": [],
+  "updated": "2026-12-19T02:50:07Z"
  },
  {
   "route": "bot_hold",
@@ -73678,6 +73684,42 @@
   "note": "Posted 2026-12-19 (builtin); location as posted; 164500-258500.  Source: hourly 1219b builtin.",
   "id": "859f8953e518",
   "added": "2026-12-19T01:31:48Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Merakey",
+  "title": "Vice President, Data Management & Advanced Analytics",
+  "url": "https://builtin.com/job/vice-president-data-management-advanced-analytics/13788102",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219c builtin.",
+  "id": "565cef21fef8",
+  "added": "2026-12-19T02:34:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "The Depository Trust & Clearing Corporation (DTCC)",
+  "title": "Principal Software Engineer",
+  "url": "https://builtin.com/job/principal-software-engineer/13789804",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated. DTCC's Oracle form asks two questions only you can answer (part-time securities-industry work; any rescinded DTCC offer). Source: hourly 1219c builtin.",
+  "id": "697c96b05cad",
+  "added": "2026-12-19T02:34:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Veeam Software",
+  "title": "Senior Platform Engineer",
+  "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888443101",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; pay not stated.  Source: Greenhouse sweep h1219a.",
+  "id": "17d83462f9da",
+  "added": "2026-12-19T02:52:31Z",
   "sent": []
  }
 ]

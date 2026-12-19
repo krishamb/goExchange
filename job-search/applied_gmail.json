@@ -4778,16 +4778,19 @@
    "via": "workday-cloud",
    "dates": [
     "2026-12-04",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
    "roles": [
     "Public Cloud Services \u2013 Engineering Manager - SVP",
     "Applications Development Senior Group Manager (C15)",
     "Technology Lead, Financing and Securitization, Senior Vice President",
     "Director, Product Management \u2013 FX Payments",
-    "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director"
+    "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director",
+    "Product Manager (Payments) SVP, New York",
+    "Agentic Platform Engineering Lead"
    ],
-   "count": 5
+   "count": 7
   },
   "citizant": {
    "name": "Citizant",
@@ -5358,13 +5361,15 @@
    "dates": [
     "2026-10-08",
     "2026-10-20",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Data Engineer",
     "Staff Applied AI Engineer",
-    "Staff Software Engineer - PSA CX"
+    "Staff Software Engineer - PSA CX",
+    "Principal Product Manager, Payments"
    ],
    "note": "both Workday applications (2026-10-08 Senior Data Engineer, 2026-10-20 Staff Applied AI Engineer) answered Yes to \"Are you a customer or dealer associated with PSA, PCGS, WATA, or SGC?\" (rule bug, fixed 2026-10-20 in apply.py); the applicant may want to correct it with Collectors"
   },
@@ -9171,10 +9176,15 @@
   "gap": {
    "name": "Gap Inc.",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-18"
    ],
-   "count": 1,
-   "status": "rejected 2026-10-20 (Principal Engineer, Agent Platform; Sr. Director - AI & Agentic Platform Engineering)"
+   "count": 3,
+   "status": "rejected 2026-10-20 (Principal Engineer, Agent Platform; Sr. Director - AI & Agentic Platform Engineering)",
+   "roles": [
+    "Principal Software Engineer",
+    "Data Product Manager, Inventory Management/ Product to Market"
+   ]
   },
   "gapinc": {
    "name": "Gap Inc.",
@@ -21087,12 +21097,14 @@
    "dates": [
     "2026-10-08",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience)",
-    "Sr. Manager, Data Analytics \u2013 Experimentation & Product Analytics"
+    "Sr. Manager, Data Analytics \u2013 Experimentation & Product Analytics",
+    "Sr Product Manager - Digital eCommerce & Emerging Experiences"
    ],
    "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration"
   },
@@ -22843,16 +22855,18 @@
     "2026-10-05",
     "2026-11-09",
     "2026-11-25",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-18"
    ],
-   "count": 5,
+   "count": 6,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Software Engineer",
     "Staff Software Engineer, Connectors (DPSM)",
     "Tech Lead - Connector Framework",
-    "Staff Engineer, Graph & Graph APIs"
+    "Staff Engineer, Graph & Graph APIs",
+    "Senior Platform Engineer"
    ],
    "status": "rejected 2026-12-11 (Technical Lead Manager, Forward Deployed Engineering): Veeam email 11:19 AM PT, not moving forward | 2026-12-16 9:15 AM PT: rejected (Staff Software Engineer, Graph & Graph APIs): email | 2026-12-16 9:45 AM PT: rejected (Staff Software Engineer, Connectors (DPSM)): email; rejected 2026-12-17 (Senior Software Engineer, Connector Framework)",
    "rejected_roles": [
@@ -24177,9 +24191,10 @@
     "2026-12-07",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Principal Machine Learning Engineer, Agentic AI",
     "Senior Fullstack Engineer, Mortgage Fulfillment AI",
@@ -24188,7 +24203,8 @@
     "Senior Software Development Engineer",
     "Senior Software Development Engineer, Agentic Evals Team",
     "Senior Product Manager, Onboarding & Activation (Follow Up Boss)",
-    "Senior Product Manager"
+    "Senior Product Manager",
+    "Director, Engineering \u2013 Monetization (Agent & Broker)"
    ],
    "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
   },
@@ -35405,6 +35421,26 @@
     "Vice President of Engineering, Innovation Portfolio"
    ],
    "via": "Lever confirmation 2026-12-16 07:39Z (auto page; found by the ashfresh lane 2026-12-18)"
+  },
+  "dowjones": {
+   "name": "Dow Jones",
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Product"
+   ]
+  },
+  "slate": {
+   "name": "SLATE",
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1,
+   "roles": [
+    "Lead Software Engineer"
+   ]
   }
  }
 }
