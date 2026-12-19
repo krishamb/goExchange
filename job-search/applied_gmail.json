@@ -3838,12 +3838,14 @@
   "c3ai": {
    "name": "C3 AI",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Lead Software Engineer - Generative AI",
-    "Senior Software Engineer, Agentic AI Platform"
+    "Senior Software Engineer, Agentic AI Platform",
+    "Senior Product Manager - C3 Code"
    ],
    "status": "rejected 2026-10-19; rejected 2026-10-19; rejected 2026-10-22 (Senior Software Engineer, Agentic AI Platform) | 2026-12-15 9:27 AM PT: rejected (Senior Product Manager - C3 Code)",
    "rejected_roles": [
@@ -7495,12 +7497,14 @@
    "name": "Endor Labs",
    "dates": [
     "2026-10-16",
-    "2026-11-13"
+    "2026-11-13",
+    "2026-12-13"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Solutions Architect - West",
-    "Director of Engineering"
+    "Director of Engineering",
+    "Senior Product Manager - App Security"
    ],
    "status": "rejected 2026-11-25 ((role not named)): Greenhouse email 'Update on your application to Endor Labs': not moving forward"
   },
@@ -11644,7 +11648,14 @@
   "jazzxai": {
    "company": "JazzX AI",
    "first": "2026-10-07",
-   "via": "greenhouse-cloud"
+   "via": "greenhouse-cloud",
+   "roles": [
+    "Staff Forward Deployment Engineer"
+   ],
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1
   },
   "jdpower": {
    "name": "J.D. Power",
@@ -12768,13 +12779,15 @@
    "dates": [
     "2026-10-15",
     "2026-11-20",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-13"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Infrastructure Software Engineer",
     "Engineering Manager, Infrastructure Software",
-    "Senior Software Engineer"
+    "Senior Software Engineer",
+    "Product Manager, AI Infrastructure (Managed Services)"
    ],
    "status": "rejected 2026-11-25 (Engineering Manager, Infrastructure Software): Greenhouse email: not moving forward"
   },
@@ -14976,11 +14989,13 @@
   "nokia": {
    "name": "Nokia",
    "dates": [
-    "2026-10-09"
+    "2026-10-09",
+    "2026-12-19"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Sr. Principal Software Engineer"
+    "Sr. Principal Software Engineer",
+    "Staff AI/ML Engineer"
    ]
   },
   "nops": {
@@ -27593,11 +27608,13 @@
   "ethos": {
    "name": "Ethos",
    "dates": [
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-15"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Machine Learning Engineer"
+    "Staff Machine Learning Engineer",
+    "Senior Director, Product Management, Consumer (Bottom-Funnel)"
    ]
   },
   "feanixbiotechnologies": {
@@ -35511,6 +35528,16 @@
     "Senior Machine Learning Engineer"
    ],
    "status": " applied 2026-12-18 (Senior Machine Learning Engineer): Lever confirmation 11:06 PM PT (auto page);"
+  },
+  "unconventionalai": {
+   "name": "Unconventional AI",
+   "dates": [
+    "2026-12-13"
+   ],
+   "count": 1,
+   "roles": [
+    "Member of Technical Staff, Accelerator Runtime"
+   ]
   }
  }
 }
