@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797681472.2328029
+  "t": 1797689212.4950728
  },
  "remotive.com_last": {
   "at_ts": 1797669115.9424477
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797685072.2126784,
+  "until": 1797692812.4705763,
   "code": 429,
-  "at": "2026-12-19T11:57:52Z"
+  "at": "2026-12-19T14:06:52Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1664,10 +1664,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 946,
-  "read": 163,
+  "i": 1014,
+  "read": 68,
   "of": 1918,
-  "at": "2026-12-19T11:57:52Z"
+  "at": "2026-12-19T14:06:52Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
