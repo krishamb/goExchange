@@ -1382,3 +1382,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and talentmanagementsolution.wd3 (Computrition) answer HTTP 403 (each paused every tenant 1 h: 08:53Z, 10:34Z) -> never
   look them up again; apply yourself. RBI's VP Engineering dates to 2026-06-05 (dropped). Raymond James x2 went to Apply
   Myself (St. Petersburg on-site commitment + pay menu below the floor). Keep ONE Workday request per attempt overnight.
+- 2026-12-19 11:58Z: Greenhouse stretch h1219e (started inside the 11:29Z check-in, watched in-turn) read 163 boards
+  (783-945) before a 429; kept only Syllo's Senior PM (J.D.) (for litigators: left out). Next stretch from board 946 after
+  13:55Z: start it inside the 14:29Z check-in (daytime limit is higher). Walmart Senior SWE x2 (Sunnyvale) submitted via
+  one Workday search + the bot at 11:33-11:38Z; USDR Chief Technology & AI Officer (Breezy HR, remote, $263-278K,
+  published 2026-12-19) is on Apply Myself (no Breezy bot).
