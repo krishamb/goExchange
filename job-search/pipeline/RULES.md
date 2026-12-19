@@ -1406,3 +1406,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   concoursetech, kargo, lever dnb added). Fixes from the lanes: builtin.py no longer requests the 7 "?state=Florida" listings
   (builtin.com robots.txt disallows "*?state="); gates.allow now keeps the 10-per-company limit (applied + listed) in
   GATES_NO_CAP mode (GATES_LIMIT env, default 10), so sweeps and lanes stop listing at-limit companies.
+- 2026-12-19 15:31Z: Nokia Staff AI/ML Engineer (Oracle CX_1, Sunnyvale) submitted on the second try -> Saturday 5. The first
+  try (14:56Z) failed only because the Gmail search used a hand-computed after: timestamp (15:15Z instead of 14:55Z) and
+  missed the code that did arrive. ALWAYS compute after: values with `date -u +%s` (store them in a file), never by hand.
+  A 4-day Gmail check confirmed the earlier "verification email never arrived" cases (Akamai, Thomson Reuters, CCC, Phreesia)
+  were genuine. When printing bot result text, mask phone numbers as well as emails:
+  sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+/<email>/g; s/\+?1? ?\(?[0-9]{3}\)?[ .-]?[0-9]{3}[ .-]?[0-9]{4}/<phone>/g'
