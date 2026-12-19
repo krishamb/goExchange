@@ -72009,7 +72009,9 @@
   "note": "Posted 2026-12-13 (ashby); hybrid, Boston, New York or San Francisco (hybrid); $250,000 - $320,000. Re-posted 2026-12-13 (the earlier posting closed on Dec 14 and was never sent). Source: liweb lane 20261218d. Source: liweb lane 20261218d.",
   "id": "e3402aa371a2",
   "added": "2026-12-18T07:08:34Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_0027Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -72070,7 +72072,9 @@
   "note": "Posted 2026-12-17 (ashby); Hub-based (SF Bay Area), San Francisco, CA / New York, NY (hub-based: home or a hub office; must live within commuting distance of the SF or NYC hub); $245K - $300K + equity. Ashby datePosted 2026-12-17 (JSON-LD on the hosted posting page; Whatnot's posting API answers 404, its hosted board jobs.ashbyhq.com/whatnot lists 126 postings). Whatnot (live-shopping marketplace). Leads ML engineers and applied scientists in Applied AI, Whatnot's central ML org: content understanding, user modeling, retrieval and ranking for feeds / search / notifications / ads, plus Trust & Safety and fraud models; offline eval, shadow tests, online A/B. Asks 6+ years shipping ML systems to production incl. 2+ years managing ML engineers / applied scientists. Re-post of the Dec 8 listing (row with posting a2a47ab8, dropped as closed 2026-12-10, never sent); 0 prior Whatnot applications; gate ok. Source: ashdisc lane 20261218d (new Ashby boards).",
   "id": "d9ec86f09b94",
   "added": "2026-12-18T07:15:15Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_0027Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72932,7 +72936,9 @@
   "note": "Posted 2026-12-18 (ashby); location as posted; $175K \u2013 $205K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly 1218x.",
   "id": "8b87105ff69a",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_0027Z"
+  ]
  },
  {
   "route": "one_click",
@@ -72944,7 +72950,9 @@
   "note": "Posted 2026-12-18 (lever); location as posted; pay not stated.  Source: hourly 1218x.",
   "id": "f4314ee16344",
   "added": "2026-12-18T23:33:43Z",
-  "sent": []
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_0027Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -73020,6 +73028,68 @@
   "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1218x.",
   "id": "05bb8096bdee",
   "added": "2026-12-18T23:33:43Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "grailbio",
+  "title": "Staff Software Development Engineer - Enterprise AI Platform #5069",
+  "url": "https://jobs.lever.co/grailbio/25201ec9-8da2-447f-a006-abd4ffebe251",
+  "apply_url": "https://jobs.lever.co/grailbio/25201ec9-8da2-447f-a006-abd4ffebe251/apply",
+  "note": "Posted 2026-12-18 (lever); location as posted; pay not stated.  Source: hourly 1219a.",
+  "id": "d30317e61348",
+  "added": "2026-12-19T00:26:45Z",
+  "sent": [
+   "ASHBY_AUTO_2026-12-19_0027Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "ELLKAY",
+  "title": "Staff .NET Developer \u2013 Cloud-Native Interface",
+  "url": "https://builtin.com/job/staff-net-developer-cloud-native-interface/13785394",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219a.",
+  "id": "1f6b2c489e5d",
+  "added": "2026-12-19T00:26:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Trimble",
+  "title": "Software Architect",
+  "url": "https://builtin.com/job/software-architect/13784026",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 160900-221300.  Source: hourly 1219a.",
+  "id": "93dbbb523a0c",
+  "added": "2026-12-19T00:26:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "TrustLayer",
+  "title": "Senior Full-Stack Software Engineer - Remote",
+  "url": "https://builtin.com/job/senior-full-stack-software-engineer-remote/13784411",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); location as posted; pay not stated.  Source: hourly 1219a.",
+  "id": "dce7582aa8d5",
+  "added": "2026-12-19T00:26:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Workday",
+  "title": "Senior/Principal Product Manager - C1.ai",
+  "url": "https://www.builtinsf.com/job/senior-principal-product-manager-c1-ai/13784276",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 140600-252000.  Source: hourly 1219a.",
+  "id": "b44d6f7a26d1",
+  "added": "2026-12-19T00:26:45Z",
   "sent": []
  }
 ]
