@@ -9,10 +9,10 @@
   "at_ts": 1797701397.6435602
  },
  "myworkdayjobs.com": {
-  "until": 1797706009.1510928,
+  "until": 1797713820.7143395,
   "code": 429,
-  "at": "2026-12-19T17:46:49Z",
-  "host": "fis.wd5.myworkdayjobs.com"
+  "at": "2026-12-19T19:57:00Z",
+  "host": "zelis.wd115.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -859,10 +859,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797668782.5800116,
+  "until": 1797713767.0655732,
   "code": 429,
-  "at": "2026-12-19T07:26:22Z",
-  "note": "arch lane 20261219e: 429 on https://jobs.workable.com/api/v1/jobs?query=forward+deployed+engineer&location=United+States&day_range=7 (one-hour pause)"
+  "at": "2026-12-19T19:56:07Z",
+  "note": "refused the leadership lane 20261219g (wk_search.py)"
  },
  "jobs.gusto.com": {
   "until": 1797562482.587072,
@@ -1775,5 +1775,35 @@
   "code": 403,
   "at": "2026-12-19T14:15:28Z",
   "note": "builtin lane 20261219f: 403 on https://www.beonemedicines.com/careers/ (one-hour pause)"
+ },
+ "www.hsbc.com": {
+  "until": 1797712880.569276,
+  "code": 403,
+  "at": "2026-12-19T19:41:20Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "www.kpmguscareers.com": {
+  "until": 1797712881.0995293,
+  "code": 403,
+  "at": "2026-12-19T19:41:21Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "beacons.ai": {
+  "until": 1797713620.613849,
+  "code": 403,
+  "at": "2026-12-19T19:53:40Z",
+  "note": "ashlev lane 20261219g: 403 on https://beacons.ai/careers (one-hour pause)"
+ },
+ "careers.jabil.com": {
+  "until": 1797713913.3358037,
+  "code": 403,
+  "at": "2026-12-19T19:58:33Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "jobs.autonation.com": {
+  "until": 1797713913.8610559,
+  "code": 403,
+  "at": "2026-12-19T19:58:33Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
  }
 }

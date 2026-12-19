@@ -75612,5 +75612,41 @@
   "id": "4212b9e9d82d",
   "added": "2026-12-19T19:40:12Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "CAE USA Inc.",
+  "title": "Manager, Software Engineering",
+  "url": "https://cae.wd3.myworkdayjobs.com/career/job/Manager--Software-Engineering_124806-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Tampa, FL (on-site office / development lab; Florida counts in any mode); not stated. Engineering manager in CAE USA's Technology and Product Development group: leads developers building containerized cloud micro-service applications (full stack: React / Angular, Flask / Node / ASP.NET, PostgreSQL / MongoDB, Docker / Kubernetes, Kafka / RabbitMQ, geospatial data) for synthetic training environments, flight-training and mission-planning products; hiring, coaching, design standards; asks 5-8 yrs software engineering + 3+ yrs as an engineering manager. JUDGMENT CALLS for the main session: (1) defense work (company IR&D and Department of War projects; customer demos; travel up to 25%) and the posting requires eligibility for a DoD security clearance - not an active clearance (the applicant is a U.S. citizen, eligible, holds none); (2) the product domain includes flight-training simulators, but this team builds cloud / web software, not avionics or hardware. Leave it out if defense employers are out. Workday req 124806-1 on cae.wd3 (link from Dice's apply data; no Workday request made). Posted = Dice's date 2026-12-16T09:55Z; employer date unconfirmed (Dice re-dates re-posts; the -1 suffix can mark a re-posted requisition): check the Workday posting date before the bot runs. Found in this lane's Florida 7-day pass (Florida postings of Dec 12-16 were never read by a Dice lane). CAE: 0 prior applications. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261219g. Source: dice lane 20261219g.",
+  "id": "f1433040c635",
+  "added": "2026-12-19T19:59:48Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Clearwater Analytics",
+  "title": "Staff Software Development Engineer - Energy & Commodities",
+  "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Staff-Software-Development-Engineer--Energy---Commodities_R12512",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday); New York, NY (hybrid, 4 days a week in office; the posting says New York or London); $179,400 - $243,136. Staff developer on Clearwater's energy & commodities trading / risk product: system-level designs and technical roadmaps with the quantitative developers who build the pricing libraries, product managers and clients; 9+ yrs professional software development with significant production Python. Clearwater is an investment-accounting SaaS company, not a financial institution, so New York hybrid counts at this level (the same team's Sr. Software Development Engineer, R12511, was submitted today). Workday req R12512 (link read from the eFinancialCareers page id25096962 that Dice points to; no Workday request made). DATE: Dice / eFinancialCareers show 2026-12-19 (eFC allocation 07:07Z; they re-date Clearwater postings), but R12512 sits next to R12511, whose Workday posting date the main session read as 2026-12-17 at 14:36Z - check R12512's date before the bot. Second level of the same team as an application already sent today (gates: not the same role). New on Dice at 15:26Z Dec 19, after the morning lane's listing. Clearwater: 2 prior applications (Software Development Director; Sr. SDE Energy & Commodities). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice lane 20261219g. Source: dice lane 20261219g.",
+  "id": "026aaf012dfd",
+  "added": "2026-12-19T19:59:48Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday_myself",
+  "company": "Booking Holdings",
+  "title": "Senior Director Architecture Enterprise Applications & Financial Systems",
+  "url": "https://priceline.wd1.myworkdayjobs.com/BookingHoldings/job/Senior-Director-Architecture-Enterprise-Applications---Financial-Systems_R5961",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday_myself); hybrid, New York, NY (hybrid, 2 office days); $213,600 - $320,400. Your call: architecture leadership for Booking's finance enterprise applications and financial systems (SOX, financial core), which the business-systems rule normally leaves out, but you asked for enterprise-architect roles on Dec 19, so it is here for you to decide. Date is Dice's (2026-12-19); check it on the Workday page. Source: dice lane 20261219g. Source: dice lane 20261219g.",
+  "id": "5e94e5ce36d2",
+  "added": "2026-12-19T19:59:49Z",
+  "sent": []
  }
 ]
