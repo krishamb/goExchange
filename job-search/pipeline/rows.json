@@ -75563,5 +75563,41 @@
   "id": "41c83a18e8d3",
   "added": "2026-12-19T16:47:04Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "LawnStarter",
+  "title": "Lead Product Manager, New Customer Experience",
+  "url": "https://apply.workable.com/lawnstarter/j/E5306D30C0",
+  "apply_url": "",
+  "note": "Posting date not shown (workable); onsite, San Francisco, CA (also Austin / New York / Chicago / Seattle); $170,000 - $210,000. Date not confirmed: a VC job board lists it as new, but LawnStarter's job site refused the date check (429). Check the posting date before applying (in only if posted 2026-12-12 or later). Lead PM for the new-customer funnel; LawnStarter's other Lead PM postings were older. Source: vc lane 20261219f undated. Source: VC lane undated leads.",
+  "id": "2c57a8425a55",
+  "added": "2026-12-19T16:52:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "icims",
+  "company": "DocuSign",
+  "title": "Senior Data Platform Engineer",
+  "url": "https://uscareers-docusign.icims.com/jobs/34721/senior-data-platform-engineer/job",
+  "apply_url": "",
+  "note": "Posting date not shown (icims); remote, Remote (US); pay not stated. Date not confirmed: a VC job board lists it as new; DocuSign's site did not answer (504 / connection closed). Check the posting date before applying (in only if posted 2026-12-12 or later). iCIMS needs your own sign-in. Source: vc lane 20261219f undated. Source: VC lane undated leads.",
+  "id": "62770f362377",
+  "added": "2026-12-19T16:52:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "careerpuck",
+  "company": "Academia.edu",
+  "title": "Senior Software Engineer",
+  "url": "https://app.careerpuck.com/job-board/academia/job/fd6e2703-e7a2-4d9b-bdd9-1a67ad40a242",
+  "apply_url": "",
+  "note": "Posting date not shown (careerpuck); onsite, San Francisco, CA; $198,000 - $231,000. Date not confirmed: a VC job board lists it as new; the CareerPuck page shows no date. Check the posting date before applying (in only if posted 2026-12-12 or later). Source: vc lane 20261219f undated. Source: VC lane undated leads.",
+  "id": "c89da6bfe1ec",
+  "added": "2026-12-19T16:52:10Z",
+  "sent": []
  }
 ]

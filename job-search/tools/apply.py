@@ -737,7 +737,7 @@ CHOICE_RULES=[
  (r"^do you (have|hold|possess) an? master.?s degree", ["No","no"]),   # resume: B.E. Computer Science and Engineering only (10-15 Archer)
  (r"highly skilled with ai and ml frameworks|skilled (with|in) (ai|ml|machine learning)( and (ai|ml))? frameworks.{0,40}(pytorch|tensorflow)", ["Yes","yes"]),   # resume: language models with PyTorch/TensorFlow, open-model serving
  (r"eligible to work in the city/state/country in which this position is located", ["Yes","yes"]),
- (r"willing to travel,? what percentage|what percentage of (the )?time .{0,30}travel", ["Up to 25%","25%","Up to 25","10-25%"]),   # 10-15 Calix (applicant: travel up to 25%); ahead of the plain "willing to travel" Yes rule
+ (r"willing to travel,? what percentage|what percentage of (the )?time .{0,30}travel", ["Up to 25%","25%","Up to 25","10-25%","Up to 30% of the time","Up to 30%"]),   # 10-15 Calix (applicant: travel up to 25%); ahead of the plain "willing to travel" Yes rule
  (r"are you,? or are you related to,? a current customer,? supplier", ["No","no"]),   # 10-15 Calix
  (r"^what is your preferred language\W*$", ["English"]),   # 10-15 Ferguson
  (r"to the best of your knowledge,? are you related to or a close associate of someone", ["No","no"]),
