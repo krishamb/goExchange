@@ -4190,7 +4190,6 @@
   "scorecard",
   "fiddler-ai",
   "readme",
-  "orb",
   "dmodel",
   "beacons",
   "zed",
@@ -4269,7 +4268,9 @@
   "taekus",
   "passagehealth",
   "concoursetech",
-  "kargo"
+  "kargo",
+  "allpurpose",
+  "Merge Labs"
  ],
  "lever": [
   "1inch",
@@ -4790,7 +4791,8 @@
   "odin-dynamics",
   "crossfit",
   "clearcapital",
-  "dnb"
+  "dnb",
+  "hatchit"
  ],
  "ashby_hosted": [
   "evenup",

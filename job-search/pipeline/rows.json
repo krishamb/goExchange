@@ -75081,8 +75081,8 @@
   "company": "VAST Data",
   "title": "Senior Software Engineer - Data Acceleration",
   "url": "https://builtin.com/job/senior-software-engineer-data-acceleration/13796555",
-  "apply_url": "",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219g).",
+  "apply_url": "https://www.comeet.com/jobs/vastdata/43.001/senior-software-engineer---data-acceleration/69.B3C-81.605",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219g). | 2026-12-19: employer posting is on Comeet (link above), listed 'Remote - United States' (workplace field says Hybrid); Comeet shows no creation date, so check it.",
   "id": "4c5dfd52ae6d",
   "added": "2026-12-19T06:32:51Z",
   "sent": []
@@ -75647,6 +75647,54 @@
   "note": "Posted 2026-12-19 (workday_myself); hybrid, New York, NY (hybrid, 2 office days); $213,600 - $320,400. Your call: architecture leadership for Booking's finance enterprise applications and financial systems (SOX, financial core), which the business-systems rule normally leaves out, but you asked for enterprise-architect roles on Dec 19, so it is here for you to decide. Date is Dice's (2026-12-19); check it on the Workday page. Source: dice lane 20261219g. Source: dice lane 20261219g.",
   "id": "5e94e5ce36d2",
   "added": "2026-12-19T19:59:49Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "UnitedLex",
+  "title": "Sr. Manager, Data Engineering",
+  "url": "https://ekkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/30003461",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (oraclecloud); Remote (United States); $140,000 - $185,000 (plus annual performance bonus eligibility). Posted 2026-12-17 by UnitedLex's own Oracle Recruiting Cloud record (requisition 30003461, ExternalPostedStartDate 2026-12-17T16:49Z, PrimaryLocation United States; site CX on ekkk.fa.us6.oraclecloud.com). Oracle bot candidate, otherwise Apply Myself. Office of the CTO, reporting through the SVP Software Engineering and the CTO: owns the data-engineering roadmap, Azure Databricks batch/streaming pipelines, enterprise data architecture and BI/DW standards; leads data engineers and tech leads; 7+ years. Text says 'This is a remote position, and we welcome applicants from throughout the United States.' Built In card 13724354 (listed 2026-12-17), found on Built In's national senior data-analytics listing (not read by builtin.py). Source: builtin lane 20261219g. Source: builtin lane 20261219g. | Oracle bot 2026-12-19: filled everything except 'Full Name' at the end, a typed-name signature only you can give; open the link, sign and submit.",
+  "id": "052d2575ff27",
+  "added": "2026-12-19T20:19:42Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "ASML",
+  "title": "Senior Generative AI Engineer",
+  "url": "https://builtin.com/job/generative-ai-developer/13746968",
+  "apply_url": "",
+  "note": "Posting date not shown (other); hybrid, San Jose, CA (hybrid); $146,813 - $215,325. Date not confirmed: Built In dates it 2026-12-18, but ASML's own careers site search did not show the posting; check the date there before applying (in only if posted 2026-12-12 or later). Built In title 'Generative AI developer'. Source: builtin lane 20261219g undated. Source: builtin lane 20261219g.",
+  "id": "4be474406654",
+  "added": "2026-12-19T20:19:42Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cigna",
+  "title": "AI Decision Intelligence Product Director",
+  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/AI-Decision-Intelligence-Product-Director_26014865",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (Cigna's Phenom career site postedDate, requisition created 2026-12-07; source date - Workday not contacted) (workday); Remote, US (United States Work at Home); remote US counts; $161,900 - $269,800 + annual bonus + long-term incentive. Health insurer (The Cigna Group: Cigna Healthcare / Evernorth; insurer = financial institution, and remote US counts anyway). Director of AI product in the AI Innovation Office: manages a team of AI Product Builders (goals, coaching, performance), owns the Agentic Analytics product roadmap and delivery for the Executive Leadership Team incl. CEO Strategy Office work, sets agentic-analytics priorities with Pharmacy and Care leaders, makes investment and resource decisions across the AI product portfolio, shapes platform rollout with Technology / Enterprise Architecture. Asks: experience directly managing technical or product teams, taking AI / analytics / data products from discovery to production at scale, AI product and engineering fluency (agentic workflows; architecture, data-integration, model-quality, cost and governance trade-offs). Product leadership title (Director of Product - AI) is in scope. Cigna is not in wd_tenants.json (the main Workday search does not cover it). Phenom job page: https://jobs.thecignagroup.com/us/en/job/26014865. gates.allow OK (GATES_NO_CAP, 1 prior). Leadership lane 2026-12-19g (Cigna Phenom search API, a source no earlier lane read). Source: leadership lane 20261219g. Source: leadership lane 20261219g.",
+  "id": "d8cade4109e1",
+  "added": "2026-12-19T20:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Cigna",
+  "title": "AI Product Builder",
+  "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/AI-Product-Builder_26015319",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (Cigna's Phenom career site postedDate, requisition created 2026-12-16; source date - Workday not contacted) (workday); Remote, US (United States Work at Home); remote US counts; $154,800 - $258,000 + annual bonus. Not leadership (listed after the leadership row): builder on the same small AI-native R&D team (AI Innovation Office) as the Product Director row. Owns a workstream from problem framing to production, full-stack Python / TypeScript, APIs, data layer and UI, production LLM integrations with RAG and agents, AWS or Azure, may act as technical lead of a small pod; 8+ years in software / product / data engineering or AI/ML. Unleveled engineering title passes (pay max >= $200K and 6+ years asked); Cigna's one unleveled role. Phenom job page: https://jobs.thecignagroup.com/us/en/job/26015319. gates.allow OK (GATES_NO_CAP, 1 prior). Leadership lane 2026-12-19g (Cigna Phenom search API). Source: leadership lane 20261219g. Source: leadership lane 20261219g.",
+  "id": "160d90120d84",
+  "added": "2026-12-19T20:20:58Z",
   "sent": []
  }
 ]

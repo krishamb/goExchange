@@ -1805,5 +1805,35 @@
   "code": 403,
   "at": "2026-12-19T19:58:33Z",
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "careers.progressive.com": {
+  "until": 1797714160.8071048,
+  "code": 403,
+  "at": "2026-12-19T20:02:40Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "cayuse.com": {
+  "until": 1797714194.9252064,
+  "code": 403,
+  "at": "2026-12-19T20:03:14Z",
+  "note": "builtin lane 20261219g: 403 on https://cayuse.com/careers (one-hour pause)"
+ },
+ "careers.statefarm.com": {
+  "until": 1797714355.3497636,
+  "code": 401,
+  "at": "2026-12-19T20:05:55Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+ },
+ "www.cantor.com": {
+  "until": 1797715001.5097737,
+  "code": 403,
+  "at": "2026-12-19T20:16:41Z",
+  "note": "refused the leadership lane 20261219g (careers page ATS check)"
+ },
+ "careers.emblemhealth.com": {
+  "until": 1797715064.1701336,
+  "code": 403,
+  "at": "2026-12-19T20:17:44Z",
+  "note": "refused the leadership lane 20261219g (probe_ph.py)"
  }
 }
