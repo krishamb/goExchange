@@ -2846,8 +2846,8 @@
  "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Commercial-Systems-Data-Migration-Lead_JREQ205067": {
   "company": "Thomson Reuters",
   "title": "Director, Commercial Systems Data Migration Lead",
-  "at": "2026-12-19T01:01:14Z",
-  "why": "business systems data migration (corporate IT rule)"
+  "at": "2026-12-19T16:47:04Z",
+  "why": "corporate IT / business-systems data migration leadership"
  },
  "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Senior-Engineering-Manager--OFI---Commercial-Software_JR-202625742": {
   "company": "General Motors",
@@ -3334,5 +3334,11 @@
   "title": "Director, Solution Architecture - Core Applications & AI Platforms",
   "at": "2026-12-19T14:36:20Z",
   "why": "ERP / order-management solution architecture (corporate IT business-systems architect, out per the architect lane rules)"
+ },
+ "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Principal-Failure-Analysis-Engineer_2605737": {
+  "company": "Marvell",
+  "title": "Principal Failure Analysis Engineer",
+  "at": "2026-12-19T16:47:04Z",
+  "why": "semiconductor hardware failure analysis"
  }
 }
