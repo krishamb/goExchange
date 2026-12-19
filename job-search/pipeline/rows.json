@@ -52744,18 +52744,19 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "oracle",
   "company": "BNY",
   "title": "Vice President, Product",
   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83489",
   "apply_url": "",
-  "note": "Posted 2026-11-30 (oracle); New York, NY (workplace type Hybrid); not stated. Posted 2026-11-30. Bank: New York hybrid at VP level (VP is BNY's corporate title, mid-senior). 5+ years asked. BNY ledger: 1. Oracle Recruiting Cloud public CE API (keyword search, newest first; employer PostedDate); the Oracle Recruiting Cloud bot (tools/apply_oraclecloud.py) can submit these. Product lane 2026-12-13a. Source: product+leadership lane 20261213a. | Oracle bot 2026-12-13: stopped, resume upload did not confirm; attach resume yourself",
+  "note": "Posted 2026-11-30 (oracle); New York, NY (workplace type Hybrid); not stated. Posted 2026-11-30. Bank: New York hybrid at VP level (VP is BNY's corporate title, mid-senior). 5+ years asked. BNY ledger: 1. Oracle Recruiting Cloud public CE API (keyword search, newest first; employer PostedDate); the Oracle Recruiting Cloud bot (tools/apply_oraclecloud.py) can submit these. Product lane 2026-12-13a. Source: product+leadership lane 20261213a. | Oracle bot 2026-12-13: stopped, resume upload did not confirm; attach resume yourself | Dropped: bank VP title = individual-contributor senior-developer role in New York (applicant 2026-12-18: 'VP level in investment bank means that you are a senior developer'; New York bank non-leadership roles are out)",
   "id": "2cffd1eccac0",
   "added": "2026-12-13T08:17:13Z",
   "sent": [
    "2026-12-14T05:03:28Z"
-  ]
+  ],
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "apply_myself",
@@ -53624,13 +53625,13 @@
   "posted": "2026-12-11"
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "other",
   "company": "New York Life",
   "title": "CORPORATE VICE PRESIDENT, Product Manager - Entitlements & Visibility",
   "url": "https://jobs.newyorklife.com/job/New-York-CORPORATE-VICE-PRESIDENT%2C-Product-Manager-Entitlements-&-Visibility-NY-10001/1456925400/",
   "apply_url": "",
-  "note": "Employer posting: https://jobs.newyorklife.com/job/New-York-CORPORATE-VICE-PRESIDENT%2C-Product-Manager-Entitlements-&-Visibility-NY-10001/1456925400/ (Posted 2026-12-08 (employer); New York, NY 10001; hybrid; $160,000 - $228,500 + discretionary bonus). Listing that led here: https://builtin.com/job/corporate-vice-president-product-manager-entitlements-visibility/13005196. | Posted 2026-12-09 (builtin); New York, New York (hybrid); $160,000 - $228,500. Posted 2026-12-09 (Built In). Built In card 13005196 (hybrid product-management expert-leader listing (14-day)). Corporate Vice President (VP-level) product manager for entitlements & visibility capabilities; New York hybrid 3 days/week; insurer - NY hybrid allowed at VP level. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope).",
+  "note": "Employer posting: https://jobs.newyorklife.com/job/New-York-CORPORATE-VICE-PRESIDENT%2C-Product-Manager-Entitlements-&-Visibility-NY-10001/1456925400/ (Posted 2026-12-08 (employer); New York, NY 10001; hybrid; $160,000 - $228,500 + discretionary bonus). Listing that led here: https://builtin.com/job/corporate-vice-president-product-manager-entitlements-visibility/13005196. | Posted 2026-12-09 (builtin); New York, New York (hybrid); $160,000 - $228,500. Posted 2026-12-09 (Built In). Built In card 13005196 (hybrid product-management expert-leader listing (14-day)). Corporate Vice President (VP-level) product manager for entitlements & visibility capabilities; New York hybrid 3 days/week; insurer - NY hybrid allowed at VP level. Posted date is Built In's (employer posting not opened). Source: builtin lane 20261213a (product roles in scope). | Dropped: VP-titled role with listed pay under $250K (applicant's VP pay rule, 2026-12-18)",
   "id": "715ac2c9e03f",
   "added": "2026-12-13T08:50:09Z",
   "sent": [
@@ -53642,7 +53643,8 @@
    "2026-12-19T05:16:28Z"
   ],
   "listing_url": "https://builtin.com/job/corporate-vice-president-product-manager-entitlements-visibility/13005196",
-  "posted": "2026-12-08"
+  "posted": "2026-12-08",
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "apply_myself",
@@ -58058,13 +58060,13 @@
   "posted": "2026-12-09"
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "other",
   "company": "Sumitomo Mitsui Financial Group (SMBC)",
   "title": "Senior Java Developer - Vice President",
   "url": "https://careers.smbcgroup.com/smbc/job/New-York-Senior-Java-Developer-Vice-President-NY-10172/1457192600/",
   "apply_url": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Java_Developer_-_Vice_President.id25073994",
-  "note": "Employer posting: https://careers.smbcgroup.com/smbc/job/New-York-Senior-Java-Developer-Vice-President-NY-10172/1457192600/ (Posted 2026-12-09 (employer); New York, NY 10172; hybrid; $166,000 - $205,000). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Java_Developer_-_Vice_President.id25073994. | Posted 2026-12-11 (efinancialcareers); New York, NY (hybrid: 'SMBC's employees participate in a Hybrid workforce model'; live within commuting distance); $166,000 - $205,000. Posted 2026-12-11 (Dice / eFinancialCareers date). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP-titled senior Java developer, Front Office Fixed Income Technology (trading systems with traders / quants); leads design discussions and mentors; years not stated. A bank: the brief allows New York hybrid at VP level. SMBC's own posting not resolved. The cloud bot's investment-bank guard stops New York bank roles, so this is an Apply Myself row. Dice listing: https://www.dice.com/job-detail/8c7ec30d-25d3-4b44-b8ea-d01b0d594adb Sumitomo Mitsui Financial Group (SMBC) before this file: 0 applied + 0 listed. Source: dice lane 20261213b.",
+  "note": "Employer posting: https://careers.smbcgroup.com/smbc/job/New-York-Senior-Java-Developer-Vice-President-NY-10172/1457192600/ (Posted 2026-12-09 (employer); New York, NY 10172; hybrid; $166,000 - $205,000). Listing that led here: https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Java_Developer_-_Vice_President.id25073994. | Posted 2026-12-11 (efinancialcareers); New York, NY (hybrid: 'SMBC's employees participate in a Hybrid workforce model'; live within commuting distance); $166,000 - $205,000. Posted 2026-12-11 (Dice / eFinancialCareers date). eFinancialCareers-fed Dice card (Dice typed the account 'Recruiter', so dice.py's recruiter-account rule had dropped it; restored by hand): the url is the eFinancialCareers job page, whose Apply leads to the employer (its Apply button is a tracking link, not followed). VP-titled senior Java developer, Front Office Fixed Income Technology (trading systems with traders / quants); leads design discussions and mentors; years not stated. A bank: the brief allows New York hybrid at VP level. SMBC's own posting not resolved. The cloud bot's investment-bank guard stops New York bank roles, so this is an Apply Myself row. Dice listing: https://www.dice.com/job-detail/8c7ec30d-25d3-4b44-b8ea-d01b0d594adb Sumitomo Mitsui Financial Group (SMBC) before this file: 0 applied + 0 listed. Source: dice lane 20261213b. | Dropped: bank VP title = individual-contributor senior-developer role in New York (applicant 2026-12-18: 'VP level in investment bank means that you are a senior developer'; New York bank non-leadership roles are out)",
   "id": "e6a7955c96e3",
   "added": "2026-12-13T19:39:01Z",
   "sent": [
@@ -58076,7 +58078,8 @@
    "2026-12-19T05:16:28Z"
   ],
   "listing_url": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Java_Developer_-_Vice_President.id25073994",
-  "posted": "2026-12-09"
+  "posted": "2026-12-09",
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "bot_hold",
@@ -58537,13 +58540,13 @@
   "dropped": "2026-12-17T07:42:25Z: bank VP-titled product role in New York (IC title at a financial firm; NY non-leadership out)"
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "phenom",
   "company": "New York Life",
   "title": "CORPORATE VICE PRESIDENT, Product Manager - Alerts & Notifications",
   "url": "https://careers.newyorklife.com/careers/job/45945639-corporate-vice-president-product-manager-alerts-notifications-new-york-new-york-united-states",
   "apply_url": "",
-  "note": "Posted 2026-12-08 (phenom); New York, NY (hybrid: 3 days/week); $160,000 - $228,500. Posted 2026-12-08 (datePosted on the NYL page). Insurer at VP level, NY hybrid (allowed). Strategic Horizontal Capabilities platform product (Built In lane has NYL's Entitlements & Visibility CVP; different role). Source: product lane 20261213b.",
+  "note": "Posted 2026-12-08 (phenom); New York, NY (hybrid: 3 days/week); $160,000 - $228,500. Posted 2026-12-08 (datePosted on the NYL page). Insurer at VP level, NY hybrid (allowed). Strategic Horizontal Capabilities platform product (Built In lane has NYL's Entitlements & Visibility CVP; different role). Source: product lane 20261213b. | Dropped: VP-titled role with listed pay under $250K (applicant's VP pay rule, 2026-12-18)",
   "id": "171e6dfe5da0",
   "added": "2026-12-13T19:55:22Z",
   "sent": [
@@ -58553,7 +58556,8 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "apply_myself",
@@ -59940,13 +59944,13 @@
   ]
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "other",
   "company": "New York Life",
   "title": "Corporate Vice President, Field Supervision and Standards Product Manager",
   "url": "https://careers.newyorklife.com/careers/job/45998759",
   "apply_url": "",
-  "note": "Employer posting: https://careers.newyorklife.com/careers/job/45998759 (Posted 2026-12-09 (employer); New York, NY; hybrid; $160,000 - $228,500 (Built In; not re-read on the employer page)). Listing that led here: https://www.builtinnyc.com/job/corporate-vice-president-field-supervision-and-standards-product-manager/13164560. | Posted 2026-12-11 (builtin); New York, NY (hybrid, 3 days per week in office); $160,000 - $228,500. Posted 2026-12-11 (Built In; New York Life requisition 95541). Built In card 13164560. Product manager (Corporate Vice President title) in New York Life's Field Experience value stream: product strategy, design and enhancement of the digital platforms agents, advisors and field supervisors use to meet supervisory and compliance requirements; NY hybrid 3 days a week; $160K-$228.5K. Insurer: New York hybrid is allowed at VP level. harvest.py's title rule dropped it for 'Field' (here the agent force, not field sales): rescued by hand. Employer ATS not identified. Employer posting not confirmed; Built In re-dates older postings (this run 34 of 43 Built In cards checked against an employer board had employer dates before 2026-11-29), so confirm the employer's date when applying. Source: builtin + startups lanes 20261214a.",
+  "note": "Employer posting: https://careers.newyorklife.com/careers/job/45998759 (Posted 2026-12-09 (employer); New York, NY; hybrid; $160,000 - $228,500 (Built In; not re-read on the employer page)). Listing that led here: https://www.builtinnyc.com/job/corporate-vice-president-field-supervision-and-standards-product-manager/13164560. | Posted 2026-12-11 (builtin); New York, NY (hybrid, 3 days per week in office); $160,000 - $228,500. Posted 2026-12-11 (Built In; New York Life requisition 95541). Built In card 13164560. Product manager (Corporate Vice President title) in New York Life's Field Experience value stream: product strategy, design and enhancement of the digital platforms agents, advisors and field supervisors use to meet supervisory and compliance requirements; NY hybrid 3 days a week; $160K-$228.5K. Insurer: New York hybrid is allowed at VP level. harvest.py's title rule dropped it for 'Field' (here the agent force, not field sales): rescued by hand. Employer ATS not identified. Employer posting not confirmed; Built In re-dates older postings (this run 34 of 43 Built In cards checked against an employer board had employer dates before 2026-11-29), so confirm the employer's date when applying. Source: builtin + startups lanes 20261214a. | Dropped: VP-titled role with listed pay under $250K (applicant's VP pay rule, 2026-12-18)",
   "id": "6564759238ce",
   "added": "2026-12-14T02:21:00Z",
   "sent": [
@@ -59958,7 +59962,8 @@
    "2026-12-19T05:16:28Z"
   ],
   "listing_url": "https://www.builtinnyc.com/job/corporate-vice-president-field-supervision-and-standards-product-manager/13164560",
-  "posted": "2026-12-09"
+  "posted": "2026-12-09",
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "apply_myself",
@@ -60380,13 +60385,13 @@
   "dropped": true
  },
  {
-  "route": "apply_myself",
+  "route": "dropped",
   "ats": "oracle",
   "company": "BNY",
   "title": "Vice President, POM Technical Product Management",
   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/83704",
   "apply_url": "",
-  "note": "Posted 2026-12-09 (oracle); New York, NY - hybrid (posting: 4 days in office per week); not stated. oracle. Posted 2026-12-09 (BNY's own Oracle careers posting). Platforms Operating Model (POM) technical product management (applied AI platform). Posting says 'located in New York, NY (4 days in office per week)'. The gate treats it as the same role as BNY 'Vice President, POM Product Management' (requisition 83747, New York hybrid per BNY's workplace type, posted 2026-12-08), which is the alternative if this one is filled. Source: fintech lane 20261214a.",
+  "note": "Posted 2026-12-09 (oracle); New York, NY - hybrid (posting: 4 days in office per week); not stated. oracle. Posted 2026-12-09 (BNY's own Oracle careers posting). Platforms Operating Model (POM) technical product management (applied AI platform). Posting says 'located in New York, NY (4 days in office per week)'. The gate treats it as the same role as BNY 'Vice President, POM Product Management' (requisition 83747, New York hybrid per BNY's workplace type, posted 2026-12-08), which is the alternative if this one is filled. Source: fintech lane 20261214a. | Dropped: bank VP title = individual-contributor senior-developer role in New York (applicant 2026-12-18: 'VP level in investment bank means that you are a senior developer'; New York bank non-leadership roles are out)",
   "id": "02c82c68c9e4",
   "added": "2026-12-14T02:29:57Z",
   "sent": [
@@ -60396,7 +60401,8 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "2026-12-19T06:58:43Z"
  },
  {
   "route": "bot_hold",
@@ -74801,5 +74807,29 @@
   "sent": [
    "ASHBY_AUTO_2026-12-19_0655Z"
   ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Bombora",
+  "title": "VP Engineering",
+  "url": "https://ats.rippling.com/bombora-inc/jobs",
+  "apply_url": "",
+  "note": "Posting date not shown (rippling); New York / Reno / remote US; $260K-$320K. Found by the New York leadership lane (Dec 19); posting date not confirmed (Rippling was paused); reports to the CTO; remote US is one of its locations. Check the posting date on Bombora's Rippling board, then apply. Source: nylead lane 20261219b (undated).",
+  "id": "8635ba2aa14a",
+  "added": "2026-12-19T06:58:51Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "Verneek",
+  "title": "Head of Technology",
+  "url": "https://apply.workable.com/verneek/j/F656F44903/",
+  "apply_url": "",
+  "note": "Posting date not shown (workable); New York (on-site); pay not stated. Found by the New York leadership lane (Dec 19); posting date not confirmed (Workable was paused). New York leadership counts on-site. Check the posting date, then apply. Source: nylead lane 20261219b (undated).",
+  "id": "14cc84bfeaeb",
+  "added": "2026-12-19T06:58:51Z",
+  "sent": []
  }
 ]
