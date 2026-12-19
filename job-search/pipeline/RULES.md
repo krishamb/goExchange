@@ -1399,3 +1399,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   convicted, as the exclusion and catch-all rules already state), and the OFAC rule now skips healthcare-program labels.
   No earlier submitted report had either problem. Stanford Sr AI Architect -> Apply Myself (essays). Clearwater Sr SDE
   (NY hybrid, fintech SaaS) submitted -> Saturday 4.
+- 2026-12-19 ~15:05Z (Saturday lanes): dice 8 rows (Clearwater submitted; Stanford essays -> Apply Myself; GSK x2 "why GSK",
+  Cadence outside-business + MS, Jonas 403 tenant, Broward undated -> Apply Myself; Deckers ERP architect left out; Netflix
+  Senior EM dropped: Netflix was already at 10), leadership 1 (Plaid EM, NYC hybrid, one_click: Plaid's 10th), builtin 1
+  (Nokia Staff AI/ML, Oracle code never arrived -> Apply Myself), ashlev 0 (rutter + sainapse moved to "ashby_hosted";
+  concoursetech, kargo, lever dnb added). Fixes from the lanes: builtin.py no longer requests the 7 "?state=Florida" listings
+  (builtin.com robots.txt disallows "*?state="); gates.allow now keeps the 10-per-company limit (applied + listed) in
+  GATES_NO_CAP mode (GATES_LIMIT env, default 10), so sweeps and lanes stop listing at-limit companies.

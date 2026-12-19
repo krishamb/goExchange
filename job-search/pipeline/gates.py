@@ -11,6 +11,7 @@ import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 JS = os.path.dirname(HERE)
 CAP = 3
+LIMIT_PER_COMPANY = int(os.environ.get("GATES_LIMIT", "10"))   # 2026-12-19: applied + listed roles per company (applicant: 10 per company)
 QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
@@ -220,7 +221,13 @@ def allow(company, title, url="", extra=()):
     q_block = [x for x in q if not (not x.get("sent") and isinstance(x.get("dropped"), str) and re.search(r"(^|: )closed\b|closed on the employer|no longer on the employer", x["dropped"]))]
     if any(same_role(title, x.get("title")) for x in q_block): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
-    if os.environ.get("GATES_NO_CAP"): return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
+    if os.environ.get("GATES_NO_CAP"):
+        # 2026-12-19 (builtin lane): the no-cap mode still keeps the applicant's 10-per-company limit (applicant 2026-12: "10 applications
+        # per company per 45 days", applied + listed); the ledger count covers confirmations whose role title was not parsed
+        _live = [x for x in q if not x.get("dropped")]
+        _n = max(len(set(p["roles"])), int(p["count"] or 0))
+        if _n + len(_live) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n} applied + {len(_live)} listed; {LIMIT_PER_COMPANY} per company)"
+        return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
     q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
     n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed

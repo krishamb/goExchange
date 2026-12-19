@@ -3309,7 +3309,6 @@
   "provable",
   "resend",
   "runetech",
-  "rutter",
   "skymavis",
   "slingshotai",
   "snackpass",
@@ -4172,7 +4171,6 @@
   "remedyrobotics",
   "vessl-ai",
   "pi-security",
-  "sainapse",
   "security-level-5",
   "harbor",
   "asari.ai",
@@ -4269,7 +4267,9 @@
   "skypilot",
   "novita-ai",
   "taekus",
-  "passagehealth"
+  "passagehealth",
+  "concoursetech",
+  "kargo"
  ],
  "lever": [
   "1inch",
@@ -4789,12 +4789,15 @@
   "layup",
   "odin-dynamics",
   "crossfit",
-  "clearcapital"
+  "clearcapital",
+  "dnb"
  ],
  "ashby_hosted": [
   "evenup",
   "chainlink-labs",
   "Lime",
-  "whatnot"
+  "whatnot",
+  "rutter",
+  "sainapse"
  ]
 }

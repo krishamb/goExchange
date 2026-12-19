@@ -75282,10 +75282,11 @@
   "title": "Senior Engineering Manager - Open Connect Foundation Infrastructure & Security",
   "url": "https://explore.jobs.netflix.net/careers/job/790320138918",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (eightfold); Remote (US); $548,000 - $1,000,000. Leads Open Connect's small senior Core OS & Platform Security team: the Linux / FreeBSD operating system and platform on Netflix's CDN edge appliances (performance and efficiency across OS, hardware and application layers; CI/CD, release engineering and qualification pipelines; platform security from secure boot up). BORDERLINE: hardware-adjacent (firmware, BMC, BIOS/UEFI, FPGA in the stack); the leadweb lane (12-19a) left it out on that ground. Kept here because it is an engineering-leadership role over systems software, not a hardware, firmware-only or security-only role; main session may drop it. Employer date: Netflix job API t_create 2026-12-16 (req JR44143; the leadweb lane's saved copy, no new request); Dice listed it 2026-12-18T22:04Z. Netflix: 2 applied roles, 7 open rows (under the 10 limit). Apply on Netflix's careers site (no bot). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice + leadership lanes 20261219f.",
+  "note": "Posted 2026-12-16 (eightfold); Remote (US); $548,000 - $1,000,000. Leads Open Connect's small senior Core OS & Platform Security team: the Linux / FreeBSD operating system and platform on Netflix's CDN edge appliances (performance and efficiency across OS, hardware and application layers; CI/CD, release engineering and qualification pipelines; platform security from secure boot up). BORDERLINE: hardware-adjacent (firmware, BMC, BIOS/UEFI, FPGA in the stack); the leadweb lane (12-19a) left it out on that ground. Kept here because it is an engineering-leadership role over systems software, not a hardware, firmware-only or security-only role; main session may drop it. Employer date: Netflix job API t_create 2026-12-16 (req JR44143; the leadweb lane's saved copy, no new request); Dice listed it 2026-12-18T22:04Z. Netflix: 2 applied roles, 7 open rows (under the 10 limit). Apply on Netflix's careers site (no bot). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice + leadership lanes 20261219f. | Dropped 2026-12-19T14:56:04Z: Netflix was already at the 10-per-company limit (3 applied + 7 listed) before this role.",
   "id": "de5c1f4539a8",
   "added": "2026-12-19T14:36:21Z",
-  "sent": []
+  "sent": [],
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -75381,6 +75382,18 @@
   "note": "Posting date not shown (infor); on-site, Fort Lauderdale, FL; pay not stated. Undated: Dice lists it 2026-12-18 but Broward's Infor CloudSuite page (req 36754) could not be read without a session, so check the posting date (on or after 2026-12-12) before applying. AI architect in Broward Health's IT organization; 7 years asked. Dice: https://www.dice.com/job-detail/36568fdb-d847-4c30-89c9-d08752c5be06 Source: dice lane 20261219f (undated).",
   "id": "c8838449fd50",
   "added": "2026-12-19T14:36:36Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Nokia",
+  "title": "Staff AI/ML Engineer",
+  "url": "https://jobs.nokia.com/en/sites/CX_1/job/43152",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (oraclecloud); On-site: Sunnyvale, CA (Bay Area) or Dallas, TX (Nokia's record: workplace Onsite, primary Dallas, other work location Sunnyvale; Built In shows it as remote); not stated. Posted 2026-12-18 by Nokia's own Oracle Recruiting Cloud record (requisition 43152, ExternalPostedStartDate 2026-12-18T23:20Z; site CX_1 on fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com - Oracle bot candidate, otherwise Apply Myself). Wavefront team, Optical Modules Group: design / validate / operate ML models on manufacturing, engineering and test data (yield, product performance, quality) for PIC / ASIC / pluggable optics. FLAG: ML applied to hardware-manufacturing data - the applicant may read it as a hardware-domain role. Built In card 13797962 (listed 2026-12-19, shown as remote). Found by an extra builtin-lane pass over Built In listings builtin.py does not read (remote dev-engineering, all levels). Oracle Recruiting Cloud (Nokia CX_1) posted 2026-12-18; on-site Sunnyvale or Dallas (Built In says remote); ML on optical-module manufacturing and test data. Source: builtin lane 20261219f. | Apply Myself (2026-12-19T15:01:42Z): Nokia's Oracle site sends a one-time code by email, and it never reached Gmail while the bot waited (as with Akamai's). Apply on jobs.nokia.com (job 43152); Sunnyvale on-site option.",
+  "id": "b6834f9c5401",
+  "added": "2026-12-19T14:56:05Z",
   "sent": []
  }
 ]

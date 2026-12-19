@@ -26,11 +26,8 @@ PATHS = (sys.argv[2].split(",") if len(sys.argv) > 2 else
           "https://builtin.com/jobs/remote/product-management/senior", "https://builtin.com/jobs/remote/product-management/expert-leader",
           "https://www.builtinsf.com/jobs/product-management/senior", "https://www.builtinsf.com/jobs/product-management/expert-leader",
           "https://www.builtinnyc.com/jobs/hybrid/product-management/senior", "https://www.builtinnyc.com/jobs/product-management/expert-leader",   # 2026-12-18: NY leadership counts in any work mode, so the all-mode leader list (it includes hybrid)
-          # 2026-12-18 applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Built In national search filtered to Florida
-          "https://builtin.com/jobs/dev-engineering/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/dev-engineering/senior?state=Florida&country=USA",
-          "https://builtin.com/jobs/product-management/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/product-management/senior?state=Florida&country=USA",
-          "https://builtin.com/jobs/ai-machine-learning/expert-leader?state=Florida&country=USA", "https://builtin.com/jobs/ai-machine-learning/senior?state=Florida&country=USA",
-          "https://builtin.com/jobs/data-analytics/expert-leader?state=Florida&country=USA"])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
+          # 2026-12-19: the 7 Florida listings ("?state=Florida") were removed: builtin.com robots.txt disallows "*?state=" (Florida roles still arrive via remote / national listings and other sources)
+          ])   # 2026-12-10 applicant: "Aggressively keep applying all SF Roles, Senior Roles"   # 2026-12-10: applicant rule (Dec 9-10) - New York HYBRID roles count (robots.txt allows /jobs/<category>/<level>?daysSinceUpdated=..&page=..)
 MAXPAGES = int(os.environ.get("BI_PAGES", "3"))
 DAYS = os.environ.get("BI_DAYS", "1")   # "0" = widest window: daysSinceUpdated=30 (2026-12-03: robots.txt disallows "*?page=", so pages always carry daysSinceUpdated first)
 LEAD = re.compile(r"\b(chief product|cpo|cto|chief (technology|technical|ai|artificial intelligence|architect\w*)\b|head of|vp|v\.p\.|vice president|svp|evp|director|engineering manager|manager,? (of )?(\w+ ){0,2}engineering|engineering lead(er)?)\b", re.I) if os.environ.get("BI_LEAD") else None   # leadership-only sweep
