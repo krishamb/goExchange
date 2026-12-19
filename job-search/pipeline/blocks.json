@@ -6,7 +6,7 @@
   "at_ts": 1797669115.9424477
  },
  "jobicy.com_last": {
-  "at_ts": 1797676198.0039856
+  "at_ts": 1797690588.5703342
  },
  "myworkdayjobs.com": {
   "until": 1797679811.6275682,
@@ -1769,5 +1769,11 @@
   "code": 403,
   "at": "2026-12-19T06:50:11Z",
   "note": "hc15 lane 20261219d: 403 on https://revolutpeople.com/flok-health/public/careers/ (one-hour pause)"
+ },
+ "www.beonemedicines.com": {
+  "until": 1797693328.1482885,
+  "code": 403,
+  "at": "2026-12-19T14:15:28Z",
+  "note": "builtin lane 20261219f: 403 on https://www.beonemedicines.com/careers/ (one-hour pause)"
  }
 }
