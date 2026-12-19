@@ -9217,7 +9217,10 @@
     "Senior Machine Learning Operations Engineer",
     "Senior Product Manager, Payment Foundations"
    ],
-   "status": "closed 2026-10-29 (Staff Software Engineer (Developer Experience)): Greenhouse notice: the position has been filled, so not moving forward for this role; encouraged to apply to other openi"
+   "status": "rejected 2026-12-19 (Senior Machine Learning Operations Engineer): Garner Health email 1:00 PM PT, not moving forward",
+   "rejected_roles": [
+    "Senior Machine Learning Operations Engineer"
+   ]
   },
   "gather": {
    "company": "gather",
@@ -12726,9 +12729,10 @@
     "Senior Director, Product, Ads",
     "Senior Product Manager, Ads Platform"
    ],
-   "status": "rejected 2026-11-07 (VP, Infrastructure Engineering): Greenhouse email: not the right match (decline; applies only to this role) | 2026-12-15 3:39 PM PT: closed (Director, AI Platforms): Life360 email, position filled",
+   "status": "rejected 2026-12-19 (Staff Data Engineer, Data Platform Core (AI Native)): Life360 email 12:30 PM PT, position filled",
    "rejected_roles": [
-    "Director, AI Platforms"
+    "Director, AI Platforms",
+    "Staff Data Engineer, Data Platform Core (AI Native)"
    ]
   },
   "lifebonder": {
@@ -32988,6 +32992,10 @@
    ],
    "count": 1,
    "roles": [
+    "Staff Product Manager, Growth"
+   ],
+   "status": "rejected 2026-12-19 (Staff Product Manager, Growth): Sprout Social email 1:00 PM PT, not moving forward",
+   "rejected_roles": [
     "Staff Product Manager, Growth"
    ]
   },

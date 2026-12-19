@@ -72856,12 +72856,13 @@
   "title": "Chief Technology Officer",
   "url": "https://www.indeed.com/viewjob?jk=1b03284c058f0b39",
   "apply_url": "",
-  "note": "Posted 2026-12-14 (indeed); Miami, FL; $227,000 - $298,000 a year (Indeed). Date from an Indeed alert: 'Just posted' in the CTO-in-United-States alert of 2026-12-14 06:06Z. Indeed dates can be re-dates; no employer date checked. Florida counts in any work mode (applicant, 2026-12-17). FirmPilot makes an AI marketing platform for law firms. The Indeed snippet describes executive leadership of technology strategy and operations and the technology team, overseeing security and cloud. Employer board: Greenhouse 'firmpilotailawfirmmarketing'. The 12-14c leadership lane found it through web search. It is NOT in boards.json, and the job id is not resolved: no greenhouse.io requests tonight, and the shared web-search budget ran out. Reading that one board would move this role to the Greenhouse bot. Caution: the same job-description text reappeared on Indeed on 12-17 under 'Iron Forge Development' and 'Funders App'. Those two are held as likely copies, so confirm this role on FirmPilot's own board before applying. gates.allow OK (0 prior). Source: alerts lane 1218d (Indeed job alert). Source: alerts lane 20261218d (job-alert emails). | 2026-12-18T09:44:07Z FirmPilot's Greenhouse board (firmpilotailawfirmmarketing) lists only a BDR role; the CTO is not there - apply from Indeed or FirmPilot's site.",
+  "note": "Posted 2026-12-14 (indeed); Miami, FL; $227,000 - $298,000 a year (Indeed). Date from an Indeed alert: 'Just posted' in the CTO-in-United-States alert of 2026-12-14 06:06Z. Indeed dates can be re-dates; no employer date checked. Florida counts in any work mode (applicant, 2026-12-17). FirmPilot makes an AI marketing platform for law firms. The Indeed snippet describes executive leadership of technology strategy and operations and the technology team, overseeing security and cloud. Employer board: Greenhouse 'firmpilotailawfirmmarketing'. The 12-14c leadership lane found it through web search. It is NOT in boards.json, and the job id is not resolved: no greenhouse.io requests tonight, and the shared web-search budget ran out. Reading that one board would move this role to the Greenhouse bot. Caution: the same job-description text reappeared on Indeed on 12-17 under 'Iron Forge Development' and 'Funders App'. Those two are held as likely copies, so confirm this role on FirmPilot's own board before applying. gates.allow OK (0 prior). Source: alerts lane 1218d (Indeed job alert). Source: alerts lane 20261218d (job-alert emails). | 2026-12-18T09:44:07Z FirmPilot's Greenhouse board (firmpilotailawfirmmarketing) lists only a BDR role; the CTO is not there - apply from Indeed or FirmPilot's site. | 2026-12-19: dropped: Indeed removed FirmPilot's CTO posting and sent a 'use caution' safety notice.",
   "id": "d5b7868fe28a",
   "added": "2026-12-18T07:09:15Z",
   "sent": [
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "2026-12-19T21:30:04Z"
  },
  {
   "route": "apply_myself",
