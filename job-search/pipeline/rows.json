@@ -74891,10 +74891,11 @@
   "title": "Senior Software Engineer",
   "url": "https://builtin.com/job/senior-software-engineer/13793722",
   "apply_url": "",
-  "note": "Posted 2026-12-19 (builtin); location as posted; 102400-192000.  Source: Built In (hourly bi1219f).",
+  "note": "Posted 2026-12-19 (builtin); location as posted; 102400-192000.  Source: Built In (hourly bi1219f). | 2026-12-19: dropped: Genworth's posting (REQ-260470) is 'Senior Software Engineer - COBOL', remote only for Eastern / Central time-zone states (California excluded).",
   "id": "e6617f4996b9",
   "added": "2026-12-19T05:30:01Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-19T21:23:39Z"
  },
  {
   "route": "dropped",
@@ -75695,6 +75696,18 @@
   "note": "Posted 2026-12-17 (Cigna's Phenom career site postedDate, requisition created 2026-12-16; source date - Workday not contacted) (workday); Remote, US (United States Work at Home); remote US counts; $154,800 - $258,000 + annual bonus. Not leadership (listed after the leadership row): builder on the same small AI-native R&D team (AI Innovation Office) as the Product Director row. Owns a workstream from problem framing to production, full-stack Python / TypeScript, APIs, data layer and UI, production LLM integrations with RAG and agents, AWS or Azure, may act as technical lead of a small pod; 8+ years in software / product / data engineering or AI/ML. Unleveled engineering title passes (pay max >= $200K and 6+ years asked); Cigna's one unleveled role. Phenom job page: https://jobs.thecignagroup.com/us/en/job/26015319. gates.allow OK (GATES_NO_CAP, 1 prior). Leadership lane 2026-12-19g (Cigna Phenom search API). Source: leadership lane 20261219g. Source: leadership lane 20261219g. | Workday bot 2026-12-19: everything is filled and saved in your Cigna Workday account except one question only you can answer: 'If you become employed by The Cigna Group, will you be engaged or involved in any other business or employment?' (Hyperion AI). Answer it on Cigna's Workday and submit.",
   "id": "160d90120d84",
   "added": "2026-12-19T20:20:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday_myself",
+  "company": "Tokyo Electron",
+  "title": "Sr. Manager of AI Engineering: Agentic Knowledge Store",
+  "url": "https://builtin.com/job/sr-manager-ai-engineering-agentic-knowledge-store/13587463",
+  "apply_url": "",
+  "note": "Posting date not shown (workday_myself); hybrid, San Jose, CA (hybrid, 3 days in office); pay not stated. Date not confirmed: Built In dates it 2026-12-15; Tokyo Electron's US Workday site (tel.wd3) could not be found for the bot. People manager in TEL's Silicon Valley AI lab: LLM / multi-modal knowledge store, retrieval, anti-hallucination; 7-10 years. Check the date on TEL's careers page (in only if posted 2026-12-12 or later). Source: builtin lane 20261219g undated. Source: builtin lane 20261219g.",
+  "id": "6b2aed0f2b4a",
+  "added": "2026-12-19T21:23:40Z",
   "sent": []
  }
 ]
