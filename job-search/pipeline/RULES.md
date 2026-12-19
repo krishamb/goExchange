@@ -1416,3 +1416,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   backfill run double-counted six companies already recorded under another ledger key (c3/c3ai, endor/endorlabs,
   lightning/lightningai, ethos/ethoslife, jazzx/jazzxai, unconventional/unconventionalai): the ledger was restored to
   commit 24392f4 and only Nokia re-recorded. Run record_bot.py with a short window (the hours since the last run) only.
+- 2026-12-19 ~16:20Z: vc lane (12 rows) routed: FIS x3 (Jacksonville FL, Workday) submitted; simPRO PM (Miami) -> Apply Myself
+  (typed-name acknowledgement; TYPED_SIGN_Q now also matches "type your full name as acknowledgement / to confirm"); CrowdStrike
+  -> Apply Myself (account); One Inc (UKG) and Invoca (Kula) -> Apply Myself; ClassDojo, Norm Ai, Daisy, Palantir + Distyl, Plaid
+  -> auto page ASHBY_AUTO_2026-12-19_1600Z (6). NewsBreak Founding Product Director (Greenhouse) submitted -> Saturday 9.
+  Greenhouse stretch h1219g read 52 boards (1014-1065), 429 at ~16:14Z; next stretch from board 1066 after ~18:11Z (start it
+  inside the 18:29Z check-in, kept open). Nasdaq Lead SWE (exchange, non-leadership, NY/Atlanta/Philadelphia/DC) left out.

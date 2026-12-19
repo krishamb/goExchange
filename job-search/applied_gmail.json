@@ -14716,9 +14716,10 @@
     "2026-12-03",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-19"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Staff Machine Learning Engineer, Recommendation & AI Platform",
     "Senior Recommendation Engineer",
@@ -14727,7 +14728,8 @@
     "Senior Product Manager, Short Drama Monetization",
     "Founding Product Director, NDot AI",
     "Senior AI Agent Engineer",
-    "Staff AI Agent Product Manager"
+    "Staff AI Agent Product Manager",
+    "Founding Product Director, L4M"
    ],
    "rejected_roles": [
     "Senior Product Manager, Short Drama Monetization",
