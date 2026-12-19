@@ -17945,6 +17945,10 @@
    "count": 1,
    "roles": [
     "Senior AI Platform Specialist Solution Architect"
+   ],
+   "status": "rejected 2026-12-18 (Senior AI Platform Specialist Solution Architect): Red Hat Workday email 9:41 PM PT, moving forward with other candidates; ",
+   "rejected_roles": [
+    "Senior AI Platform Specialist Solution Architect"
    ]
   },
   "redpandadata": {
@@ -35481,6 +35485,17 @@
     "Head of Data & AI"
    ],
    "status": " applied 2026-12-18 (Head of Data & AI): UKG / UltiPro confirmation email 10:11 PM PT (applicant applied);"
+  },
+  "clearcapital": {
+   "name": "Clear Capital",
+   "dates": [
+    "2026-12-18"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Machine Learning Engineer"
+   ],
+   "status": " applied 2026-12-18 (Senior Machine Learning Engineer): Lever confirmation 11:06 PM PT (auto page);"
   }
  }
 }

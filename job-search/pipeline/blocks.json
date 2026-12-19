@@ -6,7 +6,7 @@
   "at_ts": 1797643699.6787767
  },
  "jobicy.com_last": {
-  "at_ts": 1797651000.6452024
+  "at_ts": 1797665250.5336535
  },
  "myworkdayjobs.com": {
   "until": 1797656313.2738235,
@@ -415,10 +415,10 @@
   "note": "refused the leadership lane 20261217g (lanefetch json)"
  },
  "careers.bankofamerica.com": {
-  "until": 1797626135.0265462,
+  "until": 1797668846.2518942,
   "code": 403,
-  "at": "2026-12-18T19:35:35Z",
-  "note": "leadership lane 20261218e: 403 on a careers.bankofamerica.com job-detail page (one-hour pause)"
+  "at": "2026-12-19T07:27:26Z",
+  "note": "arch lane 20261219e: 403 on https://careers.bankofamerica.com/services/jobssearchservlet?keywords=architect&start=0&rows=50&search=getAllJobs (one-hour pause)"
  },
  "1password.com": {
   "until": 1797155724.2436395,
@@ -859,10 +859,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797665159.914428,
+  "until": 1797668782.5800116,
   "code": 429,
-  "at": "2026-12-19T06:25:59Z",
-  "note": "nylead lane 20261219b: 429 on https://jobs.workable.com/api/v1/jobs?query=head+of+engineering&location=New+York%2C+New+York%2C+United+States&day_range=14 (one-hour pause)"
+  "at": "2026-12-19T07:26:22Z",
+  "note": "arch lane 20261219e: 429 on https://jobs.workable.com/api/v1/jobs?query=forward+deployed+engineer&location=United+States&day_range=7 (one-hour pause)"
  },
  "jobs.gusto.com": {
   "until": 1797562482.587072,
