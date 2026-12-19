@@ -3256,5 +3256,29 @@
   "title": "Senior HPC Developer - RDMA Networking",
   "at": "2026-12-19T06:50:23Z",
   "why": "low-level RDMA / NIC / DPU networking next to hardware (drivers / hardware rule) (co21 lane)"
+ },
+ "https://job-boards.greenhouse.io/dragos/jobs/5492948008": {
+  "company": "Dragos",
+  "title": "Staff Software Engineer - Binary Analysis",
+  "at": "2026-12-19T07:17:39Z",
+  "why": "binary analysis / reverse engineering (security-only) (Greenhouse sweep h1219c)"
+ },
+ "https://job-boards.greenhouse.io/muonspace/jobs/5331460007": {
+  "company": "Muon Space",
+  "title": "Mission Architect",
+  "at": "2026-12-19T07:17:39Z",
+  "why": "satellite mission architecture (space systems / hardware) (Greenhouse sweep h1219c)"
+ },
+ "https://job-boards.greenhouse.io/muonspace/jobs/5331409007": {
+  "company": "Muon Space",
+  "title": "Mission Architect - Commercial",
+  "at": "2026-12-19T07:17:39Z",
+  "why": "satellite mission architecture (space systems / hardware) (Greenhouse sweep h1219c)"
+ },
+ "https://job-boards.greenhouse.io/motivity/jobs/4559256009": {
+  "company": "Motivity",
+  "title": "Senior Technical Product Manager",
+  "at": "2026-12-19T07:17:39Z",
+  "why": "customer-facing technical pre-sales role ('much like a sales engineer') (Greenhouse sweep h1219c)"
  }
 }

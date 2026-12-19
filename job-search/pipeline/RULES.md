@@ -1357,3 +1357,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Audit of 913 submitted applications (Dec 1-19) with work-authorization questions: 9 wrong (Okta x5, Corelight, LeoLabs - already
     flagged Dec 17 - plus Systems & Technology Research "Are you a Dual citizen?" Yes and Censys "citizenship outside the US?"
     "United States"); 904 right.
+- 2026-12-18 ~11:20 PM PT (applicant): "you are forgetting our Rule. Only Jobs that are 7 days old" -> POSTING WINDOW = 7 DAYS
+  (employer's own posting date on or after today - 7; replaces "Keep 14 days" of 2026-12-16). Changed: hourly Ashby/Lever sweep
+  (run_hourly_ae1.sh: harvest.py ... 7 ashby,lever, was 30), rows.py / rows_clickrun.py ROWS_POST_DAYS default 7, lead_list.py
+  default 7, lane briefs (BRIEF_20261218e.md, arch). Greenhouse stretches and Workday searches run with 7 from now on. 335 unsent
+  queued rows posted before 2026-12-12 were dropped (incl. applicant-named-list rows Clockwork, Sully.ai, Inscope - asked whether
+  named lists stay exempt); 38 undated rows kept with check-the-date notes. Clockwork's Greenhouse application was stopped before
+  submission (bot killed after Muon Space submitted).
+- 2026-12-19 citizenship audit agent (commit 72cdabb): 9 submitted applications carried a wrong work-authorization answer
+  (Okta x5 U.S.-person No, Corelight unrestricted-authorization No, LeoLabs clearance-eligible No, Systems & Technology Research
+  dual citizen Yes, Censys other-citizenship "United States"); see FLAGGED_APPLICATIONS.md. Bots and the Chrome userscript
+  (v2026.12.19.1, sent to the applicant) now answer: U.S. citizen, authorized Yes, sponsorship No.

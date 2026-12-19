@@ -14348,9 +14348,10 @@
     "2026-10-15",
     "2026-10-24",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-18"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Software Engineering Manager, Information Systems",
     "Senior Software Engineer, Information Systems",
@@ -14358,7 +14359,8 @@
     "Senior Software Engineer, Cloud Image/ML Compute Architecture",
     "Senior Software Engineer, Simulation Infrastructure",
     "Senior Software Engineer, Software Platform",
-    "Senior Software Engineer, Ground Station Platform"
+    "Senior Software Engineer, Ground Station Platform",
+    "Software Engineering Manager, Ground Stations Platform"
    ],
    "status": "rejected 2026-12-02 (Software Engineering Manager, Information Systems): Muon Space via Greenhouse 1:06 PM PT: moving forward with other candidates",
    "rejected": true

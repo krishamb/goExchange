@@ -203,7 +203,7 @@ def main():
             m = re.search(r"(?:/jobs/|gh_jid=|[?&]token=)(\d{5,})", (x.get("url") or "") + " " + (x.get("apply_url") or ""))
             return m.group(1) if m else None
         pick = [x for x in pick if _gid(x) not in _bot or _gid(x) is None]
-        post_days = float(os.environ.get("ROWS_POST_DAYS", "14")); post_cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - post_days * 86400))
+        post_days = float(os.environ.get("ROWS_POST_DAYS", "7")); post_cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - post_days * 86400))
         _kept, _old, _undated = [], [], []
         for x in pick:
             d, _src = posted(x)

@@ -9,7 +9,7 @@ roles. Contact-free (public posting facts only). Output in the scratchpad."""
 import os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import rows as R, gates as g
-days = float(sys.argv[1]) if len(sys.argv) > 1 else 14
+days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - days * 86400))
 EXEC = re.compile(r"(?i)\b(cto|chief|svp|evp|vp|vice president|head of|head,)\b|chief technology|chief product")
 DIR = re.compile(r"(?i)\b(senior director|sr\.? director|director|managing director)\b")
