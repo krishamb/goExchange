@@ -10892,6 +10892,10 @@
    "count": 1,
    "roles": [
     "Principal AI Infrastructure Engineer - Highrise AI"
+   ],
+   "status": "rejected 2026-12-19 (Principal AI Infrastructure Engineer, Highrise AI): Highrise email 11:26 AM PT, not moving forward",
+   "rejected_roles": [
+    "Principal AI Infrastructure Engineer - Highrise AI"
    ]
   },
   "hyatt": {
@@ -24220,9 +24224,10 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-16",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
-   "count": 9,
+   "count": 10,
    "roles": [
     "Principal Machine Learning Engineer, Agentic AI",
     "Senior Fullstack Engineer, Mortgage Fulfillment AI",
@@ -24232,7 +24237,8 @@
     "Senior Software Development Engineer, Agentic Evals Team",
     "Senior Product Manager, Onboarding & Activation (Follow Up Boss)",
     "Senior Product Manager",
-    "Director, Engineering \u2013 Monetization (Agent & Broker)"
+    "Director, Engineering \u2013 Monetization (Agent & Broker)",
+    "Principal Product Manager, Rental Listings"
    ],
    "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
   },
