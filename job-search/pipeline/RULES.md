@@ -1391,3 +1391,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   429 at 14:06:52Z; next stretch from board 1014 after 16:04Z (start it inside the 15:29Z check-in, kept open). Saturday daily
   lanes (ashlev, vc, builtin, dice, leadership) launched ~14:15Z with SC/lanes/BRIEF_20261219f.md (no Greenhouse / Workday
   requests by agents). Watershed PM energy management (NYC on-site, non-leadership) left out.
+- 2026-12-19 ~14:50Z (bot fixes, Stanford Health Care Workday form): (1) the TEXT rule for "address" fields matched essay prompts
+  ("Describe ... Please briefly address: ...") and typed the city into three short-answer questions: it now skips labels with
+  essay words (describe / explain / tell us / share / briefly / example / how / why) or 100+ characters. (2) An inverted
+  certification ("By selecting Yes, I certify that I am not excluded ... sanctioned from participation in any federal or state
+  healthcare program") matched the OFAC "sanction" rule and got "No": a new CHOICE rule answers Yes (he is not excluded or
+  convicted, as the exclusion and catch-all rules already state), and the OFAC rule now skips healthcare-program labels.
+  No earlier submitted report had either problem. Stanford Sr AI Architect -> Apply Myself (essays). Clearwater Sr SDE
+  (NY hybrid, fintech SaaS) submitted -> Saturday 4.

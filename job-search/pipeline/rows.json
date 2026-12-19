@@ -75274,5 +75274,113 @@
   "id": "cc9c6195a2cd",
   "added": "2026-12-19T11:33:53Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Netflix",
+  "title": "Senior Engineering Manager - Open Connect Foundation Infrastructure & Security",
+  "url": "https://explore.jobs.netflix.net/careers/job/790320138918",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (eightfold); Remote (US); $548,000 - $1,000,000. Leads Open Connect's small senior Core OS & Platform Security team: the Linux / FreeBSD operating system and platform on Netflix's CDN edge appliances (performance and efficiency across OS, hardware and application layers; CI/CD, release engineering and qualification pipelines; platform security from secure boot up). BORDERLINE: hardware-adjacent (firmware, BMC, BIOS/UEFI, FPGA in the stack); the leadweb lane (12-19a) left it out on that ground. Kept here because it is an engineering-leadership role over systems software, not a hardware, firmware-only or security-only role; main session may drop it. Employer date: Netflix job API t_create 2026-12-16 (req JR44143; the leadweb lane's saved copy, no new request); Dice listed it 2026-12-18T22:04Z. Netflix: 2 applied roles, 7 open rows (under the 10 limit). Apply on Netflix's careers site (no bot). Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice + leadership lanes 20261219f.",
+  "id": "de5c1f4539a8",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Stanford Health Care",
+  "title": "Sr AI Architect",
+  "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/Sr-AI-Architect_R2662579-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Palo Alto, CA (Dice: on-site; Bay Area); $91.68 - $121.48 per hour (full-time salaried scale; about $190,700 - $252,700 a year). Enterprise AI architect for Stanford Health Care: defines the organization's AI strategy, architecture principles, reference architectures and roadmap across clinical care, research, education and operations (GenAI / LLMs, agents, RAG, predictive models, governance); advisor to executives; 6+ yrs enterprise / solution / AI architecture. Fits the applicant's 2026-12-19 'Principal AI Architect .. Enterprise architect' note. Full-time day position whose pay is posted as an hourly scale (Stanford Health Care's format), not a contract rate. Workday req R2662579 on stanfordmedicine.wd115 (no Workday request made). Posted = Dice's date 2026-12-18T21:58Z; employer date unconfirmed (check the Workday posting date). Stanford Health Care: 0 applications. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Workday posting date 2026-12-17 (checked 14:35Z), Palo Alto (1830 Embarcadero). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:46:16Z): the Workday form has three short-answer questions only you can write (AI architecture direction you set, an AI solution you designed and shipped, responsible-AI considerations you handled). The bot also found: Stanford-group prior employment = Not Applicable; pay scale ($91.68-$121.48/h, about $191-253K) = Y; and the certification that you are not excluded from federal / state healthcare programs = Yes.",
+  "id": "d6627e73ce4c",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "GSK",
+  "title": "Staff AI/ML Engineer Foundation Models of Medicine",
+  "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Staff-AI-ML-Engineer-Foundation-Models-of-Medicine_453078",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $200,475 - $334,125. Staff engineer on GSK's 'Foundation Models of Medicine' simulation platform: composable mechanistic / agent-based / learned simulation components, integration contracts and developer-facing APIs in Python, cross-team technical leadership; BS+10 / MS+7 / PhD+6 yrs; biology background not required (an engineering role, not research science). Workday req 453078 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed, but reqs 453076-453078 are newer than GSK 452814 (Senior AI/ML Engineer - World Models, posted 2026-12-10). GSK's Workday form asked two 'why GSK' questions on 2026-12-14 (the applicant's to answer: the bot can save a draft). GSK: 0 applications, 2 open rows (Human Physiology Modeling, World Models). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page.",
+  "id": "1822255d87da",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Clearwater Analytics",
+  "title": "Sr. Software Development Engineer - Energy & Commodities",
+  "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Sr-Software-Development-Engineer---Energy---Commodities-_R12511",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); New York, NY (hybrid, 4 days a week in office); $156,400 - $210,841. Senior developer on Clearwater's energy & commodities trading / risk product (Python; works with the quant developers who build the pricing libraries, product managers and clients); 7+ yrs. Clearwater is an investment-accounting SaaS company, not a financial institution, so New York hybrid counts at this level. Workday req R12511 (link read from the eFinancialCareers page Dice points to; no Workday request made). DATE DOUBTFUL: Dice / eFinancialCareers show 2026-12-19, but they re-date Clearwater postings (its Senior TPM - ALM for Insurance, R12688, listed here 2026-12-13, came back on Dice dated 12-19) and R12511 is older than R12653 / R12688: check the Workday posting date and drop the row if it is before 2026-12-12. Clearwater: 1 applied role (Software Development Director), 3 open rows. Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Workday posting date 2026-12-17 (checked 14:36Z); New York hybrid, 4 office days; fintech SaaS (not a bank). Source: dice + leadership lanes 20261219f.",
+  "id": "caa352e0064a",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "GSK",
+  "title": "Senior AI/ML Engineer, Foundation Models of Medicine",
+  "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Senior-AI-ML-Engineer--Foundation-Models-of-Medicine_453076",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $160,050 - $266,750. Senior engineer on the same 'Foundation Models of Medicine' simulation platform as the Staff row (simulation / dynamic-system software, Python libraries and services, differentiable simulation and hybrid mechanistic / ML systems a plus); BS+8 / MS+5 / PhD+4 yrs. Workday req 453076 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed (req newer than 452814, posted 2026-12-10). Same GSK 'why GSK' form questions as the Staff row. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page.",
+  "id": "33a7ce5c997f",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Jonas Software",
+  "title": "Senior AI Product Engineer",
+  "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Senior-AI-Product-Engineer_R55996-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); Remote (US); not stated. Senior product engineer at Tracx (a Jonas Software business unit; transportation-management SaaS that calls itself AI-native): roadmap and AI features built spec-first with AI coding agents, the internal AI platform that turns a specification into a tested feature, plus the mobile app and customer statement-of-work development; TypeScript / AWS; 5+ yrs; reports to the Director of R&D. The Workday tenant talentmanagementsolution.wd3 answers automated requests with 403 (RULES 2026-12-19: apply yourself), so Apply Myself; no request made. Posted = Dice's date 2026-12-18T22:08Z; employer date unconfirmed. Jonas Software: 1 open row (a different Senior Software Engineer role, Dice 2026-11-30). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): This Workday site (talentmanagementsolution.wd3) refuses automated requests (HTTP 403), so apply on Jonas Software's careers page; check the posting date first.",
+  "id": "1de74ea41432",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Cadence Design Systems",
+  "title": "Lead Software Engineer",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer_R57607-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday); San Jose, CA (Dice: on-site; Bay Area); $119,000 - $221,000. R&D engineer on the multi-threaded, distributed physical-synthesis engine of Cadence's Innovus Implementation System (C/C++ on Linux, data structures / algorithms, timing analysis; reinforcement-learning / agentic-AI optimization a plus): EDA product software in C++, like the Cadence Lead EDA SWE row of 12-18. Minimum qualifications list an MS in EE / CS (PhD track a plus): applicant's call. Workday req R57607 on cadence.wd1 (no Workday request made). Posted = Dice's date 2026-12-19T04:06Z; employer date unconfirmed: R57607 sits between R57541 (listed 12-11) and R57621 (listed 12-13), so its first posting may be about 12-11 / 12-12 - check the Workday date. Cadence: 1 application in 45 days, 4 open rows. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): Cadence's Workday form asks about commitments to another organization (your outside business), which only you can answer, and the posting lists an MS as a minimum qualification; check the posting date (Dice: 2026-12-19, may be 12-11/12).",
+  "id": "3ea5750bc976",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Plaid",
+  "title": "Engineering Manager - Account Verification",
+  "url": "https://jobs.ashbyhq.com/plaid/4ecc8b0c-1e2c-4d25-90ac-5d3a516af078",
+  "apply_url": "https://jobs.ashbyhq.com/plaid/4ecc8b0c-1e2c-4d25-90ac-5d3a516af078/application",
+  "note": "Posted 2026-12-18 (Plaid's own Ashby publishedAt 2026-12-18T21:49Z, read from the saved hourly sweep a1219n_raw 13:31Z) (ashby); New York City Office, Hybrid (Ashby workplace type); New York hybrid counts at every level for a non-bank fintech; $216K - $329.4K + equity. Fintech (finance first at EM level). Tech-lead manager of Plaid's full-stack Account Verification team (Auth, Identity and Balance merged into one end-to-end product across Plaid Link, APIs, the Dashboard and backend services): owns people and technical direction, stays hands-on (architecture, code reviews, ships code), sets the technical strategy, hires and grows engineers, makes agentic AI development the team default. Asks 2+ years of engineering management and 8+ years of software engineering, full-stack (React/TypeScript plus backend services and APIs). Hidden from the hourly sweep: harvest.py's title rule drops the word 'Verification' (a team name, like Twilio Verify). Plaid: 9 applied (ledger count), 0 listed, so this would be its 10th (at the 10-per-company limit). Plaid is a fintech software company, not a bank / broker-dealer / exchange / asset manager, so New York hybrid counts at every level. gates.allow OK (GATES_NO_CAP, 8 prior roles). Leadership lane 2026-12-19f (offline re-screen, no requests). Source: dice + leadership lanes 20261219f.",
+  "id": "995eef63cc35",
+  "added": "2026-12-19T14:36:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "infor",
+  "company": "Broward Health",
+  "title": "Artificial Intelligence Architect-IT-BHC",
+  "url": "https://css-browardhealth-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%281000,36754,1%29.JobPostingDisplay?csk.JobBoard=EXTERNAL&csk.HROrganization=1000",
+  "apply_url": "",
+  "note": "Posting date not shown (infor); on-site, Fort Lauderdale, FL; pay not stated. Undated: Dice lists it 2026-12-18 but Broward's Infor CloudSuite page (req 36754) could not be read without a session, so check the posting date (on or after 2026-12-12) before applying. AI architect in Broward Health's IT organization; 7 years asked. Dice: https://www.dice.com/job-detail/36568fdb-d847-4c30-89c9-d08752c5be06 Source: dice lane 20261219f (undated).",
+  "id": "c8838449fd50",
+  "added": "2026-12-19T14:36:36Z",
+  "sent": []
  }
 ]

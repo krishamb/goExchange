@@ -27051,11 +27051,13 @@
   "clearwateranalytics": {
    "name": "Clearwater Analytics",
    "dates": [
-    "2026-11-03"
+    "2026-11-03",
+    "2026-12-19"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Software Development Director"
+    "Software Development Director",
+    "Sr. Software Development Engineer - Energy & Commodities"
    ]
   },
   "pixar": {
