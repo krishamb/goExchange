@@ -1368,3 +1368,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (Okta x5 U.S.-person No, Corelight unrestricted-authorization No, LeoLabs clearance-eligible No, Systems & Technology Research
   dual citizen Yes, Censys other-citizenship "United States"); see FLAGGED_APPLICATIONS.md. Bots and the Chrome userscript
   (v2026.12.19.1, sent to the applicant) now answer: U.S. citizen, authorized Yes, sponsorship No.
+- 2026-12-19 ~12:50 AM PT (bot fix, Raymond James Workday forms): the shared option filter (tools/apply.py mask_hear, used by the
+  Greenhouse, Workday, Oracle and Jobvite bots) now never picks (1) an in-progress / incomplete / expected degree ("Bachelor's - In
+  Progress" had been picked; his bachelor's is complete), (2) an option claiming he lives within commuting distance of an office the
+  question places outside the Bay Area, or (3) an option claiming he will relocate anywhere but New York City. Negated options
+  ("No, I do not ...") stay usable. The "desired annual compensation" menu rule no longer prefers "$220,000" (an old floor): a pay menu
+  without a $250K+ option is left for the applicant. No earlier submitted report had an in-progress degree. Raymond James x2
+  (St. Petersburg FL hybrid) went to Apply Myself (on-site commitment + pay menu below the floor).

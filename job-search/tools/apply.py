@@ -715,7 +715,7 @@ CHOICE_RULES=[
  (r"years of experience .{0,60}(formal )?people management|years .{0,40}direct reports", ["5+","10+","5+ years","10+ years","More than 5 years"]),   # Huron 2026-10-16: CTO / engineering leadership
  (r"years of experience .{0,40}designing solutions on microsoft azure", ["1","1 year","1-2","1-2 years"]),   # resume lists Azure among skills; no Azure-specific track record (conservative)
  (r"export control (laws|regulations).{0,60}(select|indicate) your (status|citizenship)|select your (status|citizenship status) from (one of )?the following", ["Citizen of the U.S.","U.S. Citizen","US Citizen","Citizen of the United States","United States citizen"]),   # Seekr 2026-10-16: US citizen
- (r"^what is your desired annual compensation\??\*?$", ["$250,000 - $325,000","$220,000","Yes"]),   # eClinical 2026-10-16: the form offers only Yes/No here
+ (r"^what is your desired annual compensation\??\*?$", ["$250,000 - $325,000","$250,001+","$250,001 +","$250,000+","$250,000 +","Yes"]),   # 2026-12-19 Raymond James: "$220,000" (an old floor) picked the "$210,001 - $220,000" bucket; a menu without a $250K+ option is left for the applicant   # eClinical 2026-10-16: the form offers only Yes/No here
  (r"currently based in any of (these|the following) countries|which of (these|the following) countries are you (currently )?based in", ["United States","United States of America","USA","US"]),   # Vercel 2026-10-16
  (r"base salary for this role is \$?(\d{3}),\d{3}\s*[-–]\s*\$?(2\d\d|3\d\d),\d{3}.{0,40}(align|match|meet)", ["Yes","yes"]),   # posted band reaches the applicant's $200K+ IC range
  (NO_EXP_DOMAIN.pattern, ["0 - 1 year","0-1 year","0-1 years","0 – 1 year","Less than 1 year","< 1 year","None","0"]),   # 10-15 Guardant: no diagnostic / medical-device / pharma years on his record (truthful lowest band)
@@ -1791,6 +1791,13 @@ def race_bad(t):
     if re.search(r"\basian\b",s): return False
     if re.search(r"\bnot\b|^\s*no\b|decline|wish|prefer|choose|rather|n/a|undisclosed|self.?identify",s): return False
     return bool(re.search(r"american indian|alaska|\bblack\b|african|hawaiian|pacific islander|\bwhite\b|caucasian|two or more|multi.?racial|\bmixed\b|middle eastern|north african|hispanic|latin[aoxe]|\bother\b",s))
+DEG_LBL=re.compile(r"\bdegree\b|\beducation\b|highest level",re.I)
+DEG_BAD=re.compile(r"in[- ]?progress|pursuing|incomplete|not (yet )?(complete|completed|finished)|currently enrolled|\bexpected\b|some college|no degree|unfinished|\battending\b",re.I)   # 2026-12-19 Raymond James: 'Bachelor's - In Progress' was picked (his B.E. was completed in 1995)
+COMMUTE_CLAIM=re.compile(r"\b(live|living|reside|residing|located|based)\b.{0,40}\b(commut\w*|nearby|near|local|close to|within \d+ ?(mi|miles|km|minutes))\b|\bcommutable distance\b|\blocal (candidate|resident)\b",re.I)
+BAY_LBL=re.compile(r"bay area|san francisco|\bsf\b|santa clara|san jos[e\u00e9]|sunnyvale|mountain view|palo alto|menlo park|redwood (city|shores)|san mateo|cupertino|milpitas|fremont|oakland|foster city|burlingame|campbell|los gatos|emeryville|berkeley|hayward|pleasanton|san carlos|belmont|san bruno|brisbane",re.I)   # the applicant lives in the South Bay
+RELOC_CLAIM=re.compile(r"\b(willing|open|able|plan(ning)?|happy|ready|prepared)\b.{0,20}\breloca\w*|\bwill relocate\b|\brelocating\b",re.I)
+NY_LBL=re.compile(r"new york|\bnyc\b|manhattan|brooklyn",re.I)
+CLAIM_NEG=re.compile(r"^\s*no\b|\bnot\b|\bunable\b|\bcannot\b|\bcan'?t\b|\bdon'?t\b|\bwould not\b|\bwon'?t\b",re.I)   # a negated option ('No, I do not live nearby') is never a claim
 def mask_hear(texts,label):
     """'How did you hear about us?': never pick an option that claims a referral, an event, a recruiter or LinkedIn.
     Location questions: never a 'Santa Clara' outside the US (Santa Clara, Villa Clara, Cuba)."""
@@ -1802,6 +1809,9 @@ def mask_hear(texts,label):
         elif t and CLEAR_LBL.search(label or "") and clearance_claim(t): t=""
         elif t and AUTH_LBL.search(label or "") and sponsor_claim(t): t=""
         elif t and STATUS_LBL.search(label or "") and status_claim(t): t=""   # 2026-12-18: never 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder' ... (U.S. citizen)
+        elif t and DEG_LBL.search(label or "") and DEG_BAD.search(t): t=""   # 2026-12-19: never an in-progress / incomplete degree (his bachelor's is complete)
+        elif t and COMMUTE_CLAIM.search(t) and not CLAIM_NEG.search(t) and not BAY_LBL.search(label or ""): t=""   # 2026-12-19 Raymond James (St. Petersburg FL): never claim to live within commuting distance of an office outside the Bay Area
+        elif t and RELOC_CLAIM.search(t) and not CLAIM_NEG.search(t) and not NY_LBL.search(label or ""): t=""   # he would relocate to New York City only (never claim it for another place)
         out.append(t)
     return out
 PREF_ALIASES={"united states":["United States of America","USA","U.S.","US"],"united states of america":["United States","USA","US"],"united kingdom":["UK","Great Britain"]}   # fallback only: menus that abbreviate the answer
