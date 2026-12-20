@@ -73414,13 +73414,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "SupplyHouse.com",
   "title": "Director of Enterprise AI Adoption",
   "url": "https://builtin.com/job/director-enterprise-ai-adoption/13762908",
   "apply_url": "https://job-boards.greenhouse.io/supplyhouse/jobs/6295981004",
-  "note": "Posted 2026-12-18 (builtin); Remote US (Built In: USA / Remote, Oregon); $212,413 - $318,620. Leads company-wide AI adoption (internal transformation rather than product engineering) - check the scope and remote states before applying. Built In dates it 2026-12-18; no employer board found. Source: hourly Built In bi1218o. Source: hourly bi1218o (Built In). | Remote only for people who live in (or relocate to) listed states: Arizona, Delaware, Florida, Georgia, Kentucky, Nevada, New Jersey, New York and others - California is not on the list, so this needs a move to e.g. New York or Florida. | 2026-12-20 builtin lane 20261220: Greenhouse job 6295981004 (first published 2026-12-18 per the saved sweep) -> Greenhouse bot.",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In: USA / Remote, Oregon); $212,413 - $318,620. Leads company-wide AI adoption (internal transformation rather than product engineering) - check the scope and remote states before applying. Built In dates it 2026-12-18; no employer board found. Source: hourly Built In bi1218o. Source: hourly bi1218o (Built In). | Remote only for people who live in (or relocate to) listed states: Arizona, Delaware, Florida, Georgia, Kentucky, Nevada, New Jersey, New York and others - California is not on the list, so this needs a move to e.g. New York or Florida. | 2026-12-20 builtin lane 20261220: Greenhouse job 6295981004 (first published 2026-12-18 per the saved sweep) -> Greenhouse bot. | 2026-12-20 20:58Z: bot NOT run - remote is limited to residents of listed states that exclude California (standing rule: such roles are out for the bots); left on Apply Myself for the applicant's call.",
   "id": "0a0bc018d507",
   "added": "2026-12-18T14:34:16Z",
   "sent": [
@@ -76084,24 +76084,24 @@
  },
  {
   "route": "apply_myself",
-  "ats": "eightfold",
+  "ats": "workday",
   "company": "Micron Technology",
   "title": "Staff/Principal Engineer, Agentic Solutions",
   "url": "https://www.dice.com/job-detail/70ec999e-15a2-4972-b14b-2a8531a11685",
-  "apply_url": "https://micron.eightfold.ai/careers/job?pid=46089497&domain=micron.com",
-  "note": "Posted 2026-12-18 (eightfold); San Jose, CA (Dice: on-site; Bay Area); $136,000 - $290,000. Employer date confirmed: Micron's Eightfold job page JSON-LD datePosted 2026-12-18 (req JR120483); Dice 2026-12-20T16:18Z. Production agentic-AI platform on AWS Bedrock AgentCore for Micron's internal SIA engineering-agent platform (multi-agent orchestration, MCP / A2A, IaC, observability); 8+ yrs. Apply on micron.eightfold.ai (apply_url); Micron's ATS behind Eightfold is Workday (micron.wd1, site External): a Workday search for JR120483 could move it to the Workday bot. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Staff-Principal-Engineer--Agentic-Solutions_JR120483",
+  "note": "Posted 2026-12-18 (eightfold); San Jose, CA (Dice: on-site; Bay Area); $136,000 - $290,000. Employer date confirmed: Micron's Eightfold job page JSON-LD datePosted 2026-12-18 (req JR120483); Dice 2026-12-20T16:18Z. Production agentic-AI platform on AWS Bedrock AgentCore for Micron's internal SIA engineering-agent platform (multi-agent orchestration, MCP / A2A, IaC, observability); 8+ yrs. Apply on micron.eightfold.ai (apply_url); Micron's ATS behind Eightfold is Workday (micron.wd1, site External): a Workday search for JR120483 could move it to the Workday bot. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-20 20:57Z: found on Micron's Workday (External, JR120483, posted 2 days ago, 2 locations) -> Workday bot. | 2026-12-20 21:05Z Workday bot: NOT SUBMITTED - Micron's form asks questions only the applicant can answer (start availability after an offer, any earlier Micron application, plans to join / current service on a for-profit company's board of directors). Apply on Micron's Workday (apply_url).",
   "id": "3f9b58a5c818",
   "added": "2026-12-20T19:19:06Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Patterson Companies",
   "title": "Principal AI Engineer",
   "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/Principal-AI-Engineer_R112051",
-  "apply_url": "",
-  "note": "Posted 2026-12-19 (workday); Remote (US; listed Minnesota); $139,200 - $185,666.67. Dice 2026-12-19T22:12Z (Direct Hire); posted date is Dice's - Workday not checked. Enterprise AI platform lead IC (LLM / RAG / agents, model serving, AI engineering standards); asks 7 yrs software + 4 yrs ML / LLM. 'Remote: primarily from a home office' (no state limit stated). Workday tenant pattersoncompanies.wd501 (site PDCO) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "apply_url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/Principal-AI-Engineer_R112051",
+  "note": "Posted 2026-12-19 (workday); Remote (US; listed Minnesota); $139,200 - $185,666.67. Dice 2026-12-19T22:12Z (Direct Hire); posted date is Dice's - Workday not checked. Enterprise AI platform lead IC (LLM / RAG / agents, model serving, AI engineering standards); asks 7 yrs software + 4 yrs ML / LLM. 'Remote: primarily from a home office' (no state limit stated). Workday tenant pattersoncompanies.wd501 (site PDCO) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-20 21:06Z Workday bot: NOT SUBMITTED - Patterson's last step is a checkbox that 'is equivalent to a handwritten signature' (the bots never sign). Everything else filled; apply on Patterson's Workday.",
   "id": "03100854c9ec",
   "added": "2026-12-20T19:19:06Z",
   "sent": []
@@ -76131,13 +76131,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Solventum",
   "title": "Forward-Deployed Engineer, AI & Automation",
   "url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/Forward-Deployed-Engineer--AI---Automation_R01135992",
-  "apply_url": "",
-  "note": "Posted 2026-12-20 (workday); Remote (US); $163,200 - $224,400 (base + variable incentive). Dice 2026-12-20T16:10Z (Direct Hire); Workday not checked, but req R01135992 is newer than Solventum's R01135833 (posted 2026-12-15 per rows.json). 'Work location: Remote - USA', travel up to 15%. Internal FDE embedded with Solventum operational teams building AI / automation / workflow solutions with IT and Enterprise AI; unleveled title asks 10+ yrs (BS) and pay max $224.4K. Tenant healthcare.wd1 (site Search) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "apply_url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/Forward-Deployed-Engineer--AI---Automation_R01135992",
+  "note": "Posted 2026-12-20 (workday); Remote (US); $163,200 - $224,400 (base + variable incentive). Dice 2026-12-20T16:10Z (Direct Hire); Workday not checked, but req R01135992 is newer than Solventum's R01135833 (posted 2026-12-15 per rows.json). 'Work location: Remote - USA', travel up to 15%. Internal FDE embedded with Solventum operational teams building AI / automation / workflow solutions with IT and Enterprise AI; unleveled title asks 10+ yrs (BS) and pay max $224.4K. Tenant healthcare.wd1 (site Search) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-20 21:15Z Workday bot: NOT SUBMITTED - Solventum asks experience screening questions only the applicant can answer (minimum degree + 10 years of software / solutions / automation experience; delivered 3+ complex automation or AI solutions to production; personally built workflow-automation / document-intelligence / ML / GenAI / agent solutions; evaluated build-vs-buy-vs-automate approaches). Everything else filled; apply on Solventum's Workday.",
   "id": "c0f432c0123e",
   "added": "2026-12-20T19:19:06Z",
   "sent": []
@@ -76191,25 +76191,25 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Disney",
   "title": "Lead Software Engineer",
   "url": "https://join.disneycareers.com/us/en/job/10166666",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); Celebration, FL, USA (Florida counts in any work mode); $150,500 - $201,800 (posted hiring range for Orlando, FL). workday. NOT a leadership role: listed after the leadership rows because it was found while reading Disney's career site (Workday was closed to every lane today). Walt Disney Attractions Technology LLC (Disney Experiences), Disney Cruise Line software: leads design, development and deployment of complex software solutions and technical projects; 7+ years of software / platform engineering asked. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166666: resolve the Workday job link with one search before the Workday bot (url above is Disney's own posting page). gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220.",
+  "note": "Posted 2026-12-15 (workday); Celebration, FL, USA (Florida counts in any work mode); $150,500 - $201,800 (posted hiring range for Orlando, FL). workday. NOT a leadership role: listed after the leadership rows because it was found while reading Disney's career site (Workday was closed to every lane today). Walt Disney Attractions Technology LLC (Disney Experiences), Disney Cruise Line software: leads design, development and deployment of complex software solutions and technical projects; 7+ years of software / platform engineering asked. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166666: resolve the Workday job link with one search before the Workday bot (url above is Disney's own posting page). gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220. | 2026-12-20 20:57Z: not found on Workday site disney.wd5/disneycareer (search by title and req, and the direct path, both empty / 404); apply on join.disneycareers.com (the url).",
   "id": "6c47bd406c72",
   "added": "2026-12-20T20:04:49Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Disney",
   "title": "Senior Product Manager",
   "url": "https://join.disneycareers.com/us/en/job/10166698",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Orlando, FL, USA (Florida counts in any work mode); $137,200 - $184,000 (posted hiring range for Orlando, FL). workday. NOT a leadership role (listed after the leadership rows; found on Disney's career site while Workday was closed to every lane). Walt Disney Attractions Technology LLC (Disney Experiences): leads product initiatives for immersive digital guest / cast experiences; minimum 5 years, Agile, data analysis. Product management is in scope; pay max $184K clears the $180K floor. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166698: resolve the Workday job link before the Workday bot. gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220.",
+  "note": "Posted 2026-12-16 (workday); Orlando, FL, USA (Florida counts in any work mode); $137,200 - $184,000 (posted hiring range for Orlando, FL). workday. NOT a leadership role (listed after the leadership rows; found on Disney's career site while Workday was closed to every lane). Walt Disney Attractions Technology LLC (Disney Experiences): leads product initiatives for immersive digital guest / cast experiences; minimum 5 years, Agile, data analysis. Product management is in scope; pay max $184K clears the $180K floor. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166698: resolve the Workday job link before the Workday bot. gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220. | 2026-12-20 20:57Z: not found on Workday site disney.wd5/disneycareer (search by title and req, and the direct path, both empty / 404); apply on join.disneycareers.com (the url).",
   "id": "d1c6f02571a3",
   "added": "2026-12-20T20:04:49Z",
   "sent": []

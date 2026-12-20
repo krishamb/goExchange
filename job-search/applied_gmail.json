@@ -8959,13 +8959,15 @@
    "dates": [
     "2026-10-07",
     "2026-10-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-20"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Head of AI Community",
     "Lead \u2013 AI Quant Engineer - Project Sandbox",
-    "Head of Digital Asset Product Strategy"
+    "Head of Digital Asset Product Strategy",
+    "Forward Deployed Engineer"
    ]
   },
   "freestar": {
@@ -10871,11 +10873,13 @@
   "huron": {
    "name": "Huron",
    "dates": [
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-20"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Lead Engineer, Analytics Platform & AI"
+    "Lead Engineer, Analytics Platform & AI",
+    "Engineering Manager / Architect, Analytics Platform & AI"
    ],
    "status": "rejected 2026-10-19; again 2026-10-20 (Lead Engineer, Analytics Platform & AI)"
   },
@@ -25055,12 +25059,14 @@
    "name": "KLA",
    "dates": [
     "2026-10-29",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-20"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Sr. Software Engineer",
-    "Senior Software Architect (Machine Control & Architecture)"
+    "Senior Software Architect (Machine Control & Architecture)",
+    "Sr. Software Engineer - Window Applications"
    ],
    "status": "rejected 2026-11-05 (Senior Software Architect (Machine Control & Architecture)): KLA Workday email: moved forward with other candidates (decline); rejected 2026-11-09 (Sr. Software Engineer (2641266)): Workday email 'Update from a KLA on your application': moving forward with other candidates"
   },

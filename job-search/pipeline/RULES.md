@@ -1486,3 +1486,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   limit is probably shared with outside traffic: keep at least 2 s between Getro API requests and pause 1 h on a 429.
   Undated roles (employer page shows no date) go to Apply Myself with "DATE UNCONFIRMED" and the first-seen evidence
   (Snappt EM via JazzHR, Expo x3 PM via Rippling) so the applicant checks the date before applying.
+- 2026-12-20 Workday bot: KLA's "How Did You Hear About Us?" tree lists "Job Board > Job Board: Other" but no Dice item, so a
+  Dice-found role went unanswered. hear_score now scores a job board's own "Other" item (or "Other" under a job-board
+  category) at 55: above a bare "Other" (20), below a generic job-board item (60) and the real source (120). KLA re-run
+  submitted with "Job Board: Other".
+- 2026-12-20 nyc20 lane (applicant's 20 NYC AI startups): no role passed the 7-day rule and location. Boards added: Ashby
+  hatz-ai, ora; Lever lumaril-corporation; Greenhouse overwatch (method.security and finch-legal were already there; Ashby
+  "method" is Method Financial, "sentra" a different SF startup, "confido" a CPG company, Lever "finch" is tryfinch).
+  Not read by any sweep: Comeet (zipher 4B.00C, sentra 87.00B), Rippling (pathos), talent.confido.health, Daytona's Notion
+  job pages (applications by email). Kalepa's Senior Backend (IT) stays out: same team as the Staff Backend (IT) already
+  applied to on 12-17.

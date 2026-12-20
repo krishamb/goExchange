@@ -460,6 +460,10 @@ def hear_score(t, toks, cat=""):
     if SOURCE_SITE == "linkedin" and re.search(r"^social( media| networks?| networking( sites?)?)?$", tl): return 50
     if SOURCE_SITE == "linkedin" and re.search(r"\bsocial (media|network)", tl) and not bad: return 45   # 'Saw ICF on social media' (LinkedIn is a social network)
     if SOURCE_SITE == "linkedin" and re.search(r"^browsing the internet$|^internet( search)?$|^online( search)?$", tl): return 30
+    # 2026-12-20: KLA lists "Job Board > Job Board: Other" (no Dice / Indeed item): the role was found on a job board that is
+    # not listed, so the job board's own "Other" item is the true source (above a bare "Other", below a generic job-board item)
+    if (re.search(r"^(online |internet )?job ?(boards?|sites?|postings?)\s*[:\-\u2013/>]\s*other\b", tl)
+            or (re.search(r"^(online |internet )?job ?(boards?|sites?|postings?)$", (cat or "").strip().lower()) and re.search(r"^other\b", tl))) and not bad: return 55
     if re.search(r"^other\b|not listed", tl) and not re.search(r"recruit|referr|employee|event", cat or "", re.I): return 20
     return 0
 def _old_hear_score(t, toks, cat=""):
