@@ -106,6 +106,15 @@ def pay_max(s):
     return max(v) if v else None
 
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+# 2026-12-20 (vc lane): descriptions are cut at 6,000 characters, so a work mode or years line further down was lost - DataSnipper's
+# "Hybrid mode of work (at least 3 days onsite in our New York City office)" sat at character 6,946 and the role read as on-site.
+# jdcut keeps the first 6,000 characters plus every later sentence that names a work mode or years of experience (capped at 2,000).
+_JD_KEEP = re.compile(r"[^.;!?]{0,200}\b(?:hybrid|remote|on[- ]?site|in[- ](?:the[- ])?office|in[- ]person|days? (?:a|per|each) week|work from|relocat\w*|\d+\+?\s*(?:or more |plus )?years)\b[^.;!?]{0,200}", re.I)
+def jdcut(t, n=6000):
+    t = t or ""
+    if len(t) <= n: return t
+    extra = " ... ".join(m.group(0).strip() for m in _JD_KEEP.finditer(t, n))[:2000]
+    return t[:n] + (" ... " + extra if extra else "")
 def iso(ts): return datetime.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%dT%H:%MZ") if ts else ""
 def pts(s):
     if not s: return None
@@ -154,7 +163,7 @@ def _ashby_hosted(slug):
             pp = _gettext(base + "/" + pid)
             if pp is None: break   # refused or failed: leave the rest of this board for the next sweep
             dp = re.search(r'"datePosted"\s*:\s*"([^"]+)"', pp); po = (_appdata(pp) or {}).get("posting") or {}
-            c = {"date": dp.group(1) if dp else "", "pay": po.get("compensationTierSummary") or "", "jd": txt(po.get("descriptionHtml"))[:6000]}
+            c = {"date": dp.group(1) if dp else "", "pay": po.get("compensationTierSummary") or "", "jd": jdcut(txt(po.get("descriptionHtml")))}
             with _AH_LOCK:
                 try: cur = json.load(open(cf_path))
                 except Exception: cur = {}
@@ -172,7 +181,7 @@ def ashby(slug):
         locs = [j.get("location") or ""] + [x.get("location") or "" for x in j.get("secondaryLocations") or []]
         out.append(dict(ats="ashby", board=slug, company=j.get("organizationName") or slug, title=j.get("title") or "", url=j.get("jobUrl") or "",
                         ts=pts(j.get("publishedAt")), locs=locs, remote=bool(j.get("isRemote")), wp=j.get("workplaceType") or "",
-                        emp=j.get("employmentType") or "", pay=(j.get("compensation") or {}).get("compensationTierSummary") or "", jd=txt(j.get("descriptionHtml"))[:6000]))
+                        emp=j.get("employmentType") or "", pay=(j.get("compensation") or {}).get("compensationTierSummary") or "", jd=jdcut(txt(j.get("descriptionHtml")))))
     return out
 def lever(slug):
     d = get(f"https://api.lever.co/v0/postings/{urllib.parse.quote(urllib.parse.unquote(slug))}?mode=json")
@@ -182,7 +191,7 @@ def lever(slug):
         pay = f"${sr.get('min')} - ${sr.get('max')}" if sr.get("max") else ""
         out.append(dict(ats="lever", board=slug, company=slug, title=j.get("text") or "", url=j.get("hostedUrl") or "", ts=pts(j.get("createdAt")),
                         locs=[c.get("location") or ""] + list(c.get("allLocations") or []), remote=(j.get("workplaceType") == "remote"), wp=j.get("workplaceType") or "",
-                        emp=c.get("commitment") or "", pay=pay, jd=txt(j.get("descriptionPlain") or j.get("description"))[:6000]))
+                        emp=c.get("commitment") or "", pay=pay, jd=jdcut(txt(j.get("descriptionPlain") or j.get("description")))))
     return out
 GH_DELAY = float(os.environ.get("HARVEST_GH_DELAY") or 0)   # 2026-12-17: seconds between Greenhouse requests (paced sweep after the 429s)
 def greenhouse(slug):
@@ -194,7 +203,7 @@ def greenhouse(slug):
         jd = txt(j.get("content"))
         out.append(dict(ats="greenhouse", board=slug, company=j.get("company_name") or slug, title=j.get("title") or "", url=j.get("absolute_url") or "",
                         ts=pts(j.get("first_published") or j.get("updated_at")), locs=[(j.get("location") or {}).get("name") or ""], remote=False, wp="",
-                        emp="", pay=" ".join(re.findall(r"\$[\d,]+(?:\.\d+)?[kK]?\s*(?:-|–|to)\s*\$[\d,]+(?:\.\d+)?[kK]?", jd))[:80], jd=jd[:6000]))
+                        emp="", pay=" ".join(re.findall(r"\$[\d,]+(?:\.\d+)?[kK]?\s*(?:-|–|to)\s*\$[\d,]+(?:\.\d+)?[kK]?", jd))[:80], jd=jdcut(jd)))
     return out
 
 # 2026-12-03 applicant ("Go crazy and Aggressive ... I want to hit the number 100 Today"): HARVEST_UNLEVELED=1 also keeps

@@ -76213,5 +76213,77 @@
   "id": "d1c6f02571a3",
   "added": "2026-12-20T20:04:49Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Hamsa",
+  "title": "Senior Software Engineer - AI Platform",
+  "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-ai-platform-at-hamsa-4504114850",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (estimated from the LinkedIn job id) (linkedin); Remote (United States; 'fully remote work, with occasional travel'); not stated (equity, 401(k)). Hamsa (hamsa.com: AI-enabled Unified Ledger connecting large financial institutions; Greycroft portfolio) has no careers page - its site links only to LinkedIn, so the LinkedIn posting is the employer's own (not fetched: no LinkedIn requests). Date: Getro (Greycroft board) first saw it 2026-12-20 14:02Z; LinkedIn job id 4504114850 lies between ids FIS dates 2026-12-17 (4503951003) and DataSnipper's LinkedIn copy (4504182462) of a posting Ashby dates 2026-12-18, so posted about 12-17/12-18 (inside the 7-day window). One of the first engineers on 'Formation', Hamsa's internal AI-agent engineering platform, working with the Lead AI Architect: agent coordination, shared Claude Code skills / hooks, MCP / tool integrations, code-knowledge layer, guardrails as code, model routing, evals. Asks 10+ years incl. 2+ shipping LLM systems; Java / Python / TypeScript / Rust, fintech experience. LinkedIn applicant count unknown (rule: leave out at 60+). Hamsa: 0 prior applications; gate ok. Source: vc lane 2026-12-20.",
+  "id": "a47f8afed8da",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "DataSnipper",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/datasnipper/278332f7-ac7e-4572-8371-6849fd5714b0",
+  "apply_url": "https://jobs.ashbyhq.com/datasnipper/278332f7-ac7e-4572-8371-6849fd5714b0/application",
+  "note": "Posted 2026-12-18 (ashby); New York, NY (hybrid: at least 3 days a week in the NYC office); $180,000 - $200,000 + equity (Ashby). Posted 2026-12-18 (DataSnipper's Ashby publishedAt, read today from the public posting API; Getro: Insight Partners board lists it 12-20 with only a LinkedIn link). Forward Deployed (AI) Engineer on Alwin, DataSnipper's agentic audit / finance platform: builds and debugs AI agents embedded with audit-firm and finance customers, feeds gaps back to product / engineering, mentors incoming FDEs (founding member of the FDE function); travel to customer sites as needed. Unleveled title: stated pay max $200K meets the $200K rule; no years stated. DataSnipper is audit / finance software (not a financial institution), so New York hybrid counts. DataSnipper: 1 earlier application (role not named in the ledger); gate ok. NEW BOARD: Ashby org 'datasnipper' is not in boards.json (28 postings, mostly Amsterdam / New York commercial roles). Source: vc lane 2026-12-20.",
+  "id": "8dc5ecf75d9f",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Snappt",
+  "title": "Engineering Manager, Integrations & Platform",
+  "url": "https://snapptinc.applytojob.com/apply/wTF6Uh7f3a/Engineering-Manager-Integrations-Platform",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (jazzhr); Remote (anywhere in the US; remote-first, no office); $200,000 - $250,000 OTE. DATE UNCONFIRMED: the employer page shows no posting date; Getro first saw it (Insight Partners board) 2026-12-19 13:56Z. Check the date before applying (7-day rule). No bot for JazzHR. JazzHR's page shows no posting date (read once). Evidence it is new: of the 42 Getro jobs stamped 12-19 13:30-14:30Z whose employer dates are known, 41 were posted within 3 days of the stamp; no earlier lane saw this role (Snappt's other EM, Outreach Team, Getro 12-04, is already on Apply Myself). Hands-on manager of six engineers (TypeScript / Node, Postgres, AWS / Kubernetes) on the platform and Source: vc lane 2026-12-20 (date unconfirmed).",
+  "id": "0a1fd9a1face",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Expo",
+  "title": "Foundation Product Manager",
+  "url": "https://ats.rippling.com/expo/jobs/71cbfe80-222d-4d6e-9985-e3f506c957d0",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (rippling); Remote (US); not stated (competitive salary + equity). DATE UNCONFIRMED: the employer page shows no posting date; Getro first saw it (Georgian board, new today) 2026-12-15 10:26Z. Check the date before applying (7-day rule). Rippling blocks bots, so apply on the page. Rippling (Expo's ATS) answers a Cloudflare challenge (403, paused 1 h) and expo.dev/careers/foundation-product-manager shows no date. Getro has crawled Expo's careers page since at least 2026-10-31 (its Director of Infrastructure posting), so a first sighting on 12-15 points to a 12-14/12-15 posting. PM for Expo's accounts, identity / access and billing platform (usage metering, invoices). Plain P Source: vc lane 2026-12-20 (date unconfirmed).",
+  "id": "d116308cd135",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Expo",
+  "title": "Delivery Platform Product Manager",
+  "url": "https://ats.rippling.com/expo/jobs/dd35f60c-ddd8-419a-9d51-f6b5180e6355",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (rippling); Remote (US); not stated. DATE UNCONFIRMED: the employer page shows no posting date; Getro first saw it (Georgian board) 2026-12-15 10:26Z. Check the date before applying (7-day rule). Rippling blocks bots, so apply on the page. same as above; PM for Expo Workflows CI/CD and over-the-air Update (developer delivery platform). Source: vc lane 2026-12-20 (date unconfirmed).",
+  "id": "7b06da957a02",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Expo",
+  "title": "Activation Product Manager",
+  "url": "https://ats.rippling.com/expo/jobs/1f57b0dc-17f0-42ad-a3cd-18047bd32230",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (rippling); Remote (US); not stated. DATE UNCONFIRMED: the employer page shows no posting date; Getro first saw it (Georgian board) 2026-12-15 10:26Z. Check the date before applying (7-day rule). Rippling blocks bots, so apply on the page. same as above; PM for developers' first-run journey (project setup, AppDrop device install, Launch to web / app stores; activation funnels, cohorts and experiments: the most growth-flavoured of the three). Source: vc lane 2026-12-20 (date unconfirmed).",
+  "id": "822d42c5a521",
+  "added": "2026-12-20T20:25:34Z",
+  "sent": []
  }
 ]

@@ -1473,3 +1473,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-20 ~12:00 PM PT: Greenhouse stretch h1220e (4 h 12 min after the 15:39Z 429) read only 36 boards (the 20 priority
   boards + 16) before a 429 at 19:51Z, after h1220d had read 464 the same morning: the allowance is not a simple hourly bucket
   (a daily or rolling budget fits better). Keep the 4-hour rule; next stretch from board 45 after 23:55Z.
+- 2026-12-20 (vc lane): harvest.py cut every description at 6,000 characters, so a work-mode or years line further down was
+  lost (DataSnipper's "Hybrid mode of work (at least 3 days onsite in our New York City office)" sat at character 6,946 and
+  its New York FDE read as on-site). jdcut() now keeps the first 6,000 characters plus every later sentence naming a work
+  mode (hybrid / remote / on-site / in office / days a week / relocation) or years of experience, capped at 2,000 more.
+  Added: Ashby board datasnipper; Getro boards careers.georgian.io (network 14282) and portfoliojobs.comcastventures.com
+  (network 256) in getro_boards_extra.json (the getro.py run then needs a timeout above 4,000 s).
+  Moved boards seen by the lane (no sweep reads these hosts): fetchrewards -> Gem (jobs.gem.com/fetch); opendoor, arine,
+  lineleap -> Rippling (Cloudflare challenge to bots); transcarent -> Darwinbox; warbyparker -> Oracle Recruiting Cloud
+  (site WarbyParkerCareers); forethought -> Zendesk's Workday; thirtymadison -> renamed Remedy (LinkedIn links only).
+  api.getro.com answered 429 "exceeded the request limit of 600rpm" at about 29 requests a minute from this lane, so the
+  limit is probably shared with outside traffic: keep at least 2 s between Getro API requests and pause 1 h on a 429.
+  Undated roles (employer page shows no date) go to Apply Myself with "DATE UNCONFIRMED" and the first-seen evidence
+  (Snappt EM via JazzHR, Expo x3 PM via Rippling) so the applicant checks the date before applying.

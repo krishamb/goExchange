@@ -1853,5 +1853,11 @@
   "code": 429,
   "at": "2026-12-20T19:08:47Z",
   "note": "vc lane 20261220: 429 on https://api.getro.com/api/v2/collections/184/search/jobs (one-hour pause)"
+ },
+ "www.employbl.com": {
+  "until": 1797801498.1549802,
+  "code": 429,
+  "at": "2026-12-20T20:18:18Z",
+  "note": "nyc20 lane 20261220: refused (one-hour pause)"
  }
 }
