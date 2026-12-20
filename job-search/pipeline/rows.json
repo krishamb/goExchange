@@ -76068,5 +76068,89 @@
   "id": "0b695122d74e",
   "added": "2026-12-20T10:33:15Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Huron",
+  "title": "Engineering Manager / Architect, Analytics Platform & AI",
+  "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Engineering-Manager---Architect--Analytics-Platform---AI_JR-0017530",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday); Remote (US; listed at Chicago, IL); $140,000 - $190,000 base (total with incentive $168,000 - $228,000). Dice 2026-12-19T22:10Z (Direct Hire, full-time); posted date is Dice's - Workday not checked (no Workday requests this run). Hands-on full-stack EM for Huron's 'Market Insights' healthcare analytics product suite (AWS, React / TypeScript, Python, embedding LLM / agentic AI into the product); Huron is a consulting firm but this is its own product team, not client delivery; asks 8+ yrs SWE + 3+ yrs leading. Workday tenant huron.wd1 (site huroncareers) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "91bb63ed488d",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Micron Technology",
+  "title": "Staff/Principal Engineer, Agentic Solutions",
+  "url": "https://www.dice.com/job-detail/70ec999e-15a2-4972-b14b-2a8531a11685",
+  "apply_url": "https://micron.eightfold.ai/careers/job?pid=46089497&domain=micron.com",
+  "note": "Posted 2026-12-18 (eightfold); San Jose, CA (Dice: on-site; Bay Area); $136,000 - $290,000. Employer date confirmed: Micron's Eightfold job page JSON-LD datePosted 2026-12-18 (req JR120483); Dice 2026-12-20T16:18Z. Production agentic-AI platform on AWS Bedrock AgentCore for Micron's internal SIA engineering-agent platform (multi-agent orchestration, MCP / A2A, IaC, observability); 8+ yrs. Apply on micron.eightfold.ai (apply_url); Micron's ATS behind Eightfold is Workday (micron.wd1, site External): a Workday search for JR120483 could move it to the Workday bot. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "3f9b58a5c818",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Patterson Companies",
+  "title": "Principal AI Engineer",
+  "url": "https://pattersoncompanies.wd501.myworkdayjobs.com/PDCO/job/Principal-AI-Engineer_R112051",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday); Remote (US; listed Minnesota); $139,200 - $185,666.67. Dice 2026-12-19T22:12Z (Direct Hire); posted date is Dice's - Workday not checked. Enterprise AI platform lead IC (LLM / RAG / agents, model serving, AI engineering standards); asks 7 yrs software + 4 yrs ML / LLM. 'Remote: primarily from a home office' (no state limit stated). Workday tenant pattersoncompanies.wd501 (site PDCO) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 2 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "03100854c9ec",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "KLA",
+  "title": "Sr. Software Engineer - Window Applications",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Software-Engineer_2644548",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (workday); Milpitas, CA (Dice: on-site; Bay Area); $136,300 - $231,700. Dice 2026-12-19T22:16Z (Direct Hire); posted date is Dice's - Workday not checked. eBeam inspection division: C++ / C# / .NET Windows application software (user-interface and business-logic subsystems of the inspection tools), 5+ yrs; C++ application software on equipment, not firmware / drivers - flag: part UI work. Workday job title reads 'Software Engineer' (req 2644548); tenant kla.wd1 (site Search) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "3f821c7840a1",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Franklin Templeton",
+  "title": "Forward Deployed Engineer",
+  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/San-Ramon-California-United-States-of-America/Forward-Deployed-Engineer_869752",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (workday); San Ramon, CA (hybrid, 3 days a week in any Franklin Templeton US office); $160,000 - $225,000 + discretionary bonus. Employer date from Franklin Templeton's own career site (careers.franklintempleton.com/us/en/job/869752, read once): postedDate 2026-12-14, JSON-LD datePosted 2026-12-20 (requisition record created 2026-11-24); Dice 2026-12-20T16:12Z. Workday link as shown on that page. Unleveled title: asks 8-10 yrs, pay max $225K (Bay Area rule met); the only unleveled Franklin Templeton role listed. Embeds with technology teams to put AI-enabled engineering into practice. Asset manager: Bay Area hybrid is in for any level. Tenant franklintempleton.wd5 (site Primary-External-1) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "281e95e30bad",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Solventum",
+  "title": "Forward-Deployed Engineer, AI & Automation",
+  "url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/Forward-Deployed-Engineer--AI---Automation_R01135992",
+  "apply_url": "",
+  "note": "Posted 2026-12-20 (workday); Remote (US); $163,200 - $224,400 (base + variable incentive). Dice 2026-12-20T16:10Z (Direct Hire); Workday not checked, but req R01135992 is newer than Solventum's R01135833 (posted 2026-12-15 per rows.json). 'Work location: Remote - USA', travel up to 15%. Internal FDE embedded with Solventum operational teams building AI / automation / workflow solutions with IT and Enterprise AI; unleveled title asks 10+ yrs (BS) and pay max $224.4K. Tenant healthcare.wd1 (site Search) is not in wd_tenants.json. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "c0f432c0123e",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Ampere Computing",
+  "title": "Principal Software Engineer",
+  "url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220.",
+  "id": "959882475e4b",
+  "added": "2026-12-20T19:19:06Z",
+  "sent": []
  }
 ]

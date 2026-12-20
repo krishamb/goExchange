@@ -9,10 +9,10 @@
   "at_ts": 1797790795.4429524
  },
  "myworkdayjobs.com": {
-  "until": 1797713820.7143395,
+  "until": 1797796561.2985373,
   "code": 429,
-  "at": "2026-12-19T19:57:00Z",
-  "host": "zelis.wd115.myworkdayjobs.com"
+  "at": "2026-12-20T18:56:01Z",
+  "host": "lendingclub.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -185,10 +185,10 @@
   "note": "ashlev lane 20261216d: 403 on https://startup.jobs/?q=head+of+engineering (one-hour pause)"
  },
  "careers.amperecomputing.com": {
-  "until": 1796584185.6981063,
+  "until": 1797797378.415399,
   "code": 403,
-  "at": "2026-12-05T19:09:45Z",
-  "note": "dice lane 20261205 employer posting check: https://careers.amperecomputing.com/jobs/18541022-principal-software-engineer-ai-compiler"
+  "at": "2026-12-20T19:09:38Z",
+  "note": "dice lane 20261220 employer posting check: 403 on https://careers.amperecomputing.com/robots.txt (one-hour pause)"
  },
  "www.bloomreach.com": {
   "until": 1796623179.7577164,
@@ -859,10 +859,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797713767.0655732,
+  "until": 1797797786.937328,
   "code": 429,
-  "at": "2026-12-19T19:56:07Z",
-  "note": "refused the leadership lane 20261219g (wk_search.py)"
+  "at": "2026-12-20T19:16:26Z",
+  "note": "refused the leadership lane 20261220 (wk_search.py)"
  },
  "jobs.gusto.com": {
   "until": 1797562482.587072,
@@ -1055,10 +1055,10 @@
   "note": "nyc lane 20261216e: 403 on https://www.kickstarter.com/jobs (one-hour pause)"
  },
  "www.warbyparker.com": {
-  "until": 1797453806.6648862,
+  "until": 1797796634.097088,
   "code": 403,
-  "at": "2026-12-16T19:43:26Z",
-  "note": "nyc lane 20261216e: 403 on https://www.warbyparker.com/careers (one-hour pause)"
+  "at": "2026-12-20T18:57:14Z",
+  "note": "ashlev lane 20261220: 403 on https://www.warbyparker.com/careers (one-hour pause)"
  },
  "bombas.com": {
   "until": 1797453809.0164905,
@@ -1223,10 +1223,10 @@
   "note": "nyc lane 20261216e: 403 on https://firstmark.com/portfolio/ (one-hour pause)"
  },
  "matcha.fm": {
-  "until": 1797454363.630279,
+  "until": 1797797712.452114,
   "code": 429,
-  "at": "2026-12-16T19:52:43Z",
-  "note": "remote lane 20261216e: 429 on https://matcha.fm/robots.txt (one-hour pause)"
+  "at": "2026-12-20T19:15:12Z",
+  "note": "ashlev lane 20261220: 429 on https://matcha.fm/apply/fse (one-hour pause)"
  },
  "www.axial.net": {
   "until": 1797454374.257284,
@@ -1499,10 +1499,10 @@
   "note": "remote lane 20261216e: 403 on https://www.yesmagazine.org/careers (one-hour pause)"
  },
  "www.classic.com": {
-  "until": 1797455558.6188345,
+  "until": 1797797705.977275,
   "code": 403,
-  "at": "2026-12-16T20:12:38Z",
-  "note": "remote lane 20261216e: 403 on https://www.classic.com/careers (one-hour pause)"
+  "at": "2026-12-20T19:15:05Z",
+  "note": "ashlev lane 20261220: 403 on https://www.classic.com/careers (one-hour pause)"
  },
  "careers.mal.ai": {
   "until": 1797457499.5065947,
@@ -1675,10 +1675,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797666574.0744567,
+  "until": 1797797580.1299994,
   "code": 403,
-  "at": "2026-12-19T06:49:34Z",
-  "note": "hc15 lane 20261219d: 403 on https://ats.rippling.com/eolas-medical/jobs (one-hour pause)"
+  "at": "2026-12-20T19:13:00Z",
+  "note": "refused the leadership lane 20261220 (wget1.py)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1841,5 +1841,17 @@
   "read": 20,
   "of": 60,
   "at": "2026-12-20T15:39:28Z"
+ },
+ "app.jobvite.com": {
+  "until": 1797797046.3119082,
+  "code": 429,
+  "at": "2026-12-20T19:04:06Z",
+  "note": "refused the leadership lane 20261220 (jv_feed.py)"
+ },
+ "api.getro.com": {
+  "until": 1797797327.5948808,
+  "code": 429,
+  "at": "2026-12-20T19:08:47Z",
+  "note": "vc lane 20261220: 429 on https://api.getro.com/api/v2/collections/184/search/jobs (one-hour pause)"
  }
 }
