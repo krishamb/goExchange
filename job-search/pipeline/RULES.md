@@ -1441,3 +1441,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   13 board reads an hour and holds about 160. A full pass over the 1,918 boards therefore takes about 6 days whatever the
   schedule. Idea for tomorrow: read a rotating set of high-yield boards (companies with recent fits / applications) at the
   start of each stretch before continuing the rotation, so the boards that matter most are read every day.
+- 2026-12-19 ~5:45 PM PT: harvest.py now reads a rotating slice of pipeline/gh_priority.json first in every Greenhouse
+  stretch (HARVEST_GH_PRIORITY, default 20; 0 turns it off; pointer blocks.json "gh_pri_next"), then continues the normal
+  rotation (gh_next). Rebuild the list with `python3 gh_priority.py 60` (boards with fitting rows in the last 30 days,
+  applications weighted double; companies at the 10-per-company limit, never-apply, interviewing or capped are skipped).
+- 2026-12-19: Upstart's own cap (3 applications per 60 days, RULES 2026-12-17) is now enforced by gates.APP_LIMIT until
+  2027-02-15 (before this it was only written here).

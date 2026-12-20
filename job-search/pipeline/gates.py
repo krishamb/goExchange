@@ -6,7 +6,7 @@ applicant is not interviewing there, the company never rejected the applicant, a
 as one already applied to or queued, and its level bucket is not used yet at that company.
 Sources (all in the repository, no personal data): ../applied_gmail.json (Gmail ledger), ../interviewing.json,
 NEVER_APPLY in ../tools/apply.py, and queued.json here (rows listed in the files or bot queues)."""
-import json, os, re
+import json, os, re, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 JS = os.path.dirname(HERE)
@@ -76,7 +76,7 @@ def _never():
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca|alpaca|anchorage digital|anchorage labs|anchoragedigital|^anchorage\s|/anchorage(digital)?[/?]", re.I)   # applicant 2026-11-25; alpaca: applicant 2026-12-16 ("No Alpaca Role, Please block them"); anchorage: applicant 2026-12-16 ("Leave Anchorage Digital, Morgan Stanley, Ripple")
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
-APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex", re.I)
+APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex" + (r"|\bupstart\b" if time.time() < 1802736000 else ""), re.I)   # 2026-12-19: Upstart caps candidates at 3 applications per 60 days (RULES 2026-12-17): blocked until 2027-02-15
 # 2026-12-14: Dropbox (max 3 applications per 30 days; its email declined Principal PM, Tigris Agent Cloud as over the limit).
 #   Remove dropbox from APP_LIMIT after 2027-01-02, when the oldest December application leaves Dropbox's 30-day window.
 # 2026-12-14: Flex (getflex.com; rent payments): max applications per role (50 days) / per company (90 days); its email declined

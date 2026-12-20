@@ -239,12 +239,31 @@ if "greenhouse" in B and not os.environ.get("HARVEST_ONLY") and not os.environ.g
     GH_ROT = int((BLOCKS.get("gh_next") or {}).get("i", 0)) % len(B["greenhouse"])
     B["greenhouse"] = B["greenhouse"][GH_ROT:] + B["greenhouse"][:GH_ROT]
     if GH_ROT: print(f"  greenhouse: starting at board {GH_ROT} of {len(B['greenhouse'])} (where the last refused sweep stopped)", flush=True)
+# 2026-12-19: Greenhouse allows roughly 13 board reads an hour, so a full pass takes ~6 days. Each stretch first reads a
+# rotating slice of pipeline/gh_priority.json (boards with fits / applications in the last 30 days, built by gh_priority.py;
+# HARVEST_GH_PRIORITY boards, default 20, 0 turns it off), then continues the normal rotation.
+GH_PRI, GH_PRI_I, GH_PRI_ALL = [], 0, []
+if "greenhouse" in B and B["greenhouse"] and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED"):
+    try:
+        _gb = set(B["greenhouse"]); GH_PRI_ALL = [x for x in json.load(open(os.path.join(HERE, "gh_priority.json"))) if x in _gb]
+    except Exception: GH_PRI_ALL = []
+    _pn = int(os.environ.get("HARVEST_GH_PRIORITY", "20"))
+    if GH_PRI_ALL and _pn > 0:
+        GH_PRI_I = int((BLOCKS.get("gh_pri_next") or {}).get("i", 0)) % len(GH_PRI_ALL)
+        GH_PRI = (GH_PRI_ALL[GH_PRI_I:] + GH_PRI_ALL[:GH_PRI_I])[:_pn]
+        print(f"  greenhouse: {len(GH_PRI)} priority boards first (from {GH_PRI_I} of {len(GH_PRI_ALL)} in gh_priority.json)", flush=True)
 FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
 jobs, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
 for a in ([] if FROM else ATS):
+    _order = B.get(a, [])
+    if a == "greenhouse" and GH_PRI: _ps = set(GH_PRI); _order = GH_PRI + [x for x in _order if x not in _ps]   # priority boards first (see GH_PRI)
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
-        for res in ex.map(FN[a], B.get(a, [])): jobs.extend(res)
+        for res in ex.map(FN[a], _order): jobs.extend(res)
+    if a == "greenhouse" and GH_PRI:
+        _pr = sum(1 for x in GH_PRI if x in GH_READ)
+        save_block("gh_pri_next", {"i": (GH_PRI_I + _pr) % len(GH_PRI_ALL), "read": _pr, "of": len(GH_PRI_ALL), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+        print(f"  greenhouse: read {_pr} of {len(GH_PRI)} priority boards", flush=True)
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED") and B.get(a):
         _L = B[a]; _j = next((k for k, x in enumerate(_L) if x not in GH_READ), None)
