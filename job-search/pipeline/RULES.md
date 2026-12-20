@@ -1454,3 +1454,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   offline (HARVEST_FROM=<scratchpad>/harvest/<tag>_raw_partial.json GATES_NO_CAP=1 python3 harvest.py <tag> 7 greenhouse)
   and route its kept rows; the next live stretch starts after the boards already read. A normal finish deletes the
   partial file. Re-run immediately as h1220b (no 429 had been seen in h1220a).
+- 2026-12-20 ~7:50 AM PT: Greenhouse stretch h1220d read 464 boards (20 priority + 444, wrapping past the end of the
+  list to board 29) before its 429 at 15:39Z; 0 new fits (Luster National EM = civil infrastructure, out). 49 boards
+  answered 404 in h1220c/h1220d (retired tokens): moved from boards.json "greenhouse" to "greenhouse_retired" so they stop
+  spending the ~13-reads-an-hour budget. Probing Ashby / Lever for them found Temporal (103 roles), Litmus, ManyChat, Alma
+  and Forethought on Ashby (added to boards.json "ashby" where missing; Outschool and DNSFilter were already there). The
+  other 42 (Grammarly, Opendoor, Warby Parker, Instabase, Transcarent, Abnormal, TigerGraph, Flipboard, ...) have no Ashby
+  / Lever board under those names; a discovery lane can look up where they moved.
