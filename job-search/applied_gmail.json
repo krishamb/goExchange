@@ -5060,8 +5060,11 @@
     "Director, Global AI Industry Solutions - Financial Services (IC Role)",
     "Engineering Manager - Enterprise AI"
    ],
-   "status": "rejected 2026-10-18; rejected 2026-12-02 (Director, Global AI Industry Solutions - Financial Services (IC Role), 261465): Cloudera via Workday 12:13 AM PT Dec 2: moving forward with other candidates",
-   "rejected": true
+   "status": "rejected 2026-10-18; rejected 2026-12-02 (Director, Global AI Industry Solutions - Financial Services (IC Role), 261465): Cloudera via Workday 12:13 AM PT Dec 2: moving forward with other candidates; rejected 2026-12-20 (Engineering Manager - Enterprise AI, 261523): Cloudera via Workday 12:16 AM PT Dec 20: decided not to move forward",
+   "rejected": true,
+   "rejected_roles": [
+    "Engineering Manager - Enterprise AI"
+   ]
   },
   "cloudflare": {
    "name": "Cloudflare",
