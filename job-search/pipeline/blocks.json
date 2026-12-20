@@ -1675,10 +1675,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797797580.1299994,
+  "until": 1797801196.6859102,
   "code": 403,
-  "at": "2026-12-20T19:13:00Z",
-  "note": "refused the leadership lane 20261220 (wget1.py)"
+  "at": "2026-12-20T20:13:16Z",
+  "note": "vc lane 20261220: 403 on https://ats.rippling.com/expo/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
