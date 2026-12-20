@@ -1496,3 +1496,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Not read by any sweep: Comeet (zipher 4B.00C, sentra 87.00B), Rippling (pathos), talent.confido.health, Daytona's Notion
   job pages (applications by email). Kalepa's Senior Backend (IT) stays out: same team as the Staff Backend (IT) already
   applied to on 12-17.
+- 2026-12-20 ~2:30 PM PT (applicant): "I need fresh Ashby list for Monday Evening, Perhaps sweep this evening" -> hold every
+  Ashby / Lever one_click row for ONE fresh auto page on Monday 2026-12-21 evening (reminder at 6 PM PT: rows_clickrun.py 8 -
+  roles posted in the last 7 days, not in the Gmail ledger, never on an earlier Click Run page, leadership first). No smaller
+  auto page before then. An evening Ashby / Lever discovery sweep runs Sunday 6 PM PT (reminder) on top of the hourly sweeps.
