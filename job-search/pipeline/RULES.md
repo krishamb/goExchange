@@ -1470,3 +1470,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   warbyparker, credsimple, skysafe, calibratecareers, collectivei, vultronai, voxy). Also: Ashby slug fixed to lowercase
   "firstprinciples" (the capitalized slug read 0 postings); Ashby change + simpleclosure added; Greenhouse civitech added;
   Lever sesame / civitech / immutable removed (moved).
+- 2026-12-20 ~12:00 PM PT: Greenhouse stretch h1220e (4 h 12 min after the 15:39Z 429) read only 36 boards (the 20 priority
+  boards + 16) before a 429 at 19:51Z, after h1220d had read 464 the same morning: the allowance is not a simple hourly bucket
+  (a daily or rolling budget fits better). Keep the 4-hour rule; next stretch from board 45 after 23:55Z.
