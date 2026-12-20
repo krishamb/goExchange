@@ -261,10 +261,13 @@ def W(k): why[k] = why.get(k, 0) + 1
 # forward. After a restart: screen the partial offline (HARVEST_FROM=harvest/<tag>_raw_partial.json harvest.py <tag> 7
 # greenhouse); the next live stretch starts after the boards already read. A normal finish deletes the partial file.
 _GH_CK_ON = not FROM and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED")
+_GH_CK_LAST = [-1]   # boards read at the last checkpoint: after a refusal the rest of the list is skipped unread, so nothing new to save
 def _gh_checkpoint(_jobs):
     if not _GH_CK_ON: return
     try:
         _rd = set(list(GH_READ)); _now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        if len(_rd) == _GH_CK_LAST[0]: return
+        _GH_CK_LAST[0] = len(_rd)
         _tmp = os.path.join(OUTD, f"{tag}_raw_partial.json.tmp")
         json.dump([j for j in _jobs if j.get("ats") == "greenhouse"], open(_tmp, "w")); os.replace(_tmp, os.path.join(OUTD, f"{tag}_raw_partial.json"))
         if GH_PRI:

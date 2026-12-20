@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797743496.4660077
+  "t": 1797744309.0661764
  },
  "remotive.com_last": {
   "at_ts": 1797737479.89018
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797730760.260647,
+  "until": 1797747884.2759275,
   "code": 429,
-  "at": "2026-12-20T00:39:20Z"
+  "at": "2026-12-20T05:24:44Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1664,11 +1664,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1193,
-  "read": 10,
+  "i": 1260,
+  "read": 86,
   "of": 1918,
-  "at": "2026-12-20T05:11:36Z",
-  "partial": true
+  "at": "2026-12-20T05:25:09Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1838,10 +1837,9 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 10,
-  "read": 10,
+  "i": 20,
+  "read": 20,
   "of": 60,
-  "at": "2026-12-20T05:11:36Z",
-  "partial": true
+  "at": "2026-12-20T05:25:09Z"
  }
 }
