@@ -1506,3 +1506,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Digital Remedy edyy.fa.us2 (CX_2002). Marriott's Oracle form needs applicant-only answers (shift availability, typed Full
   Name signature, military), so Marriott roles go to Apply Myself. Ashby board daisy-inc added. Guardian Life's Workday is
   guardianlife.wd5 / Guardian-Life-Careers (its Head of AI Platform Engineering is 30+ days old: out).
+- 2026-12-20 fde20 lane (applicant's 20 NYC FDE startups + 12 compliance / risk AI companies): no new rows. The named FDE
+  roles are older than 7 days (Baseten, Giga, Poetic, StackAI, Revin, Lovable Staff FDE held for the applicant's call on the
+  7-day rule for named lists, with Daytona x6), in the NYC office 5 days (Credal, Pace, Avoca, Clarion, ResolveAI, Valthos),
+  below the pay floor (Charta, Sardine FDE) or already listed / applied (Lovable FDE Lead, Parloa, Didero, Linq, Baseten EM
+  FDE, Quantifind AI FDE). Ashby board poetic added; Pace is Ashby withpace (known). CUBE AI and JetStream have no public
+  board; Noma's engineering is Tel Aviv; Novisto (Greenhouse novisto78) is Montreal-based, not added.
