@@ -1500,3 +1500,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Ashby / Lever one_click row for ONE fresh auto page on Monday 2026-12-21 evening (reminder at 6 PM PT: rows_clickrun.py 8 -
   roles posted in the last 7 days, not in the Gmail ledger, never on an earlier Click Run page, leadership first). No smaller
   auto page before then. An evening Ashby / Lever discovery sweep runs Sunday 6 PM PT (reminder) on top of the hourly sweeps.
+- 2026-12-20 afternoon lanes (dicebi, lead): Dice / Built In had nothing new that fits; leadership sources are saturated.
+  Oracle tenants added to orc_tenants.json (oracle.py never read them): Marriott ejwl.fa.us2 (MI_CS_1, CX), Nokia
+  fa-evmr-saasfaprod1.fa.ocs (CX_1), Blue Shield of California ecge.fa.us2 (CX_1003), Citizens hcgn.fa.us2 (CX_5001, fin),
+  Digital Remedy edyy.fa.us2 (CX_2002). Marriott's Oracle form needs applicant-only answers (shift availability, typed Full
+  Name signature, military), so Marriott roles go to Apply Myself. Ashby board daisy-inc added. Guardian Life's Workday is
+  guardianlife.wd5 / Guardian-Life-Careers (its Head of AI Platform Engineering is 30+ days old: out).

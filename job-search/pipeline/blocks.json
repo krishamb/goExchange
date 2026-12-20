@@ -1872,5 +1872,11 @@
   "code": 403,
   "at": "2026-12-20T22:53:23Z",
   "note": "lead lane 20261220b (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
+ },
+ "ejwl.fa.us2.oraclecloud.com": {
+  "until": 1797811730.6223366,
+  "code": 429,
+  "at": "2026-12-20T23:08:50Z",
+  "note": "lead lane 20261220b (ff.py): 429 on https://ejwl.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=\"26160706\",s (one-hour pause)"
  }
 }

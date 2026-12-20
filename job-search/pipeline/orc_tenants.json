@@ -139,5 +139,41 @@
   "site": "LazardProfessionalCareers",
   "company": "Lazard",
   "fin": true
+ },
+ {
+  "host": "ejwl.fa.us2.oraclecloud.com",
+  "site": "MI_CS_1",
+  "company": "Marriott",
+  "fin": false
+ },
+ {
+  "host": "ejwl.fa.us2.oraclecloud.com",
+  "site": "CX",
+  "company": "Marriott",
+  "fin": false
+ },
+ {
+  "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Nokia",
+  "fin": false
+ },
+ {
+  "host": "ecge.fa.us2.oraclecloud.com",
+  "site": "CX_1003",
+  "company": "Blue Shield of California",
+  "fin": false
+ },
+ {
+  "host": "hcgn.fa.us2.oraclecloud.com",
+  "site": "CX_5001",
+  "company": "Citizens",
+  "fin": true
+ },
+ {
+  "host": "edyy.fa.us2.oraclecloud.com",
+  "site": "CX_2002",
+  "company": "Digital Remedy",
+  "fin": false
  }
 ]

@@ -76285,5 +76285,29 @@
   "id": "822d42c5a521",
   "added": "2026-12-20T20:25:34Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Marriott International",
+  "title": "Senior Director, Digital Product Management \u2013 Hotel, Brand, & Luxury Experiences",
+  "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26160706",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (Oracle Recruiting Cloud PostedDate, employer date) (oracle); New York, NY or Bethesda, MD (Oracle record: primary Bethesda, MD + New York, NY) - New York leadership title: counts on-site or hybrid; not stated in the captured description (first 6,000 characters); a New York range is usually posted further down. oracle. Oracle Recruiting Cloud tenant ejwl.fa.us2.oraclecloud.com, site MI_CS_1 (Marriott; not in orc_tenants.json, so oracle.py never reads it) - Oracle bot candidate (apply_oraclecloud.py), requisition 26160706. Domain Lead for Marriott's Hotel Websites and Brand Sites product grouping: leads Product Managers and cross-functional teams, owns the multi-year roadmap for hotel / brand / luxury digital experiences, reports to the VP, Hotel & Brand Digital Experiences; asks 10+ years of digital product management / eCommerce. Director / Senior Director of Product is in scope. gates.allow OK (GATES_NO_CAP=1, 0 prior; Marriott's other listed rows are VP AI Products, Director Technical PM CEC Technology and Senior SWE - different roles). Lead lane 2026-12-20b. | Oracle bot not run: Marriott's Oracle form (seen 2026-12-20 on three Marriott roles) asks shift availability, a typed Full Name signature and a military question that only the applicant can answer. Source: lead lane 2026-12-20 afternoon.",
+  "id": "2ae40a434755",
+  "added": "2026-12-20T23:21:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Nokia",
+  "title": "R&D Director",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42377",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (oracle); Remote US (US Virtual - CA); $147,000-$250,000. Posted 2026-12-15 (Oracle employer date). YOUR CALL before applying: generic Applied R&D / R&D management text with no team or technology named; Nokia's record marks it 'Individual contributor' and it requires NSA/CAPS approval to access a US customer network (telecom network R&D). Bot not run for that reason. Source: lead lane 2026-12-20 afternoon.",
+  "id": "0a6b74faee7c",
+  "added": "2026-12-20T23:21:43Z",
+  "sent": []
  }
 ]
