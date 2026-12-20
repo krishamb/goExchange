@@ -255,11 +255,35 @@ if "greenhouse" in B and B["greenhouse"] and not os.environ.get("HARVEST_ONLY") 
 FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
 jobs, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
+# 2026-12-20: the 8:45 PM PT stretch (h1220a) read ~125 boards in 23 minutes and lost them all when the container
+# restarted, because results, gh_next, gh_pri_next and gh_last were only written at the end. Every 10 Greenhouse boards
+# the sweep now saves the jobs read so far to harvest/<tag>_raw_partial.json and moves gh_next / gh_pri_next / gh_last
+# forward. After a restart: screen the partial offline (HARVEST_FROM=harvest/<tag>_raw_partial.json harvest.py <tag> 7
+# greenhouse); the next live stretch starts after the boards already read. A normal finish deletes the partial file.
+_GH_CK_ON = not FROM and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED")
+def _gh_checkpoint(_jobs):
+    if not _GH_CK_ON: return
+    try:
+        _rd = set(list(GH_READ)); _now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        _tmp = os.path.join(OUTD, f"{tag}_raw_partial.json.tmp")
+        json.dump([j for j in _jobs if j.get("ats") == "greenhouse"], open(_tmp, "w")); os.replace(_tmp, os.path.join(OUTD, f"{tag}_raw_partial.json"))
+        if GH_PRI:
+            _pr = sum(1 for x in GH_PRI if x in _rd)
+            save_block("gh_pri_next", {"i": (GH_PRI_I + _pr) % len(GH_PRI_ALL), "read": _pr, "of": len(GH_PRI_ALL), "at": _now, "partial": True})
+        _L = B.get("greenhouse") or []
+        if _L:
+            _j = next((k for k, x in enumerate(_L) if x not in _rd), None)
+            save_block("gh_next", {"i": 0 if _j is None else (GH_ROT + _j) % len(_L), "read": len(_rd), "of": len(_L), "at": _now, "partial": True})
+        save_block("gh_last", {"t": time.time()})
+        print(f"  greenhouse checkpoint: {len(_rd)} boards read, {sum(1 for j in _jobs if j.get('ats') == 'greenhouse')} postings saved", flush=True)
+    except Exception as _e: print("  greenhouse checkpoint failed:", repr(_e)[:200], flush=True)
 for a in ([] if FROM else ATS):
     _order = B.get(a, [])
     if a == "greenhouse" and GH_PRI: _ps = set(GH_PRI); _order = GH_PRI + [x for x in _order if x not in _ps]   # priority boards first (see GH_PRI)
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
-        for res in ex.map(FN[a], _order): jobs.extend(res)
+        for _k, res in enumerate(ex.map(FN[a], _order), 1):
+            jobs.extend(res)
+            if a == "greenhouse" and _k % 10 == 0: _gh_checkpoint(jobs)   # 2026-12-20: progress survives a container restart
     if a == "greenhouse" and GH_PRI:
         _pr = sum(1 for x in GH_PRI if x in GH_READ)
         save_block("gh_pri_next", {"i": (GH_PRI_I + _pr) % len(GH_PRI_ALL), "read": _pr, "of": len(GH_PRI_ALL), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
@@ -270,6 +294,9 @@ for a in ([] if FROM else ATS):
         _nx = 0 if _j is None else (GH_ROT + _j) % len(_L)
         save_block("gh_next", {"i": _nx, "read": len(GH_READ), "of": len(_L), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
         print(f"  greenhouse: read {len(GH_READ)} of {len(_L)} boards; next sweep starts at board {_nx}", flush=True)
+if not FROM:
+    try: os.remove(os.path.join(OUTD, f"{tag}_raw_partial.json"))
+    except OSError: pass
 if NOT_FOUND and not FROM:   # 2026-12-17: boards whose API answered 404 (wrong or retired token), for boards.json clean-up
     json.dump(sorted(NOT_FOUND), open(os.path.join(OUTD, f"{tag}_404.json"), "w"), indent=1); print(f"  404 boards: {len(NOT_FOUND)} (harvest/{tag}_404.json)", flush=True)
 if FROM: jobs = json.load(open(FROM))

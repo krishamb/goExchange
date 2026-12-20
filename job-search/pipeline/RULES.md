@@ -1447,3 +1447,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   applications weighted double; companies at the 10-per-company limit, never-apply, interviewing or capped are skipped).
 - 2026-12-19: Upstart's own cap (3 applications per 60 days, RULES 2026-12-17) is now enforced by gates.APP_LIMIT until
   2027-02-15 (before this it was only written here).
+- 2026-12-20 ~9:10 PM PT (Sat Dec 19 PT): the 8:45 PM PT Greenhouse stretch (h1220a) read ~125 boards in 23 minutes and
+  lost them all when the container restarted at 05:08Z (results, gh_next, gh_pri_next and gh_last were only written at
+  the end). harvest.py now checkpoints every 10 Greenhouse boards: harvest/<tag>_raw_partial.json (Greenhouse postings
+  read so far) and blocks.json gh_next / gh_pri_next / gh_last ("partial": true). After a restart, screen the partial
+  offline (HARVEST_FROM=<scratchpad>/harvest/<tag>_raw_partial.json GATES_NO_CAP=1 python3 harvest.py <tag> 7 greenhouse)
+  and route its kept rows; the next live stretch starts after the boards already read. A normal finish deletes the
+  partial file. Re-run immediately as h1220b (no 429 had been seen in h1220a).
