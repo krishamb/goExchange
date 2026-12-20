@@ -35293,7 +35293,12 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer"
-   ]
+   ],
+   "status": "rejected 2026-12-20 (Senior Software Engineer): Brainlabs email 5:00 AM PT Dec 20: not moving forward",
+   "rejected_roles": [
+    "Senior Software Engineer"
+   ],
+   "rejected": true
   },
   "westerndigital": {
    "name": "Western Digital",
