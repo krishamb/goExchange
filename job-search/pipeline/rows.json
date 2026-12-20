@@ -65695,7 +65695,8 @@
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z"
-  ]
+  ],
+  "dropped": "employer date: first published on Greenhouse 2026-06-09 (Built In re-dated it); outside the 7-day window (builtin lane 20261220) 2026-12-20T19:36:24Z"
  },
  {
   "route": "apply_myself",
@@ -73413,13 +73414,13 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "SupplyHouse.com",
   "title": "Director of Enterprise AI Adoption",
   "url": "https://builtin.com/job/director-enterprise-ai-adoption/13762908",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); Remote US (Built In: USA / Remote, Oregon); $212,413 - $318,620. Leads company-wide AI adoption (internal transformation rather than product engineering) - check the scope and remote states before applying. Built In dates it 2026-12-18; no employer board found. Source: hourly Built In bi1218o. Source: hourly bi1218o (Built In). | Remote only for people who live in (or relocate to) listed states: Arizona, Delaware, Florida, Georgia, Kentucky, Nevada, New Jersey, New York and others - California is not on the list, so this needs a move to e.g. New York or Florida.",
+  "apply_url": "https://job-boards.greenhouse.io/supplyhouse/jobs/6295981004",
+  "note": "Posted 2026-12-18 (builtin); Remote US (Built In: USA / Remote, Oregon); $212,413 - $318,620. Leads company-wide AI adoption (internal transformation rather than product engineering) - check the scope and remote states before applying. Built In dates it 2026-12-18; no employer board found. Source: hourly Built In bi1218o. Source: hourly bi1218o (Built In). | Remote only for people who live in (or relocate to) listed states: Arizona, Delaware, Florida, Georgia, Kentucky, Nevada, New Jersey, New York and others - California is not on the list, so this needs a move to e.g. New York or Florida. | 2026-12-20 builtin lane 20261220: Greenhouse job 6295981004 (first published 2026-12-18 per the saved sweep) -> Greenhouse bot.",
   "id": "0a0bc018d507",
   "added": "2026-12-18T14:34:16Z",
   "sent": [
@@ -76059,12 +76060,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "oraclecloud",
   "company": "Marriott International",
   "title": "Director Technical Product Manager, CEC Technology - COE",
   "url": "https://builtin.com/job/director-technical-product-manager-cec-technology-coe/13805712",
-  "apply_url": "",
-  "note": "Posted 2026-12-20 (builtin); location as posted; pay not stated. Built In dates it 2026-12-20 and marks it remote (US); Bethesda, MD headquarters also listed, so confirm it is remote before applying (Maryland on-site / hybrid is out). Pay not stated; asks 10+ years. Director of product for Marriott's Customer Engagement Center platforms (contact-center channels, guest and associate experience: strategy, roadmap, governance, delivery). Employer page not resolved (Built In shows employer links only to signed-in visitors); apply on Marriott's careers site. Source: builtin bi1220j. Source: builtin bi1220j.",
+  "apply_url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26159548",
+  "note": "Posted 2026-12-20 (builtin); location as posted; pay not stated. Built In dates it 2026-12-20 and marks it remote (US); Bethesda, MD headquarters also listed, so confirm it is remote before applying (Maryland on-site / hybrid is out). Pay not stated; asks 10+ years. Director of product for Marriott's Customer Engagement Center platforms (contact-center channels, guest and associate experience: strategy, roadmap, governance, delivery). Employer page not resolved (Built In shows employer links only to signed-in visitors); apply on Marriott's careers site. Source: builtin bi1220j. Source: builtin bi1220j. | 2026-12-20 builtin lane 20261220: Marriott's Oracle record job 26159548, posted 2026-12-18, remote US -> Oracle bot. | 2026-12-20T19:42:59Z Oracle bot: Marriott's form (Oracle, ejwl.fa.us2 MI_CS_1) was filled except questions only you can answer: 'Shift Availability' (early morning / day / evening / overnight / weekend) and the typed 'Full Name' signature; it also asks a voluntary military-service disclosure and a Full-Time / Part-Time / Seasonal schedule box. Apply on Marriott's careers site (the bot's draft may be waiting there if you sign in with the same email).",
   "id": "0b695122d74e",
   "added": "2026-12-20T10:33:15Z",
   "sent": []
@@ -76151,6 +76152,30 @@
   "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220.",
   "id": "959882475e4b",
   "added": "2026-12-20T19:19:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Marriott International",
+  "title": "Vice President, AI Products",
+  "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26160212",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (oraclecloud); Remote (United States) - Oracle record: primary Bethesda, MD HQ + secondary location 'United States'; careers page jobLocationType TELECOMMUTE, applicants US; not stated. Posted 2026-12-17 by Marriott's own Oracle Recruiting Cloud record (job 26160212, site MI_CS_1, ExternalPostedStartDate 2026-12-17T17:03Z, posted until 2027-01-29, RequisitionType Executive); careers page https://careers.marriott.com/vice-president-ai-products/job/P1-7976227-0 (JobPosting datePosted 2026-12-17T19:46Z). Oracle bot candidate (tenant ejwl.fa.us2 / MI_CS_1 is NOT in orc_tenants.json), otherwise Apply Myself. Leads Marriott's enterprise AI product portfolio (predictive AI, generative AI, agents) from discovery to adoption; builds the AI product organization (technical product leaders, designers, AI solution architects); partners with Data Science and Global Technology. Asks: Master's degree or higher, 12+ years across enterprise data / applied data science or ML / technical product leadership, hands-on data science (has personally built or validated predictive models). Marriott text: HQ roles are hybrid for candidates within commuting distance of Bethesda even when listed remote. VP pay rule: pay not stated (passes). Built In card 13756841 ('Reposted', first listed ~Dec 18): builtin.py had marked it seen earlier and it was never routed; today's posting passes every rule. Source: builtin lane 20261220. Source: builtin lane 20261220. | 2026-12-20T19:42:59Z Oracle bot: Marriott's form (Oracle, ejwl.fa.us2 MI_CS_1) was filled except questions only you can answer: 'Shift Availability' (early morning / day / evening / overnight / weekend) and the typed 'Full Name' signature; it also asks a voluntary military-service disclosure and a Full-Time / Part-Time / Seasonal schedule box. Apply on Marriott's careers site (the bot's draft may be waiting there if you sign in with the same email).",
+  "id": "f6886f550aa5",
+  "added": "2026-12-20T19:36:24Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Marriott International",
+  "title": "Senior Software Engineer",
+  "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26159550",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (oraclecloud); Remote (United States) - Oracle record: primary Bethesda, MD + secondary location 'United States'; careers page TELECOMMUTE, applicants US; not stated. Posted 2026-12-14 by Marriott's own Oracle Recruiting Cloud record (job 26159550, site MI_CS_1, ExternalPostedStartDate 2026-12-14T21:47Z, posted until 2027-01-22); careers page https://careers.marriott.com/senior-software-engineer/job/P1-7948821-0. Oracle bot candidate, otherwise Apply Myself. Engineering-lead IC: Scala-based data platforms, services and web apps, distributed systems (availability, scalability, consistency), AWS, CI/CD; leads and mentors engineers incl. onshore / offshore vendor teams. Asks 8+ years software development + 4+ years supporting production systems. Found on Marriott's careers site while resolving the Built In VP card (not seen on Built In). Source: builtin lane 20261220. Source: builtin lane 20261220. | 2026-12-20T19:42:59Z Oracle bot: Marriott's form (Oracle, ejwl.fa.us2 MI_CS_1) was filled except questions only you can answer: 'Shift Availability' (early morning / day / evening / overnight / weekend) and the typed 'Full Name' signature; it also asks a voluntary military-service disclosure and a Full-Time / Part-Time / Seasonal schedule box. Apply on Marriott's careers site (the bot's draft may be waiting there if you sign in with the same email).",
+  "id": "8f3149caceb1",
+  "added": "2026-12-20T19:36:24Z",
   "sent": []
  }
 ]

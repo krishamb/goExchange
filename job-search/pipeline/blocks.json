@@ -1546,10 +1546,10 @@
   "note": "mded lane 20261217c: 403 on https://group.bnpparibas/robots.txt (one-hour pause)"
  },
  "apply.deloitte.com": {
-  "until": 1797471986.3686697,
+  "until": 1797798470.229787,
   "code": 406,
-  "at": "2026-12-17T00:46:26Z",
-  "note": "mded lane 20261217c: 406 on https://apply.deloitte.com/careers/sitemap_index.xml (one-hour pause)"
+  "at": "2026-12-20T19:27:50Z",
+  "note": "leadership lane 20261220 (ff.py): 406 on https://apply.deloitte.com/en_US/careers/SearchJobs/managing%20director?listFilterMode=1&jobRecordsPerPage=50&jobSort=schemaField_3_70_3 (one-hour pause)"
  },
  "jobs.dayforcehcm.com": {
   "until": 1797498610.9980955,
