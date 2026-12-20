@@ -76189,5 +76189,29 @@
   "id": "be15bd4cb1fe",
   "added": "2026-12-20T19:49:41Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Disney",
+  "title": "Lead Software Engineer",
+  "url": "https://join.disneycareers.com/us/en/job/10166666",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (workday); Celebration, FL, USA (Florida counts in any work mode); $150,500 - $201,800 (posted hiring range for Orlando, FL). workday. NOT a leadership role: listed after the leadership rows because it was found while reading Disney's career site (Workday was closed to every lane today). Walt Disney Attractions Technology LLC (Disney Experiences), Disney Cruise Line software: leads design, development and deployment of complex software solutions and technical projects; 7+ years of software / platform engineering asked. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166666: resolve the Workday job link with one search before the Workday bot (url above is Disney's own posting page). gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220.",
+  "id": "6c47bd406c72",
+  "added": "2026-12-20T20:04:49Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Disney",
+  "title": "Senior Product Manager",
+  "url": "https://join.disneycareers.com/us/en/job/10166698",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Orlando, FL, USA (Florida counts in any work mode); $137,200 - $184,000 (posted hiring range for Orlando, FL). workday. NOT a leadership role (listed after the leadership rows; found on Disney's career site while Workday was closed to every lane). Walt Disney Attractions Technology LLC (Disney Experiences): leads product initiatives for immersive digital guest / cast experiences; minimum 5 years, Agile, data analysis. Product management is in scope; pay max $184K clears the $180K floor. Workday tenant disney.wd5.myworkdayjobs.com, site disneycareer, requisition 10166698: resolve the Workday job link before the Workday bot. gates.allow OK (GATES_NO_CAP, 3 prior). Leadership lane 2026-12-20. Source: leadership lane 20261220 (Disney Workday tenant disney.wd5 / disneycareer; the job link needs one Workday search). Source: leadership lane 20261220.",
+  "id": "d1c6f02571a3",
+  "added": "2026-12-20T20:04:49Z",
+  "sent": []
  }
 ]
