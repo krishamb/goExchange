@@ -1434,3 +1434,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   careers-site option (Cigna offered only Agency / Career Site / Recruiter / Referred by Employee).
 - Jobvite bot recorded by record_bot.py (jv_batch_*.json); per-item "answers" fill pre-screen menus from saved facts
   (Imagine Learning: start 2 weeks from offer, full-time, travel up to 25% -> "Up to 30%" band, minimum base $250K band).
+- 2026-12-19 ~4:35 PM PT: ledger turn-downs (applied_gmail.json "status") must be APPENDED to an existing status ("old; new"),
+  never overwrite it; today's Garner Health, Life360 and Mill updates briefly overwrote older notes and were restored from git.
