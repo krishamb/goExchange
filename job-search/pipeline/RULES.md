@@ -1436,3 +1436,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (Imagine Learning: start 2 weeks from offer, full-time, travel up to 25% -> "Up to 30%" band, minimum base $250K band).
 - 2026-12-19 ~4:35 PM PT: ledger turn-downs (applied_gmail.json "status") must be APPENDED to an existing status ("old; new"),
   never overwrite it; today's Garner Health, Life360 and Mill updates briefly overwrote older notes and were restored from git.
+- 2026-12-19 ~4:45 PM PT: Greenhouse boards-api budget estimate from today's stretches (163 boards after the night's rest,
+  then 68 / 52 / 61 at ~2 h gaps, 14 at 20 s spacing, 52 after a 4 h gap): it behaves like a bucket that refills at roughly
+  13 board reads an hour and holds about 160. A full pass over the 1,918 boards therefore takes about 6 days whatever the
+  schedule. Idea for tomorrow: read a rotating set of high-yield boards (companies with recent fits / applications) at the
+  start of each stretch before continuing the rotation, so the boards that matter most are read every day.
