@@ -1461,3 +1461,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and Forethought on Ashby (added to boards.json "ashby" where missing; Outschool and DNSFilter were already there). The
   other 42 (Grammarly, Opendoor, Warby Parker, Instabase, Transcarent, Abnormal, TigerGraph, Flipboard, ...) have no Ashby
   / Lever board under those names; a discovery lane can look up where they moved.
+- 2026-12-20 ~12:00 PM PT: the ashlev lane found that 27 of the 49 "retired" Greenhouse boards still point at the same token
+  (careers-page embeds / redirects / current search results), so h1220d's 404s were probably boards-api answers under load,
+  not companies leaving. Restored 29 (those 27 + lineleap + akoya, whose pages link both Greenhouse and a new ATS) to the
+  rotation. Rule: a board is retired only after it answers 404 in TWO different stretches (re-test first). Kept retired: the
+  confirmed moves (changedotorgsourcing -> Ashby change; contextualai, arine, opendoor -> Rippling; outschool, dnsfilter,
+  temporaltechnologies, litmus46, manychat, alma, forethought -> Ashby) and unresolved ones (stairwell, thirtymadison,
+  warbyparker, credsimple, skysafe, calibratecareers, collectivei, vultronai, voxy). Also: Ashby slug fixed to lowercase
+  "firstprinciples" (the capitalized slug read 0 postings); Ashby change + simpleclosure added; Greenhouse civitech added;
+  Lever sesame / civitech / immutable removed (moved).

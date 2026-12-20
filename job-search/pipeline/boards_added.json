@@ -1300,7 +1300,8 @@
   "monumentsoftwareinc": "2026-12-17T00:49:51Z",
   "couchbaseinc": "2026-12-17T01:05:34Z",
   "lookout": "2026-12-17T01:05:34Z",
-  "devrev": "2026-12-17T01:05:34Z"
+  "devrev": "2026-12-17T01:05:34Z",
+  "civitech": "2026-12-20 ashlev lane: Civitech moved from Lever"
  },
  "ashby": {
   "1mind": "(listed earlier)",
@@ -2685,7 +2686,9 @@
   "manychat": "2026-12-20: Greenhouse board retired (404); company found on Ashby",
   "alma": "2026-12-20: Greenhouse board retired (404); company found on Ashby",
   "forethought": "2026-12-20: Greenhouse board retired (404); company found on Ashby",
-  "FirstPrinciples": "2026-12-20: found via Jobicy; company moved from Greenhouse to Ashby"
+  "firstprinciples": "2026-12-20: company moved from Greenhouse to Ashby (slug is lowercase in the posting API)",
+  "change": "2026-12-20 ashlev lane: Change.org moved from Greenhouse changedotorgsourcing",
+  "simpleclosure": "2026-12-20 ashlev lane: SimpleClosure (NYC)"
  },
  "lever": {
   "cx2": "2026-11-28T12:08:37Z",
