@@ -75996,5 +75996,29 @@
   "id": "212a2b0ab321",
   "added": "2026-12-20T04:33:08Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "indeed",
+  "company": "Iron Forge Development",
+  "title": "Chief Technology Officer",
+  "url": "https://www.indeed.com/viewjob?jk=7ef2f54ff5e33bc2",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (indeed); location as posted; $262,900 - $359,900 a year. Posted 2026-12-17 (Indeed alert, 'Easily apply'); Palm Beach Gardens, FL (Florida allowed); $262.9K-$359.9K. Iron Forge Development is a software commercialization firm (ironforge.co); no careers page found, so the posting lives only on Indeed: apply there. Role: technology strategy, team management, IT infrastructure, security, AI integration. Source: Indeed CTO alert 2026-12-20 06:33Z. Source: Indeed CTO alert 1220.",
+  "id": "86da09d7baf1",
+  "added": "2026-12-20T07:30:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "indeed",
+  "company": "Funders App",
+  "title": "Chief Technology Officer",
+  "url": "https://www.indeed.com/viewjob?jk=bab1674d144c6499",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (indeed); location as posted; $183,000 - $256,000 a year. Posted ~2026-12-17 (Indeed alert '3 days ago', 'Easily apply'); North Miami Beach, FL (Florida allowed); $183K-$256K. Funders App is a small business-funding fintech (fundersapp.com, 11-50 people); no careers page found, so the posting lives only on Indeed: apply there. Role: technology strategy and operations, team, IT security, cloud. Source: Indeed CTO alert 2026-12-20 06:33Z. Source: Indeed CTO alert 1220.",
+  "id": "ede9dac82a1d",
+  "added": "2026-12-20T07:30:45Z",
+  "sent": []
  }
 ]
