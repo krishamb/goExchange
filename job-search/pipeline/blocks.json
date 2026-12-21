@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797819032.8745973
+  "t": 1797833916.1465898
  },
  "remotive.com_last": {
-  "at_ts": 1797810956.143175
+  "at_ts": 1797832667.628736
  },
  "jobicy.com_last": {
-  "at_ts": 1797818185.0470738
+  "at_ts": 1797832672.3316863
  },
  "myworkdayjobs.com": {
   "until": 1797829997.0001347,
@@ -51,10 +51,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797833407.431674,
+  "until": 1797837072.0786395,
   "code": 429,
-  "at": "2026-12-21T05:10:07Z",
-  "note": "resolve1221 lane C2: 429 on https://apply.workable.com/api/v3/accounts/irth-solutions/jobs (one-hour pause)"
+  "at": "2026-12-21T06:11:12Z",
+  "note": "resolve1221 lane D (ATS feasibility, workable): 429 on https://apply.workable.com/api/v3/accounts/articore-group/jobs (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -69,9 +69,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1797822632.4882941,
+  "until": 1797837515.6459095,
   "code": 429,
-  "at": "2026-12-21T02:10:32Z"
+  "at": "2026-12-21T06:18:35Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -122,10 +122,10 @@
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
  },
  "jobs.dover.com": {
-  "until": 1797833832.073074,
+  "until": 1797837453.822236,
   "code": 401,
-  "at": "2026-12-21T05:17:12Z",
-  "note": "resolve1221 lane D (ATS feasibility, dover): 401 on https://jobs.dover.com/api/v1/users/auth_context (one-hour pause)"
+  "at": "2026-12-21T06:17:33Z",
+  "note": "resolve1221 lane D (ATS feasibility, dover): 401 on https://jobs.dover.com/api/v1/clients/get_requesting_users_client (one-hour pause)"
  },
  "www.rippling.com": {
   "until": 1796168550.1516445,
@@ -188,10 +188,10 @@
   "note": "ashlev lane 20261216d: 403 on https://startup.jobs/?q=head+of+engineering (one-hour pause)"
  },
  "careers.amperecomputing.com": {
-  "until": 1797797378.415399,
+  "until": 1797834998.9500694,
   "code": 403,
-  "at": "2026-12-20T19:09:38Z",
-  "note": "dice lane 20261220 employer posting check: 403 on https://careers.amperecomputing.com/robots.txt (one-hour pause)"
+  "at": "2026-12-21T05:36:38Z",
+  "note": "resolve1221 lane C2: 403 on https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer (one-hour pause)"
  },
  "www.bloomreach.com": {
   "until": 1796623179.7577164,
@@ -864,10 +864,10 @@
   "note": "refused the leadership lane 20261220 (wk_search.py)"
  },
  "jobs.gusto.com": {
-  "until": 1797562482.587072,
+  "until": 1797834858.1184962,
   "code": 403,
-  "at": "2026-12-18T01:54:42Z",
-  "note": "fl24 lane 20261218b (Florida named list): 403 on https://jobs.gusto.com/boards/dermasensor-inc-9c670196-4b2a-4a12-8ba8-2928bf20ee6d (one-hour pause)"
+  "at": "2026-12-21T05:34:18Z",
+  "note": "resolver lane C1 20261221: 403 on https://jobs.gusto.com/postings/trutec-ai-inc-staff-software-engineer-7568ae0d-c38c-49bc-b504-9847ef1801da (one-hour pause)"
  },
  "careers.appliedmaterials.com": {
   "until": 1797365418.5814674,
@@ -1665,8 +1665,8 @@
  "gh_next": {
   "i": 106,
   "read": 0,
-  "of": 1903,
-  "at": "2026-12-21T02:10:32Z"
+  "of": 1907,
+  "at": "2026-12-21T06:18:36Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1839,19 +1839,13 @@
   "i": 40,
   "read": 0,
   "of": 60,
-  "at": "2026-12-21T02:10:32Z"
+  "at": "2026-12-21T06:18:36Z"
  },
  "app.jobvite.com": {
   "until": 1797797046.3119082,
   "code": 429,
   "at": "2026-12-20T19:04:06Z",
   "note": "refused the leadership lane 20261220 (jv_feed.py)"
- },
- "api.getro.com": {
-  "until": 1797834402.6172895,
-  "code": 406,
-  "at": "2026-12-21T05:26:42Z",
-  "note": "resolve1221 lane B: 406 on https://api.getro.com/api/v2/collections/10323/search/jobs (one-hour pause)"
  },
  "www.employbl.com": {
   "until": 1797801498.1549802,
@@ -1960,5 +1954,11 @@
   "code": 403,
   "at": "2026-12-21T05:30:25Z",
   "note": "resolver lane C1 20261221: 403 on https://www.foundit.in/job/network-infrastructure-software-development-principal-engineer-arrcus-inc-bengaluru-bangalore-69973443?utm_source=freehire.me (one-hour pause)"
+ },
+ "careers.vizientinc.com": {
+  "until": 1797835118.985427,
+  "code": 403,
+  "at": "2026-12-21T05:38:38Z",
+  "note": "resolve1221 lane C2: 403 on https://careers.vizientinc.com/api/apply/v2/jobs?domain=vizientinc.com&query=Engineering%20Manager&num=50&sort_by=timestamp (one-hour pause)"
  }
 }
