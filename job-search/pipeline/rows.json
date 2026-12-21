@@ -77014,5 +77014,53 @@
   "id": "6fcb66e8c166",
   "added": "2026-12-21T09:00:19Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Samsara",
+  "title": "Applied Product Manager, AI Agents",
+  "url": "https://job-boards.greenhouse.io/samsara/jobs/8439071",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (greenhouse); Remote, Remote - DC; Remote - NYC; Remote - SF Bay Area; pay not stated. Greenhouse stretch h1221b (posted 2026-12-17T19:18Z): remote SF Bay Area option. Source: greenhouse stretch h1221b.",
+  "id": "62372ff0efd6",
+  "added": "2026-12-21T09:07:43Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Natera",
+  "title": "Sr Product Manager, Billing",
+  "url": "https://job-boards.greenhouse.io/natera/jobs/6291369004",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); Remote, US Remote; pay not stated. Greenhouse stretch h1221b (posted 2026-12-16T19:09Z): US remote. Source: greenhouse stretch h1221b.",
+  "id": "8e584e0b15ea",
+  "added": "2026-12-21T09:07:43Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Nuro",
+  "title": "Staff Software Engineer, C++ Onboard Infrastructure",
+  "url": "https://job-boards.greenhouse.io/nuro/jobs/8501183",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); Mountain View, California (HQ); pay not stated. Greenhouse stretch h1221b (posted 2026-12-18T16:47Z): Bay Area; C++ systems infrastructure (applicant asked for C++ roles). Source: greenhouse stretch h1221b.",
+  "id": "07c9d2845a27",
+  "added": "2026-12-21T09:07:43Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Nuro",
+  "title": "Senior Software Engineer, Software Updates",
+  "url": "https://job-boards.greenhouse.io/nuro/jobs/8501193",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); Mountain View, California (HQ); pay not stated. Greenhouse stretch h1221b (posted 2026-12-18T16:51Z): Bay Area; software-update (OTA) platform. Source: greenhouse stretch h1221b.",
+  "id": "f3a367c3f42f",
+  "added": "2026-12-21T09:07:43Z",
+  "sent": []
  }
 ]
