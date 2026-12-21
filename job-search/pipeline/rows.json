@@ -77410,5 +77410,41 @@
   "id": "0fce7b99fdb6",
   "added": "2026-12-21T18:01:19Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FlowGen Labs",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/71c34e3a-f0e6-4fcf-a151-c9800f078c8e",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/71c34e3a-f0e6-4fcf-a151-c9800f078c8e/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, San Francisco, CA (on-site); $225K \u2013 $450K. Hourly sweep 12-21: enterprise AI agents inside SAP environments (finance / operations workflows); SF on-site. Source: hourly 1221s.",
+  "id": "b298e2ee46e5",
+  "added": "2026-12-21T19:01:21Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FlowGen Labs",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/70b33bf6-97c6-469f-b683-5b872412afee",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/70b33bf6-97c6-469f-b683-5b872412afee/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, San Francisco, CA (on-site); $200K \u2013 $375K. Hourly sweep 12-21: builds and launches enterprise AI agents in customers' SAP environments; SF on-site. Source: hourly 1221s.",
+  "id": "3dabe7ea628e",
+  "added": "2026-12-21T19:01:21Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Loft Orbital",
+  "title": "Backend Engineer - Execution & Insights",
+  "url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d",
+  "apply_url": "https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d/apply",
+  "note": "Posted 2026-12-21 (lever); on-site, San Francisco, CA (on-site); $150,000 - $195,000. Hourly sweep 12-21: backend for satellite tasking and Earth-observation data processing (software, not flight hardware); unleveled, SF pay max over $180K; the higher of two SF bands. Source: hourly 1221s.",
+  "id": "5dc46e90691a",
+  "added": "2026-12-21T19:01:21Z",
+  "sent": []
  }
 ]
