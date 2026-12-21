@@ -231,7 +231,10 @@ def bay_signal(j):
     ys = [int(x) for x in YRS.findall(j.get("jd") or "") if int(x) < 40]
     return bool(ys) and max(ys) >= 5
 FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.g. HARVEST_FROM=<scratchpad>/harvest/<tag>_raw.json
-if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY"):   # a named-board re-sweep is exempt
+# 2026-12-21: HARVEST_GH_CONTINUE=1 continues a stretch that was stopped from outside (the session's 2-hour job limit or a
+# restart) before Greenhouse refused anything; gh_last moved forward at its checkpoints, so without it the guard below
+# would idle a still-open allowance for 2 hours. Never use it after a refusal (the boards-api pause in blocks.json still applies).
+if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_GH_CONTINUE"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
 B = json.load(open(os.path.join(HERE, "boards.json")))
 ASHBY_HOSTED = set(B.get("ashby_hosted") or [])   # 2026-12-15: Ashby boards read from their hosted page (posting API answers 404)
