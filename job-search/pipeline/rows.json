@@ -58466,19 +58466,19 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "workday",
   "company": "Thomson Reuters",
   "title": "Director, Model Inference Engineering",
-  "url": "https://www.builtinnyc.com/job/director-model-inference-engineering/12840209",
-  "apply_url": "",
-  "note": "Posted 2026-12-04 (builtin); New York, NY or San Francisco, CA (hybrid; other eligible TR offices listed); $212,100 - $393,900. Posted 2026-12-04 (Built In). Built In card 12840209. Director of model inference engineering at Thomson Reuters Labs (serving the Thomson LLM family; GPU capacity, regions and cost); hybrid, eligible offices include New York City and San Francisco (also LA / Irvine / McLean / DC); base $212,100-$393,900; employer ATS likely Workday (not opened). Posted date is Built In's (employer posting not opened; Built In re-dates some older employer postings, so confirm the employer's date when applying). Source: builtin lane 20261213b. | 2026-12-15 Built In resolve: dropped, employer posted 2026-11-18 (older than 14 days; Built In re-dated it).",
+  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Model-Inference-Engineering_JREQ205597-6",
+  "apply_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Eagan-Minnesota/Director--Model-Inference-Engineering_JREQ205597-6",
+  "note": "Posted 2026-12-18 (Workday re-post, JREQ205597); hybrid, New York / Eagan / Frisco / Ann Arbor / Toronto; $212,100 \u2013 $393,900. Thomson Reuters' careers site still needs you to verify your account (use 'resend verification'), then apply there yourself; the Workday bot cannot sign in. | 2026-12-21: restored (re-posted within 7 days); takes the Senior Software Engineer row's place under the 10-per-company limit (leadership first).",
   "id": "6682dbdcfad4",
   "added": "2026-12-13T19:53:20Z",
   "sent": [
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z"
   ],
-  "dropped": true
+  "posted": "2026-12-18"
  },
  {
   "route": "apply_myself",
@@ -74946,14 +74946,16 @@
   "title": "Senior Software Engineer",
   "url": "https://www.builtinnyc.com/job/senior-software-engineer/13790593",
   "apply_url": "",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219d). | New York hybrid, full-stack (CoCounsel Applications); same Thomson Reuters account-verification step first.",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219d). | New York hybrid, full-stack (CoCounsel Applications); same Thomson Reuters account-verification step first. | 2026-12-21: dropped to stay within 10 per company; Director, Model Inference Engineering (re-posted 12-18) takes this slot (leadership first).",
   "id": "417ba7d17278",
   "added": "2026-12-19T03:34:24Z",
   "sent": [
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z"
   ],
-  "updated": "2026-12-19T03:34:33Z"
+  "updated": "2026-12-19T03:34:33Z",
+  "dropped": true,
+  "dropped_at": "2026-12-21T02:49:58Z"
  },
  {
   "route": "apply_myself",
@@ -76358,6 +76360,30 @@
   "note": "Posted 2026-12-18 (greenhouse); San Francisco, CA (Bay Area); pay not stated. Posted 2026-12-18 (Greenhouse first_published); San Francisco; pay not stated. Leads the Product & Analytics function of Flexport Capital (Flexport's fintech lending / payments unit: inventory financing, lines of credit, trade finance): owns the product, AI and analytics roadmap, program management and KPIs, leads 2-3 reports; 5+ years in fintech or big tech. Source: applicant's freight list 2026-12-20 (Flexport) + Greenhouse read hfront1220g. Source: Flexport (applicant's freight list).",
   "id": "0936aeb56763",
   "added": "2026-12-21T02:11:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Thomson Reuters",
+  "title": "Lead Software Engineer \u2013 Applied AI (FDE)",
+  "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-New-York-New-York/Lead-Software-Engineer---Applied-AI---FDE-_JREQ206930-4",
+  "apply_url": "",
+  "note": "Posted 2026-12-20 (workday); Hybrid, San Francisco, New York and other US sites; $146,800 \u2013 $272,600. Thomson.dev applied-AI forward deployed engineering (JREQ206930). Thomson Reuters' careers site still needs you to verify your account (use 'resend verification'), then apply there yourself; the Workday bot cannot sign in. Source: hourly sweep 1221c + Thomson Reuters Workday check.",
+  "id": "e290897e7f4a",
+  "added": "2026-12-21T02:49:34Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "OpenAI Deployment Company",
+  "title": "Technical Deployment Lead - US",
+  "url": "https://jobs.ashbyhq.com/openai-deployment-company/5cd993bb-b9da-4df7-9ff0-3338c6bf4825",
+  "apply_url": "https://jobs.ashbyhq.com/openai-deployment-company/5cd993bb-b9da-4df7-9ff0-3338c6bf4825/application",
+  "note": "Posted 2026-12-16 (ashby); Hybrid, San Francisco or New York; $170K \u2013 $400K + equity. OpenAI's deployment arm (DeployCo); OpenAI exception. Held for the Monday evening page. Source: hourly sweep 1221c + Thomson Reuters Workday check.",
+  "id": "35360ec4e1cc",
+  "added": "2026-12-21T02:49:34Z",
   "sent": []
  }
 ]
