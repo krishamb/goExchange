@@ -77618,5 +77618,41 @@
   "id": "c96e58487b2a",
   "added": "2026-12-21T20:01:03Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Shipt",
+  "title": "Director of Product Management - Gig Lifecycle",
+  "url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Director-of-Product-Management---Gig-Lifecycle_R4394",
+  "apply_url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Director-of-Product-Management---Gig-Lifecycle_R4394",
+  "note": "Posted 2026-12-21 (workday); San Francisco, CA (posting also lists Birmingham, AL and Minneapolis, MN) - SF Bay Area, any work mode; up to $252K (stated maximum). Afternoon leadership lane 12-21: Employer date: Workday startDate 2026-12-21 (found by the brief's workday.py wdlead1221 resume run, 18:53-19:01Z, no refusal). Product leadership for the shopper (gig worker) lifecycle; Director of Product counts (applicant rule). Gate ok (Shipt: 1 prior - Senior Software Engineer listed 12-17). Workday bot (Shipt's Workday was used by the bot on 12-17). Source: leadership lane 1221b.",
+  "id": "bc6bbeed6779",
+  "added": "2026-12-21T20:02:57Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle",
+  "company": "Marriott International",
+  "title": "Director, Product Engineering",
+  "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26157632",
+  "apply_url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26157632",
+  "note": "Posted 2026-12-21 (oracle); Remote (United States) or Bethesda, MD - the requisition itself states a 'Remote Pay Range', and its secondary location is 'United States'; Remote $121,700 - $204,700; Bethesda, MD $130,000 - $218,700 (requisition 'Additional Information'). Afternoon leadership lane 12-21: Employer date: Oracle Recruiting Cloud PostedDate 2026-12-21 (requisition 26157632, RequisitionType Management; same job on site CX). Leads the engineering teams (5 agile teams) that build and run Marriott's Revenue Management products and platforms (Global Revenue Strategy Platform), partnering with the Director of Product Management; 8+ years software engineering incl. 5+ years leading multiple teams; cloud, CI/CD, data engineering and AI a plus. The morning lane could not read this tenant (429 at 15:11Z). Not yet on careers.marriott.com (sitemap checked). Apply Myself because Marriott's Oracle form needs applicant-only answers (typed full-name signature, shift availability, military) - RULES 2026-12-20; the Oracle bot can try it if those are answered. Source: leadership lane 1221b.",
+  "id": "f04a4e03948d",
+  "added": "2026-12-21T20:02:57Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Shipt",
+  "title": "Staff Engineer",
+  "url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Staff-Engineer_R4389-1",
+  "apply_url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Staff-Engineer_R4389-1",
+  "note": "Posted 2026-12-21 (workday); San Francisco, CA (posting also lists Minneapolis, MN) - SF Bay Area, any work mode; up to $185K (stated maximum). Afternoon leadership lane 12-21: NOT a leadership role: listed after the leadership rows because the brief's Workday leadership search returned it (Workday's fuzzy match) with an in-window date, Bay Area location and a stated maximum above the $180K floor. Employer date: Workday startDate 2026-12-21. The team / stack was NOT read (this lane makes no Workday requests outside workday.py): skip it if the posting turns out to be mobile, front-end, QA or SRE. Source: leadership lane 1221b.",
+  "id": "5ee973295271",
+  "added": "2026-12-21T20:02:57Z",
+  "sent": []
  }
 ]

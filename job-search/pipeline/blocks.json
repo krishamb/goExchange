@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797883186.6606638
+  "t": 1797883394.8583584
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -9,10 +9,10 @@
   "at_ts": 1797883000.3645842
  },
  "myworkdayjobs.com": {
-  "until": 1797877418.0813992,
+  "until": 1797886991.5869517,
   "code": 429,
-  "at": "2026-12-21T17:23:38Z",
-  "why": "CXS search on circles.wd103 (main session, after the 17:22Z pause)"
+  "at": "2026-12-21T20:03:11Z",
+  "why": "CXS job-detail on shipt.wd1 answered 429 (main session, after the leadership lane's 30-tenant search and the Citi bot run)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -1661,10 +1661,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1106,
-  "read": 100,
+  "i": 1126,
+  "read": 120,
   "of": 1910,
-  "at": "2026-12-21T19:59:46Z",
+  "at": "2026-12-21T20:03:14Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1838,7 +1838,7 @@
   "i": 22,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T19:59:46Z",
+  "at": "2026-12-21T20:03:14Z",
   "partial": true
  },
  "app.jobvite.com": {
