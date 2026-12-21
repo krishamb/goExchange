@@ -1676,5 +1676,68 @@
   "site": "Selective_Insurance_Careers",
   "company": "Selective",
   "note": "2026-12-21T21:27:18Z g5 lane (Selective)"
+ },
+ {
+  "url": "https://sunrun.wd5.myworkdayjobs.com/Sunrun_Careers",
+  "tenant": "sunrun",
+  "site": "Sunrun_Careers",
+  "company": "Sunrun",
+  "note": "2026-12-21T21:32:32Z g4 lane (Sunrun (SF Bay Area))"
+ },
+ {
+  "url": "https://happen.wd1.myworkdayjobs.com/External",
+  "tenant": "happen",
+  "site": "External",
+  "company": "LendingClub",
+  "note": "2026-12-21T21:32:32Z g4 lane (LendingClub (SF; bank))"
+ },
+ {
+  "url": "https://fuze.wd1.myworkdayjobs.com/FuzeHealthCareerSite",
+  "tenant": "fuze",
+  "site": "FuzeHealthCareerSite",
+  "company": "Fuze Health (linked from Alto Pharmacy)",
+  "note": "2026-12-21T21:32:32Z g4 lane (linked from alto.com careers (Alto Pharmacy, SF) - confirm)"
+ },
+ {
+  "url": "https://velera.wd5.myworkdayjobs.com/VeleraCareers",
+  "tenant": "velera",
+  "site": "VeleraCareers",
+  "company": "Velera",
+  "note": "2026-12-21T21:32:32Z g4 lane (Velera (St. Petersburg, FL))"
+ },
+ {
+  "url": "https://ghc.wd1.myworkdayjobs.com/Kaplan_Careers",
+  "tenant": "ghc",
+  "site": "Kaplan_Careers",
+  "company": "Kaplan",
+  "note": "2026-12-21T21:32:32Z g4 lane (Kaplan (Fort Lauderdale, FL))"
+ },
+ {
+  "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite",
+  "tenant": "cityblockhealth",
+  "site": "CityblockExternalCareerSite",
+  "company": "Cityblock Health",
+  "note": "2026-12-21T21:32:32Z g4 lane (Cityblock Health (remote / NYC))"
+ },
+ {
+  "url": "https://progyny.wd5.myworkdayjobs.com/progyny",
+  "tenant": "progyny",
+  "site": "progyny",
+  "company": "Progyny",
+  "note": "2026-12-21T21:32:32Z g4 lane (Progyny (NYC / remote))"
+ },
+ {
+  "url": "https://wpengine.wd1.myworkdayjobs.com/WP_Engine",
+  "tenant": "wpengine",
+  "site": "WP_Engine",
+  "company": "WP Engine",
+  "note": "2026-12-21T21:32:32Z g4 lane (WP Engine (Austin / remote))"
+ },
+ {
+  "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite",
+  "tenant": "clio",
+  "site": "ClioCareerSite",
+  "company": "Clio",
+  "note": "2026-12-21T21:32:32Z g4 lane (Clio (legal tech; remote USA + Canada; HN Dec post))"
  }
 ]

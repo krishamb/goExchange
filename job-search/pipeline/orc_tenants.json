@@ -217,5 +217,12 @@
   "company": "VITAS Healthcare",
   "fin": false,
   "note": "2026-12-21T21:27:18Z g5 lane: VITAS Healthcare (Miami); low value"
+ },
+ {
+  "host": "efuq.fa.us6.oraclecloud.com",
+  "site": "HiltonGrandVacations",
+  "company": "Hilton Grand Vacations",
+  "fin": false,
+  "note": "2026-12-21T21:32:32Z g4 lane: Hilton Grand Vacations (Orlando, FL)"
  }
 ]
