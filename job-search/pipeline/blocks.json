@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797893204.4119115
+  "t": 1797897465.835323
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
  },
  "jobicy.com_last": {
-  "at_ts": 1797883000.3645842
+  "at_ts": 1797897357.2570589
  },
  "myworkdayjobs.com": {
   "until": 1797899177.849777,
@@ -1655,9 +1655,10 @@
  },
  "gh_next": {
   "i": 1602,
-  "read": 101,
+  "read": 10,
   "of": 2094,
-  "at": "2026-12-21T22:46:44Z"
+  "at": "2026-12-21T23:57:45Z",
+  "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1827,10 +1828,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 32,
-  "read": 20,
+  "i": 42,
+  "read": 10,
   "of": 60,
-  "at": "2026-12-21T22:46:44Z"
+  "at": "2026-12-21T23:57:45Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1797869229.1235938,
