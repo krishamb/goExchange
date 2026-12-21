@@ -9,10 +9,10 @@
   "at_ts": 1797803758.8629103
  },
  "myworkdayjobs.com": {
-  "until": 1797807361.4085624,
+  "until": 1797821195.9328194,
   "code": 429,
-  "at": "2026-12-20T21:56:01Z",
-  "host": "marvell.wd1.myworkdayjobs.com"
+  "at": "2026-12-21T01:46:35Z",
+  "host": "guidewire.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797810550.2172625,
+  "until": 1797821598.4550366,
   "code": 429,
-  "at": "2026-12-20T22:49:10Z",
-  "note": "lead lane 20261220b (ff.py): 429 on https://apply.workable.com/api/v3/accounts/amerisave/jobs (one-hour pause)"
+  "at": "2026-12-21T01:53:18Z",
+  "note": "hosp_1 lane (2026-12-21): 429 on https://apply.workable.com/api/v3/accounts/docyt/jobs (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -1044,10 +1044,10 @@
   "note": "nyc lane 20261216e: 429 on https://www.grayscale.com/careers (one-hour pause)"
  },
  "swordhealth.com": {
-  "until": 1797453800.0339732,
+  "until": 1797821590.1883214,
   "code": 429,
-  "at": "2026-12-16T19:43:20Z",
-  "note": "nyc lane 20261216e: 429 on https://swordhealth.com/careers (one-hour pause)"
+  "at": "2026-12-21T01:53:10Z",
+  "note": "hc15 group-2 lane (2026-12-21): 429 on https://swordhealth.com/careers (one-hour pause)"
  },
  "www.kickstarter.com": {
   "until": 1797453805.363588,
@@ -1766,10 +1766,10 @@
   "note": "nylead lane 20261219b: 401 on https://careers.elcompanies.com/widgets (one-hour pause)"
  },
  "revolutpeople.com": {
-  "until": 1797666611.3715296,
+  "until": 1797821688.7400267,
   "code": 403,
-  "at": "2026-12-19T06:50:11Z",
-  "note": "hc15 lane 20261219d: 403 on https://revolutpeople.com/flok-health/public/careers/ (one-hour pause)"
+  "at": "2026-12-21T01:54:48Z",
+  "note": "hosp lane group 4 (2026-12-21): first refusal, 1 h pause"
  },
  "www.beonemedicines.com": {
   "until": 1797693328.1482885,
@@ -1878,5 +1878,29 @@
   "code": 429,
   "at": "2026-12-20T23:08:50Z",
   "note": "lead lane 20261220b (ff.py): 429 on https://ejwl.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=\"26160706\",s (one-hour pause)"
+ },
+ "www.slang.ai": {
+  "until": 1797821470.8544648,
+  "code": 403,
+  "at": "2026-12-21T01:51:10Z",
+  "note": "hosp_2 lane (2026-12-21): 403 on https://www.slang.ai/careers (one-hour pause)"
+ },
+ "www.reddoorz.com": {
+  "until": 1797821533.1368585,
+  "code": 403,
+  "at": "2026-12-21T01:52:13Z",
+  "note": "hosp lane 5 (2026-12-21): first refusal, 1 h pause"
+ },
+ "numastays.com": {
+  "until": 1797821533.7521842,
+  "code": 429,
+  "at": "2026-12-21T01:52:13Z",
+  "note": "hosp lane 5 (2026-12-21): first refusal, 1 h pause"
+ },
+ "nuitee.com": {
+  "until": 1797821720.342363,
+  "code": 429,
+  "at": "2026-12-21T01:55:20Z",
+  "note": "hosp lane group 4 (2026-12-21): first refusal, 1 h pause"
  }
 }

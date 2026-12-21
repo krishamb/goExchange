@@ -1518,3 +1518,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   length looks less important than a daily / rolling allowance. Test: h1220g starts 2 h after the 00:10Z 429 (02:08Z, the
   harvest.py gh_last floor). Background jobs must run as tracked background tasks (Bash run_in_background): the container
   restarts whenever the session goes idle and kills nohup'd processes (gh_sweep_1220f died three times on 2026-12-20).
+- 2026-12-20 ~6:00 PM PT (applicant): "https://openai.com/careers/search/ -> Apply to All Open AI Architects Roles, Be ruthless
+  staff engineer" -> for OpenAI ONLY, the frontier-lab rule (finance roles only) and the 10-per-company limit are lifted for
+  architect roles (every "Architect" title, incl. Applied AI / Support Systems / Security / Risk Standards architects) and for
+  staff-level engineering roles (OpenAI posts unleveled engineering titles at $266K+). Location rules still apply (SF / Bay
+  Area, New York, remote US); hardware / manufacturing / test / analog, sales / solutions engineers, language-specific and
+  corporate IT (Workday integrations) roles stay out; roles already in the Gmail ledger (196 OpenAI applications) are skipped.
+  Sent as a separate OpenAI auto page (ASHBY_AUTO_OPENAI_2026-12-21_0155Z_WIN.html, 111 roles: 14 architect / Staff, then 97
+  engineering, all dates). Posting dates were not limited ("Apply to All").
