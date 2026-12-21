@@ -1382,5 +1382,299 @@
   "site": "ReliaQuest_Careers",
   "company": "ReliaQuest",
   "note": "2026-12-21 g2 lane: Tampa, Florida (Florida any mode); site path seen on reliaquest.com/careers"
+ },
+ {
+  "url": "https://flywire.wd108.myworkdayjobs.com/flywirecareers",
+  "tenant": "flywire",
+  "site": "flywirecareers",
+  "company": "Flywire",
+  "note": "2026-12-21T21:27:18Z g5 lane (Flywire)"
+ },
+ {
+  "url": "https://fnz.wd3.myworkdayjobs.com/fnz_careers",
+  "tenant": "fnz",
+  "site": "fnz_careers",
+  "company": "FNZ",
+  "note": "2026-12-21T21:27:18Z g5 lane (FNZ)"
+ },
+ {
+  "url": "https://vertexinc.wd1.myworkdayjobs.com/VertexInc",
+  "tenant": "vertexinc",
+  "site": "VertexInc",
+  "company": "Vertex Inc",
+  "note": "2026-12-21T21:27:18Z g5 lane (Vertex Inc)"
+ },
+ {
+  "url": "https://avalara.wd1.myworkdayjobs.com/avalara_careers",
+  "tenant": "avalara",
+  "site": "avalara_careers",
+  "company": "Avalara",
+  "note": "2026-12-21T21:27:18Z g5 lane (Avalara)"
+ },
+ {
+  "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
+  "tenant": "q2ebanking",
+  "site": "Q2",
+  "company": "Q2",
+  "note": "2026-12-21T21:27:18Z g5 lane (Q2)"
+ },
+ {
+  "url": "https://temenos.wd103.myworkdayjobs.com/Temenoscareers",
+  "tenant": "temenos",
+  "site": "Temenoscareers",
+  "company": "Temenos",
+  "note": "2026-12-21T21:27:18Z g5 lane (Temenos)"
+ },
+ {
+  "url": "https://finastra.wd3.myworkdayjobs.com/FINC",
+  "tenant": "finastra",
+  "site": "FINC",
+  "company": "Finastra",
+  "note": "2026-12-21T21:27:18Z g5 lane (Finastra)"
+ },
+ {
+  "url": "https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak",
+  "tenant": "liveoakbancshares",
+  "site": "Live_Oak",
+  "company": "Live Oak Bank",
+  "note": "2026-12-21T21:27:18Z g5 lane (Live Oak Bank)"
+ },
+ {
+  "url": "https://axos.wd5.myworkdayjobs.com/Axos",
+  "tenant": "axos",
+  "site": "Axos",
+  "company": "Axos Bank",
+  "note": "2026-12-21T21:27:18Z g5 lane (Axos Bank)"
+ },
+ {
+  "url": "https://cardlytics.wd5.myworkdayjobs.com/CardlyticsExternalCareerSite",
+  "tenant": "cardlytics",
+  "site": "CardlyticsExternalCareerSite",
+  "company": "Cardlytics",
+  "note": "2026-12-21T21:27:18Z g5 lane (Cardlytics)"
+ },
+ {
+  "url": "https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers",
+  "tenant": "orionadvisor",
+  "site": "Orion_Careers",
+  "company": "Orion",
+  "note": "2026-12-21T21:27:18Z g5 lane (Orion)"
+ },
+ {
+  "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers",
+  "tenant": "assetmark",
+  "site": "AssetMark_Careers",
+  "company": "AssetMark",
+  "note": "2026-12-21T21:27:18Z g5 lane (AssetMark)"
+ },
+ {
+  "url": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services",
+  "tenant": "seic",
+  "site": "SEI_Global_Services",
+  "company": "SEI",
+  "note": "2026-12-21T21:27:18Z g5 lane (SEI)"
+ },
+ {
+  "url": "https://devoted.wd1.myworkdayjobs.com/Devoted",
+  "tenant": "devoted",
+  "site": "Devoted",
+  "company": "Devoted Health",
+  "note": "2026-12-21T21:27:18Z g5 lane (Devoted Health)"
+ },
+ {
+  "url": "https://syniverse.wd1.myworkdayjobs.com/SyniverseCareers",
+  "tenant": "syniverse",
+  "site": "SyniverseCareers",
+  "company": "Syniverse",
+  "note": "2026-12-21T21:27:18Z g5 lane (Syniverse, Tampa FL)"
+ },
+ {
+  "url": "https://fntg.wd5.myworkdayjobs.com/FNF-Careers",
+  "tenant": "fntg",
+  "site": "FNF-Careers",
+  "company": "Fidelity National Financial",
+  "note": "2026-12-21T21:27:18Z g5 lane (Fidelity National Financial, Jacksonville FL)"
+ },
+ {
+  "url": "https://tibco.wd5.myworkdayjobs.com/Cloud_Software_Group",
+  "tenant": "tibco",
+  "site": "Cloud_Software_Group",
+  "company": "Citrix / Cloud Software Group",
+  "note": "2026-12-21T21:27:18Z g5 lane (Citrix / Cloud Software Group, Fort Lauderdale FL)"
+ },
+ {
+  "url": "https://vystarcu.wd1.myworkdayjobs.com/Careers",
+  "tenant": "vystarcu",
+  "site": "Careers",
+  "company": "VyStar CU",
+  "note": "2026-12-21T21:27:18Z g5 lane (VyStar CU, Jacksonville FL)"
+ },
+ {
+  "url": "https://wfscorp.wd5.myworkdayjobs.com/wfscareers",
+  "tenant": "wfscorp",
+  "site": "wfscareers",
+  "company": "World Kinect",
+  "note": "2026-12-21T21:27:18Z g5 lane (World Kinect, Miami FL)"
+ },
+ {
+  "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers",
+  "tenant": "jabil",
+  "site": "Jabil_Careers",
+  "company": "Jabil",
+  "note": "2026-12-21T21:27:18Z g5 lane (Jabil, St. Petersburg FL)"
+ },
+ {
+  "url": "https://qualys.wd5.myworkdayjobs.com/Careers",
+  "tenant": "qualys",
+  "site": "Careers",
+  "company": "Qualys",
+  "note": "2026-12-21T21:27:18Z g5 lane (Qualys)"
+ },
+ {
+  "url": "https://greendotcorp.wd1.myworkdayjobs.com/gdc",
+  "tenant": "greendotcorp",
+  "site": "gdc",
+  "company": "Green Dot",
+  "note": "2026-12-21T21:27:18Z g5 lane (Green Dot)"
+ },
+ {
+  "url": "https://sonos.wd1.myworkdayjobs.com/sonos",
+  "tenant": "sonos",
+  "site": "sonos",
+  "company": "Sonos",
+  "note": "2026-12-21T21:27:18Z g5 lane (Sonos)"
+ },
+ {
+  "url": "https://netscout.wd108.myworkdayjobs.com/Careers",
+  "tenant": "netscout",
+  "site": "Careers",
+  "company": "NetScout",
+  "note": "2026-12-21T21:27:18Z g5 lane (NetScout)"
+ },
+ {
+  "url": "https://westernalliancebank.wd5.myworkdayjobs.com/WAB",
+  "tenant": "westernalliancebank",
+  "site": "WAB",
+  "company": "Western Alliance",
+  "note": "2026-12-21T21:27:18Z g5 lane (Western Alliance)"
+ },
+ {
+  "url": "https://associatedbank.wd1.myworkdayjobs.com/external_careers",
+  "tenant": "associatedbank",
+  "site": "external_careers",
+  "company": "Associated Bank",
+  "note": "2026-12-21T21:27:18Z g5 lane (Associated Bank)"
+ },
+ {
+  "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
+  "tenant": "sallie-mae",
+  "site": "Careers",
+  "company": "Sallie Mae",
+  "note": "2026-12-21T21:27:18Z g5 lane (Sallie Mae)"
+ },
+ {
+  "url": "https://navient.wd1.myworkdayjobs.com/Navient_Jobs",
+  "tenant": "navient",
+  "site": "Navient_Jobs",
+  "company": "Navient",
+  "note": "2026-12-21T21:27:18Z g5 lane (Navient)"
+ },
+ {
+  "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet",
+  "tenant": "nelnet",
+  "site": "MyNelnet",
+  "company": "Nelnet",
+  "note": "2026-12-21T21:27:18Z g5 lane (Nelnet)"
+ },
+ {
+  "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires",
+  "tenant": "moelis",
+  "site": "Experienced-Hires",
+  "company": "Moelis",
+  "note": "2026-12-21T21:27:18Z g5 lane (Moelis)"
+ },
+ {
+  "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers__",
+  "tenant": "pipersandler",
+  "site": "Piper_Sandler_Careers__",
+  "company": "Piper Sandler",
+  "note": "2026-12-21T21:27:18Z g5 lane (Piper Sandler)"
+ },
+ {
+  "url": "https://sprinklr.wd1.myworkdayjobs.com/careers",
+  "tenant": "sprinklr",
+  "site": "careers",
+  "company": "Sprinklr",
+  "note": "2026-12-21T21:27:18Z g5 lane (Sprinklr)"
+ },
+ {
+  "url": "https://blueowl.wd1.myworkdayjobs.com/blueowl",
+  "tenant": "blueowl",
+  "site": "blueowl",
+  "company": "Blue Owl",
+  "note": "2026-12-21T21:27:18Z g5 lane (Blue Owl)"
+ },
+ {
+  "url": "https://wellington.wd5.myworkdayjobs.com/External",
+  "tenant": "wellington",
+  "site": "External",
+  "company": "Wellington",
+  "note": "2026-12-21T21:27:18Z g5 lane (Wellington)"
+ },
+ {
+  "url": "https://gnw.wd1.myworkdayjobs.com/GNW",
+  "tenant": "gnw",
+  "site": "GNW",
+  "company": "Genworth",
+  "note": "2026-12-21T21:27:18Z g5 lane (Genworth)"
+ },
+ {
+  "url": "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers",
+  "tenant": "assurant",
+  "site": "Assurant_Careers",
+  "company": "Assurant",
+  "note": "2026-12-21T21:27:18Z g5 lane (Assurant)"
+ },
+ {
+  "url": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers",
+  "tenant": "markelcorp",
+  "site": "GlobalCareers",
+  "company": "Markel",
+  "note": "2026-12-21T21:27:18Z g5 lane (Markel)"
+ },
+ {
+  "url": "https://thrivent.wd5.myworkdayjobs.com/external",
+  "tenant": "thrivent",
+  "site": "external",
+  "company": "Thrivent",
+  "note": "2026-12-21T21:27:18Z g5 lane (Thrivent)"
+ },
+ {
+  "url": "https://mutualofomaha.wd108.myworkdayjobs.com/External",
+  "tenant": "mutualofomaha",
+  "site": "External",
+  "company": "Mutual of Omaha",
+  "note": "2026-12-21T21:27:18Z g5 lane (Mutual of Omaha)"
+ },
+ {
+  "url": "https://cnoinc.wd5.myworkdayjobs.com/Careers",
+  "tenant": "cnoinc",
+  "site": "Careers",
+  "company": "CNO",
+  "note": "2026-12-21T21:27:18Z g5 lane (CNO)"
+ },
+ {
+  "url": "https://kemper.wd5.myworkdayjobs.com/Kemper_Careers",
+  "tenant": "kemper",
+  "site": "Kemper_Careers",
+  "company": "Kemper",
+  "note": "2026-12-21T21:27:18Z g5 lane (Kemper)"
+ },
+ {
+  "url": "https://selective.wd504.myworkdayjobs.com/Selective_Insurance_Careers",
+  "tenant": "selective",
+  "site": "Selective_Insurance_Careers",
+  "company": "Selective",
+  "note": "2026-12-21T21:27:18Z g5 lane (Selective)"
  }
 ]

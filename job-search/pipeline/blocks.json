@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797888342.3206549
+  "t": 1797888445.8956187
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1398,
-  "read": 210,
+  "i": 1408,
+  "read": 220,
   "of": 1910,
-  "at": "2026-12-21T21:25:42Z",
+  "at": "2026-12-21T21:27:25Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1831,7 +1831,7 @@
   "i": 42,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T21:25:42Z",
+  "at": "2026-12-21T21:27:25Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -4695,5 +4695,11 @@
   "code": 403,
   "at": "2026-12-21T21:24:53Z",
   "note": "g3 lane (careers-page probe): 403 https://rotahealth.com/careers"
+ },
+ "images7.bamboohr.com": {
+  "until": 1797891965.5206518,
+  "code": 403,
+  "at": "2026-12-21T21:26:05Z",
+  "note": "d2 lane 20261221c: 403 on https://images7.bamboohr.com/careers/list (one-hour pause)"
  }
 }

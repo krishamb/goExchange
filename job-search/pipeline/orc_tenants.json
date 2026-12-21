@@ -175,5 +175,47 @@
   "site": "CX_2002",
   "company": "Digital Remedy",
   "fin": false
+ },
+ {
+  "host": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Verisk",
+  "fin": true,
+  "note": "2026-12-21T21:27:18Z g5 lane: Verisk; insurance data / AI analytics; many remote US roles"
+ },
+ {
+  "host": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CSXCareers",
+  "company": "CSX",
+  "fin": false,
+  "note": "2026-12-21T21:27:18Z g5 lane: CSX; Jacksonville FL HQ (Florida any mode); also site CX"
+ },
+ {
+  "host": "ebhz.fa.us2.oraclecloud.com",
+  "site": "Onity",
+  "company": "Onity Group",
+  "fin": true,
+  "note": "2026-12-21T21:27:18Z g5 lane: Onity Group (formerly Ocwen; West Palm Beach FL)"
+ },
+ {
+  "host": "ibpwjb.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "First Horizon",
+  "fin": true,
+  "note": "2026-12-21T21:27:18Z g5 lane: First Horizon (bank)"
+ },
+ {
+  "host": "eeab.fa.us2.oraclecloud.com",
+  "site": "CItizensCareers",
+  "company": "Citizens Property Insurance",
+  "fin": true,
+  "note": "2026-12-21T21:27:18Z g5 lane: Citizens Property Insurance (Florida)"
+ },
+ {
+  "host": "ejrz.fa.us2.oraclecloud.com",
+  "site": "CX_5001",
+  "company": "VITAS Healthcare",
+  "fin": false,
+  "note": "2026-12-21T21:27:18Z g5 lane: VITAS Healthcare (Miami); low value"
  }
 ]
