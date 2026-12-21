@@ -73,6 +73,7 @@ else:
 first,last=P["name"].split(" ",1)
 # label regex -> value ; order matters
 TEXT_RULES=[
+ (r"^(?!.*\b(born|birth|license|licensed|bar|certif\w*|registered|incorporat\w*|tax)\b).*(which|what) (us |u\.s\. )?state do you (currently )?(live|reside)( in)?\b|^(?!.*\b(born|birth|license|licensed|bar|certif\w*|registered|incorporat\w*|tax)\b).*(us |u\.s\. )?state of residence|state (in which )?you (currently )?(live|reside)", "California"),   # 2026-12-21 Bose: "Which US state do you live in? Please answer N/A if not applicable" was answered N/A; the applicant lives in California
  (r"^if you (were|have been|are a) (formerly|previously|former)\b.{0,30}\b(employed|worked|employee)\b|former worker record|if you (previously )?worked (here|for us) before,? (please )?(provide|list|enter)", "N/A (never employed here)"),   # 2026-12-17 Stord (Workday): follow-up for former employees; the applicant never worked there
  (r"(authori[sz]ation|eligibility|permission|status) to work\b.{0,80}\b(subject to an? expiration|expir\w*|time[- ]limited|temporary)|work authori[sz]ation\b.{0,60}\b(expir\w*|time[- ]limited|temporary)", "No (U.S. citizen)"),   # 2026-12-17 DISCO
  (r"\b(top|upper|highest|max(imum)?)\b( amount| end| bound| figure| number| value| point)?.{0,40}\b(compensation|salary|pay|base) range|\b(compensation|salary|pay) range\b.{0,40}\b(top|upper|highest|max(imum)?)\b", "325000"),   # 2026-12-17 CIS (Workday): "top amount of your target compensation range" got 250000; the applicant's range is $250K-$325K
@@ -671,7 +672,7 @@ CHOICE_RULES=[
  (r"^if you worked for .{1,40}, was it as an associate", ["I have never worked","Never","N/A","Not applicable"]),   # Nationwide (Oct 16)
  (r"recruiting operations to support the primary language", ["Fluent","Native","Advanced"]),   # Cardinal Health (Oct 16): English
  (r"centers of medicare (&|and) medicaid services.{0,300}(on-?site|vaccinat)", ["I will only work from home and will not be required","Not applicable"]),   # Ensemble (Oct 16): remote role
- (r"annual base salary expectation in usd", ["$200K – $250K","$200K - $250K","$200K-$250K","$250K – $300K"]),   # Alteryx buckets (IC band $200K-$300K)
+ (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K"]),   # Alteryx buckets: 2026-12-21 the $250K-$300K bracket first (applicant range $250K-$325K)
  (r"based out of the scout motors headquarters in charlotte", ["I do not live within 60 miles and CANNOT relocate","I do not live within 60 miles and cannot relocate"]),
  (r"based out of the scout motors location in san ramon", ["I live within 60 miles of the San Ramon"]),   # Santa Clara is ~40 miles from San Ramon
 
@@ -756,7 +757,7 @@ CHOICE_RULES=[
  (r"^if yes, please select the company below", ["N/A - None of the below","N/A","None of the above","Not Applicable"]),   # 10-15 Seneca Holdings follow-up   # 10-15 BigCommerce (U.S. citizen; queued roles are U.S.)
  (r"^have you represented yourself and your experience truthfully", ["Yes","yes"]),   # 10-15 Velir (answers come from his resume and standing answers)
  (r"^are you a bot\??\*?$", ["__ASK__"]),   # 10-15 Velir: an AI agent fills these forms, so the applicant answers this himself (never the filler)
- (r"annual base salary expectation in usd", ["$200K – $250K","$200K - $250K","$250K – $300K","$250K - $300K"]),   # 10-15 Alteryx $50K brackets (IC $200K-$300K: the lower band inside his range)
+ (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K"]),   # Alteryx $50K brackets: 2026-12-21 $250K-$300K first (applicant range $250K-$325K)
  (r"hold (legal )?permanent resident status in a country outside the (us|u\.s\.|united states)", ["No","no"]),   # 10-15 Analog Devices export-control question (U.S. citizen; no foreign residency on record)
  (r"commitments to another organi[sz]ation that (might|may|could|would) affect your employment", ["No","no"]),   # 10-15 Analog Devices (no non-compete or other binding commitment)   # 10-15 Samsung Research America: CCPA notice; he is a California resident   # 10-15 Graphcore: the name entered is his full name as on the resume
  (r"which of our offices would you prefer to work from|which (office|location) would you prefer to work (from|in|out of)", ["Milpitas, California","San Francisco","Palo Alto","Mountain View","Sunnyvale","San Jose","Santa Clara","Remote","New York"]),   # 10-15 Graphcore: lives in Santa Clara (Bay Area office first)

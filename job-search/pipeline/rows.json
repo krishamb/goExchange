@@ -67732,7 +67732,7 @@
   "title": "Product Manager, Computer-Aided Dispatch (CAD)",
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/details/Product-Manager--Computer-Aided-Dispatch--CAD-_R71284",
   "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/details/Product-Manager--Computer-Aided-Dispatch--CAD-_R71284",
-  "note": "Posted 2026-12-14 (builtin); Remote (US; Built In lists Chicago, IL); pay not stated. Built In shows 2026-12-14; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Remote (US; Built In lists Chicago, IL) Source: builtin lane 20261216d (undated). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-14; Plantation, FL (req R71284); other copies: Utah Remote Work (R71280, Utah-only remote = out), Chicago hybrid per Built I; R71284 (Plantation, FL) seen in a Workday search snapshot, link built with the /details/ form; R71280 Utah Remote Work posted 2026-12-14T15:04Z per zapply. Take the Florida req; main session to confir",
+  "note": "Posted 2026-12-14 (builtin); Remote (US; Built In lists Chicago, IL); pay not stated. Built In shows 2026-12-14; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Remote (US; Built In lists Chicago, IL) Source: builtin lane 20261216d (undated). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-14; Plantation, FL (req R71284); other copies: Utah Remote Work (R71280, Utah-only remote = out), Chicago hybrid per Built I; R71284 (Plantation, FL) seen in a Workday search snapshot, link built with the /details/ form; R71280 Utah Remote Work posted 2026-12-14T15:04Z per zapply. Take the Florida req; main session to confir | closed (Workday 'job closed', 2026-12-21)",
   "id": "a526754ee21c",
   "added": "2026-12-16T19:53:38Z",
   "sent": [
@@ -67742,7 +67742,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
   ],
-  "posted": "2026-12-14"
+  "posted": "2026-12-14",
+  "dropped": true
  },
  {
   "route": "bot_hold",
@@ -70290,13 +70291,13 @@
   "posted": "2026-12-16"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Elavon, Inc.",
   "title": "Senior Group Product Manager - Omni-Commerce Payments",
   "url": "https://usbank.wd1.myworkdayjobs.com/Elavon_Careers/job/New-York-NY/Senior-Group-Product-Manager---Omni-Commerce-Payments_2026-0038525",
   "apply_url": "https://usbank.wd1.myworkdayjobs.com/Elavon_Careers/job/New-York-NY/Senior-Group-Product-Manager---Omni-Commerce-Payments_2026-0038525",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 175355-206300. Built In 2026-12-17, San Francisco, $175-206K; payments (U.S. Bank's Elavon). Apply via the Built In listing Source: hourly 1216u Built In (05:38Z). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-16; Multi-location incl. San Francisco, CA (primary New York, NY); on-site 3+ days/week at a U.S. Bank location; U.S. Bank (Elavon) careers site careers.usbank.com Phenom search API: job 2026-0038525 posted 2026-12-16, multi_location lists San Francisco, CA among ~20 US cities; Workday apply link (Elavon_Careers",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 175355-206300. Built In 2026-12-17, San Francisco, $175-206K; payments (U.S. Bank's Elavon). Apply via the Built In listing Source: hourly 1216u Built In (05:38Z). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-16; Multi-location incl. San Francisco, CA (primary New York, NY); on-site 3+ days/week at a U.S. Bank location; U.S. Bank (Elavon) careers site careers.usbank.com Phenom search API: job 2026-0038525 posted 2026-12-16, multi_location lists San Francisco, CA among ~20 US cities; Workday apply link (Elavon_Careers | Workday bot stopped 2026-12-21: asks whether you are subject to a banking prohibition / removal order (FRB, FDIC, OCC) - your answer",
   "id": "b2d5bbca6526",
   "added": "2026-12-17T05:38:18Z",
   "sent": [
