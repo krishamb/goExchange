@@ -1512,3 +1512,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   below the pay floor (Charta, Sardine FDE) or already listed / applied (Lovable FDE Lead, Parloa, Didero, Linq, Baseten EM
   FDE, Quantifind AI FDE). Ashby board poetic added; Pace is Ashby withpace (known). CUBE AI and JetStream have no public
   board; Noma's engineering is Tel Aviv; Novisto (Greenhouse novisto78) is Montreal-based, not added.
+- 2026-12-20 ~5:30 PM PT: the applicant asked where the 4-hour Greenhouse wait came from. Answer: our own rule of thumb from
+  the Dec 19 pattern (stretches of 163, 68, 52, 61, then 14 boards before a 429; slower spacing did not help), not a
+  documented limit. Today's stretches after 4-hour waits read only 36 and 78 boards (vs 464 in the morning), so the wait
+  length looks less important than a daily / rolling allowance. Test: h1220g starts 2 h after the 00:10Z 429 (02:08Z, the
+  harvest.py gh_last floor). Background jobs must run as tracked background tasks (Bash run_in_background): the container
+  restarts whenever the session goes idle and kills nohup'd processes (gh_sweep_1220f died three times on 2026-12-20).
