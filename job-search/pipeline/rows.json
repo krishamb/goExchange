@@ -66525,17 +66525,17 @@
   "sent": []
  },
  {
-  "route": "dropped",
+  "route": "apply_myself",
   "ats": "rippling",
   "company": "Different",
   "title": "Applied AI Engineer",
   "url": "https://ats.rippling.com/differentai/jobs/1829b4c2-1db6-4a4c-b7f6-be852271b000",
   "apply_url": "",
-  "note": "Posted 2026-09-24 (rippling); San Francisco, CA (in office); $145,000 - $285,000. Posted 2026-09-24 (Rippling createdOn). Apply myself: Rippling ATS form (no bot for Rippling). Agents, evals and model systems for Different's B2B demand-generation product; no years stated; Different's one unleveled role (its SF Full Stack Engineer asks 3-6 years). Source: named-company list (applicant 2026-12-16, 35 AI companies): any open role, no 14-day window. Source: ailist35 lane 20261216n (applicant's 35-company list). | Dropped: posted 2026-09-24, older than the 7-day window (applicant 2026-12-18 ~11:20 PM PT: 'Only Jobs that are 7 days old').",
+  "note": "Posted 2026-09-24 (rippling); San Francisco, CA (in office); $145,000 - $285,000. Posted 2026-09-24 (Rippling createdOn). Apply myself: Rippling ATS form (no bot for Rippling). Agents, evals and model systems for Different's B2B demand-generation product; no years stated; Different's one unleveled role (its SF Full Stack Engineer asks 3-6 years). Source: named-company list (applicant 2026-12-16, 35 AI companies): any open role, no 14-day window. Source: ailist35 lane 20261216n (applicant's 35-company list). | Dropped: posted 2026-09-24, older than the 7-day window (applicant 2026-12-18 ~11:20 PM PT: 'Only Jobs that are 7 days old'). Released 2026-12-21 (Different is on the applicant's funded-21 list, any age; this row was dropped 12-19 only for the 7-day window). SF on-site 5 days, $145K-$285K, unleveled (Bay Area rule met), Rippling created 2026-09-24; apply on Rippling (no bot). Source: funded21A lane.",
   "id": "8123fbc401d2",
   "added": "2026-12-16T08:13:22Z",
   "sent": [],
-  "dropped": "2026-12-19T07:18:48Z"
+  "released": true
  },
  {
   "route": "apply_myself",
