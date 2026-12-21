@@ -11876,13 +11876,15 @@
    "dates": [
     "2026-09-30",
     "2026-11-11",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-21"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Applied AI Engineer - Kalepa for Underwriting",
     "Staff Backend Software Engineer - Kalepa for IT",
-    "Staff Backend Software Engineer - Kalepa for Operations"
+    "Staff Backend Software Engineer - Kalepa for Operations",
+    "Senior Backend Software Engineer - Kalepa for IT"
    ]
   },
   "kapitus": {
@@ -29228,11 +29230,13 @@
   "constantcontact": {
    "name": "Constant Contact",
    "dates": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-21"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Software Engineer Manager - Billing & Payments"
+    "Software Engineer Manager - Billing & Payments",
+    "Principal Product Manager - AI"
    ]
   },
   "pairteam": {

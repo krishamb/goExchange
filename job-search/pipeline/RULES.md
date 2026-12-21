@@ -1587,3 +1587,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (whose options such menus do not offer) no longer swallows it. s208/s209: Arize AI Head of Applied Research and Quince Director
   of Data Science submitted; Mercer Advisors Sr PM ($140K-$165K) and Scout Motors Sr TPM ($132K-$159.5K) dropped for pay. The
   h1221f read was paused at a checkpoint for the bot (kill at board 1025) and resumed as h1221g with HARVEST_GH_CONTINUE=1.
+- 2026-12-21 ~12:20 PM PT (applicant, answering "Apply to the ~25 roles held only by the 7-day rule (S&P Global, ETS, Taiga,
+  Daytona, FDE list)?"): "Apply to held roles". Released: S&P Global Global Head of Agentic Engineering (Workday bot), ETS CTO
+  Khan TED Institute (Apply Myself) and the 23 held rows of the fde20 / hc15b / hcstaff11 / hosp_2 / nyc20 lists (rows carry
+  "released"; rows_clickrun.py now lets released rows past ROWS_POST_DAYS). From now on, roles from APPLICANT-NAMED company lists
+  that fail only the 7-day window are routed (date in note), not held; general sweeps keep the 7-day rule.
+- 2026-12-21 ~12:35 PM PT (applicant): "I did not get a single Ashby list", "I want to apply for at least 200 Jobs today across 2500
+  Websites, Go for it. I need Ashby list and rest all should be applied", "Spin up 10 agents for greenhouse, Ashby list" ->
+  the auto page goes out as soon as roles are ready (not held for 6 PM); 43-role page sent 20:38Z; 10 discovery agents (d1-d5
+  Ashby, g1-g5 Greenhouse / leadership; brief SC/lanes/BRIEF_20261221c_disc.md) + 13-startups and 9 AI-employee list agents.
+- 2026-12-21 ~12:38 PM PT (ops): the container restarted (uptime reset ~20:38Z); the detached Greenhouse read h1221g had stopped at
+  its 20:17Z checkpoint (board 1206). Resumed as h1221h with HARVEST_GH_CONTINUE=1 after bot batch s210 (Kalepa, Constant Contact
+  submitted; Fora Travel to Apply Myself: "8+ years of web development" question).
