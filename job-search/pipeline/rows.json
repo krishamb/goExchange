@@ -78165,5 +78165,41 @@
   "id": "54fd3eb9e10a",
   "added": "2026-12-21T21:38:38Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gusto",
+  "company": "Alpine Specialty",
+  "title": "Head of Engineering",
+  "url": "https://jobs.gusto.com/postings/alpine-specialty-head-of-engineering-a7292ffa-9edd-4545-b66e-b7baf39856e6",
+  "apply_url": "https://jobs.gusto.com/postings/alpine-specialty-head-of-engineering-a7292ffa-9edd-4545-b66e-b7baf39856e6",
+  "note": "Posting date not shown (gusto); location not read (Gusto page paused for tools until 22:32Z); pay not stated. AI underwriting startup ($3M raise announced Nov 18); leadership. Location, pay and date not read: Gusto was paused for tools. UNDATED (company page only; no posting date shown): check it is current before applying. Source: d3 discovery lane 20261221c (recently funded startups). Source: d3 lane 1221c (undated).",
+  "id": "1dea857172bf",
+  "added": "2026-12-21T21:54:24Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "COUNT",
+  "title": "Senior Software Engineer (ledger + AI)",
+  "url": "https://www.getcount.com/us/careers/senior-software-engineer",
+  "apply_url": "https://www.getcount.com/us/careers/senior-software-engineer",
+  "note": "Posting date not shown (email); remote, Seattle or Remote (US); pay not stated. TypeScript / Node / Postgres ledger plus AI; asks 5+ years; applications by email (the page gives the address). UNDATED (company page only; no posting date shown): check it is current before applying. Source: d3 discovery lane 20261221c (recently funded startups). Source: d3 lane 1221c (undated).",
+  "id": "a94e54a49e28",
+  "added": "2026-12-21T21:54:24Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Smirk Health",
+  "title": "Product Manager, Fintech",
+  "url": "https://smirkhealth.com/careers/fintech-product-manager",
+  "apply_url": "https://smirkhealth.com/careers/fintech-product-manager",
+  "note": "Posting date not shown (email); remote, Remote (US; team works Central Time); pay not stated. $12M seed (Dec 15); asks 7+ years in fintech / payments; applications by email; team works Central Time hours (your call). UNDATED (company page only; no posting date shown): check it is current before applying. Source: d3 discovery lane 20261221c (recently funded startups). Source: d3 lane 1221c (undated).",
+  "id": "10c9bb6751cd",
+  "added": "2026-12-21T21:54:24Z",
+  "sent": []
  }
 ]
