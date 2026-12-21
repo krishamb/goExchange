@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797891278.7146502
+  "t": 1797891385.1875796
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -9,10 +9,10 @@
   "at_ts": 1797883000.3645842
  },
  "myworkdayjobs.com": {
-  "until": 1797891029.5900471,
+  "until": 1797894999.5113883,
   "code": 429,
-  "at": "2026-12-21T21:10:29Z",
-  "why": "429 on a shipt.wd1 job-detail GET (main session); Workday tenants share one edge (workday.py convention), so every tenant waits the same hour"
+  "at": "2026-12-21T22:16:39Z",
+  "host": "reliaquest.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1500,
-  "read": 80,
+  "i": 1510,
+  "read": 90,
   "of": 2041,
-  "at": "2026-12-21T22:14:38Z",
+  "at": "2026-12-21T22:16:25Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1831,7 +1831,7 @@
   "i": 12,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T22:14:38Z",
+  "at": "2026-12-21T22:16:25Z",
   "partial": true
  },
  "app.jobvite.com": {
