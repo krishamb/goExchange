@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797886546.3738103
+  "t": 1797886653.2995815
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -711,10 +711,10 @@
   "note": "d1 lane 20261221c YC site scan: 429 on https://www.drafttherecord.com/ (one-hour pause)"
  },
  "www.citadel.com": {
-  "until": 1797810792.0758395,
+  "until": 1797890268.1941578,
   "code": 403,
-  "at": "2026-12-20T22:53:12Z",
-  "note": "lead lane 20261220b (ff.py): 403 on https://www.citadel.com/careers/open-opportunities/ (one-hour pause)"
+  "at": "2026-12-21T20:57:48Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.citadel.com/careers/open-opportunities/ (one-hour pause)"
  },
  "jobs.centene.com": {
   "until": 1797497889.6006265,
@@ -969,10 +969,10 @@
   "note": "g2 discovery lane 20261221c: 403 on https://www.cohesity.com/careers (one-hour pause)"
  },
  "www.wtwco.com": {
-  "until": 1797453419.48634,
+  "until": 1797890221.6145153,
   "code": 429,
-  "at": "2026-12-16T19:36:59Z",
-  "note": "bay lane 20261216e: 429 on one careers-page read (https://www.newfront.com/careers); one-hour pause"
+  "at": "2026-12-21T20:57:01Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 429 on https://www.wtwco.com/en-us"
  },
  "sword.com": {
   "until": 1797453460.425648,
@@ -981,10 +981,10 @@
   "note": "bay lane 20261216e: 429 on one careers-page read (https://www.headspace.com/careers); one-hour pause"
  },
  "www.hims.com": {
-  "until": 1797453461.6086857,
+  "until": 1797890182.1453247,
   "code": 403,
-  "at": "2026-12-16T19:37:41Z",
-  "note": "bay lane 20261216e: 403 on one careers-page read (https://www.hims.com/careers-professional); one-hour pause"
+  "at": "2026-12-21T20:56:22Z",
+  "note": "g4 lane 1221c: 403 on https://www.hims.com/careers"
  },
  "medium.com": {
   "until": 1797453487.93163,
@@ -1167,10 +1167,10 @@
   "note": "remote lane 20261216e: 403 on https://www.rainfocus.com/careers (one-hour pause)"
  },
  "www.canva.com": {
-  "until": 1797454100.2953763,
+  "until": 1797890257.1406183,
   "code": 403,
-  "at": "2026-12-16T19:48:20Z",
-  "note": "remote lane 20261216e: 403 on https://www.canva.com/careers (one-hour pause)"
+  "at": "2026-12-21T20:57:37Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.canva.com/careers (one-hour pause)"
  },
  "ro.co": {
   "until": 1797454100.8335378,
@@ -1656,10 +1656,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1227,
-  "read": 40,
+  "i": 1237,
+  "read": 50,
   "of": 1910,
-  "at": "2026-12-21T20:55:46Z",
+  "at": "2026-12-21T20:57:33Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1833,7 +1833,7 @@
   "i": 42,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T20:55:46Z",
+  "at": "2026-12-21T20:57:33Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -2908,5 +2908,113 @@
   "code": 429,
   "at": "2026-12-21T20:56:21Z",
   "note": "d2 lane 20261221c: 429 on https://answers.com/ (one-hour pause)"
+ },
+ "alienvault.com": {
+  "until": 1797890186.1175754,
+  "code": 403,
+  "at": "2026-12-21T20:56:26Z",
+  "note": "d2 lane 20261221c: 403 on https://alienvault.com/ (one-hour pause)"
+ },
+ "lilly.com": {
+  "until": 1797890190.510638,
+  "code": 403,
+  "at": "2026-12-21T20:56:30Z",
+  "note": "d2 lane 20261221c: 403 on https://lilly.com/ (one-hour pause)"
+ },
+ "felixpago.com": {
+  "until": 1797890193.3198483,
+  "code": 401,
+  "at": "2026-12-21T20:56:33Z",
+  "note": "refused the d5 lane agent 20261221c (careers page https://felixpago.com/careers)"
+ },
+ "withpersona.com": {
+  "until": 1797890194.526435,
+  "code": 403,
+  "at": "2026-12-21T20:56:34Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://withpersona.com/careers"
+ },
+ "autotrader.com": {
+  "until": 1797890194.9357557,
+  "code": 403,
+  "at": "2026-12-21T20:56:34Z",
+  "note": "d2 lane 20261221c: 403 on https://autotrader.com/ (one-hour pause)"
+ },
+ "breathetechnologies.com": {
+  "until": 1797890202.157177,
+  "code": 503,
+  "at": "2026-12-21T20:56:42Z",
+  "note": "d2 lane 20261221c: 503 on https://breathetechnologies.com/ (one-hour pause)"
+ },
+ "chegg.com": {
+  "until": 1797890209.3754318,
+  "code": 403,
+  "at": "2026-12-21T20:56:49Z",
+  "note": "d2 lane 20261221c: 403 on https://chegg.com/ (one-hour pause)"
+ },
+ "udemy.com": {
+  "until": 1797890211.8041637,
+  "code": 403,
+  "at": "2026-12-21T20:56:51Z",
+  "note": "g4 lane 1221c: 403 on https://udemy.com/careers"
+ },
+ "upwork.com": {
+  "until": 1797890212.0230794,
+  "code": 403,
+  "at": "2026-12-21T20:56:52Z",
+  "note": "g4 lane 1221c: 403 on https://upwork.com/careers"
+ },
+ "codesandbox.io": {
+  "until": 1797890212.133288,
+  "code": 403,
+  "at": "2026-12-21T20:56:52Z",
+  "note": "d2 lane 20261221c: 403 on https://codesandbox.io/careers (one-hour pause)"
+ },
+ "xfinity.com": {
+  "until": 1797890224.117968,
+  "code": 403,
+  "at": "2026-12-21T20:57:04Z",
+  "note": "d2 lane 20261221c: 403 on https://xfinity.com/ (one-hour pause)"
+ },
+ "www.storioai.com": {
+  "until": 1797890227.647418,
+  "code": 429,
+  "at": "2026-12-21T20:57:07Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://www.storioai.com (one-hour pause)"
+ },
+ "maxio.com": {
+  "until": 1797890250.2745254,
+  "code": 403,
+  "at": "2026-12-21T20:57:30Z",
+  "note": "refused the d5 lane agent 20261221c (careers page https://maxio.com/careers)"
+ },
+ "raytheon.com": {
+  "until": 1797890254.188886,
+  "code": 403,
+  "at": "2026-12-21T20:57:34Z",
+  "note": "d2 lane 20261221c: 403 on https://raytheon.com/ (one-hour pause)"
+ },
+ "www.yutori.com": {
+  "until": 1797890256.3662853,
+  "code": 503,
+  "at": "2026-12-21T20:57:36Z",
+  "note": "refused a d4 discovery lane careers-page read (one-hour pause)"
+ },
+ "www.rover.com": {
+  "until": 1797890272.4104884,
+  "code": 403,
+  "at": "2026-12-21T20:57:52Z",
+  "note": "g4 lane 1221c: 403 on https://www.rover.com/careers"
+ },
+ "minted.com": {
+  "until": 1797890277.509424,
+  "code": 403,
+  "at": "2026-12-21T20:57:57Z",
+  "note": "g4 lane 1221c: 403 on https://minted.com/"
+ },
+ "www.messari.io": {
+  "until": 1797890287.3781316,
+  "code": 429,
+  "at": "2026-12-21T20:58:07Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 429 on https://www.messari.io/careers (one-hour pause)"
  }
 }
