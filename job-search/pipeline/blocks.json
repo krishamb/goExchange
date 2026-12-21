@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797833916.1465898
+  "t": 1797843328.2317698
  },
  "remotive.com_last": {
   "at_ts": 1797832667.628736
@@ -1662,10 +1662,11 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 106,
-  "read": 0,
+  "i": 290,
+  "read": 200,
   "of": 1907,
-  "at": "2026-12-21T06:18:36Z"
+  "at": "2026-12-21T08:55:27Z",
+  "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1835,10 +1836,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 40,
-  "read": 0,
+  "i": 0,
+  "read": 20,
   "of": 60,
-  "at": "2026-12-21T06:18:36Z"
+  "at": "2026-12-21T08:55:27Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1797797046.3119082,
