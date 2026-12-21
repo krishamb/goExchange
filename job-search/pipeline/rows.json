@@ -9448,14 +9448,15 @@
   "title": "AI Tech Lead Manager / Engineering Manager",
   "url": "https://www.linkedin.com/jobs/view/4463651051/",
   "apply_url": "",
-  "note": "Posted 2026-12-01 (linkedin); San Francisco, CA (LinkedIn); pay not stated. Not on an Ashby / Lever / Greenhouse board under that title; use LinkedIn's Apply button. Source: LinkedIn l1202a (9 PM).",
+  "note": "Posted 2026-12-01 (linkedin); San Francisco, CA (LinkedIn); pay not stated. Not on an Ashby / Lever / Greenhouse board under that title; use LinkedIn's Apply button. Source: LinkedIn l1202a (9 PM). | 2026-12-21 freight5 lane: employer date on Rippling is 2026-09-04 (LinkedIn re-dated it); out under the 7-day rule. Direct link https://ats.rippling.com/loop/jobs/29896926-5913-4709-989f-d31fc69d283b",
   "id": "558c9b3fd183",
   "added": "2026-12-02T05:05:24Z",
   "sent": [
    "2026-12-02T05:05:47Z",
    "2026-12-03T06:56:01Z",
    "2026-12-04T05:00:50Z"
-  ]
+  ],
+  "dropped": "2026-12-21T01:43:31Z"
  },
  {
   "route": "apply_myself",
@@ -9837,7 +9838,7 @@
   "title": "Director of Software Engineering",
   "url": "https://builtin.com/job/director-software-engineering/11089224",
   "apply_url": "https://ats.rippling.com/genlogs-corporation/jobs/69aba614-8bcb-49af-9c2b-fab1288572ba",
-  "note": "Posted 2026-09-09 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02.",
+  "note": "Posted 2026-09-09 (employer site); remote (US); pay not stated. Built In all-ages leadership sweep (applicant 2026-12-02); Apply on Built In opens the employer's own page Source: Built In leadership sweep 2026-12-02. | 2026-12-21 freight5 lane: posting closed (gone from GenLogs' Rippling board; its API record returns 404).",
   "id": "ae1fd88000e3",
   "added": "2026-12-02T10:19:56Z",
   "sent": [
@@ -9848,7 +9849,8 @@
    "2026-12-08T05:31:54Z"
   ],
   "builtin_url": "https://builtin.com/job/director-software-engineering/11089224",
-  "bi_note": "Rippling posting, open. People leader over cloud / software platforms and ML / analytics products for GenLogs' freight-visibility network; 10+ yrs, 5+ managing. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made)."
+  "bi_note": "Rippling posting, open. People leader over cloud / software platforms and ML / analytics products for GenLogs' freight-visibility network; 10+ yrs, 5+ managing. Built In queue 2026-12-04 0606Z (bi-direct lane: employer posting found off Built In; no Built In request made).",
+  "dropped": "2026-12-21T01:43:31Z"
  },
  {
   "route": "bot_hold",
