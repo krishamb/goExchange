@@ -77446,5 +77446,17 @@
   "id": "5dc46e90691a",
   "added": "2026-12-21T19:01:21Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Shasta Health",
+  "title": "Founding Software Engineer, AI Agents",
+  "url": "https://jobs.gem.com/shasta-health/am9icG9zdDrlEN0aas2dGBLiM77JaAXa",
+  "apply_url": "https://jobs.gem.com/shasta-health/am9icG9zdDrlEN0aas2dGBLiM77JaAXa",
+  "note": "Posted 2026-12-16 (gem); San Francisco, CA (in office, in person with the founders); $150,000 - $220,000 base + 0.15% - 2.00% equity. AI healthcare 15 list (12-21): Posted 2026-12-16 (Gem first_published_at 2026-12-16T21:59Z from the public job-board API api.gem.com/job_board/v0/shasta-health/job_posts/; Shasta's Gem board is new: both postings created 12-16, requisitions R1 / R2). Shasta Health (YC S23): AI voice / SMS agents that answer patient calls, book visits and verify insurance for outpatient rehab / PT clinics (hundreds of clinics). Founding engineer who builds and operates the agents end to end (voice and messaging, EMRs, payer portals, evals / monitoring) with clinic staff. The Gem posting states no years. FLAG: the same role is still listed on YC Work at a Startup as 'Founding Engineer, AI Agents' (ycombinator.com/companies/shasta-health/jobs/7ayoHiu-founding-engineer-ai-agents, datePosted 2026-08-27, SF or NY, same $150K-$220K) with YC's minimum-experience field '3+ years' - drop this row if the 'postings asking under 5 years' rule is read to cover it. Kept under the brief's 'founding engineers count when senior-level by the rules' (SF unleveled: pay max >= $180K); Shasta's only unleveled row; the applicant's list names it ('Founding AI Engineer'). Other Shasta roles: Founding GTM Engineer (Technical Sales) and Founding Account Executive (sales, out). Gem has no bot -> Apply Myself on the Gem page. hc15b lane (applicant's list of 15 AI healthcare startups, 2026-12-21 ~11:00 AM PT). gates.allow: ok (0 prior). Flag: the same role's older YC listing says 3+ years; the Gem posting states no minimum. Source: hc15b list 1221.",
+  "id": "5ddef371bb71",
+  "added": "2026-12-21T19:16:06Z",
+  "sent": []
  }
 ]

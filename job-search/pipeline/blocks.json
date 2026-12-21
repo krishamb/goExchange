@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797879692.6176884
+  "t": 1797880522.3839836
  },
  "remotive.com_last": {
   "at_ts": 1797857764.8221374
@@ -392,10 +392,10 @@
   "note": "vc1 lane 20261218d: 403 on https://careers.nea.com/jobs (one-hour pause)"
  },
  "www.finsmes.com": {
-  "until": 1797147839.9831946,
+  "until": 1797883533.253257,
   "code": 403,
-  "at": "2026-12-12T07:43:59Z",
-  "note": "startups lane 20261212a: 403 on robots.txt (bot wall); not fetched further"
+  "at": "2026-12-21T19:05:33Z",
+  "note": "ashlev lane 20261221b (Monday afternoon): 403 on https://www.finsmes.com/feed (one-hour pause)"
  },
  "cryptojobslist.com": {
   "until": 1797148957.9625607,
@@ -1661,10 +1661,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 832,
-  "read": 90,
+  "i": 914,
+  "read": 170,
   "of": 1909,
-  "at": "2026-12-21T19:01:32Z",
+  "at": "2026-12-21T19:15:22Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1838,7 +1838,7 @@
   "i": 2,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T19:01:32Z",
+  "at": "2026-12-21T19:15:22Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -1989,5 +1989,11 @@
   "code": 403,
   "at": "2026-12-21T16:32:12Z",
   "why": "careers page answered 403 (main session)"
+ },
+ "www.pashagroup.com": {
+  "until": 1797884001.3082469,
+  "code": 403,
+  "at": "2026-12-21T19:13:21Z",
+  "note": "builtin lane 20261221b: 403 on https://www.pashagroup.com/careers (one-hour pause)"
  }
 }
