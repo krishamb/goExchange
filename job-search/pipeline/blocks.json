@@ -6,7 +6,7 @@
   "at_ts": 1797857764.8221374
  },
  "jobicy.com_last": {
-  "at_ts": 1797857769.5337155
+  "at_ts": 1797868574.3114882
  },
  "myworkdayjobs.com": {
   "until": 1797868877.430769,
@@ -140,7 +140,8 @@
  "builtin.com": {
   "until": 1797868849.2081594,
   "code": 429,
-  "at": "2026-12-21T15:00:49Z"
+  "at": "2026-12-21T15:00:49Z",
+  "note": "builtin lane 20261221: 429 during builtin.py b1221 (IC sweep) at 15:00:49Z, ~67 Built In requests in ~3 min after b1221L; 1 h pause (builtin.py stops all Built In hosts)"
  },
  "lensa.com": {
   "until": 1796430926.7033303,
@@ -179,10 +180,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1797451265.327912,
+  "until": 1797870003.6079423,
   "code": 403,
-  "at": "2026-12-16T19:01:05Z",
-  "note": "ashlev lane 20261216d: 403 on https://startup.jobs/?q=head+of+engineering (one-hour pause)"
+  "at": "2026-12-21T15:20:03Z",
+  "note": "ashlev lane 20261221 (Monday daily): 403 on https://startup.jobs/robots.txt (one-hour pause)"
  },
  "careers.amperecomputing.com": {
   "until": 1797834998.9500694,
@@ -891,10 +892,10 @@
   "note": "refused the crypto lane agent 20261214d (https://www.berachain.com/careers) public careers page"
  },
  "www.remoterocketship.com": {
-  "until": 1797810268.4819365,
+  "until": 1797870244.4556587,
   "code": 403,
-  "at": "2026-12-20T22:44:28Z",
-  "note": "lead lane 20261220b (ff.py): 403 on https://www.remoterocketship.com/us/jobs/vp-of-engineering/ (one-hour pause)"
+  "at": "2026-12-21T15:24:04Z",
+  "note": "ashlev lane 20261221 (Monday daily): 403 on https://www.remoterocketship.com/us (one-hour pause)"
  },
  "www.builtinsf.com": {
   "until": 1797359484.3029943,
@@ -937,16 +938,16 @@
   "note": "banks lane 20261216n: challenge on https://careers.ice.com/sitemap.xml (one-hour pause)"
  },
  "hiring.cafe": {
-  "until": 1797810374.3280725,
+  "until": 1797870004.6325033,
   "code": 403,
-  "at": "2026-12-20T22:46:14Z",
-  "note": "lead lane 20261220b (ff.py): 403 on https://hiring.cafe/robots.txt (one-hour pause)"
+  "at": "2026-12-21T15:20:04Z",
+  "note": "ashlev lane 20261221 (Monday daily): 403 on https://hiring.cafe/robots.txt (one-hour pause)"
  },
  "aijobs.net": {
-  "until": 1797810374.9628873,
+  "until": 1797870005.371401,
   "code": 403,
-  "at": "2026-12-20T22:46:14Z",
-  "note": "lead lane 20261220b (ff.py): 403 on https://aijobs.net/robots.txt (one-hour pause)"
+  "at": "2026-12-21T15:20:05Z",
+  "note": "ashlev lane 20261221 (Monday daily): 403 on https://aijobs.net/robots.txt (one-hour pause)"
  },
  "mycareer.verizon.com": {
   "until": 1797451802.2422538,
@@ -1701,10 +1702,10 @@
   "note": "ghsearch lane 20261218d: 403 on a careers page (one-hour pause)"
  },
  "kalshi.com": {
-  "until": 1797581115.6714976,
+  "until": 1797869573.263851,
   "code": 429,
-  "at": "2026-12-18T07:05:15Z",
-  "note": "ghsearch lane 20261218d: 429 on a careers page (one-hour pause)"
+  "at": "2026-12-21T15:12:53Z",
+  "note": "leadership lane 20261221 (ff.py): 429 on https://kalshi.com/careers (one-hour pause)"
  },
  "www.earnest.com": {
   "until": 1797581259.7586966,
@@ -1803,10 +1804,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "careers.progressive.com": {
-  "until": 1797714160.8071048,
+  "until": 1797869168.8693538,
   "code": 403,
-  "at": "2026-12-19T20:02:40Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-21T15:06:08Z",
+  "note": "refused the leadership lane 20261221 (probe_ph.py)"
  },
  "cayuse.com": {
   "until": 1797714194.9252064,
@@ -1815,10 +1816,10 @@
   "note": "builtin lane 20261219g: 403 on https://cayuse.com/careers (one-hour pause)"
  },
  "careers.statefarm.com": {
-  "until": 1797714355.3497636,
+  "until": 1797869204.0867956,
   "code": 401,
-  "at": "2026-12-19T20:05:55Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-21T15:06:44Z",
+  "note": "refused the leadership lane 20261221 (probe_ph.py)"
  },
  "www.cantor.com": {
   "until": 1797715001.5097737,
@@ -1839,10 +1840,10 @@
   "at": "2026-12-21T13:15:59Z"
  },
  "app.jobvite.com": {
-  "until": 1797797046.3119082,
+  "until": 1797869229.1235938,
   "code": 429,
-  "at": "2026-12-20T19:04:06Z",
-  "note": "refused the leadership lane 20261220 (jv_feed.py)"
+  "at": "2026-12-21T15:07:09Z",
+  "note": "refused the leadership lane 20261221 (jv_feed.py)"
  },
  "www.employbl.com": {
   "until": 1797801498.1549802,
@@ -1863,10 +1864,9 @@
   "note": "lead lane 20261220b (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1797811730.6223366,
+  "until": 1797869467.0473866,
   "code": 429,
-  "at": "2026-12-20T23:08:50Z",
-  "note": "lead lane 20261220b (ff.py): 429 on https://ejwl.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=\"26160706\",s (one-hour pause)"
+  "at": "2026-12-21T15:11:07Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -1963,5 +1963,23 @@
   "code": 503,
   "at": "2026-12-21T07:50:39Z",
   "note": "li1221 resolve lane: 503 on https://careers.spglobal.com/robots.txt (curl tunnel was also closed mid-exchange); one-hour pause"
+ },
+ "news.google.com": {
+  "until": 1797869102.6825273,
+  "code": 503,
+  "at": "2026-12-21T15:05:02Z",
+  "note": "ashlev lane 20261221 (Monday daily): 503 on https://news.google.com/rss/search?q=%22San+Francisco%22+startup+raises+when%3A2d&hl=en-US&gl=US&ceid=US:en (one-hour pause)"
+ },
+ "www.figure.com": {
+  "until": 1797869573.5607686,
+  "code": 403,
+  "at": "2026-12-21T15:12:53Z",
+  "note": "leadership lane 20261221 (ff.py): 403 on https://www.figure.com/careers/ (one-hour pause)"
+ },
+ "www.rubrik.com": {
+  "until": 1797870033.4285357,
+  "code": 403,
+  "at": "2026-12-21T15:20:33Z",
+  "note": "leadership lane 20261221 (ff.py): 403 on https://www.rubrik.com/company/careers/departments (one-hour pause)"
  }
 }
