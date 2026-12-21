@@ -19,8 +19,11 @@ _exf = sorted(glob.glob(os.path.join(R.SC, "clickrun_queue_*.json"))) if _exv is
 for f in _exf:
     if f: _ex |= {r.get("tag") for r in json.load(open(f))}
 for x in R.load():
-    if x["id"] in _ex: continue
-    if x["route"] != "one_click" or x.get("dropped") or x["added"] < cut or R.applied(x): continue
+    # 2026-12-21: x["requeue"] puts a re-released row back on the NEXT page once, even if it sat on an earlier page or was
+    # added before <days>; the flag is cleared once that page is built (it never repeats on later pages)
+    _rq = bool(x.get("requeue"))
+    if x["id"] in _ex and not _rq: continue
+    if x["route"] != "one_click" or x.get("dropped") or (x["added"] < cut and not _rq) or R.applied(x): continue
     # applicant 2026-12-08: only roles posted in the last 14 days (ROWS_POST_DAYS), by the employer's own date (rows.posted);
     # undated rows are left out unless ROWS_KEEP_UNDATED=1, the same rule as rows.py build and rows_bi_clickrun.py
     _d, _ = R.posted(x); _pd = float(os.environ.get("ROWS_POST_DAYS", "7"))
@@ -41,3 +44,8 @@ env.pop("AKF_EMAIL", None); env.pop("AKF_PHONE", None); env.pop("AKF_ZIP", None)
 r = subprocess.run([sys.executable, os.path.join(HERE, "..", "make_click_run.py")], env=env, capture_output=True, text=True)
 print(r.stdout.strip(), r.stderr.strip()[-2000:])
 print(os.path.join(R.SC, out), f"({len(q)} queued)")
+if r.returncode == 0:
+    _ids = {e["tag"] for e in q}; _rows = R.load(); _n = 0
+    for x in _rows:
+        if x.get("requeue") and x["id"] in _ids: x.pop("requeue", None); _n += 1
+    if _n: R.save(_rows); print(f"requeue flags cleared: {_n}")

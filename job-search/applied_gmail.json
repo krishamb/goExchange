@@ -20320,14 +20320,16 @@
     "2026-10-02",
     "2026-10-15",
     "2026-12-16",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Software Engineering Lead",
     "Director, Product Management",
     "Director, Product Management, Trade Intelligence and Supplier Risk",
-    "Head of Applied AI Solutions"
+    "Head of Applied AI Solutions",
+    "Global Head of Agentic Engineering, DJI"
    ],
    "status": "rejected 2026-10-16 (Software Engineering Lead): not selected for this position"
   },
@@ -35692,6 +35694,16 @@
    "count": 1,
    "roles": [
     "Product Innovation Director"
+   ]
+  },
+  "nationwide": {
+   "name": "Nationwide",
+   "dates": [
+    "2026-12-21"
+   ],
+   "count": 1,
+   "roles": [
+    "VP, AI Enablement \u2013 AI-Native Transformation"
    ]
   }
  }
