@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797887387.5652711
+  "t": 1797888342.3206549
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1307,
-  "read": 120,
+  "i": 1398,
+  "read": 210,
   "of": 1910,
-  "at": "2026-12-21T21:09:47Z",
+  "at": "2026-12-21T21:25:42Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1831,7 +1831,7 @@
   "i": 42,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T21:09:47Z",
+  "at": "2026-12-21T21:25:42Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -4263,5 +4263,437 @@
   "code": 429,
   "at": "2026-12-21T21:11:10Z",
   "note": "g5 discovery lane 20261221c (ff.py): 429 on https://careers.key.com (one-hour pause)"
+ },
+ "www.mirantis.com": {
+  "until": 1797891080.5421686,
+  "code": 403,
+  "at": "2026-12-21T21:11:20Z",
+  "note": "g2 discovery lane 20261221c: 403 on https://www.mirantis.com/careers/_payload.json (one-hour pause)"
+ },
+ "upwind.io": {
+  "until": 1797891084.3683178,
+  "code": 429,
+  "at": "2026-12-21T21:11:24Z",
+  "note": "d2 lane 20261221c: 429 on https://upwind.io/ (one-hour pause)"
+ },
+ "selectstar.com": {
+  "until": 1797891091.1640942,
+  "code": 403,
+  "at": "2026-12-21T21:11:31Z",
+  "note": "d2 lane 20261221c: 403 on https://selectstar.com/ (one-hour pause)"
+ },
+ "www.transunion.com": {
+  "until": 1797891098.7346196,
+  "code": 403,
+  "at": "2026-12-21T21:11:38Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.transunion.com/careers (one-hour pause)"
+ },
+ "www.fico.com": {
+  "until": 1797891111.664532,
+  "code": "bot-check",
+  "at": "2026-12-21T21:11:51Z",
+  "note": "g5 discovery lane 20261221c (ff.py): bot-check on https://www.fico.com/careers (one-hour pause)"
+ },
+ "www.redfin.com": {
+  "until": 1797891114.0327241,
+  "code": 403,
+  "at": "2026-12-21T21:11:54Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.redfin.com/careers (one-hour pause)"
+ },
+ "careers.redfin.com": {
+  "until": 1797891114.5064108,
+  "code": 403,
+  "at": "2026-12-21T21:11:54Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://careers.redfin.com (one-hour pause)"
+ },
+ "union54.com": {
+  "until": 1797891096.7477558,
+  "code": 403,
+  "at": "2026-12-21T21:11:36Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://union54.com/careers (one-hour pause)"
+ },
+ "jobs.wallbit.io": {
+  "until": 1797891102.7266726,
+  "code": 403,
+  "at": "2026-12-21T21:11:42Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://jobs.wallbit.io (one-hour pause)"
+ },
+ "www.jamble.com": {
+  "until": 1797891112.0516713,
+  "code": 429,
+  "at": "2026-12-21T21:11:52Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://www.jamble.com/ (one-hour pause)"
+ },
+ "curtsyapp.com": {
+  "until": 1797891113.611284,
+  "code": 403,
+  "at": "2026-12-21T21:11:53Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://curtsyapp.com:443/careers (one-hour pause)"
+ },
+ "omio.com": {
+  "until": 1797891122.3335543,
+  "code": 403,
+  "at": "2026-12-21T21:12:02Z",
+  "note": "d2 lane 20261221c: 403 on https://omio.com/ (one-hour pause)"
+ },
+ "www.wsj.com": {
+  "until": 1797891124.7027864,
+  "code": 401,
+  "at": "2026-12-21T21:12:04Z",
+  "note": "d2 lane 20261221c: 401 on https://www.wsj.com/lifestyle/careers/the-boss-move-for-ordinary-workers-hiring-your-own-executive-assistant-c84d9550 (one-hour pause)"
+ },
+ "mybillie.com": {
+  "until": 1797891117.0019848,
+  "code": 403,
+  "at": "2026-12-21T21:11:56Z",
+  "note": "g3 lane (careers-page probe): 403 https://mybillie.com/careers"
+ },
+ "blueapron.com": {
+  "until": 1797891117.3570163,
+  "code": 403,
+  "at": "2026-12-21T21:11:57Z",
+  "note": "g3 lane (careers-page probe): 403 https://blueapron.com/careers"
+ },
+ "thinx.com": {
+  "until": 1797891117.4256594,
+  "code": 403,
+  "at": "2026-12-21T21:11:57Z",
+  "note": "g3 lane (careers-page probe): 403 https://thinx.com/careers"
+ },
+ "33across.com": {
+  "until": 1797891117.9496336,
+  "code": 403,
+  "at": "2026-12-21T21:11:57Z",
+  "note": "g3 lane (careers-page probe): 403 https://33across.com/careers"
+ },
+ "undertone.com": {
+  "until": 1797891118.456967,
+  "code": 403,
+  "at": "2026-12-21T21:11:58Z",
+  "note": "g3 lane (careers-page probe): 403 https://undertone.com/careers"
+ },
+ "virtualinstruments.com": {
+  "until": 1797891135.5479436,
+  "code": 403,
+  "at": "2026-12-21T21:12:15Z",
+  "note": "d2 lane 20261221c: 403 on https://virtualinstruments.com/ (one-hour pause)"
+ },
+ "exploretock.com": {
+  "until": 1797891134.0682356,
+  "code": 403,
+  "at": "2026-12-21T21:12:14Z",
+  "note": "g3 lane (careers-page probe): 403 https://exploretock.com/careers"
+ },
+ "unqork.com": {
+  "until": 1797891135.5516005,
+  "code": 403,
+  "at": "2026-12-21T21:12:15Z",
+  "note": "g3 lane (careers-page probe): 403 https://unqork.com/careers"
+ },
+ "rockhealth.com": {
+  "until": 1797891141.5544305,
+  "code": 403,
+  "at": "2026-12-21T21:12:21Z",
+  "note": "d2 lane 20261221c: 403 on https://rockhealth.com/ (one-hour pause)"
+ },
+ "xembly.com": {
+  "until": 1797891143.506646,
+  "code": 403,
+  "at": "2026-12-21T21:12:23Z",
+  "note": "d2 lane 20261221c: 403 on https://xembly.com/ (one-hour pause)"
+ },
+ "you.co": {
+  "until": 1797891148.4759257,
+  "code": 403,
+  "at": "2026-12-21T21:12:28Z",
+  "note": "d2 lane 20261221c: 403 on https://you.co/ (one-hour pause)"
+ },
+ "jobs.fanniemae.com": {
+  "until": 1797891164.7758708,
+  "code": 401,
+  "at": "2026-12-21T21:12:44Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 401 on https://jobs.fanniemae.com (one-hour pause)"
+ },
+ "pfizer.com": {
+  "until": 1797891141.556634,
+  "code": 403,
+  "at": "2026-12-21T21:12:21Z",
+  "note": "g3 lane (careers-page probe): 403 https://pfizer.com/careers"
+ },
+ "mountsinai.org": {
+  "until": 1797891143.2283275,
+  "code": 403,
+  "at": "2026-12-21T21:12:23Z",
+  "note": "g3 lane (careers-page probe): 403 https://mountsinai.org/careers"
+ },
+ "northwell.edu": {
+  "until": 1797891144.7363882,
+  "code": 403,
+  "at": "2026-12-21T21:12:24Z",
+  "note": "g3 lane (careers-page probe): 403 https://northwell.edu/careers"
+ },
+ "columbia.edu": {
+  "until": 1797891145.0475144,
+  "code": 403,
+  "at": "2026-12-21T21:12:25Z",
+  "note": "g3 lane (careers-page probe): 403 https://columbia.edu/careers"
+ },
+ "mta.info": {
+  "until": 1797891145.7565534,
+  "code": 403,
+  "at": "2026-12-21T21:12:25Z",
+  "note": "g3 lane (careers-page probe): 403 https://mta.info/careers"
+ },
+ "nychealthandhospitals.org": {
+  "until": 1797891148.1584208,
+  "code": 403,
+  "at": "2026-12-21T21:12:28Z",
+  "note": "g3 lane (careers-page probe): 403 https://nychealthandhospitals.org/careers"
+ },
+ "careers.mrcooper.com": {
+  "until": 1797891180.3735325,
+  "code": 403,
+  "at": "2026-12-21T21:13:00Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://careers.mrcooper.com (one-hour pause)"
+ },
+ "www.finra.org": {
+  "until": 1797891257.6799161,
+  "code": 403,
+  "at": "2026-12-21T21:14:17Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.finra.org/careers (one-hour pause)"
+ },
+ "careers.finra.org": {
+  "until": 1797891258.0743613,
+  "code": 403,
+  "at": "2026-12-21T21:14:18Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://careers.finra.org (one-hour pause)"
+ },
+ "www.theocc.com": {
+  "until": 1797891258.297676,
+  "code": 403,
+  "at": "2026-12-21T21:14:18Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.theocc.com/careers (one-hour pause)"
+ },
+ "www.bnpparibas.us": {
+  "until": 1797891278.310885,
+  "code": 403,
+  "at": "2026-12-21T21:14:38Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.bnpparibas.us/careers (one-hour pause)"
+ },
+ "www.i2cinc.com": {
+  "until": 1797891278.5585063,
+  "code": 403,
+  "at": "2026-12-21T21:14:38Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.i2cinc.com/careers/"
+ },
+ "www.ubs.com": {
+  "until": 1797891284.290315,
+  "code": 403,
+  "at": "2026-12-21T21:14:44Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.ubs.com/careers (one-hour pause)"
+ },
+ "www.thimble.com": {
+  "until": 1797891296.401526,
+  "code": 403,
+  "at": "2026-12-21T21:14:56Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.thimble.com/careers"
+ },
+ "www.quantlab.com": {
+  "until": 1797891304.9679363,
+  "code": 403,
+  "at": "2026-12-21T21:15:04Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.quantlab.com/careers"
+ },
+ "beaconpointe.com": {
+  "until": 1797891316.333834,
+  "code": 403,
+  "at": "2026-12-21T21:15:16Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://beaconpointe.com/careers/"
+ },
+ "www.fisherinvestments.com": {
+  "until": 1797891316.5592682,
+  "code": 429,
+  "at": "2026-12-21T21:15:16Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 429 on https://www.fisherinvestments.com/en-us/careers"
+ },
+ "www.carsongroup.com": {
+  "until": 1797891316.8817747,
+  "code": 403,
+  "at": "2026-12-21T21:15:16Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.carsongroup.com/careers"
+ },
+ "www.edelmanfinancialengines.com": {
+  "until": 1797891317.145745,
+  "code": 403,
+  "at": "2026-12-21T21:15:17Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.edelmanfinancialengines.com/careers/"
+ },
+ "hightoweradvisors.com": {
+  "until": 1797891318.9883814,
+  "code": 403,
+  "at": "2026-12-21T21:15:18Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://hightoweradvisors.com/careers"
+ },
+ "www.blackstone.com": {
+  "until": 1797891333.8356528,
+  "code": 403,
+  "at": "2026-12-21T21:15:33Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.blackstone.com/careers (one-hour pause)"
+ },
+ "www.carlyle.com": {
+  "until": 1797891334.1972861,
+  "code": 403,
+  "at": "2026-12-21T21:15:34Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.carlyle.com/careers (one-hour pause)"
+ },
+ "www.aresmgmt.com": {
+  "until": 1797891334.6584983,
+  "code": 403,
+  "at": "2026-12-21T21:15:34Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.aresmgmt.com/careers (one-hour pause)"
+ },
+ "www.nb.com": {
+  "until": 1797891336.5591943,
+  "code": 429,
+  "at": "2026-12-21T21:15:36Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 429 on https://www.nb.com/careers (one-hour pause)"
+ },
+ "www.wisdomtree.com": {
+  "until": 1797891364.7972062,
+  "code": 403,
+  "at": "2026-12-21T21:16:04Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.wisdomtree.com/careers (one-hour pause)"
+ },
+ "www.pimco.com": {
+  "until": 1797891372.7590966,
+  "code": 403,
+  "at": "2026-12-21T21:16:12Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.pimco.com/careers (one-hour pause)"
+ },
+ "www.phind.com": {
+  "until": 1797891380.2605557,
+  "code": 403,
+  "at": "2026-12-21T21:16:20Z",
+  "note": "g2 discovery lane 20261221c: 403 on https://www.phind.com/careers (one-hour pause)"
+ },
+ "careers.newyorklife.com": {
+  "until": 1797891461.4752138,
+  "code": 403,
+  "at": "2026-12-21T21:17:41Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://careers.newyorklife.com/api/apply/v2/jobs?domain=newyorklife.com&start=0&num=10&query=director&sort_by=new (one-hour pause)"
+ },
+ "www.transamerica.com": {
+  "until": 1797891664.5066035,
+  "code": 403,
+  "at": "2026-12-21T21:21:04Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.transamerica.com/careers (one-hour pause)"
+ },
+ "www.sunlife.com": {
+  "until": 1797891670.1715345,
+  "code": 403,
+  "at": "2026-12-21T21:21:10Z",
+  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.sunlife.com/careers (one-hour pause)"
+ },
+ "notbet.com": {
+  "until": 1797891681.7925496,
+  "code": 403,
+  "at": "2026-12-21T21:21:21Z",
+  "note": "d3 lane 20261221c (funded-company discovery): 403 on https://notbet.com/careers (one-hour pause)"
+ },
+ "www.hirebase.org": {
+  "until": 1797891733.686065,
+  "code": 403,
+  "at": "2026-12-21T21:22:13Z",
+  "note": "g3 lane: Cloudflare challenge on /company/<slug>/jobs"
+ },
+ "ainwater.com": {
+  "until": 1797891750.1410658,
+  "code": 429,
+  "at": "2026-12-21T21:22:30Z",
+  "note": "d3 lane 20261221c (funded-company discovery): 429 on https://ainwater.com/ (one-hour pause)"
+ },
+ "www.github.careers": {
+  "until": 1797889697.0,
+  "code": 403,
+  "at": "2026-12-21T20:48:17Z",
+  "note": "g2 discovery lane 20261221c: 403 on https://www.github.careers/careers-home (one-hour pause; re-recorded after a concurrent blocks.json write dropped it)"
+ },
+ "foundrydigital.com": {
+  "until": 1797891803.77091,
+  "code": 403,
+  "at": "2026-12-21T21:23:23Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://foundrydigital.com/careers/"
+ },
+ "www.thredd.ai": {
+  "until": 1797891811.537643,
+  "code": 403,
+  "at": "2026-12-21T21:23:31Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://www.thredd.ai/careers"
+ },
+ "ellevest.com": {
+  "until": 1797891805.6909008,
+  "code": 403,
+  "at": "2026-12-21T21:23:25Z",
+  "note": "g3 lane (careers-page probe): 403 https://ellevest.com/careers"
+ },
+ "warburgpincus.com": {
+  "until": 1797891813.3733048,
+  "code": 403,
+  "at": "2026-12-21T21:23:33Z",
+  "note": "lane g1 (2026-12-21c careers-page read): HTTP 403 on https://warburgpincus.com/careers/"
+ },
+ "safebase.io": {
+  "until": 1797891815.3619885,
+  "code": 403,
+  "at": "2026-12-21T21:23:35Z",
+  "note": "g3 lane (careers-page probe): 403 https://safebase.io/careers"
+ },
+ "splashthat.com": {
+  "until": 1797891817.776126,
+  "code": 403,
+  "at": "2026-12-21T21:23:37Z",
+  "note": "g3 lane (careers-page probe): 403 https://splashthat.com/careers"
+ },
+ "boatsgroup.com": {
+  "until": 1797891828.802726,
+  "code": 403,
+  "at": "2026-12-21T21:23:48Z",
+  "note": "g3 lane (careers-page probe): 403 https://boatsgroup.com/careers"
+ },
+ "hyr-recruiter.com": {
+  "until": 1797891845.2295406,
+  "code": 403,
+  "at": "2026-12-21T21:24:05Z",
+  "note": "g3 lane (careers-page probe): 403 https://hyr-recruiter.com/careers"
+ },
+ "looka.com": {
+  "until": 1797891847.5727184,
+  "code": 403,
+  "at": "2026-12-21T21:24:07Z",
+  "note": "g3 lane (careers-page probe): 403 https://looka.com/careers"
+ },
+ "tabiconnect.com": {
+  "until": 1797891855.128257,
+  "code": 429,
+  "at": "2026-12-21T21:24:15Z",
+  "note": "d3 lane 20261221c (funded-company discovery): 429 on https://tabiconnect.com/careers (one-hour pause)"
+ },
+ "ojolabs.com": {
+  "until": 1797891868.3072596,
+  "code": 403,
+  "at": "2026-12-21T21:24:28Z",
+  "note": "g3 lane (careers-page probe): 403 https://ojolabs.com/careers"
+ },
+ "withlean.com": {
+  "until": 1797891877.251423,
+  "code": 403,
+  "at": "2026-12-21T21:24:37Z",
+  "note": "g3 lane (careers-page probe): 403 https://withlean.com/careers"
+ },
+ "rotahealth.com": {
+  "until": 1797891893.4727676,
+  "code": 403,
+  "at": "2026-12-21T21:24:53Z",
+  "note": "g3 lane (careers-page probe): 403 https://rotahealth.com/careers"
  }
 }
