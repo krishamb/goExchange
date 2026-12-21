@@ -1903,7 +1903,9 @@
   "overwatch",
   "shiftmed",
   "parallel",
-  "inchargeenergy"
+  "inchargeenergy",
+  "swordhealth",
+  "netradyne"
  ],
  "ashby": [
   "0g",
@@ -4273,7 +4275,8 @@
   "medely",
   "trustedhealth",
   "nursa",
-  "tarro"
+  "tarro",
+  "nory"
  ],
  "lever": [
   "1inch",

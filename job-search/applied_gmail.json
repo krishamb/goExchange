@@ -35561,6 +35561,16 @@
    "roles": [
     "Vice President, Product Management, STEM"
    ]
+  },
+  "flexport": {
+   "name": "Flexport",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Lead, Capital Strategy & Product"
+   ]
   }
  }
 }
