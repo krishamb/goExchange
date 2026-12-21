@@ -4054,15 +4054,18 @@
    "dates": [
     "2026-10-15",
     "2026-10-29",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-20"
    ],
    "roles": [
     "Full- stack Engineer 5 - Capital One Shopping Tech (Categories Team) (Remote - Eligible)",
     "Machine Learning Engineer 5 (Senior Manager, IC)",
     "Director AI Engineer",
-    "Director, Full-stack Engineer - Shopping (Remote-eligible)"
+    "Director, Full-stack Engineer - Shopping (Remote-eligible)",
+    "Sr. Director, Product Management - Capital Markets & Analytics",
+    "Sr. Staff Data Engineer (Remote -Eligible)"
    ],
-   "count": 4,
+   "count": 6,
    "status": "rejected 2026-11-20 (Machine Learning Engineer 5 (R1004465)): Nov 20 (12:32 AM PT): Workday email - moving forward with other candidates"
   },
   "capy": {
@@ -6130,14 +6133,16 @@
    "dates": [
     "2026-09-29",
     "2026-10-15",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
-   "count": 3,
+   "count": 4,
    "note": "rejected (do not re-apply)",
    "rejected": true,
    "roles": [
     "Senior Software Engineer - Distributed Systems (Continuous Profiler)",
-    "Staff Product Manager, Developer Products"
+    "Staff Product Manager, Developer Products",
+    "Staff Software Engineer - Infrastructure Experiences"
    ],
    "status": "rejected 2026-10-18 (again, Continuous Profiler role); rejected 2026-12-16 (Staff Product Manager, Developer Products): application update: decided not to move forward"
   },
@@ -8247,11 +8252,14 @@
    "name": "FICO",
    "dates": [
     "2026-10-08",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-20"
    ],
-   "count": 2,
+   "count": 4,
    "roles": [
-    "Director/Senior Director - Product Management \u2013 Next-Best-Action (NBA)/Customer Management"
+    "Director/Senior Director - Product Management \u2013 Next-Best-Action (NBA)/Customer Management",
+    "Director/Senior Director - Product Management - Originations",
+    "Director/Senior Director - Product Management - Collections"
    ]
   },
   "fictiv": {
@@ -13335,13 +13343,15 @@
     "2026-09-30",
     "2026-11-22",
     "2026-12-04",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-20"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Director, Product Management - Tokenized Deposits",
     "Vice President, Software Engineering",
-    "Vice President, Product Development, Digital Commerce Services"
+    "Vice President, Product Development, Digital Commerce Services",
+    "Vice President, Product Management, Data and Analytics"
    ],
    "via": "applicant (Apply Myself list, 2026-12-04)"
   },
@@ -14994,12 +15004,14 @@
    "name": "Nokia",
    "dates": [
     "2026-10-09",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Sr. Principal Software Engineer",
-    "Staff AI/ML Engineer"
+    "Staff AI/ML Engineer",
+    "R&D Director"
    ]
   },
   "nops": {
@@ -16621,13 +16633,15 @@
    "via": "workday-cloud",
    "dates": [
     "2026-10-15",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-20"
    ],
    "roles": [
     "Director, Enterprise Architect, Patient Services Platforms",
-    "Director, Applied AI (Horizon Scanning)"
+    "Director, Applied AI (Horizon Scanning)",
+    "Senior Director, Data & Analytics Architecture, Innovation & Engineering"
    ],
-   "count": 2,
+   "count": 3,
    "status": "rejected 2026-11-28 (Director, Applied AI (Horizon Scanning)): Workday email: pursuing other candidates"
   },
   "pge": {
@@ -18173,11 +18187,13 @@
    "name": "Revance",
    "dates": [
     "2026-10-02",
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-20"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Technical Lead, Data Engineering"
+    "Technical Lead, Data Engineering",
+    "Director, Data Engineering"
    ]
   },
   "revancetherapeutics": {
@@ -18398,12 +18414,14 @@
    "dates": [
     "2026-10-08",
     "2026-10-15",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-20"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Director, Partner Data",
-    "Director, Enterprise Architecture"
+    "Director, Enterprise Architecture",
+    "Senior Data Engineer - BT"
    ]
   },
   "ritchiebros": {
@@ -22323,13 +22341,16 @@
     "2026-09-29",
     "2026-11-09",
     "2026-11-22",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-20"
    ],
-   "count": 4,
+   "count": 6,
    "roles": [
     "Research Engineering Manager, STEM",
     "Head of Platform Engineering, Enterprise AI",
-    "Research Platform Engineer, Phoenix"
+    "Research Platform Engineer, Phoenix",
+    "Principal AI Engineer",
+    "Staff Forward Deployed Engineer"
    ]
   },
   "turnblockio": {
@@ -23420,7 +23441,8 @@
     "2026-10-15",
     "2026-10-29",
     "2026-12-16",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ],
    "roles": [
     "(USA) Senior Manager, Software Engineering",
@@ -23430,9 +23452,11 @@
     "(USA) Distinguished, Software Engineer",
     "Principal, Product Manager - Search, Ranking, & Recommendations",
     "(USA) Senior, Software Engineer",
-    "(USA) Senior, Software Engineer (Sunnyvale Tech Corners)"
+    "(USA) Senior, Software Engineer (Sunnyvale Tech Corners)",
+    "(USA) Principal, Product Manager",
+    "(USA) Staff, Product Manager - Offsite Ads - Creator Offerings"
    ],
-   "count": 8,
+   "count": 10,
    "status": "rejected 2026-11-13 ((USA) Staff, Software Engineer): Workday: not moving forward (R-2688051, applied 2026-10-29)"
   },
   "wasabitechnologies": {
@@ -23597,7 +23621,8 @@
     "2026-11-04",
     "2026-11-09",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-20"
    ],
    "roles": [
     "Senior Data Engineer",
@@ -23605,9 +23630,10 @@
     "Lead Authentication Software Engineer",
     "Senior Lead Digital Product Manager - EMM & Orchestration",
     "Lead Digital Product Manager - Future Autonomous Marketing (FAM) Experience Optimization Agent",
-    "Digital Product Management Senior Manager- EMM & Agent Orchestration"
+    "Digital Product Management Senior Manager- EMM & Agent Orchestration",
+    "Lead Digital Product Manager"
    ],
-   "count": 6,
+   "count": 7,
    "status": "rejected 2026-11-10 (Lead Authentication Software Engineer (R-575920)): Wells Fargo Talent Acquisition email: moving forward with other applicants"
   },
   "wellsky": {
@@ -24761,11 +24787,13 @@
   "cigna": {
    "name": "Cigna",
    "dates": [
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-20"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AI Business Partner Senior Principal"
+    "AI Business Partner Senior Principal",
+    "AI Decision Intelligence Product Director"
    ]
   },
   "stabilityai": {
@@ -32327,12 +32355,14 @@
    "name": "Housecall Pro",
    "dates": [
     "2026-12-08",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-20"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Staff Software Engineer - United States",
-    "Principal Product Manager (CSR AI)"
+    "Principal Product Manager (CSR AI)",
+    "Senior Product Manager (Scheduling)"
    ]
   },
   "revelationpharma": {
@@ -35570,6 +35600,36 @@
    "count": 1,
    "roles": [
     "Lead, Capital Strategy & Product"
+   ]
+  },
+  "athenahealth": {
+   "name": "athenahealth",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Executive Director, AI Engineering - Productivity Solutions"
+   ]
+  },
+  "aaanortherncalifornianevadautah": {
+   "name": "AAA Northern California, Nevada & Utah",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Digital Product Management"
+   ]
+  },
+  "micron": {
+   "name": "Micron Technology",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff/Principal Engineer, Agentic Solutions"
    ]
   }
  }
