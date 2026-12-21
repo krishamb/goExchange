@@ -1830,5 +1830,61 @@
   "site": "Catalina",
   "company": "catalina",
   "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions",
+  "tenant": "peak6group",
+  "site": "apexfintechsolutions",
+  "company": "Apex Fintech Solutions",
+  "note": "2026-12-21T21:49:23Z g1 lane (Apex Fintech Solutions)"
+ },
+ {
+  "url": "https://coinflip.wd5.myworkdayjobs.com/Coinflip_External",
+  "tenant": "coinflip",
+  "site": "Coinflip_External",
+  "company": "CoinFlip",
+  "note": "2026-12-21T21:49:23Z g1 lane (CoinFlip (bitcoin ATMs))"
+ },
+ {
+  "url": "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite",
+  "tenant": "jainglobal",
+  "site": "LinkedInCareerSite",
+  "company": "Jain Global",
+  "note": "2026-12-21T21:49:23Z g1 lane (Jain Global)"
+ },
+ {
+  "url": "https://pjtpartners.wd1.myworkdayjobs.com/Careers",
+  "tenant": "pjtpartners",
+  "site": "Careers",
+  "company": "PJT Partners",
+  "note": "2026-12-21T21:49:23Z g1 lane (PJT Partners)"
+ },
+ {
+  "url": "https://universalproperty.wd1.myworkdayjobs.com/UNIVERSAL_CAREERS",
+  "tenant": "universalproperty",
+  "site": "UNIVERSAL_CAREERS",
+  "company": "Universal Insurance Holdings",
+  "note": "2026-12-21T21:49:23Z g1 lane (Universal Insurance Holdings (Florida))"
+ },
+ {
+  "url": "https://trintech.wd501.myworkdayjobs.com/Trintech",
+  "tenant": "trintech",
+  "site": "Trintech",
+  "company": "Trintech",
+  "note": "2026-12-21T21:49:23Z g1 lane (Trintech)"
+ },
+ {
+  "url": "https://kyriba.wd5.myworkdayjobs.com/Kyriba-Careers",
+  "tenant": "kyriba",
+  "site": "Kyriba-Careers",
+  "company": "Kyriba",
+  "note": "2026-12-21T21:49:23Z g1 lane (Kyriba)"
+ },
+ {
+  "url": "https://sixthstreet.wd1.myworkdayjobs.com/sixthstreetcareers",
+  "tenant": "sixthstreet",
+  "site": "sixthstreetcareers",
+  "company": "Sixth Street",
+  "note": "2026-12-21T21:49:23Z g1 lane (Sixth Street)"
  }
 ]

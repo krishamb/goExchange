@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797888758.587322
+  "t": 1797889777.2553728
  },
  "remotive.com_last": {
   "at_ts": 1797882995.2498007
@@ -1655,9 +1655,9 @@
  },
  "gh_next": {
   "i": 1440,
-  "read": 250,
-  "of": 1910,
-  "at": "2026-12-21T21:32:38Z",
+  "read": 10,
+  "of": 1984,
+  "at": "2026-12-21T21:49:37Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1828,10 +1828,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 42,
-  "read": 20,
+  "i": 52,
+  "read": 10,
   "of": 60,
-  "at": "2026-12-21T21:32:38Z",
+  "at": "2026-12-21T21:49:37Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -4971,5 +4971,11 @@
   "code": 429,
   "at": "2026-12-21T21:35:25Z",
   "note": "d1 lane 20261221c YC site scan: 429 on https://tryforerunner.com (one-hour pause)"
+ },
+ "www.youtube.com": {
+  "until": 1797893008.8359923,
+  "code": 429,
+  "at": "2026-12-21T21:43:28Z",
+  "note": "d2 lane 20261221c: 429 on https://www.youtube.com/watch?v=WnrSvVQM-Fw (one-hour pause)"
  }
 }
