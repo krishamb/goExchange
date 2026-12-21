@@ -77484,25 +77484,25 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Citi",
   "title": "AI Digital Senior Product Lead, Global Services - Senior Vice President",
   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/AI-Digital-Senior-Product-Lead--Global-Services---Senior-Vice-President_26995877",
   "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/AI-Digital-Senior-Product-Lead--Global-Services---Senior-Vice-President_26995877",
-  "note": "Posted 2026-12-17 (workday); New York, NY (bank: NY counts for SVP / executive titles, hybrid or on-site); not shown by the source (Citi states a range on the posting; VP-title rule: stated max must be >= $250K). Afternoon ashlev lane 12-21: Found in Warmada's US list JSONs (rebuilt 18:52Z). Workday: no requests from this lane; the Workday bot / main session should confirm the date and the stated pay max (>= $250K) before applying. Finance + AI product leadership. gates.allow ok (7 prior Citi). [gate at build: ok (no cap / level rule this run, 7 prior)] Date from the source (Warmada product-management list, Workday postedOn) - date unconfirmed (source re-dates). Source: ashlev lane 1221b.",
+  "note": "Posted 2026-12-17 (workday); New York, NY (bank: NY counts for SVP / executive titles, hybrid or on-site); not shown by the source (Citi states a range on the posting; VP-title rule: stated max must be >= $250K). Afternoon ashlev lane 12-21: Found in Warmada's US list JSONs (rebuilt 18:52Z). Workday: no requests from this lane; the Workday bot / main session should confirm the date and the stated pay max (>= $250K) before applying. Finance + AI product leadership. gates.allow ok (7 prior Citi). [gate at build: ok (no cap / level rule this run, 7 prior)] Date from the source (Warmada product-management list, Workday postedOn) - date unconfirmed (source re-dates). Source: ashlev lane 1221b. 2026-12-21 Workday bot stopped before submitting: Citi's form asks whether you are a referral or relative of a Senior Government Official (or held such a post in 5 years) - your answer, so it is yours to submit.",
   "id": "325b81d3d581",
   "added": "2026-12-21T19:35:06Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Citi",
   "title": "ACH Product Lead, US Domestic Payments - SVP",
   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/ACH-Product-Lead--US-Domestic-Payments---C14---NEW-YORK_26967608",
   "apply_url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/ACH-Product-Lead--US-Domestic-Payments---C14---NEW-YORK_26967608",
-  "note": "Posted 2026-12-17 (workday); New York, NY (bank: NY counts for SVP / executive titles, hybrid or on-site); not shown by the source (VP-title rule: stated max must be >= $250K). Afternoon ashlev lane 12-21: Found in Warmada's US list JSONs. Payments product leadership at a bank. Confirm date and pay on Workday before applying. gates.allow ok (7 prior Citi). [gate at build: ok (no cap / level rule this run, 7 prior)] Date from the source (Warmada product-management list, Workday postedOn) - date unconfirmed (source re-dates). Source: ashlev lane 1221b.",
+  "note": "Posted 2026-12-17 (workday); New York, NY (bank: NY counts for SVP / executive titles, hybrid or on-site); not shown by the source (VP-title rule: stated max must be >= $250K). Afternoon ashlev lane 12-21: Found in Warmada's US list JSONs. Payments product leadership at a bank. Confirm date and pay on Workday before applying. gates.allow ok (7 prior Citi). [gate at build: ok (no cap / level rule this run, 7 prior)] Date from the source (Warmada product-management list, Workday postedOn) - date unconfirmed (source re-dates). Source: ashlev lane 1221b. 2026-12-21 Workday bot stopped before submitting: Citi's form asks whether you are a referral or relative of a Senior Government Official (or held such a post in 5 years) - your answer, so it is yours to submit.",
   "id": "8915dac1d42c",
   "added": "2026-12-21T19:35:06Z",
   "sent": []
