@@ -68788,17 +68788,17 @@
   ]
  },
  {
-  "route": "dropped",
+  "route": "apply_myself",
   "ats": "gem",
   "company": "Supio",
   "title": "Lead Product Manager",
-  "url": "https://jobs.gem.com/supio/am9icG9zdDocTMaqMNsgAzuPLwleCeDx",
-  "apply_url": "",
-  "note": "Posted 2026-10-23 (gem); San Francisco hybrid (or Seattle hybrid); $235,000 - $300,000 base. Gem board api.gem.com/job_board/v0/supio (Supio left Greenhouse; job-boards.greenhouse.io/supio answers 404). 10+ yrs PM asked; Tuesdays remote. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age). | Dropped: posted 2026-10-23, older than the 7-day window (applicant 2026-12-18 ~11:20 PM PT: 'Only Jobs that are 7 days old').",
+  "url": "https://jobs.gem.com/supio/am9icG9zdDpQIIksWnQh2zevqbSYT5nT",
+  "apply_url": "https://jobs.gem.com/supio/am9icG9zdDpQIIksWnQh2zevqbSYT5nT",
+  "note": "Posted 2026-10-23 (gem); San Francisco hybrid (or Seattle hybrid); $235,000 - $300,000 base. Gem board api.gem.com/job_board/v0/supio (Supio left Greenhouse; job-boards.greenhouse.io/supio answers 404). 10+ yrs PM asked; Tuesdays remote. LinkedIn applicant count not checked (no LinkedIn requests). Source: legal20 lane 20261216q (applicant-named legal AI list: any posting age). | Dropped: posted 2026-10-23, older than the 7-day window (applicant 2026-12-18 ~11:20 PM PT: 'Only Jobs that are 7 days old'). RE-POSTED 2026-12-18 on Gem (Seattle or San Francisco hybrid, 10+ yrs); the 10-23 posting this row first held was dropped 12-19 for age; new link above (d4 lane 20261221c). Apply on Gem (no bot).",
   "id": "374f8cded5f7",
   "added": "2026-12-17T00:01:54Z",
   "sent": [],
-  "dropped": "2026-12-19T07:18:48Z"
+  "released": true
  },
  {
   "route": "one_click",
@@ -78236,6 +78236,78 @@
   "note": "Posted 2026-12-21 (kroll); remote, Remote (USA); $150,000 - $180,000. Posted 2026-12-21 (builtin); remote USA; $150K-$180K. Kroll says to apply only through careers.kroll.com (search the title there; its US posting id was not in search results yet). Engineering-management role in Kroll's technology org (risk / financial advisory firm). Source: Built In hourly 1221v. Source: hourly 1221v.",
   "id": "6b888fe6367e",
   "added": "2026-12-21T22:00:20Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Ellis",
+  "title": "Staff AI Platform / Agent Infrastructure Engineer",
+  "url": "https://www.ellis.ai/careers/staff-ai-platform-engineer",
+  "apply_url": "https://www.ellis.ai/careers/staff-ai-platform-engineer",
+  "note": "Posting date not shown (email); New York, NY - Soho office 3-4 days a week (hybrid); pay not stated. Ellis (First Round portfolio): AI-native operations platform for private credit (a fintech software vendor, not a financial institution). The careers page and the role page carry no date (no JSON-LD, sitemap has no lastmod); no earlier lane or rows.json has Ellis. Gate ok (0 prior). Builds the AI en UNDATED (employer page carries no date): check it is current before applying. Source: d2 discovery lane 20261221c (VC portfolios). Source: d2 lane 1221c (undated).",
+  "id": "ef6f5b144b8a",
+  "added": "2026-12-21T22:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Ellis",
+  "title": "Senior Backend Engineer - Data Infrastructure",
+  "url": "https://www.ellis.ai/careers/senior-backend-engineer-data-infrastructure",
+  "apply_url": "https://www.ellis.ai/careers/senior-backend-engineer-data-infrastructure",
+  "note": "Posting date not shown (email); New York, NY - Soho office 3-4 days a week (hybrid); pay not stated. Same employer and date gap as above (ingestion / reconciliation layer tying loan tape, fund admin and GL together). Gate ok. If accepted: apply_myself (email). Left out: Ellis AI-Native Product Engineer (4+ years) and Founding AI-Native Product Engineer (founding title). UNDATED (employer page carries no date): check it is current before applying. Source: d2 discovery lane 20261221c (VC portfolios). Source: d2 lane 1221c (undated).",
+  "id": "3d7fe0bff7cf",
+  "added": "2026-12-21T22:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Ndea",
+  "title": "Senior Software Engineer (Backend & Infrastructure)",
+  "url": "https://ndea.com/jobs/senior-software-engineer-backend-infrastructure",
+  "apply_url": "https://ndea.com/jobs/senior-software-engineer-backend-infrastructure",
+  "note": "Posting date not shown (email); Seattle, WA or Remote (North America); pay not stated. Ndea (Menlo portfolio; AGI research lab combining deep learning and program synthesis - a small lab, not one of the frontier labs in the rules): owns cloud infrastructure and production architecture for partner-facing APIs. No date anywhere (no JSON-LD, sitemap 404). Gate ok (0 prior). If accepted:  UNDATED (employer page carries no date): check it is current before applying. Source: d2 discovery lane 20261221c (VC portfolios). Source: d2 lane 1221c (undated).",
+  "id": "957883b8bc0e",
+  "added": "2026-12-21T22:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "company",
+  "company": "Subtle Medical",
+  "title": "Senior Platform Engineer",
+  "url": "https://subtlemedical.com/careers/senior-platform-engineer",
+  "apply_url": "https://subtlemedical.com/careers/senior-platform-engineer",
+  "note": "Posting date not shown (company); Remote - USA (about 5% travel; no H-1B sponsorship); pay not stated. Subtle Medical (Bessemer portfolio; AI medical imaging): platform engineering on AWS (containerized / GPU batch workloads, production ownership), reports to the Head of Platform. No date on the page (sitemap 404). Gate ok (0 prior). Platform-engineering IC (not titled SRE / DevOps). If accepted: app UNDATED (employer page carries no date): check it is current before applying. Source: d2 discovery lane 20261221c (VC portfolios). Source: d2 lane 1221c (undated).",
+  "id": "46d6f55d1345",
+  "added": "2026-12-21T22:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Casap",
+  "title": "Director of Engineering",
+  "url": "https://jobs.gem.com/casap/am9icG9zdDoG6UEdOY5ubwBfRzhHXzOb",
+  "apply_url": "https://jobs.gem.com/casap/am9icG9zdDoG6UEdOY5ubwBfRzhHXzOb",
+  "note": "Posted 2026-08-20 (gem); hybrid, New York, NY or San Francisco, CA (hybrid); $250,000 - $350,000. Posted 2026-08-20 (Gem first_published). Named list ai_fin_1212 (applicant's AI fintech list, Dec 12): any age. Casap = agentic AI for bank disputes (software vendor, not a bank). Apply on Gem (no bot). Source: d4 discovery lane 20261221c. Source: d4 lane 1221c (Casap, named list).",
+  "id": "e26acb6d72b6",
+  "added": "2026-12-21T22:02:03Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "gem",
+  "company": "Casap",
+  "title": "Engineering Manager, Integrations",
+  "url": "https://jobs.gem.com/casap/am9icG9zdDqQOvGDvh-bpd8KyhV1g_1w",
+  "apply_url": "https://jobs.gem.com/casap/am9icG9zdDqQOvGDvh-bpd8KyhV1g_1w",
+  "note": "Posted 2026-11-06 (gem); hybrid, New York, NY or San Francisco, CA (hybrid); $250,000 - $300,000. Posted 2026-11-06 (Gem first_published). Named list ai_fin_1212 (applicant's AI fintech list, Dec 12): any age. Casap = agentic AI for bank disputes (software vendor, not a bank). Apply on Gem (no bot). Source: d4 discovery lane 20261221c. Source: d4 lane 1221c (Casap, named list).",
+  "id": "242f04d72c18",
+  "added": "2026-12-21T22:02:03Z",
   "sent": []
  }
 ]
