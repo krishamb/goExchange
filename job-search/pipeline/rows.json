@@ -77654,5 +77654,41 @@
   "id": "5ee973295271",
   "added": "2026-12-21T20:02:57Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Nationwide",
+  "title": "VP, AI Enablement \u2013 AI-Native Transformation",
+  "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/VP--AI-Enablement---AI-Native-Transformation_101985",
+  "apply_url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/VP--AI-Enablement---AI-Native-Transformation_101985",
+  "note": "Posted 2026-12-21 (workday); Remote US ('could be filled within any of the lower 48 U.S. states'; employer page lists 'United States - Remote' and Columbus, OH One Nationwide Plaza); $270,750 - $451,250. Afternoon Built In lane 12-21: Employer date 2026-12-21: Nationwide's own career site (careers.nationwide.com/vp-ai-enablement-ai-native-transformation/job/45276A2E36A2D671AEC42778A26994F8, JSON-LD datePosted 2026-12-21T19:07:20Z, also its job sitemap lastmod) gives Req ID 101985 and the Workday apply link above (tenant nationwide.wd1, site Nationwide_Career; no Workday request made; tenant not in wd_tenants.json). Built In card 13818408 (https://builtin.com/job/vp-ai-enablement-ai-native-transformation/13818408) appeared ~19:03Z today. Insurer (financial institution): remote counts; VP pay max $451K clears the $250K VP rule. Role: sets Nationwide's enterprise AI-native process-transformation strategy, operating model and multiyear roadmap; leads the AI enablement capability (agentic workflows, automation, process redesign) and its multidisciplinary team; partners with business executives and Technology; reports to the Chief Risk Officer (Finance org). 10+ years leading enterprise transformation / AI / digital. Applications accepted until 01/31/2027. Judgment call: AI transformation leadership rather than a software-engineering org (no hands-on engineering); kept as VP of AI-type leadership. builtin.py's title rule drops it ('AI enablement' is on harvest.py's NO list), so the hourly sweep did not list it. Source: builtin lane 1221b.",
+  "id": "a3a05b9c83aa",
+  "added": "2026-12-21T20:11:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jobvite",
+  "company": "Imprivata",
+  "title": "Product Innovation Director",
+  "url": "https://jobs.jobvite.com/imprivata/job/oUwfBfw0",
+  "apply_url": "https://jobs.jobvite.com/imprivata/job/oUwfBfw0",
+  "note": "Posted 2026-12-21 (jobvite); Remote, United States ('This is a remote role based in the United States'; travel to HQ and conferences as required); $258,000 - $284,400 (total compensation incl. variable). Afternoon Built In lane 12-21: Employer date 2026-12-21: Imprivata's Jobvite posting JSON-LD datePosted (company id qtw9VfwN; Imprivata's careers page embeds this Jobvite careersite). Jobvite bot route per the brief. Built In card 13816963 (https://builtin.com/job/product-innovation-director/13816963), first seen ~18:1xZ. Role: finds emerging technologies and customer / industry opportunities, builds proofs of concept (asks for polished vibe-coded apps), runs a customer-leader innovation group, works with PM and engineering to put several innovation features on product roadmaps each year, scouts strategic partners. Asks a CS / Engineering degree and 8+ years in the industry. Imprivata = healthcare identity / access security software (product role at a security company, not security operations). Not a classic PM-owner role and has partner / customer-advisory duties: flag if the applicant wants only core PM / engineering leadership. builtin.py's title rule drops it (no engineering / product-manager word). Source: builtin lane 1221b.",
+  "id": "9a69579b208a",
+  "added": "2026-12-21T20:11:58Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jobvite",
+  "company": "The Pasha Group",
+  "title": "Senior Solutions Architect",
+  "url": "https://jobs.jobvite.com/thepashagroup/job/oPTbBfwe",
+  "apply_url": "https://jobs.jobvite.com/thepashagroup/job/oPTbBfwe",
+  "note": "Posted 2026-12-21 (jobvite); San Rafael, CA (Bay Area; corporate office, travel 10% incl. Hawaii); $210,000 - $230,000. Afternoon Built In lane 12-21: Employer date 2026-12-21: Pasha's public Jobvite XML feed (company id qqRaVfw6) dates job oPTbBfwe 12/21/2026, requisition 2737, Regular Full-Time, Information Technology (an older Jobvite posting of this title, o6CQxfwP, is closed). Built In card 13815419 (https://www.builtinsf.com/job/senior-solutions-architect/13815419). Internal (not customer-facing) solutions / enterprise architect: owns application-portfolio and program architecture for custom-built and third-party business applications, EA governance, standards; 12+ years Microsoft stack (.NET, C#, SQL Server, Azure), event-driven / API integrations. Counts under the 2026-12-19 architect rules (senior engineering solutions / enterprise architect; not an ERP / Salesforce / ServiceNow admin role); judgment call vs the corporate-IT exclusion since it sits in Pasha's IT department (logistics / shipping company). www.pashagroup.com answered 403 (paused 1 h); the Jobvite host answered normally. builtin.py's title rule drops it ('solutions architect' is on harvest.py's NO list). Source: builtin lane 1221b.",
+  "id": "5338cc01113d",
+  "added": "2026-12-21T20:11:58Z",
+  "sent": []
  }
 ]
