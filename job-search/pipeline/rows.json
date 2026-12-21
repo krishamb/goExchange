@@ -23645,7 +23645,7 @@
   "pay": "",
   "posted": "2026-12-17",
   "level": "staff",
-  "note": "Getro listed it under Momentum; SF on-site; posting text not readable here (salesforce.com job pages load from Workday, which is paused). Getro board jobs.basisset.com | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-17; San Francisco, CA (also Bellevue, WA); Salesforce's own careers feed (a.sfdcstatic.com/digital/xsf/careers/prod/jobs_2.json, the Workday report behind salesforce.com/company/careers): JR368846, External_Job_Posting_Start_Date 2026-12-17, W",
+  "note": "Getro listed it under Momentum; SF on-site; posting text not readable here (salesforce.com job pages load from Workday, which is paused). Getro board jobs.basisset.com | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-17; San Francisco, CA (also Bellevue, WA); Salesforce's own careers feed (a.sfdcstatic.com/digital/xsf/careers/prod/jobs_2.json, the Workday report behind salesforce.com/company/careers): JR368846, External_Job_Posting_Start_Date 2026-12-17, W | closed (Workday 'job closed', 2026-12-21)",
   "id": "8de5552882f1",
   "added": "2026-12-04T01:03:39Z",
   "sent": [
@@ -23659,7 +23659,8 @@
   "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer",
   "employer_posted": "",
   "open_check": "unknown",
-  "fresh_note": "salesforce.com job pages render client-side: one request for JR368846 (07:21Z) returned no date, status or job data (Workday behind it is paused), so the other Salesforce pages were not requested. Getro (Basis Set) listed it 2026-11-26. San Francisco or Bellevue on-site. Ledger: 5 other Salesforce roles applied (none the same)."
+  "fresh_note": "salesforce.com job pages render client-side: one request for JR368846 (07:21Z) returned no date, status or job data (Workday behind it is paused), so the other Salesforce pages were not requested. Getro (Basis Set) listed it 2026-11-26. San Francisco or Bellevue on-site. Ledger: 5 other Salesforce roles applied (none the same).",
+  "dropped": true
  },
  {
   "route": "apply_myself",
@@ -64277,13 +64278,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Snap Inc.",
   "title": "Senior Principal Software Engineer",
   "url": "https://careers.snap.com/job?id=H226SPE10",
   "apply_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Senior-Principal-Software-Engineer_R0047786",
-  "note": "Posted 2026-12-14 (workday); Sunnyvale, CA (also Bellevue, WA / Los Angeles, CA); office 4+ days a week; $284,000 - $500,000 (zone-based). Posted 2026-12-14 (careers.snap.com startDate, 'Posted 1 days ago'). Snap applies through Workday (tenant snapchat.wd1, site 'snap'); careers.snap.com shows no Workday link, so find job H226SPE10 on the tenant first (Workday not requested here). 10+ years; GPU training / inference fleets, LLM platforms and agentic developer tools. Snap's Workday account creation failed on 2026-12-14 (RULES), so this may end on Apply Myself. Built In card 13359341. LinkedIn applicant count not checked (no LinkedIn requests). Snap's Workday account could not be created on 2026-12-14, so the bot can't apply; apply on careers.snap.com. Source: builtin lane 20261215. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-14; Sunnyvale, CA (also Bellevue, Los Angeles); in office 4+ days a week; careers.snap.com/job?id=H226SPE10 is open, 'Posted 7 days ago' (2026-12-14); the Workday posting (R0047786, primary location Bellevue but Sunnyvale listed) comes from Snap's own job data. Caveat: Snap",
+  "note": "Posted 2026-12-14 (workday); Sunnyvale, CA (also Bellevue, WA / Los Angeles, CA); office 4+ days a week; $284,000 - $500,000 (zone-based). Posted 2026-12-14 (careers.snap.com startDate, 'Posted 1 days ago'). Snap applies through Workday (tenant snapchat.wd1, site 'snap'); careers.snap.com shows no Workday link, so find job H226SPE10 on the tenant first (Workday not requested here). 10+ years; GPU training / inference fleets, LLM platforms and agentic developer tools. Snap's Workday account creation failed on 2026-12-14 (RULES), so this may end on Apply Myself. Built In card 13359341. LinkedIn applicant count not checked (no LinkedIn requests). Snap's Workday account could not be created on 2026-12-14, so the bot can't apply; apply on careers.snap.com. Source: builtin lane 20261215. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-14; Sunnyvale, CA (also Bellevue, Los Angeles); in office 4+ days a week; careers.snap.com/job?id=H226SPE10 is open, 'Posted 7 days ago' (2026-12-14); the Workday posting (R0047786, primary location Bellevue but Sunnyvale listed) comes from Snap's own job data. Caveat: Snap | Workday bot 2026-12-21: could not sign in to Snap's careers site (account not usable by the bot); apply on Snap's site.",
   "id": "d45642eed843",
   "added": "2026-12-15T19:33:18Z",
   "sent": [
@@ -69818,7 +69819,7 @@
   "title": "AI-Enabled Process Excellence Associate Director - Health",
   "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00381826_en",
   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/AI-Enabled-Process-Excellence-Associate-Director---Health_R00381826",
-  "note": "Posted 2026-12-16 (accenture (workday)); New York City, NY or San Francisco, CA (among many US offices); not stated. Accenture Director-level role in its AI practice (applicant 2026-12-16: Accenture Director / Senior Manager roles count). Apply on accenture.com (Workday account). Source: Accenture Director / Senior Manager (applicant 12-16). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; New York City (primary) or any of 40+ US offices incl. San Francisco, Mountain View, Walnut Creek CA and Miami / St. Pet; accenture.com job page (JSON-LD datePosted 2026-12-16) links this Workday posting (its Apply button goes to .../_R00381826/apply). Senior Level, 12-14 yrs; consulting role at Accenture (applicant OK'd",
+  "note": "Posted 2026-12-16 (accenture (workday)); New York City, NY or San Francisco, CA (among many US offices); not stated. Accenture Director-level role in its AI practice (applicant 2026-12-16: Accenture Director / Senior Manager roles count). Apply on accenture.com (Workday account). Source: Accenture Director / Senior Manager (applicant 12-16). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; New York City (primary) or any of 40+ US offices incl. San Francisco, Mountain View, Walnut Creek CA and Miami / St. Pet; accenture.com job page (JSON-LD datePosted 2026-12-16) links this Workday posting (its Apply button goes to .../_R00381826/apply). Senior Level, 12-14 yrs; consulting role at Accenture (applicant OK'd | closed (Workday 'job closed', 2026-12-21)",
   "id": "36e9d6b22fc6",
   "added": "2026-12-17T01:33:38Z",
   "sent": [
@@ -69828,7 +69829,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
   ],
-  "posted": "2026-12-16"
+  "posted": "2026-12-16",
+  "dropped": true
  },
  {
   "route": "one_click",
@@ -73150,13 +73152,13 @@
   "dropped": "2026-12-19T07:18:48Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "R1 RCM",
   "title": "Product Manager (R37)",
   "url": "https://r1rcm.wd1.myworkdayjobs.com/r1rcm/job/Remote-USA/Product-Manager--R37-_R260000009049-1",
   "apply_url": "https://r1rcm.wd1.myworkdayjobs.com/r1rcm/job/Remote-USA/Product-Manager--R37-_R260000009049-1",
-  "note": "Posted 2026-12-18 (other); remote, Remote (US); $180,000 - $348,300. R37 is R1's AI lab (AI agents for hospital coding and billing). Apply on R1's careers site (r1rcm.com/careers; no bot); also listed on General Catalyst's job board under Phare Health. R1 runs a background and drug screen. Source: hourly bi1218d. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote USA; Workday req R260000009049-1 (tenant r1rcm.wd1, site r1rcm; new tenant, not in wd_tenants.json) from an aggregator record sourced from the Workday ATS (posted 2026-12-18); r1rcm.com answered 403 (pause",
+  "note": "Posted 2026-12-18 (other); remote, Remote (US); $180,000 - $348,300. R37 is R1's AI lab (AI agents for hospital coding and billing). Apply on R1's careers site (r1rcm.com/careers; no bot); also listed on General Catalyst's job board under Phare Health. R1 runs a background and drug screen. Source: hourly bi1218d. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote USA; Workday req R260000009049-1 (tenant r1rcm.wd1, site r1rcm; new tenant, not in wd_tenants.json) from an aggregator record sourced from the Workday ATS (posted 2026-12-18); r1rcm.com answered 403 (pause | Workday bot stopped 2026-12-21: R1 RCM's required 'How did you hear about us?' menu offers only job boards (Monster, Dice, ZipRecruiter...), Facebook or Twitter - none matches how you found it; pick one on R1's Workday and submit.",
   "id": "8b09aa8e3287",
   "added": "2026-12-18T03:34:09Z",
   "sent": [
@@ -73670,13 +73672,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Workday",
   "title": "Senior Software Development Engineer - C1.ai",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
   "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
-  "note": "Posted 2026-12-18 (builtin); San Francisco, CA (Built In); $148,200 - $264,000. Workday's own careers site runs on Workday (workday.wd5.myworkdayjobs.com); our Workday lookups are being refused tonight, so the posting could not be matched for the bot. Built In dates it 2026-12-18. Source: hourly Built In bi1218m. Source: hourly bi1218m (Built In). | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; San Francisco, CA (C1 office; Built In: in-office); also lists Portland, OR; Workday req JR-0112671 found through the AnitaB Getro board (jobs.anitab.org search, imported 2026-12-18 13:49Z); Workday not read, so the Workday posting date is unconfirmed (main session confirms).",
+  "note": "Posted 2026-12-18 (builtin); San Francisco, CA (Built In); $148,200 - $264,000. Workday's own careers site runs on Workday (workday.wd5.myworkdayjobs.com); our Workday lookups are being refused tonight, so the posting could not be matched for the bot. Built In dates it 2026-12-18. Source: hourly Built In bi1218m. Source: hourly bi1218m (Built In). | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; San Francisco, CA (C1 office; Built In: in-office); also lists Portland, OR; Workday req JR-0112671 found through the AnitaB Getro board (jobs.anitab.org search, imported 2026-12-18 13:49Z); Workday not read, so the Workday posting date is unconfirmed (main session confirms). | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification').",
   "id": "88ea739ddf0e",
   "added": "2026-12-18T12:39:00Z",
   "sent": [
@@ -74565,13 +74567,13 @@
   "dropped_at": "2026-12-21T05:39:43Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Workday",
   "title": "Senior/Principal Product Manager - C1.ai",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Product-Manager---C1ai_JR-0112708",
   "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Product-Manager---C1ai_JR-0112708",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 140600-252000.  Source: hourly 1219a. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; USA, CA, San Francisco C1 (Built In: in-office); Workday req JR-0112708 (URL slug says Senior-Product-Manager---C1ai; title shown as Senior/Principal Product Manager - C1.ai) from an aggregator copy of the Workday ATS record dated 2026-12-18; Workda",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 140600-252000.  Source: hourly 1219a. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; USA, CA, San Francisco C1 (Built In: in-office); Workday req JR-0112708 (URL slug says Senior-Product-Manager---C1ai; title shown as Senior/Principal Product Manager - C1.ai) from an aggregator copy of the Workday ATS record dated 2026-12-18; Workda | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification').",
   "id": "b44d6f7a26d1",
   "added": "2026-12-19T00:26:45Z",
   "sent": [
@@ -75370,13 +75372,13 @@
   "dropped_at": "2026-12-21T02:49:58Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Verizon",
   "title": "Senior Agentic AI Engineer",
   "url": "https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Agentic-AI-Engineer_R-1104561",
   "apply_url": "https://verizon.wd12.myworkdayjobs.com/frontier_career_site/job/Basking-Ridge-New-Jersey/Senior-Agentic-AI-Engineer_R-1104561",
-  "note": "Posted 2026-12-19 (builtin); location as posted; 101000-194000.  Source: Built In (hourly bi1219d). | Fits through Lake Mary, Florida, one of its listed locations (in-office). Built In listing; I couldn't find Verizon's own posting. Apply on mycareer.verizon.com and choose Lake Mary. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; On-site: Basking Ridge NJ, Irving TX, Lake Mary FL, New York NY, Boston MA, Rolling Meadows IL; Workday req R-1104561 (verizon.wd12, site frontier_career_site) from an aggregator record sourced from the Workday ATS, posted 2026-12-18. Fits only through Lake Mary, FL (on-site; the NY site is not ",
+  "note": "Posted 2026-12-19 (builtin); location as posted; 101000-194000.  Source: Built In (hourly bi1219d). | Fits through Lake Mary, Florida, one of its listed locations (in-office). Built In listing; I couldn't find Verizon's own posting. Apply on mycareer.verizon.com and choose Lake Mary. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; On-site: Basking Ridge NJ, Irving TX, Lake Mary FL, New York NY, Boston MA, Rolling Meadows IL; Workday req R-1104561 (verizon.wd12, site frontier_career_site) from an aggregator record sourced from the Workday ATS, posted 2026-12-18. Fits only through Lake Mary, FL (on-site; the NY site is not  | Workday bot stopped 2026-12-21: the posting lists a New Jersey hybrid/on-site location alongside Lake Mary, FL; the bot will not apply to NJ - apply yourself for the Florida location if you want it.",
   "id": "755f880f8616",
   "added": "2026-12-19T03:34:24Z",
   "sent": [
@@ -75440,13 +75442,13 @@
   "updated": "2026-12-19T04:32:55Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "The RealReal",
   "title": "Senior Manager, AI Pricing",
   "url": "https://therealreal.wd1.myworkdayjobs.com/careers/job/Remote---Bay-Area/Senior-Manager--AI-Pricing_R13795",
   "apply_url": "https://therealreal.wd1.myworkdayjobs.com/careers/job/Remote---Bay-Area/Senior-Manager--AI-Pricing_R13795",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219e). | Bay Area (San Jose / Santa Clara / Fremont / Oakland listed) or remote; leads TheRealReal's Customer AI science team. I couldn't find the employer posting; check the posting date before applying. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote - Bay Area / San Francisco; Workday tenant therealreal.wd1 site careers (not in wd_tenants.json): two reqs with this title, R13795 and R13796, both Remote - Bay Area, posted 2026-12-18 per aggregator records sourced from the Wor",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: Built In (hourly bi1219e). | Bay Area (San Jose / Santa Clara / Fremont / Oakland listed) or remote; leads TheRealReal's Customer AI science team. I couldn't find the employer posting; check the posting date before applying. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote - Bay Area / San Francisco; Workday tenant therealreal.wd1 site careers (not in wd_tenants.json): two reqs with this title, R13795 and R13796, both Remote - Bay Area, posted 2026-12-18 per aggregator records sourced from the Wor | Workday bot stopped 2026-12-21: The RealReal asks you to enter today's date to acknowledge you will disclose prior inventions if hired (a dated acknowledgment, left to you).",
   "id": "738a260706d4",
   "added": "2026-12-19T04:32:54Z",
   "sent": [
@@ -76411,7 +76413,7 @@
   "title": "AI Product Builder",
   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/AI-Product-Builder_26015319",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (Cigna's Phenom career site postedDate, requisition created 2026-12-16; source date - Workday not contacted) (workday); Remote, US (United States Work at Home); remote US counts; $154,800 - $258,000 + annual bonus. Not leadership (listed after the leadership row): builder on the same small AI-native R&D team (AI Innovation Office) as the Product Director row. Owns a workstream from problem framing to production, full-stack Python / TypeScript, APIs, data layer and UI, production LLM integrations with RAG and agents, AWS or Azure, may act as technical lead of a small pod; 8+ years in software / product / data engineering or AI/ML. Unleveled engineering title passes (pay max >= $200K and 6+ years asked); Cigna's one unleveled role. Phenom job page: https://jobs.thecignagroup.com/us/en/job/26015319. gates.allow OK (GATES_NO_CAP, 1 prior). Leadership lane 2026-12-19g (Cigna Phenom search API). Source: leadership lane 20261219g. Source: leadership lane 20261219g. | Workday bot 2026-12-19: everything is filled and saved in your Cigna Workday account except one question only you can answer: 'If you become employed by The Cigna Group, will you be engaged or involved in any other business or employment?' (Hyperion AI). Answer it on Cigna's Workday and submit.",
+  "note": "Posted 2026-12-17 (Cigna's Phenom career site postedDate, requisition created 2026-12-16; source date - Workday not contacted) (workday); Remote, US (United States Work at Home); remote US counts; $154,800 - $258,000 + annual bonus. Not leadership (listed after the leadership row): builder on the same small AI-native R&D team (AI Innovation Office) as the Product Director row. Owns a workstream from problem framing to production, full-stack Python / TypeScript, APIs, data layer and UI, production LLM integrations with RAG and agents, AWS or Azure, may act as technical lead of a small pod; 8+ years in software / product / data engineering or AI/ML. Unleveled engineering title passes (pay max >= $200K and 6+ years asked); Cigna's one unleveled role. Phenom job page: https://jobs.thecignagroup.com/us/en/job/26015319. gates.allow OK (GATES_NO_CAP, 1 prior). Leadership lane 2026-12-19g (Cigna Phenom search API). Source: leadership lane 20261219g. Source: leadership lane 20261219g. | Workday bot 2026-12-19: everything is filled and saved in your Cigna Workday account except one question only you can answer: 'If you become employed by The Cigna Group, will you be engaged or involved in any other business or employment?' (Hyperion AI). Answer it on Cigna's Workday and submit. | Workday bot stopped 2026-12-21: Cigna asks whether you have a close friend or relative who is a government official - your answer (the Hyperion outside-business question is now answered No).",
   "id": "160d90120d84",
   "added": "2026-12-19T20:20:58Z",
   "sent": [
