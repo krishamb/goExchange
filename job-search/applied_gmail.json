@@ -24331,7 +24331,14 @@
   "zipcolimited": {
    "company": "zipcolimited",
    "first": "2026-10-05",
-   "via": "cloud_greenhouse"
+   "via": "cloud_greenhouse",
+   "roles": [
+    "Senior AI Engineer Evaluation and Model Lifecycle"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "count": 1
   },
   "zipline": {
    "name": "Zipline",
