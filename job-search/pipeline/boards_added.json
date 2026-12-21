@@ -1304,7 +1304,8 @@
   "civitech": "2026-12-20 ashlev lane: Civitech moved from Lever",
   "overwatch": "2026-12-20 nyc20 lane: Overwatch Data (Boston / NYC)",
   "shiftmed": "2026-12-21 hcstaff11 lane: ShiftMed (from its careers-page Greenhouse embed)",
-  "parallel": "2026-12-21 freight8 lane: Parallel Systems (rail); Ashby 'parallel' is Parallel Web Systems"
+  "parallel": "2026-12-21 freight8 lane: Parallel Systems (rail); Ashby 'parallel' is Parallel Web Systems",
+  "inchargeenergy": "2026-12-21 ev lane: InCharge Energy"
  },
  "ashby": {
   "1mind": "(listed earlier)",
@@ -2702,7 +2703,8 @@
   "shiftkey": "2026-12-21 hcstaff11 lane: ShiftKey (per-diem clinician marketplace; remote-US product roles)",
   "medely": "2026-12-21 hcstaff11 lane: Medely",
   "trustedhealth": "2026-12-21 hcstaff11 lane: Trusted Health (moved from Greenhouse)",
-  "nursa": "2026-12-21 hcstaff11 lane: Nursa"
+  "nursa": "2026-12-21 hcstaff11 lane: Nursa",
+  "tarro": "2026-12-21 hosp_1 lane: Tarro (restaurant ordering; San Mateo / New York)"
  },
  "lever": {
   "cx2": "2026-11-28T12:08:37Z",
@@ -3080,6 +3082,7 @@
   "layup": "2026-12-16T22:59:46Z",
   "odin-dynamics": "2026-12-16T22:59:46Z",
   "hatchit": "2026-12-19T17:30:08Z",
-  "lumaril-corporation": "2026-12-20 nyc20 lane: Lumaril (NYC)"
+  "lumaril-corporation": "2026-12-20 nyc20 lane: Lumaril (NYC)",
+  "highlandfleets-2": "2026-12-21 ev lane: Highland Electric Fleets"
  }
 }

@@ -1526,3 +1526,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   corporate IT (Workday integrations) roles stay out; roles already in the Gmail ledger (196 OpenAI applications) are skipped.
   Sent as a separate OpenAI auto page (ASHBY_AUTO_OPENAI_2026-12-21_0155Z_WIN.html, 111 roles: 14 architect / Staff, then 97
   engineering, all dates). Posting dates were not limited ("Apply to All").
+- 2026-12-21 list lanes (freight 10 agents, healthcare staffing, AI healthcare 3, hospitality 5, EV 5): almost every named
+  company's fitting roles were older than 7 days, outside the US, or non-engineering. Boards added: Ashby shiftkey, medely,
+  trustedhealth, nursa, tarro, poetic; Greenhouse shiftmed, parallel (Parallel Systems; Ashby "parallel" is Parallel Web
+  Systems), inchargeenergy; Lever highlandfleets-2. Greenhouse "numa" is a US company named Numa, not Numa stays
+  (numagroupgmbh, Europe-only). JazzHR job pages DO carry a JSON-LD datePosted (PowerFlex), so JazzHR roles can be dated.
+  Rippling boards can be read through api.rippling.com/platform/api/ats/v1/board/<slug>/jobs (createdOn = employer date)
+  when ats.rippling.com shows a Cloudflare challenge.

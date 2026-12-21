@@ -1902,7 +1902,8 @@
   "civitech",
   "overwatch",
   "shiftmed",
-  "parallel"
+  "parallel",
+  "inchargeenergy"
  ],
  "ashby": [
   "0g",
@@ -4271,7 +4272,8 @@
   "shiftkey",
   "medely",
   "trustedhealth",
-  "nursa"
+  "nursa",
+  "tarro"
  ],
  "lever": [
   "1inch",
@@ -4791,7 +4793,8 @@
   "clearcapital",
   "dnb",
   "hatchit",
-  "lumaril-corporation"
+  "lumaril-corporation",
+  "highlandfleets-2"
  ],
  "ashby_hosted": [
   "evenup",
