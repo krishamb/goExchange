@@ -78001,5 +78001,17 @@
   "id": "916563ac6c0a",
   "added": "2026-12-21T20:41:35Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Loop",
+  "title": "Senior Product Manager, AI Platform",
+  "url": "https://ats.rippling.com/loop/jobs/33127cc3-65f5-4986-ad42-318d479fe2d6",
+  "apply_url": "https://ats.rippling.com/loop/jobs/33127cc3-65f5-4986-ad42-318d479fe2d6",
+  "note": "Posted 2026-08-13 (rippling); San Francisco, CA (in-person, office 4+ days a week; Bay Area counts in any work mode); $183,000 - $205,000 base (stated) + bonus and equity. 13-startups list 12-21 (list role; any age counts): Applicant-named 13-startups list (2026-12-21 ~12:30 PM PT; any posting age for this list). Loop (loop.com, LinkedIn loop-payments) = AI logistics payments / freight-audit data platform, Chicago + SF, Series C (8VC, Founders Fund, Index). PM for Loop's internal AI platform; asks 4+ years of product management incl. 2+ on a developer / internal-tooling / data / AI-ML platform (Senior title; precedents routed with 4+ years: Bitwarden Sr PM, Gray Swan AI PM). Held this morning only by the 7-day rule (freight5 lane, employer date 2026-08-13), released by the applicant's 'apply to held roles' for named lists. Rippling has no bot -> Apply Myself (Loop's careers page loop.com/company/careers renders the list client-side; apply on the Rippling link). gates.allow ok (no cap; Loop ledger: 1 prior = AI Tech Lead Manager / Engineering Manager applied 2026-12-04). Not in rows.json or reviewed_out.json. Source: 13 startups list 1221.",
+  "id": "4f28565a0eb5",
+  "added": "2026-12-21T20:56:04Z",
+  "sent": []
  }
 ]
