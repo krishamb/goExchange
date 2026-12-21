@@ -78621,5 +78621,29 @@
   "id": "17f35fdce6f8",
   "added": "2026-12-21T23:28:04Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "paylocity",
+  "company": "Paylocity",
+  "title": "Senior Product Manager- Payroll Calculations",
+  "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49918",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (paylocity); Remote (US): fully remote, 'can be performed from any office in the US'; $130,100 - $191,000. Employer date confirmed on Paylocity's own job list (2000recruiting.paylocity.com, read once to date-check two Paylocity Dice cards): job 49918 PublishedDate 2026-12-14T14:00:41-06:00 (20:00Z), inside the 7-day window. NOT a Dice card: found on the employer's list while checking the Dice cards' dates (Dice carried 10 Paylocity roles at 22:02-22:03Z: 7 published 10-19 . 12-07, 1 closed, 2 security-only roles from 12-15; this PM role was not among them). Owns strategy, roadmap and execution of Paylocity's payroll calculation engine (earnings, hours, rates, deductions and taxes through pay history and reporting; regulatory changes; release decisions); asks 8+ yrs as a Product Manager and direct U.S. payroll-calculation experience (payroll / HCM product ownership or hands-on payroll-engine work) - applicant's call on that domain requirement. Fully remote US (#LIremote). Paylocity's own ATS (no bot): apply on the employer page. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Asks 8+ years as a PM plus direct U.S. payroll-calculation experience: your call. Source: Dice evening lane 20261221b.",
+  "id": "7cb4fd937179",
+  "added": "2026-12-21T23:32:56Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "adp",
+  "company": "ThreatLocker",
+  "title": "Software Development Manager",
+  "url": "https://www.dice.com/job-detail/2fd13661-ba26-41a4-9f8b-afde9b5ac949",
+  "apply_url": "",
+  "note": "Posting date not shown (adp); Orlando, FL (in office; Florida any mode); pay not stated. UNDATED: employer posting is ADP job 12217 (not read: ADP's robots.txt redirects); Dice re-posted all 15 ThreatLocker roles at 22:01Z Dec 21, so it may be old; check the date on ThreatLocker's careers page before applying. Source: Dice evening lane 20261221b. Source: Dice evening lane 20261221b.",
+  "id": "5a1f962dfb88",
+  "added": "2026-12-21T23:32:56Z",
+  "sent": []
  }
 ]
