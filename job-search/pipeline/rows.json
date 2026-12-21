@@ -77570,5 +77570,17 @@
   "added": "2026-12-21T19:35:06Z",
   "sent": [],
   "dropped": "2026-12-21: pay below floor: $132K-$159.5K in California (first published 12-14)"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Mirantis",
+  "title": "Technical Product Manager, Kubernetes Services - remote in the US",
+  "url": "https://jobs.smartrecruiters.com/Mirantis/744000168268379-technical-product-manager-kubernetes-services-remote-in-the-us",
+  "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000168268379-technical-product-manager-kubernetes-services-remote-in-the-us",
+  "note": "Posted 2026-12-21 (smartrecruiters); Remote (US) - SmartRecruiters location 'remote, USA' (remote: true, hybrid: false; location field 'USA - Remote'); not stated. Afternoon VC lane 12-21: Posted 2026-12-21 16:05Z (SmartRecruiters releasedDate, read from its public posting API today; Getro's Insight Partners board first showed it 16:23Z, so no earlier lane saw it). Mirantis (k0rdent AI: Kubernetes / GPU-cloud infrastructure; Insight Partners portfolio): owns the Kubernetes-as-a-Service product line of k0rdent AI - vision, roadmap and priorities for managed Kubernetes run by NeoCloud / GPU-cloud / telco operators; requirements and trade-offs with engineering; positioning and field assets. Asks 5+ years in product management or a senior technical role owning a Kubernetes product (Cluster API, bare-metal Kubernetes, multi-tenancy, NVIDIA GPU Operator, SLURM on Kubernetes). Full-time, department Product Management: a technical PRODUCT manager (in scope), not a program manager. Mirantis: 0 applications; 8 listed rows (this is the 9th, none is this role); gate ok. SmartRecruiters has no bot: apply on the posting. Source: vc lane 1221b.",
+  "id": "48ff2cac2188",
+  "added": "2026-12-21T19:42:47Z",
+  "sent": []
  }
 ]
