@@ -3586,5 +3586,17 @@
   "title": "Technical Product Manager (Builder) - Origination",
   "at": "2026-12-21T21:27Z",
   "why": "pay $125K-$140K (under the $180K floor)"
+ },
+ "https://job-boards.greenhouse.io/payoneer/jobs/8190850": {
+  "company": "Payoneer",
+  "title": "Senior Staff Engineer - Stablecoin",
+  "at": "2026-12-21T21:33Z",
+  "why": "posting not on Payoneer's Greenhouse board (boards-api 404 at 21:34Z): closed or moved"
+ },
+ "https://ats.rippling.com/unit21/jobs/f1002282-2d42-44ae-ba58-85e39a69ca6f": {
+  "company": "Unit21",
+  "title": "Full Stack Engineer",
+  "at": "2026-12-21T21:33Z",
+  "why": "asks 3+ years (rule: no postings asking under 5 years); unleveled"
  }
 }

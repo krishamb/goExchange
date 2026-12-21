@@ -1337,7 +1337,25 @@
   "enterpret": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
   "wisetack": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
   "qualia": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
-  "kivaorg": "2026-12-21T21:32:32Z g4 discovery lane 20261221c"
+  "kivaorg": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
+  "o1labs": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (O(1) Labs (Mina Protocol))",
+  "strike": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Strike (bitcoin payments))",
+  "trumid": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Trumid (fixed-income trading))",
+  "metronome": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Metronome (usage billing; search snippets say it is now a St)",
+  "navtechnologies": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Nav (small-business credit))",
+  "payhawkio": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Payhawk (spend management))",
+  "hometap": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Hometap (home-equity investments))",
+  "hometapjobs": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Hometap (alternate slug seen on the same page))",
+  "optoinvest": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Opto Investments (private-markets wealth platform))",
+  "vaticlabs": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Vatic Labs (quant trading, NYC))",
+  "veritiongroupllc": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Verition Fund Management)",
+  "mavensecuritiesholdingltd": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Maven Securities)",
+  "tudorgroup": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Tudor Investment Corp)",
+  "quantbot-technologies": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Quantbot Technologies)",
+  "gardacp": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Garda Capital Partners)",
+  "finsterai": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Finster AI (AI for finance, London))",
+  "messari": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Messari)",
+  "digitalcurrencygroup": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Digital Currency Group)"
  },
  "ashby": {
   "1mind": "(listed earlier)",
@@ -2770,7 +2788,16 @@
   "doorloop": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
   "noom-inc": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
   "vivian-health": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
-  "Appcues": "2026-12-21T21:32:32Z g4 discovery lane 20261221c"
+  "Appcues": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
+  "atomic-financial": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Atomic (payroll-connectivity fintech API))",
+  "tapcheck": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Tapcheck (earned-wage-access fintech))",
+  "tradeify": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Tradeify (futures prop-trading firm))",
+  "fundwell": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Fundwell (small-business lending))",
+  "smartasset": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (SmartAsset (wealth / advisor-matching fintech))",
+  "exegy": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Exegy (market data / trading infrastructure; Vela's board to)",
+  "relayprotocol": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Relay (cross-chain payments protocol))",
+  "passthrough": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Passthrough (fund-subscription fintech, NYC))",
+  "risklabs": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Risk Labs (UMA / Across protocol))"
  },
  "lever": {
   "cx2": "2026-11-28T12:08:37Z",
@@ -3152,6 +3179,11 @@
   "highlandfleets-2": "2026-12-21 ev lane: Highland Electric Fleets",
   "articulate": "2026-12-21 Articulate, remote-first US e-learning (remote70 lane 2026-12-21)",
   "BestEgg": "2026-12-21T21:27:18Z g5 discovery lane 20261221c",
-  "waveapps": "2026-12-21T21:32:32Z g4 discovery lane 20261221c"
+  "waveapps": "2026-12-21T21:32:32Z g4 discovery lane 20261221c",
+  "epwealth": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (EP Wealth Advisors (RIA))",
+  "finquery": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (FinQuery (lease-accounting fintech))",
+  "startengine": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (StartEngine (equity crowdfunding))",
+  "spreedly": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Spreedly (payments orchestration))",
+  "milocredit": "2026-12-21T21:33:54Z d5 discovery lane 20261221c (Milo (crypto-backed mortgages, Miami))"
  }
 }

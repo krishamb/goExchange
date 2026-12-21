@@ -290,10 +290,10 @@
   "by": "research lane (ext_apply) 2026-12-08"
  },
  "www.whatnot.com": {
-  "until": 1796880307.2451522,
+  "until": 1797892324.9970815,
   "code": 403,
-  "at": "2026-12-09T05:25:07Z",
-  "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
+  "at": "2026-12-21T21:32:04Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.whatnot.com/careers/discover (one-hour pause)"
  },
  "careers.servicenow.com": {
   "until": 1797833440.2502098,
@@ -4773,5 +4773,113 @@
   "code": 403,
   "at": "2026-12-21T20:59:58Z",
   "note": "refused the d5 lane agent 20261221c (careers page https://aquatic.com/careers); re-recorded after a concurrent write dropped it"
+ },
+ "gusto.com": {
+  "until": 1797892324.565999,
+  "code": 403,
+  "at": "2026-12-21T21:32:04Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://gusto.com (one-hour pause)"
+ },
+ "www.meesho.com": {
+  "until": 1797892324.5859158,
+  "code": 403,
+  "at": "2026-12-21T21:32:04Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on http://www.meesho.com (one-hour pause)"
+ },
+ "www.faire.com": {
+  "until": 1797892325.0158489,
+  "code": 403,
+  "at": "2026-12-21T21:32:05Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.faire.com/ (one-hour pause)"
+ },
+ "www.xendit.co": {
+  "until": 1797892325.1082125,
+  "code": 403,
+  "at": "2026-12-21T21:32:05Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.xendit.co/ (one-hour pause)"
+ },
+ "getmagic.com": {
+  "until": 1797892325.1895626,
+  "code": 403,
+  "at": "2026-12-21T21:32:05Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://getmagic.com/ (one-hour pause)"
+ },
+ "influxdata.com": {
+  "until": 1797892334.9000273,
+  "code": 403,
+  "at": "2026-12-21T21:32:14Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://influxdata.com (one-hour pause)"
+ },
+ "www.vetcove.com": {
+  "until": 1797892335.9673707,
+  "code": 429,
+  "at": "2026-12-21T21:32:15Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://www.vetcove.com (one-hour pause)"
+ },
+ "bitmovin.com": {
+  "until": 1797892342.7468956,
+  "code": 403,
+  "at": "2026-12-21T21:32:22Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on http://bitmovin.com (one-hour pause)"
+ },
+ "www.kalshi.com": {
+  "until": 1797892345.2750359,
+  "code": 429,
+  "at": "2026-12-21T21:32:25Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://www.kalshi.com (one-hour pause)"
+ },
+ "cointracker.com": {
+  "until": 1797892374.3400722,
+  "code": 403,
+  "at": "2026-12-21T21:32:54Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://cointracker.com (one-hour pause)"
+ },
+ "getprospa.com": {
+  "until": 1797892376.969995,
+  "code": 429,
+  "at": "2026-12-21T21:32:56Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://getprospa.com (one-hour pause)"
+ },
+ "padlet.com": {
+  "until": 1797892377.636873,
+  "code": 403,
+  "at": "2026-12-21T21:32:57Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://padlet.com (one-hour pause)"
+ },
+ "www.zippi.com.br": {
+  "until": 1797892382.3017986,
+  "code": 403,
+  "at": "2026-12-21T21:33:02Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.zippi.com.br (one-hour pause)"
+ },
+ "thedailybeast.com": {
+  "until": 1797892425.4287205,
+  "code": 403,
+  "at": "2026-12-21T21:33:45Z",
+  "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
+ },
+ "bookingholdings.com": {
+  "until": 1797892425.4287386,
+  "code": 403,
+  "at": "2026-12-21T21:33:45Z",
+  "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
+ },
+ "kaltura.com": {
+  "until": 1797892425.42874,
+  "code": 403,
+  "at": "2026-12-21T21:33:45Z",
+  "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
+ },
+ "forbes.com": {
+  "until": 1797892425.428741,
+  "code": 403,
+  "at": "2026-12-21T21:33:45Z",
+  "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
+ },
+ "madisonlogic.com": {
+  "until": 1797892425.428742,
+  "code": 403,
+  "at": "2026-12-21T21:33:45Z",
+  "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
  }
 }
