@@ -9,11 +9,10 @@
   "at_ts": 1797832672.3316863
  },
  "myworkdayjobs.com": {
-  "until": 1797829997.0001347,
+  "until": 1797842779.4124517,
   "code": 429,
-  "at": "2026-12-21T04:13:16Z",
-  "host": "redhat.wd5.myworkdayjobs.com",
-  "note": "remote70 lane 20261221: 429 on the first Workday CXS search (Red Hat, wd_peek.py); no further Workday requests (one-hour pause)"
+  "at": "2026-12-21T07:46:19Z",
+  "why": "CXS job search answered 429 on 4 tenants (spgi, lplfinancial, pwc, warnerbros) after tonight's bot batches"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -26,17 +25,17 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797810965.765105
+  "at_ts": 1797836164.2496347
  },
  "li_last": {
-  "t": 1797748464.12173
+  "t": 1797839109.31606
  },
  "li_rot": {
-  "i": 12
+  "i": 13
  },
  "li_hist": {
   "t": [
-   1797748464.1274471
+   1797839109.3215415
   ]
  },
  "himalayas.app": {
@@ -1960,5 +1959,11 @@
   "code": 403,
   "at": "2026-12-21T05:38:38Z",
   "note": "resolve1221 lane C2: 403 on https://careers.vizientinc.com/api/apply/v2/jobs?domain=vizientinc.com&query=Engineering%20Manager&num=50&sort_by=timestamp (one-hour pause)"
+ },
+ "careers.spglobal.com": {
+  "until": 1797843039.3526351,
+  "code": 503,
+  "at": "2026-12-21T07:50:39Z",
+  "note": "li1221 resolve lane: 503 on https://careers.spglobal.com/robots.txt (curl tunnel was also closed mid-exchange); one-hour pause"
  }
 }

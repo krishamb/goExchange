@@ -76937,5 +76937,70 @@
   "id": "8d281c676ae9",
   "added": "2026-12-21T07:11:35Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "S&P Global",
+  "title": "Global Head of Agentic Engineering, DJI",
+  "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Global-Head-of-Agentic-Engineering_331903-1",
+  "apply_url": "",
+  "note": "Posted 2026-11-16 (employer site); unconfirmed: LinkedIn card says hybrid; Dice / Workopia copies say on-site (a New York Head-of role counts either way under RULES), New York, NY; $220,000 - $325,000 base + annual incentive (posting text via search index). LinkedIn 2026-12-20 lead (li 4470768354); employer posting dated 2026-11-16 (Workday posting date as shown in the web-search index of the Workday page (emplo): older than 7 days - out by the 7-day rule. Role fits: real AI engineering leadership. It founds a new global Agentic Engineering function in S&P DJI Technology (agentic reference architecture, orchestration, agent registries, evaluation, human-in-the-loop governa Source: linkedin 1221a (stale).",
+  "id": "1db4f58d2a2f",
+  "added": "2026-12-21T07:58:57Z",
+  "sent": [],
+  "dropped": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "LPL Financial",
+  "title": "VP, Infrastructure Engineering Manager",
+  "url": "https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/VP--Infrastructure-Engineering-Manager_R-052625",
+  "apply_url": "",
+  "note": "Posted 2026-09-24 (employer site); hybrid (#LI-Hybrid in the posting), Fort Mill, SC (primary); Austin, TX; New York, NY (10036); San Diego, CA; $128,750 - $214,549 base. LinkedIn 2026-12-20 lead (li 4471811920); employer posting dated 2026-09-24 (career.lpl.com (LPL's Phenom front end) job data: postedDate and dateCreated 202): older than 7 days - out by the 7-day rule. Corporate IT infrastructure leadership (networking, storage, DR / business continuity, infrastructure budgets, vendor procurement, standards), not product or AI engineering. VP title with a stated max of $214,549, under Source: linkedin 1221a (stale).",
+  "id": "4352bfd46d1c",
+  "added": "2026-12-21T07:58:57Z",
+  "sent": [],
+  "dropped": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "PwC",
+  "title": "Forward Deployed Data Engineering - Director",
+  "url": "https://jobs.us.pwc.com/job/new-york/forward-deployed-data-engineering-director/932/98069888192",
+  "apply_url": "",
+  "note": "Posted 2026-08-13 (employer site); not stated in what could be read; travel up to 80%, New York, NY; Chicago, IL; Boston, MA; $150,000 - $438,000 (posting text via search index). LinkedIn 2026-12-20 lead (li 4453674003); employer posting dated 2026-08-13 (Not the employer's own page. freehire's copy carrying PwC's req (job seq PUVPUIU): older than 7 days - out by the 7-day rule. Consulting delivery: a PwC US Tax LLP forward-deployed data / software engineering role on client engagements, with business development and up to 80% travel. RULES lift the consulting exclusion only for Big 4 Managing D Source: linkedin 1221a (stale).",
+  "id": "9f97f09afe8c",
+  "added": "2026-12-21T07:58:57Z",
+  "sent": [],
+  "dropped": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Warner Bros. Discovery",
+  "title": "Director, Digital AdTech Engineering",
+  "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/MD-Silver-Spring-8403-Colesville-Road/Director--Linear-Systems_R000106045",
+  "apply_url": "",
+  "note": "Posted 2026-10-21 (employer site); hybrid (careers.wbd.com remote field), New York, NY (30 Hudson Yards, 10001); $180,110 - $334,490 base. LinkedIn 2026-12-20 lead (li 4425630686); employer posting dated 2026-10-21 (careers.wbd.com (WBD's Phenom front end) job data: postedDate 2026-10-21 (jobUpd): older than 7 days - out by the 7-day rule. Engineering leadership for ad-sales platforms: owns the architecture of WBD's linear ad systems (planning, forecasting, order management, trafficking, billing), leads delivery teams and modernizes legacy systems toward c Source: linkedin 1221a (stale).",
+  "id": "c829a9e2d26c",
+  "added": "2026-12-21T07:58:57Z",
+  "sent": [],
+  "dropped": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "ETS",
+  "title": "Chief Technology Officer - Khan TED Institute",
+  "url": "https://etscareers.pereless.com/index.cfm?fuseaction=83080.viewjobdetail&CID=83080&JID=370707",
+  "apply_url": "",
+  "note": "Posted 2026-10-16 (employer site); not stated by the employer (LinkedIn card: hybrid; aggregator copies: on-site); travel 25%, New York, NY / Washington, DC (NY zip 10001); $250,000 - $275,000 base. LinkedIn 2026-12-20 lead (li 4480552086); employer posting dated 2026-10-16 (ETS's own ATS (Pereless Submit4Jobs, the job list behind ets.org/careers): posti): older than 7 days - out by the 7-day rule. Role fits: real hands-on engineering / AI / product leadership. As CTO of Khan TED Institute (an early-stage ETS + Khan Academy + TED nonprofit building an AI-native, competency-based applied-AI degree), it architects an Source: linkedin 1221a (stale).",
+  "id": "e6c22d55d099",
+  "added": "2026-12-21T07:58:57Z",
+  "sent": [],
+  "dropped": true
  }
 ]
