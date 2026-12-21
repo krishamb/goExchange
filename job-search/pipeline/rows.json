@@ -76385,5 +76385,17 @@
   "id": "35360ec4e1cc",
   "added": "2026-12-21T02:49:34Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "RevenueCat",
+  "title": "Director of Data Science",
+  "url": "https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0",
+  "apply_url": "https://jobs.ashbyhq.com/revenuecat/34a3fead-10ed-48cc-a68b-71edd972daf0/application",
+  "note": "Posted 2026-12-18 (Ashby publishedAt 19:03Z, from the 03:58Z Dec 21 sweep file) (ashby); Remote (Americas / EMEA; RevenueCat is remote-first, so US-eligible with no state limit); $317K + equity (stated). Second look at the sweep file: the hourly sweep dropped it on its title regex ('data science' titles are dropped unless platform / infrastructure). The brief excludes only data-science ICs, and this is a leadership role: builds and leads the team behind RevenueCat's production ML models (lifetime value, churn / conversion propensity, price and offer optimization, credit risk and fraud), hands-on at first, reports to the VP of Product, partners with engineering on real-time model serving; 10+ years in data science / ML incl. 5+ leading teams. Gate: ok (0 prior). Not in rows.json or reviewed_out.json. MAIN SESSION: check it against the Click Run review rule that drops data-science titles before it goes on Monday's auto page (the applicant approved Aircall 'Head of Data' over the same rule on 12-08). Held for the Monday evening auto page. Source: remote70 lane (applicant's 70 remote companies, 2026-12-21).",
+  "id": "bce17621af12",
+  "added": "2026-12-21T04:19:13Z",
+  "sent": []
  }
 ]

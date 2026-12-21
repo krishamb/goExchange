@@ -9,10 +9,11 @@
   "at_ts": 1797818185.0470738
  },
  "myworkdayjobs.com": {
-  "until": 1797821195.9328194,
+  "until": 1797829997.0001347,
   "code": 429,
-  "at": "2026-12-21T01:46:35Z",
-  "host": "guidewire.wd5.myworkdayjobs.com"
+  "at": "2026-12-21T04:13:16Z",
+  "host": "redhat.wd5.myworkdayjobs.com",
+  "note": "remote70 lane 20261221: 429 on the first Workday CXS search (Red Hat, wd_peek.py); no further Workday requests (one-hour pause)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -396,12 +397,6 @@
   "code": 403,
   "at": "2026-12-12T07:43:59Z",
   "note": "startups lane 20261212a: 403 on robots.txt (bot wall); not fetched further"
- },
- "api.ashbyhq.com": {
-  "until": 1797148602.465877,
-  "code": 429,
-  "at": "2026-12-12T07:56:42Z",
-  "note": "fintech lane 20261212a board probe: 429 on https://api.ashbyhq.com/posting-api/job-board/swap?includeCompensation=true"
  },
  "cryptojobslist.com": {
   "until": 1797148957.9625607,
@@ -1080,10 +1075,10 @@
   "note": "remote lane 20261216e: 403 on https://automattic.com/work-with-us/ (one-hour pause)"
  },
  "www.hashicorp.com": {
-  "until": 1797453816.6168685,
+  "until": 1797829558.5431125,
   "code": 429,
-  "at": "2026-12-16T19:43:36Z",
-  "note": "remote lane 20261216e: 429 on https://www.hashicorp.com/careers (one-hour pause)"
+  "at": "2026-12-21T04:05:58Z",
+  "note": "remote70 lane 20261221: 429 on https://www.hashicorp.com/robots.txt (one-hour pause)"
  },
  "www.theblueground.com": {
   "until": 1797453817.3923256,
@@ -1458,10 +1453,10 @@
   "note": "remote lane 20261216e: 403 on https://www.springboard.com/careers (one-hour pause)"
  },
  "github.com": {
-  "until": 1797455476.6391833,
+  "until": 1797829792.0197089,
   "code": 403,
-  "at": "2026-12-16T20:11:16Z",
-  "note": "remote lane 20261216e: 403 on https://github.com/careers (one-hour pause); 249-byte body, most likely the agent proxy GitHub-access policy, not a GitHub rate limit (a careers-page read for the GitHub company entry in a remote-company directory)"
+  "at": "2026-12-21T04:09:52Z",
+  "note": "remote70 lane 20261221: www.github.careers/robots.txt now 302-redirects to github.com/github-outreach/careers-site-unavailable, which answered 403 from the agent proxy (GitHub repository access not enabled for this session: proxy policy, not a GitHub rate limit); one-hour pause per the lane rule"
  },
  "www.exploretock.com": {
   "until": 1797455478.3179784,
@@ -1908,5 +1903,11 @@
   "code": 403,
   "at": "2026-12-21T01:57:25Z",
   "note": "ev_2 lane (2026-12-21): 403 on https://highlandfleets.com/careers (one-hour pause)"
+ },
+ "www.gitguardian.com": {
+  "until": 1797829567.820738,
+  "code": 403,
+  "at": "2026-12-21T04:06:07Z",
+  "note": "remote70 lane 20261221: 403 on https://www.gitguardian.com/careers (one-hour pause)"
  }
 }
