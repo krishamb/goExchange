@@ -3616,5 +3616,17 @@
   "title": "Staff Engineer Team Lead, Autonomy Actions Sustaining",
   "at": "2026-12-21T23:01Z",
   "why": "autonomous vehicles (robotics / AV out); Las Vegas / Boston"
+ },
+ "https://vertexinc.wd1.myworkdayjobs.com/VertexInc/job/Remote---PA/Director---Tax-Research_JR102999-1": {
+  "company": "Vertex Inc",
+  "title": "Director - Tax Content & Regulatory Intelligence Technology",
+  "at": "2026-12-21T23:28Z",
+  "why": "tax research / content leadership (job id 'Director - Tax Research'), not engineering or product; remote tied to Pennsylvania"
+ },
+ "https://avalara.wd1.myworkdayjobs.com/avalara_careers/job/REMOTEINDKA/Staff-AI-Automation-Engineer_2026-17244": {
+  "company": "Avalara",
+  "title": "Staff AI Automation Engineer",
+  "at": "2026-12-21T23:28Z",
+  "why": "India (Karnataka) remote: location code REMOTEINDKA was misread as US remote (workday.py fixed)"
  }
 }

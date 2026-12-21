@@ -58,6 +58,7 @@ def age_days(s):
     if "yesterday" in s: return 1
     m = re.search(r"(\d+)\+?\s*days?", s)
     return int(m.group(1)) + (1 if "+" in s else 0) if m else 99
+US_STATE_CODES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split())
 REMOTE = re.compile(r"\b(remote|virtual|telecommut\w*|work from home|wfh|anywhere in the (us|united states))\b", re.I)
 NOT_REMOTE = re.compile(r"\b(not (a )?remote|no remote|non-remote|hybrid|on-?site|in[- ]office|in the office \d|\d days (a|per) week in)\b", re.I)
 
@@ -105,6 +106,10 @@ for t in TEN:
             rt = (x.get("remoteType") or "").strip()
             remote = bool(re.search(r"remote|virtual|telecommut", rt, re.I)) or bool(REMOTE.search(locs)) or (bool(REMOTE.search(body[:3000])) and not NOT_REMOTE.search(rt + " " + body[:3000]))
             us = bool(ns["USOK"].search(locs) or ns["US_CITY"].search(locs) or re.search(r"\b(US|USA)\b", locs)) and not (ns["NONUS"].search(locs) and not ns["USOK"].search(locs))
+            # 2026-12-21: location codes like Avalara's "REMOTEINDKA" (India, Karnataka) read as remote with no country and passed as
+            # "remote (US)". A REMOTE<code> token whose code is not a US state / US / USA is non-US.
+            _rcodes = re.findall(r"\bREMOTE[-_ ]?([A-Z]{2,6})\b", locs)
+            if _rcodes and all(c not in US_STATE_CODES and c not in ("US", "USA") for c in _rcodes): W("location: non-US (remote location code)"); continue
             if ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I)): place = "SF Bay Area"
             elif remote and (us or not ns["NONUS"].search(locs)): place = "remote (US)"
             elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I)
