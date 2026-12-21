@@ -1139,11 +1139,13 @@
   "alteryx": {
    "name": "Alteryx",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-20"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Staff Developer Platform Engineer"
+    "Staff Developer Platform Engineer",
+    "Principal Product Manager (AI)"
    ],
    "status": "rejected 2026-10-22 (Staff Developer Platform Engineer)"
   },
@@ -14594,9 +14596,14 @@
   "nelnet": {
    "name": "Nelnet",
    "dates": [
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-20"
    ],
-   "count": 1
+   "count": 3,
+   "roles": [
+    "NBS - Engineering Manager - DevEx",
+    "NBS - Engineering Manager - Payment Hub"
+   ]
   },
   "neo4j": {
    "name": "Neo4j",
@@ -14657,12 +14664,14 @@
    "name": "Netflix",
    "dates": [
     "2026-10-08",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-20"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer (L5) - Personalization Data",
-    "Staff ML Software Engineer (L6) \u2014 Platform Systems, AIMS Engineering"
+    "Staff ML Software Engineer (L6) \u2014 Platform Systems, AIMS Engineering",
+    "Engineering Manager - Content Understanding Foundations"
    ]
   },
   "netic": {
@@ -35607,9 +35616,10 @@
    "dates": [
     "2026-12-20"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Executive Director, AI Engineering - Productivity Solutions"
+    "Executive Director, AI Engineering - Productivity Solutions",
+    "Architect - Enterprise AI"
    ]
   },
   "aaanortherncalifornianevadautah": {
@@ -35630,6 +35640,26 @@
    "count": 1,
    "roles": [
     "Staff/Principal Engineer, Agentic Solutions"
+   ]
+  },
+  "bose": {
+   "name": "Bose",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal AI Platform Engineer"
+   ]
+  },
+  "cerenceai": {
+   "name": "Cerence AI",
+   "dates": [
+    "2026-12-20"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Software Engineer \u2013 Edge Voice SDK & Developer Platform"
    ]
   }
  }

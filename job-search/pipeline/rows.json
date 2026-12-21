@@ -70919,13 +70919,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "GE Vernova",
   "title": "Principal AI/ML Architect",
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Stafford/Principal-AI-ML-Architect_R5060780-2",
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Stafford/Principal-AI-ML-Architect_R5060780-2",
-  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; Remote (#LI-Remote); locations Chicago IL US, plus UK / Spain / India / Canada / Brazil / France; careers.gevernova.com/principal-ai-ml-architect/job/R5060780 (Paradox site) JSON-LD datePosted 2026-12-17; says This is a remote position. Workday apply link taken from that page (not requested).",
+  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; Remote (#LI-Remote); locations Chicago IL US, plus UK / Spain / India / Canada / Brazil / France; careers.gevernova.com/principal-ai-ml-architect/job/R5060780 (Paradox site) JSON-LD datePosted 2026-12-17; says This is a remote position. Workday apply link taken from that page (not requested). | Workday bot stopped 2026-12-21: GE Vernova asks whether your immediate family members or business partners have ever been employed by any government or government-owned entity - your answer",
   "id": "08017b26e6a0",
   "added": "2026-12-17T16:28:16Z",
   "sent": [
@@ -70937,13 +70937,13 @@
   "posted": "2026-12-17"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "GE Vernova",
   "title": "Sr Staff Technical Product Manager - AI Collaboration within M365",
   "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/Sr-Staff-Technical-Product-Manager---AI-Collaboration-within-M365_R5061233-2",
   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Atlanta/Sr-Staff-Technical-Product-Manager---AI-Collaboration-within-M365_R5061233-2",
-  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; Remote (#LI-Remote); Atlanta GA / Niskayuna NY (also Budapest); careers.gevernova.com/.../job/R5061233 JSON-LD datePosted 2026-12-17; This is a remote position. Workday apply link from that page (not requested).",
+  "note": "Posted 2026-12-17 (builtin); remote, Remote (US); pay not stated. Built In only (employer link hidden when signed out); Built In marks it remote and lists US locations (Chicago / Atlanta / Niskayuna) among others. Source: hourly Built In bi1217i. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; Remote (#LI-Remote); Atlanta GA / Niskayuna NY (also Budapest); careers.gevernova.com/.../job/R5061233 JSON-LD datePosted 2026-12-17; This is a remote position. Workday apply link from that page (not requested). | Workday bot stopped 2026-12-21: GE Vernova asks whether your immediate family members or business partners have ever been employed by any government or government-owned entity - your answer",
   "id": "43f746136a6b",
   "added": "2026-12-17T16:28:16Z",
   "sent": [
@@ -71114,7 +71114,7 @@
   "title": "Staff Product Manager, New Markets",
   "url": "https://collectorsuniverse.wd1.myworkdayjobs.com/en-US/collectors/details/Staff-Product-Manager--New-Markets_JR107439",
   "apply_url": "https://collectorsuniverse.wd1.myworkdayjobs.com/en-US/collectors/details/Staff-Product-Manager--New-Markets_JR107439",
-  "note": "Posted 2026-12-17 (builtin); location as posted; 180000-260000.  Source: hourly Built In bi1217k. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; US Remote - California; JR107439 from a web-search snapshot of the Collectors Workday board (job link built from the req id with the /details/ form; Workday not requested). Date: Built In 2026-12-17, Workday index showed pos",
+  "note": "Posted 2026-12-17 (builtin); location as posted; 180000-260000.  Source: hourly Built In bi1217k. | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved, employer date 2026-12-17; US Remote - California; JR107439 from a web-search snapshot of the Collectors Workday board (job link built from the req id with the /details/ form; Workday not requested). Date: Built In 2026-12-17, Workday index showed pos | closed (Workday 'job closed', 2026-12-21)",
   "id": "5e404d4d374c",
   "added": "2026-12-17T18:34:59Z",
   "sent": [
@@ -71123,7 +71123,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
   ],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": true
  },
  {
   "route": "one_click",
@@ -76909,6 +76910,30 @@
   "note": "Posted 2026-12-18 (Ashby publishedAt 19:03Z, from the 03:58Z Dec 21 sweep file) (ashby); Remote (Americas / EMEA; RevenueCat is remote-first, so US-eligible with no state limit); $317K + equity (stated). Second look at the sweep file: the hourly sweep dropped it on its title regex ('data science' titles are dropped unless platform / infrastructure). The brief excludes only data-science ICs, and this is a leadership role: builds and leads the team behind RevenueCat's production ML models (lifetime value, churn / conversion propensity, price and offer optimization, credit risk and fraud), hands-on at first, reports to the VP of Product, partners with engineering on real-time model serving; 10+ years in data science / ML incl. 5+ leading teams. Gate: ok (0 prior). Not in rows.json or reviewed_out.json. MAIN SESSION: check it against the Click Run review rule that drops data-science titles before it goes on Monday's auto page (the applicant approved Aircall 'Head of Data' over the same rule on 12-08). Held for the Monday evening auto page. Source: remote70 lane (applicant's 70 remote companies, 2026-12-21).",
   "id": "bce17621af12",
   "added": "2026-12-21T04:19:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "CrowdStrike",
+  "title": "Principal Product Manager, AI Systems (Remote)",
+  "url": "https://builtin.com/job/principal-product-manager-ai-systems-remote/13808963",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (employer site); Remote, USA / Texas, USA; 160000-260000. Found on Built In 2026-12-21 (remote). CrowdStrike applies through its Workday site, where the bot's CrowdStrike account never got its verification email: sign in on CrowdStrike's careers site (an account may already exist under your email; use 'Forgot password' or 'resend verification') and apply. Source: builtin hourly 1221g.",
+  "id": "42276d39e078",
+  "added": "2026-12-21T07:11:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "CrowdStrike",
+  "title": "Principal AI Platform Strategist, Cyber Superintelligence Lab",
+  "url": "https://builtin.com/job/principal-ai-platform-strategist-cyber-superintelligence-lab/13808961",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (employer site); Remote, CAN / USA / Ontario, CAN / Texas, USA / California, USA / Alberta, CAN / British Columbia, CAN / DC, District of Columbia, USA / New York, New York, USA; pay not stated. Found on Built In 2026-12-21 (remote). CrowdStrike applies through its Workday site, where the bot's CrowdStrike account never got its verification email: sign in on CrowdStrike's careers site (an account may already exist under your email; use 'Forgot password' or 'resend verification') and apply. Source: builtin hourly 1221g.",
+  "id": "8d281c676ae9",
+  "added": "2026-12-21T07:11:35Z",
   "sent": []
  }
 ]
