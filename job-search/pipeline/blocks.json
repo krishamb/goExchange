@@ -9,10 +9,10 @@
   "at_ts": 1797857769.5337155
  },
  "myworkdayjobs.com": {
-  "until": 1797842779.4124517,
+  "until": 1797868877.430769,
   "code": 429,
-  "at": "2026-12-21T07:46:19Z",
-  "why": "CXS job search answered 429 on 4 tenants (spgi, lplfinancial, pwc, warnerbros) after tonight's bot batches"
+  "at": "2026-12-21T15:01:17Z",
+  "why": "CXS search on guidewire answered 429 (main session, 15:0xZ Dec 21)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -138,10 +138,9 @@
   "why": "resolver lane 2 20261217a: 403 on a weworkremotely.com job page (one-hour pause)"
  },
  "builtin.com": {
-  "until": 1797810416.1476429,
+  "until": 1797868849.2081594,
   "code": 429,
-  "at": "2026-12-20T22:46:56Z",
-  "note": "dicebi lane 20261220b (Built In part): 429 on https://builtin.com/jobs/it/expert-leader?daysSinceUpdated=1&page=4 (one-hour pause)"
+  "at": "2026-12-21T15:00:49Z"
  },
  "lensa.com": {
   "until": 1796430926.7033303,
