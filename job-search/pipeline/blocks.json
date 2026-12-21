@@ -3,10 +3,10 @@
   "t": 1797851625.6029873
  },
  "remotive.com_last": {
-  "at_ts": 1797832667.628736
+  "at_ts": 1797857764.8221374
  },
  "jobicy.com_last": {
-  "at_ts": 1797846955.6245074
+  "at_ts": 1797857769.5337155
  },
  "myworkdayjobs.com": {
   "until": 1797842779.4124517,
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797836164.2496347
+  "at_ts": 1797857793.1487038
  },
  "li_last": {
   "t": 1797839109.31606
@@ -39,10 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797833740.7650974,
+  "until": 1797861396.5513113,
   "code": 403,
-  "at": "2026-12-21T05:15:40Z",
-  "note": "resolve1221 lane B: 403 on https://himalayas.app/companies/revance/jobs/director-data-engineering (one-hour pause)"
+  "at": "2026-12-21T12:56:36Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
