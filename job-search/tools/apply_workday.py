@@ -1092,7 +1092,7 @@ async def fill_page(page, job):
 
 # ---- My Experience
 ENTRY_FKIT = re.compile(r"(workExperience|education)-\d+--")   # Work Experience / Education entry fields: experience_page() fills them, whatever the section is called
-WORK_ENTRY = {"jobTitle": "CTO & Technical Co-Founder", "companyName": P["org"], "location": "Santa Clara, CA", "start": (1, 2023)}   # resume: HYPERION AI 2023-, Santa Clara, CA (rules: start month January)
+WORK_ENTRY = {"jobTitle": "CTO & Technical Co-Founder", "companyName": P["org"], "location": "Santa Clara, CA", "start": (1, 2023), "end": (6, 2026)}   # applicant 2026-12-21: Hyperion AI ended June 2026 (resumes: 2023-2026)   # resume: HYPERION AI 2023-, Santa Clara, CA (rules: start month January)
 FIELD_OF_STUDY = ["Computer Science and Engineering", "Computer Science & Engineering", "Computer Science & Engin.", "Computer Science & Engin", "Computer Science and Engin"]
 async def upload_resume(page, job):
     path = resume_for(job.title); base = os.path.basename(path)
@@ -1111,8 +1111,8 @@ async def upload_resume(page, job):
             job.ans("Resume", base); return True
     job.report["errors"].append("resume upload: not confirmed"); return False
 async def fill_entry(page, job, kind, panel):
-    """One Work Experience / Education entry: the applicant's current role (CTO & Technical Co-Founder, Hyperion AI,
-    2023-present) or his degree (B.E. Computer Science and Engineering, University of Madras, 1991-1995). Empty fields
+    """One Work Experience / Education entry: the applicant's Hyperion AI role (CTO & Technical Co-Founder,
+    01/2023-06/2026; it ended in June 2026) or his degree (B.E. Computer Science and Engineering, University of Madras, 1991-1995). Empty fields
     only; an entry naming another employer or school is left as it is."""
     fields = await panel.evaluate(FIELD_JS)
     by = {re.sub(r".*--", "", f["id"]): f for f in fields}
@@ -1124,14 +1124,18 @@ async def fill_entry(page, job, kind, panel):
         for k in ("jobTitle", "companyName"):   # this is the applicant's entry: any other value is corrected
             if k in by and norm(val(k)) != norm(WORK_ENTRY[k]) and await fill(page, fb(k).locator("input").first, WORK_ENTRY[k]): done[k] = WORK_ENTRY[k]
         if "location" in by and not val("location") and by["location"]["kind"] == "text" and await fill(page, fb("location").locator("input").first, WORK_ENTRY["location"]): done["location"] = WORK_ENTRY["location"]
-        if "currentlyWorkHere" in by and await set_check(fb("currentlyWorkHere").locator('input[type="checkbox"]').first, True): done["current"] = "yes"
+        if "currentlyWorkHere" in by and await set_check(fb("currentlyWorkHere").locator('input[type="checkbox"]').first, False): done["current"] = "no (ended 06/2026)"
+        if "currentlyWorkHere" in by:   # the end-date field shows once "I currently work here" is unticked
+            fields = await panel.evaluate(FIELD_JS); by = {re.sub(r".*--", "", f["id"]): f for f in fields}
         rd = by.get("roleDescription")
         if rd and rd["req"] and not val("roleDescription"):   # required (Relativity): the rules' reviewed Hyperion AI summary
             v = text_for("Tell us about your most recent project")
             if v and await fill(page, fb("roleDescription").locator("textarea, input").first, v): done["description"] = v[:70] + "..."
         want = f"{WORK_ENTRY['start'][0]:02d}/{WORK_ENTRY['start'][1]}"
         if "startDate" in by and val("startDate") != want: done["from"] = await set_date(page, fb("startDate"), month=WORK_ENTRY["start"][0], year=WORK_ENTRY["start"][1])
-        label = f"{WORK_ENTRY['jobTitle']}, {WORK_ENTRY['companyName']}, {want}-present"
+        want_end = f"{WORK_ENTRY['end'][0]:02d}/{WORK_ENTRY['end'][1]}"
+        if "endDate" in by and val("endDate") != want_end: done["to"] = await set_date(page, fb("endDate"), month=WORK_ENTRY["end"][0], year=WORK_ENTRY["end"][1])
+        label = f"{WORK_ENTRY['jobTitle']}, {WORK_ENTRY['companyName']}, {want}-{want_end}"
     else:
         sk = next((k for k in by if re.search(r"school", k, re.I)), None)   # schoolName (text) or school (prompt)
         if sk and val(sk) and "madras" not in val(sk).lower(): return None

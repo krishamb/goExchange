@@ -1547,3 +1547,23 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   GitHub's careers site (github.careers) redirects to a "careers site unavailable" page. LESSON: api.ashbyhq.com answers 401 to every
   path outside the posting API (robots.txt included), so a 401 on such a path is not a refusal: the lane's 1-hour pause on it was
   removed at 04:19Z. A Workday 429 at ~04:10Z (first Red Hat search) paused Workday to 05:13Z.
+- 2026-12-21 ~05:30Z (applicant): "Hyperion AI has already ended on June 2026, So you don't need to worry" (answering whether he
+  would keep an outside business / board seat / second job if hired) and "Read both attached resumes" (the Distinguished
+  Architect AI and Executive AI Leader "Updated" PDFs: byte-identical to the 12-17 uploads the bots already use as
+  f/Ambarish_Krishnamurthy_Resume.pdf (IC / architect) and f/Ambarish_Krishnamurthy_Executive_Resume.pdf (leadership)).
+  Both resumes date HYPERION AI 2023-2026 and list a current role: BANKING AND FINANCE CLIENT | SELF-EMPLOYED, Enterprise
+  Architect - Digital Asset Leadership. Bot answers now (tools/apply.py, shared by the Workday bot):
+  * outside business / second job / other employment / board role kept after hire -> No (text: "No. Hyperion AI ended in June
+    2026, and I would not keep any outside business, second job or board role after joining."); serving on / planning to join
+    a for-profit board of directors -> No; GSK-style board / ownership ties -> No (were left for the applicant).
+  * current employer -> "Self-employed (enterprise architect for a banking and finance client); previously CTO and co-founder of
+    Hyperion AI (2023-2026)"; "Are you currently employed?" -> Yes / Self-employed; reasons for leaving -> Hyperion AI ended in
+    June 2026.
+  * Workday work-history entry: CTO & Technical Co-Founder, Hyperion AI, 01/2023-06/2026 ("I currently work here" unticked).
+  Unanswered (left for the applicant, not re-asked): typed-name signatures, the Fiserv-client question, years of PM experience.
+- 2026-12-21 ~05:05Z (applicant): "Apply to all Leadership Roles and All Roles yourself" (tonight's lists) and "All the Builtin,
+  Greenhouse, Lever, Company website should be applied automatically". Done so far: "your call" rows run through the bots
+  (Turing x2 and Nokia submitted; SupplyHouse captcha + 2 self-description questions; ServiceTrade 'Department' menu without
+  engineering; CVS stopped at review: base-pay menu answer $220-240K below the $250K floor; Booking: verification email never
+  arrived); Built In / LinkedIn / aggregator / other-site rows go to resolver agents (SC/lanes/resolve1221) and the no-bot ATSs
+  to a feasibility check (Rippling, SmartRecruiters, Workable, Dover, Deel, Comeet, UKG, Gem). Lever stays on the auto page.

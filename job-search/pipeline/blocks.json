@@ -40,9 +40,10 @@
   ]
  },
  "himalayas.app": {
-  "until": 1797604218.56831,
+  "until": 1797833740.7650974,
   "code": 403,
-  "at": "2026-12-18T13:30:18Z"
+  "at": "2026-12-21T05:15:40Z",
+  "note": "resolve1221 lane B: 403 on https://himalayas.app/companies/revance/jobs/director-data-engineering (one-hour pause)"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -50,10 +51,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797821598.4550366,
+  "until": 1797833407.431674,
   "code": 429,
-  "at": "2026-12-21T01:53:18Z",
-  "note": "hosp_1 lane (2026-12-21): 429 on https://apply.workable.com/api/v3/accounts/docyt/jobs (one-hour pause)"
+  "at": "2026-12-21T05:10:07Z",
+  "note": "resolve1221 lane C2: 429 on https://apply.workable.com/api/v3/accounts/irth-solutions/jobs (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -121,10 +122,10 @@
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
  },
  "jobs.dover.com": {
-  "until": 1797468962.2100122,
-  "code": 429,
-  "at": "2026-12-16T23:56:02Z",
-  "note": "legal20 lane 20261216q: 429 on https://jobs.dover.com/.well-known/search?q=Draftwise%20Product%20Manager%20Senior%20Back%20End%20Software%20Engineer (one-hour pause)"
+  "until": 1797833832.073074,
+  "code": 401,
+  "at": "2026-12-21T05:17:12Z",
+  "note": "resolve1221 lane D (ATS feasibility, dover): 401 on https://jobs.dover.com/api/v1/users/auth_context (one-hour pause)"
  },
  "www.rippling.com": {
   "until": 1796168550.1516445,
@@ -297,10 +298,10 @@
   "note": "9 PM LinkedIn-lead research agent: 403, host paused 24 h"
  },
  "careers.servicenow.com": {
-  "until": 1797498299.0280318,
+  "until": 1797833440.2502098,
   "code": 403,
-  "at": "2026-12-17T08:04:59Z",
-  "why": "resolve lane 1 20261217a: 403 on careers.servicenow.com/jobs/jbr0005002/... (one request, Sr Dir Inbound Product Mgmt lookup)"
+  "at": "2026-12-21T05:10:40Z",
+  "note": "resolve1221 lane B: 403 on https://careers.servicenow.com/jobs/jbr0002881/senior-staff-software-engineer-ai-platform/ (one-hour pause)"
  },
  "www.coupang.jobs": {
   "until": 1796880307.2451522,
@@ -784,8 +785,10 @@
   "note": "resolver lane 3 20261217a: 429 on https://www.tempus.com/careers/ (one-hour pause)"
  },
  "www.r1rcm.com": {
-  "until": 1797303896.922618,
-  "why": "403 (health14 lane, 2026-12-15)"
+  "until": 1797833612.3833141,
+  "code": 403,
+  "at": "2026-12-21T05:13:32Z",
+  "note": "resolve1221 lane B: 403 on https://www.r1rcm.com/careers/ (one-hour pause)"
  },
  "www.felixpago.com": {
   "until": 1797279933.0055718,
@@ -1568,10 +1571,10 @@
   "why": "429 again on a single Workday job search 2026-12-17 07:49Z (second time tonight)"
  },
  "www.pfizer.com": {
-  "until": 1797498038.8285067,
+  "until": 1797833517.7653906,
   "code": 403,
-  "at": "2026-12-17T08:00:38Z",
-  "why": "resolver lane 2 20261217a: 403 on a www.pfizer.com/about/careers/job page (one-hour pause)"
+  "at": "2026-12-21T05:11:57Z",
+  "note": "resolver lane C1 20261221: 403 on https://www.pfizer.com/about/careers/job/4955190 (one-hour pause)"
  },
  "corporate.thryv.com": {
   "until": 1797498331.7117872,
@@ -1592,10 +1595,10 @@
   "note": "resolver lane 3 20261217a: 403 on https://kinomatic.com/careers/ (one-hour pause)"
  },
  "www.kele.com": {
-  "until": 1797498429.6847048,
+  "until": 1797834519.203359,
   "code": 403,
-  "at": "2026-12-17T08:07:09Z",
-  "note": "resolver lane 3 20261217a: 403 on https://www.kele.com/careers (one-hour pause)"
+  "at": "2026-12-21T05:28:39Z",
+  "note": "resolve1221 lane A: 403 on https://www.kele.com/careers (one-hour pause)"
  },
  "www.sparklight.com": {
   "until": 1797498483.7823844,
@@ -1640,10 +1643,10 @@
   "at": "2026-12-17T08:12:12Z"
  },
  "www.themuse.com": {
-  "until": 1797498792.3985372,
+  "until": 1797833835.0724633,
   "code": 403,
-  "at": "2026-12-17T08:13:12Z",
-  "why": "resolver lane 2 20261217a: 403 on a www.themuse.com job page (one-hour pause)"
+  "at": "2026-12-21T05:17:15Z",
+  "note": "resolve1221 lane B: 403 on https://www.themuse.com/jobs/surescripts/director-product-innovation-interoperability (one-hour pause)"
  },
  "jobs.netflix.com": {
   "until": 1797498852.1344433,
@@ -1671,10 +1674,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797821786.5568988,
+  "until": 1797834361.7297015,
   "code": 403,
-  "at": "2026-12-21T01:56:26Z",
-  "note": "ev_2 lane (2026-12-21): 403 on https://ats.rippling.com/inspiration-mobility/jobs (one-hour pause)"
+  "at": "2026-12-21T05:26:01Z",
+  "note": "resolver lane C1 20261221: 403 on https://ats.rippling.com/momentivesoftware/jobs/e5674e05-e5f1-4f46-bbdf-fa019134b050?utm_source=freehire.me (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1845,10 +1848,10 @@
   "note": "refused the leadership lane 20261220 (jv_feed.py)"
  },
  "api.getro.com": {
-  "until": 1797797327.5948808,
-  "code": 429,
-  "at": "2026-12-20T19:08:47Z",
-  "note": "vc lane 20261220: 429 on https://api.getro.com/api/v2/collections/184/search/jobs (one-hour pause)"
+  "until": 1797834402.6172895,
+  "code": 406,
+  "at": "2026-12-21T05:26:42Z",
+  "note": "resolve1221 lane B: 406 on https://api.getro.com/api/v2/collections/10323/search/jobs (one-hour pause)"
  },
  "www.employbl.com": {
   "until": 1797801498.1549802,
@@ -1909,5 +1912,53 @@
   "code": 403,
   "at": "2026-12-21T04:06:07Z",
   "note": "remote70 lane 20261221: 403 on https://www.gitguardian.com/careers (one-hour pause)"
+ },
+ "seatgeek.com": {
+  "until": 1797833680.0810971,
+  "code": 403,
+  "at": "2026-12-21T05:14:40Z",
+  "note": "resolver lane C1 20261221: 403 on https://seatgeek.com/jobs (one-hour pause)"
+ },
+ "revance.com": {
+  "until": 1797833716.5923035,
+  "code": 429,
+  "at": "2026-12-21T05:15:16Z",
+  "note": "resolve1221 lane B: 429 on https://revance.com/careers (one-hour pause)"
+ },
+ "jobs.smartrecruiters.com": {
+  "until": 1797833795.9799888,
+  "code": 403,
+  "at": "2026-12-21T05:16:35Z",
+  "note": "resolve1221 lane D (ATS feasibility, smartrecruiters): 403 on https://jobs.smartrecruiters.com/oneclick-ui/company/Experian/publication/4a75bc68-6ade-4bd6-a278-eaf889e7cb71?dcr_ci=Experian (one-hour pause)"
+ },
+ "seer.bio": {
+  "until": 1797834121.771219,
+  "code": 403,
+  "at": "2026-12-21T05:22:01Z",
+  "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
+ },
+ "jobs.gem.com": {
+  "until": 1797834241.787062,
+  "code": 403,
+  "at": "2026-12-21T05:24:01Z",
+  "note": "resolve1221 lane D (ATS feasibility, gem): 403 on https://jobs.gem.com/api/wpt (one-hour pause)"
+ },
+ "www.cars.com": {
+  "until": 1797834300.6345768,
+  "code": 403,
+  "at": "2026-12-21T05:25:00Z",
+  "note": "resolve1221 lane C2: 403 on https://www.cars.com/careers/ (one-hour pause)"
+ },
+ "apply.usaajobs.com": {
+  "until": 1797834306.2151413,
+  "code": 403,
+  "at": "2026-12-21T05:25:06Z",
+  "note": "resolve1221 lane B: 403 on https://apply.usaajobs.com/api/apply/v2/jobs?domain=usaa.com&query=Director%2C%20Digital%2FTechnical%20Product%20Management&start=0&num=10&s (one-hour pause)"
+ },
+ "www.foundit.in": {
+  "until": 1797834625.0354319,
+  "code": 403,
+  "at": "2026-12-21T05:30:25Z",
+  "note": "resolver lane C1 20261221: 403 on https://www.foundit.in/job/network-infrastructure-software-development-principal-engineer-arrcus-inc-bengaluru-bangalore-69973443?utm_source=freehire.me (one-hour pause)"
  }
 }
