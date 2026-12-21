@@ -380,10 +380,10 @@
   "note": "leadership lane 20261211: Align careers listing"
  },
  "www.workable.com": {
-  "until": 1797102724.1963346,
+  "until": 1797820617.9893644,
   "code": 429,
-  "at": "2026-12-11T19:12:04Z",
-  "note": "builtin lane 20261211 employer posting lookup: 429 on https://www.workable.com/api/accounts/550255?details=true"
+  "at": "2026-12-21T01:36:57Z",
+  "note": "hcstaff11 lane (2026-12-21): first refusal, 1 h pause"
  },
  "careers.nea.com": {
   "until": 1797580690.309803,
