@@ -77242,5 +77242,89 @@
   "id": "79832db0a668",
   "added": "2026-12-21T16:32:12Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Neurophos",
+  "title": "Staff LLM Inference Engine Engineer",
+  "url": "https://jobs.ashbyhq.com/neurophos/308930a0-4179-4afc-8305-363ed67bac2b",
+  "apply_url": "https://jobs.ashbyhq.com/neurophos/308930a0-4179-4afc-8305-363ed67bac2b/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $225K \u2013 $275K. Hourly sweep 12-21: optical AI processor startup (AI chips list); systems software for its inference stack, on-site Sunnyvale. Source: hourly 1221q.",
+  "id": "67c4bd7751ee",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Neurophos",
+  "title": "Staff Runtime Engineer, User Mode Driver",
+  "url": "https://jobs.ashbyhq.com/neurophos/6b5e0963-64e8-4fb8-98cc-5f2504090884",
+  "apply_url": "https://jobs.ashbyhq.com/neurophos/6b5e0963-64e8-4fb8-98cc-5f2504090884/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $210K \u2013 $260K. Hourly sweep 12-21: systems software (C++ runtime / user-mode driver), on-site Sunnyvale. Source: hourly 1221q.",
+  "id": "2da66a5d336c",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Neurophos",
+  "title": "Staff MLIR Compiler Engineer",
+  "url": "https://jobs.ashbyhq.com/neurophos/3abf1536-d1b8-455b-8b07-9dbd0db3b4c4",
+  "apply_url": "https://jobs.ashbyhq.com/neurophos/3abf1536-d1b8-455b-8b07-9dbd0db3b4c4/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $210K \u2013 $260K. Hourly sweep 12-21: ML compiler (MLIR) systems software, on-site Sunnyvale. Source: hourly 1221q.",
+  "id": "435d12cbd70c",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Neurophos",
+  "title": "Staff Linux Kernel Driver Engineer",
+  "url": "https://jobs.ashbyhq.com/neurophos/0904993f-6b1c-49e5-a484-64acbd09e5f6",
+  "apply_url": "https://jobs.ashbyhq.com/neurophos/0904993f-6b1c-49e5-a484-64acbd09e5f6/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $210K \u2013 $260K. Hourly sweep 12-21: Linux kernel driver systems software, on-site Sunnyvale. Source: hourly 1221q.",
+  "id": "3692b3adfcc6",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Odyssey",
+  "title": "Member of Technical Staff, TLM: Forward Deployed Machine Learning",
+  "url": "https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693",
+  "apply_url": "https://jobs.ashbyhq.com/odysseyml/8711e404-da01-483e-91c5-a97b19d69693/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, Palo Alto, CA (or Zurich / London); $228K \u2013 $343K. Hourly sweep 12-21: tech-lead-manager for forward-deployed ML at a world-model AI lab; in office Palo Alto. Source: hourly 1221q.",
+  "id": "e626007d1389",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "F2",
+  "title": "Product Manager",
+  "url": "https://jobs.ashbyhq.com/f2-ai/ea4e9e70-22a8-4be7-9bc6-e8a2d6cf2b0a",
+  "apply_url": "https://jobs.ashbyhq.com/f2-ai/ea4e9e70-22a8-4be7-9bc6-e8a2d6cf2b0a/application",
+  "note": "Posted 2026-12-21 (ashby); hybrid, San Francisco, CA; $180K \u2013 $230K. Hourly sweep 12-21: AI platform for credit funds and commercial banks (finance); SF hybrid. Third F2 role (Senior SWE and Staff AI Engineer applied earlier). Source: hourly 1221q.",
+  "id": "40d7b59f6005",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Vultr",
+  "title": "Senior Manager, Forward Deployed Engineering",
+  "url": "https://jobs.ashbyhq.com/Vultr/fb84c710-f322-4f51-8af7-c799dc763a1d",
+  "apply_url": "https://jobs.ashbyhq.com/Vultr/fb84c710-f322-4f51-8af7-c799dc763a1d/application",
+  "note": "Posted 2026-12-21 (ashby); remote, Remote - United States; not stated. Hourly sweep 12-21: leads Vultr's forward-deployed engineers (AI cloud); remote US. Source: hourly 1221q.",
+  "id": "7979e356dfa2",
+  "added": "2026-12-21T17:01:35Z",
+  "sent": []
  }
 ]
