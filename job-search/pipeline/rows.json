@@ -77582,5 +77582,41 @@
   "id": "48ff2cac2188",
   "added": "2026-12-21T19:42:47Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Runlayer",
+  "title": "Applied AI Engineer",
+  "url": "https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c",
+  "apply_url": "https://jobs.ashbyhq.com/runlayer/5286d9d0-792d-4465-954b-ea2cbab6bb7c/application",
+  "note": "Posted 2026-12-21 (ashby); remote / hybrid, Remote (US time zones), New York or San Francisco; not stated. Hourly sweep 12-21: control layer for enterprise AI agents (identity, policy, audit); asks 5+ years Python / TypeScript; unleveled, Bay Area option with 5+ years. Source: hourly 1221t.",
+  "id": "028a7986c332",
+  "added": "2026-12-21T20:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Phylo",
+  "title": "Member of Technical Staff - Agent Engineer",
+  "url": "https://jobs.ashbyhq.com/phylo/fd68f3cc-def2-4944-b339-01cf1e962e63",
+  "apply_url": "https://jobs.ashbyhq.com/phylo/fd68f3cc-def2-4944-b339-01cf1e962e63/application",
+  "note": "Posted 2026-12-21 (ashby); on-site, South San Francisco, CA (on-site); $200K \u2013 $300K. Hourly sweep 12-21: builds and evaluates AI agents for biomedical research (software role, not lab work); prefers an advanced degree in ML or a related field. Source: hourly 1221t.",
+  "id": "c929dc09b70e",
+  "added": "2026-12-21T20:01:03Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "InfluxData",
+  "title": "Senior Software Engineer, Database",
+  "url": "https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf",
+  "apply_url": "https://jobs.ashbyhq.com/Influxdata/e8924882-1020-440f-8a1b-511262040fcf/application",
+  "note": "Posted 2026-12-21 (ashby); remote, Remote US (or California); CA$170K \u2013 CA$230K shown (Canada band; the posting has several ranges - check the US band). Hourly sweep 12-21: InfluxDB time-series database engine work; asks 8+ years. Source: hourly 1221t.",
+  "id": "c96e58487b2a",
+  "added": "2026-12-21T20:01:03Z",
+  "sent": []
  }
 ]
