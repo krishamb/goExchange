@@ -17505,11 +17505,13 @@
   "pubmatic": {
    "name": "PubMatic",
    "dates": [
-    "2026-10-21"
+    "2026-10-21",
+    "2026-12-21"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Principal Software Engineer - PubMatic AgenticOS (Buy Side Bidding Platform)"
+    "Principal Software Engineer - PubMatic AgenticOS (Buy Side Bidding Platform)",
+    "Vice President, Product Management, CTV"
    ],
    "note": "Greenhouse confirmation 2026-10-21T19:23Z; already in ledger (role and date present)"
   },
@@ -32051,12 +32053,14 @@
    "name": "PayNearMe",
    "dates": [
     "2026-12-05",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-21"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "VP, Platform Engineering",
-    "Principal Product Manager, Data & Insights"
+    "Principal Product Manager, Data & Insights",
+    "Sr. ML Engineer"
    ]
   },
   "c3": {
@@ -34211,11 +34215,14 @@
   "rapidfort": {
    "name": "RapidFort",
    "dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Senior Product Manager, Container Security"
+    "Senior Product Manager, Container Security",
+    "Staff Software Engineer \u2013 Build Platform",
+    "Senior Software Engineer \u2014 Container Images & Security"
    ]
   },
   "niche": {
