@@ -1533,3 +1533,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (numagroupgmbh, Europe-only). JazzHR job pages DO carry a JSON-LD datePosted (PowerFlex), so JazzHR roles can be dated.
   Rippling boards can be read through api.rippling.com/platform/api/ats/v1/board/<slug>/jobs (createdOn = employer date)
   when ats.rippling.com shows a Cloudflare challenge.
+- 2026-12-21 ~6:40 PM PT Dec 20 (ashlev_eve lane): Ashby boards openai-deployment-company (OpenAI's deployment subsidiary), pytho-ai and "FlowGen Labs" added. gates.py ALIAS maps "openaideploymentcompany" -> "openai", so the subsidiary's roles share OpenAI's ledger entries and fall under the OpenAI exception (architect / staff-level engineering only; its other roles stay out by the frontier rule). Its US FDE roles were posted 06-15, outside the 7-day window, and were not added.

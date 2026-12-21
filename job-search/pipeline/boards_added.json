@@ -2709,7 +2709,10 @@
   "trustedhealth": "2026-12-21 hcstaff11 lane: Trusted Health (moved from Greenhouse)",
   "nursa": "2026-12-21 hcstaff11 lane: Nursa",
   "tarro": "2026-12-21 hosp_1 lane: Tarro (restaurant ordering; San Mateo / New York)",
-  "nory": "2026-12-21 list lanes: Nory (London; US roles in NY are sales)"
+  "nory": "2026-12-21 list lanes: Nory (London; US roles in NY are sales)",
+  "openai-deployment-company": "2026-12-21 ashlev_eve lane: OpenAI's deployment subsidiary (gates alias -> openai; frontier rule applies)",
+  "pytho-ai": "2026-12-21 ashlev_eve lane: Pytho AI (San Mateo)",
+  "FlowGen Labs": "2026-12-21 ashlev_eve lane: FlowGen Labs (SF)"
  },
  "lever": {
   "cx2": "2026-11-28T12:08:37Z",
