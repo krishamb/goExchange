@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797880522.3839836
+  "t": 1797881672.5397584
  },
  "remotive.com_last": {
   "at_ts": 1797857764.8221374
@@ -637,10 +637,10 @@
   "note": "refused the VC lane agent 20261213b (https://vocode.dev/careers)"
  },
  "wherobots.com": {
-  "until": 1797276544.4276242,
+  "until": 1797884936.8373666,
   "code": 403,
-  "at": "2026-12-13T19:29:04Z",
-  "note": "refused the VC lane agent 20261213b (https://wherobots.com/careers)"
+  "at": "2026-12-21T19:28:56Z",
+  "note": "ashlev lane 20261221b (Monday afternoon): 403 on https://wherobots.com/careers (one-hour pause)"
  },
  "wonder.com": {
   "until": 1797276548.5298853,
@@ -1661,10 +1661,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 914,
-  "read": 170,
+  "i": 1025,
+  "read": 280,
   "of": 1909,
-  "at": "2026-12-21T19:15:22Z",
+  "at": "2026-12-21T19:34:32Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1673,10 +1673,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797834361.7297015,
+  "until": 1797884952.9042163,
   "code": 403,
-  "at": "2026-12-21T05:26:01Z",
-  "note": "resolver lane C1 20261221: 403 on https://ats.rippling.com/momentivesoftware/jobs/e5674e05-e5f1-4f46-bbdf-fa019134b050?utm_source=freehire.me (one-hour pause)"
+  "at": "2026-12-21T19:29:12Z",
+  "note": "ashlev lane 20261221b (Monday afternoon): 403 on https://ats.rippling.com/cerby/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1793,16 +1793,16 @@
   "note": "ashlev lane 20261219g: 403 on https://beacons.ai/careers (one-hour pause)"
  },
  "careers.jabil.com": {
-  "until": 1797713913.3358037,
+  "until": 1797885456.0285616,
   "code": 403,
-  "at": "2026-12-19T19:58:33Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-21T19:37:36Z",
+  "note": "refused the leadership lane 20261221b (probe_ph.py)"
  },
  "jobs.autonation.com": {
-  "until": 1797713913.8610559,
+  "until": 1797885456.5359037,
   "code": 403,
-  "at": "2026-12-19T19:58:33Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-21T19:37:36Z",
+  "note": "refused the leadership lane 20261221b (probe_ph.py)"
  },
  "careers.progressive.com": {
   "until": 1797869168.8693538,
@@ -1838,7 +1838,7 @@
   "i": 2,
   "read": 20,
   "of": 60,
-  "at": "2026-12-21T19:15:22Z",
+  "at": "2026-12-21T19:34:32Z",
   "partial": true
  },
  "app.jobvite.com": {

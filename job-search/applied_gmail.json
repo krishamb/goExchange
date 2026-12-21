@@ -1735,11 +1735,13 @@
   "arizeai": {
    "name": "Arize AI",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-21"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Applied AI Engineer"
+    "Applied AI Engineer",
+    "Head of Applied Research"
    ]
   },
   "arkestro": {
@@ -17719,12 +17721,14 @@
    "dates": [
     "2026-10-03",
     "2026-10-16",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-21"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Staff Engineer, Machine Learning Infrastructure",
-    "Staff Engineer"
+    "Staff Engineer",
+    "Director of Data Science - Storefront"
    ]
   },
   "quinstreet": {

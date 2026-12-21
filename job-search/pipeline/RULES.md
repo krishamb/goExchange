@@ -1581,3 +1581,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   then submitted NinjaOne x4 (remote from CA). A stretch cut by the job limit (not a refusal) continues at once with
   HARVEST_GH_CONTINUE=1, launched detached (nohup setsid) so the limit cannot cut it again: h1221f started 18:46Z at board 762.
   New Greenhouse bot rule: "Can <company> text you updates about your application?" -> No (applicant: email only, no SMS).
+- 2026-12-21 ~11:40 AM PT (ops): Greenhouse bot rule for visa-category menus ("To help us understand potential work authorization
+  options, please check any categories you believe may apply": H-1B / O-1 / TN / F-1 OPT ... / "Not sure / Other") -> "Other"
+  (the applicant is a US citizen; none of the visa categories apply). It is prepended after WORKAUTH_CHOICE so the citizen rule
+  (whose options such menus do not offer) no longer swallows it. s208/s209: Arize AI Head of Applied Research and Quince Director
+  of Data Science submitted; Mercer Advisors Sr PM ($140K-$165K) and Scout Motors Sr TPM ($132K-$159.5K) dropped for pay. The
+  h1221f read was paused at a checkpoint for the bot (kill at board 1025) and resumed as h1221g with HARVEST_GH_CONTINUE=1.
