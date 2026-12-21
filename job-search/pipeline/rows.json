@@ -78141,5 +78141,29 @@
   "id": "16ed4d051ab1",
   "added": "2026-12-21T21:32:32Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "company",
+  "company": "Lev",
+  "title": "Senior Backend Engineer",
+  "url": "https://www.lev.com/careers#senior-backend-engineer",
+  "apply_url": "https://www.lev.com/careers#senior-backend-engineer",
+  "note": "Posting date not shown (company); remote, New York, NY or Remote (US); pay not stated. UNDATED: Lev's careers page (NYC commercial real-estate financing software) opens the role in a dialog with no ATS, date or pay; check it is current before applying. Remote US counts. Source: g3 discovery lane 20261221c. Source: g3 lane 1221c (undated).",
+  "id": "debb575a584c",
+  "added": "2026-12-21T21:38:38Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "company",
+  "company": "Lev",
+  "title": "Technical Lead, Universe",
+  "url": "https://www.lev.com/careers#technical-lead-universe",
+  "apply_url": "https://www.lev.com/careers#technical-lead-universe",
+  "note": "Posting date not shown (company); remote, New York, NY or Remote (US); pay not stated. UNDATED: Lev's careers page (NYC commercial real-estate financing software) opens the role in a dialog with no ATS, date or pay; check it is current before applying. Remote US counts. Source: g3 discovery lane 20261221c. Source: g3 lane 1221c (undated).",
+  "id": "54fd3eb9e10a",
+  "added": "2026-12-21T21:38:38Z",
+  "sent": []
  }
 ]

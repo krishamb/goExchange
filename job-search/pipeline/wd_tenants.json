@@ -1739,5 +1739,96 @@
   "site": "ClioCareerSite",
   "company": "Clio",
   "note": "2026-12-21T21:32:32Z g4 lane (Clio (legal tech; remote USA + Canada; HN Dec post))"
+ },
+ {
+  "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM",
+  "tenant": "iheartmedia",
+  "site": "External_iHM",
+  "company": "iheartmedia",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://ww.wd1.myworkdayjobs.com/careers",
+  "tenant": "ww",
+  "site": "careers",
+  "company": "ww",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://rakuten.wd1.myworkdayjobs.com/RakutenRewards",
+  "tenant": "rakuten",
+  "site": "RakutenRewards",
+  "company": "rakuten",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://wmg.wd1.myworkdayjobs.com/WMGUS",
+  "tenant": "wmg",
+  "site": "WMGUS",
+  "company": "wmg",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://amcn.wd5.myworkdayjobs.com/amcnetworks",
+  "tenant": "amcn",
+  "site": "amcnetworks",
+  "company": "amcn",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://aenetworks.wd1.myworkdayjobs.com/AE-Careers",
+  "tenant": "aenetworks",
+  "site": "AE-Careers",
+  "company": "aenetworks",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://scholastic.wd5.myworkdayjobs.com/External",
+  "tenant": "scholastic",
+  "site": "External",
+  "company": "scholastic",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://shakeshack.wd5.myworkdayjobs.com/External",
+  "tenant": "shakeshack",
+  "site": "External",
+  "company": "shakeshack",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://intapp.wd1.myworkdayjobs.com/Intapp",
+  "tenant": "intapp",
+  "site": "Intapp",
+  "company": "intapp",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers",
+  "tenant": "tapestry",
+  "site": "Tapestry_Careers",
+  "company": "tapestry",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary",
+  "tenant": "msk",
+  "site": "MSKCC_Careers_Primary",
+  "company": "msk",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://cornell.wd1.myworkdayjobs.com/CornellCareerPage",
+  "tenant": "cornell",
+  "site": "CornellCareerPage",
+  "company": "cornell",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
+ },
+ {
+  "url": "https://catalina.wd1.myworkdayjobs.com/Catalina",
+  "tenant": "catalina",
+  "site": "Catalina",
+  "company": "catalina",
+  "note": "2026-12-21T21:38:38Z g3 lane (NYC employer page)"
  }
 ]

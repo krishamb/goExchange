@@ -1780,10 +1780,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "beacons.ai": {
-  "until": 1797713620.613849,
+  "until": 1797892513.6769414,
   "code": 403,
-  "at": "2026-12-19T19:53:40Z",
-  "note": "ashlev lane 20261219g: 403 on https://beacons.ai/careers (one-hour pause)"
+  "at": "2026-12-21T21:35:13Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://beacons.ai/ (one-hour pause)"
  },
  "careers.jabil.com": {
   "until": 1797885456.0285616,
@@ -4881,5 +4881,95 @@
   "code": 403,
   "at": "2026-12-21T21:33:45Z",
   "note": "g3 lane (careers-page probe): 403 on the careers page (seen ~20:55Z, recorded late)"
+ },
+ "jiga.io": {
+  "until": 1797892424.1614761,
+  "code": 403,
+  "at": "2026-12-21T21:33:44Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://jiga.io (one-hour pause)"
+ },
+ "crowdvolt.com": {
+  "until": 1797892451.611168,
+  "code": 403,
+  "at": "2026-12-21T21:34:11Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://crowdvolt.com/ (one-hour pause)"
+ },
+ "julius.ai": {
+  "until": 1797892465.3687317,
+  "code": 403,
+  "at": "2026-12-21T21:34:25Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://julius.ai/careers (one-hour pause)"
+ },
+ "nectarclimate.com": {
+  "until": 1797892466.6304033,
+  "code": 403,
+  "at": "2026-12-21T21:34:26Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://nectarclimate.com (one-hour pause)"
+ },
+ "chestnutmortgage.com": {
+  "until": 1797892483.1788843,
+  "code": 403,
+  "at": "2026-12-21T21:34:43Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://chestnutmortgage.com/ (one-hour pause)"
+ },
+ "axiom.trade": {
+  "until": 1797892483.4651573,
+  "code": 403,
+  "at": "2026-12-21T21:34:43Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://axiom.trade (one-hour pause)"
+ },
+ "www.coinbase.com": {
+  "until": 1797892487.0687168,
+  "code": 403,
+  "at": "2026-12-21T21:34:47Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.coinbase.com (one-hour pause)"
+ },
+ "www.submittable.com": {
+  "until": 1797892489.068405,
+  "code": 403,
+  "at": "2026-12-21T21:34:49Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://www.submittable.com/ (one-hour pause)"
+ },
+ "skydropx.com": {
+  "until": 1797892489.814282,
+  "code": 403,
+  "at": "2026-12-21T21:34:49Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on http://skydropx.com (one-hour pause)"
+ },
+ "colabsoftware.com": {
+  "until": 1797892491.23174,
+  "code": 403,
+  "at": "2026-12-21T21:34:51Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on http://colabsoftware.com (one-hour pause)"
+ },
+ "jobs.dropbox.com": {
+  "until": 1797892495.4335744,
+  "code": 403,
+  "at": "2026-12-21T21:34:55Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://jobs.dropbox.com (one-hour pause)"
+ },
+ "www.enveritas.org": {
+  "until": 1797892503.06269,
+  "code": 403,
+  "at": "2026-12-21T21:35:03Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on http://www.enveritas.org (one-hour pause)"
+ },
+ "backerkit.com": {
+  "until": 1797892507.4438472,
+  "code": 403,
+  "at": "2026-12-21T21:35:07Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://backerkit.com (one-hour pause)"
+ },
+ "atum.works": {
+  "until": 1797892523.191977,
+  "code": 403,
+  "at": "2026-12-21T21:35:23Z",
+  "note": "d1 lane 20261221c YC site scan: 403 on https://atum.works/ (one-hour pause)"
+ },
+ "tryforerunner.com": {
+  "until": 1797892525.1864293,
+  "code": 429,
+  "at": "2026-12-21T21:35:25Z",
+  "note": "d1 lane 20261221c YC site scan: 429 on https://tryforerunner.com (one-hour pause)"
  }
 }
