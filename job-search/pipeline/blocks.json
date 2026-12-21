@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797837072.0786395,
+  "until": 1797873936.5944574,
   "code": 429,
-  "at": "2026-12-21T06:11:12Z",
-  "note": "resolve1221 lane D (ATS feasibility, workable): 429 on https://apply.workable.com/api/v3/accounts/articore-group/jobs (one-hour pause)"
+  "at": "2026-12-21T16:25:36Z",
+  "note": "leadership lane 20261221 (ff.py): 429 on https://apply.workable.com/api/v1/widget/accounts/appgate (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
