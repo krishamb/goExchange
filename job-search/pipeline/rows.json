@@ -77158,5 +77158,41 @@
   "id": "18d12513a8a1",
   "added": "2026-12-21T16:00:45Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Snowflake",
+  "title": "Principal Software Engineer - Data Lake",
+  "url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672/application",
+  "note": "Posted 2026-12-18 (Ashby publishedAt 2026-12-18T20:27Z) (ashby); Menlo Park, CA (on-site) - posting text: 'Location: Bellevue, WA or Menlo Park, CA'; Ashby location field only says US-WA-Bellevue; $264K - $379.5K. Known board (boards.json ashby 'snowflake'), found by an offline cross-check of hourly raw a1221o: the sweep dropped it as 'location: on-site / hybrid outside the Bay Area' because the location field names Bellevue only, while the posting offers Menlo Park (same gap as the 12-11 Snowflake EM Data Lake note). Data-lake / lakehouse distributed systems, 15+ years. gates.allow ok (5 prior Snowflake). Not in rows.json / reviewed_out.json / lane files. [gate at build: ok (no cap / level rule this run, 5 prior)] Source: ashlev lane 2026-12-21.",
+  "id": "83cad8a8c418",
+  "added": "2026-12-21T16:18:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "GRAIL",
+  "title": "Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062",
+  "url": "https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560",
+  "apply_url": "https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560/apply",
+  "note": "Posted 2026-12-19 (Lever createdAt 2026-12-19T04:15Z) (lever); Sunnyvale, CA (hybrid: at least 60% / Mon-Wed-Thu on-site); not stated in the saved posting text (sweep text is cut; check the CA range on the page is >= $180K max). Known board (boards.json lever 'grailbio'), found by the offline cross-check of a1221o: the hourly title rule dropped it on the team name 'Research Platform Engineering'; the posting says 'This is a software engineering role, charged with building and supporting systems executing machine learning..' (ML infrastructure for the research platform, not a research-scientist IC). gates.allow ok (2 prior GRAIL; different role from the listed Staff SDE Enterprise AI Platform #5069). [gate at build: ok (no cap / level rule this run, 2 prior)] Source: ashlev lane 2026-12-21.",
+  "id": "046409f5d504",
+  "added": "2026-12-21T16:18:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Tenna",
+  "title": "Product Manager, Integrations",
+  "url": "https://jobs.lever.co/tenna/f2898ee3-2d2e-4e21-8000-eacd43c28c51",
+  "apply_url": "https://jobs.lever.co/tenna/f2898ee3-2d2e-4e21-8000-eacd43c28c51/apply",
+  "note": "Posted 2026-12-17 (lever); Remote - Nationwide (US); pay not stated. Lever tenna posted 2026-12-17 (lane report); the hourly sweep read 'Remote - Nationwide' as non-US. Source: ashlev lane 2026-12-21.",
+  "id": "617eb79d78f0",
+  "added": "2026-12-21T16:18:15Z",
+  "sent": []
  }
 ]
