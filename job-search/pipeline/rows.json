@@ -77326,5 +77326,53 @@
   "id": "7979e356dfa2",
   "added": "2026-12-21T17:01:35Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NinjaOne",
+  "title": "Senior Software Engineer- AI Enablement",
+  "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4559320009",
+  "apply_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4559320009",
+  "note": "Posted 2026-12-17 (greenhouse); remote, Remote (US; from CA and other listed states; offices in Austin TX / Tampa FL for hybrid); $140,000 - $200,000 (CA base). Greenhouse front 12-21 (VC lane lead): remote from CA; Python/TypeScript AI enablement, 5+ years. Date = Greenhouse first published. Source: gh front 1221e ninjaone.",
+  "id": "a91052bdc511",
+  "added": "2026-12-21T17:24:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NinjaOne",
+  "title": "Senior Software Engineer C++ - Patching",
+  "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4558692009",
+  "apply_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4558692009",
+  "note": "Posted 2026-12-17 (greenhouse); remote, Remote (US; from CA and other listed states; offices in Austin TX / Tampa FL for hybrid); not stated. Greenhouse front 12-21 (VC lane lead): remote from CA; modern C++ cross-platform (asks 10+ years C++). Date = Greenhouse first published. Source: gh front 1221e ninjaone.",
+  "id": "9c16e8ca35bd",
+  "added": "2026-12-21T17:24:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NinjaOne",
+  "title": "Senior Software Engineer, Java | Content",
+  "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4556697009",
+  "apply_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4556697009",
+  "note": "Posted 2026-12-16 (greenhouse); remote, Remote (US; from CA and other listed states; offices in Austin TX / Tampa FL for hybrid); not stated. Greenhouse front 12-21 (VC lane lead): remote from CA; Java (asks 10+ years). Date = Greenhouse first published. Source: gh front 1221e ninjaone.",
+  "id": "24c2ea7d8c31",
+  "added": "2026-12-21T17:24:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "NinjaOne",
+  "title": "Staff Software Engineer, Java | Architecture Team",
+  "url": "https://job-boards.greenhouse.io/ninjaone/jobs/4546956009",
+  "apply_url": "https://job-boards.greenhouse.io/ninjaone/jobs/4546956009",
+  "note": "Posted 2026-12-14 (greenhouse); remote, Remote (US; from CA and other listed states; offices in Austin TX / Tampa FL for hybrid); not stated. Greenhouse front 12-21 (VC lane lead): remote from CA; architecture team, 12+ years JVM/Go/C#. Date = Greenhouse first published (day 7 of the window). Source: gh front 1221e ninjaone.",
+  "id": "c0fad10dc860",
+  "added": "2026-12-21T17:24:37Z",
+  "sent": []
  }
 ]

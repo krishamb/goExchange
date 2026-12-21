@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1797858959.031157
+  "t": 1797873875.1624615
  },
  "remotive.com_last": {
   "at_ts": 1797857764.8221374
@@ -9,10 +9,10 @@
   "at_ts": 1797868574.3114882
  },
  "myworkdayjobs.com": {
-  "until": 1797873779.5578876,
+  "until": 1797877418.0813992,
   "code": 429,
-  "at": "2026-12-21T16:22:59Z",
-  "why": "CXS search on circles.wd103 answered 429 (main session)"
+  "at": "2026-12-21T17:23:38Z",
+  "why": "CXS search on circles.wd103 (main session, after the 17:22Z pause)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -1661,10 +1661,11 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 379,
-  "read": 2,
-  "of": 1907,
-  "at": "2026-12-21T13:15:59Z"
+  "i": 410,
+  "read": 50,
+  "of": 1909,
+  "at": "2026-12-21T17:24:35Z",
+  "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1834,10 +1835,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 22,
-  "read": 2,
+  "i": 42,
+  "read": 20,
   "of": 60,
-  "at": "2026-12-21T13:15:59Z"
+  "at": "2026-12-21T17:24:35Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1797869229.1235938,
