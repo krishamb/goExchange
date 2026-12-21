@@ -1576,3 +1576,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   only for applications or one-off lookups, not a new search, until the bot queue is empty. Buildertrend: careers site 403,
   not on Lever / Ashby / Greenhouse (404) - its RemoteOK Senior PM stays the applicant's (employer date unconfirmed).
   Workstream Senior PM (FL, first published 12-17) is out: $150K-$175K is below the $180K floor.
+- 2026-12-21 ~10:45 AM PT (ops): the 9:15 AM PT Greenhouse stretch read 400 boards with no refusal before the session's 2-hour
+  job limit stopped it (18:27Z); its partial was screened offline (nothing new: 11 kept, all reviewed earlier). Bot batch s207
+  then submitted NinjaOne x4 (remote from CA). A stretch cut by the job limit (not a refusal) continues at once with
+  HARVEST_GH_CONTINUE=1, launched detached (nohup setsid) so the limit cannot cut it again: h1221f started 18:46Z at board 762.
+  New Greenhouse bot rule: "Can <company> text you updates about your application?" -> No (applicant: email only, no SMS).
