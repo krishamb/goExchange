@@ -114,7 +114,8 @@ _ABBR = {"ml": ("machine", "learning"), "mle": ("machine", "learning", "engineer
          "pm": ("product", "manager"), "vp": ("vice", "president"), "svp": ("senior", "vice", "president"), "evp": ("executive", "vice", "president"),
          "mgr": ("manager",), "dir": ("director",), "eng": ("engineering",), "sde": ("software", "development", "engineer")}   # 2026-12-18 (alerts lane: Indeed "Staff ML Software Engineer" vs "Staff Machine Learning Engineer")
 def _words(t):
-    w = re.findall(r"[a-z0-9]+", re.sub(r"^\s*\d{4}-\d{2}(?:-\d{2})?\s+", "", (t or "").lower()))   # 2026-12-04: a leading date ("2026-11 Senior/Staff ...", Vectara) is ignored
+    t = re.sub(r"\([^()]*\$[^()]*\)", " ", t or "")   # 2026-12-21 (dice lane): a pay decoration stored with a verdict ("... (NY, $179-243K)") hid it from the plain title
+    w = re.findall(r"[a-z0-9]+", re.sub(r"^\s*\d{4}-\d{2}(?:-\d{2})?\s+", "", t.lower()))   # 2026-12-04: a leading date ("2026-11 Senior/Staff ...", Vectara) is ignored
     out = set()
     for x in w: out.update(_ABBR.get(x, (x,)))   # common abbreviations count as their words
     return out - {"the", "of", "and", "for", "a", "an", "to", "in", "remote", "us", "usa", "-"}
