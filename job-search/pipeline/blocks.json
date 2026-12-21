@@ -1981,5 +1981,11 @@
   "code": 403,
   "at": "2026-12-21T15:20:33Z",
   "note": "leadership lane 20261221 (ff.py): 403 on https://www.rubrik.com/company/careers/departments (one-hour pause)"
+ },
+ "buildertrend.com": {
+  "until": 1797874332.595675,
+  "code": 403,
+  "at": "2026-12-21T16:32:12Z",
+  "why": "careers page answered 403 (main session)"
  }
 }

@@ -77206,5 +77206,41 @@
   "id": "72b414c6b4df",
   "added": "2026-12-21T16:22:59Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "getro",
+  "company": "Triton One",
+  "title": "Streaming Engineering Lead",
+  "url": "https://jobs.solana.com/companies/triton-one-2/jobs/103605844-streaming-engineering-lead",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (getro); remote, Remote (worldwide team, no region limit); not stated. VC boards 12-21: leads the Solana streaming team (crypto), hands-on async Rust. Employer posted it straight onto the Solana board on 12-21. Posting says full-time or contractor: ask for full-time. Apply on the Solana job board. Source: vc lane 1221.",
+  "id": "39ff914d0d76",
+  "added": "2026-12-21T16:32:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "company site",
+  "company": "CloudX",
+  "title": "Product Manager",
+  "url": "https://www.cloudx.ai/careers/product-manager",
+  "apply_url": "",
+  "note": "Posted 2026-12-19 (company site); remote, Remote (global; US included; team spans UTC-8 to UTC+6); not stated (base + equity). VC boards 12-21: date from the employer's own page. Apply with the form on cloudx.ai. Source: vc lane 1221.",
+  "id": "464aab37d91e",
+  "added": "2026-12-21T16:32:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "email",
+  "company": "Baydin (Boomerang)",
+  "title": "Sr Software Engineer (Job ID Z003)",
+  "url": "https://www.baydin.com/jobs/",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (email); remote, Remote (US only; Berkeley, CA company); $240,000 - $250,000. VC boards 12-21: the page shows no date; first seen on the VC boards 12-21 13:21Z and absent from the 12-19/12-20 passes, so likely new. Apply by email with Job ID Z003 in the subject (page asks for 5 years). Source: vc lane 1221.",
+  "id": "79832db0a668",
+  "added": "2026-12-21T16:32:12Z",
+  "sent": []
  }
 ]
