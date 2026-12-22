@@ -9594,7 +9594,10 @@
     "Staff Forward Deployed Engineer",
     "Senior Engineering Manager, GitLab Delivery"
    ],
-   "status": "rejected 2026-10-01 (Staff Enterprise Architect): reviewed application; decided not to move forward; rejected 2026-11-04 (Staff Backend Engineer, AMER): Greenhouse email: position no longer available, other applications chosen; closed 2026-11-17 (Distinguished Engineer, Core DevOps): position no longer available - GitLab closed the role (shifting hiring priorities); not a rejection; rejected 2026-11-21 (Principal Engineer, Duo Agent Platform): Greenhouse email 8:59 AM PT: role filled, no longer available"
+   "status": "rejected 2026-10-01 (Staff Enterprise Architect): reviewed application; decided not to move forward; rejected 2026-11-04 (Staff Backend Engineer, AMER): Greenhouse email: position no longer available, other applications chosen; closed 2026-11-17 (Distinguished Engineer, Core DevOps): position no longer available - GitLab closed the role (shifting hiring priorities); not a rejection; rejected 2026-11-21 (Principal Engineer, Duo Agent Platform): Greenhouse email 8:59 AM PT: role filled, no longer available | rejected 2026-12-22 (Principal Engineer, Monetization Engineering): position no longer available (Greenhouse email)",
+   "rejected_roles": [
+    "Principal Engineer, Monetization Engineering"
+   ]
   },
   "givebutter": {
    "name": "Givebutter",
@@ -27815,7 +27818,12 @@
     "Senior Software Engineer C++ - Patching",
     "Senior Software Engineer, Java | Content",
     "Staff Software Engineer, Java | Architecture Team"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Software Engineer- AI Enablement"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Senior Software Engineer- AI Enablement)"
   },
   "renewedvision": {
    "name": "Renewed Vision",
