@@ -31,7 +31,7 @@ FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? l
 FLORIDA_OK = False
 # 2026-12-22: a 'Remote' workplace type that the posting text contradicts (Ford Director of Product: 'This position is hybrid with a
 # requirement to be onsite in Dearborn, MI four or more days per week. #LI-Hybrid') is not remote (rule: no 'remote' label the posting contradicts)
-CONTRA = re.compile(r"#LI-(?:hybrid|onsite)\b|\b(?:this|the) (?:position|role|job) is (?:a )?(?:hybrid|on-?site|in[- ]office)\b|requirement to be (?:on-?site|in (?:the )?office)|required to (?:work|be) (?:on-?site|in (?:the )?office) (?:at least )?(?:\d|one|two|three|four|five)", re.I)
+CONTRA = re.compile(r"#LI-(?:hybrid|onsite)\b|\b(?:this|the) (?:position|role|job) is (?:a )?(?:hybrid|on-?site|in[- ]office)\b(?!\s*(?:or|/|and)\s*(?:fully )?remote)|requirement to be (?:on-?site|in (?:the )?office)|required to (?:work|be) (?:on-?site|in (?:the )?office) (?:at least )?(?:\d|one|two|three|four|five)", re.I)
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD", "STRICT5"):

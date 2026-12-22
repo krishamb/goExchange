@@ -63,6 +63,8 @@ def age_days(s):
 US_STATE_CODES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split())
 REMOTE = re.compile(r"\b(remote|virtual|telecommut\w*|work from home|wfh|anywhere in the (us|united states))\b", re.I)
 NOT_REMOTE = re.compile(r"\b(not (a )?remote|no remote|non-remote|hybrid|on-?site|in[- ]office|in the office \d|\d days (a|per) week in)\b", re.I)
+# 2026-12-22: a remote label the posting text contradicts (hybrid / on-site wording, #LI-Hybrid) is not remote (same check as oracle.py)
+CONTRA = re.compile(r"#LI-(?:hybrid|onsite)\b|\b(?:this|the) (?:position|role|job) is (?:a )?(?:hybrid|on-?site|in[- ]office)\b(?!\s*(?:or|/|and)\s*(?:fully )?remote)|requirement to be (?:on-?site|in (?:the )?office)|required to (?:work|be) (?:on-?site|in (?:the )?office) (?:at least )?(?:\d|one|two|three|four|five)", re.I)
 
 TEN = [t for t in json.load(open(os.path.join(HERE, "wd_tenants.json"))) if not t.get("skip")]
 if os.environ.get("WD_ONLY"): TEN = [t for t in TEN if t["tenant"] in os.environ["WD_ONLY"].split(",")]
@@ -106,7 +108,7 @@ for t in TEN:
             body = txt(x.get("jobDescription"))
             locs = " / ".join(filter(None, [x.get("location") or "", " / ".join(x.get("additionalLocations") or []), j.get("locationsText") or ""]))
             rt = (x.get("remoteType") or "").strip()
-            remote = bool(re.search(r"remote|virtual|telecommut", rt, re.I)) or bool(REMOTE.search(locs)) or (bool(REMOTE.search(body[:3000])) and not NOT_REMOTE.search(rt + " " + body[:3000]))
+            remote = (bool(re.search(r"remote|virtual|telecommut", rt, re.I)) or bool(REMOTE.search(locs)) or (bool(REMOTE.search(body[:3000])) and not NOT_REMOTE.search(rt + " " + body[:3000]))) and not CONTRA.search(body)
             us = bool(ns["USOK"].search(locs) or ns["US_CITY"].search(locs) or re.search(r"\b(US|USA)\b", locs)) and not (ns["NONUS"].search(locs) and not ns["USOK"].search(locs))
             # 2026-12-21: location codes like Avalara's "REMOTEINDKA" (India, Karnataka) read as remote with no country and passed as
             # "remote (US)". A REMOTE<code> token whose code is not a US state / US / USA is non-US.
