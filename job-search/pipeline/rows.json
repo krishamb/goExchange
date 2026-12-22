@@ -78786,15 +78786,99 @@
   "released": true
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Housecall Pro",
   "title": "Senior Software Engineer",
   "url": "https://job-boards.greenhouse.io/housecall/jobs/6296660004",
   "apply_url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6296660004",
-  "note": "Posted 2026-12-21 (greenhouse); remote, United States (remote); $131K-$191K. Posted 2026-12-21 (Greenhouse read h1221l, board housecall); remote (US); pay $131K-$191K. Greenhouse (bot). Source: Greenhouse read h1221l.",
+  "note": "Posted 2026-12-21 (greenhouse); remote, United States (remote); $131K-$191K. Posted 2026-12-21 (Greenhouse read h1221l, board housecall); remote (US); pay $131K-$191K. Greenhouse (bot). Source: Greenhouse read h1221l. | 2026-12-22T01:01:41Z: Greenhouse bot did not submit: the form asks 'Which best describes your work over the last 3 years?' (front end / back end / full-stack / DevOps-infra-data) and 'Which of these have you used in professional production work?' (JavaScript/TypeScript and/or Ruby on Rails) - yours to answer. Apply on the Greenhouse page.",
   "id": "9cd3abcb0b52",
   "added": "2026-12-22T00:56:13Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Odyssey",
+  "title": "Director of Product, Enterprise & New Products",
+  "url": "https://jobs.ashbyhq.com/odysseyml/4fe25bb0-a4bb-45ea-af4f-4ba87b67517e",
+  "apply_url": "https://jobs.ashbyhq.com/odysseyml/4fe25bb0-a4bb-45ea-af4f-4ba87b67517e/application",
+  "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y.",
+  "id": "0f940ed2bf20",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Quindar",
+  "title": "Sr Backend Software Engineer, Command & Control (Python)",
+  "url": "https://jobs.ashbyhq.com/quindar/a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e",
+  "apply_url": "https://jobs.ashbyhq.com/quindar/a0c1b9d1-d8d3-4b26-9b56-3b047d825b1e/application",
+  "note": "Posted 2026-12-22 (ashby); Hybrid, Denver, CO / Seattle, WA / Washington, DC / San Francisco, CA / Los Angeles, CA; $155K \u2013 $190K \u2022 Offers Equity. Posted 2026-12-22 (hourly sweep 1221y, ashby board quindar); bay area; Denver, CO / Seattle, WA / Washington, DC / San Francisco, CA / Los Angeles, CA; pay $155K \u2013 $190K \u2022 Offers Equity. Source: hourly 1221y.",
+  "id": "d23a3bef377e",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Odyssey",
+  "title": "Staff Product Manager, Physical AI (Robotics & Autonomy)",
+  "url": "https://jobs.ashbyhq.com/odysseyml/2e7a2efb-b34d-4930-be31-4d5ab1397abc",
+  "apply_url": "https://jobs.ashbyhq.com/odysseyml/2e7a2efb-b34d-4930-be31-4d5ab1397abc/application",
+  "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y.",
+  "id": "ba3f6ed75b5e",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Agiloft",
+  "title": "Staff Software Engineer - Procurement Integrations",
+  "url": "https://jobs.lever.co/agiloft/48573629-dcd8-4540-89a4-10a3657b638e",
+  "apply_url": "https://jobs.lever.co/agiloft/48573629-dcd8-4540-89a4-10a3657b638e/apply",
+  "note": "Posted 2026-12-22 (lever); remote, United States; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, lever board agiloft); remote (US); United States; pay not stated. Source: hourly 1221y.",
+  "id": "70141f2490aa",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Archy",
+  "title": "Staff Backend Software Engineer",
+  "url": "https://jobs.ashbyhq.com/Archy/e6091485-6c59-487c-be7a-20ea62770ed9",
+  "apply_url": "https://jobs.ashbyhq.com/Archy/e6091485-6c59-487c-be7a-20ea62770ed9/application",
+  "note": "Posted 2026-12-21 (ashby); Remote, United States; $190K \u2013 $220K. Posted 2026-12-21 (hourly sweep 1221y, ashby board archy); remote (US); United States; pay $190K \u2013 $220K. Source: hourly 1221y.",
+  "id": "d438612926ba",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Ashby",
+  "title": "Data Engineer",
+  "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+  "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670/application",
+  "note": "Posted 2026-12-21 (ashby); Remote, Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San Francisco / Vancouver / Denver / Toronto; $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Posted 2026-12-21 (hourly sweep 1221y, ashby board ashby); bay area; Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San ; pay $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Source: hourly 1221y.",
+  "id": "baa94d7fd6d5",
+  "added": "2026-12-22T01:01:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Karoo Health",
+  "title": "Senior Software Engineer - Technical Lead",
+  "url": "https://builtin.com/job/senior-software-engineer-technical-lead/13828715",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (employer site); remote, Remote (US; listed USA / Denver, CO); pay not stated. Posted 2026-12-22 (Built In hourly 1221y); remote US; pay not stated; cardiovascular value-based care. Karoo's own site has no careers page, so apply from the Built In listing. Source: hourly 1221y.",
+  "id": "8b6f8dd8b151",
+  "added": "2026-12-22T01:01:26Z",
   "sent": []
  }
 ]
