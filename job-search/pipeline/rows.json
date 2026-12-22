@@ -80084,5 +80084,53 @@
   "id": "e238dc359c05",
   "added": "2026-12-22T20:28:19Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Whatnot",
+  "title": "Engineering Manager, Buyer Growth",
+  "url": "https://jobs.ashbyhq.com/whatnot/e4685b63-8927-4ef7-bf2c-cbc61e69b374",
+  "apply_url": "https://jobs.ashbyhq.com/whatnot/e4685b63-8927-4ef7-bf2c-cbc61e69b374/application",
+  "note": "Posted 2026-12-21 (ashby); San Francisco, CA / New York, NY / Seattle, WA (posting: work from home or a hub office; must live within commuting distance of a hub; no office-day count); $246.5K - $290K + equity. Employer date 2026-12-21 (JSON-LD datePosted on the Ashby posting page, read today). Leads the backend / web / mobile engineers of the Buyer Growth product team (acquisition, activation and early-retention features; product engineering, not marketing). Getro (Redpoint board) first showed it 2026-12-22 12:54Z. Whatnot's Ashby board is in boards.json 'ashby_hosted' only (its posting API answers 404), so the hourly sweep never reads it. Whatnot: 1 applied + 1 listed (EM Applied AI). Source: vc lane 2026-12-22.",
+  "id": "34db17b1d9af",
+  "added": "2026-12-22T20:37:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Otter.ai",
+  "title": "Group Product Manager (Team Growth & Collaboration)",
+  "url": "https://job-boards.greenhouse.io/otterai/jobs/8240888003",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (Getro first seen 12:46Z) (greenhouse); San Francisco, CA / Mountain View, CA (Getro: on-site; the description states no office-day count); $235,000 - $250,000. date unconfirmed (source re-dates): Getro (Spectrum Equity / GGV / Duke boards) first showed it 2026-12-22 12:46Z; Greenhouse job id 8240888003 sits among ids first published 2026-12-21 in the main session's saved sweeps, so it is probably a 12-21 posting. Asks 8+ years of product management. Product area: sharing, invitations and team activation in the Otter app (product-led growth loops, not marketing). Otter.ai: 3 applied. Source: vc lane 2026-12-22.",
+  "id": "1f11e25ecc64",
+  "added": "2026-12-22T20:37:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Tempus",
+  "title": "Sr. Data Architect",
+  "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Sr-Data-Architect_JR202601382",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (source: Getro first seen 13:14Z) (workday); Redwood City, CA / New York, NY / Chicago, IL (Getro: on-site; posting not read - no Workday requests this round); not stated by the source. Workday row for the main session's bot. Date unconfirmed (source re-dates): Getro (Lightbank / Revolution boards) first showed it 2026-12-22 13:14Z with consecutive new reqs JR202601382-JR202601387, so it is probably a 12-21/22 posting. Data architecture for Tempus's AI / precision-medicine data platform (an engineering role, not a biology / clinical one). Getro shows no description: years asked and office days not checked. Tempus: 4 applied. Source: vc lane 2026-12-22.",
+  "id": "55cf18934bd0",
+  "added": "2026-12-22T20:37:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Zoom",
+  "title": "Senior Data Engineer (Online Data)",
+  "url": "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Senior-Data-Engineer--Online-Data-_R19909-2",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (source: Getro first seen 13:31Z) (workday); San Jose, CA (Getro: on-site; posting not read - no Workday requests this round); not stated by the source. Workday row for the main session's bot (no Workday requests from lanes this round). Date unconfirmed (source re-dates): Getro (Maven / Emergence boards) first showed it 2026-12-22 13:31Z in a batch of six new Zoom reqs R19909-R19915 (Zoom's 12-10 posting was R19869), so it is probably a 12-20.12-22 posting; the '-2' suffix marks a second opening of req R19909. Getro shows no description: years asked and office days not checked. Zoom: 2 applied + 1 listed. Source: vc lane 2026-12-22.",
+  "id": "36e8ef8b3f37",
+  "added": "2026-12-22T20:37:56Z",
+  "sent": []
  }
 ]

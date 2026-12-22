@@ -16027,12 +16027,14 @@
    "dates": [
     "2026-10-01",
     "2026-10-10",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-22"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Data Engineer",
-    "Engineering Director, Infrastructure"
+    "Engineering Director, Infrastructure",
+    "Group Product Manager (Team Growth & Collaboration)"
    ],
    "status": "rejected 2026-10-10; again 2026-10-20 (Data Engineer)"
   },

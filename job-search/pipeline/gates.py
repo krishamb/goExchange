@@ -173,7 +173,7 @@ def same_company(x, k1, k2, slug="", variants=None):   # 2026-12-15 (vc lane): c
 
 # 2026-12-12 (Dice lane report): a posting URL is compared without tracking parameters but WITH the query parameters that
 # identify the job, so explore.jobs.netflix.net/careers/job?pid=... links (and ?gh_jid= / ?jobId= ones) are not all one posting.
-_JOBQ = re.compile(r"(?:^|&)((?:pid|gh_jid|ashby_jid|lever_jid|jobid|job_id|jid|jk|reqid|req_id|requisitionid|opportunityid|id)=[^&#]+)", re.I)   # 2026-12-17: + opportunityid (UKG UltiPro boards keep every job at one path); 2026-12-21: + ashby_jid / lever_jid (company sites that embed Ashby or Lever keep every job at one path, e.g. candex.com/site/careers?ashby_jid=...)
+_JOBQ = re.compile(r"(?:^|&)((?:pid|gh_jid|gem_jid|ashby_jid|lever_jid|jobid|job_id|jid|jk|reqid|req_id|requisitionid|opportunityid|id)=[^&#]+)", re.I)   # 2026-12-17: + opportunityid (UKG UltiPro boards keep every job at one path); 2026-12-21: + ashby_jid / lever_jid (company sites that embed Ashby or Lever keep every job at one path, e.g. candex.com/site/careers?ashby_jid=...)
 def _ukey(u, strip_app=False):
     base, _, q = (u or "").strip().partition("?")
     base = base.rstrip("/").lower()
