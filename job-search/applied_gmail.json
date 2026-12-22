@@ -4802,9 +4802,10 @@
     "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director",
     "Product Manager (Payments) SVP, New York",
     "Agentic Platform Engineering Lead",
-    "Head of Retail and Wealth Risk Technology, MD (C16)"
+    "Head of Retail and Wealth Risk Technology, MD (C16)",
+    "AI Digital Senior Product Lead, Global Services - Senior Vice President"
    ],
-   "count": 8
+   "count": 9
   },
   "citizant": {
    "name": "Citizant",
@@ -35754,6 +35755,17 @@
    "roles": [
     "Principal Software Engineer - Warehouse Automation Software Integration & Digital Twin"
    ]
+  },
+  "genbioai": {
+   "name": "GenBio AI",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Engineering"
+   ],
+   "note": " Lever confirmation 2026-12-22 08:09Z (auto page)."
   }
  }
 }

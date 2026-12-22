@@ -1256,6 +1256,20 @@ async def auth_state(page, secs=30):
         except Exception: pass
         await page.wait_for_timeout(800)
     return "unknown"
+async def click_resend_verification(page):
+    """2026-12-22: after a refused sign-in on an account still awaiting email verification, Workday offers a 'Resend Account
+    Verification' button / link next to the error. Click it once (it only re-sends the site's own email to the account's
+    address). True when something was clicked."""
+    try:
+        for loc in (page.locator('[data-automation-id*="esend" i]:visible'),
+                    page.get_by_role("button", name=re.compile(r"resend|send (a )?(new )?verification", re.I)),
+                    page.get_by_role("link", name=re.compile(r"resend|send (a )?(new )?verification", re.I)),
+                    page.locator("button:visible, a:visible, [role=button]:visible").filter(has_text=re.compile(r"resend\s+(account\s+)?verification|resend (the )?(verification )?email", re.I))):
+            if await loc.count():
+                await loc.first.click(timeout=8000); await page.wait_for_timeout(3000); return True
+    except Exception:
+        pass
+    return False
 async def open_email_signin(page, want="password"):
     """Social chooser (Apple / Google / 'Sign in with email'): click 'Sign in with email' until the email form is showing.
     A click right after the page renders can land before Workday's handlers are attached, so it is retried (3 tries)."""
@@ -1327,7 +1341,18 @@ async def auth(page, job, s):
         if r == "noform": return "ok" if await auth_state(page, 10) == "in" else "fail"
         if r is False and known.get("unverified") is True:   # 2026-11-03: an earlier run created this account and never followed its email link - ask the relay for it once more (no lockout risk: nothing else is tried); a second refusal marks the login failed
             known["unverified"] = "asked"; s["tenants"][ten] = known; save_secret(s)
-            log(job, "sign-in refused for an account still awaiting email verification: asking for the link"); return "verify"
+            _rs = await click_resend_verification(page)
+            if _rs: known["resent"] = int(time.time()); s["tenants"][ten] = known; save_secret(s)
+            log(job, "sign-in refused for an account still awaiting email verification: " + ("clicked 'Resend Account Verification'; " if _rs else "") + "asking for the link"); return "verify"
+        if r is False and known.get("unverified") == "asked" and not known.get("resent"):
+            # 2026-12-22 (applicant: "Create an account automatically"): 8 sites (Thomson Reuters, BMO, Verizon, Workiva, Circle, CCC,
+            # Booking, Workday) created the Gmail account but never sent the verification email; ask the site to resend it once, then
+            # relay the link from Gmail. Only the account's own email gets the mail; nothing else is tried (no lockout risk).
+            _rs = await click_resend_verification(page)
+            known["resent"] = int(time.time()); s["tenants"][ten] = known; save_secret(s)
+            if _rs:
+                log(job, "sign-in refused (account awaiting email verification): clicked 'Resend Account Verification'; asking for the link"); return "verify"
+            log(job, "sign-in refused (account awaiting email verification) and the site shows no resend control")
         if r is True and known.get("unverified"): known.pop("unverified", None); s["tenants"][ten] = known; save_secret(s)
         if r is False: known["failed"] = int(time.time()); s["tenants"][ten] = known; save_secret(s)
         return "ok" if r else ("blocked" if r is None else "fail")
@@ -1477,12 +1502,15 @@ async def run_one(ctx, item, s):
     # (he lives in Santa Clara); for NYC / LA hybrid roles he does not live there yet, so the answer is No (10-15 BigCommerce)
     _lives_there = item.get("where") in ("remote", "bay", "bay-hybrid", "bay-onsite") or bool(re.search(r"\bremote\b|san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland|foster city|cupertino|milpitas|fremont", str(item.get("loc") or ""), re.I))
     G["JOB_CHOICE_RULES"].append((r"(confirm|do) you live in the city/state/country in which this position is located", ["Yes", "yes"] if _lives_there else ["No", "no"]))
-    _nyla = item.get("where") in ("ny-hybrid", "ny-remote", "la-hybrid") or bool(re.search(r"new york|\bnyc\b|los angeles", item.get("loc", "") or "", re.I))
-    _bayj = item.get("where") in ("bay", "bay-hybrid", "bay-onsite") or bool(re.search(r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland|fremont|cupertino|milpitas|foster city|burlingame|emeryville|berkeley|pleasanton|san ramon", item.get("loc", "") or "", re.I))
+    _nyla = item.get("where") in ("ny", "nj", "ny-hybrid", "ny-remote", "la-hybrid") or bool(re.search(r"new york|\bnyc\b|los angeles|new jersey|jersey city|hoboken|newark, nj|princeton, nj|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|, ?nj\b", item.get("loc", "") or "", re.I))   # 2026-12-22: New Jersey senior roles = NYC area (relocates to NYC, commutes)
+    _bayj = item.get("where") in ("bay", "bay-hybrid", "bay-onsite") or bool(re.search(r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland|fremont|cupertino|milpitas|foster city|burlingame|emeryville|berkeley(?! heights)|pleasanton|san ramon", item.get("loc", "") or "", re.I))
     if not _nyla and not _bayj:   # applicant lives in the SF Bay Area and relocates only for NYC / LA hybrid roles (Coca-Cola 2026-10-16: generic "willing to relocate?" had answered Yes)
         G["JOB_CHOICE_RULES"].append((r"^(?!.*\b(able to|can|could) work (in|from|at) the location (listed|for this role|in (this|the) (job )?posting)).*relocat(?!ion (assistance|package|support|reimbursement))", ["No", "no", "No, I am not willing to relocate", "I am not willing to relocate", "Not interested in relocating"]))   # Exol 10-26: "able to work from the location listed ..., or willing to relocate?" on a remote role is Yes (CHOICE_RULES), not a relocation No
     elif _nyla and not _bayj:   # an NYC / LA hybrid role he would relocate for (T-Mobile 10-16 options: Local / Statewide / Nationwide / Anywhere / Not interested)
         G["JOB_CHOICE_RULES"].append((r"^are you interested in relocating\??( if so,? where\??)?$", ["Nationwide", "Yes"]))
+        # 2026-12-22 (Fiserv NJ): "Are you currently within commuting distance ...? If you are not ..., are you willing to relocate?"
+        # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - he relocates to NYC
+        G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,160}willing to relocate|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))
     G["JOB_TEXT_RULES"] = []
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):

@@ -1692,3 +1692,34 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-22 ~08:18Z (applicant): "NJ is fine as long as senior level Roles" -> New Jersey counts like New York for Senior / Staff /
   Principal / Lead / Manager / leadership titles (the title rules already require senior level). tools/apply.py location_block no
   longer refuses New Jersey (the Workday bot loads the same guard); harvest.py loc_ok treats NJ hybrid like NY hybrid.
+
+- 2026-12-22 ~08:35Z (applicant): "Apply to as much as possible autonomously without me clicking apply. Create an account
+  automatically. Fill up all the questions like Employment info filling only hyperion AI for e.g. I am not referred by anyone.
+  I do not need sponsership. I am an US Citizen".
+  * Employment info = Hyperion AI only: current / most recent employer answers "Hyperion AI (CTO & Technical Co-Founder,
+    2023-2026)" (tools/apply.py; profile org and the Workday Work Experience entry were already Hyperion AI).
+  * Not referred: referral questions answer No / referrer name N/A (already the bots' rules; Citi's "referral of a Senior
+    Commercial Person" also answered No at review).
+  * US citizen, no sponsorship (standing). New shared choice rule: "I am one of the following:" (U.S. citizen / Permanent
+    resident / U.S. national / ...) -> U.S. citizen (Federal Reserve's form).
+  * Create accounts automatically: the Workday bot already creates accounts (Gmail). New: for an account stuck unverified it
+    clicks the site's 'Resend Account Verification' control once and relays the link from Gmail. Result tonight: Thomson Reuters,
+    BMO and Verizon show no resend control (Thomson Reuters only says "wrong email or password or locked") and no verification
+    email from them (or from Workiva, Circle, CCC, Booking, Workday) has ever reached the Gmail inbox; their roles stay on
+    Apply Myself ("check Gmail spam for the verification email, or use the site's 'Forgot password'"). The bots still never
+    reset or change a password.
+  * Ashby / Lever still only through the applicant's Chrome auto page (Ashby marks cloud submissions as spam): one Start
+    press runs the whole queue.
+  * New Jersey senior roles count as NYC-area in the bots' relocation answers (apply.py _nyla / apply_workday.py _nyla; he
+    relocates to NYC and commutes); "Berkeley Heights" no longer reads as Berkeley, CA. Workday "commuting distance ... willing to
+    relocate?" -> "Yes, I am willing to relocate." for NY / NJ roles.
+  * STRICT5 (harvest.py) also matches "in person in NYC, five days a week" and "work in-person in New York City, 5 days a week";
+    "four to five days a week" stays in (not strictly 5).
+  * Offline NY re-screen of tonight's saved data (rsnj1222b): 7 New York Ashby roles added (Artemis Staff + Senior SWE, Tabs
+    Revenue Engineer, Twenty Staff PM, Suno PM Visuals/Video, Hera SWE Foundations + Insurance Architect) -> auto page
+    ASHBY_AUTO_2026-12-22_0833Z; out: Parambil + Blossom Health x3 (5 days a week in person), Narrative x5 (product marketing /
+    domain-expert deployment roles), Gorgias + Radar (marketing), Modal Lead Platform (reliability / SRE), Codes Health Senior
+    Platform (DevOps). Zero Hash EM (crypto infra, NY non-leadership at a financial firm) stays out.
+  * Fiserv Director Enterprise Architecture (Berkeley Heights NJ / remote NJ) restored (NJ senior); the Workday bot filled it and
+    saved a draft but stopped on Fiserv's client-disclosure question ("ever employed by a Fiserv / First Data client?"), which
+    stays the applicant's (as for the other Fiserv roles).

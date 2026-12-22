@@ -65128,11 +65128,11 @@
   "title": "Director Enterprise Architecture & Platform Modernization",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Principal-Engineer--DNA-Platforms_R-10403050-1",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (workday); remote (US) (Berkeley Heights, New Jersey / Remote, New Jersey / Remote, Texas / Remote, Georgia / 4 Lo); up to $293K.  Source: Workday search wd1215b (22:12Z). Queued for the Workday bot after the 23:12Z pause (batch 1215e).",
+  "note": "Posted 2026-12-15 (workday); remote (US) (Berkeley Heights, New Jersey / Remote, New Jersey / Remote, Texas / Remote, Georgia / 4 Lo); up to $293K.  Source: Workday search wd1215b (22:12Z). Queued for the Workday bot after the 23:12Z pause (batch 1215e). | 2026-12-22T08:32:53Z restored: New Jersey senior role (Berkeley Heights office / remote NJ) is in scope (applicant 2026-12-22 ~08:15Z: \"NJ is fine as long as senior level Roles\"); Workday bot run wd_batch_1222f.",
   "id": "f35b86100e41",
   "added": "2026-12-15T22:30:49Z",
   "sent": [],
-  "dropped": "Fiserv's posting limits remote to New Jersey, Texas, Georgia and other states, not California (Workday bot check 2026-12-15)"
+  "dropped": null
  },
  {
   "route": "apply_myself",
@@ -67323,7 +67323,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "2026-12-22T09:11:46Z job closed (Workday bot run wd_batch_1222g: 'job closed')"
  },
  {
   "route": "apply_myself",
@@ -77703,7 +77704,8 @@
   "added": "2026-12-21T19:35:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "2026-12-22T09:11:46Z job closed (Workday bot run wd_batch_1222g: 'job closed')"
  },
  {
   "route": "bot_hold",
@@ -79432,6 +79434,102 @@
   "note": "Posted 2026-12-15 (applicantpro); Remote, Remote, US (fully remote; Santa Clara, CA-area candidates preferred); $171,000 - $285,000 per year (base salary). Employer posting (ApplicantPro / isolved, SinWaves, Inc. dba LYT): datePosted 2026-12-15, Full Time, workplace 'Fully remote', US. Top engineering leader reporting to the CEO; runs the SaaS engineering org (cloud/DevOps, IoT, backend, frontend, data) for LYT's AI/ML transit-signal-priority platform; 10+ yrs incl. 5+ in engineering leadership at a B2B/B2G SaaS company. VP pay max $285K >= $250K. LinkedIn lead li1222a (li_id 4504039906). Gate ok. Source: LinkedIn li1222a resolved.",
   "id": "77246fbeb1f5",
   "added": "2026-12-22T08:13:44Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "artemis",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/artemis/70056849-6c76-4556-87b4-a8180080df18",
+  "apply_url": "https://jobs.ashbyhq.com/artemis/70056849-6c76-4556-87b4-a8180080df18/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "74aaa38a7b13",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "artemis",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.ashbyhq.com/artemis/fde70b17-ca62-44ad-8efc-25ca05b2da8e",
+  "apply_url": "https://jobs.ashbyhq.com/artemis/fde70b17-ca62-44ad-8efc-25ca05b2da8e/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; pay not stated.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "9ea30ed2bf72",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Tabs",
+  "title": "Revenue Engineer",
+  "url": "https://jobs.ashbyhq.com/Tabs/71d09496-d54b-463e-83e7-b550a71df996",
+  "apply_url": "https://jobs.ashbyhq.com/Tabs/71d09496-d54b-463e-83e7-b550a71df996/application",
+  "note": "Posted 2026-12-18 (ashby); location as posted; $160K \u2013 $230K \u2022 Offers Equity.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "c6262cc8a5a3",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "twenty",
+  "title": "Staff Product Manager",
+  "url": "https://jobs.ashbyhq.com/twenty/eb81a345-73ea-4f91-9918-8579b0e535df",
+  "apply_url": "https://jobs.ashbyhq.com/twenty/eb81a345-73ea-4f91-9918-8579b0e535df/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $184K \u2013 $389K \u2022 Multiple Ranges.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "22f44fe59f1f",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "suno",
+  "title": "Product Manager, Visuals / Video",
+  "url": "https://jobs.ashbyhq.com/suno/1735f9af-fbce-4f6c-9fbe-ac42eca09009",
+  "apply_url": "https://jobs.ashbyhq.com/suno/1735f9af-fbce-4f6c-9fbe-ac42eca09009/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $250K \u2013 $330K.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "af4ef51bcb24",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "hellohera",
+  "title": "Software Engineer, Foundations",
+  "url": "https://jobs.ashbyhq.com/hellohera/b4ec72cb-8bfe-4748-9648-2cc4ae9f8b6f",
+  "apply_url": "https://jobs.ashbyhq.com/hellohera/b4ec72cb-8bfe-4748-9648-2cc4ae9f8b6f/application",
+  "note": "Posted 2026-12-17 (ashby); location as posted; $200K \u2013 $250K \u2022 Offers Equity.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "13092e0b9254",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "hellohera",
+  "title": "Insurance Architect",
+  "url": "https://jobs.ashbyhq.com/hellohera/848b435c-5f4e-40c4-ab76-37e61054a016",
+  "apply_url": "https://jobs.ashbyhq.com/hellohera/848b435c-5f4e-40c4-ab76-37e61054a016/application",
+  "note": "Posted 2026-12-16 (ashby); location as posted; $150K \u2013 $210K \u2022 Offers Equity.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
+  "id": "deb9eebcc2b8",
+  "added": "2026-12-22T08:31:15Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "earthforce",
+  "title": "VP, Engineering",
+  "url": "https://jobs.ashbyhq.com/earthforce/a57a9785-abfc-4e6c-b0d6-338973b3a128",
+  "apply_url": "https://jobs.ashbyhq.com/earthforce/a57a9785-abfc-4e6c-b0d6-338973b3a128/application",
+  "note": "Posted 2026-12-21 (ashby); location as posted; pay not stated.  Source: hourly a1222g (Ashby/Lever, 1 AM PT).",
+  "id": "0ed45b8284b0",
+  "added": "2026-12-22T09:00:56Z",
   "sent": []
  }
 ]
