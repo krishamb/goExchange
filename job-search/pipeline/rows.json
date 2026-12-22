@@ -78879,5 +78879,17 @@
   "id": "8b6f8dd8b151",
   "added": "2026-12-22T01:01:26Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Elastic",
+  "title": "Senior AI Platform Engineer, RevTech Engineering",
+  "url": "https://job-boards.greenhouse.io/elastic/jobs/8486320",
+  "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8486320",
+  "note": "Posted 2026-12-21 (greenhouse); remote, United States (remote; team distributed across time zones); $133.1K-$210.6K. Posted 2026-12-21 (Greenhouse board elastic, read hfront1221n; Built In lead 1221y says Remote, $133,100-$210,600); asks 6+ years backend/platform; AI agent platform (MCP, sandboxed execution) for RevTech. The sweep's location rule dropped it (posting says only 'United States'); kept by hand as remote. Greenhouse (bot). Source: Elastic front read 1221n.",
+  "id": "f3be0f2d6232",
+  "added": "2026-12-22T01:22:34Z",
+  "sent": []
  }
 ]
