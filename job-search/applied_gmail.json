@@ -24365,7 +24365,12 @@
     "Director, Engineering \u2013 Monetization (Agent & Broker)",
     "Principal Product Manager, Rental Listings"
    ],
-   "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)"
+   "note": "Workday confirmations 2026-10-21 00:20Z/00:22Z (wdats lane)",
+   "rejected_roles": [
+    "Senior Product Manager, Onboarding & Activation"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Senior Product Manager, Onboarding & Activation, P751746; Workday email)"
   },
   "zip": {
    "name": "Zip",

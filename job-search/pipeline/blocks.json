@@ -3,16 +3,16 @@
   "t": 1797974091.2612188
  },
  "remotive.com_last": {
-  "at_ts": 1797955234.185197
+  "at_ts": 1797976871.2492297
  },
  "jobicy.com_last": {
   "at_ts": 1797969665.2661097
  },
  "myworkdayjobs.com": {
-  "until": 1797972792.6184828,
+  "until": 1797980450.3395433,
   "code": 429,
-  "at": "2026-12-22T19:53:12Z",
-  "host": "phreesia.wd1.myworkdayjobs.com - first request after the 18:52Z pause (fourth 429 in a row: 16:47Z, 17:47Z, 18:52Z, 19:53Z)"
+  "at": "2026-12-22T22:00:50Z",
+  "host": "phreesia.wd1.myworkdayjobs.com - one request at 22:00Z, 2 h after the last refusal (fifth 429 today: 16:47Z, 17:47Z, 18:52Z, 19:53Z, 22:00Z)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797955244.098026
+  "at_ts": 1797976878.2915933
  },
  "li_last": {
   "t": 1797925593.656551
