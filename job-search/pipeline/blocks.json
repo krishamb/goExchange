@@ -9,10 +9,10 @@
   "at_ts": 1797958851.0857816
  },
  "myworkdayjobs.com": {
-  "until": 1797969173.2483184,
+  "until": 1797972792.6184828,
   "code": 429,
-  "at": "2026-12-22T18:52:53Z",
-  "host": "target.wd5.myworkdayjobs.com - first request after the 17:47Z pause (third 429 in a row today: 16:47Z, 17:47Z, 18:52Z)"
+  "at": "2026-12-22T19:53:12Z",
+  "host": "phreesia.wd1.myworkdayjobs.com - first request after the 18:52Z pause (fourth 429 in a row: 16:47Z, 17:47Z, 18:52Z, 19:53Z)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
