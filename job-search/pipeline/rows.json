@@ -78929,13 +78929,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "greenhouse",
   "company": "Flowcode",
   "title": "Staff Product Manager",
   "url": "https://job-boards.greenhouse.io/flowcode/jobs/4766264005",
   "apply_url": "https://job-boards.greenhouse.io/flowcode/jobs/4766264005",
-  "note": "Posted 2026-12-21 (greenhouse); New York, Hybrid; $200-$240k. Posted 2026-12-21 (Greenhouse board flowcode, named read hfront1222a; Built In lead 1221z); new york hybrid; New York, Hybrid; pay $200-$240k. Greenhouse (bot). Source: Built In 1221z -> Greenhouse named read.",
+  "note": "Posted 2026-12-21 (greenhouse); New York, Hybrid; $200-$240k. Posted 2026-12-21 (Greenhouse board flowcode, named read hfront1222a; Built In lead 1221z); new york hybrid; New York, Hybrid; pay $200-$240k. Greenhouse (bot). Source: Built In 1221z -> Greenhouse named read. | 2026-12-22T02:03:01Z: Greenhouse bot did not submit: required essay 'Describe one piece of product work you built with an AI tool in the last six months (a spec, a research synthesis, a prototype, or an analysis)' - yours to write. Apply on the Greenhouse page.",
   "id": "f680ac2cb7f8",
   "added": "2026-12-22T02:00:38Z",
   "sent": []
