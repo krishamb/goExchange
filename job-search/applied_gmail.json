@@ -25572,14 +25572,16 @@
     "2026-10-29",
     "2026-11-04",
     "2026-12-06",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-22"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Senior Director, Software Engineering - Contract Intelligence",
     "Staff Software Engineer - Cloud Services",
     "Staff Data Engineer",
-    "Product Manager, Procurement Integrations"
+    "Product Manager, Procurement Integrations",
+    "Staff Software Engineer - Procurement Integrations"
    ]
   },
   "payjoy": {
@@ -35771,6 +35773,16 @@
     "Director, Engineering"
    ],
    "note": " Lever confirmation 2026-12-22 08:09Z (auto page)."
+  },
+  "sevenstarling": {
+   "name": "Seven Starling",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Engineer"
+   ]
   }
  }
 }

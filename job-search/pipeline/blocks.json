@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1797925720.6750982
+  "t": 1797933943.5290926
  },
  "remotive.com_last": {
-  "at_ts": 1797908166.5484564
+  "at_ts": 1797933550.415283
  },
  "jobicy.com_last": {
-  "at_ts": 1797919277.3571448
+  "at_ts": 1797933555.250638
  },
  "myworkdayjobs.com": {
   "until": 1797919154.4059966,
@@ -26,7 +26,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1797908202.7264984
+  "at_ts": 1797933613.2004588
  },
  "li_last": {
   "t": 1797925593.656551
@@ -1655,10 +1655,11 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 2,
-  "read": 33,
+  "i": 12,
+  "read": 30,
   "of": 2095,
-  "at": "2026-12-22T07:48:40Z"
+  "at": "2026-12-22T10:05:43Z",
+  "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1828,10 +1829,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 52,
+  "i": 12,
   "read": 20,
   "of": 60,
-  "at": "2026-12-22T07:48:40Z"
+  "at": "2026-12-22T10:05:43Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1797869229.1235938,
