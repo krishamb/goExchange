@@ -516,14 +516,16 @@
     "2026-09-29",
     "2026-10-16",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-21"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Machine Learning Engineering Manager, Credit & Underwriting",
     "Staff Machine Learning Engineer, Financial Products",
     "Senior Platform Engineer - Container Services",
-    "Staff Engineer - Data Foundations"
+    "Staff Engineer - Data Foundations",
+    "Senior Product Manager, Uplift"
    ],
    "status": "rejected 2026-10-23 (Machine Learning Engineering Manager, Credit & Underwriting; Staff Machine Learning Engineer, Financial Products); rejected 2026-12-08 (Staff Engineer - Data Foundations): Adyen email 9:15 AM PT: not moving forward",
    "rejected": true
@@ -35729,6 +35731,16 @@
    "count": 1,
    "roles": [
     "VP, AI Enablement \u2013 AI-Native Transformation"
+   ]
+  },
+  "avalara": {
+   "name": "Avalara",
+   "dates": [
+    "2026-12-21"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Architect - Enterprise AI"
    ]
   }
  }
