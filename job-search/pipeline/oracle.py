@@ -29,6 +29,9 @@ def save_block(key, val):
 FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # 2026-12-18: same as harvest.py loc_ok (applicant: Florida in any work mode)
 # 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
 FLORIDA_OK = False
+# 2026-12-22: a 'Remote' workplace type that the posting text contradicts (Ford Director of Product: 'This position is hybrid with a
+# requirement to be onsite in Dearborn, MI four or more days per week. #LI-Hybrid') is not remote (rule: no 'remote' label the posting contradicts)
+CONTRA = re.compile(r"#LI-(?:hybrid|onsite)\b|\b(?:this|the) (?:position|role|job) is (?:a )?(?:hybrid|on-?site|in[- ]office)\b|requirement to be (?:on-?site|in (?:the )?office)|required to (?:work|be) (?:on-?site|in (?:the )?office) (?:at least )?(?:\d|one|two|three|four|five)", re.I)
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD", "STRICT5"):
@@ -78,7 +81,7 @@ for t in TEN:
                 sec = " / ".join(s.get("Name") or "" for s in (r.get("secondaryLocations") or []))
                 locs = " / ".join(filter(None, [r.get("PrimaryLocation") or "", sec, wl]))
                 wt = (r.get("WorkplaceTypeCode") or x.get("WorkplaceTypeCode") or r.get("WorkplaceType") or "").upper()
-                remote = "REMOTE" in wt or bool(re.search(r"\b(fully remote|remote[- ]first|this (role|position) (is|can be) (fully )?remote|remote within the (us|united states)|100% telecommut\w*|fully telecommut\w*|telecommut\w* (is )?permitted from any (us|u\.s\.) location|work from anywhere in the (us|united states))\b", body, re.I))
+                remote = ("REMOTE" in wt and not CONTRA.search(body)) or bool(re.search(r"\b(fully remote|remote[- ]first|this (role|position) (is|can be) (fully )?remote|remote within the (us|united states)|100% telecommut\w*|fully telecommut\w*|telecommut\w* (is )?permitted from any (us|u\.s\.) location|work from anywhere in the (us|united states))\b", body, re.I))
                 us = (r.get("PrimaryLocationCountry") or "") == "US" or bool(ns["USOK"].search(locs))
                 bay = ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I))
                 if bay and not ("HYBRID" in wt and not ns["BAY"].search(r.get("PrimaryLocation") or "")): place = "SF Bay Area"
