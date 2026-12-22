@@ -1642,3 +1642,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   wait for description reads after the pause). Signature Aviation (new Oracle site hdbt / CX_1) ends with a typed Full Name
   signature -> Apply Myself; Gigawatt AI is on Rippling (api.rippling.com board read) -> Apply Myself. LinkedIn guest search
   waits for its 24 h spacing (~07:45Z).
+- 2026-12-22 ~05:50Z (applicant, answering "For Florida roles, should the bot answer 'Yes' to willingness to relocate, instead
+  of following your NYC-only relocation fact?"): "Keep NYC only". Relocation questions keep the saved fact: willing to relocate
+  to New York City only; Florida (and every other place) -> No. Florida roles stay in scope for applying (2026-12-17 rule:
+  Florida any mode except Global Settlement); only the relocation answer is unchanged.
