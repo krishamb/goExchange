@@ -9,10 +9,10 @@
   "at_ts": 1797958851.0857816
  },
  "myworkdayjobs.com": {
-  "until": 1797965277.3390694,
+  "until": 1797969173.2483184,
   "code": 429,
-  "at": "2026-12-22T17:47:57Z",
-  "host": "target.wd5.myworkdayjobs.com (and phreesia.wd1) - detail check right after the 16:47Z pause ended"
+  "at": "2026-12-22T18:52:53Z",
+  "host": "target.wd5.myworkdayjobs.com - first request after the 17:47Z pause (third 429 in a row today: 16:47Z, 17:47Z, 18:52Z)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797926637.6212156,
+  "until": 1797970038.6157987,
   "code": 429,
-  "at": "2026-12-22T07:03:57Z",
-  "note": "leadA lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/raydar (one-hour pause)"
+  "at": "2026-12-22T19:07:18Z",
+  "why": "AppGate job list (widget API) - one request"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,

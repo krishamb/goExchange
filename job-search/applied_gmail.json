@@ -22592,7 +22592,12 @@
    "count": 1,
    "roles": [
     "Lead Software Engineer - Technical Track"
-   ]
+   ],
+   "rejected_roles": [
+    "Lead Software Engineer - Technical Track"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Lead Software Engineer - Technical Track)"
   },
   "unconventional": {
    "name": "Unconventional",
