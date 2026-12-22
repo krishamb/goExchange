@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797970038.6157987,
+  "until": 1797974375.8067448,
   "code": 429,
-  "at": "2026-12-22T19:07:18Z",
-  "why": "AppGate job list (widget API) - one request"
+  "at": "2026-12-22T20:19:35Z",
+  "note": "builtin lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/jiffyshirts?details=true (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -772,10 +772,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797889790.0257323,
+  "until": 1797973875.4204023,
   "code": 429,
-  "at": "2026-12-21T20:49:50Z",
-  "note": "g2 discovery lane 20261221c: 429 on https://www.tempus.com/careers (one-hour pause)"
+  "at": "2026-12-22T20:11:15Z",
+  "note": "builtin lane 20261222: 429 on https://www.tempus.com/robots.txt (one-hour pause)"
  },
  "www.r1rcm.com": {
   "until": 1797833612.3833141,
@@ -4997,5 +4997,11 @@
   "code": 406,
   "at": "2026-12-22T19:26:36Z",
   "note": "lead lane 20261222 (ff.py): 406 on https://careers.ssctech.com/widgets (one-hour pause) Phenom refineSearch"
+ },
+ "www.codeandtheory.com": {
+  "until": 1797974373.5884254,
+  "code": 429,
+  "at": "2026-12-22T20:19:33Z",
+  "note": "builtin lane 20261222: 429 on https://www.codeandtheory.com/robots.txt (one-hour pause)"
  }
 }

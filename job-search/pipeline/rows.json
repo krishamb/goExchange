@@ -80048,5 +80048,41 @@
   "id": "9be5dbe87ebd",
   "added": "2026-12-22T20:08:35Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Monstro",
+  "title": "Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/monstro/jobs/4562931009",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; pay not stated.  Source: Greenhouse named read (builtin lane finds, posted 2026-12-22).",
+  "id": "20522ca33299",
+  "added": "2026-12-22T20:17:50Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Monstro",
+  "title": "Senior Principal Product Manager",
+  "url": "https://job-boards.greenhouse.io/monstro/jobs/4562158009",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; $258,000 - $356,250.  Source: Greenhouse named read (builtin lane finds, posted 2026-12-22).",
+  "id": "f8a0d96eaaa2",
+  "added": "2026-12-22T20:17:50Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Underscore Marketing",
+  "title": "Engineering, Architecture & Intelligent Automation Leader",
+  "url": "https://job-boards.greenhouse.io/underscoremarketing/jobs/4562545009",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (greenhouse); location as posted; pay not stated.  Source: Greenhouse named read (builtin lane find, posted 2026-12-21).",
+  "id": "e238dc359c05",
+  "added": "2026-12-22T20:28:19Z",
+  "sent": []
  }
 ]
