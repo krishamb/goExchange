@@ -2605,7 +2605,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                     key=lab or name
                     val=None
                     for k,v in extra.items():
-                        if k.lower() in (name+" "+lab).lower(): val=v; break
+                        if k.lower() in (name+" "+lab).lower(): val=(profile_ref(v) if isinstance(v,str) and v.startswith("[profile:") else v); break   # 2026-12-22: a per-job text answer may name a profile field ("[profile:linkedin]") so contact details stay out of batch files; a missing key leaves the field unanswered
                     if val is None:
                         mw=re.search(r"why (are )?you(\'re| are)? ?(are )?(interested|excited)( in| about)? (working at|working for|joining|to join|to work at|to work for) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$|why (do )?you want to (work at|join) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$",re.sub(r"^in \d-\d sentences,? (describe |explain )?","",lab.strip(),flags=re.I),re.I)
                         if mw:
