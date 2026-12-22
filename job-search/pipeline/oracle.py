@@ -27,6 +27,8 @@ def save_block(key, val):
     except Exception: cur = {}
     cur[key] = val; BLOCKS[key] = val; (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # 2026-12-18: same as harvest.py loc_ok (applicant: Florida in any work mode)
+# 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
+FLORIDA_OK = False
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST"):
@@ -81,7 +83,8 @@ for t in TEN:
                 bay = ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I))
                 if bay and not ("HYBRID" in wt and not ns["BAY"].search(r.get("PrimaryLocation") or "")): place = "SF Bay Area"
                 elif remote and us: place = "remote (US)"
-                elif FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
+                elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I) and ns["NY_LEAD"].search(ti)): place = "New York (leadership)"   # 2026-12-22: same as workday.py (applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay"; 2026-12-22 "Only NYC, SF, Nothing else" + "Fully Remote")
+                elif FLORIDA_OK and FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
                 else: W("location: " + ("non-US" if not us else "on-site / hybrid outside the Bay Area")); continue
                 pm = pay_max(body)
                 if pm and pm < 180000: W("pay below floor"); continue

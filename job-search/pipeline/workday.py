@@ -31,6 +31,8 @@ def save_block(key, val):
 if NOW < float(BLOCKS.get(FAMILY, {}).get("until", 0)):
     raise SystemExit(f"workday: all tenants paused until {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(float(BLOCKS[FAMILY]['until'])))}")
 FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:,\s*FL\b)|(?-i:\bFL\s+\d{5}\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # 2026-12-18: same as harvest.py loc_ok (applicant: Florida in any work mode)
+# 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
+FLORIDA_OK = False
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD"):
@@ -114,7 +116,7 @@ for t in TEN:
             elif remote and (us or not ns["NONUS"].search(locs)): place = "remote (US)"
             elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I)
                   and ns["NY_LEAD"].search(ti)): place = "New York (leadership)"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - hybrid or on-site; a bank's plain "Vice President" on an IC title is not leadership
-            elif FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: "It is okay Apply to Florida based except GlobalSettlement"
+            elif FLORIDA_OK and FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: "It is okay Apply to Florida based except GlobalSettlement"
             else: W("location: " + ("non-US" if ns["NONUS"].search(locs) and not us else "on-site / hybrid outside the Bay Area")); continue
             pm = pay_max(body)
             if pm and pm < 180000: W("pay below floor"); continue

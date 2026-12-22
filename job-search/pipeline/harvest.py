@@ -70,12 +70,14 @@ EAST = re.compile(r"^\s*(maine|new hampshire|vermont|massachusetts|rhode island|
 # applicant 2026-12-16 ~11:50 PM PT: New York leadership roles count whether hybrid or on-site (CTO / CIO / Chief / Head of / VP of
 # Engineering-Technology-Product-AI / SVP / EVP / MD / ED / Director / Senior Director). A bank's plain "Vice President" on an IC title is not leadership.
 NY_LEAD = re.compile(r"\b(chief|cto|cio|ciso|cpo|head of|director|senior vice president|svp|evp|executive vice president|managing director|executive director|group manager|c1[5-9])\b|\b(vp|vice president)\s*(,|of|-|\u2013|:)?\s*(of\s+)?(engineering|technology|software|product|ai|artificial intelligence|data|platform|architecture|infrastructure|machine learning|ml)\b", re.I)
+# 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
+FLORIDA_OK = False
 def loc_ok(locs, remote, wp):
     s = " / ".join(l for l in locs if l)
     if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
     # 2026-12-17 ~6 PM PT applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Florida roles count in any
     # work mode (Global Settlement stays on the never-apply list).
-    if re.search(r"\bflorida\b|(?-i:,\s*FL\b)|(?-i:\bFL\s+\d{5}\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", s, re.I) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I):
+    if FLORIDA_OK and re.search(r"\bflorida\b|(?-i:,\s*FL\b)|(?-i:\bFL\s+\d{5}\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", s, re.I) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I):
         return True, "florida"
     w = (wp or "").lower().replace("-", "").replace(" ", "")
     # 2026-12-09 applicant: "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE ROLES NOW ON" (NY hybrid especially for

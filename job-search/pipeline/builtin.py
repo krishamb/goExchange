@@ -46,6 +46,8 @@ for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FR
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
 FLORIDA = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # same as harvest.py loc_ok (2026-12-18)
+# 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
+FLORIDA_OK = False
 def get(u):
     h = urllib.parse.urlsplit(u).hostname
     if h in REFUSED or time.time() < float(BLOCKS.get(h, {}).get("until", 0)): return None
@@ -118,7 +120,7 @@ for c in cards.values():
     ny_hybrid = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I)
                      and (c.get("wp") == "Hybrid" or re.search(r"\bhybrid (schedule|work|model|role|position|environment|arrangement)\b|\b[1-4] days (a|per) week in (the |our )?office", txt(jp.get("description")), re.I)))
     ny_lead = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I) and ns["NY_LEAD"].search(jp.get("title") or t))   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" (on-site too)
-    florida = bool(FLORIDA.search(s)) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I)   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
+    florida = FLORIDA_OK and bool(FLORIDA.search(s)) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I)   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
     if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead and not florida: W("location: on-site / hybrid outside the Bay Area, New York and Florida"); continue
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):

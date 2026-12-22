@@ -1646,3 +1646,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   of following your NYC-only relocation fact?"): "Keep NYC only". Relocation questions keep the saved fact: willing to relocate
   to New York City only; Florida (and every other place) -> No. Florida roles stay in scope for applying (2026-12-17 rule:
   Florida any mode except Global Settlement); only the relocation answer is unchanged.
+- 2026-12-22 ~05:52Z (applicant): "Only NYC, SF, Nothing else" then "Fully Remote ofcourse" -> LOCATION = remote US (not limited to
+  named states that exclude California), the SF Bay Area in any mode, and New York City (hybrid for senior roles at non-financial
+  companies; leadership titles in any mode, as before). FLORIDA IS OUT again (reverses the 2026-12-17 rule): harvest.py, workday.py,
+  oracle.py, sr.py and builtin.py carry FLORIDA_OK = False (set True only if the applicant restores Florida). 22 unapplied
+  Florida-only rows dropped (Florida Blue x2, ServiceNow West Palm Beach x2, Disney Orlando/Celebration x2, Lennar x2, BNY Lake Mary,
+  Hertz Estero, DTCC Tampa, JPMorgan Tampa, CVS state-limited remote x2, ModMed, foundationhealth, simPRO, CAE, ThreatLocker,
+  Iron Forge, Verizon / USAA (on-site lists without NY leadership or SF)). oracle.py and sr.py now also keep New York LEADERSHIP
+  roles (workday.py already did). Relocation answers stay NYC-only (05:50Z "Keep NYC only").
+- 2026-12-22 05:48Z: the applicant said tonight's Ashby list never reached them; one combined auto page with every unapplied
+  Ashby / Lever role posted in the last 7 days was rebuilt and sent (ASHBY_AUTO_2026-12-22_0548Z_WIN.html, 197 roles, Florida-free).
+- 2026-12-22 ~05:57Z (applicant): "Also apply to New leadership roles which are not there before. Carefully filter it" -> Oracle,
+  SmartRecruiters and YC sweeps (orc1222a / sr1222a / yc1222a, 7 days) plus three research lanes (leadA other ATS hosts, leadB
+  finance + crypto, leadC new AI-startup Ashby / Lever boards; brief SC/lanes/BRIEF_20261222_leadnew.md).
