@@ -31152,13 +31152,15 @@
    "dates": [
     "2026-12-03T03:30:08Z",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-22"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Enterprise Architect",
     "Sr. Forward Deployed Engineer",
-    "Director \u2013 Forward Deployed Engineering"
+    "Director \u2013 Forward Deployed Engineering",
+    "VP of Engineering"
    ],
    "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.",
    "rejected_roles": [
