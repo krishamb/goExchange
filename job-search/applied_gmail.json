@@ -8702,11 +8702,13 @@
   "flowcode": {
    "name": "Flowcode",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-21"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Fullstack Software Engineer"
+    "Senior Fullstack Software Engineer",
+    "Staff Software Engineer: PLG & Self-Serve"
    ]
   },
   "flowengineering": {
@@ -12444,11 +12446,13 @@
    "name": "Later",
    "dates": [
     "2026-10-08",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-21"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
-    "Staff Engineer (Platform)"
+    "Staff Engineer (Platform)",
+    "Principal Product Manager, AI & Brand Experience"
    ]
   },
   "lateralllc": {
@@ -22350,12 +22354,14 @@
    "name": "Tubi",
    "dates": [
     "2026-10-09",
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-21"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Software Engineer, Cobalt",
-    "Staff Software Engineer, Internal Tools"
+    "Staff Software Engineer, Internal Tools",
+    "Computer and Information Systems Manager"
    ],
    "status": "rejected 2026-10-19; rejected 2026-10-19; rejected 2026-10-22 (Staff Software Engineer, Internal Tools)"
   },
