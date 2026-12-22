@@ -79071,5 +79071,41 @@
   "id": "9e926278c42e",
   "added": "2026-12-22T03:00:43Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Mount Thor",
+  "title": "Member of Technical Staff, Storage",
+  "url": "https://jobs.ashbyhq.com/mount-thor/476dd768-a398-4ca7-9c9f-6b8bb3d09ad9",
+  "apply_url": "https://jobs.ashbyhq.com/mount-thor/476dd768-a398-4ca7-9c9f-6b8bb3d09ad9/application",
+  "note": "Posted 2026-12-22 (ashby); Remote, San Francisco / Remote; pay not stated. hourly a1222b: distributed storage for Apple-silicon AI compute/inference platform; MTS (SF). Source: hourly 1222b.",
+  "id": "dd2e8f033d4d",
+  "added": "2026-12-22T04:05:17Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oraclecloud",
+  "company": "Signature Aviation",
+  "title": "Lead AI Application Developer",
+  "url": "https://hdbt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18199",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (oraclecloud); Remote, United States (remote); pay not stated. hourly bi1222b Built In lead -> employer Oracle site (orcsig1222): leads agentic / LLM application builds; remote US; Oracle Recruiting Cloud (bot). Source: hourly 1222b.",
+  "id": "52c865d966ca",
+  "added": "2026-12-22T04:05:17Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Gigawatt AI",
+  "title": "Principal Engineer, Data Platform",
+  "url": "https://ats.rippling.com/gigawatt-ai/jobs/20e8d73f-41fd-4fb0-89ad-e88f125a1e97",
+  "apply_url": "https://ats.rippling.com/gigawatt-ai/jobs/20e8d73f-41fd-4fb0-89ad-e88f125a1e97",
+  "note": "Posted 2026-12-21 (rippling); Remote, Remote (United States); pay not stated. hourly bi1222b Built In lead -> Rippling board (api.rippling.com): salaried full-time, multi-cloud Snowflake/Databricks data platform, 10+ yrs; Rippling has no bot (Apply Myself). Source: hourly 1222b.",
+  "id": "ae3f30e85222",
+  "added": "2026-12-22T04:05:17Z",
+  "sent": []
  }
 ]
