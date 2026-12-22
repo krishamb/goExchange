@@ -79355,13 +79355,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Federal Reserve System",
   "title": "FedNow Sr Software Engineer - Data Platform",
   "url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Boston-MA/FedNow-Sr-Software-Engineer---Data-Platform_R-0000034461-1",
   "apply_url": "",
-  "note": "Posted 2026-12-21 (workday); Hybrid, San Francisco, CA (also Boston, St. Louis, Cleveland, Philadelphia, Chicago); $165.4K - $248.2K. Workday search wdnew1221b (new tenant rb): FedNow instant-payments data platform; San Francisco is one of the listed locations; Workday (bot). Source: Workday search wdnew1221b (resume 1222c).",
+  "note": "Posted 2026-12-21 (workday); Hybrid, San Francisco, CA (also Boston, St. Louis, Cleveland, Philadelphia, Chicago); $165.4K - $248.2K. Workday search wdnew1221b (new tenant rb): FedNow instant-payments data platform; San Francisco is one of the listed locations; Workday (bot). Source: Workday search wdnew1221b (resume 1222c). | 2026-12-22T06:11Z Workday bot stopped on 'Are you, or have you ever been, a contractor for the Federal Reserve System and/or CFPB?' (your current banking-and-finance client is not named in your facts, so only you can answer) and its follow-up (work email / worker ID or N/A). Draft saved on the Fed's Workday; finish it there.",
   "id": "1dc341257b85",
   "added": "2026-12-22T04:59:37Z",
   "sent": []
