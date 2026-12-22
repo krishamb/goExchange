@@ -79343,13 +79343,13 @@
   ]
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Genworth",
   "title": "Lead Data Engineer",
   "url": "https://gnw.wd1.myworkdayjobs.com/GNW/job/Remote-US/Lead-Data-Engineer_REQ-260465",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Remote, Remote (US); up to $249K. Workday search wdnew1221b (new tenant gnw): insurance; remote US; pay up to $249K; Workday (bot). Source: Workday search wdnew1221b (resume 1222c).",
+  "note": "Posted 2026-12-16 (workday); Remote, Remote (US); up to $249K. Workday search wdnew1221b (new tenant gnw): insurance; remote US; pay up to $249K; Workday (bot). Source: Workday search wdnew1221b (resume 1222c). | 2026-12-22T06:07Z Workday bot filled every page (account created; draft on Genworth's Workday) but the form asks 'Have you or your spouse previously worked for KPMG?' - a family fact only you can answer, so it was not submitted. Finish it on Genworth's site.",
   "id": "301adb05e22f",
   "added": "2026-12-22T04:59:37Z",
   "sent": []

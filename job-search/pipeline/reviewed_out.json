@@ -3796,5 +3796,17 @@
   "title": "Senior Outbound Product Manager",
   "at": "2026-12-22T06:02:30Z",
   "why": "feeds fd1222d (jobicy, re-dated listing id): outbound product management = market-facing launches / product marketing, which the product rule leaves out"
+ },
+ "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/84283": {
+  "company": "BNY",
+  "title": "Vice President, Product Management",
+  "at": "2026-12-22T06:07:10Z",
+  "why": "Oracle sweep orc1222a: wealth-management investments product role (advisor-directed fee-based advisory programs), not technology product management; New York at a bank"
+ },
+ "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191542": {
+  "company": "Goldman Sachs",
+  "title": "GBM - Public Dept-New York-Vice President-Software Engineering",
+  "at": "2026-12-22T06:07:10Z",
+  "why": "Oracle sweep orc1222a: VP-level Senior Software Engineer (hands-on IC, Digital Assets tokenization) - a bank's VP corporate title on an IC role is not leadership, and New York non-leadership roles at financial companies are out"
  }
 }

@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797893969.3071597,
+  "until": 1797923014.1990361,
   "code": 429,
-  "at": "2026-12-21T21:59:29Z",
-  "note": "d2 lane 20261221c: 429 on https://apply.workable.com/api/v1/widget/accounts/tetrascience (one-hour pause)"
+  "at": "2026-12-22T06:03:34Z",
+  "note": "leadA lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/mlabs (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -4982,7 +4982,9 @@
   "why": "403 on /careers/ at 2026-12-22T00:01:09Z (first request after robots.txt)"
  },
  "api.gem.com": {
-  "until": 1797902567.6571085,
-  "why": "403 on robots.txt at 2026-12-22T00:22:47Z"
+  "until": 1797922992.7580419,
+  "code": 403,
+  "at": "2026-12-22T06:03:12Z",
+  "note": "leadA lane 20261222: 403 on https://api.gem.com/robots.txt (one-hour pause)"
  }
 }
