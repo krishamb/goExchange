@@ -7757,13 +7757,15 @@
    "dates": [
     "2026-10-16",
     "2026-12-14",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-22"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Director of Engineering, Machine Learning Recommendations",
     "Senior Product Manager, Buyer Experience",
-    "Senior Product Manager, Audience and Signals (Martech)"
+    "Senior Product Manager, Audience and Signals (Martech)",
+    "Senior Machine Learning Infrastructure Engineer, ML Enablement"
    ]
   },
   "eudia": {
@@ -11543,12 +11545,14 @@
    "name": "iRhythm Technologies",
    "dates": [
     "2026-10-09",
-    "2026-10-14"
+    "2026-10-14",
+    "2026-12-22"
    ],
-   "count": 2,
+   "count": 3,
    "note": "Workday reports an earlier application",
    "roles": [
-    "Vice President, Software Engineering"
+    "Vice President, Software Engineering",
+    "Senior Manager, Data Platform Engineering"
    ],
    "status": "rejected 2026-10-14 (Vice President, Software Engineering): regrettably not moving forward with application"
   },
@@ -14388,7 +14392,12 @@
     "Sr. Data Engineer, App",
     "Principal Software Engineer",
     "Sr. Software Engineer, Data"
-   ]
+   ],
+   "rejected_roles": [
+    "Principal Software Engineer"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Principal Software Engineer; Greenhouse email)"
   },
   "mufg": {
    "name": "MUFG",
@@ -20362,15 +20371,17 @@
     "2026-10-15",
     "2026-12-16",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Software Engineering Lead",
     "Director, Product Management",
     "Director, Product Management, Trade Intelligence and Supplier Risk",
     "Head of Applied AI Solutions",
-    "Global Head of Agentic Engineering, DJI"
+    "Global Head of Agentic Engineering, DJI",
+    "Lead AI/ML Engineer (hybrid 2 times a week NYC office)"
    ],
    "status": "rejected 2026-10-16 (Software Engineering Lead): not selected for this position"
   },
@@ -21216,14 +21227,16 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-22"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience)",
     "Sr. Manager, Data Analytics \u2013 Experimentation & Product Analytics",
     "Sr Product Manager - Digital eCommerce & Emerging Experiences",
-    "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)"
+    "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)",
+    "Principal Product Manager - Warehouse Systems"
    ],
    "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration"
   },
@@ -21500,11 +21513,13 @@
   "tempus": {
    "name": "Tempus",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-22"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Data Engineer"
+    "Senior Data Engineer",
+    "Sr. Data Architect"
    ]
   },
   "tempusai": {
@@ -23708,7 +23723,8 @@
     "2026-11-09",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-22"
    ],
    "roles": [
     "Senior Data Engineer",
@@ -23717,9 +23733,11 @@
     "Senior Lead Digital Product Manager - EMM & Orchestration",
     "Lead Digital Product Manager - Future Autonomous Marketing (FAM) Experience Optimization Agent",
     "Digital Product Management Senior Manager- EMM & Agent Orchestration",
-    "Lead Digital Product Manager"
+    "Lead Digital Product Manager",
+    "Technology Director-GPLT Client Facing Channels Technology",
+    "Technology Director-Global Payments and Liquidity Technology (GPLT) | Onboarding & Fulfillment"
    ],
-   "count": 7,
+   "count": 9,
    "status": "rejected 2026-11-10 (Lead Authentication Software Engineer (R-575920)): Wells Fargo Talent Acquisition email: moving forward with other applicants"
   },
   "wellsky": {
@@ -24508,12 +24526,14 @@
    "name": "Zoom",
    "dates": [
     "2026-10-15",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-22"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Audio AI Engineer",
-    "Senior Data Engineering Manager"
+    "Senior Data Engineering Manager",
+    "Senior Data Engineer (Online Data)"
    ]
   },
   "zoominfo": {
@@ -24582,7 +24602,12 @@
    "count": 1,
    "roles": [
     "Senior Engineering Manager, Game Experience"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Engineering Manager, Game Experience"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Senior Engineering Manager, Game Experience; position filled; Greenhouse email)"
   },
   "zyxwaretechnologies": {
    "name": "Zyxware Technologies",
@@ -27209,13 +27234,15 @@
    "name": "Clearwater Analytics",
    "dates": [
     "2026-11-03",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-22"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Software Development Director",
     "Sr. Software Development Engineer - Energy & Commodities",
-    "Staff Software Development Engineer - Energy & Commodities"
+    "Staff Software Development Engineer - Energy & Commodities",
+    "Product Manager, Private Credit"
    ]
   },
   "pixar": {
@@ -35925,6 +35952,26 @@
    "count": 1,
    "roles": [
     "Senior Product Manager, Enterprise Platform"
+   ]
+  },
+  "johnsonjohnson": {
+   "name": "Johnson & Johnson",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Forward Deployed AI Engineering Fellow (Director)"
+   ]
+  },
+  "toryburch": {
+   "name": "Tory Burch",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Engineer, Data and Services"
    ]
   }
  }

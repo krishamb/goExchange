@@ -79714,13 +79714,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Warner Bros. Discovery",
   "title": "Senior Manager, Product Management, NewsApps, CNN",
   "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Senior-Manager--Product-Management--NewsApps--CNN_R000110330",
   "apply_url": "",
-  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York / New Jersey (NY New York 30 Hudson Yards / GA Atlanta 1050 Techwood Drive NW / DC Washington 820 1st St); pay up to $299K; Workday (bot). Source: Workday wd1222ic (posted 2026-12-18.22).",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York / New Jersey (NY New York 30 Hudson Yards / GA Atlanta 1050 Techwood Drive NW / DC Washington 820 1st St); pay up to $299K; Workday (bot). Source: Workday wd1222ic (posted 2026-12-18.22). | 2026-12-22T23:58:46Z: Workday bot (wd_batch_1222j): the bot created a Warner Bros. Discovery Workday account, but WBD never sent the account-verification email to the inbox. Check Gmail's spam folder for it, or use 'Forgot password' on WBD's Workday site, then apply there.",
   "id": "ce513d76b6a4",
   "added": "2026-12-22T16:56:58Z",
   "sent": []
@@ -79747,7 +79747,8 @@
   "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-21; remote (US) (Remote United States / Remote Canada / 2 Locations); pay up to $185K; Workday (bot). Source: Workday wd1222ic (posted 2026-12-18.22).",
   "id": "4cf2aa63f67e",
   "added": "2026-12-22T16:56:58Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-22T22:10:26Z out by rules: 'Senior Technology Investments Manager' is an IT investment / portfolio-finance role (corporate IT), not engineering; pay max $185K"
  },
  {
   "route": "bot_hold",
@@ -79882,13 +79883,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Blackstone",
   "title": "Engineering Manager, SVP - Fund Finance Technology, Finance and Operations Technology",
   "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/Engineering-Manager--SVP---Fund-Finance-Technology--Finance-and-Operations-Technology_46812",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (workday); Hoboken, NJ (Dice: on-site; the posting states no office-day count); $176,250 - $250,000. Date unconfirmed (source re-dates): eFinancialCareers listing id 25090653 (the feed behind Dice's 'Recruiter' card) carries JSON-LD datePosted 2026-12-17; Dice 2026-12-17T13:55Z (first seen by the 12-17g Dice lane, date unchanged since). Workday link read from that eFinancialCareers page (external_job_application_url); tenant blackstone.wd1 / Blackstone_Careers is in wd_tenants.json; req 46812 is newer than Blackstone req 43593 seen ~12-16. No Workday request made. Hands-on SVP engineering manager (player-coach) leading Fund Finance Technology in Blackstone Technology & Innovations' Finance and Operations Technology team: general ledger, sub-ledgers and waterfall-calculation platforms, straight-through-processing modernization, 'significant AI-based build' to stay vendor-agnostic; cloud / microservices / APIs, CI/CD, reliability; manages and hires engineers; 15+ yrs incl. significant engineering leadership. Asset manager in New Jersey: counts as a leadership title (SVP); VP-title pay floor met (stated max $250,000). Judgment: in-house finance-platform engineering, not ERP configuration. Work mode: typed on-site on Dice with no day count in the posting (counts under the 2026-12-22 rule); check Blackstone's office policy before applying. Re-screened from the 12-17g Dice lane, which left it out only because New Jersey was out then. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 2026-12-22.",
+  "note": "Posted 2026-12-17 (workday); Hoboken, NJ (Dice: on-site; the posting states no office-day count); $176,250 - $250,000. Date unconfirmed (source re-dates): eFinancialCareers listing id 25090653 (the feed behind Dice's 'Recruiter' card) carries JSON-LD datePosted 2026-12-17; Dice 2026-12-17T13:55Z (first seen by the 12-17g Dice lane, date unchanged since). Workday link read from that eFinancialCareers page (external_job_application_url); tenant blackstone.wd1 / Blackstone_Careers is in wd_tenants.json; req 46812 is newer than Blackstone req 43593 seen ~12-16. No Workday request made. Hands-on SVP engineering manager (player-coach) leading Fund Finance Technology in Blackstone Technology & Innovations' Finance and Operations Technology team: general ledger, sub-ledgers and waterfall-calculation platforms, straight-through-processing modernization, 'significant AI-based build' to stay vendor-agnostic; cloud / microservices / APIs, CI/CD, reliability; manages and hires engineers; 15+ yrs incl. significant engineering leadership. Asset manager in New Jersey: counts as a leadership title (SVP); VP-title pay floor met (stated max $250,000). Judgment: in-house finance-platform engineering, not ERP configuration. Work mode: typed on-site on Dice with no day count in the posting (counts under the 2026-12-22 rule); check Blackstone's office policy before applying. Re-screened from the 12-17g Dice lane, which left it out only because New Jersey was out then. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 2026-12-22. | 2026-12-22T23:58:46Z: Workday bot (wd_batch_1222j): Blackstone's form requires your GPA ('Overall Result (GPA)') in the Education section - not in your saved facts. Enter it on Blackstone's Workday (draft saved) and submit.",
   "id": "8f1ca353b6c8",
   "added": "2026-12-22T19:18:40Z",
   "sent": []
@@ -79954,13 +79955,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Regeneron",
   "title": "Principal AI Engineer, Responsible AI",
   "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Principal-AI-Engineer--Responsible-AI_R53923",
   "apply_url": "",
-  "note": "Posted 2026-12-21 (workday); Warren, NJ or Tarrytown / Sleepy Hollow / Armonk, NY (on-site four days per week); $131,200 - $214,200. Employer date 2026-12-21: careers.regeneron.com job page (https://careers.regeneron.com/en/jobs/r53923/principal-ai-engineer-responsible-ai/) DisplayDate / published_time 2026-12-21 (record UpdateDate 2026-11-05), req R53923; the Workday link above is the page's apply link (no Workday request made). Location counts through Warren, NJ (NJ senior title; four days on site is not strict 5). Role: model validation and guardrails engineering in the Responsible AI & Enterprise Governance team (evaluation frameworks, automated testing of accuracy / robustness / hallucination / safety / bias, red-teaming, monitoring, reference architectures for enterprise generative and agentic AI). Flag: AI-governance engineering, not policy or compliance work. Built In card 13822008 (national AI/ML expert-leader listing; builtin.py does not read it). Source: builtin lane 2026-12-22.",
+  "note": "Posted 2026-12-21 (workday); Warren, NJ or Tarrytown / Sleepy Hollow / Armonk, NY (on-site four days per week); $131,200 - $214,200. Employer date 2026-12-21: careers.regeneron.com job page (https://careers.regeneron.com/en/jobs/r53923/principal-ai-engineer-responsible-ai/) DisplayDate / published_time 2026-12-21 (record UpdateDate 2026-11-05), req R53923; the Workday link above is the page's apply link (no Workday request made). Location counts through Warren, NJ (NJ senior title; four days on site is not strict 5). Role: model validation and guardrails engineering in the Responsible AI & Enterprise Governance team (evaluation frameworks, automated testing of accuracy / robustness / hallucination / safety / bias, red-teaming, monitoring, reference architectures for enterprise generative and agentic AI). Flag: AI-governance engineering, not policy or compliance work. Built In card 13822008 (national AI/ML expert-leader listing; builtin.py does not read it). Source: builtin lane 2026-12-22. | 2026-12-22T23:58:46Z: Workday bot (wd_batch_1222j): the bot created a Regeneron Workday account, but Regeneron never sent the account-verification email to the inbox. Check Gmail's spam folder for it, or use 'Forgot password' on Regeneron's Workday site, then apply there.",
   "id": "d7b59578f22b",
   "added": "2026-12-22T19:54:07Z",
   "sent": []
@@ -80216,5 +80217,30 @@
   "id": "98ef19c1dec1",
   "added": "2026-12-22T22:06:53Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Agiloft",
+  "title": "Staff Software Engineer - Backend",
+  "url": "https://jobs.lever.co/agiloft/fb72d0df-6676-4b11-a61e-b57ce79a2000",
+  "apply_url": "https://jobs.lever.co/agiloft/fb72d0df-6676-4b11-a61e-b57ce79a2000/apply",
+  "note": "Posted 2026-12-22 (lever); location as posted; pay not stated.  Source: hourly sweep 1222u (Lever, posted 2026-12-22).",
+  "id": "cdb915f7325f",
+  "added": "2026-12-22T23:02:22Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "The Farmer's Dog",
+  "title": "Senior Software Engineer 1, Marketing",
+  "url": "https://job-boards.greenhouse.io/thefarmersdog/jobs/8996128002",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; $190,000 - $200,000. Posted 2026-12-22 (greenhouse); New York, NY (Built In: hybrid); $190,000 - $200,000. Marketing Tools pod: full-stack engineering on personalization, promotions / discounting and e-commerce models (an engineering role; the sweep's title rule drops 'Marketing'). Built In card 13859834. Source: hourly 1222u Built In + Greenhouse read h1222j. Source: Greenhouse read h1222j (The Farmer's Dog, posted 2026-12-22).",
+  "id": "b7c6778cbb5a",
+  "added": "2026-12-22T23:18:31Z",
+  "sent": [],
+  "dropped": "2026-12-22T23:21:22Z out by rules: explicit level 1 in the title ('Senior Software Engineer 1'); the applicant applies to level 5 and above (Greenhouse bot s227 skipped it)"
  }
 ]
