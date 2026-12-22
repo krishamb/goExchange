@@ -50,10 +50,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797923014.1990361,
+  "until": 1797926637.6212156,
   "code": 429,
-  "at": "2026-12-22T06:03:34Z",
-  "note": "leadA lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/mlabs (one-hour pause)"
+  "at": "2026-12-22T07:03:57Z",
+  "note": "leadA lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/raydar (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -850,10 +850,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797923414.7021282,
+  "until": 1797927050.9943998,
   "code": 429,
-  "at": "2026-12-22T06:10:14Z",
-  "note": "leadA lane 20261222: 429 on https://jobs.workable.com/api/v1/jobs?query=chief%20technology%20officer&location=United%20States&day_range=7 (one-hour pause)"
+  "at": "2026-12-22T07:10:50Z",
+  "note": "leadA lane 20261222: 429 on https://jobs.workable.com/api/v1/jobs?query=head%20of%20product&location=United%20States&day_range=7 (one-hour pause)"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,

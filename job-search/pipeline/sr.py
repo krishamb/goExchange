@@ -12,6 +12,18 @@ import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
+# 2026-12-22 ~07:10Z: api.smartrecruiters.com/robots.txt reads "User-agent: LinkedInBot / Allow: /v1/companies/ / User-agent: * /
+# Disallow: /" - every other agent is disallowed, and the standing rule is to respect robots.txt. Each run now reads robots.txt
+# first and stops unless it allows the postings API for a generic agent. (SmartRecruiters roles still reach the pipeline through
+# Built In / LinkedIn / lane agents, routed apply_myself; jobs.smartrecruiters.com has no robots.txt.)
+import urllib.robotparser as _rp
+_r = _rp.RobotFileParser(); _r.set_url("https://api.smartrecruiters.com/robots.txt")
+try:
+    _r.read(); _ok = _r.can_fetch("Mozilla/5.0", "https://api.smartrecruiters.com/v1/companies/x/postings")
+except Exception:
+    _ok = False
+if not _ok and not os.environ.get("SR_ROBOTS_CHECKED_OK"):
+    raise SystemExit("sr.py: api.smartrecruiters.com/robots.txt disallows this agent (User-agent: * Disallow: /); not reading the API")
 OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
 CUT = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - DAYS * 86400))

@@ -1659,3 +1659,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-22 ~05:57Z (applicant): "Also apply to New leadership roles which are not there before. Carefully filter it" -> Oracle,
   SmartRecruiters and YC sweeps (orc1222a / sr1222a / yc1222a, 7 days) plus three research lanes (leadA other ATS hosts, leadB
   finance + crypto, leadC new AI-startup Ashby / Lever boards; brief SC/lanes/BRIEF_20261222_leadnew.md).
+- 2026-12-22 ~07:10Z leadership lanes (leadA other ATS hosts, leadB finance + crypto, leadC new AI-startup boards): 0 new rows
+  passed every rule (all fitting leadership postings were older than 12-15, outside remote US / Bay Area / NYC, at a company limit,
+  never-apply / interviewing, or already listed). Boards added from leadC: ashby forum-ventures, plato.so, long-lake; greenhouse
+  dagsterlabs. Near misses left out: BMO Development Manager NYC (re-post of a June req; NYC EM is not a NY leadership title),
+  Two Sigma EM Core Live NYC (first seen 12-12), MLabs EM (Workable, undated; SF/NYC on-site), Gem-hosted Transluce / Paces /
+  Fathom / Responsiv (undated, look months old).
+- 2026-12-22 ~07:10Z ROBOTS: api.smartrecruiters.com/robots.txt = "User-agent: LinkedInBot Allow: /v1/companies/; User-agent: *
+  Disallow: /" (verified). sr.py now reads robots.txt first and stops (it read the API at 00:04Z and 05:50Z tonight before this was
+  noticed). jobs.smartrecruiters.com has no robots.txt (404); its /sr-jobs/search?keyword="<phrase>" is a public dated
+  cross-company search a future tool could use. Also from leadA: Workable throttles (429) after requests for accounts that do not
+  exist - read only accounts seen on real job links; jobs.workable.com needs 30+ s between searches; apply.workable.com/<acct>/
+  jobs/view/<code>.md pages carry "Posted YYYY-MM-DD". api.gem.com answers 403 even on robots.txt (Gem dates unreadable).
+  eFinancialCareers detail pages carry the employer's apply link in external_job_application_url.
