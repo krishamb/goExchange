@@ -1672,3 +1672,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   exist - read only accounts seen on real job links; jobs.workable.com needs 30+ s between searches; apply.workable.com/<acct>/
   jobs/view/<code>.md pages carry "Posted YYYY-MM-DD". api.gem.com answers 403 even on robots.txt (Gem dates unreadable).
   eFinancialCareers detail pages carry the employer's apply link in external_job_application_url.
+- 2026-12-22 ~08:01Z (applicant): "https://jobs.citi.com/job/-/-/287/102902809312 ... Please apply to this" -> Citi "Head of Retail and
+  Wealth Risk Technology, MD (C16)" (New York / Rutherford NJ, $250K-$500K, posted 11-05) applied despite the 7-day window and Citi's
+  10-per-company limit (explicit request). The Workday link's location slug was Rutherford-New-Jersey (the bot's NJ guard refused it);
+  the same req (_261003262) under the New-York-New-York-United-States slug passes, with location New York.
+- 2026-12-22 ~08:08Z (applicant, answering Citi's form question "To the best of your knowledge, are you a referral or relative of a
+  current Senior Government Official (SGO) and/or do you currently hold, or have you held within the last five years, a SGO
+  position?"): "No". This is now a saved fact for the same question on other forms (SGO referral / relative / held an SGO post in 5
+  years -> No). Broader family-government questions (immediate family employed by any government) remain the applicant's.

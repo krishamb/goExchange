@@ -4791,7 +4791,8 @@
    "dates": [
     "2026-12-04",
     "2026-12-16",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-22"
    ],
    "roles": [
     "Public Cloud Services \u2013 Engineering Manager - SVP",
@@ -4800,9 +4801,10 @@
     "Director, Product Management \u2013 FX Payments",
     "Head of Experience Architecture and Engineering - Chief Architect, Experience Platform Director",
     "Product Manager (Payments) SVP, New York",
-    "Agentic Platform Engineering Lead"
+    "Agentic Platform Engineering Lead",
+    "Head of Retail and Wealth Risk Technology, MD (C16)"
    ],
-   "count": 7
+   "count": 8
   },
   "citizant": {
    "name": "Citizant",

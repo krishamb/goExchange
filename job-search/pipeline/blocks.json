@@ -4986,5 +4986,11 @@
   "code": 403,
   "at": "2026-12-22T06:03:12Z",
   "note": "leadA lane 20261222: 403 on https://api.gem.com/robots.txt (one-hour pause)"
+ },
+ "www.teamworkonline.com": {
+  "until": 1797929751.9243574,
+  "code": 403,
+  "at": "2026-12-22T07:55:51Z",
+  "note": "liresolve lane 20261222: 403 on https://www.teamworkonline.com/basketball-jobs/los-angeles-lakers/los-angeles-lakers-jobs (one-hour pause)"
  }
 }
