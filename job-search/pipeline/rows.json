@@ -78684,13 +78684,13 @@
   "dropped": "2026-12-22T00:22:55Z: mid-level title (IT Architect II); the Oracle bot's level guard refused it (applicant rule: Senior/Staff/Principal+)."
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "oraclecloud",
   "company": "First Horizon",
   "title": "Senior Product Manager, ACH",
   "url": "https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1879",
   "apply_url": "",
-  "note": "Posted 2026-12-15 (oraclecloud); Memphis / Nashville, TN; Tampa, FL; Atlanta, GA; Charlotte, NC; Birmingham, AL; pay not stated. Posted 2026-12-15 (Oracle sweep orc1221a); bank (Treasury Management, ACH payment rail); Tampa, FL is one of the locations; pay not stated; asks 5+ years PM. Oracle Recruiting Cloud (bot). Resume: main. Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "note": "Posted 2026-12-15 (oraclecloud); Memphis / Nashville, TN; Tampa, FL; Atlanta, GA; Charlotte, NC; Birmingham, AL; pay not stated. Posted 2026-12-15 (Oracle sweep orc1221a); bank (Treasury Management, ACH payment rail); Tampa, FL is one of the locations; pay not stated; asks 5+ years PM. Oracle Recruiting Cloud (bot). Resume: main. Source: Oracle orc1221a + SmartRecruiters sr1221a. | 2026-12-22T00:24:32Z: Oracle bot did not submit: the form ends with a typed 'Full Name' signature (yours to sign), needs a Work and Education History entry, and asks for prior First Horizon employment dates (answer 'Not Applicable'). Apply on the Oracle page.",
   "id": "6939f326072d",
   "added": "2026-12-22T00:18:06Z",
   "sent": []
