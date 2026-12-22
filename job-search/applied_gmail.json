@@ -13559,7 +13559,12 @@
    "count": 1,
    "roles": [
     "Manager, Application Domain Architecture"
-   ]
+   ],
+   "rejected_roles": [
+    "Manager, Application Domain Architecture"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Manager, Application Domain Architecture)"
   },
   "mcghealth": {
    "name": "MCG Health",
@@ -23106,7 +23111,11 @@
     "Staff Backend Engineer, Platform"
    ],
    "count": 4,
-   "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development); rejected 2026-12-04 (Senior Software Engineer (Hybrid - New York City or San Francisco)): decided not to move forward"
+   "status": "rejected 2026-10-18 (Senior Software Engineer, Senior Director, Data Development); rejected 2026-12-04 (Senior Software Engineer (Hybrid - New York City or San Francisco)): decided not to move forward | rejected 2026-12-22 (Staff Backend Engineer, Platform)",
+   "rejected_roles": [
+    "Staff Backend Engineer, Platform"
+   ],
+   "rejected": true
   },
   "verantos": {
    "name": "Verantos",
@@ -32444,7 +32453,12 @@
     "Senior Staff Software Engineer - United States",
     "Principal Product Manager (CSR AI)",
     "Senior Product Manager (Scheduling)"
-   ]
+   ],
+   "rejected_roles": [
+    "Principal Product Manager (CSR AI)"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Principal Product Manager (CSR AI))"
   },
   "revelationpharma": {
    "name": "Revelation Pharma",
