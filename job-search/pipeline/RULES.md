@@ -1627,3 +1627,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-21 ~4:21 PM PT (applicant): "I am yet to get Ashby list for today which is not yet applied in past 24 hours" ->
   sent one combined page (ASHBY_AUTO_2026-12-22_0021Z_WIN.html, 186 roles: every unapplied Ashby/Lever row posted in the
   last 7 days, CLICKRUN_EXCLUDE=none; 59 found in the last 24 h). Gmail showed no Ashby/Lever confirmations since Dec 20.
+- 2026-12-22 ~00:31Z: Workday 429 on an avalara.wd1 CXS job-detail read (5 min after the 00:26Z pause ended) -> family paused
+  1 h to 01:33Z; the BlackRock bot run was stopped in its pace wait (no 48 h refusal written). BlackRock's Application
+  Questions page has a required "Please provide details." textarea under the visa question even when the answer is No;
+  answered per item from the applicant's facts ("Not applicable. I am a U.S. citizen and do not need a visa or work permit
+  to work in the United States.") in wd_batch_1221m. Chain wd_chain_1221d: BlackRock x2 -> Avalara 2 description reads ->
+  wdnew1221b search resume (WD_GAP=4), each step after the pause + 5 min.

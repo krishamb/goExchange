@@ -9,10 +9,8 @@
   "at_ts": 1797897357.2570589
  },
  "myworkdayjobs.com": {
-  "until": 1797899177.849777,
-  "code": 429,
-  "at": "2026-12-21T23:26:17Z",
-  "host": "temenos.wd103.myworkdayjobs.com"
+  "until": 1797903188.7781258,
+  "why": "429 from avalara.wd1 CXS job-detail read at ~00:31Z Dec 22 (wd_run_1221l description check); family paused 1 h (2026-12-22T00:33:08Z)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
