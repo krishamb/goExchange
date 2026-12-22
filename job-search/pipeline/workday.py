@@ -35,7 +35,7 @@ FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:,\s*FL\b)|(?-i:\bFL\s+\d{5}\b)|miami|
 FLORIDA_OK = False
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD", "STRICT5"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def pay_max("):src.index("def txt(")], ns)
 pay_max = ns["pay_max"]
@@ -114,10 +114,10 @@ for t in TEN:
             if _rcodes and all(c not in US_STATE_CODES and c not in ("US", "USA") for c in _rcodes): W("location: non-US (remote location code)"); continue
             if ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I)): place = "SF Bay Area"
             elif remote and (us or not ns["NONUS"].search(locs)): place = "remote (US)"
-            elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I)
-                  and ns["NY_LEAD"].search(ti)): place = "New York (leadership)"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - hybrid or on-site; a bank's plain "Vice President" on an IC title is not leadership
+            elif re.search(r"new york|\bnyc\b|manhattan|brooklyn|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)", locs, re.I) and (ns["NY_LEAD"].search(ti) or not t.get("fin")): place = "New York / New Jersey"   # 2026-12-22 applicant: NY + NJ count for senior titles in any work mode unless the posting requires 5 days a week on site ("NJ is fine as long as senior level Roles"; "include ONSITE which is not strict 5 days"); at financial firms only leadership titles (a bank's plain VP on an IC title is not leadership)
             elif FLORIDA_OK and FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: "It is okay Apply to Florida based except GlobalSettlement"
             else: W("location: " + ("non-US" if ns["NONUS"].search(locs) and not us else "on-site / hybrid outside the Bay Area")); continue
+            if place != "remote (US)" and ns["STRICT5"].search(body): W("location: on site 5 days a week"); continue   # 2026-12-22 applicant
             pm = pay_max(body)
             if pm and pm < 180000: W("pay below floor"); continue
             if g.vp_pay_low(ti, pm): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT

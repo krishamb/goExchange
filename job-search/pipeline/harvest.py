@@ -82,8 +82,10 @@ def loc_ok(locs, remote, wp):
     w = (wp or "").lower().replace("-", "").replace(" ", "")
     # 2026-12-09 applicant: "open to New York Hybrid, SF Onsite / Hybrid, FULLY REMOTE ROLES NOW ON" (NY hybrid especially for
     # Head of Eng / CTO / VP Eng / Director roles). New York on-site and New Jersey stay out.
-    if re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and (w == "hybrid" or re.search(r"\bhybrid\b", s, re.I)) and not re.search(r"new jersey|jersey city|hoboken|newark|(?-i:, ?NJ\b)", s, re.I):
-        return True, "new york hybrid"
+    # 2026-12-22 ~08:18Z applicant: "NJ is fine as long as senior level Roles" -> New Jersey counts like New York (the title rules
+    # already require Senior / Staff / Principal / Lead / leadership); NY + NJ hybrid -> in.
+    if re.search(r"new york|\bnyc\b|brooklyn|manhattan|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)", s, re.I) and (w == "hybrid" or re.search(r"\bhybrid\b", s, re.I)):
+        return True, "new york / new jersey hybrid"
     if w in ("hybrid", "onsite", "inoffice"): return False, "on-site / hybrid outside the Bay Area and New York"   # Ashby sets isRemote on hybrid roles too; its workplaceType wins
     is_remote = w == "remote" or remote or re.search(r"remote|anywhere|distributed", s, re.I)
     if not is_remote:
@@ -101,6 +103,8 @@ def loc_ok(locs, remote, wp):
 # 2026-12-13: Los Altos (Cheiron) added to BAY and BAY_SURE (kept off the BAY_SURE line: dice.py / company_list.py read it with ^...$)
 BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|los altos|walnut creek|pleasanton|livermore", re.I)
 
+# 2026-12-22 applicant: only roles that REQUIRE 5 days a week on site (NY / NJ / Bay Area) are out; "on-site" with no day count stays in
+STRICT5 = re.compile(r"(?i)\b(?:5|five)\s*(?:full\s*)?days?\s*(?:a|per|each)\s*week\s*(?:in|at|on)[- ]?(?:the |our )?(?:office|site|onsite|on-site|location|hq|headquarters)|\b(?:5|five)\s*days?\s*(?:a|per|each)\s*week\b[^.]{0,40}\b(?:office|hq|headquarters|on-?site|in[- ]person)\b|\b(?:in|at)[- ](?:the |our )?office\s*(?:5|five)\s*days|\bon-?\s?site\s*(?:5|five)\s*days|\b(?:5|five)[- ]days?[- ](?:a[- ]week[- ])?(?:in[- ]office|on-?site|in[- ]person)|\bwork daily in person|\bfully in[- ]office|\b100% (?:in[- ]office|on-?site)|\bmonday\s*(?:through|to|-|\u2013)\s*friday\s*(?:in|at)\s*(?:the |our )?office")
 STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|slalom|deloitte|accenture|cognizant|infosys|wipro|\btcs\b|tata consultancy|capgemini|\bepam\b|globant|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly", re.I)
 def pay_max(s):
     v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
@@ -350,10 +354,15 @@ for j in jobs:
         if re.search(r"#LI-Remote\b|\b100% remote\b|\bfully remote\b|\b(this|the) (role|position|job) is (a )?(fully |100% )?remote\b|\bthis is a (fully |100% )?remote (role|position|job)\b|\b(as|we are|we.re) a (fully |globally )?distributed company\b|\bfully distributed (company|team)\b|\bdistributed[- ]first\b|\bremote[- ]first\b|\bremote (with)?in the (us|u\.s\.|united states)\b|\bwork remotely from anywhere in the (us|u\.s\.|united states)\b", _jdt2, re.I) \
            and not re.search(r"\bhybrid\b|\b(on[- ]?site|in[- ]office)\b[^.]{0,40}\b(\d|two|three|four|five) days\b", _jdt2, re.I):
             _wp = "remote"
-    if (os.environ.get("HARVEST_NY_ONSITE") or NY_LEAD.search(t)) and re.search(r"new york|\bnyc\b|brooklyn|manhattan", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
+    # 2026-12-22 ~08:15-08:22Z applicant: "no ONSITE 5 days in NY or SF. Fully Remote is fine" + "include ONSITE which is not strict 5
+    # days or not mentioned" -> New York / New Jersey on-site or unstated roles count for every (senior) title; only a posting that
+    # requires 5 days a week on site is out (STRICT5 below, Bay Area included). HARVEST_NY_ONSITE=0 restores the leadership-only rule.
+    if (os.environ.get("HARVEST_NY_ONSITE", "1") != "0" or NY_LEAD.search(t)) and re.search(r"new york|\bnyc\b|brooklyn|manhattan|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)", " / ".join(j["locs"] or []), re.I) and (_wp or "").lower().replace("-", "").replace(" ", "") in ("", "onsite", "inoffice"):
         _wp = "hybrid"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - New York leadership roles count on-site too (HARVEST_NY_ONSITE=1 extends it to every title)
     ok, lw = loc_ok(j["locs"], j["remote"], _wp)
     if not ok: W("location: " + lw); continue
+    if not re.search(r"remote", lw) and STRICT5.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))):
+        W("location: on site 5 days a week (NY / NJ / Bay Area)"); continue
     if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
     if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
     pm = pay_max(j["pay"])

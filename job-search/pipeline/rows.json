@@ -65921,7 +65921,7 @@
   "title": "Executive Director, Agentic Product Data Science",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802699",
   "apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802699",
-  "note": "Posted 2026-12-15 (oracle); not stated (JPMorgan's posting has no workplace type and no hybrid wording; the firm's policy is 5 days in office, so confirm before applying), New York, NY; not stated. AI leadership in Consumer & Community Banking Data & Analytics, reporting to the Head of Real-Time Analytics: leads enablement and scaling of real-time / streaming data and agentic AI/ML for product and data-science teams across Chase and JPMorgan Wealth Management, incubates reusable data / model products. 8-10+ years. JPMorgan's Oracle form shows a CAPTCHA (Oracle bot 2026-12-06), so Apply Myself. A JPMorgan NY Product Director row (Credit Agreement Lifecycle) is already in rows.json with the same workplace question. | 2026-12-16: back in - the applicant now counts New York leadership roles on-site too. JPMorganChase's careers site shows the bots a CAPTCHA, so apply on JPMorgan's site. Source: NY leadership on-site recheck (applicant 2026-12-16).",
+  "note": "Posted 2026-12-15 (oracle); not stated (JPMorgan's posting has no workplace type and no hybrid wording; the firm's policy is 5 days in office, so confirm before applying), New York, NY; not stated. AI leadership in Consumer & Community Banking Data & Analytics, reporting to the Head of Real-Time Analytics: leads enablement and scaling of real-time / streaming data and agentic AI/ML for product and data-science teams across Chase and JPMorgan Wealth Management, incubates reusable data / model products. 8-10+ years. JPMorgan's Oracle form shows a CAPTCHA (Oracle bot 2026-12-06), so Apply Myself. A JPMorgan NY Product Director row (Credit Agreement Lifecycle) is already in rows.json with the same workplace question. | 2026-12-16: back in - the applicant now counts New York leadership roles on-site too. JPMorganChase's careers site shows the bots a CAPTCHA, so apply on JPMorgan's site. Source: NY leadership on-site recheck (applicant 2026-12-16). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "6cd9b328bedc",
   "added": "2026-12-16T07:53:10Z",
   "sent": [
@@ -66556,7 +66556,7 @@
   "title": "Executive Director, Product Management - Digital Assets",
   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809627",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (oraclecloud); New York, NY (on-site); not stated. Chase Digital Assets & Blockchain Solutions team: owns product vision / roadmap for digital asset capabilities (digital wallet, middleware, omnibus structures, transaction orchestration, ledger); 10+ yrs PM. JPMC New York roles are 5-day office: NY leadership on-site allowed (applicant 2026-12-16). Source: JPMC Oracle Recruiting Cloud (posted date from the requisition). Source: banks lane 20261216n. | JPMorganChase's careers site shows the bots a CAPTCHA, so apply on JPMorgan's site (New York leadership counts on-site since 2026-12-16).",
+  "note": "Posted 2026-12-16 (oraclecloud); New York, NY (on-site); not stated. Chase Digital Assets & Blockchain Solutions team: owns product vision / roadmap for digital asset capabilities (digital wallet, middleware, omnibus structures, transaction orchestration, ledger); 10+ yrs PM. JPMC New York roles are 5-day office: NY leadership on-site allowed (applicant 2026-12-16). Source: JPMC Oracle Recruiting Cloud (posted date from the requisition). Source: banks lane 20261216n. | JPMorganChase's careers site shows the bots a CAPTCHA, so apply on JPMorgan's site (New York leadership counts on-site since 2026-12-16). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "2d780898b9ff",
   "added": "2026-12-16T08:29:29Z",
   "sent": [
@@ -70505,7 +70505,7 @@
   "title": "Director, Product Management, Digital",
   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Sunnyvale-California/Director--Product-Management--Digital_R-10408849",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (fiserv-workday); onsite, Sunnyvale, CA; pay not stated. Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer. Found by resolver lane 4. Source: resolver lanes 2026-12-17 (extra leads).",
+  "note": "Posted 2026-12-16 (fiserv-workday); onsite, Sunnyvale, CA; pay not stated. Fiserv's Workday form asks whether you are employed by a Fiserv / First Data client, which only you can answer. Found by resolver lane 4. Source: resolver lanes 2026-12-17 (extra leads). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "1607e8871925",
   "added": "2026-12-17T08:21:19Z",
   "sent": [
@@ -70922,7 +70922,7 @@
   "title": "Vice President of Engineering, Distributed Systems",
   "url": "https://recruiterflow.com/nile/jobs/174",
   "apply_url": "https://recruiterflow.com/nile/jobs/174",
-  "note": "Posted 2026-12-15 (recruiterflow); Santa Clara, CA (on-site); not stated. Posted 2026-12-15 (the employer's Recruiterflow posting, JSON-LD datePosted; employer Nile Global Inc). Nile (cloud-managed enterprise network-as-a-service, Zero Trust campus networking) VP of Engineering, Distributed Systems: leads the teams building the cloud control plane (scalable distributed systems on AWS / GCP, provisioning, configuration and policy services), cloud security software and enterprise identity integrations (Entra ID, Okta, SAML / SCIM, RADIUS / 802.1X); 18+ years of software engineering with 10+ years of engineering leadership asked. Getro shows no location for it, so the getro.py pass dropped it on location; the employer page says on-site Santa Clara. No prior application. Found on jobs.8vc.com (Getro, query \"president\"). Source: VC lane 2026-12-17g. Source: vc lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-15; Santa Clara, CA (on-site); Recruiterflow page: open, JSON-LD datePosted 2026-12-15; on-site Santa Clara (Bay Area counts any mode). Nile hires on Recruiterflow (no bot-ATS copy).",
+  "note": "Posted 2026-12-15 (recruiterflow); Santa Clara, CA (on-site); not stated. Posted 2026-12-15 (the employer's Recruiterflow posting, JSON-LD datePosted; employer Nile Global Inc). Nile (cloud-managed enterprise network-as-a-service, Zero Trust campus networking) VP of Engineering, Distributed Systems: leads the teams building the cloud control plane (scalable distributed systems on AWS / GCP, provisioning, configuration and policy services), cloud security software and enterprise identity integrations (Entra ID, Okta, SAML / SCIM, RADIUS / 802.1X); 18+ years of software engineering with 10+ years of engineering leadership asked. Getro shows no location for it, so the getro.py pass dropped it on location; the employer page says on-site Santa Clara. No prior application. Found on jobs.8vc.com (Getro, query \"president\"). Source: VC lane 2026-12-17g. Source: vc lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-15; Santa Clara, CA (on-site); Recruiterflow page: open, JSON-LD datePosted 2026-12-15; on-site Santa Clara (Bay Area counts any mode). Nile hires on Recruiterflow (no bot-ATS copy). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "db4e14693283",
   "added": "2026-12-17T16:16:06Z",
   "sent": [
@@ -73008,7 +73008,8 @@
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
-  ]
+  ],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",
@@ -73091,7 +73092,8 @@
   "sent": [
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",
@@ -73508,7 +73510,7 @@
   "title": "Senior Full Stack Software Engineer \u2013 CAD Infrastructure Team",
   "url": "https://careers.qualcomm.com/careers/job/446719899054",
   "apply_url": "https://careers.qualcomm.com/careers/job/446719899054",
-  "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Santa Clara, CA; Qualcomm's own Eightfold page: open, JSON-LD datePosted 2026-12-16, but the requisition (3094092, CPU Engineering) was created 2026-07-17 and an older Dice copy shows a lower range, so this is likely ",
+  "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Santa Clara, CA; Qualcomm's own Eightfold page: open, JSON-LD datePosted 2026-12-16, but the requisition (3094092, CPU Engineering) was created 2026-07-17 and an older Dice copy shows a lower range, so this is likely  | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "686187d36930",
   "added": "2026-12-18T07:17:08Z",
   "sent": [
@@ -73770,7 +73772,7 @@
   "title": "Senior Software Development Engineer - C1.ai",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
   "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Software-Development-Engineer---C1ai_JR-0112671",
-  "note": "Posted 2026-12-18 (builtin); San Francisco, CA (Built In); $148,200 - $264,000. Workday's own careers site runs on Workday (workday.wd5.myworkdayjobs.com); our Workday lookups are being refused tonight, so the posting could not be matched for the bot. Built In dates it 2026-12-18. Source: hourly Built In bi1218m. Source: hourly bi1218m (Built In). | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; San Francisco, CA (C1 office; Built In: in-office); also lists Portland, OR; Workday req JR-0112671 found through the AnitaB Getro board (jobs.anitab.org search, imported 2026-12-18 13:49Z); Workday not read, so the Workday posting date is unconfirmed (main session confirms). | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification').",
+  "note": "Posted 2026-12-18 (builtin); San Francisco, CA (Built In); $148,200 - $264,000. Workday's own careers site runs on Workday (workday.wd5.myworkdayjobs.com); our Workday lookups are being refused tonight, so the posting could not be matched for the bot. Built In dates it 2026-12-18. Source: hourly Built In bi1218m. Source: hourly bi1218m (Built In). | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; San Francisco, CA (C1 office; Built In: in-office); also lists Portland, OR; Workday req JR-0112671 found through the AnitaB Getro board (jobs.anitab.org search, imported 2026-12-18 13:49Z); Workday not read, so the Workday posting date is unconfirmed (main session confirms). | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification'). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "88ea739ddf0e",
   "added": "2026-12-18T12:39:00Z",
   "sent": [
@@ -73834,7 +73836,8 @@
   "note": "Posting date not shown (workday); Miami, FL; not stated. | 2026-12-18 posting date NOT yet verified (Workday refused our lookups all night: 429 after 1-2 requests per hour). Check the date first (tools/wd_detail_1218.py) after ~17:00Z, then send to the Workday bot if posted on/after 2026-12-04. Source: wdsearch lane 20261218d. Source: wdsearch lane 20261218d (Workday, date unverified). | 2026-12-18T17:30:15Z Workday has refused every automated request from the cloud machine since ~06:30Z today (429 on the first lookup each hour), so this went to Apply Myself: check the posting date (last 14 days) before applying. | 2026-12-19T10:30:19Z: Lennar (lennar.wd1)'s Workday site answers the cloud machine with HTTP 403, so the bots cannot read or apply; check the posting date on the employer's page (7-day window: posted 2026-12-12 or later) before applying yourself.",
   "id": "87132851f633",
   "added": "2026-12-18T13:38:57Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",
@@ -74180,7 +74183,8 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-16"
+  "posted": "2026-12-16",
+  "dropped": "2026-12-22T08:21:06Z strict daily in-person in San Francisco (the form asks 'Are you able to work daily in person at our office in San Francisco?'); applicant 2026-12-22: no on-site 5 days in NY / SF"
  },
  {
   "route": "bot_hold",
@@ -74222,7 +74226,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",
@@ -74231,7 +74236,7 @@
   "title": "Software Engineer",
   "url": "https://jobs.netapp.com/job/San-Jose-Software-Engineer-CA-95128/1458979000/",
   "apply_url": "https://jobs.netapp.com/job/San-Jose-Software-Engineer-CA-95128/1458979000/",
-  "note": "Posted 2026-12-15 (successfactors); San Jose, CA (Dice: on-site; Bay Area); $227,800 - $338,800. Unleveled title kept under the Bay Area rule (pay max $338,800 >= $180K); the posting text names the role DataPelago's Principal Architect: technical lead for the data-processing platform NetApp acquired (multimodal ingestion and chunking, hybrid / GraphRAG retrieval, embedding management, low-latency context optimization for AI), POCs to productization. NetApp's only unleveled role on file (its 6 open rows and 3 applications are manager / director / VP / distinguished titles; with this row 8 of the 10-per-company limit). Employer date from jobs.netapp.com (microdata datePosted 2026-12-15; requisition 137435); Dice 2026-12-18T03:56Z. Apply on jobs.netapp.com (SuccessFactors). Dice listing: https://www.dice.com/job-detail/b41f4ba2-a862-4de7-86e5-c16c0c02bd4b Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261218e. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-15; San Jose, CA (Bay Area; no work mode stated); Open on jobs.netapp.com (SuccessFactors; datePosted 2026-12-15, requisition 137435); RAG / retrieval architecture work. Unleveled title, but the pay band is senior/principal level. No bot-ATS copy.",
+  "note": "Posted 2026-12-15 (successfactors); San Jose, CA (Dice: on-site; Bay Area); $227,800 - $338,800. Unleveled title kept under the Bay Area rule (pay max $338,800 >= $180K); the posting text names the role DataPelago's Principal Architect: technical lead for the data-processing platform NetApp acquired (multimodal ingestion and chunking, hybrid / GraphRAG retrieval, embedding management, low-latency context optimization for AI), POCs to productization. NetApp's only unleveled role on file (its 6 open rows and 3 applications are manager / director / VP / distinguished titles; with this row 8 of the 10-per-company limit). Employer date from jobs.netapp.com (microdata datePosted 2026-12-15; requisition 137435); Dice 2026-12-18T03:56Z. Apply on jobs.netapp.com (SuccessFactors). Dice listing: https://www.dice.com/job-detail/b41f4ba2-a862-4de7-86e5-c16c0c02bd4b Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 20261218e. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-15; San Jose, CA (Bay Area; no work mode stated); Open on jobs.netapp.com (SuccessFactors; datePosted 2026-12-15, requisition 137435); RAG / retrieval architecture work. Unleveled title, but the pay band is senior/principal level. No bot-ATS copy. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "b3a45f56746d",
   "added": "2026-12-18T19:54:27Z",
   "sent": [
@@ -74324,7 +74329,7 @@
   "title": "Director, Product Management Agentic- Platform",
   "url": "https://www.builtinnyc.com/job/director-product-management-agentic-platform/13776778",
   "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \"",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \" | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "e1f7b0292a2b",
   "added": "2026-12-18T21:32:34Z",
   "sent": [
@@ -74679,7 +74684,7 @@
   "title": "Senior/Principal Product Manager - C1.ai",
   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Product-Manager---C1ai_JR-0112708",
   "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-San-Francisco-C1/Senior-Product-Manager---C1ai_JR-0112708",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 140600-252000.  Source: hourly 1219a. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; USA, CA, San Francisco C1 (Built In: in-office); Workday req JR-0112708 (URL slug says Senior-Product-Manager---C1ai; title shown as Senior/Principal Product Manager - C1.ai) from an aggregator copy of the Workday ATS record dated 2026-12-18; Workda | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification').",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 140600-252000.  Source: hourly 1219a. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; USA, CA, San Francisco C1 (Built In: in-office); Workday req JR-0112708 (URL slug says Senior-Product-Manager---C1ai; title shown as Senior/Principal Product Manager - C1.ai) from an aggregator copy of the Workday ATS record dated 2026-12-18; Workda | Workday bot 2026-12-21: could not sign in to Workday Inc.'s own careers site (the bot's account there was never verified); apply on Workday's site (use 'Forgot password' or 'resend verification'). | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "b44d6f7a26d1",
   "added": "2026-12-19T00:26:45Z",
   "sent": [
@@ -76111,7 +76116,7 @@
   "title": "Sr AI Architect",
   "url": "https://stanfordmedicine.wd115.myworkdayjobs.com/SHC_External_Career_Site/job/Sr-AI-Architect_R2662579-1",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (workday); Palo Alto, CA (Dice: on-site; Bay Area); $91.68 - $121.48 per hour (full-time salaried scale; about $190,700 - $252,700 a year). Enterprise AI architect for Stanford Health Care: defines the organization's AI strategy, architecture principles, reference architectures and roadmap across clinical care, research, education and operations (GenAI / LLMs, agents, RAG, predictive models, governance); advisor to executives; 6+ yrs enterprise / solution / AI architecture. Fits the applicant's 2026-12-19 'Principal AI Architect .. Enterprise architect' note. Full-time day position whose pay is posted as an hourly scale (Stanford Health Care's format), not a contract rate. Workday req R2662579 on stanfordmedicine.wd115 (no Workday request made). Posted = Dice's date 2026-12-18T21:58Z; employer date unconfirmed (check the Workday posting date). Stanford Health Care: 0 applications. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Workday posting date 2026-12-17 (checked 14:35Z), Palo Alto (1830 Embarcadero). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:46:16Z): the Workday form has three short-answer questions only you can write (AI architecture direction you set, an AI solution you designed and shipped, responsible-AI considerations you handled). The bot also found: Stanford-group prior employment = Not Applicable; pay scale ($91.68-$121.48/h, about $191-253K) = Y; and the certification that you are not excluded from federal / state healthcare programs = Yes.",
+  "note": "Posted 2026-12-17 (workday); Palo Alto, CA (Dice: on-site; Bay Area); $91.68 - $121.48 per hour (full-time salaried scale; about $190,700 - $252,700 a year). Enterprise AI architect for Stanford Health Care: defines the organization's AI strategy, architecture principles, reference architectures and roadmap across clinical care, research, education and operations (GenAI / LLMs, agents, RAG, predictive models, governance); advisor to executives; 6+ yrs enterprise / solution / AI architecture. Fits the applicant's 2026-12-19 'Principal AI Architect .. Enterprise architect' note. Full-time day position whose pay is posted as an hourly scale (Stanford Health Care's format), not a contract rate. Workday req R2662579 on stanfordmedicine.wd115 (no Workday request made). Posted = Dice's date 2026-12-18T21:58Z; employer date unconfirmed (check the Workday posting date). Stanford Health Care: 0 applications. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Workday posting date 2026-12-17 (checked 14:35Z), Palo Alto (1830 Embarcadero). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:46:16Z): the Workday form has three short-answer questions only you can write (AI architecture direction you set, an AI solution you designed and shipped, responsible-AI considerations you handled). The bot also found: Stanford-group prior employment = Not Applicable; pay scale ($91.68-$121.48/h, about $191-253K) = Y; and the certification that you are not excluded from federal / state healthcare programs = Yes. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "d6627e73ce4c",
   "added": "2026-12-19T14:36:21Z",
   "sent": [
@@ -76127,7 +76132,7 @@
   "title": "Staff AI/ML Engineer Foundation Models of Medicine",
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Staff-AI-ML-Engineer-Foundation-Models-of-Medicine_453078",
   "apply_url": "",
-  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $200,475 - $334,125. Staff engineer on GSK's 'Foundation Models of Medicine' simulation platform: composable mechanistic / agent-based / learned simulation components, integration contracts and developer-facing APIs in Python, cross-team technical leadership; BS+10 / MS+7 / PhD+6 yrs; biology background not required (an engineering role, not research science). Workday req 453078 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed, but reqs 453076-453078 are newer than GSK 452814 (Senior AI/ML Engineer - World Models, posted 2026-12-10). GSK's Workday form asked two 'why GSK' questions on 2026-12-14 (the applicant's to answer: the bot can save a draft). GSK: 0 applications, 2 open rows (Human Physiology Modeling, World Models). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page.",
+  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $200,475 - $334,125. Staff engineer on GSK's 'Foundation Models of Medicine' simulation platform: composable mechanistic / agent-based / learned simulation components, integration contracts and developer-facing APIs in Python, cross-team technical leadership; BS+10 / MS+7 / PhD+6 yrs; biology background not required (an engineering role, not research science). Workday req 453078 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed, but reqs 453076-453078 are newer than GSK 452814 (Senior AI/ML Engineer - World Models, posted 2026-12-10). GSK's Workday form asked two 'why GSK' questions on 2026-12-14 (the applicant's to answer: the bot can save a draft). GSK: 0 applications, 2 open rows (Human Physiology Modeling, World Models). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "1822255d87da",
   "added": "2026-12-19T14:36:21Z",
   "sent": [
@@ -76155,7 +76160,7 @@
   "title": "Senior AI/ML Engineer, Foundation Models of Medicine",
   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Senior-AI-ML-Engineer--Foundation-Models-of-Medicine_453076",
   "apply_url": "",
-  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $160,050 - $266,750. Senior engineer on the same 'Foundation Models of Medicine' simulation platform as the Staff row (simulation / dynamic-system software, Python libraries and services, differentiable simulation and hybrid mechanistic / ML systems a plus); BS+8 / MS+5 / PhD+4 yrs. Workday req 453076 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed (req newer than 452814, posted 2026-12-10). Same GSK 'why GSK' form questions as the Staff row. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page.",
+  "note": "Posted 2026-12-18 (workday); San Francisco, CA (Dice: on-site; Bay Area); $160,050 - $266,750. Senior engineer on the same 'Foundation Models of Medicine' simulation platform as the Staff row (simulation / dynamic-system software, Python libraries and services, differentiable simulation and hybrid mechanistic / ML systems a plus); BS+8 / MS+5 / PhD+4 yrs. Workday req 453076 on gsk.wd5 (no Workday request made). Posted = Dice's date 2026-12-18T21:52Z; employer date unconfirmed (req newer than 452814, posted 2026-12-10). Same GSK 'why GSK' form questions as the Staff row. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): GSK's Workday form asks two 'why GSK' questions (answers only you can write), so the bot can only save a draft: apply on GSK's careers site. Date is Dice's (2026-12-18): check it on GSK's page. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "33a7ce5c997f",
   "added": "2026-12-19T14:36:21Z",
   "sent": [
@@ -76187,7 +76192,7 @@
   "title": "Lead Software Engineer",
   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Lead-Software-Engineer_R57607-1",
   "apply_url": "",
-  "note": "Posted 2026-12-19 (workday); San Jose, CA (Dice: on-site; Bay Area); $119,000 - $221,000. R&D engineer on the multi-threaded, distributed physical-synthesis engine of Cadence's Innovus Implementation System (C/C++ on Linux, data structures / algorithms, timing analysis; reinforcement-learning / agentic-AI optimization a plus): EDA product software in C++, like the Cadence Lead EDA SWE row of 12-18. Minimum qualifications list an MS in EE / CS (PhD track a plus): applicant's call. Workday req R57607 on cadence.wd1 (no Workday request made). Posted = Dice's date 2026-12-19T04:06Z; employer date unconfirmed: R57607 sits between R57541 (listed 12-11) and R57621 (listed 12-13), so its first posting may be about 12-11 / 12-12 - check the Workday date. Cadence: 1 application in 45 days, 4 open rows. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): Cadence's Workday form asks about commitments to another organization (your outside business), which only you can answer, and the posting lists an MS as a minimum qualification; check the posting date (Dice: 2026-12-19, may be 12-11/12). | 2026-12-21T05:44:46Z: Workday bot: Cadence asks whether you have applied to Cadence before and the date (your resume lists Cadence Design Systems 2019-2021), plus whether any commitment to another employer could interfere (No); give the date and submit on Cadence's Workday.",
+  "note": "Posted 2026-12-19 (workday); San Jose, CA (Dice: on-site; Bay Area); $119,000 - $221,000. R&D engineer on the multi-threaded, distributed physical-synthesis engine of Cadence's Innovus Implementation System (C/C++ on Linux, data structures / algorithms, timing analysis; reinforcement-learning / agentic-AI optimization a plus): EDA product software in C++, like the Cadence Lead EDA SWE row of 12-18. Minimum qualifications list an MS in EE / CS (PhD track a plus): applicant's call. Workday req R57607 on cadence.wd1 (no Workday request made). Posted = Dice's date 2026-12-19T04:06Z; employer date unconfirmed: R57607 sits between R57541 (listed 12-11) and R57621 (listed 12-13), so its first posting may be about 12-11 / 12-12 - check the Workday date. Cadence: 1 application in 45 days, 4 open rows. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice + leadership lanes 20261219f. | Apply Myself (2026-12-19T14:36:36Z): Cadence's Workday form asks about commitments to another organization (your outside business), which only you can answer, and the posting lists an MS as a minimum qualification; check the posting date (Dice: 2026-12-19, may be 12-11/12). | 2026-12-21T05:44:46Z: Workday bot: Cadence asks whether you have applied to Cadence before and the date (your resume lists Cadence Design Systems 2019-2021), plus whether any commitment to another employer could interfere (No); give the date and submit on Cadence's Workday. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "3ea5750bc976",
   "added": "2026-12-19T14:36:21Z",
   "sent": [
@@ -76221,7 +76226,8 @@
   "id": "c8838449fd50",
   "added": "2026-12-19T14:36:36Z",
   "sent": [],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "bot_hold",
@@ -76633,7 +76639,8 @@
   "sent": [
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",
@@ -76785,7 +76792,7 @@
   "title": "Principal Software Engineer",
   "url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer",
   "apply_url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer",
-  "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-20; Santa Clara, CA (on-site); UNVERIFIED: careers.amperecomputing.com answered 403 with a Cloudflare 'Just a moment' page (paused 1 h in blocks.json), as it did on 12-20; the 2026-12-20 date is Dice's, not the employer's. No Workd",
+  "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-20; Santa Clara, CA (on-site); UNVERIFIED: careers.amperecomputing.com answered 403 with a Cloudflare 'Just a moment' page (paused 1 h in blocks.json), as it did on 12-20; the 2026-12-20 date is Dice's, not the employer's. No Workd | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "959882475e4b",
   "added": "2026-12-20T19:19:06Z",
   "sent": [
@@ -77639,7 +77646,7 @@
   "title": "Founding Software Engineer, AI Agents",
   "url": "https://jobs.gem.com/shasta-health/am9icG9zdDrlEN0aas2dGBLiM77JaAXa",
   "apply_url": "https://jobs.gem.com/shasta-health/am9icG9zdDrlEN0aas2dGBLiM77JaAXa",
-  "note": "Posted 2026-12-16 (gem); San Francisco, CA (in office, in person with the founders); $150,000 - $220,000 base + 0.15% - 2.00% equity. AI healthcare 15 list (12-21): Posted 2026-12-16 (Gem first_published_at 2026-12-16T21:59Z from the public job-board API api.gem.com/job_board/v0/shasta-health/job_posts/; Shasta's Gem board is new: both postings created 12-16, requisitions R1 / R2). Shasta Health (YC S23): AI voice / SMS agents that answer patient calls, book visits and verify insurance for outpatient rehab / PT clinics (hundreds of clinics). Founding engineer who builds and operates the agents end to end (voice and messaging, EMRs, payer portals, evals / monitoring) with clinic staff. The Gem posting states no years. FLAG: the same role is still listed on YC Work at a Startup as 'Founding Engineer, AI Agents' (ycombinator.com/companies/shasta-health/jobs/7ayoHiu-founding-engineer-ai-agents, datePosted 2026-08-27, SF or NY, same $150K-$220K) with YC's minimum-experience field '3+ years' - drop this row if the 'postings asking under 5 years' rule is read to cover it. Kept under the brief's 'founding engineers count when senior-level by the rules' (SF unleveled: pay max >= $180K); Shasta's only unleveled row; the applicant's list names it ('Founding AI Engineer'). Other Shasta roles: Founding GTM Engineer (Technical Sales) and Founding Account Executive (sales, out). Gem has no bot -> Apply Myself on the Gem page. hc15b lane (applicant's list of 15 AI healthcare startups, 2026-12-21 ~11:00 AM PT). gates.allow: ok (0 prior). Flag: the same role's older YC listing says 3+ years; the Gem posting states no minimum. Source: hc15b list 1221.",
+  "note": "Posted 2026-12-16 (gem); San Francisco, CA (in office, in person with the founders); $150,000 - $220,000 base + 0.15% - 2.00% equity. AI healthcare 15 list (12-21): Posted 2026-12-16 (Gem first_published_at 2026-12-16T21:59Z from the public job-board API api.gem.com/job_board/v0/shasta-health/job_posts/; Shasta's Gem board is new: both postings created 12-16, requisitions R1 / R2). Shasta Health (YC S23): AI voice / SMS agents that answer patient calls, book visits and verify insurance for outpatient rehab / PT clinics (hundreds of clinics). Founding engineer who builds and operates the agents end to end (voice and messaging, EMRs, payer portals, evals / monitoring) with clinic staff. The Gem posting states no years. FLAG: the same role is still listed on YC Work at a Startup as 'Founding Engineer, AI Agents' (ycombinator.com/companies/shasta-health/jobs/7ayoHiu-founding-engineer-ai-agents, datePosted 2026-08-27, SF or NY, same $150K-$220K) with YC's minimum-experience field '3+ years' - drop this row if the 'postings asking under 5 years' rule is read to cover it. Kept under the brief's 'founding engineers count when senior-level by the rules' (SF unleveled: pay max >= $180K); Shasta's only unleveled row; the applicant's list names it ('Founding AI Engineer'). Other Shasta roles: Founding GTM Engineer (Technical Sales) and Founding Account Executive (sales, out). Gem has no bot -> Apply Myself on the Gem page. hc15b lane (applicant's list of 15 AI healthcare startups, 2026-12-21 ~11:00 AM PT). gates.allow: ok (0 prior). Flag: the same role's older YC listing says 3+ years; the Gem posting states no minimum. Source: hc15b list 1221. | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
   "id": "5ddef371bb71",
   "added": "2026-12-21T19:16:06Z",
   "sent": [
@@ -78911,7 +78918,8 @@
   "added": "2026-12-22T00:18:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "2026-12-22T08:20:27Z Florida-only (Florida out since 2026-12-22 ~05:52Z; no remote / SF Bay Area / NY / NJ location)"
  },
  {
   "route": "apply_myself",

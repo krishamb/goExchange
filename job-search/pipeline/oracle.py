@@ -31,7 +31,7 @@ FLORIDA_RX = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? l
 FLORIDA_OK = False
 NOT_FL = re.compile(r"argentina|uruguay|buenos aires|montevideo|russia", re.I)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NY_LEAD", "STRICT5"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 exec(src[src.index("def pay_max("):src.index("def txt(")], ns)
 pay_max = ns["pay_max"]
@@ -83,9 +83,10 @@ for t in TEN:
                 bay = ns["BAY"].search(locs) and not (ns["NONUS"].search(locs) and not re.search(r"\bca\b|california|bay area", locs, re.I))
                 if bay and not ("HYBRID" in wt and not ns["BAY"].search(r.get("PrimaryLocation") or "")): place = "SF Bay Area"
                 elif remote and us: place = "remote (US)"
-                elif (re.search(r"new york|\bnyc\b|manhattan|brooklyn", locs, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark", locs, re.I) and ns["NY_LEAD"].search(ti)): place = "New York (leadership)"   # 2026-12-22: same as workday.py (applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay"; 2026-12-22 "Only NYC, SF, Nothing else" + "Fully Remote")
+                elif re.search(r"new york|\bnyc\b|manhattan|brooklyn|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)", locs, re.I) and (ns["NY_LEAD"].search(ti) or not t.get("fin")): place = "New York / New Jersey"   # 2026-12-22 applicant: NY + NJ for senior titles unless 5 days a week on site; at financial firms only leadership titles
                 elif FLORIDA_OK and FLORIDA_RX.search(locs) and not NOT_FL.search(locs): place = "Florida"   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
                 else: W("location: " + ("non-US" if not us else "on-site / hybrid outside the Bay Area")); continue
+                if place != "remote (US)" and ns["STRICT5"].search(body): W("location: on site 5 days a week"); continue   # 2026-12-22 applicant
                 pm = pay_max(body)
                 if pm and pm < 180000: W("pay below floor"); continue
                 ok, gw = g.allow(co, ti, extra=keep)

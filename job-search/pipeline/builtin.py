@@ -42,7 +42,7 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
 try: seen = set(json.load(open(SEEN)))
 except Exception: seen = set()
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
-for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE", "NY_LEAD"):
+for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE", "NY_LEAD", "STRICT5"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 REFUSED = set()
 FLORIDA = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # same as harvest.py loc_ok (2026-12-18)
@@ -121,7 +121,11 @@ for c in cards.values():
                      and (c.get("wp") == "Hybrid" or re.search(r"\bhybrid (schedule|work|model|role|position|environment|arrangement)\b|\b[1-4] days (a|per) week in (the |our )?office", txt(jp.get("description")), re.I)))
     ny_lead = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan", s, re.I) and not re.search(r"new jersey|jersey city|hoboken|newark|, ?NJ\b", s, re.I) and ns["NY_LEAD"].search(jp.get("title") or t))   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" (on-site too)
     florida = FLORIDA_OK and bool(FLORIDA.search(s)) and not re.search(r"argentina|uruguay|buenos aires|montevideo", s, re.I)   # applicant 2026-12-17 ~6:10 PM PT: Florida in any work mode
-    if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead and not florida: W("location: on-site / hybrid outside the Bay Area, New York and Florida"); continue
+    # 2026-12-22 applicant: New York and New Jersey count for senior titles in any work mode ("NJ is fine as long as senior level Roles";
+    # "include ONSITE which is not strict 5 days or not mentioned"); only a posting that requires 5 days a week on site is out.
+    nynj = bool(re.search(r"new york|\bnyc\b|brooklyn|manhattan|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|, ?NJ\b", s, re.I))
+    if not remote and not ns["BAY"].search(s) and not ny_hybrid and not ny_lead and not nynj and not florida: W("location: on-site / hybrid outside the Bay Area, New York and New Jersey"); continue
+    if not remote and ns["STRICT5"].search(txt(jp.get("description"))): W("location: on site 5 days a week"); continue
     if remote and ns["NONUS"].search(s) and not ns["USOK"].search(s): W("location: non-US"); continue
     if re.search(r"support(ing)? (a|the|our) (large )?(federal|government|dod|va)\b|federal (government )?(client|contract|agency|program)|public trust|security clearance|\bts/sci\b|polygraph(?! protection act)", txt(jp.get("description")), re.I):
         W("federal contractor / clearance"); continue

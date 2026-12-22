@@ -1680,3 +1680,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   current Senior Government Official (SGO) and/or do you currently hold, or have you held within the last five years, a SGO
   position?"): "No". This is now a saved fact for the same question on other forms (SGO referral / relative / held an SGO post in 5
   years -> No). Broader family-government questions (immediate family employed by any government) remain the applicant's.
+- 2026-12-22 ~08:15-08:22Z (applicant): "Attach the latest Apply Myself List which has job for the past 7 days with no ONSITE 5 days
+  in NY or SF. Fully Remote is fine", then "Some says ONSITE but not Strictly 5 days per week. Hence include ONSITE which is not
+  strict 5 days or not mentioned" -> WORK MODE RULE: only roles whose posting REQUIRES 5 days a week on site (or "daily in person",
+  "fully in-office", "100% on-site", "Monday-Friday in the office") are out, in New York, New Jersey and the SF Bay Area alike.
+  On-site with no day count, 3-4 office days, hybrid and remote are in. harvest.py STRICT5 regex (shared with workday.py, oracle.py,
+  builtin.py) drops "location: on site 5 days a week". New York / New Jersey on-site or unstated roles now count for every senior
+  title (HARVEST_NY_ONSITE defaults on; =0 restores leadership-only); at financial firms (wd / orc tenants with fin: true) NY / NJ
+  count only for leadership titles, and the bots' investment-bank guard still refuses IB non-leadership NY / NJ on-site roles.
+  Apply Myself list ALL_ROLES_2026-12-22_0821Z (167 roles, 7 days) sent; Landing Staff PM (SF, "work daily in person") dropped.
+- 2026-12-22 ~08:18Z (applicant): "NJ is fine as long as senior level Roles" -> New Jersey counts like New York for Senior / Staff /
+  Principal / Lead / Manager / leadership titles (the title rules already require senior level). tools/apply.py location_block no
+  longer refuses New Jersey (the Workday bot loads the same guard); harvest.py loc_ok treats NJ hybrid like NY hybrid.

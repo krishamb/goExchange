@@ -2108,8 +2108,9 @@ def location_block(company, url="", loc="", where="", title=""):
     primary=(m.group(1).replace("-"," ") if m else "")+" "+first
     alltext=" ".join([url or "",loc or "",where or ""])
     if re.search(r"\bremote\b",primary+" "+alltext,re.I) and not re.search(r"hybrid|on-?site|in[- ]office",alltext,re.I): return None   # fully remote, even when an NJ/NY city is listed
-    if NJ_LOC.search(primary): return "New Jersey hybrid/on-site role (applicant: never)"
-    if IB_CO.search(company or "") and IB_NY_LEAD.search(title or "") and not NJ_LOC.search(primary): return None   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" / "As long as it is Leadership Role, apply automatically as Citibank is hiring" (on-site included); earlier the same day: NY hybrid is fine at banks for CTO / CIO / Head of / executive / VP of Engineering / Director / Senior Director roles
+    # 2026-12-22 ~08:18Z applicant: "NJ is fine as long as senior level Roles" -> New Jersey is no longer blocked (the sweeps hand the
+    # bots senior-level rows only); an investment bank's non-leadership NY / NJ on-site roles stay out (below).
+    if IB_CO.search(company or "") and IB_NY_LEAD.search(title or ""): return None   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" / "As long as it is Leadership Role, apply automatically as Citibank is hiring" (on-site included); earlier the same day: NY hybrid is fine at banks for CTO / CIO / Head of / executive / VP of Engineering / Director / Senior Director roles
     if IB_CO.search(company or "") and (NY_LOC.search(primary) or NJ_LOC.search(primary) or (not primary.strip() and (where or "").strip().lower()=="nyc")): return "investment bank with on-site presence in New York (applicant: never)"
     return None
 # one company behind two Greenhouse board names (found from the security-code e-mail's company name)
