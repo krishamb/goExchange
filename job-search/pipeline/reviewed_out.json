@@ -3368,8 +3368,8 @@
  "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/212033": {
   "company": "DTCC",
   "title": "Lead Systems Engineer",
-  "at": "2026-12-19T20:33:04Z",
-  "why": "Kafka platform administration in DTCC's IT infrastructure group (infrastructure operations, not software engineering)"
+  "at": "2026-12-22T00:18:06Z",
+  "why": "Kafka administration (infrastructure operations), SRE/DevOps-type role."
  },
  "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42496": {
   "company": "Florida Blue",
@@ -3634,5 +3634,23 @@
   "title": "Product Manager, Data & AI",
   "at": "2026-12-22T00:01:19Z",
   "why": "Only on jobicy; Freshpaint's own Ashby board (4 roles) has no such posting, so it is closed or mislisted."
+ },
+ "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26162474": {
+  "company": "Marriott",
+  "title": "Executive Director of Engineering",
+  "at": "2026-12-22T00:19:02Z",
+  "why": "Hotel property engineering (facilities) at a resort, not software."
+ },
+ "https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28520": {
+  "company": "Hilton Grand Vacations",
+  "title": "Asst Director Engineering",
+  "at": "2026-12-22T00:19:02Z",
+  "why": "Resort facilities engineering, not software."
+ },
+ "https://jobs.smartrecruiters.com/WesternDigital/744000168325689-manager-maintenance-engineering-night-shift-sun-tues-alternating-sat-7pm-7-30am": {
+  "company": "Western Digital",
+  "title": "Manager, Maintenance Engineering (Night Shift) - Sun-Tues & alternating Sat 7pm-7:30am",
+  "at": "2026-12-22T00:19:02Z",
+  "why": "Manufacturing maintenance manager on night shift."
  }
 }

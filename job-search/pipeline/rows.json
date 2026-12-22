@@ -78657,5 +78657,65 @@
   "id": "b29daeafd978",
   "added": "2026-12-22T00:01:19Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oraclecloud",
+  "company": "Florida Blue",
+  "title": "Enterprise Business Architect (Jacksonville, FL)",
+  "url": "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42496",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (oraclecloud); hybrid, Jacksonville, FL (hybrid); $119.4K-$194K. Posted 2026-12-17 (Oracle sweep orc1221a); Florida (Jacksonville, hybrid); pay $119,400-$194,000; asks 5-7 years; business-capability models and architecture roadmaps (Enterprise Architecture). Oracle Recruiting Cloud (bot). Resume: main (architect). Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "id": "ed9b8a7e10c2",
+  "added": "2026-12-22T00:18:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oraclecloud",
+  "company": "First Horizon",
+  "title": "IT ARCHITECT II (Banking Application Architect)",
+  "url": "https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1873",
+  "apply_url": "",
+  "note": "Posted 2026-12-14 (oraclecloud); Memphis, TN / Raleigh, NC / Charlotte, NC / Birmingham, AL / Florida; pay not stated. Posted 2026-12-14 (Oracle sweep orc1221a); bank; Florida among the listed locations; pay not stated; years not stated; hands-on solution architect for digital banking apps in the Core Enterprise Architecture team. Oracle Recruiting Cloud (bot). Resume: main (architect). Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "id": "b85311dd580e",
+  "added": "2026-12-22T00:18:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "oraclecloud",
+  "company": "First Horizon",
+  "title": "Senior Product Manager, ACH",
+  "url": "https://ibpwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1879",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (oraclecloud); Memphis / Nashville, TN; Tampa, FL; Atlanta, GA; Charlotte, NC; Birmingham, AL; pay not stated. Posted 2026-12-15 (Oracle sweep orc1221a); bank (Treasury Management, ACH payment rail); Tampa, FL is one of the locations; pay not stated; asks 5+ years PM. Oracle Recruiting Cloud (bot). Resume: main. Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "id": "6939f326072d",
+  "added": "2026-12-22T00:18:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "DTCC",
+  "title": "Senior Principal Software Engineer \u2013 Application Modernization",
+  "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215425",
+  "apply_url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215425",
+  "note": "Posted 2026-12-21 (employer site); Boston, MA / Jersey City, NJ / Tampa, FL / Dallas, TX; pay not stated. Posted 2026-12-21 (Oracle sweep orc1221a); Tampa, FL is one of the locations; pay not stated; asks 10-15 years (Java, distributed systems, cloud). DTCC's form asks securities-industry and rescinded-offer questions that are yours to answer, so it is on Apply Myself (Oracle site). Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "id": "afd9134d47ee",
+  "added": "2026-12-22T00:18:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "SAP",
+  "title": "Senior Product Manager, HCM Autonomous Suite, Palo Alto",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168301894-senior-product-manager-hcm-autonomous-suite-palo-alto-",
+  "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168301894-senior-product-manager-hcm-autonomous-suite-palo-alto-",
+  "note": "Posted 2026-12-21 (employer site); Palo Alto, CA; pay not stated. Posted 2026-12-21 (SmartRecruiters sweep sr1221a); SF Bay Area (Palo Alto); pay not stated. SmartRecruiters has no bot: apply on the SmartRecruiters page. Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "id": "9d1b4a5ee266",
+  "added": "2026-12-22T00:18:06Z",
+  "sent": []
  }
 ]

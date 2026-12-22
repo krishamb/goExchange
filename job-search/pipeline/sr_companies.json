@@ -1,72 +1,19 @@
 [
- {
-  "id": "ServiceNow",
-  "company": "ServiceNow"
- },
- {
-  "id": "SAPITBusinessSysteme",
-  "company": "SAP IT Business Systeme"
- },
- {
-  "id": "TheNielsenCompany",
-  "company": "The Nielsen Company"
- },
- {
-  "id": "experian",
-  "company": "Experian"
- },
- {
-  "id": "Travoom",
-  "company": "Travoom",
-  "skip": "salary deferred until the company is funded (effectively unpaid)"
- },
- {
-  "id": "WesternDigital",
-  "company": "Western Digital"
- },
- {
-  "id": "SGS",
-  "company": "SGS"
- },
- {
-  "id": "EVB",
-  "company": "EVB"
- },
- {
-  "id": "CityAndCountyOfSanFrancisco1",
-  "company": "City and County of San Francisco"
- },
- {
-  "id": "NextStepSystems",
-  "company": "Next Step Systems",
-  "skip": "staffing agency (leadership lane 2026-12-07: its CTO listing is for a client)"
- },
- {
-  "id": "Mirantis",
-  "company": "Mirantis"
- },
- {
-  "id": "BoschGroup",
-  "company": "Bosch Group"
- },
- {
-  "id": "AristaNetworks",
-  "company": "Arista Networks"
- },
- {
-  "id": "Wise",
-  "company": "Wise"
- },
- {
-  "id": "Freshworks",
-  "company": "Freshworks"
- },
- {
-  "id": "Canva",
-  "company": "Canva"
- },
- {
-  "id": "NielsenIQ",
-  "company": "NielsenIQ"
- }
+{"id": "ServiceNow", "company": "ServiceNow"},
+{"id": "SAPITBusinessSysteme", "company": "SAP IT Business Systeme"},
+{"id": "TheNielsenCompany", "company": "The Nielsen Company"},
+{"id": "experian", "company": "Experian"},
+{"id": "Travoom", "company": "Travoom", "skip": "salary deferred until the company is funded (effectively unpaid)"},
+{"id": "WesternDigital", "company": "Western Digital"},
+{"id": "SGS", "company": "SGS"},
+{"id": "EVB", "company": "EVB"},
+{"id": "CityAndCountyOfSanFrancisco1", "company": "City and County of San Francisco"},
+{"id": "NextStepSystems", "company": "Next Step Systems", "skip": "staffing agency (leadership lane 2026-12-07: its CTO listing is for a client)"},
+{"id": "Mirantis", "company": "Mirantis"},
+{"id": "BoschGroup", "company": "Bosch Group"},
+{"id": "AristaNetworks", "company": "Arista Networks"},
+{"id": "Wise", "company": "Wise"},
+{"id": "Freshworks", "company": "Freshworks"},
+{"id": "Canva", "company": "Canva"},
+{"id": "NielsenIQ", "company": "NielsenIQ"}
 ]
