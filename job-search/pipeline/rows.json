@@ -10678,7 +10678,7 @@
   "title": "Director of Engineering, Core AI Experience",
   "url": "https://www.linkedin.com/jobs/view/4487865180/",
   "apply_url": "",
-  "note": "Posted 2026-12-02 (employer site); Remote (LinkedIn), San Francisco, CA; bay area; pay not stated. LinkedIn remote leadership search; employer posting not found on a known board - apply via the LinkedIn listing or the employer's site; check that the posting itself is remote Source: LinkedIn remote leadership 2026-12-02 21:00Z.",
+  "note": "Posted 2026-12-02 (employer site); Remote (LinkedIn), San Francisco, CA; bay area; pay not stated. LinkedIn remote leadership search; employer posting not found on a known board - apply via the LinkedIn listing or the employer's site; check that the posting itself is remote Source: LinkedIn remote leadership 2026-12-02 21:00Z. | 2026-12-22T00:22:55Z: Released by the applicant (\"Apply to all 7\"). Employer posting is on Retool's Gem board (https://jobs.gem.com/retool), on-site SF, posted 2026-11-10; Gem has no bot, so apply there (or via the LinkedIn listing).",
   "id": "2c6f14471c79",
   "added": "2026-12-02T21:01:48Z",
   "sent": [
@@ -10693,7 +10693,7 @@
    "2026-12-09T05:02:57Z",
    "2026-12-13T05:03:57Z"
   ],
-  "dropped": "2026-12-14T04:27Z: older than 14 days (employer posting found by resolver lane 2026-12-14: https://jobs.gem.com/retool/am9icG9zdDrRFjThRFMzl8GqI3_7B9yl)"
+  "released": true
  },
  {
   "route": "apply_myself",
@@ -78659,13 +78659,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "oraclecloud",
   "company": "Florida Blue",
   "title": "Enterprise Business Architect (Jacksonville, FL)",
   "url": "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/floridablue/job/42496",
   "apply_url": "",
-  "note": "Posted 2026-12-17 (oraclecloud); hybrid, Jacksonville, FL (hybrid); $119.4K-$194K. Posted 2026-12-17 (Oracle sweep orc1221a); Florida (Jacksonville, hybrid); pay $119,400-$194,000; asks 5-7 years; business-capability models and architecture roadmaps (Enterprise Architecture). Oracle Recruiting Cloud (bot). Resume: main (architect). Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "note": "Posted 2026-12-17 (oraclecloud); hybrid, Jacksonville, FL (hybrid); $119.4K-$194K. Posted 2026-12-17 (Oracle sweep orc1221a); Florida (Jacksonville, hybrid); pay $119,400-$194,000; asks 5-7 years; business-capability models and architecture roadmaps (Enterprise Architecture). Oracle Recruiting Cloud (bot). Resume: main (architect). Source: Oracle orc1221a + SmartRecruiters sr1221a. | 2026-12-22T00:22:55Z: Oracle bot filled the form but did not submit: it ends with a typed 'Full Name' signature field, which is yours to sign. Apply on the Oracle page.",
   "id": "ed9b8a7e10c2",
   "added": "2026-12-22T00:18:06Z",
   "sent": []
@@ -78680,7 +78680,8 @@
   "note": "Posted 2026-12-14 (oraclecloud); Memphis, TN / Raleigh, NC / Charlotte, NC / Birmingham, AL / Florida; pay not stated. Posted 2026-12-14 (Oracle sweep orc1221a); bank; Florida among the listed locations; pay not stated; years not stated; hands-on solution architect for digital banking apps in the Core Enterprise Architecture team. Oracle Recruiting Cloud (bot). Resume: main (architect). Source: Oracle orc1221a + SmartRecruiters sr1221a.",
   "id": "b85311dd580e",
   "added": "2026-12-22T00:18:06Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-22T00:22:55Z: mid-level title (IT Architect II); the Oracle bot's level guard refused it (applicant rule: Senior/Staff/Principal+)."
  },
  {
   "route": "bot_hold",
@@ -78717,5 +78718,71 @@
   "id": "9d1b4a5ee266",
   "added": "2026-12-22T00:18:06Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "GenBio AI",
+  "title": "Director, Engineering",
+  "url": "https://jobs.lever.co/genbio/bd52a559-4c7f-469e-a78d-d230710df648",
+  "apply_url": "https://jobs.lever.co/genbio/bd52a559-4c7f-469e-a78d-d230710df648/apply",
+  "note": "Posted 2026-08-18 (lever); onsite, Palo Alto, CA (on-site); $300K-$400K. Posted 2026-08-18 (Lever genbio); SF Bay Area (Palo Alto, on-site); pay $300,000-$400,000. Released 2026-12-22 00:2xZ (applicant: \"Apply to all 7\" leadership roles posted before Dec 14). Source: leadership 7 released by applicant.",
+  "id": "ead89b4577e2",
+  "added": "2026-12-22T00:22:47Z",
+  "sent": [],
+  "released": true,
+  "requeue": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Sterling Labs",
+  "title": "Head of AI Engineering",
+  "url": "https://sterlinglabs.co/careers/head-of-ai-engineering",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (employer site); onsite, San Francisco or New York (in office 5 days); $230K-$300K. Posted 2026-12-08 (Sterling Labs careers page, JSON-LD date); AI investing / brokerage platform (Lightspeed portfolio) launching trading; SF or NY, in office five days, reports to the CTO; pay $230K-$300K. No ATS: apply by email to join@sterlinglabs.co (one email can name all four Head roles; send the executive resume). Released 2026-12-22 00:2xZ (applicant: \"Apply to all 7\" leadership roles posted before Dec 14). Source: leadership 7 released by applicant.",
+  "id": "b55f97510867",
+  "added": "2026-12-22T00:22:47Z",
+  "sent": [],
+  "released": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Sterling Labs",
+  "title": "Head of Back-End Engineering",
+  "url": "https://sterlinglabs.co/careers/head-of-back-end-engineering",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (employer site); onsite, San Francisco or New York (in office 5 days); $220K-$290K. Posted 2026-12-08 (Sterling Labs careers page, JSON-LD date); AI investing / brokerage platform (Lightspeed portfolio) launching trading; SF or NY, in office five days, reports to the CTO; pay $220K-$290K. No ATS: apply by email to join@sterlinglabs.co (one email can name all four Head roles; send the executive resume). Released 2026-12-22 00:2xZ (applicant: \"Apply to all 7\" leadership roles posted before Dec 14). Source: leadership 7 released by applicant.",
+  "id": "78f041e83541",
+  "added": "2026-12-22T00:22:47Z",
+  "sent": [],
+  "released": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Sterling Labs",
+  "title": "Head of Trading Platform Engineering",
+  "url": "https://sterlinglabs.co/careers/head-of-trading-platform-engineering",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (employer site); onsite, San Francisco or New York (in office 5 days); $230K-$290K. Posted 2026-12-08 (Sterling Labs careers page, JSON-LD date); AI investing / brokerage platform (Lightspeed portfolio) launching trading; SF or NY, in office five days, reports to the CTO; pay $230K-$290K. No ATS: apply by email to join@sterlinglabs.co (one email can name all four Head roles; send the executive resume). Released 2026-12-22 00:2xZ (applicant: \"Apply to all 7\" leadership roles posted before Dec 14). Source: leadership 7 released by applicant.",
+  "id": "9af763621ab4",
+  "added": "2026-12-22T00:22:47Z",
+  "sent": [],
+  "released": true
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Sterling Labs",
+  "title": "Head of Front-End Engineering",
+  "url": "https://sterlinglabs.co/careers",
+  "apply_url": "",
+  "note": "Posted 2026-12-08 (employer site); onsite, San Francisco or New York (in office 5 days); $220K-$290K. Posted 2026-12-08 (Sterling Labs careers page, JSON-LD date); AI investing / brokerage platform (Lightspeed portfolio) launching trading; SF or NY, in office five days, reports to the CTO; pay $220K-$290K. No ATS: apply by email to join@sterlinglabs.co (one email can name all four Head roles; send the executive resume). Released 2026-12-22 00:2xZ (applicant: \"Apply to all 7\" leadership roles posted before Dec 14). Source: leadership 7 released by applicant.",
+  "id": "8d7b3e6681ac",
+  "added": "2026-12-22T00:22:47Z",
+  "sent": [],
+  "released": true
  }
 ]

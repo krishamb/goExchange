@@ -4979,5 +4979,9 @@
  "in-telecom.com": {
   "until": 1797901269.558629,
   "why": "403 on /careers/ at 2026-12-22T00:01:09Z (first request after robots.txt)"
+ },
+ "api.gem.com": {
+  "until": 1797902567.6571085,
+  "why": "403 on robots.txt at 2026-12-22T00:22:47Z"
  }
 }
