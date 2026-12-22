@@ -1633,3 +1633,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   answered per item from the applicant's facts ("Not applicable. I am a U.S. citizen and do not need a visa or work permit
   to work in the United States.") in wd_batch_1221m. Chain wd_chain_1221d: BlackRock x2 -> Avalara 2 description reads ->
   wdnew1221b search resume (WD_GAP=4), each step after the pause + 5 min.
+- 2026-12-22 05:01Z 9 PM PT routine (Monday Dec 21 PT): day count 29 bot submissions so far. Sent LEADERSHIP_LIST_2026-12-22_0501Z
+  (20 exec, 15 director, 4 crypto, 23 lead) and ALL_ROLES_2026-12-22_0501Z (180 Apply Myself rows found in 7 days and posted since
+  12-15; 99 older and 38 undated left out); built with ROWS_NO_BOTHOLD=1 / LEAD_EXCLUDE so Genworth Lead Data Engineer and the
+  Federal Reserve FedNow Sr SWE (queued for the Workday bot after the 04:59Z 429 pause, wd_chain_1222c) are not listed twice.
+  Workday new-tenant search wdnew1221b finished (71 sites; 13 new: Genworth + Federal Reserve -> bot; Moelis x2 IB coverage
+  bankers, Bloom server admin, J&J operational-excellence reviewed out; Sprinklr, Mutual of Omaha x2, Bloom x2, PacBio, Ensora
+  wait for description reads after the pause). Signature Aviation (new Oracle site hdbt / CX_1) ends with a typed Full Name
+  signature -> Apply Myself; Gigawatt AI is on Rippling (api.rippling.com board read) -> Apply Myself. LinkedIn guest search
+  waits for its 24 h spacing (~07:45Z).
