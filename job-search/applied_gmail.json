@@ -5553,7 +5553,11 @@
     "Associate Principal Solution Architect",
     "Senior Technical Architect"
    ],
-   "status": "rejected 2026-11-25 (Associate Principal Solution Architect): Greenhouse email 'Update on your application with Conga': moved forward with another candidate"
+   "status": "rejected 2026-11-25 (Associate Principal Solution Architect): Greenhouse email 'Update on your application with Conga': moved forward with another candidate | rejected 2026-12-22 (Senior Technical Architect)",
+   "rejected_roles": [
+    "Senior Technical Architect"
+   ],
+   "rejected": true
   },
   "connecttechtalentdice": {
    "name": "Connect Tech+Talent (Dice)",
@@ -34271,7 +34275,12 @@
    "count": 1,
    "roles": [
     "Director, Internationalization Engineering"
-   ]
+   ],
+   "rejected_roles": [
+    "Director, Internationalization Engineering"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Director, Internationalization Engineering)"
   },
   "rapidfort": {
    "name": "RapidFort",
@@ -35835,6 +35844,26 @@
     "Senior Product Manager, Retention",
     "Senior Software Engineer",
     "Lead Product Manager, Digital Identity & Payments"
+   ]
+  },
+  "newsweek": {
+   "name": "Newsweek",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Director of Engineering"
+   ]
+  },
+  "instead": {
+   "name": "Instead",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer"
    ]
   }
  }

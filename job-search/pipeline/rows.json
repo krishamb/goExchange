@@ -79796,5 +79796,77 @@
   "id": "e680d1f2b0e7",
   "added": "2026-12-22T17:07:27Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "TE Connectivity",
+  "title": "Senior Manager, Data Analytics & AI",
+  "url": "https://careers.te.com/job/Senior-Manager%2C-Data-Analytics-&-AI/163456-en_US/",
+  "apply_url": "",
+  "note": "Posted 2026-12-15 (successfactors); location as posted; $190,200 - $285,400. From the applicant's TE Connectivity job alert (Director AI Enablement agent), 2026-12-22. Workplace Type: Remote ('remote within the United States'); posting start 12/15/26; pay $190.2K-$285.4K; SuccessFactors (no bot) - apply on careers.te.com. Source: TE Connectivity job alert (Gmail, 2026-12-22).",
+  "id": "bdddf1393d9d",
+  "added": "2026-12-22T18:01:27Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Mudflap",
+  "title": "Software Engineer, Ruby on Rails",
+  "url": "https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce",
+  "apply_url": "https://jobs.ashbyhq.com/mudflap/f1b645f3-b214-40d0-88d1-4ca7a5df93ce/application",
+  "note": "Posted 2026-12-22 (ashby); location as posted; $150K \u2013 $295K.  Source: hourly sweep 1222p (Ashby/Lever, posted 2026-12-22).",
+  "id": "5ff3c0ff21c1",
+  "added": "2026-12-22T18:08:08Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Loop Returns",
+  "title": "Senior Product Manager",
+  "url": "https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38",
+  "apply_url": "https://jobs.lever.co/loopreturns/dbd88604-f115-4e36-9d98-01b6ba42ba38/apply",
+  "note": "Posted 2026-12-22 (lever); location as posted; $150000 - $200000.  Source: hourly sweep 1222p (Ashby/Lever, posted 2026-12-22).",
+  "id": "87c8a41fdf04",
+  "added": "2026-12-22T18:08:08Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Affiniti",
+  "title": "Product Manager",
+  "url": "https://jobs.ashbyhq.com/affiniti/ceab3e35-278d-4202-a518-8fcdbaf7cc99",
+  "apply_url": "https://jobs.ashbyhq.com/affiniti/ceab3e35-278d-4202-a518-8fcdbaf7cc99/application",
+  "note": "Posted 2026-12-22 (ashby); location as posted; $180K \u2013 $200K \u2022 Offers Equity \u2022 Reimbursed Relocation, Free Lunch and Dinner (In NYC), Paid Technology Equipment Set Up, Health, Dental, and Vision Insurance Fully Paid.  Source: hourly sweep 1222p (Ashby/Lever, posted 2026-12-22).",
+  "id": "a33f15fa2f1b",
+  "added": "2026-12-22T18:08:08Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Newsweek",
+  "title": "Director of Engineering",
+  "url": "https://job-boards.greenhouse.io/newsweek/jobs/4737868006",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; $180,000 - $200,000,.  Source: Greenhouse named read (Built In finds, posted 2026-12-22).",
+  "id": "35e026881472",
+  "added": "2026-12-22T18:10:47Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Instead",
+  "title": "Senior Software Engineer",
+  "url": "https://job-boards.greenhouse.io/instead/jobs/8241518003",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; pay not stated.  Source: Greenhouse named read (Built In finds, posted 2026-12-22).",
+  "id": "cd0fac2dc2e1",
+  "added": "2026-12-22T18:10:47Z",
+  "sent": []
  }
 ]
