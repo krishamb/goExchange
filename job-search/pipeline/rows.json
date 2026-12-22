@@ -79880,5 +79880,53 @@
   "id": "bf665460bf1e",
   "added": "2026-12-22T19:07:18Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Blackstone",
+  "title": "Engineering Manager, SVP - Fund Finance Technology, Finance and Operations Technology",
+  "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/Engineering-Manager--SVP---Fund-Finance-Technology--Finance-and-Operations-Technology_46812",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Hoboken, NJ (Dice: on-site; the posting states no office-day count); $176,250 - $250,000. Date unconfirmed (source re-dates): eFinancialCareers listing id 25090653 (the feed behind Dice's 'Recruiter' card) carries JSON-LD datePosted 2026-12-17; Dice 2026-12-17T13:55Z (first seen by the 12-17g Dice lane, date unchanged since). Workday link read from that eFinancialCareers page (external_job_application_url); tenant blackstone.wd1 / Blackstone_Careers is in wd_tenants.json; req 46812 is newer than Blackstone req 43593 seen ~12-16. No Workday request made. Hands-on SVP engineering manager (player-coach) leading Fund Finance Technology in Blackstone Technology & Innovations' Finance and Operations Technology team: general ledger, sub-ledgers and waterfall-calculation platforms, straight-through-processing modernization, 'significant AI-based build' to stay vendor-agnostic; cloud / microservices / APIs, CI/CD, reliability; manages and hires engineers; 15+ yrs incl. significant engineering leadership. Asset manager in New Jersey: counts as a leadership title (SVP); VP-title pay floor met (stated max $250,000). Judgment: in-house finance-platform engineering, not ERP configuration. Work mode: typed on-site on Dice with no day count in the posting (counts under the 2026-12-22 rule); check Blackstone's office policy before applying. Re-screened from the 12-17g Dice lane, which left it out only because New Jersey was out then. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 2026-12-22.",
+  "id": "8f1ca353b6c8",
+  "added": "2026-12-22T19:18:40Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Johnson & Johnson",
+  "title": "Forward Deployed AI Engineering Fellow (Director)",
+  "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Forward-Deployed-Engineering-Fellow--Director-_R-117087-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (workday); Titusville, NJ (hybrid, at least 3 days a week on site; up to 15% domestic travel); $168,000 - $290,850. Dice 2026-12-22T10:05Z (Direct Hire, J&J's own feed); date unconfirmed (source re-dates), but Workday req R-117087 is newer than the J&J reqs R-114684 / R-108741 / R-108750 that Dice dates 12-17. Workday link as shown on the Dice page (tenant jj.wd5 / site JJ is in wd_tenants.json; the Workday slug reads 'Forward Deployed Engineering Fellow (Director)'); no Workday request made. Director-level individual contributor in J&J Innovative Medicine's AI Next Frontier team, embedded with one therapeutic area's US commercial leaders: leads the architecture and first builds of GenAI applications, retrieval pipelines and multi-agent workflows on J&J-approved AI platforms (SQL / APIs), eval-driven releases, productionization with J&J Technology, mentors AINF engineers; 8+ yrs building software / ML / data systems incl. shipping production AI. Internal FDE (business stakeholders, not external customers): fits the applicant's 2026-12-19 'FDE' note. New Jersey senior title, pharma (not a financial firm). Not reached by earlier Dice lanes' rules (New Jersey was out until 2026-12-22 08:18Z). Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 2026-12-22.",
+  "id": "45dfca15b57f",
+  "added": "2026-12-22T19:18:40Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Clearwater Analytics",
+  "title": "Product Manager, Private Credit",
+  "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Product-Manager--Private-Credit_R12536",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); New York, NY (Dice: on-site; the posting states no office-day count - Clearwater's other NY roles say hybrid, 4 days a week); $156,400 - $210,841. Date unconfirmed (source re-dates): eFinancialCareers listing id 25089809 carries JSON-LD datePosted 2026-12-17; Dice 2026-12-17T14:53Z (first seen by the 12-18e Dice lane). Workday link read from that eFinancialCareers page (external_job_application_url); req R12536 is newer than Clearwater's R12511 / R12512 (Dice 12-19, already in rows.json); tenant clearwateranalytics.wd1 / Clearwater_Analytics_Careers is not in wd_tenants.json. No Workday request made. Owns part of Clearwater's private-credit product from the first client conversation to shipped features: discovery with senior client stakeholders, prioritized roadmaps, delivery sequencing and trade-offs with engineering / design / data. Asks 7+ yrs of private-credit domain experience (loan-agreement mechanics: PIK toggles, covenants, borrowing base, waterfalls) - applicant's call on that domain ask. Clearwater is investment-accounting SaaS, not a financial institution, so New York counts at this level; plain 'Product Manager' title is in scope. Re-screened from the 12-18e Dice lane, which left it out for 'New York, no hybrid stated' (in since the 2026-12-22 work-mode rule) and the domain ask. Gate: (True, 'ok (no cap / level rule this run, 3 prior)'). Source: dice lane 2026-12-22.",
+  "id": "7372b508d094",
+  "added": "2026-12-22T19:18:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Verizon",
+  "title": "Principal Forward Deployed AI Engineer",
+  "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Principal-Forward-Deployed-AI-Engineer_R-1104707",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); Basking Ridge, NJ (hybrid: at least 3 days a week in the office); $120,500 - $231,000. Dice 2026-12-18T21:59Z (Direct Hire); date unconfirmed (source re-dates) - Verizon reqs R-1104279 / R-1104870 carry Dice dates 12-19 / 12-16. Workday link as shown on the Dice page (tenant verizon.wd12 / verizon-careers, not in wd_tenants.json); no Workday request made. Apply Myself, not the bot: RULES 2026-12-22 ~08:35Z keeps Verizon roles on Apply Myself (no account-verification email reaches Gmail). Internal forward-deployed AI engineer for Verizon business units: production RAG systems (hybrid search, re-ranking, metadata filtering, caching) on trusted business data, LLM apps and agentic workflows, technical advisor to BU VPs / MDs; 6+ yrs (4+ shipping production software or LLM apps); prior forward-deployed / solutions / consulting experience asked. New Jersey senior title (Principal), not a financial firm. Not reached by earlier Dice lanes' rules (New Jersey was out until 2026-12-22 08:18Z). Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 2026-12-22. | 2026-12-22: Apply Myself - Verizon's Workday site never sent the account-verification email (rows for Verizon stay on Apply Myself until you verify the account; check Gmail spam or use Forgot password).",
+  "id": "ffff9d512396",
+  "added": "2026-12-22T19:18:40Z",
+  "sent": []
  }
 ]
