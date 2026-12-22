@@ -7535,14 +7535,16 @@
     "2026-10-16",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-22"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Staff Software Engineer, Data and Partner Platform",
     "Senior Data Engineer, C&I",
     "Senior Software Engineer",
-    "Director, AI Enablement"
+    "Director, AI Enablement",
+    "Director, Product Management"
    ]
   },
   "engage60": {
@@ -35796,6 +35798,18 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, AI Platform and Infrastructure"
+   ]
+  },
+  "clearcorporate": {
+   "name": "CLEAR - Corporate",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 3,
+   "roles": [
+    "Senior Product Manager, Retention",
+    "Senior Software Engineer",
+    "Lead Product Manager, Digital Identity & Payments"
    ]
   }
  }

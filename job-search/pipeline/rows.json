@@ -79580,5 +79580,65 @@
   "id": "5e9c8a911efb",
   "added": "2026-12-22T11:14:24Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "EnergyHub",
+  "title": "Director, Product Management",
+  "url": "https://job-boards.greenhouse.io/energyhub/jobs/8947972002",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (greenhouse); location as posted; pay not stated.  Source: Greenhouse stretch h1222f (6 AM PT).",
+  "id": "2215f0198254",
+  "added": "2026-12-22T14:40:07Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "CLEAR - Corporate",
+  "title": "Senior Product Manager, Retention",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8499823",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; $175,000 - $215,000,.  Source: Greenhouse stretch h1222f (6 AM PT).",
+  "id": "a4dd5e58321a",
+  "added": "2026-12-22T14:40:07Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "CLEAR - Corporate",
+  "title": "Senior Software Engineer",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8486478",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (greenhouse); location as posted; $175,000 - $235,000.  Source: Greenhouse stretch h1222f (6 AM PT).",
+  "id": "46455fd4732b",
+  "added": "2026-12-22T14:40:07Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "greenhouse",
+  "company": "Amperity",
+  "title": "Senior Manager, Forward Deployed Engineering",
+  "url": "https://amperity.com/careers?gh_jid=8497159#openpositions",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (greenhouse); location as posted; $163,000-$210,000.  Source: Greenhouse stretch h1222f (6 AM PT). | 2026-12-22T14:56:05Z Greenhouse bot (s220) filled the form but Amperity's application shows a CAPTCHA (and a required 'Yes' checkbox under it); apply on Amperity's page.",
+  "id": "fd63db8336ae",
+  "added": "2026-12-22T14:40:07Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "CLEAR - Corporate",
+  "title": "Lead Product Manager, Digital Identity & Payments",
+  "url": "https://job-boards.greenhouse.io/clear/jobs/8484974",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (greenhouse); location as posted; $208,000 \u2013 $257,000,.  Source: Greenhouse stretch h1222f (6 AM PT).",
+  "id": "ba16555e03d0",
+  "added": "2026-12-22T14:40:07Z",
+  "sent": []
  }
 ]
