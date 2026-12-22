@@ -15879,13 +15879,15 @@
    "dates": [
     "2026-10-08",
     "2026-10-09",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-22"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Software Development Snr Manager",
     "Director, Core Infrastructure Engineering",
-    "Senior Principal Software Developer"
+    "Senior Principal Software Developer",
+    "Senior Principal Software Developer (336931)"
    ],
    "status": "rejected 2026-10-29 (Software Development Snr Manager): Requisition 347599: hiring manager chose to move forward with another candidate; will be considered for similar roles.; applicant re-applied 2026-10-31 (Director, Core Infrastructure Engineering, req 347552; Gmail confirmation)",
    "aliases": [
@@ -35782,6 +35784,16 @@
    "count": 1,
    "roles": [
     "Staff Engineer"
+   ]
+  },
+  "visotrust": {
+   "name": "VISO TRUST",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, AI Platform and Infrastructure"
    ]
   }
  }
