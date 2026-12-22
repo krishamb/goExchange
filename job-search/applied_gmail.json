@@ -3172,16 +3172,19 @@
    "dates": [
     "2026-10-25",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-21"
    ],
-   "count": 6,
+   "count": 8,
    "roles": [
     "AI Platform & Application Engineer - Vice President",
     "Aladdin Product Manager - Wealth Management Technology, Director",
     "Senior Technical Product Manager - Portfolio Management,  Vice President",
     "Index Fixed Income Algo Engineer, Vice President",
     "Senior Backend Engineer - Aladdin Engineering, VP",
-    "Aladdin Product Management Whole Portfolio technology Team, Director"
+    "Aladdin Product Management Whole Portfolio technology Team, Director",
+    "COO \u2013 Cross Functional Technology (XFT), Director",
+    "Engineering Team Lead - Aladdin Trader, Director"
    ],
    "status": "2026-12-16 7:32 AM PT: rejected (one role; the email does not name which): email"
   },
