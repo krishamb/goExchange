@@ -78730,8 +78730,7 @@
   "id": "ead89b4577e2",
   "added": "2026-12-22T00:22:47Z",
   "sent": [],
-  "released": true,
-  "requeue": true
+  "released": true
  },
  {
   "route": "apply_myself",
