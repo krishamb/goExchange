@@ -18110,14 +18110,16 @@
     "2026-10-11",
     "2026-10-23",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-22"
    ],
-   "count": 5,
+   "count": 6,
    "roles": [
     "Head of AI Developer Infrastructure",
     "Head of Financial Products",
     "Staff Platform Engineer",
-    "Staff Engineer, AI-Native Commerce"
+    "Staff Engineer, AI-Native Commerce",
+    "Staff Engineer, AI Ad Creative"
    ],
    "status": "same employer as phoenixecommercetechnologies; Oct 11 role not recorded | 2026-12-14 3:50 PM PT: applicant applied (Lever confirmation) to Staff Engineer, AI-Native Commerce from the 2333Z auto page.",
    "note": "applied 2026-12-13 via the applicant's Chrome auto pages (reported 6:05 PM PT)"
@@ -32499,11 +32501,14 @@
   "grail": {
    "name": "GRAIL",
    "dates": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-22"
    ],
-   "count": 1,
+   "count": 3,
    "roles": [
-    "Senior or Staff Software Engineer, Lab Software #5021"
+    "Senior or Staff Software Engineer, Lab Software #5021",
+    "Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062",
+    "Staff Software Development Engineer - Enterprise AI Platform #5069"
    ],
    "via": "applicant's Click Run (Lever), Gmail confirmation 2026-12-09 17:50Z",
    "status": "rejected 2026-12-17 (Senior or Staff Software Engineer, Lab...): GRAIL email via Lever 10:41 AM PT",
