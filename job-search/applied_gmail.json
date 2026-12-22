@@ -35742,6 +35742,16 @@
    "roles": [
     "Principal Architect - Enterprise AI"
    ]
+  },
+  "jabil": {
+   "name": "Jabil",
+   "dates": [
+    "2026-12-21"
+   ],
+   "count": 1,
+   "roles": [
+    "Principal Software Engineer - Warehouse Automation Software Integration & Digital Twin"
+   ]
   }
  }
 }
