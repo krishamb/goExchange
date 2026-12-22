@@ -29455,7 +29455,12 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Data Infrastructure"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Software Engineer, Data Infrastructure"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-22 (Senior Software Engineer, Data Infrastructure; Lever email)"
   },
   "lolablankets": {
    "name": "Lola Blankets",
