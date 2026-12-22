@@ -6,7 +6,7 @@
   "at_ts": 1797908166.5484564
  },
  "jobicy.com_last": {
-  "at_ts": 1797908171.1154432
+  "at_ts": 1797919277.3571448
  },
  "myworkdayjobs.com": {
   "until": 1797919154.4059966,
@@ -1858,9 +1858,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1797869467.0473866,
+  "until": 1797922855.9930437,
   "code": 429,
-  "at": "2026-12-21T15:11:07Z"
+  "at": "2026-12-22T06:00:55Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -3015,10 +3015,10 @@
   "note": "g5 discovery lane 20261221c (ff.py): 429 on https://www.messari.io/careers (one-hour pause)"
  },
  "seedtable.com": {
-  "until": 1797890296.2792459,
+  "until": 1797922948.2789023,
   "code": 403,
-  "at": "2026-12-21T20:58:16Z",
-  "note": "g4 lane 1221c: 403 on https://seedtable.com/companies/city/Miami"
+  "at": "2026-12-22T06:02:28Z",
+  "note": "leadC lane 20261222: 403 on https://seedtable.com/robots.txt (one-hour pause)"
  },
  "careers.better.com": {
   "until": 1797890299.7999666,
