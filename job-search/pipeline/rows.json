@@ -79928,5 +79928,29 @@
   "id": "ffff9d512396",
   "added": "2026-12-22T19:18:40Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Wells Fargo",
+  "title": "Technology Director-Global Payments and Liquidity Technology (GPLT) | Onboarding & Fulfillment",
+  "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ISELIN-NJ/Technology-Director-Global-Payments-and-Liquidity-Technology--GPLT----Onboarding---Fulfillment_R-593596",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (workday); Iselin, NJ (hybrid work schedule; no day count stated); $215,000 - $355,000. Employer date confirmed: wellsfargojobs.com JSON-LD datePosted 2026-12-21, 'Posting End Date: 25 Dec 2026' (employer page https://www.wellsfargojobs.com/en/jobs/r-593596/technology-director-global-payments-and-liquidity-technology-gplt-onboarding-fulfillment/). Bank in New Jersey with a leadership title (Director): in since the 2026-12-22 ~08:18Z NJ rule. Leads Onboarding & Fulfillment Technology in GPLT (Commercial / CIB payments): strategy, architecture, engineering delivery. 10+ yrs technology strategic leadership, 4+ yrs management, travel up to 10%. Found in the wellsfargojobs.com sitemap (new since 12-21 19:00Z). Gate ok; Wells Fargo has 8 prior, so this and the next row reach the 10-per-company limit. Source: leadership lane 2026-12-22.",
+  "id": "8ecf2604431f",
+  "added": "2026-12-22T19:39:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Wells Fargo",
+  "title": "Technology Director-GPLT Client Facing Channels Technology",
+  "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/ISELIN-NJ/Technology-Director-GPLT-Client-Facing-Channels-Technology_R-593580",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (workday); Iselin, NJ (hybrid work schedule; no day count stated); $215,000 - $355,000. Employer date confirmed: wellsfargojobs.com JSON-LD datePosted 2026-12-21, posting end 2026-12-25 (employer page https://www.wellsfargojobs.com/en/jobs/r-593580/technology-director-gplt-client-facing-channels-technology/). The leadB lane (06:30Z) left it out only because New Jersey was out then; NJ leadership titles are in since ~08:18Z. Engineering leadership for client-facing digital payment channels / API platforms (not a customer-facing sales role). 10+ yrs technology strategic leadership, 4+ yrs management, 7+ yrs digital channels / API platforms. Gate ok (Wells Fargo 8 prior). Source: leadership lane 2026-12-22.",
+  "id": "3a7f30062b06",
+  "added": "2026-12-22T19:39:53Z",
+  "sent": []
  }
 ]

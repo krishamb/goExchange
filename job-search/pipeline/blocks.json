@@ -1665,10 +1665,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797884952.9042163,
+  "until": 1797971476.7819302,
   "code": 403,
-  "at": "2026-12-21T19:29:12Z",
-  "note": "ashlev lane 20261221b (Monday afternoon): 403 on https://ats.rippling.com/cerby/jobs (one-hour pause)"
+  "at": "2026-12-22T19:31:16Z",
+  "note": "builtin lane 20261222: 403 on https://ats.rippling.com/topdoglaw/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1719,10 +1719,10 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1797890762.4897547,
+  "until": 1797971206.7101285,
   "code": 403,
-  "at": "2026-12-21T21:06:02Z",
-  "note": "refused the g5 discovery lane 20261221c (probe_ph.py)"
+  "at": "2026-12-22T19:26:46Z",
+  "note": "lead lane 20261222 (ff.py): 403 on https://jobs.globalpayments.com/widgets (one-hour pause) Phenom refineSearch"
  },
  "www.citadelsecurities.com": {
   "until": 1797810792.3531795,
@@ -1773,10 +1773,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "www.kpmguscareers.com": {
-  "until": 1797712881.0995293,
+  "until": 1797971741.7833118,
   "code": 403,
-  "at": "2026-12-19T19:41:21Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-22T19:35:41Z",
+  "note": "lead lane 20261222 (ff.py): 403 on https://www.kpmguscareers.com/robots.txt (one-hour pause) robots.txt"
  },
  "beacons.ai": {
   "until": 1797892513.6769414,
@@ -4287,10 +4287,10 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.transunion.com/careers (one-hour pause)"
  },
  "www.fico.com": {
-  "until": 1797891111.664532,
+  "until": 1797971209.6737585,
   "code": "bot-check",
-  "at": "2026-12-21T21:11:51Z",
-  "note": "g5 discovery lane 20261221c (ff.py): bot-check on https://www.fico.com/careers (one-hour pause)"
+  "at": "2026-12-22T19:26:49Z",
+  "note": "lead lane 20261222 (ff.py): bot-check on https://www.fico.com/en/careers/widgets (one-hour pause) Phenom refineSearch"
  },
  "www.redfin.com": {
   "until": 1797891114.0327241,
@@ -4991,5 +4991,11 @@
   "code": 403,
   "at": "2026-12-22T07:55:51Z",
   "note": "liresolve lane 20261222: 403 on https://www.teamworkonline.com/basketball-jobs/los-angeles-lakers/los-angeles-lakers-jobs (one-hour pause)"
+ },
+ "careers.ssctech.com": {
+  "until": 1797971196.2314942,
+  "code": 406,
+  "at": "2026-12-22T19:26:36Z",
+  "note": "lead lane 20261222 (ff.py): 406 on https://careers.ssctech.com/widgets (one-hour pause) Phenom refineSearch"
  }
 }
