@@ -80362,5 +80362,41 @@
   "id": "49177fcafe87",
   "added": "2026-12-23T03:09:39Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Travere Therapeutics",
+  "title": "Director, Enterprise Data Architecture & Engineering",
+  "url": "https://builtin.com/job/director-enterprise-data-architecture-engineering/13870248",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 189000-246000. Built In card 2026-12-23: San Diego, USA - Remote (Digital & Enterprise Technology); $189,000 - $246,000. Enterprise data architecture & engineering leadership. Travere's own posting not in the saved sweeps - apply from the Built In page / Travere's careers site. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
+  "id": "1cdab4853a21",
+  "added": "2026-12-23T04:08:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Databricks",
+  "title": "Sr. Staff Certification Platform Engineer",
+  "url": "https://builtin.com/job/sr-staff-certification-platform-engineer/13870548",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (greenhouse); location as posted; 161100-221550. Built In card 2026-12-23: remote USA; $161,100 - $221,550. Owns the technical direction of the Databricks Certification Program platforms (exam authoring, AI-assisted item development, delivery, scoring). Databricks: 9 applied. NEEDS the Greenhouse job link (named read of the 'databricks' board) before the bot runs. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
+  "id": "c8dd475690f9",
+  "added": "2026-12-23T04:08:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Eli Lilly and Company",
+  "title": "Senior Product Manager, Catalyze360",
+  "url": "https://www.builtinsf.com/job/senior-product-manager-catalyze360/13870948",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (workday); location as posted; 157500-253000. Built In card 2026-12-23: San Francisco (in-office; no 5-day requirement stated); $157,500 - $253,000. Catalyze360 (Lilly's TuneLab / AI platform for biotech). NEEDS the Workday job link (one search on lilly.wd5 / LLY for 'Catalyze360') before the Workday bot runs. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
+  "id": "0b44595c94bb",
+  "added": "2026-12-23T04:08:56Z",
+  "sent": []
  }
 ]
