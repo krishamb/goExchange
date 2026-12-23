@@ -80380,12 +80380,13 @@
   "ats": "greenhouse",
   "company": "Databricks",
   "title": "Sr. Staff Certification Platform Engineer",
-  "url": "https://builtin.com/job/sr-staff-certification-platform-engineer/13870548",
+  "url": "https://job-boards.greenhouse.io/databricks/jobs/8996166002",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (greenhouse); location as posted; 161100-221550. Built In card 2026-12-23: remote USA; $161,100 - $221,550. Owns the technical direction of the Databricks Certification Program platforms (exam authoring, AI-assisted item development, delivery, scoring). Databricks: 9 applied. NEEDS the Greenhouse job link (named read of the 'databricks' board) before the bot runs. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
+  "note": "Posted 2026-12-23 (greenhouse); location as posted; 161100-221550. Built In card 2026-12-23: remote USA; $161,100 - $221,550. Owns the technical direction of the Databricks Certification Program platforms (exam authoring, AI-assisted item development, delivery, scoring). Databricks: 9 applied.  Source: hourly sweep 1222z (Built In, posted 2026-12-23). | 2026-12-23T05:19:50Z: Greenhouse 'databricks' board read (h1223db): job 8996166002, United States, posted 2026-12-22.",
   "id": "c8dd475690f9",
   "added": "2026-12-23T04:08:56Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/sr-staff-certification-platform-engineer/13870548"
  },
  {
   "route": "bot_hold",
