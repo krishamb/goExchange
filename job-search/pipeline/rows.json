@@ -80266,5 +80266,77 @@
   "id": "d243303efe83",
   "added": "2026-12-23T00:07:46Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "WorkOS",
+  "title": "Engineering Manager - Platform",
+  "url": "https://jobs.ashbyhq.com/workos/c2cfbf42-0f2f-4a19-a45f-59182a45cb43",
+  "apply_url": "https://jobs.ashbyhq.com/workos/c2cfbf42-0f2f-4a19-a45f-59182a45cb43/application",
+  "note": "Posted 2026-12-23 (ashby); location as posted; $250K \u2013 $330K \u2022 Offers Equity.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "id": "a8b27f491328",
+  "added": "2026-12-23T01:06:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Wispr Flow",
+  "title": "Product Lead - Core Product",
+  "url": "https://jobs.ashbyhq.com/wispr-flow/a1273f2e-664a-4d47-80c0-c9ba88427a0b",
+  "apply_url": "https://jobs.ashbyhq.com/wispr-flow/a1273f2e-664a-4d47-80c0-c9ba88427a0b/application",
+  "note": "Posted 2026-12-23 (ashby); location as posted; $180K \u2013 $275K \u2022 Offers Equity.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "id": "10aece56344c",
+  "added": "2026-12-23T01:06:52Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Tactiq",
+  "title": "Staff Software Engineer, Agents and MCP",
+  "url": "https://jobs.ashbyhq.com/tactiq/0a00594f-d35e-421f-939a-f8fe41a6afad",
+  "apply_url": "https://jobs.ashbyhq.com/tactiq/0a00594f-d35e-421f-939a-f8fe41a6afad/application",
+  "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "id": "af51c2eefa2c",
+  "added": "2026-12-23T01:06:52Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "ECP",
+  "title": "Senior Product Manager, Platform",
+  "url": "https://builtin.com/job/senior-product-manager-platform/13863616",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "id": "a267a40a7d5b",
+  "added": "2026-12-23T01:06:52Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "ECP",
+  "title": "Director, Product Management",
+  "url": "https://builtin.com/job/director-product-management/13863663",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "id": "69cb15ac1190",
+  "added": "2026-12-23T01:06:52Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Nextdoor",
+  "title": "Senior Software Engineer - Search Ads",
+  "url": "https://job-boards.greenhouse.io/nextdoor/jobs/8508288",
+  "apply_url": "",
+  "note": "Posting date not shown (greenhouse); location as posted; $160,000 - $220,000. Posted 2026-12-22 (greenhouse); US Remote (the same role is also posted for San Francisco, New York and Dallas); $160,000 - $220,000 (Built In). Search Ads engineering: retrieval, ranking and serving. Source: hourly 1222v Built In + Greenhouse read h1222k. Source: Greenhouse read h1222k (Nextdoor, posted 2026-12-22).",
+  "id": "293224bddab2",
+  "added": "2026-12-23T01:19:26Z",
+  "sent": []
  }
 ]
