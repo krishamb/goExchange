@@ -1,11 +1,13 @@
 """Pinpoint career-site application filler: <company>.pinpointhq.com/<locale>/postings/<uuid>, guest apply (no account).
 
-usage: apply_pinpoint.py <queue.json> [--submit] [--headed] [--pace MIN MAX] [--locations]
+usage: apply_pinpoint.py <queue.json> [--submit] [--headed] [--pace MIN MAX] [--locations] [--probe-click]
   queue items: {"ats","url","tag","company","title","loc","where","jd","resume","row"}   (resume: exec | main | blockchain)
   optional per item: "answers": {"<label substring>": "<answer>" | [...]} - the applicant's own answers to questions the
   rules leave open (reported as unanswered by a dry run); they win over the rules. "min_posted": "YYYY-MM-DD" stops the
   item when the posting's own datePosted is older.
   --locations: print the location-gate verdict of every queue item (one JSON line each) and exit; no browser is opened.
+  --probe-click (dry run only): after filling, click "Submit Application" exactly as --submit would, with the form POST
+  still blocked at the network level, and report whether the click reached the submit request (probe_click).
 env: PINPOINT_JOB_TIMEOUT (s, default 600), PINPOINT_DUMP=1 (save the form's screenshot + HTML in out/), JOBS_DIR, ME_JSON.
 
 Host rules: the host's robots.txt is read before its first page (pinpointhq.com tenants disallow /mydata, /admin and
@@ -29,7 +31,9 @@ out/<tag>_pinpoint_dry.png and out/<tag>_pinpoint_report.json and lists what is 
 request is aborted at the network level except the two resume-upload requests, above all the submit:
 POST https://<company>.pinpointhq.com/<locale>/postings/<uuid>/applications.
 
-With --submit it clicks "Submit Application" (a full-page form POST). Pinpoint tenants can turn on a form CAPTCHA
+With --submit it clicks "Submit Application" (a full-page form POST; no full-page screenshot just before the click - in
+Chromium that left the next click swallowed, 2026-12-23 - and the click must show an effect within 5 s, else it is made
+once more, nothing having been sent; fields the browser itself reports :invalid stop the item before the click). Pinpoint tenants can turn on a form CAPTCHA
 (company setting careers_site_form_captchas, reported); a visible challenge is never touched: the item is reported as
 "NOT SUBMITTED: captcha". Success: the browser lands on <posting>/applications/thanks (or a page saying thank you /
 application received) with no application form left; "submitted": true only then. A failed submit re-renders the form
@@ -265,6 +269,9 @@ def choice_for(label, q=None):
     return v if isinstance(v, list) else [v]
 def text_for(label, q=None):
     v = rules_value(label, "text", q)
+    # 2026-12-23: apply.py's why-us rules return the sentinel "\x00WHY_US\x00", which its pick() maps to a written paragraph;
+    # rules_value() does not, so the raw sentinel would be typed. Why-us / essay questions stay with the applicant here.
+    if isinstance(v, str) and "\x00" in v: return None
     return v if isinstance(v, str) and v.strip() else None
 
 def years_index(opts, n):
@@ -791,6 +798,12 @@ SUBMIT_RE = re.compile(r"/postings/[0-9a-f-]{36}/applications(?:[?#]|$)", re.I)
 UPLOAD_OK = re.compile(r"^https://[a-z0-9-]+\.pinpointhq\.com/rails/active_storage/direct_uploads(?:\?|$)", re.I)   # the resume's blob record
 STORAGE_PUT = re.compile(r"^https://([a-z0-9.-]+\.amazonaws\.com|storage\.googleapis\.com|[a-z0-9.-]+\.storage\.googleapis\.com|[a-z0-9-]+\.blob\.core\.windows\.net)/", re.I)   # its presigned upload
 PP_HOST = re.compile(r"(^|\.)pinpointhq\.com$", re.I)
+# --probe-click (dry run only): click 'Submit Application' as --submit does, with the form POST still blocked at the network
+# level, to prove the click reaches the submit request
+PROBE = "--probe-click" in sys.argv and not SUBMIT
+SUBMIT_BTN = 'form#application-form button[type="submit"]'
+VIEWPORT = {"width": 1280, "height": 1800}
+INVALID_JS = r"""()=>[...document.querySelectorAll('form#application-form :invalid')].filter(e=>e.tagName!=='FORM'&&e.tagName!=='FIELDSET').map(e=>e.name||e.id||e.tagName).slice(0,12)"""
 
 def pp_urls(url):
     """(host, posting page, form page) from a Pinpoint posting / form URL; None if not a Pinpoint posting URL."""
@@ -1042,13 +1055,38 @@ async def field_errors(page):
     try: return list(dict.fromkeys(await page.evaluate(FIELD_ERR_JS)))
     except Exception: return []
 
+async def click_submit(page, job, st):
+    """Click 'Submit Application' so that the form really posts; returns the attempt that registered (1, 2) or 0.
+    2026-12-23 (apply_kula.py, reproduced): right after a full-page screenshot Chromium swallowed the real mouse click. So
+    no full-page capture is taken before the click, the viewport is re-applied and the button re-scrolled, and the click
+    must show an effect within 5 s (the form POST, a navigation, a field message); if nothing at all happened, nothing
+    was sent, and the click is made once more."""
+    btn = page.locator(SUBMIT_BTN).first
+    url0 = page.url
+    for attempt in (1, 2):
+        try:
+            await page.set_viewport_size(VIEWPORT); await page.wait_for_timeout(700)
+            await btn.scroll_into_view_if_needed(timeout=3000); await page.wait_for_timeout(400)
+        except Exception: pass
+        await btn.click(timeout=5000)
+        for _ in range(10):
+            await page.wait_for_timeout(500)
+            if st.get("submit_sent") or any("[the application submit]" in b for b in st["blocked"]) or page.url != url0: return attempt
+            try:
+                if [t for t in await field_errors(page) if t.strip()]: return attempt
+            except Exception: return attempt   # the page is navigating
+        job.report.setdefault("click_notes", []).append(f"click {attempt}: no effect within 5 s (no request, no change on the page)")
+    return 0
+
 async def at_end(page, job, st):
     """The form is filled (or stopped early): the dry run ends with a screenshot; --submit clicks 'Submit Application'
     and waits for Pinpoint's own confirmation page."""
     shot = f"{OUT}/{job.tag}_{ATS}_dry.png"
-    try: await page.screenshot(path=shot, full_page=True); job.report["screenshot"] = shot
+    clicking = SUBMIT or PROBE
+    try:   # before a click only the viewport is captured: a full-page capture leaves the next click swallowed (see click_submit)
+        await page.screenshot(path=shot, full_page=not clicking); job.report["screenshot"] = shot
     except Exception: pass
-    await dump(page, job, "end")
+    if not clicking: await dump(page, job, "end")
     if "Resume" not in job.report["answers"] and not any("Resume" in u["label"] for u in job.report["unanswered"]):
         job.miss({"label": "Resume upload (no resume was attached)", "kind": "file"})   # never sent without the resume
     if job.report["unanswered"]:
@@ -1061,12 +1099,34 @@ async def at_end(page, job, st):
         job.report["result"] = ("DRY RUN: " if not SUBMIT else "NOT SUBMITTED: ") + "the 'Submit Application' button is disabled (an upload still running?)"; return
     if await challenge(page):
         job.report["captcha_seen"] = True; job.report["result"] = "NOT SUBMITTED: captcha"; return
-    if not SUBMIT:
-        w = await field_errors(page)
-        if w: job.report["page_warnings"] = w
+    w = await field_errors(page)
+    if w: job.report["page_warnings"] = w
+    try: bad = await page.evaluate(INVALID_JS)
+    except Exception: bad = []
+    if bad:   # the browser's own required-field check would stop the POST
+        job.report["invalid_fields"] = bad
+        job.report["result"] = ("DRY RUN: " if not SUBMIT else "NOT SUBMITTED: ") + "the browser reports invalid fields: " + ", ".join(bad)[:160]; return
+    if not SUBMIT and not PROBE:
         job.report["result"] = "DRY RUN: ready"; return
+    if PROBE:   # the click with the form POST blocked at the network level
+        att = await click_submit(page, job, st)
+        for _ in range(30):
+            if any("[the application submit]" in b for b in st["blocked"]): break
+            await page.wait_for_timeout(500)
+        sub = next((b for b in st["blocked"] if "[the application submit]" in b), None)
+        job.report["probe_click"] = {"registered_on_attempt": att, "submit_blocked": sub}
+        try: await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_probe.png", full_page=True)
+        except Exception: pass
+        job.report["result"] = ("DRY RUN: ready; the probe click reached the submit request (blocked at the network level)" if sub else
+                                "DRY RUN: the probe click did NOT reach the submit request" + (" (the click did not register)" if not att else ""))
+        return
     job.report["submit_clicked"] = True
-    await btn.click(timeout=5000)
+    att = await click_submit(page, job, st)
+    job.report["click_registered_on_attempt"] = att
+    if not att:
+        try: await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_after_submit.png", full_page=True)
+        except Exception: pass
+        job.report["result"] = "NOT SUBMITTED: the click on 'Submit Application' did not register (twice; no request was sent)"; return
     for n in range(90):
         await page.wait_for_timeout(1000)
         try:
@@ -1239,7 +1299,7 @@ async def run_one(br, item):
         try:
             if st["blocked"]:
                 job.report["blocked_requests"] = st["blocked"][:20]
-                if any("[the application submit]" in b for b in st["blocked"]):
+                if any("[the application submit]" in b for b in st["blocked"]) and not PROBE:
                     job.report["errors"].append("the application submit request was blocked (dry run): " + next(b for b in st["blocked"] if "[the application submit]" in b)[:120])
         except Exception: pass
         json.dump(job.report, open(rp, "w"), indent=1)

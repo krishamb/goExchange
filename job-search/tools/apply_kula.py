@@ -1,12 +1,15 @@
 """Kula career-site application filler: careers.kula.ai/<company>/<id>[-<slug>], guest apply (no account, no login).
 
-usage: apply_kula.py <queue.json> [--submit] [--headed] [--pace MIN MAX] [--locations]
+usage: apply_kula.py <queue.json> [--submit] [--headed] [--pace MIN MAX] [--locations] [--probe-click]
   queue items: {"ats","url","tag","company","title","loc","where","jd","resume","row"}   (resume: exec | main | blockchain)
   optional per item: "answers": {"<label substring>": "<answer>" | [...]} - the applicant's own answers to questions the
   rules leave open (reported as unanswered by a dry run); they win over the rules. "cover_letter": true attaches the
   applicant's cover letter PDF in the optional Cover Letter field. "min_posted": "YYYY-MM-DD" stops the item when the
   posting's own datePosted is older.
   --locations: print the location-gate verdict of every queue item (one JSON line each) and exit; no browser is opened.
+  --probe-click (dry run only): after filling, click "Apply for this position" exactly as --submit would, with the
+  application POST still blocked at the network level (only the invisible reCAPTCHA v3 and FingerprintJS calls a real
+  click makes are let through), and report whether the click reached the submit request (probe_click in the report).
 env: KULA_JOB_TIMEOUT (s, default 600), KULA_DUMP=1 (save the form's screenshot + HTML in out/), JOBS_DIR, ME_JSON.
 
 Host rules: the host's robots.txt is read before its first page (a disallowed page is never opened; careers.kula.ai
@@ -28,7 +31,10 @@ for this position", writes out/<tag>_kula_dry.png and out/<tag>_kula_report.json
 run every write request is aborted at the network level except the resume upload, above all the submit:
 POST https://careers.kula.ai/api/internal/ats_job_posts/<id>/application (JSON body type "ats_job_post.apply").
 
-With --submit it clicks "Apply for this position". Kula runs Google reCAPTCHA v3 (a score, never a challenge) and
+With --submit it clicks "Apply for this position" (no full-page screenshot just before it: in Chromium that left the next
+click swallowed - 2026-12-23; the click must show an effect within 5 s, else it is made once more, nothing having been
+sent). The "Action required!" badge on Profile after the upload is Kula's own empty error (setError("") in its upload
+widget); the click's validation clears it. Kula runs Google reCAPTCHA v3 (a score, never a challenge) and
 FingerprintJS on that click; a visible challenge (image grid, checkbox, hCaptcha, Turnstile, DataDome) is never touched:
 the item is reported as "NOT SUBMITTED: captcha". Success: the URL gets ?applySuccess=true, the form is replaced by the
 company's after_submit_message (Invoca: "Your application was submitted successfully. We will contact you for the next
@@ -266,6 +272,9 @@ def choice_for(label, q=None):
     return v if isinstance(v, list) else [v]
 def text_for(label, q=None):
     v = rules_value(label, "text", q)
+    # 2026-12-23: apply.py's why-us rules return the sentinel "\x00WHY_US\x00", which its pick() maps to a written paragraph;
+    # rules_value() does not, so the raw sentinel would be typed. Why-us / essay questions stay with the applicant here.
+    if isinstance(v, str) and "\x00" in v: return None
     return v if isinstance(v, str) and v.strip() else None
 
 def years_index(opts, n):
@@ -799,6 +808,14 @@ KULA_URL = re.compile(r"^https?://(careers\.kula\.ai)/([^/?#]+)/(\d+)(-[^/?#]*)?
 SUBMIT_RE = re.compile(r"/api/internal/ats_job_posts/[^/?#]+/application(?:[/?#]|$)")
 WRITE_OK = re.compile(r"^https://careers\.kula\.ai/api/upload-file(?:\?|$)")   # the resume upload: the only write a dry run lets through
 KULA_HOST = re.compile(r"(^|\.)kula\.ai$", re.I)
+# --probe-click (dry run only): click 'Apply for this position' as --submit does, with the application POST still blocked at
+# the network level, to prove the click reaches the submit request. Only the calls a real click makes first are let
+# through: Google reCAPTCHA v3 (invisible score, never a challenge) and Kula's FingerprintJS endpoint.
+PROBE = "--probe-click" in sys.argv and not SUBMIT
+PROBE_OK = re.compile(r"^https://(www\.google\.com/recaptcha/|www\.recaptcha\.net/recaptcha/|identification\.kula\.ai/)")
+CLICK_REQ = re.compile(r"/recaptcha/(api2|enterprise)/(reload|clr)|^https://identification\.kula\.ai/|/api/internal/ats_job_posts/[^/?#]+/application(?:[/?#]|$)")
+APPLY_BTN = 'form[data-testid="job-form"] button[data-testid="apply-button"]'
+VIEWPORT = {"width": 1280, "height": 1800}
 
 def kula_urls(url):
     """(host, account, job id, job page, apply tab URL) from a Kula job or apply URL; None if not a Kula job URL."""
@@ -1157,13 +1174,45 @@ async def field_errors(page):
 CONFIRM = re.compile(r"thank you for (applying|your (job )?application|your interest|submitting)|thanks for applying|application (was |has been )?(successfully )?(submitted|received|sent)|"
                      r"we('ve| have) received your application|successfully (applied|submitted)|your application is (complete|on its way)", re.I)
 
+async def click_apply(page, job, st):
+    """Click 'Apply for this position' so that Kula's handler really runs; returns the attempt that registered (1, 2) or 0.
+    2026-12-23 (main session's --submit run, reproduced in a blocked dry run): right after a full-page screenshot the real
+    mouse click was swallowed - no validation, no reCAPTCHA, no POST, no error. So no full-page capture is taken before
+    the click, the viewport is re-applied and the button re-scrolled, and the click must show an effect within 5 s (a
+    reCAPTCHA / FingerprintJS / submit request, the button turning busy, a field message, the badge clearing); if nothing
+    at all happened, nothing was sent, and the click is made once more (Kula also ignores a click while submitting)."""
+    btn = page.locator(APPLY_BTN).first
+    async def badges():
+        try: return await page.locator('form[data-testid="job-form"] .error:visible').count()
+        except Exception: return -1
+    for attempt in (1, 2):
+        try:
+            await page.set_viewport_size(VIEWPORT); await page.wait_for_timeout(700)
+            await btn.scroll_into_view_if_needed(timeout=3000); await page.wait_for_timeout(400)
+        except Exception: pass
+        n0, b0 = len(st["click_reqs"]), await badges()
+        if not st.get("t_click"): st["t_click"] = time.time()
+        await btn.click(timeout=5000)
+        for _ in range(10):
+            await page.wait_for_timeout(500)
+            if len(st["click_reqs"]) > n0 or st["blocked"] and any("[the application submit]" in b for b in st["blocked"]): return attempt
+            try:
+                if not await btn.count() or (await btn.inner_text()).strip() != "Apply for this position" or await btn.is_disabled(): return attempt
+            except Exception: return attempt
+            if await badges() != b0: return attempt
+            if [t for t in await field_errors(page) if not re.fullmatch(r"action required!?", t, re.I)]: return attempt
+        job.report.setdefault("click_notes", []).append(f"click {attempt}: no effect within 5 s (no request, no change on the page)")
+    return 0
+
 async def at_end(page, job, st):
     """The form is filled (or stopped early): the dry run ends with a screenshot; --submit clicks 'Apply for this position'
     and waits for Kula's own confirmation."""
     shot = f"{OUT}/{job.tag}_{ATS}_dry.png"
-    try: await page.screenshot(path=shot, full_page=True); job.report["screenshot"] = shot
+    clicking = SUBMIT or PROBE
+    try:   # before a click only the viewport is captured: a full-page capture leaves the next click swallowed (see click_apply)
+        await page.screenshot(path=shot, full_page=not clicking); job.report["screenshot"] = shot
     except Exception: pass
-    await dump(page, job, "end")
+    if not clicking: await dump(page, job, "end")
     if "Resume" not in job.report["answers"] and not any("Resume" in u["label"] for u in job.report["unanswered"]):
         job.miss({"label": "Resume upload (no resume was attached)", "kind": "file"})   # never sent without the resume
     if job.report["unanswered"]:
@@ -1176,14 +1225,32 @@ async def at_end(page, job, st):
         job.report["result"] = ("DRY RUN: " if not SUBMIT else "NOT SUBMITTED: ") + "the 'Apply for this position' button is disabled"; return
     if await challenge(page):
         job.report["captcha_seen"] = True; job.report["result"] = "NOT SUBMITTED: captcha"; return
-    if not SUBMIT:
-        w = await field_errors(page)
-        if w:   # e.g. 'Action required!' on Profile after the upload: Kula's setError('') leaves an empty error until submit re-validates
-            job.report["page_warnings"] = w
+    w = await field_errors(page)
+    if w:   # 'Action required!' on Profile after the upload: Kula's upload widget sets an empty error that the click's validation clears
+        job.report["page_warnings"] = w
+    if not SUBMIT and not PROBE:
         job.report["result"] = "DRY RUN: ready"; return
+    if PROBE:   # the click with the submit request blocked at the network level
+        att = await click_apply(page, job, st)
+        for _ in range(40):
+            if any("[the application submit]" in b for b in st["blocked"]): break
+            await page.wait_for_timeout(500)
+        sub = next((b for b in st["blocked"] if "[the application submit]" in b), None)
+        job.report["probe_click"] = {"registered_on_attempt": att, "click_requests": st["click_reqs"][:12], "submit_blocked": sub, "console_errors": st["console"][:8],
+                                     "messages_after": [t for t in await field_errors(page) if not re.fullmatch(r"action required!?", t, re.I)][:6]}
+        try: await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_probe.png", full_page=True)
+        except Exception: pass
+        job.report["result"] = ("DRY RUN: ready; the probe click reached the submit request (blocked at the network level)" if sub else
+                                "DRY RUN: the probe click did NOT reach the submit request" + (" (the click did not register)" if not att else " (see probe_click)"))
+        return
     st["msg"] = ((job.report.get("confirmation") or {}).get("text") or "").strip()
     job.report["submit_clicked"] = True
-    await btn.click(timeout=5000)
+    att = await click_apply(page, job, st)
+    job.report["click_registered_on_attempt"] = att
+    if not att:
+        try: await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_after_submit.png", full_page=True)
+        except Exception: pass
+        job.report["result"] = "NOT SUBMITTED: the click on 'Apply for this position' did not register (twice; no request was sent)"; return
     for n in range(90):
         await page.wait_for_timeout(1000)
         try:
@@ -1219,7 +1286,7 @@ async def _submit_step(page, job, st, n):
         job.report["errors"] += toast[:4]; raise _Stop()
     if sr is not None and sr >= 400 and n > 3:
         job.report["errors"].append(f"the submit answered HTTP {sr}"); raise _Stop()
-    if not st.get("submit_sent") and n >= 15:   # no POST after 15 s: Kula's own validation stopped it (field messages)
+    if not st.get("submit_sent") and n >= 30:   # no POST 30 s after a registered click: Kula's own validation stopped it (field messages)
         ferr = [t for t in await field_errors(page) if not re.fullmatch(r"action required!?", t, re.I)]
         job.report["errors"] += (ferr[:6] or ["the submit request was never sent"]); raise _Stop()
     return None
@@ -1257,7 +1324,7 @@ async def run_one(br, item):
         G["JOB_TEXT_RULES"] = [(PRIOR_FOLLOWUP, ("Yes: " + "; ".join(prior[:3]) + " (2026)") if prior else "N/A")]
         if prior: job.report["prior_company_apps"] = prior[:5]
     ctx = page = None
-    st = {"blocked": [], "refused": None, "submit_status": None, "submit_sent": False}
+    st = {"blocked": [], "refused": None, "submit_status": None, "submit_sent": False, "t_click": None, "click_reqs": [], "console": []}
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report
@@ -1295,7 +1362,7 @@ async def run_one(br, item):
                     try: body = req.post_data_buffer or b""
                     except Exception: body = b""
                     is_submit = b"ats_job_post.apply" in body
-                if not SUBMIT and (is_submit or (meth not in ("GET", "HEAD", "OPTIONS") and not WRITE_OK.match(url))):
+                if not SUBMIT and (is_submit or (meth not in ("GET", "HEAD", "OPTIONS") and not WRITE_OK.match(url) and not (PROBE and PROBE_OK.match(url)))):
                     st["blocked"].append(f"{meth} {url[:140]}" + (" [the application submit]" if is_submit else ""))
                     await route.abort(); return
             except Exception:
@@ -1313,7 +1380,12 @@ async def run_one(br, item):
                 if SUBMIT_RE.search(resp.url) and resp.request.method == "POST": st["submit_status"] = resp.status
             except Exception: pass
         page.on("response", _on_resp)
-        page.on("request", lambda r: st.update(submit_sent=True) if (SUBMIT_RE.search(r.url) and r.method == "POST") else None)
+        def _on_req(r):
+            if SUBMIT_RE.search(r.url) and r.method == "POST": st["submit_sent"] = True
+            if st.get("t_click") and CLICK_REQ.search(r.url): st["click_reqs"].append({"t": round(time.time() - st["t_click"], 2), "method": r.method, "url": r.url[:90]})
+        page.on("request", _on_req)
+        page.on("console", lambda msg: st["console"].append(msg.text[:200]) if msg.type == "error" and st.get("t_click") and len(st["console"]) < 20 else None)
+        page.on("pageerror", lambda e: st["console"].append("pageerror: " + str(e)[:200]) if len(st["console"]) < 20 else None)
         def _refused():
             if not st["refused"]: return False
             h, code, url = st["refused"]; pause_host(h, code, url)
@@ -1395,9 +1467,13 @@ async def run_one(br, item):
         return job.report
     finally:
         try:
+            if st.get("click_reqs") and "probe_click" not in job.report: job.report["click_requests"] = st["click_reqs"][:12]
+            if st.get("console") and "probe_click" not in job.report: job.report["console_errors"] = st["console"][:8]
+        except Exception: pass
+        try:
             if st["blocked"]:
                 job.report["blocked_requests"] = st["blocked"][:20]
-                if any("[the application submit]" in b for b in st["blocked"]):
+                if any("[the application submit]" in b for b in st["blocked"]) and not PROBE:
                     job.report["errors"].append("the application submit request was blocked (dry run): " + next(b for b in st["blocked"] if "[the application submit]" in b)[:120])
         except Exception: pass
         job.report.pop("_multi", None)

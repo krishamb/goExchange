@@ -32041,11 +32041,13 @@
   "invoca": {
    "name": "Invoca",
    "dates": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-23"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Manager, Software Engineering - Agentic Assurance Platform"
+    "Manager, Software Engineering - Agentic Assurance Platform",
+    "Architect, Developer Platform"
    ],
    "via": "applicant (Dec 2 Apply Myself list, told 2026-12-04)"
   },
