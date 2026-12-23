@@ -4362,15 +4362,17 @@
     "2026-09-30",
     "2026-10-16",
     "2026-11-24",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-23"
    ],
-   "count": 6,
+   "count": 7,
    "roles": [
     "Staff Scanning Engineer",
     "Senior Engineering Manager, Exposure Management",
     "Senior AI/LLM Engineer",
     "Senior Machine Learning Engineer",
-    "Engineering Manager- Data Collection & Scanning"
+    "Engineering Manager- Data Collection & Scanning",
+    "Staff Distributed Systems Engineer"
    ]
   },
   "centerforinternetsecurity": {
