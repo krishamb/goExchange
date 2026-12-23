@@ -266,5 +266,12 @@
   "company": "Honeywell",
   "fin": false,
   "note": "2026-12-23T15:03:34Z careers.honeywell.com redirects to this Oracle site (site number Honeywell)"
+ },
+ {
+  "host": "hdow.fa.us6.oraclecloud.com",
+  "site": "CX_1003",
+  "company": "Cantor Fitzgerald / BGC",
+  "fin": true,
+  "added": "2026-12-23 (exec2 lane: answers; finance)"
  }
 ]

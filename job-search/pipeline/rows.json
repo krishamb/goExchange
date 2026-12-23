@@ -81398,5 +81398,17 @@
   "id": "802dda16fc79",
   "added": "2026-12-23T22:39:44Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "OKX",
+  "title": "Data Science Director, Compliance & AI",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8237409003",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (Greenhouse first_published 2026-12-16T22:20Z, read from the main session's own saved board reads h1223a_raw_partial and h1223d_raw_partial - the posting was still listed in the h1223d read, ~12:00-16:00Z Dec 23; no new Greenhouse request: boards-api has been paused since 22:57:50Z) (greenhouse); San Jose, California (SF Bay Area); hybrid (#LI-HYBRID in the posting); $250,444 - $375,666. Crypto exchange (OKX US office, San Jose). The role sits in OKX's Product organisation and leads advanced analytics and AI work across AML detection, sanctions screening, KYC/KYB risk modelling, customer risk rating, transaction-monitoring calibration and SAR analytics, from problem definition to production. The team of data scientists, data engineers and analysts already uses LLM-assisted coding, automated pipelines and AI investigation tools. Asks 10+ years in data science, quantitative analytics or ML, with time in a leadership or senior IC role in compliance or regulatory analytics at a financial-services firm. Hybrid, not strictly on site. Pay max $375,666, above the $180K floor; not a VP title. Bay Area is allowed at any level for crypto exchanges. Gate ok: OKX has 5 applied + 2 listed = 7, under 10. The brief's limit list names OKX, but the gate allows it. Why it was missed: harvest.py dropped data-science titles until the 2026-12-23 ~20:10Z fix, and the leadership re-screen tool (lead_screen.py) treats 'data science' as outside its area words. Greenhouse id 8237409 (cluster 003) is just above the 12-15 frontier (8236399). For the main session to judge: the role is compliance / AML analytics leadership rather than engineering, but data-science leadership counts under RULES 2026-12-21 / 12-23 (Calm and SoundCloud Director, Data Science were submitted on 12-23 with the executive resume). Source: exec2 lane offline scan of saved raws (no request). Source: exec2 lane 12-23.",
+  "id": "4f0d0bc81a7c",
+  "added": "2026-12-23T23:19:47Z",
+  "sent": []
  }
 ]

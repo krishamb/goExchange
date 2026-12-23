@@ -4660,5 +4660,239 @@
   "title": "Identity Architect - SailPoint IIQ",
   "at": "2026-12-23T22:39:44Z",
   "why": "identity-security consulting implementation (hourly 1223s)"
+ },
+ "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---NY-NYC---55-WATER-ST/Global-Head--Architecture_325517-1": {
+  "company": "S&P Global",
+  "title": "Principal AI Architect, ES (= Workday req 325517 'Global Head, Architecture')",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: eFinancialCareers re-dated it (12-18, then postedDate 12-23T10:25Z); the detail page's JSON-LD datePosted is 2026-11-12, so it is older than 7 days. Already in lead_20261222 undated list. NY hybrid, $177,036-$350,000."
+ },
+ "https://nuro.ai/careersitem?gh_jid=8510370": {
+  "company": "Nuro",
+  "title": "Director of Product, Autonomy",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: AV / robotics-autonomy line (see decisions_for_main_session)"
+ },
+ "https://jobs.workable.com/view/vcU1Hq5RVhiDox9x5yDkn9/remote-head-of-engineering-in-united-states-at-valsoft-corporation": {
+  "company": "Valsoft Corporation",
+  "title": "Head of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: base $100K-$125K, under $180K; remote only from Canada or select US states (Workable created 12-22)"
+ },
+ "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Vice-President--Product-Management_R-282392": {
+  "company": "Mastercard",
+  "title": "Vice President, Product Management, Data and Analytics (R-282392)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Purchase NY / O'Fallon MO / Arlington VA, not NYC; req created 2026-07-15 and re-posted 12-16 (Phenom dateCreated)"
+ },
+ "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/New-York-City-New-York/Director--Product-Management--Commercialization-_R-276130": {
+  "company": "Mastercard",
+  "title": "Director, Regional Product Management - Sponsorships Sales Enablement (R-276130)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: sales enablement / sponsorship monetization; req created 2026-04-28"
+ },
+ "https://www.digitalocean.com/careers/position/apply/?gh_jid=8510333": {
+  "company": "DigitalOcean",
+  "title": "VP of Engineering, Inference",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Seattle, hybrid (#LI-Hybrid), so out by location ($279,200-$349,000, first_published 12-22)"
+ },
+ "https://job-boards.greenhouse.io/oura/jobs/4563476009": {
+  "company": "OURA",
+  "title": "Senior Director, Software Engineering, Agentic DevX",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Helsinki hybrid 3-5 days; must be based in Finland"
+ },
+ "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250905": {
+  "company": "Cantor Fitzgerald / BGC (Oracle site CX_1003)",
+  "title": "Head of Cloud",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: NYC, posted 2026-12-14: outside the 7-day window"
+ },
+ "https://dejobs.org/jobs/765CD5C4D6C24B99ADAAA27CD48EF9F8": {
+  "company": "Oracle",
+  "title": "Senior Director, Platform Software Engineering (DE Jobs, Albany NY / Trenton NJ, 12-22, req 354847)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: gate: Oracle company limit"
+ },
+ "https://dejobs.org/jobs/F4C62AB0F40F4A6A9B5F11FA93A9A9BD": {
+  "company": "CrowdStrike",
+  "title": "Vice President, AI Safety (remote, 12-23, R31497)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: gate: company limit (4 applied + 6 listed)"
+ },
+ "https://dejobs.org/jobs/83063D5055C948318A4E195413BDBA5B": {
+  "company": "Walmart",
+  "title": "Senior Director, Technology Operations, Marketplace (Sunnyvale, 12-22)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: gate: company limit"
+ },
+ "https://job-boards.greenhouse.io/interfaceai/jobs/4684109006": {
+  "company": "Interface AI",
+  "title": "VP, Global Head of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: gate: never-apply list (the id is also below the 12-15 frontier)"
+ },
+ "https://startup.jobs/head-of-engineering-rain-xyz-9821493": {
+  "company": "Rain (stablecoin cards)",
+  "title": "Head of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator copy; its sister VP of Engineering posting was Ashby-published 2026-08-31 (left out 12-17), and the aggregator ids are adjacent; Ashby board 'rain' is known and swept hourly, and no in-window Head of Engineering is on it"
+ },
+ "https://zero-hash.breezy.hr/json": {
+  "company": "Zero Hash",
+  "title": "VP of Engineering, Trade / VP of Product (aggregator leads)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: not on Zero Hash's Breezy board (read 22:58Z); its 12-16..12-18 postings are sales / ops / risk / counsel, and Core Architect & Integration Lead - Applied AI is already in rows"
+ },
+ "https://cryptojobslist.com/jobs/head-of-engineering-at-tesser-payments-inc": {
+  "company": "Tesser Payments",
+  "title": "Head of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator only, no employer posting found (Tesser's web3.career roles are NYC ICs reporting to that head); cryptojobslist robots.txt disallows ClaudeBot, so it was not fetched"
+ },
+ "https://www.remote3.co/remote-jobs/vp-of-engineering-spree-superlogic": {
+  "company": "Spree Finance / Superlogic",
+  "title": "VP of Engineering (Americas)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator copies only; Remote3 dates it 2025-10-26 and Sonara places it in Miami (Florida is out)"
+ },
+ "https://www.byebyeoffice.com/job/trust-in-soda-vp-of-engineering": {
+  "company": "Trust in Soda",
+  "title": "VP of Engineering (stablecoin settlement)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator only, no employer posting found"
+ },
+ "https://job-boards.greenhouse.io/breezecash/jobs/4737744008": {
+  "company": "Breeze Cash (Greenhouse breezecash)",
+  "title": "postings 4737744008 / 4737740008 seen in search",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: boards-api 404: closed"
+ },
+ "https://job-boards.greenhouse.io/fincent/jobs/4794827007": {
+  "company": "Fincent (Greenhouse fincent)",
+  "title": "Head of Product (AI) / Chief Product Officer - AI & SaaS",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: ids 4794827007 / 4725667007 are below the cluster-007 12-15 frontier (5327805), and an aggregator says reposted 18 days ago"
+ },
+ "https://jobs.ashbyhq.com/GDI/96aae89c-4214-46e6-b5c5-624ec67fdce2": {
+  "company": "Global Development Incubator",
+  "title": "Head of Engineering / Head of Applied AI, AI x LMIC governments",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Ashby published 12-09 (outside the window); UK / global remote with a London hub; known board"
+ },
+ "https://jobs.lever.co/hophr/5476dec9-a50c-4f12-a644-ceb67b036a73": {
+  "company": "Draup (via HopHR, a recruiter board)",
+  "title": "Principal AI Architect",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Lever created 2026-04-22; recruiter-posted client role"
+ },
+ "https://dejobs.org/jobs/79E6672E92354093B7A51C17BF3D0838": {
+  "company": "Kelly Services",
+  "title": "Sr. Director, AI Strategy & Transformation",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: already in pipeline files (URL)"
+ },
+ "https://jobs.smartrecruiters.com/Experian/744000167511549-director-agentic-ai-credit-risk-analytics": {
+  "company": "Experian",
+  "title": "Director, Agentic AI Credit Risk Analytics",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: already in rows.json"
+ },
+ "https://www.efinancialcareers.com/jobs-United_States-IL-Chicago-Director_AI_-_Native_Engineering.id2": {
+  "company": "Fitch Group",
+  "title": "Director, AI - Native Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Chicago, so out by location"
+ },
+ "https://statestreet.wd1.myworkdayjobs.com/Global/job/Princeton-New-Jersey/Software-Engineering---Development-Lead-for-Investment-Accounting-": {
+  "company": "State Street (careers.statestreet.com Phenom)",
+  "title": "in-window MD / VP roles",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: all in Boston / Quincy / Burlington / Toronto / London, or Princeton NJ 'Onsite' bank VP IC titles (NJ on-site out; a bank VP IC title is not leadership)"
+ },
+ "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191786": {
+  "company": "Goldman Sachs (Oracle LateralHiring)",
+  "title": "in-window VP roles 12-17..12-23",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Dallas / Richardson / Miami, or the NY VP Data Analytics & Reporting BI at $172K max: location, bank VP IC title, pay"
+ },
+ "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/81609": {
+  "company": "BNY (Oracle)",
+  "title": "Director / VP POM Product Management, SVP Product Management, Senior Full-Stack Engineer VP",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: gate: same role already queued / listed"
+ },
+ "https://job-boards.greenhouse.io/fictiv/jobs/8960390002": {
+  "company": "Fictiv",
+  "title": "Director of IT - Oakland",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: corporate IT"
+ },
+ "https://job-boards.greenhouse.io/carta/jobs/8236395003": {
+  "company": "Carta",
+  "title": "Managing Director, Fund Administration",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: fund-administration operations, not technology"
+ },
+ "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8966969002": {
+  "company": "iCapital",
+  "title": "Pega Systems Architect - Vice President",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: NY, $170K-$190K: VP title under $250K, and business systems (Pega)"
+ },
+ "https://job-boards.greenhouse.io/quince/jobs/5495005008": {
+  "company": "Quince",
+  "title": "Director, IT & Security",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: corporate IT / security"
+ },
+ "https://jobs.ashbyhq.com/seon/6e847be2-df86-4f44-97e8-f541f961f58c": {
+  "company": "SEON",
+  "title": "Vice President, Solutions Engineering & Growth",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: customer-facing solutions engineering"
+ },
+ "https://boards.greenhouse.io/andurilindustries/jobs/5332871007?gh_jid=5332871007": {
+  "company": "Anduril Industries",
+  "title": "Director, Software Engineering (Carbon) and others",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Costa Mesa / Seattle on-site defense (clearance / hardware)"
+ },
+ "https://jobs.solana.com/companies/ondo-finance/jobs/70538644-chief-technology-officer": {
+  "company": "Ondo Finance",
+  "title": "Chief Technology Officer",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: the Solana board dates it 2026-03-13; Built In shows it as days old (a re-date); Greenhouse 'ondofinance' is a known board"
+ },
+ "https://builtin.com/job/vp-engineering/7639485": {
+  "company": "Taekus / Bankjoy / Relay Protocol",
+  "title": "VP of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: Built In ids from the first half of 2026 (old); all on known Ashby boards swept hourly"
+ },
+ "https://cryptojobslist.com/jobs/vp-of-engineering-united-states-at-blockworks": {
+  "company": "Blockworks",
+  "title": "VP of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator dated 'Jan 21' (old); known Ashby board"
+ },
+ "https://www.careerbuilder.com/job-details/vp-engineering-remote-chicago-il--22cdd510-d6e7-4896-884d-6fd16b27cedc": {
+  "company": "Circle",
+  "title": "VP of Engineering",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: aggregator says 26 days old; the main session's Workday exec search read Circle's tenant at 15:50Z"
+ },
+ "https://news.ycombinator.com/item?id=50716606": {
+  "company": "Pond AI",
+  "title": "Head of Engineering (founding-level)",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: HN post of 12-01: founding title, SF on-site, older than the window"
+ },
+ "https://web3.career/executive-jobs": {
+  "company": "web3.career newest executive cards (Dec 22)",
+  "title": "OKX Engineering Director Frontend / Mobile; Zscaler; InMobi Director PM",
+  "at": "2026-12-23T23:23:02Z",
+  "why": "exec2 lane 12-23: front-end / mobile titles; Zscaler is interviewing; InMobi is remote outside the US"
  }
 }
