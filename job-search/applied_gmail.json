@@ -11136,9 +11136,10 @@
     "Senior Fullstack Engineer",
     "Manager, Software Engineering"
    ],
-   "status": "rejected 2026-10-23 (Senior Fullstack Engineer) | rejected 2026-12-23 (Manager, Software Engineering; position filled)",
+   "status": "rejected 2026-10-23 (Senior Fullstack Engineer) | rejected 2026-12-23 (Manager, Software Engineering; position filled); rejected 2026-12-23 (Principal Software Engineer): Greenhouse email: position filled",
    "rejected_roles": [
-    "Manager, Software Engineering"
+    "Manager, Software Engineering",
+    "Principal Software Engineer"
    ],
    "rejected": true
   },
@@ -16146,7 +16147,11 @@
    "dates": [
     "2026-10-11"
    ],
-   "count": 1
+   "count": 1,
+   "status": "rejected 2026-12-23 (Member of Technical Staff, Core Engineering): Ashby email: not an ideal fit",
+   "rejected_roles": [
+    "Member of Technical Staff, Core Engineering"
+   ]
   },
   "overstory": {
    "name": "Overstory",
@@ -22483,6 +22488,10 @@
     "Research Platform Engineer, Phoenix",
     "Principal AI Engineer",
     "Staff Forward Deployed Engineer"
+   ],
+   "status": "rejected 2026-12-23 (Principal AI Engineer): Turing email: not moving forward",
+   "rejected_roles": [
+    "Principal AI Engineer"
    ]
   },
   "turnblockio": {
@@ -31293,9 +31302,10 @@
     "Director \u2013 Forward Deployed Engineering",
     "VP of Engineering"
    ],
-   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.",
+   "status": "rejected 2026-12-04 (Director \u2013 Forward Deployed Engineering): decided not to move forward | 2026-12-14: Re:Build turned down Enterprise Architect.; rejected 2026-12-23 (VP of Engineering): Greenhouse email: not moving forward",
    "rejected_roles": [
-    "Enterprise Architect"
+    "Enterprise Architect",
+    "VP of Engineering"
    ]
   },
   "peregrine": {
