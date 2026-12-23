@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798041695.7914414
+  "t": 1798050359.2994893
  },
  "remotive.com_last": {
   "at_ts": 1798046450.6984508
@@ -9,11 +9,10 @@
   "at_ts": 1798037778.2376475
  },
  "myworkdayjobs.com": {
-  "until": 1798049939.2120688,
+  "until": 1798053949.6254966,
   "code": 429,
-  "host": "pwc.wd3.myworkdayjobs.com",
-  "at": "2026-12-23T17:18:59Z",
-  "note": "main session: the same ad-hoc cxs job GET (curl with a bare 'Mozilla/5.0' User-Agent) answered 429 again right after the 16:18Z pause ended; one more hour"
+  "at": "2026-12-23T18:25:49Z",
+  "host": "amat.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -1655,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1849,
-  "read": 470,
-  "of": 2107,
-  "at": "2026-12-23T16:01:35Z",
+  "i": 1959,
+  "read": 130,
+  "of": 2108,
+  "at": "2026-12-23T18:25:59Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1829,10 +1828,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 69,
+  "i": 11,
   "read": 20,
-  "of": 77,
-  "at": "2026-12-23T16:01:35Z",
+  "of": 78,
+  "at": "2026-12-23T18:25:59Z",
   "partial": true
  },
  "app.jobvite.com": {

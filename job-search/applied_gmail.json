@@ -10759,13 +10759,15 @@
    "name": "HP",
    "dates": [
     "2026-10-16",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-23"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior System Software Engineer",
     "VP - PS Agentic AI PC Architecture & Development",
-    "Director - Agentic AI Computing Foundation"
+    "Director - Agentic AI Computing Foundation",
+    "Sr. Product Manager, Consumer Digital Services"
    ]
   },
   "hpiq": {
@@ -26941,11 +26943,13 @@
   "pwc": {
    "name": "PwC",
    "dates": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-23"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AML and Sanctions- AI Modeling- Director"
+    "AML and Sanctions- AI Modeling- Director",
+    "Commercial AI Strategy Director"
    ]
   },
   "ispot": {
@@ -36089,6 +36093,16 @@
    "count": 1,
    "roles": [
     "Senior Product Manager, Live Production Tooling, CNN"
+   ]
+  },
+  "corpaxe": {
+   "name": "Corpaxe",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, Product (Full-stack, TypeScript)"
    ]
   }
  }

@@ -1817,3 +1817,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-23 ops: two ad-hoc Workday cxs job GETs sent with curl and a bare "Mozilla/5.0" User-Agent (PwC, 16:18Z and 17:18Z)
   both answered 429, while workday.py (full Chrome User-Agent, 3 s apart) read 282 tenants the same morning without one.
   Ad-hoc cxs requests must use workday.py's full browser User-Agent and Accept headers, one request, never right at a pause's end.
+- 2026-12-23 ~10:26 AM PT correction: workday.py (full browser headers) drew a 429 on its very first search (amat.wd1) about
+  two minutes after a Workday bot batch (PwC + HP) finished. The refusals track this machine's recent Workday traffic (bot
+  page loads count), not only the User-Agent. Leave 15+ minutes between a bot batch and a search run, and run searches
+  before bot batches when both are due.

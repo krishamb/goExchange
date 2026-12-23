@@ -80853,5 +80853,18 @@
   "id": "42cdfdaa5cc4",
   "added": "2026-12-23T17:27:41Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Corpaxe",
+  "title": "Senior Software Engineer, Product (Full-stack, TypeScript)",
+  "url": "https://job-boards.greenhouse.io/corpaxe/jobs/5316396007",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (greenhouse); location as posted; $175,000\u2013$225,000.  Source: Greenhouse stretch h1223e: Corpaxe Senior SWE (also on Built In).",
+  "id": "d11fa92a6678",
+  "added": "2026-12-23T18:04:39Z",
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-software-engineer-product-full-stack-typescript/13895339"
  }
 ]
