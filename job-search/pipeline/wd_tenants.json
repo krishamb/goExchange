@@ -290,5 +290,17 @@
 {"url": "https://intel.wd1.myworkdayjobs.com/External", "tenant": "intel", "site": "External", "company": "Intel", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"},
 {"url": "https://ebay.wd5.myworkdayjobs.com/apply", "tenant": "ebay", "site": "apply", "company": "eBay", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)", "company_site_name": "0017 eBay Canada Technology"},
 {"url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", "tenant": "hp", "site": "ExternalCareerSite", "company": "HP Inc.", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"},
-{"url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1", "tenant": "franklintempleton", "site": "Primary-External-1", "company": "Franklin Templeton", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"}
+{"url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1", "tenant": "franklintempleton", "site": "Primary-External-1", "company": "Franklin Templeton", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"},
+{"url": "https://amat.wd1.myworkdayjobs.com/External", "tenant": "amat", "site": "External", "company": "Applied Materials", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://micron.wd1.myworkdayjobs.com/External", "tenant": "micron", "site": "External", "company": "Micron", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://analogdevices.wd1.myworkdayjobs.com/External", "tenant": "analogdevices", "site": "External", "company": "Analog Devices", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US", "tenant": "ghr", "site": "Lateral-US", "company": "Bank of America", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice", "tenant": "troweprice", "site": "TRowePrice", "company": "T. Rowe Price", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust", "tenant": "ntrs", "site": "northerntrust", "company": "Northern Trust", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://tsys.wd1.myworkdayjobs.com/TSYS", "tenant": "tsys", "site": "TSYS", "company": "Global Payments", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://chevron.wd5.myworkdayjobs.com/jobs", "tenant": "chevron", "site": "jobs", "company": "Chevron", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT", "tenant": "elevancehealth", "site": "ANT", "company": "Elevance Health", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://pru.wd5.myworkdayjobs.com/Careers", "tenant": "pru", "site": "Careers", "company": "Prudential Financial", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://aig.wd1.myworkdayjobs.com/aig", "tenant": "aig", "site": "aig", "company": "AIG", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://travelers.wd5.myworkdayjobs.com/External", "tenant": "travelers", "site": "External", "company": "Travelers", "added": "2026-12-23 (main session: Workday URL agent, executive search)"}
 ]
