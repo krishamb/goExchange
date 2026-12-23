@@ -1840,3 +1840,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   tenants and put bot batches first when both are due.
 - 2026-12-23 22:30Z: Greenhouse stretch h1223f stopped at 250 boards with no refusal and no exit line (process gone a
   few minutes after the turn ended); continued as h1223g with HARVEST_GH_CONTINUE=1 from gh_next 423.
+- 2026-12-23 23:35Z: Workday refused again (429 at troweprice after 36 postings, ~4 searches) one minute after the
+  22:34Z pause ended; paused to ~00:35Z. Six refusals today: leave Workday to bot batches and single lookups for the
+  rest of the day; leadership searches wait for a fresh day.
