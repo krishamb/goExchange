@@ -4638,7 +4638,7 @@
     "2026-12-22"
    ],
    "count": 5,
-   "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline) | 2026-12-14: Checkr Checkr says the role is no longer open to the applicant (closed / not moving forward): Senior Software Engineer (Ruby/Rails), MVR.",
+   "status": "rejected 2026-11-08 (Senior Machine Learning Engineer): Greenhouse email: not moving forward after review (decline) | 2026-12-14: Checkr Checkr says the role is no longer open to the applicant (closed / not moving forward): Senior Software Engineer (Ruby/Rails), MVR.; 2026-12-23: Checkr email closed the latest application as over its limit (more than 3 roles in 30 days), most likely Staff Product Manager, Client Activation & Onboarding (Truv Government) of 12-22; gates.py APP_LIMIT blocks Checkr until 2027-01-05",
    "rejected_roles": [
     "Senior Software Engineer (Ruby/Rails), MVR"
    ]
@@ -15155,7 +15155,10 @@
     "Senior Full Stack Engineer",
     "Product Lead, Clinical Intelligence"
    ],
-   "status": "rejected 2026-10-22 (Engineering Manager, Provider Supply)"
+   "status": "rejected 2026-10-22 (Engineering Manager, Provider Supply); rejected 2026-12-23 (Product Lead, Clinical Intelligence): email from usenourish.com, not moving forward after review",
+   "rejected_roles": [
+    "Product Lead, Clinical Intelligence"
+   ]
   },
   "novartis": {
    "name": "Novartis",
@@ -36066,6 +36069,26 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Core Platform"
+   ]
+  },
+  "sprinklr": {
+   "name": "Sprinklr",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Vice President Product Management, Sprinklr Social & Marketing"
+   ]
+  },
+  "warnerbrosdiscovery": {
+   "name": "Warner Bros. Discovery",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Product Manager, Live Production Tooling, CNN"
    ]
   }
  }

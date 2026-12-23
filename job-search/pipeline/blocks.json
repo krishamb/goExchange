@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798038268.4073515
+  "t": 1798041695.7914414
  },
  "remotive.com_last": {
   "at_ts": 1798023689.4283931
@@ -9,11 +9,11 @@
   "at_ts": 1798037778.2376475
  },
  "myworkdayjobs.com": {
-  "until": 1798021551.7952907,
+  "until": 1798046316.1198502,
   "code": 429,
-  "host": "wk.wd3.myworkdayjobs.com",
-  "at": "2026-12-23T09:25:51Z",
-  "note": "main session: one cxs job GET (Wolters Kluwer location check) answered 429 at ~09:25Z; one-hour pause (the running bot batch finishes its started items)"
+  "host": "pwc.wd3.myworkdayjobs.com",
+  "at": "2026-12-23T16:18:36Z",
+  "note": "main session: one cxs job GET (PwC Commercial AI Strategy Director description) answered 429 at ~16:18Z; one-hour pause"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -1655,10 +1655,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1579,
-  "read": 200,
+  "i": 1849,
+  "read": 470,
   "of": 2107,
-  "at": "2026-12-23T15:04:28Z",
+  "at": "2026-12-23T16:01:35Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1832,7 +1832,7 @@
   "i": 69,
   "read": 20,
   "of": 77,
-  "at": "2026-12-23T15:04:28Z",
+  "at": "2026-12-23T16:01:35Z",
   "partial": true
  },
  "app.jobvite.com": {

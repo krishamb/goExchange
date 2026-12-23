@@ -80720,5 +80720,77 @@
   "id": "3e130c4bee59",
   "added": "2026-12-23T15:03:33Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Sprinklr",
+  "title": "Senior Vice President Product Management, Sprinklr Social & Marketing",
+  "url": "https://sprinklr.wd1.myworkdayjobs.com/careers/job/United-States---Texas---Remote/Senior-Vice-President-Product-Management--Sprinklr-Social---Marketing_113702-JOB",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (workday); Remote, United States - New York Metro Area - Remote / Texas - Remote; $285,000 - $475,000. Workday executive search wdexec1223 (12-23 morning). remote (US) (United States - Texas - Remote / United States - New York Metro Area - Remote / 2 Location); pay up to $475K; Workday (bot). Source: Workday executive search wdexec1223.",
+  "id": "bebe93ac8138",
+  "added": "2026-12-23T15:57:55Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "pwc",
+  "title": "Commercial AI Strategy Director",
+  "url": "https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers/job/NY-New-York/Commercial-AI-Strategy-Director_775497WD-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (workday); New York, NY + 27 US offices incl. San Francisco, CA (travel up to 20%); $122,500 - $423,780. Workday executive search wdexec1223 (12-23 morning). SF Bay Area (NY-New York / MI-Grand Rapids / IN-Indianapolis / NC-Raleigh / NC-Charlotte / IL-Chicago /); pay up to $504K; Workday (bot). Source: Workday executive search wdexec1223. | 2026-12-23T16:22:25Z: re-run after the Workday pause (17:18Z) with: education completed; travel Up to 20% (25% fact); closest office San Jose; certification/clearance answer after reading the description",
+  "id": "07e4ac035c86",
+  "added": "2026-12-23T15:57:55Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Warner Bros. Discovery",
+  "title": "Senior Product Manager, Live Production Tooling, CNN",
+  "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Senior-Product-Manager--Live-Production-Tooling--CNN_R000110334",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (workday); Hybrid, NY New York 30 Hudson Yards / Atlanta / Washington DC; $112,700 - $209,300. Workday executive search wdexec1223 (12-23 morning). New York / New Jersey (NY New York 30 Hudson Yards / GA Atlanta 1050 Techwood Drive NW / DC Washington 820 1st St); pay up to $209K; Workday (bot). Source: Workday executive search wdexec1223.",
+  "id": "11cac4f0f87c",
+  "added": "2026-12-23T15:57:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "CCC Intelligent Solutions",
+  "title": "Principal Product Manager, Agentic",
+  "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Principal-Product-Manager_0015063",
+  "apply_url": "",
+  "note": "Posted 2026-12-16 (workday); Hybrid, Chicago (Green St), IL / New York, NY; $147,151 - $212,000. Workday executive search wdexec1223 (12-23 morning). New York / New Jersey (Chicago (Green St), IL / New York, NY / 2 Locations); pay up to $212K; Workday (bot). Source: Workday executive search wdexec1223. | 2026-12-23T16:22:25Z: Workday bot could not sign in: the CCC candidate account it created on 2026-12-19 was never verified and CCC never sent a verification email (none in Gmail, spam included). Apply yourself: sign in with Google on CCC's careers page, or reset the password there.",
+  "id": "5955547d991d",
+  "added": "2026-12-23T15:57:55Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "HP Inc.",
+  "title": "Sr. Product Manager, Consumer Digital Services",
+  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States/Sr-Product-Manager--Consumer-Digital-Services_3171647-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (workday); Palo Alto, California; $148,500 - $233,150. Workday executive search wdexec1223 (12-23 morning). SF Bay Area (Palo Alto, California, United States / Palo Alto, California, United States); pay up to $233K; Workday (bot). Source: Workday executive search wdexec1223. | 2026-12-23T16:22:25Z: re-run after the Workday pause (17:18Z): Conflict of Interest Q3 (family / close relation is a government official with authority over HP) -> No, as the applicant answered for HPE's identical question",
+  "id": "7e5a68a9390e",
+  "added": "2026-12-23T15:57:55Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "coupa",
+  "title": "Lead Software Engineer (Ruby on Rails or Java 10+yrs exp)",
+  "url": "https://jobs.lever.co/coupa/d582410c-99e8-4789-9dc1-48b472ae4f15",
+  "apply_url": "https://jobs.lever.co/coupa/d582410c-99e8-4789-9dc1-48b472ae4f15/apply",
+  "note": "Posted 2026-12-22 (lever); location as posted; $142000 - $198667.  Source: hourly 1223l (Lever): Coupa Lead SWE, remote Bay Area.",
+  "id": "9a4c8d211c8f",
+  "added": "2026-12-23T16:19:56Z",
+  "sent": []
  }
 ]

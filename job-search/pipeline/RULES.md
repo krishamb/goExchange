@@ -1805,3 +1805,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-23 ~15:05Z (ops): Honeywell's careers site (careers.honeywell.com) is Oracle Recruiting Cloud (ibqbjb.fa.ocs.oraclecloud.com,
   site number "Honeywell"; added to orc_tenants.json) and its apply flow shows a CAPTCHA: the Oracle bot stops there, so Honeywell
   roles go to Apply Myself (Director Software Engineering, job 163424, NJ, $232-270K, posted 12-23).
+- 2026-12-23 ~8:10-8:40 AM PT: Workday batch wd_batch_1223c (executive Workday search): Sprinklr SVP Product Management (exec resume)
+  and Warner Bros. Discovery Senior PM, Live Production Tooling, CNN (account verified through the emailed activate link) submitted.
+  CCC Principal PM, Agentic -> Apply Myself: the CCC account created 2026-12-19 was never verified and CCC never sent a verification
+  email. HP Inc. Sr PM: Conflict of Interest Q3 (family / close relation is a government official with authority over HP) -> No,
+  carried over from the applicant's "No to both" for HPE's identical question. Travel bands without a 25% option: pick the largest
+  band that does not exceed the applicant's 25% (PwC: "Up to 20%", not "Up to 40%"). "Closest office" free-text questions: the
+  employer's office nearest the South Bay home (PwC: San Jose, CA). A cxs job GET answered 429 at ~16:18Z: Workday paused to 17:18Z.
+- 2026-12-23: Checkr allows at most 3 roles per 30 days (its email closed the latest application); gates.py APP_LIMIT blocks Checkr
+  until 2027-01-05. Nourish turned down Product Lead, Clinical Intelligence (same role only).
