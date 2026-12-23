@@ -1814,3 +1814,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   employer's office nearest the South Bay home (PwC: San Jose, CA). A cxs job GET answered 429 at ~16:18Z: Workday paused to 17:18Z.
 - 2026-12-23: Checkr allows at most 3 roles per 30 days (its email closed the latest application); gates.py APP_LIMIT blocks Checkr
   until 2027-01-05. Nourish turned down Product Lead, Clinical Intelligence (same role only).
+- 2026-12-23 ops: two ad-hoc Workday cxs job GETs sent with curl and a bare "Mozilla/5.0" User-Agent (PwC, 16:18Z and 17:18Z)
+  both answered 429, while workday.py (full Chrome User-Agent, 3 s apart) read 282 tenants the same morning without one.
+  Ad-hoc cxs requests must use workday.py's full browser User-Agent and Accept headers, one request, never right at a pause's end.

@@ -9,11 +9,11 @@
   "at_ts": 1798037778.2376475
  },
  "myworkdayjobs.com": {
-  "until": 1798046316.1198502,
+  "until": 1798049939.2120688,
   "code": 429,
   "host": "pwc.wd3.myworkdayjobs.com",
-  "at": "2026-12-23T16:18:36Z",
-  "note": "main session: one cxs job GET (PwC Commercial AI Strategy Director description) answered 429 at ~16:18Z; one-hour pause"
+  "at": "2026-12-23T17:18:59Z",
+  "note": "main session: the same ad-hoc cxs job GET (curl with a bare 'Mozilla/5.0' User-Agent) answered 429 again right after the 16:18Z pause ended; one more hour"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,

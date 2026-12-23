@@ -80638,13 +80638,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Autodesk",
   "title": "Distinguished Engineer, Data and Distributed Systems",
   "url": "https://jobs.autodesk.com/careers/job/1443155037972",
   "apply_url": "",
-  "note": "Posted 2026-12-16 (workday); Remote, San Francisco, CA (One Market) / Boston / Atlanta / Portland; posting text: Location: (US / Canada, Remote); $171,000 - $306,130. Req 26WD102762 (Autodesk Eightfold front, postedTs 2026-12-16). NEEDS the Workday job link: two cxs searches (req ID, title) returned 0 and the guessed /Ext/job/ paths answered 404 at 10:27Z; find it in the morning Workday leadership search (autodesk Ext), else apply on jobs.autodesk.com (Eightfold apply). Architect resume (Distinguished-level IC). Source: svbig1 lane 1223c. Source: svexec lanes 1223c.",
+  "note": "Posted 2026-12-16 (workday); Remote, San Francisco, CA (One Market) / Boston / Atlanta / Portland; posting text: Location: (US / Canada, Remote); $171,000 - $306,130. Req 26WD102762 (Autodesk Eightfold front, postedTs 2026-12-16). NEEDS the Workday job link: two cxs searches (req ID, title) returned 0 and the guessed /Ext/job/ paths answered 404 at 10:27Z; find it in the morning Workday leadership search (autodesk Ext), else apply on jobs.autodesk.com (Eightfold apply). Architect resume (Distinguished-level IC). Source: svbig1 lane 1223c. Source: svexec lanes 1223c. | 2026-12-23T16:41:32Z: Apply Myself: Autodesk takes applications on its Eightfold careers site (jobs.autodesk.com, sign-in there); its Workday 'Ext' site shows no postings, so the bot has no Workday form to fill. Use the Distinguished Architect resume.",
   "id": "4c84d53b1682",
   "added": "2026-12-23T10:27:46Z",
   "sent": []

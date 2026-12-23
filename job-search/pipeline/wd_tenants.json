@@ -24,7 +24,7 @@
 {"url": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers", "tenant": "doubleverify", "site": "DV_Careers", "company": "DoubleVerify"},
 {"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One", "tenant": "capitalone", "site": "Capital_One", "company": "Capital One"},
 {"url": "https://cadence.wd1.myworkdayjobs.com/External_Careers", "tenant": "cadence", "site": "External_Careers", "company": "Cadence", "company_site_name": "CADENCE US"},
-{"url": "https://autodesk.wd1.myworkdayjobs.com/Ext", "tenant": "autodesk", "site": "Ext", "company": "Autodesk"},
+{"url": "https://autodesk.wd1.myworkdayjobs.com/Ext", "tenant": "autodesk", "site": "Ext", "company": "Autodesk", "skip": "Ext site lists 0 postings (2026-12-23 search); Autodesk applies through its Eightfold site jobs.autodesk.com"},
 {"url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise", "tenant": "ameriprise", "site": "Ameriprise", "company": "Ameriprise Financial", "company_site_name": "00015 Ameriprise Financial Services, LLC."},
 {"url": "https://wealthenhancement.wd1.myworkdayjobs.com/WEG_Careers", "tenant": "wealthenhancement", "site": "WEG_Careers", "company": "Wealth Enhancement Group", "company_site_name": "Wealth Enhancement Group, LLC"},
 {"url": "https://stblaw.wd1.myworkdayjobs.com/careers", "tenant": "stblaw", "site": "careers", "company": "stblaw", "skip": "law firm"},
