@@ -1802,3 +1802,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   only the rows newkept.py reports as new. Harvest rows carry the board slug as company ("workos", "handshake"), so their row ids
   differ from the existing rows and 69 duplicates (some of them reviewed-out roles) were added; they were removed within minutes
   (every one matched an existing row or reviewed_out entry by URL). Rule: feed rows_ingest only the "new" rows from newkept.py.
+- 2026-12-23 ~15:05Z (ops): Honeywell's careers site (careers.honeywell.com) is Oracle Recruiting Cloud (ibqbjb.fa.ocs.oraclecloud.com,
+  site number "Honeywell"; added to orc_tenants.json) and its apply flow shows a CAPTCHA: the Oracle bot stops there, so Honeywell
+  roles go to Apply Myself (Director Software Engineering, job 163424, NJ, $232-270K, posted 12-23).

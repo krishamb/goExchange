@@ -11134,7 +11134,11 @@
     "Senior Fullstack Engineer",
     "Manager, Software Engineering"
    ],
-   "status": "rejected 2026-10-23 (Senior Fullstack Engineer)"
+   "status": "rejected 2026-10-23 (Senior Fullstack Engineer) | rejected 2026-12-23 (Manager, Software Engineering; position filled)",
+   "rejected_roles": [
+    "Manager, Software Engineering"
+   ],
+   "rejected": true
   },
   "imbue": {
    "name": "Imbue",
@@ -22838,7 +22842,12 @@
    "dates": [
     "2026-09-30"
    ],
-   "count": 1
+   "count": 1,
+   "rejected_roles": [
+    "Senior Software Engineer"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-23 (Senior Software Engineer; moved forward with other candidates)"
   },
   "upboundext": {
    "company": "upboundext",
@@ -22854,7 +22863,12 @@
    "count": 2,
    "roles": [
     "Senior Software Engineer"
-   ]
+   ],
+   "rejected_roles": [
+    "Senior Software Engineer"
+   ],
+   "rejected": true,
+   "status": "rejected 2026-12-23 (Senior Software Engineer; moved forward with other candidates)"
   },
   "upstart": {
    "name": "Upstart",

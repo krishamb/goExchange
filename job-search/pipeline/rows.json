@@ -80708,5 +80708,17 @@
   "id": "2745d5e4a6dd",
   "added": "2026-12-23T14:09:00Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Honeywell",
+  "title": "Director Software Engineering",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163424",
+  "apply_url": "https://careers.honeywell.com/en/sites/Honeywell/job/163424",
+  "note": "Posted 2026-12-23 (oraclecloud); NJ, United States (Built In: Hamilton, NJ; remote-eligible); $232,000 - $270,000. Honeywell Process Automation software engineering director (15+ years; distributed teams; AI-enabled workflows). Honeywell careers run on Oracle Recruiting Cloud (careers.honeywell.com -> ibqbjb.fa.ocs.oraclecloud.com, site Honeywell). No on-site requirement stated. Executive resume. Source: hourly 1223k Built In + Honeywell Oracle site. Source: hourly 1223k Built In -> Honeywell Oracle. | 2026-12-23T15:04:43Z: the Oracle bot stopped at a CAPTCHA on Honeywell's apply page (never solved by a bot): apply yourself on careers.honeywell.com (job 163424, executive resume).",
+  "id": "3e130c4bee59",
+  "added": "2026-12-23T15:03:33Z",
+  "sent": []
  }
 ]

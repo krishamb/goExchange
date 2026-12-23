@@ -259,5 +259,12 @@
   "company": "Albertsons",
   "fin": false,
   "note": "2026-12-23T10:02:58Z exweb lane: Albertsons (Pleasanton) careers run on this Oracle site"
+ },
+ {
+  "host": "ibqbjb.fa.ocs.oraclecloud.com",
+  "site": "Honeywell",
+  "company": "Honeywell",
+  "fin": false,
+  "note": "2026-12-23T15:03:34Z careers.honeywell.com redirects to this Oracle site (site number Honeywell)"
  }
 ]
