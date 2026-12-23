@@ -77,7 +77,7 @@ def _never():
     import ast
     return re.compile(ast.literal_eval(m.group(1)), re.I)
 NEVER = _never()
-EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca|alpaca|anchorage digital|anchorage labs|anchoragedigital|^anchorage\s|/anchorage(digital)?[/?]", re.I)   # applicant 2026-11-25; alpaca: applicant 2026-12-16 ("No Alpaca Role, Please block them"); anchorage: applicant 2026-12-16 ("Leave Anchorage Digital, Morgan Stanley, Ripple")
+EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca|alpaca|anchorage digital|anchorage labs|anchoragedigital|^anchorage\s|/anchorage(digital)?[/?]|jp ?morgan|j\.\s?p\.\s?morgan|jpmorganchase|\bjpmc\b|\bchase bank\b|\bjpmorgan chase\b", re.I)   # applicant 2026-11-25; JPMorgan Chase / JPMC: applicant 2026-12-23 ("Do not apply to JPMC"); alpaca: applicant 2026-12-16 ("No Alpaca Role, Please block them"); anchorage: applicant 2026-12-16 ("Leave Anchorage Digital, Morgan Stanley, Ripple")
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
 APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex" + (r"|\bupstart\b" if time.time() < 1802736000 else ""), re.I)   # 2026-12-19: Upstart caps candidates at 3 applications per 60 days (RULES 2026-12-17): blocked until 2027-02-15
 # 2026-12-14: Dropbox (max 3 applications per 30 days; its email declined Principal PM, Tigris Agent Cloud as over the limit).
@@ -194,6 +194,38 @@ def vp_pay_low(title, pay_max):
     except (TypeError, ValueError): pm = None
     return bool(pm and pm >= 1000 and pm < VP_PAY_FLOOR and VP_TITLE.search(title or ""))
 
+
+# 2026-12-23 ~07:25Z applicant: "Do not apply to JPMC, ONSITE Roles in NJ. If they are saying strictly onsite for an executive
+# role do not apply. Especially salary less than 400K for FULLY ONSITE ROLES in NY/NJ." -> onsite_out() (harvest.py loop,
+# rows_ingest.py and the row re-screen call it): New Jersey on-site roles are out; New York / New Jersey fully on-site roles need a
+# stated pay max of $400K or more (unstated pay is out); executive titles whose posting says strictly / fully on-site or on site 5
+# days a week are out anywhere. A role that also lists the Bay Area or remote as an option is not NY/NJ on-site.
+NYNJ_RX = re.compile(r"new york|\bnyc\b|brooklyn|manhattan|new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)|(?-i:\bNY\b)", re.I)
+NJ_RX = re.compile(r"new jersey|jersey city|hoboken|newark|princeton|iselin|parsippany|weehawken|secaucus|morristown|whippany|piscataway|holmdel|basking ridge|berkeley heights|rutherford|(?-i:, ?NJ\b)", re.I)
+NY_ONLY_RX = re.compile(r"new york|\bnyc\b|brooklyn|manhattan|(?-i:, ?NY\b)", re.I)
+BAY_OPT_RX = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|cupertino|milpitas|foster city|burlingame|emeryville|san mateo|los gatos|los altos|walnut creek|pleasanton|livermore|san jose|oakland|berkeley, ?ca|south san francisco", re.I)
+EXEC_TITLE = re.compile(r"\b(chief|cto|cio|ciso|cpo|coo|head of|director|senior vice president|svp|evp|executive vice president|managing director|executive director|general manager)\b|\b(vp|vice president)\b", re.I)
+ONSITE_WP = re.compile(r"^\s*(on[- ]?site|onsite|in[- ]?office|in[- ]person|office)\s*$", re.I)
+STRICT_ONSITE_TXT = re.compile(r"\bstrictly\s+(?:an?\s+)?(?:on[- ]?site|in[- ]office|in[- ]person)|\b(?:fully|100\s?%|completely|entirely|exclusively)\s+(?:on[- ]?site|in[- ]office|in[- ]person|office[- ]based)\b|\b(?:on[- ]?site|in[- ]office|in[- ]person)[- ]only\b|\bno remote (?:work|option)|\b(?:5|five)\s*(?:full\s*)?days?\s*(?:a|per|each)\s*week\s*(?:in|at|on)[- ]?(?:the |our )?(?:office|site|onsite|on-site|location|hq|headquarters)|\b(?:in[- ]office|on[- ]?site|in[- ]person)\s*(?:,\s*)?(?:5|five)\s*days?\s*(?:a|per|each)\s*week|\bmonday\s*(?:through|to|-|\u2013)\s*friday\b[^.]{0,40}\b(?:office|on[- ]?site|in[- ]person)", re.I)
+ONSITE_TXT = re.compile(r"\b(?:this|the) (?:role|position|job) is (?:an? )?(?:on[- ]?site|in[- ]office|in[- ]person)\b|\b(?:on[- ]?site|in[- ]office|in[- ]person) (?:role|position)\b|\bwork(?:ing)? (?:on[- ]?site|in[- ]office|in the office) (?:full[- ]time|every day|daily)\b", re.I)
+HYB_REM_TXT = re.compile(r"\bhybrid\b(?!\s+(?:retrieval|search|cloud|model|models|approach|architecture|rag|ranking|inference|ml|ai|systems?|workloads?|data|storage|deployment|environment|infrastructure|vector|quantum|computing))|\bremote\b(?!\s+(?:sensing|monitoring|patient|access|control|devices?|management))", re.I)
+
+def onsite_out(title, loc="", wp="", text="", pay_max=None):
+    """Reason string when the applicant's 2026-12-23 on-site rules put the role out, else ''."""
+    loc, wp, text, title = loc or "", (wp or "").strip(), text or "", title or ""
+    try: pm = float(pay_max) if pay_max not in (None, "") else None
+    except (TypeError, ValueError): pm = None
+    w = wp.lower().replace("-", "").replace(" ", "")
+    if w in ("remote", "hybrid") or re.search(r"\bremote\b|\bhybrid\b", loc, re.I): return ""
+    strict = bool(STRICT_ONSITE_TXT.search(text))
+    onsite = bool(ONSITE_WP.match(wp) or w in ("onsite", "inoffice", "inperson") or strict or ONSITE_TXT.search(text) or re.search(r"\bon[- ]?site\b|\bin[- ]office\b", loc, re.I))
+    if onsite and not strict and HYB_REM_TXT.search(text) and not (ONSITE_WP.match(wp) or w in ("onsite", "inoffice", "inperson")): onsite = False
+    if strict and EXEC_TITLE.search(title): return "executive role strictly on-site (applicant 2026-12-23)"
+    if not onsite or not NYNJ_RX.search(loc) or BAY_OPT_RX.search(loc): return ""
+    if NJ_RX.search(loc) and not NY_ONLY_RX.search(loc): return "New Jersey on-site role (applicant 2026-12-23: no on-site roles in NJ)"
+    if pm is None or pm < 1000: return "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)"
+    if pm < 400000: return f"fully on-site in New York / New Jersey under $400K (max ${pm:,.0f}; applicant 2026-12-23)"
+    return ""
 
 def allow(company, title, url="", extra=()):
     """extra: rows the calling sweep already kept in this run (dicts with company / title), counted like queued rows."""

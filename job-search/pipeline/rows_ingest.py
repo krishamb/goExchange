@@ -15,6 +15,10 @@ for c in cands:
     if not co or not ti or not u: dropped.append((co, ti, "missing field")); continue
     ok, why = g.allow(co, ti, u, extra=keep)
     if not ok: dropped.append((co, ti, why)); continue
+    _pv = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in __import__("re").findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", str(c.get("pay") or ""))]
+    _pv = [x for x in _pv if x >= 1000]
+    _r23 = g.onsite_out(ti, str(c.get("location") or ""), str(c.get("workplace") or ""), str(c.get("note") or "") + " " + str(c.get("jd") or ""), max(_pv) if _pv else None)   # applicant 2026-12-23 on-site rules
+    if _r23: dropped.append((co, ti, _r23)); continue
     ats = (c.get("ats") or "").lower()
     route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday", "oraclecloud") else "apply_myself"   # 2026-12-15: Oracle Recruiting Cloud has a bot (tools/apply_oraclecloud.py)
     au = c.get("apply_url") or ""

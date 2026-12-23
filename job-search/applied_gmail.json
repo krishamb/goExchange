@@ -35994,6 +35994,30 @@
    "roles": [
     "Principal Engineer, Data and Services"
    ]
+  },
+  "deel": {
+   "name": "Deel",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 3,
+   "roles": [
+    "Principal Product Builder, Crypto",
+    "Staff Product Builder, Payments",
+    "Staff Product Builder, FinTech Risk"
+   ],
+   "status": "applicant reported applying (2026-12-22 ~11:25 PM PT: 'Deel I have already applied'); application date not stated; Deel's own ATS (jobs.deel.com)"
+  },
+  "usdigitalresponse": {
+   "name": "U.S. Digital Response",
+   "dates": [
+    "2026-12-22"
+   ],
+   "count": 1,
+   "roles": [
+    "Chief Technology & AI Officer"
+   ],
+   "status": "applicant applied 2026-12-22 ~11:25 PM PT ('I just applied to USDR AI head role'); Breezy HR form; USDR reviews applicants in early January"
   }
  }
 }

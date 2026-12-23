@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798009489.9632404
+  "t": 1798010483.4541857
  },
  "remotive.com_last": {
   "at_ts": 1797998511.4046886
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1034,
-  "read": 230,
+  "i": 1115,
+  "read": 310,
   "of": 2098,
-  "at": "2026-12-23T07:04:49Z",
+  "at": "2026-12-23T07:21:23Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1831,7 +1831,7 @@
   "i": 9,
   "read": 20,
   "of": 64,
-  "at": "2026-12-23T07:04:49Z",
+  "at": "2026-12-23T07:21:23Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -1859,9 +1859,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1797922855.9930437,
+  "until": 1798013851.1879778,
   "code": 429,
-  "at": "2026-12-22T06:00:55Z"
+  "at": "2026-12-23T07:17:31Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -5005,5 +5005,11 @@
   "code": 429,
   "at": "2026-12-22T20:19:33Z",
   "note": "builtin lane 20261222: 429 on https://www.codeandtheory.com/robots.txt (one-hour pause)"
+ },
+ "api.ashbyhq.com": {
+  "until": 1798013809.09513,
+  "code": 401,
+  "at": "2026-12-23T07:16:49Z",
+  "note": "funded18 lane 20261223: 401 on https://api.ashbyhq.com/robots.txt (one-hour pause)"
  }
 }

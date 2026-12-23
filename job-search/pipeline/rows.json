@@ -1959,7 +1959,9 @@
   "sent": [
    "2026-11-30T21:21:27Z",
    "2026-12-03T06:56:01Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "one_click",
@@ -1974,7 +1976,9 @@
   "sent": [
    "2026-11-30T21:21:27Z",
    "2026-12-03T06:56:01Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "one_click",
@@ -20643,7 +20647,9 @@
   "apply_url": "",
   "employer_posted": "2026-12-02",
   "open_check": "True",
-  "fresh_note": "Oracle Recruiting Cloud req 210813133: posted 2026-12-02, no end date. Palo Alto / Jersey City / New York (financial institution: Palo Alto qualifies); pay not stated. Agentic-AI applied lead (IC) in CIB Applied AI; Oracle bot lane can take it."
+  "fresh_note": "Oracle Recruiting Cloud req 210813133: posted 2026-12-02, no end date. Palo Alto / Jersey City / New York (financial institution: Palo Alto qualifies); pay not stated. Agentic-AI applied lead (IC) in CIB Applied AI; Oracle bot lane can take it.",
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "dropped",
@@ -25539,7 +25545,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -41540,7 +41548,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -41560,7 +41570,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -41580,7 +41592,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -53104,7 +53118,9 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -53882,7 +53898,9 @@
    "2026-12-19T05:16:28Z"
   ],
   "listing_url": "https://www.builtinnyc.com/job/product-director-credit-agreement-lifecycle/13066628",
-  "posted": "2026-12-09"
+  "posted": "2026-12-09",
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -54595,7 +54613,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -60686,7 +60706,9 @@
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -60701,7 +60723,9 @@
   "sent": [
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -65264,7 +65288,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -65931,7 +65957,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -65945,7 +65973,9 @@
   "added": "2026-12-16T07:53:10Z",
   "sent": [
    "2026-12-17T05:17:01Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -65961,7 +65991,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "one_click",
@@ -66566,7 +66598,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "bot_hold",
@@ -66621,7 +66655,9 @@
   "sent": [
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -66653,7 +66689,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "JPMorgan Chase is on the never-apply list (applicant 2026-12-23: 'Do not apply to JPMC')",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -67622,7 +67660,9 @@
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -67637,7 +67677,9 @@
   "sent": [
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey under $400K (max $260,000; applicant 2026-12-23)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "bot_hold",
@@ -68651,7 +68693,9 @@
   "added": "2026-12-16T23:48:55Z",
   "sent": [
    "2026-12-16T23:51:00Z"
-  ]
+  ],
+  "dropped": "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "one_click",
@@ -70914,7 +70958,9 @@
   "added": "2026-12-17T16:16:06Z",
   "sent": [
    "ASHBY_AUTO_2026-12-17_1616Z"
-  ]
+  ],
+  "dropped": "executive role strictly on-site (applicant 2026-12-23)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",
@@ -79892,7 +79938,9 @@
   "note": "Posted 2026-12-17 (workday); Hoboken, NJ (Dice: on-site; the posting states no office-day count); $176,250 - $250,000. Date unconfirmed (source re-dates): eFinancialCareers listing id 25090653 (the feed behind Dice's 'Recruiter' card) carries JSON-LD datePosted 2026-12-17; Dice 2026-12-17T13:55Z (first seen by the 12-17g Dice lane, date unchanged since). Workday link read from that eFinancialCareers page (external_job_application_url); tenant blackstone.wd1 / Blackstone_Careers is in wd_tenants.json; req 46812 is newer than Blackstone req 43593 seen ~12-16. No Workday request made. Hands-on SVP engineering manager (player-coach) leading Fund Finance Technology in Blackstone Technology & Innovations' Finance and Operations Technology team: general ledger, sub-ledgers and waterfall-calculation platforms, straight-through-processing modernization, 'significant AI-based build' to stay vendor-agnostic; cloud / microservices / APIs, CI/CD, reliability; manages and hires engineers; 15+ yrs incl. significant engineering leadership. Asset manager in New Jersey: counts as a leadership title (SVP); VP-title pay floor met (stated max $250,000). Judgment: in-house finance-platform engineering, not ERP configuration. Work mode: typed on-site on Dice with no day count in the posting (counts under the 2026-12-22 rule); check Blackstone's office policy before applying. Re-screened from the 12-17g Dice lane, which left it out only because New Jersey was out then. Gate: (True, 'ok (no cap / level rule this run, 0 prior)'). Source: dice lane 2026-12-22. | 2026-12-22T23:58:46Z: Workday bot (wd_batch_1222j): Blackstone's form requires your GPA ('Overall Result (GPA)') in the Education section - not in your saved facts. Enter it on Blackstone's Workday (draft saved) and submit.",
   "id": "8f1ca353b6c8",
   "added": "2026-12-22T19:18:40Z",
-  "sent": []
+  "sent": [],
+  "dropped": "New Jersey on-site role (applicant 2026-12-23: no on-site roles in NJ)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "bot_hold",
@@ -79964,7 +80012,9 @@
   "note": "Posted 2026-12-21 (workday); Warren, NJ or Tarrytown / Sleepy Hollow / Armonk, NY (on-site four days per week); $131,200 - $214,200. Employer date 2026-12-21: careers.regeneron.com job page (https://careers.regeneron.com/en/jobs/r53923/principal-ai-engineer-responsible-ai/) DisplayDate / published_time 2026-12-21 (record UpdateDate 2026-11-05), req R53923; the Workday link above is the page's apply link (no Workday request made). Location counts through Warren, NJ (NJ senior title; four days on site is not strict 5). Role: model validation and guardrails engineering in the Responsible AI & Enterprise Governance team (evaluation frameworks, automated testing of accuracy / robustness / hallucination / safety / bias, red-teaming, monitoring, reference architectures for enterprise generative and agentic AI). Flag: AI-governance engineering, not policy or compliance work. Built In card 13822008 (national AI/ML expert-leader listing; builtin.py does not read it). Source: builtin lane 2026-12-22. | 2026-12-22T23:58:46Z: Workday bot (wd_batch_1222j): the bot created a Regeneron Workday account, but Regeneron never sent the account-verification email to the inbox. Check Gmail's spam folder for it, or use 'Forgot password' on Regeneron's Workday site, then apply there.",
   "id": "d7b59578f22b",
   "added": "2026-12-22T19:54:07Z",
-  "sent": []
+  "sent": [],
+  "dropped": "fully on-site in New York / New Jersey under $400K (max $214,200; applicant 2026-12-23)",
+  "dropped_at": "2026-12-23T07:21:33Z"
  },
  {
   "route": "apply_myself",

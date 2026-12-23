@@ -364,6 +364,8 @@ for j in jobs:
     if not ok: W("location: " + lw); continue
     if not re.search(r"remote", lw) and STRICT5.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))):
         W("location: on site 5 days a week (NY / NJ / Bay Area)"); continue
+    _r23 = g.onsite_out(t, " / ".join(j["locs"] or []), j["wp"] or "", txt(j.get("jd") or ""), pay_max(j["pay"]))   # applicant 2026-12-23: NJ on-site out; NY/NJ fully on-site needs $400K+; strictly on-site executive roles out
+    if _r23: W("location: " + _r23); continue
     if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
     if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
     pm = pay_max(j["pay"])

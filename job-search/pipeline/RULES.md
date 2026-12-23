@@ -1745,3 +1745,21 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (rejected_roles + status), which gates.py and apply.py rejected_same_role use to block the same role. The 16 company keys
   added through 2026-12-22 (Conga, Zillow, GitLab, NYT, Zwift, MrBeast, The RealReal ...) had blocked other roles: Conga's
   Staff Data Engineer was skipped at 06:45Z for that reason. The old list is kept privately as rejected_before_1223.json.
+- 2026-12-23 ~07:25Z (applicant): "There is no reason why you cannot apply to leadership Roles. I just applied to USDR AI head role
+  without any bot issues. Do not apply to JPMC, ONSITE Roles in NJ. If they are saying strictly onsite for an executive role do not
+  apply. Especially salary less than 400K for FULLY ONSITE ROLES in NY/NJ. All builtin roles should be applied automatically. Deel I
+  have already applied." + "Same goes for other Roles as long as they are new within past 7 days and not repeated roles which we
+  have already covered before 7 days".
+  * JPMorgan Chase (JPMC / J.P. Morgan / JPMorganChase / Chase Bank) is on gates.EXTRA_NEVER.
+  * gates.onsite_out() (called by the harvest.py loop, rows_ingest.py and row re-screens): New Jersey on-site roles are out; New
+    York / New Jersey FULLY on-site roles need a stated pay max of $400K or more (unstated pay is out); executive titles (Chief /
+    CTO / VP / Head of / Director / MD / ED / GM) whose posting says strictly / fully / 100% on-site, on-site only, in-person only or
+    5 days a week in the office are out anywhere. A role that also offers the Bay Area or remote stays in; hybrid stays in.
+  * 25 live rows dropped by the re-screen (17 JPMorganChase, Broadridge x2, BNY Sr Director Solution Architect, Regeneron Principal
+    AI Engineer, Blackstone EM SVP Hoboken, Etched Head of Performance Benchmarking (fully in-person), Lovable x2 and Crosby (old
+    NYC on-site)). BNY Director AI Hub Strategy Lead and Sr Director Engineering Platform Leader stay (their notes only quote the
+    bot's "unless fully on-site" rule).
+  * Deel x3 (Principal Product Builder Crypto, Staff Product Builder Payments, Staff Product Builder FinTech Risk) and USDR Chief
+    Technology & AI Officer recorded in the ledger as the applicant's own applications (2026-12-22 PT).
+  * Next: bots for the job sites the Dec 21 check found without a human check (Deel's ATS; Breezy, BambooHR, JazzHR, Pinpoint and
+    Comeet to be checked), run on roles new in the last 7 days; Built In roles resolved to the employer's site and sent to the bots.
