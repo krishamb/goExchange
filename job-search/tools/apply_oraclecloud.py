@@ -853,10 +853,19 @@ async def add_profile_entry(page, job, title, kind):
     return True
 
 async def page_buttons(page):
-    loc = page.locator(".apply-flow-pagination button:visible, .apply-flow-pagination__buttons button:visible")
-    out = []
+    # 2026-12-23 DTCC quick apply ("You're almost there"): the only control is an icon button (button.apply-flow-pagination__button,
+    # aria-label / title "Next") outside .apply-flow-pagination, so the locator takes it too and an empty text falls back to its label
+    loc = page.locator(".apply-flow-pagination button:visible, .apply-flow-pagination__buttons button:visible, button.apply-flow-pagination__button:visible")
+    out, seen = [], set()
     for i in range(await loc.count()):
-        try: out.append((re.sub(r"\s+", " ", await loc.nth(i).inner_text()).strip(), loc.nth(i)))
+        try:
+            el = loc.nth(i)
+            h = await el.evaluate("e => { if (!e.__orcId) e.__orcId = Math.random().toString(36).slice(2); return e.__orcId; }")
+            if h in seen: continue
+            seen.add(h)
+            t = re.sub(r"\s+", " ", await el.inner_text()).strip()
+            if not t: t = re.sub(r"\s+", " ", (await el.get_attribute("aria-label") or await el.get_attribute("title") or "")).strip()
+            out.append((t, el))
         except Exception: pass
     return out
 
