@@ -6,13 +6,13 @@
   "at_ts": 1797976871.2492297
  },
  "jobicy.com_last": {
-  "at_ts": 1797969665.2661097
+  "at_ts": 1797984062.5633
  },
  "myworkdayjobs.com": {
-  "until": 1797980450.3395433,
+  "until": 1797987615.5368311,
   "code": 429,
-  "at": "2026-12-22T22:00:50Z",
-  "host": "phreesia.wd1.myworkdayjobs.com - one request at 22:00Z, 2 h after the last refusal (fifth 429 today: 16:47Z, 17:47Z, 18:52Z, 19:53Z, 22:00Z)"
+  "at": "2026-12-23T00:00:15Z",
+  "host": "marvell.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,

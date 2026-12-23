@@ -80242,5 +80242,29 @@
   "added": "2026-12-22T23:18:31Z",
   "sent": [],
   "dropped": "2026-12-22T23:21:22Z out by rules: explicit level 1 in the title ('Senior Software Engineer 1'); the applicant applies to level 5 and above (Greenhouse bot s227 skipped it)"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "CareMessage",
+  "title": "Director of Engineering",
+  "url": "https://jobs.ashbyhq.com/caremessage/b4059e26-b35f-4296-86bf-75a0a1c38623",
+  "apply_url": "https://jobs.ashbyhq.com/caremessage/b4059e26-b35f-4296-86bf-75a0a1c38623/application",
+  "note": "Posted 2026-12-22 (ashby); location as posted; $229K.  Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22).",
+  "id": "324365450ce5",
+  "added": "2026-12-23T00:07:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Envision Radiology",
+  "title": "Chief AI and Transformation Officer",
+  "url": "https://builtin.com/job/chief-ai-and-transformation-officer/13861566",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (employer site); location as posted; 283700-355000. Built In card 2026-12-22: hybrid in Colorado Springs, CO, or a remote option with travel; $283,700 - $355,000. Employer posting not in the saved sweeps - apply from the Built In page / Envision Radiology's careers site. Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22).",
+  "id": "d243303efe83",
+  "added": "2026-12-23T00:07:46Z",
+  "sent": []
  }
 ]

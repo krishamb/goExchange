@@ -1723,3 +1723,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Fiserv Director Enterprise Architecture (Berkeley Heights NJ / remote NJ) restored (NJ senior); the Workday bot filled it and
     saved a draft but stopped on Fiserv's client-disclosure question ("ever employed by a Fiserv / First Data client?"), which
     stays the applicant's (as for the other Fiserv roles).
+- 2026-12-22 ~4:00 PM PT (ops): Workday answered 429 on the first request after each 1-hour pause from 16:47Z to 22:00Z (five
+  times), then 200 at 23:01Z (a one-request probe, SC/tools/wd_probe1.py, that writes the 1-hour pause itself on a refusal).
+  The Workday bot then ran 15 applications without a refusal (11 submitted), but a same-day search started right after it
+  (105 tenants) drew a 429 within 30 s: after a long block the allowance covers the bot queue, not a search as well. Run the
+  bot queue first and leave searches for the next morning. Retry probes 1-2 h apart, one request each.
+- 2026-12-22 (answers): iRhythm's Workday form asks (a) consent to AI-generated insights on the application (opt-out offered)
+  and (b) consent to be contacted about other roles: both "Yes, I agree" (applicant: consents to employer AI screening and
+  never opts out). Given as per-item answers on the iRhythm retry (wd_batch_1222k); add them to an item's "answers" when the
+  same wording appears. Blackstone's Workday form requires a GPA (Overall Result) in Education: not a saved fact -> Apply Myself.
