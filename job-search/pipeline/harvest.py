@@ -49,6 +49,16 @@ import urllib.parse
 ENG = re.compile(r"engineer|engineering|software|platform|infrastructure|\bdata\b|\bai\b|\bml\b|machine learning|architect|\btechnology\b|\btechnical\b|developer|backend|back-end|full[- ]?stack|\bsystems\b|\bcto\b|chief technology|forward deployed|\btech lead|\bproduct (manager|management|lead|leader|director|executive)\b|\bhead of product\b|\bchief product\b|\bcpo\b|\b(vp|svp|evp|vice president|director|sr\.? director|senior director)\W{1,4}(of )?product\b(?!\s+(marketing|design|operations|ops|support|analytics))", re.I)
 LEVEL = re.compile(r"\b(cto|chief|vp|svp|vice president|head of|director|manager|mgr|principal|staff|senior|sr\.?|lead|leader|architect|distinguished|fellow|cpo|mts)\b", re.I)   # 2026-12-22: + leader ("Engineering, Architecture & Intelligent Automation Leader", Underscore Marketing); 2026-12-10: "Mgr, Software Engineer" (NetApp, Dice lane)
 NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|counsel|intern\b|internship|junior|associate|founding|vc[- ]backed startups|civil engineer\w*|co-?founder|(?<!smart )(?<!smart-)contract\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|business development|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))|^(?:(?! - )[^,–—(|:/])*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)|^(?!(?:(?! - )[^,–—(|:/])*?\b(?:engineer\w*|engineering|software|developer|product (?:manager|management|lead|leader|director)|head of (?:engineering|product)|cto|chief (?:technology|product) officer|technical staff|mts|full[- ]?stack|back[- ]?end)\b).*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)", re.I)
+
+_DS = re.compile(r"\bdata scien(?:ce|tists?)\b", re.I)
+_DS_LEAD = re.compile(r"\b(?:director|head|vp|vice president|chief|svp|evp)\b", re.I)
+def NO_hit(t):
+    """NO.search(t), except data-science LEADERSHIP titles (RULES 2026-12-21: Director / Head / VP / Chief of Data Science count;
+    data-science ICs stay out). Added 2026-12-23 after the ashlev lane found Calm and SoundCloud Director, Data Science roles the
+    hourly sweep had dropped."""
+    if not NO.search(t): return False
+    if _DS.search(t) and _DS_LEAD.search(t) and not NO.search(_DS.sub(" ", t)): return False
+    return True
 if os.environ.get("HARVEST_RELAX"):   # 2026-11-30: re-screen pass (use with HARVEST_FROM=<raw>): finance / risk / compliance / accounting / payroll / governance / people /
     # data-quality team names allowed (e.g. "Senior Software Engineer, Finance", "Technical Lead - Norm Compliance"); every extra row is reviewed by hand
     _p = NO.pattern
@@ -163,7 +173,7 @@ def _ashby_hosted(slug):
     out = []
     for j in ((data or {}).get("jobBoard") or {}).get("jobPostings") or []:
         t = (j.get("title") or "").strip(); pid = j.get("id") or ""
-        if not pid or not ENG.search(t) or NO.search(t): continue
+        if not pid or not ENG.search(t) or NO_hit(t): continue
         c = cache.get(pid)
         if c is None:
             time.sleep(3)
@@ -339,7 +349,7 @@ for j in jobs:
     if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
-    if not ENG.search(t) or NO.search(t): W("title"); continue
+    if not ENG.search(t) or NO_hit(t): W("title"); continue
     pass   # 2026-12-14 applicant: "There are so many Member of technical staff position in SF Hybrid, Do not leave any of them": MTS titles are IN (were dropped here since 2026-12-03)   # 2026-12-09: "Head of Technical Staff" (Inco AI) is leadership   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
     unlev = not LEVEL.search(t)
     if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue

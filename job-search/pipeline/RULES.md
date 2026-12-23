@@ -1826,3 +1826,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   network security or HTTP), via the per-item "answers" override. Fastly Senior SWE Security Products, Fin (Intercom) Staff FDE and
   Addepar Senior PM Platform Infrastructure submitted through the Greenhouse bot (MAX_PER_COMPANY=10 SAME_LEVEL_OK=1 belongs on every
   batch; without it the bot refuses a company with an earlier application).
+- 2026-12-23 ~12:10 PM PT: harvest.py NO_hit(): Director / Head / VP / Chief of Data Science titles now pass the exclusion list
+  (RULES 2026-12-21: data-science leadership counts; ICs and "Data Science Manager" stay out; a second excluded word such as sales or
+  recruiting still drops the title). The ashlev lane found Calm Director, Data Science and SoundCloud Director, Data Science &
+  Analytics that the hourly sweeps had dropped; both submitted through the Greenhouse bot (executive resume). builtin.py also reads
+  builtin.com/jobs/remote/it/expert-leader (Built In's all-category leadership list; builtin lane suggestion).
