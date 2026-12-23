@@ -292,7 +292,7 @@
 {"url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", "tenant": "hp", "site": "ExternalCareerSite", "company": "HP Inc.", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"},
 {"url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1", "tenant": "franklintempleton", "site": "Primary-External-1", "company": "Franklin Templeton", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"},
 {"url": "https://amat.wd1.myworkdayjobs.com/External", "tenant": "amat", "site": "External", "company": "Applied Materials", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
-{"url": "https://micron.wd1.myworkdayjobs.com/External", "tenant": "micron", "site": "External", "company": "Micron", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://micron.wd1.myworkdayjobs.com/External", "tenant": "micron", "site": "External", "company": "Micron", "added": "2026-12-23 (main session: Workday URL agent, executive search)", "company_site_name": "1000 Micron Technology, Inc."},
 {"url": "https://analogdevices.wd1.myworkdayjobs.com/External", "tenant": "analogdevices", "site": "External", "company": "Analog Devices", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://ghr.wd1.myworkdayjobs.com/Lateral-US", "tenant": "ghr", "site": "Lateral-US", "company": "Bank of America", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice", "tenant": "troweprice", "site": "TRowePrice", "company": "T. Rowe Price", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
@@ -304,5 +304,15 @@
 {"url": "https://aig.wd1.myworkdayjobs.com/aig", "tenant": "aig", "site": "aig", "company": "AIG", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://travelers.wd5.myworkdayjobs.com/External", "tenant": "travelers", "site": "External", "company": "Travelers", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers", "tenant": "pfizer", "site": "PfizerCareers", "company": "Pfizer", "added": "2026-12-23 (main session: Built In Director, Principal Software Engineer lead; site name unverified until the first search)"},
-{"url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers", "tenant": "clearwateranalytics", "site": "Clearwater_Analytics_Careers", "company": "Clearwater Analytics", "added": "2026-12-23 (dice lane: Clearwater's Workday site; the bot already applies there)"}
+{"url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers", "tenant": "clearwateranalytics", "site": "Clearwater_Analytics_Careers", "company": "Clearwater Analytics", "added": "2026-12-23 (dice lane: Clearwater's Workday site; the bot already applies there)"},
+{"url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers", "tenant": "usbank", "site": "US_Bank_Careers", "company": "U.S. Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://pnc.wd5.myworkdayjobs.com/External", "tenant": "pnc", "site": "External", "company": "PNC", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://truist.wd1.myworkdayjobs.com/Careers", "tenant": "truist", "site": "Careers", "company": "Truist", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://regions.wd5.myworkdayjobs.com/Regions_Careers", "tenant": "regions", "site": "Regions_Careers", "company": "Regions Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://bmo.wd3.myworkdayjobs.com/External", "tenant": "bmo", "site": "External", "company": "BMO", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://fis.wd5.myworkdayjobs.com/SearchJobs", "tenant": "fis", "site": "SearchJobs", "company": "FIS", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers", "tenant": "cigna", "site": "cignacareers", "company": "Cigna", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE", "tenant": "cboe", "site": "External_Career_CBOE", "company": "Cboe", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://blackbaud.wd1.myworkdayjobs.com/ExternalCareers", "tenant": "blackbaud", "site": "ExternalCareers", "company": "Blackbaud", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://db.wd3.myworkdayjobs.com/DBWebsite", "tenant": "db", "site": "DBWebsite", "company": "Deutsche Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"}
 ]

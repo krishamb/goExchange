@@ -80986,5 +80986,17 @@
   "id": "1f940cb3ba13",
   "added": "2026-12-23T19:02:11Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "DTCC",
+  "title": "Product Manager Director - Unified Wealth & Investment Solutions Platform",
+  "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215481",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (oraclecloud); Jersey City, NJ (hybrid: 3 days on site - Tue, Wed + one more - and 2 days remote); not stated. Employer date 2026-12-23 (DTCC Oracle Recruiting Cloud PostedDate, read ~19:00Z). Financial firm in New Jersey with a leadership title (Director): NJ hybrid is in (NJ senior / leadership rule 2026-12-22; only NJ on-site is out). Director, Product Management for the Unified Wealth & Investment Solutions (WIS) platform: platform vision and multi-year roadmap across Fund Solutions, Insurance & Retirement Solutions and Private Markets Solutions; common services, APIs, AI / agentic connectivity and unified data capabilities; reports to the Head of Product Management, WIS; market-facing (client and industry engagement, go-to-market). A different requisition from DTCC 'Product Manager Director' 215218 (posted 12-18, already listed). DTCC's Oracle form ends with a typed 'Full Name' e-signature (RULES 2026-12-23), so Apply Myself. Found by the lane's Oracle leadership pass (lead_oracle.py, DTCC tenant ebxr / CX_1). Gate: ok (no cap / level rule this run, 0 prior). Source: lead lane 1223: DTCC Product Manager Director UWIS (Oracle, signature). | 2026-12-23T19:29:50Z: Apply Myself: DTCC's Oracle form ends with a typed full-name signature (never signed by the bots). Jersey City hybrid 3 days, posted 2026-12-23; separate requisition from DTCC 215218.",
+  "id": "3efbecc3806b",
+  "added": "2026-12-23T19:29:44Z",
+  "sent": []
  }
 ]
