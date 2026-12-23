@@ -9,10 +9,11 @@
   "at_ts": 1798050497.275028
  },
  "myworkdayjobs.com": {
-  "until": 1798057732.1246645,
+  "until": 1798061385.0262651,
   "code": 429,
-  "at": "2026-12-23T19:28:52Z",
-  "host": "micron.wd1.myworkdayjobs.com"
+  "at": "2026-12-23T20:29:45Z",
+  "host": "travere.wd1.myworkdayjobs.com",
+  "note": "wd_titles.py refusal; every Workday tenant paused 24 h"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,

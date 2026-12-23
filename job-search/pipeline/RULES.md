@@ -1831,3 +1831,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   recruiting still drops the title). The ashlev lane found Calm Director, Data Science and SoundCloud Director, Data Science &
   Analytics that the hourly sweeps had dropped; both submitted through the Greenhouse bot (executive resume). builtin.py also reads
   builtin.com/jobs/remote/it/expert-leader (Built In's all-category leadership list; builtin lane suggestion).
+- 2026-12-23 Workday throttling: 429s at 16:18Z / 17:18Z (pwc.wd3, ad-hoc GETs), 18:26Z (amat.wd1, first search), 19:30Z (micron.wd1,
+  after ~25 requests), 20:29Z (travere.wd1, first lookup). Each pause held one hour, yet the first request after it was often refused.
+  Next attempts start with tenants on other shards (wd5 / wd115 / wd12 / wd3) and send at most ~10 requests before the bot runs.
