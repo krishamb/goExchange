@@ -74397,7 +74397,7 @@
   "title": "Director, Product Management Agentic- Platform",
   "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Coppell-TX/Director--Product-Management-Agentic--Platform_R0061947-2",
   "apply_url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Coppell-TX/Director--Product-Management-Agentic--Platform_R0061947-2",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \" | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say). | 2026-12-23 resolved: Wolters Kluwer Workday posting, primary location Coppell TX (hybrid); apply only if the Workday posting also lists New York (bot checks the locations).",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \" | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say). | 2026-12-23 resolved: Wolters Kluwer Workday posting, primary location Coppell TX (hybrid); apply only if the Workday posting also lists New York (bot checks the locations). | 2026-12-23T09:36:07Z dropped: Built In lists only New York City (In-Office, pay max $246K) and the Workday posting's primary location is Coppell TX (hybrid); a fully on-site NY role needs a stated max of $400K+ (applicant 2026-12-23). The bot's draft was declined at review.",
   "id": "e1f7b0292a2b",
   "added": "2026-12-18T21:32:34Z",
   "sent": [
@@ -74406,7 +74406,8 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "builtin_url": "https://www.builtinnyc.com/job/director-product-management-agentic-platform/13776778"
+  "builtin_url": "https://www.builtinnyc.com/job/director-product-management-agentic-platform/13776778",
+  "dropped": "2026-12-23T09:36:07Z"
  },
  {
   "route": "one_click",
@@ -80622,6 +80623,18 @@
   "note": "Posting date not shown (greenhouse); location as posted; pay not stated. LinkedIn 2026-12-22 (Foster City, CA; bay area); employer board greenhouse Source: LinkedIn li1223a.",
   "id": "7ee4db7e65e1",
   "added": "2026-12-23T07:50:44Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Hewlett Packard Enterprise",
+  "title": "GMA Chief Technology Officer (CTO)",
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3",
+  "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-California-United-States-of-America/GMA-Chief-Technology-Officer--CTO-_1219434-3/apply",
+  "note": "Posted 2026-12-21 (workday); Remote/Teleworker (California); USD 233,000 - 495,000 in California (75/25 base/sales). Applicant asked 2026-12-23 ~09:10Z to apply with the executive resume (clears the HPE interviewing hold for this one role). Source: applicant request (careers.hpe.com job 1219434).",
+  "id": "5c37137c9baa",
+  "added": "2026-12-23T09:10:58Z",
   "sent": []
  }
 ]

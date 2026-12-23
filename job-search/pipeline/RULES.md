@@ -1794,3 +1794,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   on <tenant>.breezy.hr/q/<id> (a plain one-field form: no human check; robots.txt allows it). tools/breezy_verify.py <verify url>
   <code> --submit enters it, on the same footing as the Greenhouse security-code relay (the bot itself still never reads mail).
   Zero Hash verified 09:05Z ("Responses Submitted"). After each Breezy submission, check Gmail for this e-mail and verify.
+- 2026-12-23 ~09:25Z (applicant, answering "HPE's form for GMA Chief Technology Officer asks whether a family member or anyone you
+  have a close personal relationship with (a) is a current HPE employee, or (b) is a government official with authority over HPE's
+  business"): "No to both". Applicant also asked (~09:10Z) to apply to HPE "GMA Chief Technology Officer (CTO)" (req 1219434,
+  Remote/Teleworker, California) with the executive resume: this clears the HPE interviewing hold for that one role only.

@@ -3761,12 +3761,14 @@
    "name": "Buildertrend",
    "dates": [
     "2026-10-07",
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-23"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Principal Cloud Engineer - AI Platform",
-    "Senior Manager, Software Engineering"
+    "Senior Manager, Software Engineering",
+    "Senior Product Manager - Financials"
    ],
    "status": "rejected 2026-12-01 (Senior Manager, Software Engineering): Buildertrend via Workday 11:13 AM PT: moving forward with other candidates; rejected 2026-12-03 (Principal Cloud Engineer - AI Platform): Buildertrend via Workday 9:48 AM PT: moving forward with other candidates",
    "rejected": true
@@ -10470,13 +10472,15 @@
    "dates": [
     "2026-10-15",
     "2026-10-16",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-23"
    ],
-   "count": 3,
+   "count": 4,
    "roles": [
     "Senior Principal AI & Machine Learning Engineer",
     "Senior Cloud Software Engineer",
-    "SVP, Engineering"
+    "SVP, Engineering",
+    "GMA Chief Technology Officer (CTO)"
    ],
    "status": "rejected 2026-10-21 (SVP, Engineering); rejected 2026-12-04 (Senior Principal AI & Machine Learning Engineer): HPE Workday email (req 1206761, 'Principal AI & Machine Learning Engineer') - moving forward with another candidate"
   },
@@ -34271,12 +34275,14 @@
   "clearwateranalyticscwan": {
    "name": "Clearwater Analytics (CWAN)",
    "dates": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-23"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Technical Product Manager - ALM for Insurance",
-    "Principal Product Manager - Derivatives (Front & Middle Office)"
+    "Principal Product Manager - Derivatives (Front & Middle Office)",
+    "Sr. Product Manager"
    ]
   },
   "samsungelectronicsamerica": {

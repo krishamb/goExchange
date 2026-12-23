@@ -9,10 +9,11 @@
   "at_ts": 1798009155.6661232
  },
  "myworkdayjobs.com": {
-  "until": 1798016785.917602,
+  "until": 1798021551.7952907,
   "code": 429,
-  "at": "2026-12-23T08:06:25Z",
-  "host": "clearwateranalytics.wd1.myworkdayjobs.com"
+  "host": "wk.wd3.myworkdayjobs.com",
+  "at": "2026-12-23T09:25:51Z",
+  "note": "main session: one cxs job GET (Wolters Kluwer location check) answered 429 at ~09:25Z; one-hour pause (the running bot batch finishes its started items)"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -356,10 +357,10 @@
   "note": "g5 discovery lane 20261221c (ff.py): 429 on https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&start=0&num=10&sort_by=new (one-hour pause)"
  },
  "careers.qualcomm.com": {
-  "until": 1797470572.4364932,
+  "until": 1798021769.0571742,
   "code": 403,
-  "at": "2026-12-17T00:22:52Z",
-  "note": "cpplead lane 20261217a: 403 on https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=100&query=C%2B%2B&location=United%20States&sort_by=timestamp (one-hour pause)"
+  "at": "2026-12-23T09:29:29Z",
+  "note": "exalerts lane 1223c: 403 on https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=50&sort_by=timestamp&query=director (one-hour pause)"
  },
  "boldstart.vc": {
   "until": 1797015596.2348745,
@@ -5029,5 +5030,17 @@
   "code": 403,
   "at": "2026-12-23T07:49:00Z",
   "note": "resolve1223 lane A: 403 on https://jobgether.com/offer/6b24b79229a150d7357e31ca-principal-ai-data-engineer (one-hour pause)"
+ },
+ "jobs.intel.com": {
+  "until": 1798021400.554286,
+  "code": 403,
+  "at": "2026-12-23T09:23:20Z",
+  "note": "svbig1 lane 20261223c (career-site sweep): 403 on https://jobs.intel.com/robots.txt (one-hour pause)"
+ },
+ "www.levistrauss.com": {
+  "until": 1798021944.2911668,
+  "code": 403,
+  "at": "2026-12-23T09:32:24Z",
+  "note": "svbig1 lane 20261223c (career-site sweep): 403 on https://www.levistrauss.com/robots.txt (one-hour pause)"
  }
 }
