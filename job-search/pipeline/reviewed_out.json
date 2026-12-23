@@ -4546,5 +4546,41 @@
   "title": "Senior GenAI Product Builder",
   "at": "2026-12-23T20:41:25Z",
   "why": "vc lane 12-23: req JR202600430 is far older than Tempus's 12-22 batch (JR202601382-87), so Getro (Lightbank board, 12-23) likely re-dated an old posting; NYC / Chicago on-site with no stated pay (NYC fully on-site needs $400K+); Workday not requested"
+ },
+ "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20913": {
+  "company": "ACI Worldwide",
+  "title": "Principal New Business Developer",
+  "at": "2026-12-23T21:01:52Z",
+  "why": "sales (Oracle sweep orc1223c)"
+ },
+ "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43293": {
+  "company": "Nokia",
+  "title": "Software Architect/Developer",
+  "at": "2026-12-23T21:01:52Z",
+  "why": "wireless DSP / ASIC algorithm role, Murray Hill NJ on-site with up to 2 telecommute days, asks 3 years with a Master's (orc1223c)"
+ },
+ "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43269": {
+  "company": "Nokia",
+  "title": "Staff Process Integration Engineer",
+  "at": "2026-12-23T21:01:52Z",
+  "why": "photonic chip process engineering (hardware) (orc1223c)"
+ },
+ "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43180": {
+  "company": "Nokia",
+  "title": "Staff PIC Process Development Engineer (OFF HOURS role)",
+  "at": "2026-12-23T21:01:52Z",
+  "why": "photonic chip process engineering (hardware) (orc1223c)"
+ },
+ "https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HiltonGrandVacations/job/28685": {
+  "company": "Hilton Grand Vacations",
+  "title": "Asst Director Engineering",
+  "at": "2026-12-23T21:01:52Z",
+  "why": "building facilities engineering, $83-87K (orc1223c)"
+ },
+ "https://builtin.com/job/senior-engineer-ii-virtualization/13906639": {
+  "company": "DigitalOcean",
+  "title": "Senior Engineer II, Virtualization",
+  "at": "2026-12-23T21:08:15Z",
+  "why": "numbered level 'Senior ... II' (applicant 2026-10-16: no 'Senior Data Engineer II', level 5 and above) (hourly 1223q Built In)"
  }
 }

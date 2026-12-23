@@ -343,7 +343,7 @@ jobs.sort(key=lambda j: (RANK.get(g.level(j.get("title")), 9), -(j.get("ts") or 
 # 2026-12-05: a remote posting that excludes the applicant's area (Twilio: "remote, but is not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA")
 NOT_HERE = re.compile(r"(?i)\b(?:not|isn['’]t)\s+(?:be\s+)?eligible\s+(?:to\s+be\s+hired\s+|for\s+hire\s+|for\s+candidates\s+)?(?:in|from)\b[^.;]{0,140}?(?:san francisco|bay area|san jose|oakland|santa clara|california)|\b(?:unable|not able|cannot|can['’]t)\s+(?:to\s+)?(?:hire|employ|consider)\b[^.;]{0,60}\b(?:in|from)\b[^.;]{0,80}?(?:california|san francisco|bay area|san jose)|\b(?:excluding|except(?:\s+for)?)\s+(?:the\s+)?(?:state\s+of\s+)?(?:california|san francisco|the bay area)\b|\bnot\s+open\s+to\s+(?:candidates|applicants|residents|individuals)\b[^.;]{0,40}?\b(?:in|from)\b[^.;]{0,120}?(?:california|san francisco|bay area|san jose)")
 # 2026-12-05: the applicant's "Level 5 and above" rule (tools/apply.py JUNIOR_LEVEL skips these titles at run time; screen them out here)
-JUNIOR_LV = re.compile(r"(?<![A-Za-z0-9&'/.])(?:I|II|III|IV)(?![A-Za-z0-9&'/.+])|(?i:\blevel\s*(?:[1-4]|iv|i{1,3})\b)|(?:^|[\s(\[,/–-])(?:L|IC|E|P|T|SDE|SWE|SE|MTS)[ -]?[1-4](?=\s*(?:[)\],/–-]|$))|(?i:\b(?:engineer|developer|scientist|analyst|architect|programmer|sde|swe)\s*[–-]?\s*[1-4]\b(?!\s*(?:\+|years?|yrs)))")
+JUNIOR_LV = re.compile(r"(?<![A-Za-z0-9&'/.])(?:I|II|III|IV)(?![A-Za-z0-9&'/.+])|(?i:\blevel\s*(?:[1-4]|iv|i{1,3})\b)|(?:^|[\s(\[,/–-])(?:L|IC|E|P|T|SDE|SWE|SE|MTS)[ -]?[1-4](?=\s*(?:[)\],/–-]|$))|(?i:\b(?:engineer|developer|scientist|analyst|architect|programmer|sde|swe|manager)\s*[–-]?\s*[1-4]\b(?!\s*(?:\+|years?|yrs)))")
 keep, seen = [], set()
 for j in jobs:
     if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
@@ -377,7 +377,7 @@ for j in jobs:
     _r23 = g.onsite_out(t, " / ".join(j["locs"] or []), j["wp"] or "", txt(j.get("jd") or ""), pay_max(j["pay"]))   # applicant 2026-12-23: NJ on-site out; NY/NJ fully on-site needs $400K+; strictly on-site executive roles out
     if _r23: W("location: " + _r23); continue
     if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
-    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue
+    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue   # 2026-12-23: also 'Product Manager 4' (applicant 2026-10-16: level 5 and above)
     pm = pay_max(j["pay"])
     if pm is not None and pm < 180000: W("pay below floor"); continue
     if g.vp_pay_low(t, pm): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT
