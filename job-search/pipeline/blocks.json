@@ -49,9 +49,9 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798014729.58776,
+  "until": 1798018380.6001692,
   "code": 429,
-  "at": "2026-12-23T07:32:09Z",
+  "at": "2026-12-23T08:33:00Z",
   "note": "resolve1223 lane B (employer posting check): 429 on https://apply.workable.com/api/v1/widget/accounts/ecp-123?details=true (one-hour pause)"
  },
  "www.trossenrobotics.com": {

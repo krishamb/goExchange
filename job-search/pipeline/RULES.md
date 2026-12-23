@@ -1771,3 +1771,21 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   careers.hadrian.io (Teamtailor) publishes "Content-Signal: ai-input=no" in robots.txt: do not read it (the applicant checks
   Hadrian directly). Comeet hosts several Israeli security companies' boards (Tenzai 1B.002, Onyx Security BA.005, Vega C9.009,
   Native 5A.00A, Linx 99.00C, Clover 7A.00A): their US openings were sales / customer-facing on 12-23.
+- 2026-12-23 ~08:40Z (new bots, applicant "apply ... automatically" on 12-23): tools/apply_kula.py (Kula: careers.kula.ai),
+  tools/apply_pinpoint.py (Pinpoint), tools/apply_breezy.py (Breezy HR), tools/apply_jazzhr.py (JazzHR / applytojob) and
+  tools/apply_bamboohr.py (BambooHR), all built on apply_jobvite.py (shared apply.py rules and guards; dry run by default; --submit
+  sends). record_bot.py reads their queues (SC/lanes/botbuild_*_queue.json, SC/<site>_batch_*.json).
+  * First submissions: Grasshopper Bank Senior SWE Core Platform (Pinpoint) and Zero Hash Senior PM (Breezy), 08:33Z.
+  * Human checks (never solved): JazzHR tenants with "Human Check" reCAPTCHA (STARLIMS x3) and BambooHR sites with BambooHR's
+    reCAPTCHA setting on (Cronos Labs, Salty, beehiiv, Global Citizen) stop as "NOT SUBMITTED: captcha" after filling everything:
+    those rows go to Apply Myself. Kula runs invisible reCAPTCHA v3 + FingerprintJS: Invoca's submit did not fire (diagnosis in
+    progress; no retry until the cause is known). Kula's robots.txt disallows /api/: the bot only opens allowed pages; the page's
+    own upload / submit calls go to /api/ as for any visitor (not crawling).
+  * Deel's own job site (jobs.deel.com): robots.txt disallows /*/job-details/*/application and the submit now carries a Cloudflare
+    Turnstile token: no bot (Dfns to Apply Myself). Rippling (Turnstile), Workable (Turnstile), SmartRecruiters (DataDome),
+    Dover (Turnstile) and UKG (sign-in / image CAPTCHA) stay applicant-only (12-21 probe).
+  * apply_jobvite.py fix: apply.py's why-us sentinel ("\x00WHY_US\x00") is no longer typed into a text field; why-us questions are
+    left for the applicant (none of the 8 earlier Jobvite reports met one).
+  * Oracle bot fixes (DTCC): code accepted -> apply-method chooser; a Terms page with one AGREE button before the form; work and
+    education timeline entries counted; "already applied" only on an explicit notice; icon-only Next buttons (quick apply). DTCC
+    and Kroll forms end with a typed "Full Name" e-signature -> Apply Myself.

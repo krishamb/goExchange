@@ -54813,7 +54813,9 @@
    "2026-12-19T05:16:28Z"
   ],
   "listing_url": "https://builtin.com/job/senior-product-manager/13086490",
-  "posted": "2026-12-09"
+  "posted": "2026-12-09",
+  "dropped": "closed: the posting no longer exists on NetVendor's BambooHR site (2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "apply_myself",
@@ -67105,7 +67107,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-15"
+  "posted": "2026-12-15",
+  "dropped": "employer posted 2026-12-15 (older than the 7-day window) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "apply_myself",
@@ -67851,12 +67855,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "avature",
   "company": "ServiceNow",
   "title": "Staff Software Engineer, Search Infrastructure - Moveworks",
   "url": "https://careers.servicenow.com/jobs/jbr0005405/staff-software-engineer-search-infrastructure-moveworks/",
   "apply_url": "https://careers.servicenow.com/jobs/jbr0005405/staff-software-engineer-search-infrastructure-moveworks/",
-  "note": "Posted 2026-12-16 (builtin); Mountain View, CA (hybrid); $129,900 - $291,400. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Mountain View, CA (hybrid) $129,900 - $291,400 Source: builtin lane 20261216d (undated). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved; Mountain View, CA (hybrid per Built In); Employer link from web search (ServiceNow careers site, new jbr ids since the 2026-12-03 job-search change). Not opened: careers.servicenow.com is paused until ~06:10Z (lane B got 403). Employer date ",
+  "note": "Posted 2026-12-16 (builtin); Mountain View, CA (hybrid); $129,900 - $291,400. Built In shows 2026-12-16; the employer's own posting date isn't confirmed (Built In re-dates old jobs), so check it before applying. Mountain View, CA (hybrid) $129,900 - $291,400 Source: builtin lane 20261216d (undated). | 2026-12-21T05:33:49Z resolver lane A (Built In): resolved; Mountain View, CA (hybrid per Built In); Employer link from web search (ServiceNow careers site, new jbr ids since the 2026-12-03 job-search change). Not opened: careers.servicenow.com is paused until ~06:10Z (lane B got 403). Employer date  | 2026-12-23 resolved: ServiceNow's own posting (Avature; applying needs a ServiceNow account). Mountain View, In-Office (no day count). $166.5-291.4K.",
   "id": "3f5102000dfa",
   "added": "2026-12-16T19:53:38Z",
   "sent": [
@@ -67866,7 +67870,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://careers.servicenow.com/jobs/jbr0005405/staff-software-engineer-search-infrastructure-moveworks/"
  },
  {
   "route": "apply_myself",
@@ -70383,7 +70388,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-16"
+  "posted": "2026-12-16",
+  "dropped": "company limit (Microsoft: 10 per company) and an IC4 title asking 4+ years (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "apply_myself",
@@ -70737,7 +70744,7 @@
   "title": "Lead Engineer, Podcasts (U.S.)",
   "url": "https://beehiiv.bamboohr.com/careers/86",
   "apply_url": "https://beehiiv.bamboohr.com/careers/86",
-  "note": "Posted 2026-12-16 (bamboohr); Remote (US; Eastern time preferred, not required); $200,000 (BambooHR compensation field). Posted 2026-12-16 (BambooHR datePosted, beehiiv.bamboohr.com/careers/86/detail). Leads the small engineering team behind beehiiv's podcast hosting / distribution / monetization product and still writes code weekly; candidates must be US-based. Applying needs beehiiv's Values Assessment Questionnaire (applicant's step). Built In card 13666724. Source: builtin lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Remote (U.S.-based candidates only); BambooHR job API (careers/86/detail): status Open, datePosted 2026-12-16, remote location type. Applying needs beehiiv's Values Assessment Questionnaire (applicant's step). No bot-ATS copy.",
+  "note": "Posted 2026-12-16 (bamboohr); Remote (US; Eastern time preferred, not required); $200,000 (BambooHR compensation field). Posted 2026-12-16 (BambooHR datePosted, beehiiv.bamboohr.com/careers/86/detail). Leads the small engineering team behind beehiiv's podcast hosting / distribution / monetization product and still writes code weekly; candidates must be US-based. Applying needs beehiiv's Values Assessment Questionnaire (applicant's step). Built In card 13666724. Source: builtin lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Remote (U.S.-based candidates only); BambooHR job API (careers/86/detail): status Open, datePosted 2026-12-16, remote location type. Applying needs beehiiv's Values Assessment Questionnaire (applicant's step). No bot-ATS copy. | 2026-12-23 BambooHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit. beehiiv also asks you to complete its Values Assessment Questionnaire first (linked in the posting) and answer Yes to 'Did you complete...'.",
   "id": "bfb67985c197",
   "added": "2026-12-17T15:16:40Z",
   "sent": [
@@ -70988,7 +70995,7 @@
   "title": "Principal Infrastructure Engineer, US",
   "url": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
   "apply_url": "https://jobs.deel.com/dfns/job-details/bef50426-29e9-4be8-aaf9-19fdaa68da64/overview",
-  "note": "Posted 2026-12-16 (deel); Remote US (remote-first; New York office available); $300,000 - $400,000 base. Posted 2026-12-16 (the employer's Deel job page, JSON-LD datePosted 2026-12-16T21:57Z). Dfns (crypto: digital-asset wallet / custody infrastructure for banks and fintechs; Paris HQ, offices incl. New York) Principal Infrastructure Engineer, reports to the CTO: owns AWS infrastructure, Kubernetes, Terraform / CI-CD, Datadog observability and on-call, AWS Nitro Enclaves for key signing, SOC 2 / ISO 27001 controls. Infrastructure-platform scope with DevOps-style duties (title is not SRE / DevOps). Hiring steps include personality / cognitive assessments and a take-home (applicant's). No prior application. Found on jobs.techstars.com (Getro). Source: VC lane 2026-12-17g. Source: vc lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; US remote-first (New York / San Francisco listed; NY office optional); Dfns posts on Deel's ATS (JSON-LD datePosted 2026-12-16T21:57Z), open; reports to the CTO. No Greenhouse / Ashby / Lever board found for Dfns.",
+  "note": "Posted 2026-12-16 (deel); Remote US (remote-first; New York office available); $300,000 - $400,000 base. Posted 2026-12-16 (the employer's Deel job page, JSON-LD datePosted 2026-12-16T21:57Z). Dfns (crypto: digital-asset wallet / custody infrastructure for banks and fintechs; Paris HQ, offices incl. New York) Principal Infrastructure Engineer, reports to the CTO: owns AWS infrastructure, Kubernetes, Terraform / CI-CD, Datadog observability and on-call, AWS Nitro Enclaves for key signing, SOC 2 / ISO 27001 controls. Infrastructure-platform scope with DevOps-style duties (title is not SRE / DevOps). Hiring steps include personality / cognitive assessments and a take-home (applicant's). No prior application. Found on jobs.techstars.com (Getro). Source: VC lane 2026-12-17g. Source: vc lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; US remote-first (New York / San Francisco listed; NY office optional); Dfns posts on Deel's ATS (JSON-LD datePosted 2026-12-16T21:57Z), open; reports to the CTO. No Greenhouse / Ashby / Lever board found for Dfns. | 2026-12-23: Deel's job site now runs a Cloudflare human check on submit and its robots.txt disallows the application page, so no bot: apply on the link yourself.",
   "id": "6585a428eb11",
   "added": "2026-12-17T16:16:06Z",
   "sent": [
@@ -71097,7 +71104,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": "pay in Nigerian naira (Lagos-based remote role), below the floor (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "bot_hold",
@@ -71219,7 +71228,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "duplicate of the BigCommerce Workday row 803995b55405 (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "bot_hold",
@@ -71745,7 +71756,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "Wellfound cofounder-type role paying equity only (no salary) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "bot_hold",
@@ -72861,7 +72874,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "Wellfound cofounder-type role paying equity only (no salary) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "bot_hold",
@@ -73311,7 +73326,7 @@
   "title": "Senior Vice President, Product, Platform & AI Engineering",
   "url": "https://globalcitizen.bamboohr.com/careers/126",
   "apply_url": "https://globalcitizen.bamboohr.com/careers/126",
-  "note": "Posted 2026-12-18 (other); hybrid, New York, NY; $280,000 - $330,000. Leadership role in New York (counts hybrid or on-site). Global Citizen is a nonprofit platform against extreme poverty; the role leads product, platform and AI engineering. Apply on Global Citizen's careers page (no bot; the posting was not found on a known job board). Source: hourly bi1218e. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-17; New York, NY (hybrid: 3 days in the NYC office); BambooHR (globalcitizen.bamboohr.com) job 126 detail JSON: status Open, datePosted 2026-12-17, minimumExperience Executive. Global Citizen no longer posts on Workable (globalcitizen2030 shows 0 openin",
+  "note": "Posted 2026-12-18 (other); hybrid, New York, NY; $280,000 - $330,000. Leadership role in New York (counts hybrid or on-site). Global Citizen is a nonprofit platform against extreme poverty; the role leads product, platform and AI engineering. Apply on Global Citizen's careers page (no bot; the posting was not found on a known job board). Source: hourly bi1218e. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-17; New York, NY (hybrid: 3 days in the NYC office); BambooHR (globalcitizen.bamboohr.com) job 126 detail JSON: status Open, datePosted 2026-12-17, minimumExperience Executive. Global Citizen no longer posts on Workable (globalcitizen2030 shows 0 openin | 2026-12-23 BambooHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit. NYC hybrid (Tue-Thu in office).",
   "id": "dd2a105c39c7",
   "added": "2026-12-18T04:35:13Z",
   "sent": [
@@ -73552,12 +73567,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "eightfold",
   "company": "Qualcomm",
   "title": "Senior Full Stack Software Engineer \u2013 CAD Infrastructure Team",
   "url": "https://careers.qualcomm.com/careers/job/446719899054",
   "apply_url": "https://careers.qualcomm.com/careers/job/446719899054",
-  "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Santa Clara, CA; Qualcomm's own Eightfold page: open, JSON-LD datePosted 2026-12-16, but the requisition (3094092, CPU Engineering) was created 2026-07-17 and an older Dice copy shows a lower range, so this is likely  | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
+  "note": "Posted 2026-12-16 (eightfold); Santa Clara, CA (Bay Area; Getro: on-site); $175,600 - $263,400. Posted 2026-12-16 (the employer's careers page, JSON-LD datePosted; Getro first saw it 2026-12-17). Qualcomm Technologies, Engineering Group > CPU Engineering, CAD Infrastructure team: builds the internal engineering platforms used by thousands of CPU / DSP / AI / SoC / physical-design / verification engineers - full-stack web applications (React / TypeScript front end, Python / Node / FastAPI / Express back end, REST and GraphQL APIs), data platforms (SQL / NoSQL), automation workflows, Kubernetes / container deployments, and LLM integration into engineering workflows; 8+ years of professional software development asked; EDA / CAD / HPC experience preferred. Engineering-productivity software inside the engineering organization (not corporate IT). Getro lists it under 'SAM Seamless Network' (a Blumberg Capital portfolio company) on careers.blumbergcapital.com, but the posting URL and the page name Qualcomm as the employer. The page uses Qualcomm's own Eightfold 'Smart Apply' (no Workday link on it), so Apply Myself. Gate: ok, no prior Qualcomm application. Source: vc2 lane 2026-12-18d. Source: vc2 lane 20261218d (fintech / crypto VC boards). | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Santa Clara, CA; Qualcomm's own Eightfold page: open, JSON-LD datePosted 2026-12-16, but the requisition (3094092, CPU Engineering) was created 2026-07-17 and an older Dice copy shows a lower range, so this is likely  | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say). | 2026-12-23 resolved: Qualcomm's posting (Eightfold; sign-in required). Santa Clara on-site, $175.6-263.4K; re-posted 12-16 (requisition from July).",
   "id": "686187d36930",
   "added": "2026-12-18T07:17:08Z",
   "sent": [
@@ -73566,7 +73581,8 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-16"
+  "posted": "2026-12-16",
+  "builtin_url": "https://careers.qualcomm.com/careers/job/446719899054"
  },
  {
   "route": "one_click",
@@ -73742,7 +73758,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": "corporate IT / business-systems role with a numbered grade (E3) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "apply_myself",
@@ -74047,7 +74065,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "closed: the posting no longer exists on NetVendor's BambooHR site (2026-12-23)",
+  "dropped_at": "2026-12-23T08:35:37Z"
  },
  {
   "route": "apply_myself",
@@ -74353,13 +74373,13 @@
   ]
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Clearwater Analytics (CWAN)",
   "title": "Sr. Product Manager",
-  "url": "https://www.builtinnyc.com/job/sr-product-manager/13775056",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 179400-243136.  Source: hourly 1218u builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (hybrid); Exact Workday req not found without reading Workday: Clearwater hires on clearwateranalytics.wd1 / Clearwater_Analytics_Careers (used by earlier bot runs); an Indeed-sourced copy dates this Sr. Produc",
+  "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Sr-Product-Manager_R12538",
+  "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Sr-Product-Manager_R12538",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 179400-243136.  Source: hourly 1218u builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (hybrid); Exact Workday req not found without reading Workday: Clearwater hires on clearwateranalytics.wd1 / Clearwater_Analytics_Careers (used by earlier bot runs); an Indeed-sourced copy dates this Sr. Produc | 2026-12-23 resolved: Clearwater's Workday posting (NY, work from home Fridays; $179.4-243.1K); Workday bot when Workday answers (429 now).",
   "id": "831be056d558",
   "added": "2026-12-18T20:32:39Z",
   "sent": [
@@ -74367,16 +74387,17 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinnyc.com/job/sr-product-manager/13775056"
  },
  {
-  "route": "apply_myself",
-  "ats": "builtin",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Wolters Kluwer",
   "title": "Director, Product Management Agentic- Platform",
-  "url": "https://www.builtinnyc.com/job/director-product-management-agentic-platform/13776778",
-  "apply_url": "",
-  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \" | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
+  "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Coppell-TX/Director--Product-Management-Agentic--Platform_R0061947-2",
+  "apply_url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Coppell-TX/Director--Product-Management-Agentic--Platform_R0061947-2",
+  "note": "Posted 2026-12-18 (builtin); location as posted; 137900-246350.  Source: hourly 1218v builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-18; New York, NY (Built In: in-office); an Adzuna copy says Kennesaw, GA; Exact Workday req not found without reading Workday (wk.wd3 / External); only Built In and an Adzuna copy (2026-12-20, Kennesaw GA) exist in search and aggregators. Main session: search External for \" | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say). | 2026-12-23 resolved: Wolters Kluwer Workday posting, primary location Coppell TX (hybrid); apply only if the Workday posting also lists New York (bot checks the locations).",
   "id": "e1f7b0292a2b",
   "added": "2026-12-18T21:32:34Z",
   "sent": [
@@ -74384,7 +74405,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://www.builtinnyc.com/job/director-product-management-agentic-platform/13776778"
  },
  {
   "route": "one_click",
@@ -75351,7 +75373,7 @@
   "title": "Senior Software Engineer - MODA",
   "url": "https://starlims.applytojob.com/apply/B1Qkg9b8mv/Senior-Software-Engineer-MODA",
   "apply_url": "https://starlims.applytojob.com/apply/B1Qkg9b8mv/Senior-Software-Engineer-MODA",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com): JSON-LD datePosted 2026-12-18, TELECOMMUTE, US. Form has a human check.",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com): JSON-LD datePosted 2026-12-18, TELECOMMUTE, US. Form has a human check. | 2026-12-23 JazzHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit.",
   "id": "590a33ae9f40",
   "added": "2026-12-19T01:31:48Z",
   "sent": [
@@ -75369,7 +75391,7 @@
   "title": "Senior Software Engineer - LIMS Development",
   "url": "https://starlims.applytojob.com/apply/lNzJIHw6Hl/Senior-Software-Engineer-LIMS-Development",
   "apply_url": "https://starlims.applytojob.com/apply/lNzJIHw6Hl/Senior-Software-Engineer-LIMS-Development",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com): JSON-LD datePosted 2026-12-18, TELECOMMUTE, US. Form has a human check.",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com): JSON-LD datePosted 2026-12-18, TELECOMMUTE, US. Form has a human check. | 2026-12-23 JazzHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit.",
   "id": "c4eb11ed2463",
   "added": "2026-12-19T01:31:48Z",
   "sent": [
@@ -75387,7 +75409,7 @@
   "title": "Engineering Manager, AI",
   "url": "https://starlims.applytojob.com/apply/9RY4f8bh67/Engineering-Manager-AI",
   "apply_url": "https://starlims.applytojob.com/apply/9RY4f8bh67/Engineering-Manager-AI",
-  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com; ATS found via an aggregator source id): JSON-LD datePosted 2026-12-18, TELECOMMUTE, applicant location US. Form has a human check.",
+  "note": "Posted 2026-12-19 (builtin); location as posted; pay not stated.  Source: hourly 1219b builtin. | 2026-12-21T05:39:43Z resolver lane B (Built In): resolved, employer date 2026-12-18; Remote (US); JazzHR (starlims.applytojob.com; ATS found via an aggregator source id): JSON-LD datePosted 2026-12-18, TELECOMMUTE, applicant location US. Form has a human check. | 2026-12-23 JazzHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit.",
   "id": "765c624d2cd1",
   "added": "2026-12-19T01:31:48Z",
   "sent": [
@@ -75603,12 +75625,12 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "bamboohr",
   "company": "Salty (Embedded Insurance)",
   "title": "Senior AI Engineer",
-  "url": "https://builtin.com/job/senior-ai-engineer/13793337",
-  "apply_url": "",
-  "note": "Posted 2026-12-19 (builtin); location as posted; 160000-200000.  Source: Built In (hourly bi1219e). | Salty (AI-native household insurance advocate, Park City); remote US, $160-200K. I couldn't find Salty's own posting; apply from Built In or Salty's site. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-19; Remote - US (Built In: Park City, UT); No employer posting found: the Built In page (read once) has \"Apply Instructions: Send resume to\" an address shown only to signed-in users, i.e. e-mail applications; employer Embedded Insurance Agency",
+  "url": "https://embeddedinsurance.bamboohr.com/careers/53",
+  "apply_url": "https://embeddedinsurance.bamboohr.com/careers/53",
+  "note": "Posted 2026-12-19 (builtin); location as posted; 160000-200000.  Source: Built In (hourly bi1219e). | Salty (AI-native household insurance advocate, Park City); remote US, $160-200K. I couldn't find Salty's own posting; apply from Built In or Salty's site. | 2026-12-21T05:39:43Z resolver lane B (Built In): not_found, employer date 2026-12-19; Remote - US (Built In: Park City, UT); No employer posting found: the Built In page (read once) has \"Apply Instructions: Send resume to\" an address shown only to signed-in users, i.e. e-mail applications; employer Embedded Insurance Agency | 2026-12-23 resolved to Salty's BambooHR posting (remote US, $160-200K); BambooHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit.",
   "id": "4620950649e0",
   "added": "2026-12-19T04:32:54Z",
   "sent": [
@@ -75617,7 +75639,8 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T04:32:55Z"
+  "updated": "2026-12-19T04:32:55Z",
+  "builtin_url": "https://builtin.com/job/senior-ai-engineer/13793337"
  },
  {
   "route": "apply_myself",
@@ -76356,13 +76379,13 @@
   "posted": "2026-12-14"
  },
  {
-  "route": "apply_myself",
-  "ats": "other",
+  "route": "bot_hold",
+  "ats": "kula",
   "company": "Invoca",
   "title": "Architect, Developer Platform",
-  "url": "https://careers.kula.ai/invoca/71196",
+  "url": "https://careers.kula.ai/invoca/71196-architect-developer-platform",
   "apply_url": "https://careers.kula.ai/invoca/71196-architect-developer-platform",
-  "note": "Posted 2026-12-19 (kula); Remote (US); listed for San Francisco, Los Angeles, Denver, Austin, Chicago, New York, Seattle; $280,000 - $420,000. Posted 2026-12-19 (the employer's Kula ATS page, JSON-LD datePosted; Getro: Accel board). Invoca (AI revenue-execution / conversation-intelligence platform) Platform Architect in Infrastructure & Security: owns the architecture of the developer platform for an 'agentic development environment' - golden paths for build / test / ship / run, CI/CD and progressive delivery, Kubernetes + GitOps deployment architecture (with SRE), internal developer portal, policy-as-code; works beside the Infrastructure & Security Architect as the platform's architectural product owner. Asks 10+ years in software / platform engineering. Platform architecture, not an SRE title. Invoca: 1 applied + 1 listed. Kula ATS (no bot): Apply Myself. Source: vc lane 20261219f. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-19; Remote-first, United States (San Francisco, Los Angeles, Denver ... listed); Kula page: open, JSON-LD datePosted 2026-12-19T06:36Z, telecommute. Invoca hires on Kula (no Greenhouse / Ashby / Lever board known).",
+  "note": "Posted 2026-12-19 (kula); Remote (US); listed for San Francisco, Los Angeles, Denver, Austin, Chicago, New York, Seattle; $280,000 - $420,000. Posted 2026-12-19 (the employer's Kula ATS page, JSON-LD datePosted; Getro: Accel board). Invoca (AI revenue-execution / conversation-intelligence platform) Platform Architect in Infrastructure & Security: owns the architecture of the developer platform for an 'agentic development environment' - golden paths for build / test / ship / run, CI/CD and progressive delivery, Kubernetes + GitOps deployment architecture (with SRE), internal developer portal, policy-as-code; works beside the Infrastructure & Security Architect as the platform's architectural product owner. Asks 10+ years in software / platform engineering. Platform architecture, not an SRE title. Invoca: 1 applied + 1 listed. Kula ATS (no bot): Apply Myself. Source: vc lane 20261219f. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-19; Remote-first, United States (San Francisco, Los Angeles, Denver ... listed); Kula page: open, JSON-LD datePosted 2026-12-19T06:36Z, telecommute. Invoca hires on Kula (no Greenhouse / Ashby / Lever board known). | 2026-12-23 resolved to Invoca's Kula posting (remote US, $280-420K); Kula bot filled everything but the page did not send on 'Apply' (being diagnosed).",
   "id": "e9a84b032dde",
   "added": "2026-12-19T15:43:26Z",
   "sent": [
@@ -76370,7 +76393,8 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-19"
+  "posted": "2026-12-19",
+  "builtin_url": "https://careers.kula.ai/invoca/71196"
  },
  {
   "route": "bot_hold",
@@ -76835,19 +76859,20 @@
  },
  {
   "route": "apply_myself",
-  "ats": "other",
+  "ats": "teamtailor",
   "company": "Ampere Computing",
   "title": "Principal Software Engineer",
   "url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer",
   "apply_url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer",
-  "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-20; Santa Clara, CA (on-site); UNVERIFIED: careers.amperecomputing.com answered 403 with a Cloudflare 'Just a moment' page (paused 1 h in blocks.json), as it did on 12-20; the 2026-12-20 date is Dice's, not the employer's. No Workd | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say).",
+  "note": "Posted 2026-12-20 (other); location as posted; $195,000 - $292,000. Dice dates it 2026-12-20, but the employer date is unconfirmed (Ampere's careers site refused the check): confirm the posting date before applying. Santa Clara on-site (Bay Area); $195K-$292K; 8+ years. Software / data platform + ML (yield prediction, anomaly detection, Databricks lakehouse) for Ampere's semiconductor manufacturing and test operations - software, not silicon or firmware. Dice: https://www.dice.com/job-detail/51dcd98b-d845-4d3c-abda-6f5d3d9d6bae . Source: dice lane 20261220. Source: dice lane 20261220. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-20; Santa Clara, CA (on-site); UNVERIFIED: careers.amperecomputing.com answered 403 with a Cloudflare 'Just a moment' page (paused 1 h in blocks.json), as it did on 12-20; the 2026-12-20 date is Dice's, not the employer's. No Workd | 2026-12-22T08:21:06Z restored: listed on-site but no strict 5-days-a-week requirement stated (applicant 2026-12-22 ~08:22Z: include on-site roles that are not strictly 5 days or do not say). | 2026-12-23: Ampere's careers site refused our reader (403); the Dice copy shows posted 12-20, on-site Santa Clara, $195-292K - apply on Ampere's site.",
   "id": "959882475e4b",
   "added": "2026-12-20T19:19:06Z",
   "sent": [
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-20"
+  "posted": "2026-12-20",
+  "builtin_url": "https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer"
  },
  {
   "route": "apply_myself",
@@ -77231,17 +77256,18 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "zoho_recruit",
   "company": "Embrace Software Inc.",
   "title": "Group Product Manager",
-  "url": "https://builtin.com/job/group-product-manager/13809893",
-  "apply_url": "",
-  "note": "Posted 2026-12-21 (employer site); Remote, Remote (US); Tampa, FL listed; pay not stated. Found on Built In 2026-12-21: remote portfolio product lead for 3-4 software companies in one industry (Embrace Platform team; roadmap, discovery, AI priorities). Embrace takes applications through its own Zoho Recruit careers portal (no bot for it): apply there or via the Built In link. Pay not stated. Source: builtin hourly 1221i.",
+  "url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000055421327/Group-Product-Manager",
+  "apply_url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000055421327/Group-Product-Manager",
+  "note": "Posted 2026-12-21 (employer site); Remote, Remote (US); Tampa, FL listed; pay not stated. Found on Built In 2026-12-21: remote portfolio product lead for 3-4 software companies in one industry (Embrace Platform team; roadmap, discovery, AI priorities). Embrace takes applications through its own Zoho Recruit careers portal (no bot for it): apply there or via the Built In link. Pay not stated. Source: builtin hourly 1221i. | 2026-12-23 resolved: Embrace Software's Zoho Recruit posting (remote, country not stated; benefits mention RRSP, a Canadian plan): confirm US eligibility before applying.",
   "id": "6fcb66e8c166",
   "added": "2026-12-21T09:00:19Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/group-product-manager/13809893"
  },
  {
   "route": "bot_hold",
@@ -77293,17 +77319,18 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "bamboohr",
   "company": "Cronos Labs",
   "title": "SVP, Head of Engineering",
-  "url": "https://builtin.com/job/svp-head-engineering/13811847",
-  "apply_url": "",
-  "note": "Posted 2026-12-21 (employer site); Remote, Remote (US); pay not stated. TOP MATCH (crypto + trading + leadership): Built In 2026-12-21, remote US. Owns engineering for Ult, Cronos Labs' onchain trading app (spot crypto, perps, tokenized stocks, prediction markets; CLOBs, perps risk, embedded wallets, market data). Cronos Labs' careers page (cronos.com/careers) loads its jobs in the browser and the role is not on Lever or Ashby under the usual names, so no bot can reach it: apply from the Built In link or cronos.com/careers. Source: hourly 1221n. | 2026-12-21 leadership lane: Cronos Labs has no applicant system; cronos.com/careers asks candidates to email the team, so apply by email from there (or via the Built In link).",
+  "url": "https://cronoslabs.bamboohr.com/careers/87",
+  "apply_url": "https://cronoslabs.bamboohr.com/careers/87",
+  "note": "Posted 2026-12-21 (employer site); Remote, Remote (US); pay not stated. TOP MATCH (crypto + trading + leadership): Built In 2026-12-21, remote US. Owns engineering for Ult, Cronos Labs' onchain trading app (spot crypto, perps, tokenized stocks, prediction markets; CLOBs, perps risk, embedded wallets, market data). Cronos Labs' careers page (cronos.com/careers) loads its jobs in the browser and the role is not on Lever or Ashby under the usual names, so no bot can reach it: apply from the Built In link or cronos.com/careers. Source: hourly 1221n. | 2026-12-21 leadership lane: Cronos Labs has no applicant system; cronos.com/careers asks candidates to email the team, so apply by email from there (or via the Built In link). | 2026-12-23 resolved to Cronos Labs' BambooHR posting (remote US, $400K, via Deel EOR); BambooHR bot: the bot filled every field but the form has a visible 'I'm not a robot' / Human Check box (never solved by the bots): open the link, tick it and submit. Desired Pay: the posting lists $400K.",
   "id": "b07358966c09",
   "added": "2026-12-21T14:01:58Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/svp-head-engineering/13811847"
  },
  {
   "route": "one_click",
@@ -77445,13 +77472,14 @@
   "company": "Triton One",
   "title": "Streaming Engineering Lead",
   "url": "https://jobs.solana.com/companies/triton-one-2/jobs/103605844-streaming-engineering-lead",
-  "apply_url": "",
-  "note": "Posted 2026-12-21 (getro); remote, Remote (worldwide team, no region limit); not stated. VC boards 12-21: leads the Solana streaming team (crypto), hands-on async Rust. Employer posted it straight onto the Solana board on 12-21. Posting says full-time or contractor: ask for full-time. Apply on the Solana job board. Source: vc lane 1221.",
+  "apply_url": "https://jobs.solana.com/companies/triton-one-2/jobs/103605844-streaming-engineering-lead",
+  "note": "Posted 2026-12-21 (getro); remote, Remote (worldwide team, no region limit); not stated. VC boards 12-21: leads the Solana streaming team (crypto), hands-on async Rust. Employer posted it straight onto the Solana board on 12-21. Posting says full-time or contractor: ask for full-time. Apply on the Solana job board. Source: vc lane 1221. | 2026-12-23 resolved: posted by Triton One on the Solana job board (Getro form; remote; full-time or contractor - choose full-time).",
   "id": "39ff914d0d76",
   "added": "2026-12-21T16:32:12Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://jobs.solana.com/companies/triton-one-2/jobs/103605844-streaming-engineering-lead"
  },
  {
   "route": "apply_myself",
@@ -77472,14 +77500,15 @@
   "ats": "email",
   "company": "Baydin (Boomerang)",
   "title": "Sr Software Engineer (Job ID Z003)",
-  "url": "https://www.baydin.com/jobs/",
-  "apply_url": "",
-  "note": "Posted 2026-12-21 (email); remote, Remote (US only; Berkeley, CA company); $240,000 - $250,000. VC boards 12-21: the page shows no date; first seen on the VC boards 12-21 13:21Z and absent from the 12-19/12-20 passes, so likely new. Apply by email with Job ID Z003 in the subject (page asks for 5 years). Source: vc lane 1221.",
+  "url": "https://www.boomerangapp.com/jobs.html",
+  "apply_url": "https://www.boomerangapp.com/jobs.html",
+  "note": "Posted 2026-12-21 (email); remote, Remote (US only; Berkeley, CA company); $240,000 - $250,000. VC boards 12-21: the page shows no date; first seen on the VC boards 12-21 13:21Z and absent from the 12-19/12-20 passes, so likely new. Apply by email with Job ID Z003 in the subject (page asks for 5 years). Source: vc lane 1221. | 2026-12-23: listed on boomerangapp.com/jobs.html; apply by email with the Job ID in the subject (no date on the page; reads like a labor-certification notice).",
   "id": "79832db0a668",
   "added": "2026-12-21T16:32:12Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://www.baydin.com/jobs/"
  },
  {
   "route": "one_click",
@@ -77638,18 +77667,19 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "remoteok",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Buildertrend",
   "title": "Senior Product Manager - Financials",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
-  "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341",
-  "note": "Posted 2026-12-20 (remoteok); remote, Remote (US); not stated. Hourly feeds 12-21: date from RemoteOK (12-20), not confirmed on Buildertrend's site (it refused automated requests; its board is not on Greenhouse, Lever or Ashby). Check the date on Buildertrend's careers page before applying. Source: hourly 1221r.",
+  "url": "https://buildertrend.wd108.myworkdayjobs.com/External_Careers/job/Remote---USA/Senior-Product-Manager---Core-Financials_JR-000504",
+  "apply_url": "https://buildertrend.wd108.myworkdayjobs.com/External_Careers/job/Remote---USA/Senior-Product-Manager---Core-Financials_JR-000504",
+  "note": "Posted 2026-12-20 (remoteok); remote, Remote (US); not stated. Hourly feeds 12-21: date from RemoteOK (12-20), not confirmed on Buildertrend's site (it refused automated requests; its board is not on Greenhouse, Lever or Ashby). Check the date on Buildertrend's careers page before applying. Source: hourly 1221r. | 2026-12-23 resolved: Buildertrend's Workday posting (remote US or hybrid Omaha, $120-180K); Workday bot when Workday answers; confirm postedOn.",
   "id": "0fce7b99fdb6",
   "added": "2026-12-21T18:01:19Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-financials-buildertrend-1139341"
  },
  {
   "route": "one_click",
@@ -78488,17 +78518,18 @@
  },
  {
   "route": "apply_myself",
-  "ats": "kroll",
+  "ats": "oraclecloud",
   "company": "Kroll",
   "title": "Senior Manager, Software Engineering",
-  "url": "https://builtin.com/job/senior-manager-software-engineering/13822446",
-  "apply_url": "https://careers.kroll.com/",
-  "note": "Posted 2026-12-21 (kroll); remote, Remote (USA); $150,000 - $180,000. Posted 2026-12-21 (builtin); remote USA; $150K-$180K. Kroll says to apply only through careers.kroll.com (search the title there; its US posting id was not in search results yet). Engineering-management role in Kroll's technology org (risk / financial advisory firm). Source: Built In hourly 1221v. Source: hourly 1221v.",
+  "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015568",
+  "apply_url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015568",
+  "note": "Posted 2026-12-21 (kroll); remote, Remote (USA); $150,000 - $180,000. Posted 2026-12-21 (builtin); remote USA; $150K-$180K. Kroll says to apply only through careers.kroll.com (search the title there; its US posting id was not in search results yet). Engineering-management role in Kroll's technology org (risk / financial advisory firm). Source: Built In hourly 1221v. Source: hourly 1221v. | 2026-12-23 resolved: Kroll's Oracle posting (posted 12-21, United States, $150-180K, 10-12 years); Oracle bot. | 2026-12-23 Oracle bot: one page, everything filled except 'To your knowledge, does your work involve any regulated activities...' (Yes/No - your answer) and the typed 'Full Name' e-signature (yours). Open the link, answer, sign and submit.",
   "id": "6b888fe6367e",
   "added": "2026-12-21T22:00:20Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/senior-manager-software-engineering/13822446"
  },
  {
   "route": "apply_myself",
@@ -78836,7 +78867,9 @@
   "added": "2026-12-21T23:01:20Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit (Mirantis: 10 per company) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:36:26Z"
  },
  {
   "route": "apply_myself",
@@ -78850,7 +78883,9 @@
   "added": "2026-12-21T23:01:20Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "staffing (posted for 'our client') (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:36:26Z"
  },
  {
   "route": "one_click",
@@ -78925,7 +78960,9 @@
   "added": "2026-12-22T00:01:19Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "the employer posting is on-site in Louisiana ('primarily office-based') (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:36:26Z"
  },
  {
   "route": "apply_myself",
@@ -79151,17 +79188,18 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "rippling",
   "company": "Karoo Health",
   "title": "Senior Software Engineer - Technical Lead",
-  "url": "https://builtin.com/job/senior-software-engineer-technical-lead/13828715",
-  "apply_url": "",
-  "note": "Posted 2026-12-22 (employer site); remote, Remote (US; listed USA / Denver, CO); pay not stated. Posted 2026-12-22 (Built In hourly 1221y); remote US; pay not stated; cardiovascular value-based care. Karoo's own site has no careers page, so apply from the Built In listing. Source: hourly 1221y.",
+  "url": "https://ats.rippling.com/karoo-health/jobs/958e6789-2052-4aab-b6cc-e46e8f4b7284",
+  "apply_url": "https://ats.rippling.com/karoo-health/jobs/958e6789-2052-4aab-b6cc-e46e8f4b7284",
+  "note": "Posted 2026-12-22 (employer site); remote, Remote (US; listed USA / Denver, CO); pay not stated. Posted 2026-12-22 (Built In hourly 1221y); remote US; pay not stated; cardiovascular value-based care. Karoo's own site has no careers page, so apply from the Built In listing. Source: hourly 1221y. | 2026-12-23 resolved: Karoo Health's Rippling posting (created 12-21, remote; 6+ years). Rippling's form runs a Cloudflare human check on submit (no bot): apply on the link yourself.",
   "id": "8b6f8dd8b151",
   "added": "2026-12-22T01:01:26Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "builtin_url": "https://builtin.com/job/senior-software-engineer-technical-lead/13828715"
  },
  {
   "route": "bot_hold",
@@ -79454,10 +79492,11 @@
   "title": "Sr Product Manager - Data Partnerships",
   "url": "https://careers.eftsure.com/jobs/8931634-sr-product-manager-data-partnerships",
   "apply_url": "https://careers.eftsure.com/jobs/8931634-sr-product-manager-data-partnerships",
-  "note": "Posted 2026-12-22 (teamtailor); Remote, USA (remote); pay not stated. hourly bi1222e Built In lead -> Eftsure's own careers page (Teamtailor; posted Dec 22 per search): IC Senior PM owning data partnerships for payment verification / fraud products (Eftsure + Relish); 7+ yrs; fully remote US; no bot for Teamtailor (Apply Myself). Source: hourly 1222e.",
+  "note": "Posted 2026-12-22 (teamtailor); Remote, USA (remote); pay not stated. hourly bi1222e Built In lead -> Eftsure's own careers page (Teamtailor; posted Dec 22 per search): IC Senior PM owning data partnerships for payment verification / fraud products (Eftsure + Relish); 7+ yrs; fully remote US; no bot for Teamtailor (Apply Myself). Source: hourly 1222e. | 2026-12-23 resolved: Eftsure's Teamtailor posting (12-21, fully remote US, 7+ years; partnerships-leaning PM). No bot for Teamtailor yet: apply on the link.",
   "id": "b90020b0df6f",
   "added": "2026-12-22T07:01:13Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://careers.eftsure.com/jobs/8931634-sr-product-manager-data-partnerships"
  },
  {
   "route": "bot_hold",
@@ -79615,7 +79654,9 @@
   "note": "Posted 2026-12-22 (employer site); Remote (US), USA / McLean, Virginia, USA; 170000-230000. Built In find (employer board not in the saved sweeps); company site https://builtin.com/company/corcentric. Apply on the employer's own careers page (Built In's apply gate is never used). Source: hourly bi1222h (Built In, 2 AM PT).",
   "id": "948557773714",
   "added": "2026-12-22T10:05:46Z",
-  "sent": []
+  "sent": [],
+  "dropped": "remote only in the Eastern time zone (else Northern Virginia) (resolver 2026-12-23)",
+  "dropped_at": "2026-12-23T08:36:26Z"
  },
  {
   "route": "bot_hold",
@@ -80092,15 +80133,16 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "rippling",
   "company": "Arcadia",
   "title": "Sr. Product Manager",
-  "url": "https://builtin.com/job/sr-product-manager/13855392",
-  "apply_url": "",
-  "note": "Posted 2026-12-22 (employer site); location as posted; 130000-185000. Built In card 2026-12-22, remote USA, $130K-$185K; employer posting not found on Arcadia's Lever board - apply from the Built In page. Source: hourly sweep 1222r (Built In, posted 2026-12-22).",
+  "url": "https://ats.rippling.com/arcadiacareers/jobs/b618651b-4c78-4a5c-b059-6b9c7cc27ec0",
+  "apply_url": "https://ats.rippling.com/arcadiacareers/jobs/b618651b-4c78-4a5c-b059-6b9c7cc27ec0",
+  "note": "Posted 2026-12-22 (employer site); location as posted; 130000-185000. Built In card 2026-12-22, remote USA, $130K-$185K; employer posting not found on Arcadia's Lever board - apply from the Built In page. Source: hourly sweep 1222r (Built In, posted 2026-12-22). | 2026-12-23 resolved: Arcadia's Rippling posting (created 12-22, remote US, $130-185K, 6+ years). Rippling's form runs a Cloudflare human check on submit (no bot): apply on the link yourself.",
   "id": "9be5dbe87ebd",
   "added": "2026-12-22T20:08:35Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/sr-product-manager/13855392"
  },
  {
   "route": "bot_hold",
@@ -80311,15 +80353,16 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "ukg",
   "company": "Envision Radiology",
   "title": "Chief AI and Transformation Officer",
-  "url": "https://builtin.com/job/chief-ai-and-transformation-officer/13861566",
-  "apply_url": "",
-  "note": "Posted 2026-12-22 (employer site); location as posted; 283700-355000. Built In card 2026-12-22: hybrid in Colorado Springs, CO, or a remote option with travel; $283,700 - $355,000. Employer posting not in the saved sweeps - apply from the Built In page / Envision Radiology's careers site. Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22).",
+  "url": "https://recruiting.ultipro.com/ENV1004ERLL/JobBoard/01ddc4d3-605b-44e6-9b43-4abf0d1399b1/?q=Chief%20AI&o=postedDateDesc",
+  "apply_url": "https://recruiting.ultipro.com/ENV1004ERLL/JobBoard/01ddc4d3-605b-44e6-9b43-4abf0d1399b1/?q=Chief%20AI&o=postedDateDesc",
+  "note": "Posted 2026-12-22 (employer site); location as posted; 283700-355000. Built In card 2026-12-22: hybrid in Colorado Springs, CO, or a remote option with travel; $283,700 - $355,000. Employer posting not in the saved sweeps - apply from the Built In page / Envision Radiology's careers site. Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22). | 2026-12-23: Envision Radiology's UKG board (hybrid Colorado Springs or remote, $283.7-355K); UKG needs sign-in / image CAPTCHA: search the title on the board and apply.",
   "id": "d243303efe83",
   "added": "2026-12-23T00:07:46Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/chief-ai-and-transformation-officer/13861566"
  },
  {
   "route": "one_click",
@@ -80359,27 +80402,29 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workable",
   "company": "ECP",
   "title": "Senior Product Manager, Platform",
-  "url": "https://builtin.com/job/senior-product-manager-platform/13863616",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "url": "https://apply.workable.com/ecp-123/",
+  "apply_url": "https://apply.workable.com/ecp-123/",
+  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23). | 2026-12-23: ECP posts on Workable (apply.workable.com/ecp-123; Cloudflare check on submit): find the role there and apply.",
   "id": "a267a40a7d5b",
   "added": "2026-12-23T01:06:52Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-product-manager-platform/13863616"
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "workable",
   "company": "ECP",
   "title": "Director, Product Management",
-  "url": "https://builtin.com/job/director-product-management/13863663",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
+  "url": "https://apply.workable.com/ecp-123/",
+  "apply_url": "https://apply.workable.com/ecp-123/",
+  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23). | 2026-12-23: ECP posts on Workable (apply.workable.com/ecp-123; Cloudflare check on submit): find the role there and apply.",
   "id": "69cb15ac1190",
   "added": "2026-12-23T01:06:52Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/director-product-management/13863663"
  },
  {
   "route": "bot_hold",
@@ -80407,27 +80452,29 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "rippling",
   "company": "Dockwa",
   "title": "Senior Product Manager, Boater",
-  "url": "https://builtin.com/job/senior-product-manager-boater/13868304",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote USA (Dockwa: marina reservations marketplace); pay not stated. Dockwa's own job board is not in the saved sweeps - apply from the Built In page / Dockwa's careers site. Source: hourly sweep 1222y (Built In, posted 2026-12-23).",
+  "url": "https://ats.rippling.com/dockwa/jobs/5c769332-d350-425c-9517-f54326ec91c5",
+  "apply_url": "https://ats.rippling.com/dockwa/jobs/5c769332-d350-425c-9517-f54326ec91c5",
+  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote USA (Dockwa: marina reservations marketplace); pay not stated. Dockwa's own job board is not in the saved sweeps - apply from the Built In page / Dockwa's careers site. Source: hourly sweep 1222y (Built In, posted 2026-12-23). | 2026-12-23 resolved: Dockwa's Rippling posting (created 12-23, remote US). Rippling's form runs a Cloudflare human check on submit (no bot): apply on the link yourself.",
   "id": "49177fcafe87",
   "added": "2026-12-23T03:09:39Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-product-manager-boater/13868304"
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Travere Therapeutics",
   "title": "Director, Enterprise Data Architecture & Engineering",
-  "url": "https://builtin.com/job/director-enterprise-data-architecture-engineering/13870248",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 189000-246000. Built In card 2026-12-23: San Diego, USA - Remote (Digital & Enterprise Technology); $189,000 - $246,000. Enterprise data architecture & engineering leadership. Travere's own posting not in the saved sweeps - apply from the Built In page / Travere's careers site. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
+  "url": "https://travere.wd1.myworkdayjobs.com/TravereCareers",
+  "apply_url": "https://travere.wd1.myworkdayjobs.com/TravereCareers",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 189000-246000. Built In card 2026-12-23: San Diego, USA - Remote (Digital & Enterprise Technology); $189,000 - $246,000. Enterprise data architecture & engineering leadership. Travere's own posting not in the saved sweeps - apply from the Built In page / Travere's careers site. Source: hourly sweep 1222z (Built In, posted 2026-12-23). | 2026-12-23 resolved: Travere's Workday site (San Diego - Remote, $189-246K; enterprise data architecture leadership); job link needs one Workday search.",
   "id": "1cdab4853a21",
   "added": "2026-12-23T04:08:56Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/director-enterprise-data-architecture-engineering/13870248"
  },
  {
   "route": "bot_hold",
@@ -80479,28 +80526,30 @@
   "sent": []
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "one_click",
+  "ats": "lever",
   "company": "IMO Health",
   "title": "Director, Product Management",
-  "url": "https://www.builtinsf.com/job/director-product-management/13872360",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 160000-200000. Built In card 2026-12-23: remote USA; $160,000 - $200,000. Director of Product (procedure / perioperative portfolio, P&L) at IMO Health (clinical terminology). IMO Health's own posting not in the saved sweeps - apply from the Built In page / IMO Health's careers site. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23).",
+  "url": "https://jobs.lever.co/imo-online/d30eb144-0458-46b7-ad3d-4182379d15ab",
+  "apply_url": "https://jobs.lever.co/imo-online/d30eb144-0458-46b7-ad3d-4182379d15ab/apply",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 160000-200000. Built In card 2026-12-23: remote USA; $160,000 - $200,000. Director of Product (procedure / perioperative portfolio, P&L) at IMO Health (clinical terminology). IMO Health's own posting not in the saved sweeps - apply from the Built In page / IMO Health's careers site. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). | 2026-12-23 resolved: IMO Health's Lever posting (created 12-22, remote US, $160-200K); auto page.",
   "id": "c16efb0a8283",
   "added": "2026-12-23T05:06:03Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://www.builtinsf.com/job/director-product-management/13872360"
  },
  {
-  "route": "apply_myself",
-  "ats": "",
+  "route": "bot_hold",
+  "ats": "workday",
   "company": "Independence Pet Holdings",
   "title": "Senior Engineer, Core Insurance Platform",
-  "url": "https://builtin.com/job/senior-engineer-core-insurance-platform/13872838",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 138639-207960. Built In card 2026-12-23: remote (US; Ohio / Maryland / Illinois / New York / North Carolina listed); $138,639 - $207,960. Core insurance platform engineering at a pet-insurance group. Employer posting not in the saved sweeps - apply from the Built In page / the company's careers site. Source: hourly sweep 1223b (Built In, posted 2026-12-23).",
+  "url": "https://independencepetgroup.wd12.myworkdayjobs.com/Careers",
+  "apply_url": "https://independencepetgroup.wd12.myworkdayjobs.com/Careers",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 138639-207960. Built In card 2026-12-23: remote (US; Ohio / Maryland / Illinois / New York / North Carolina listed); $138,639 - $207,960. Core insurance platform engineering at a pet-insurance group. Employer posting not in the saved sweeps - apply from the Built In page / the company's careers site. Source: hourly sweep 1223b (Built In, posted 2026-12-23). | 2026-12-23 resolved: Independence Pet's Workday site ($138.6-208K; remote limited to listed states incl. NY per Built In); job link needs one Workday search; the bot checks the states.",
   "id": "c2970cad1019",
   "added": "2026-12-23T06:07:41Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-engineer-core-insurance-platform/13872838"
  },
  {
   "route": "bot_hold",
@@ -80528,15 +80577,16 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "greenhouse",
   "company": "Ever.Ag",
   "title": "Principal Product Manager",
-  "url": "https://builtin.com/job/principal-product-manager/13873640",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); Remote (USA); pay not stated. Built In find 2026-12-23 (posted 2026-12-23, remote USA); Principal PM, Energy Manager AI/analytics strategy; no employer board found Source: hourly 1223c Built In.",
+  "url": "https://www.ever.ag/careers",
+  "apply_url": "https://www.ever.ag/careers",
+  "note": "Posted 2026-12-23 (employer site); Remote (USA); pay not stated. Built In find 2026-12-23 (posted 2026-12-23, remote USA); Principal PM, Energy Manager AI/analytics strategy; no employer board found Source: hourly 1223c Built In. | 2026-12-23: Ever.Ag's site refused our reader; its Greenhouse board may be 'everagtester' (job id not found). Other Ever.Ag postings exclude California residents: check before applying.",
   "id": "9b0271169e2d",
   "added": "2026-12-23T07:06:24Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/principal-product-manager/13873640"
  },
  {
   "route": "apply_myself",

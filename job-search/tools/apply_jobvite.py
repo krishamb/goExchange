@@ -244,6 +244,9 @@ def choice_for(label, q=None):
     return v if isinstance(v, list) else [v]
 def text_for(label, q=None):
     v = rules_value(label, "text", q)
+    # 2026-12-23: apply.py's why-us rules return the sentinel "\x00WHY_US\x00", which its pick() maps to a written paragraph;
+    # rules_value() does not, so the raw sentinel would be typed. Why-us / essay questions stay with the applicant here.
+    if isinstance(v, str) and "\x00" in v: return None
     return v if isinstance(v, str) and v.strip() else None
 
 def years_index(opts, n):

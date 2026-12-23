@@ -24336,11 +24336,13 @@
   "zerohash": {
    "name": "zerohash",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-23"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior Blockchain Engineer"
+    "Senior Blockchain Engineer",
+    "Senior Product Manager"
    ],
    "via": "hand apply (breezy)"
   },
@@ -36025,6 +36027,16 @@
     "Chief Technology & AI Officer"
    ],
    "status": "applicant applied 2026-12-22 ~11:25 PM PT ('I just applied to USDR AI head role'); Breezy HR form; USDR reviews applicants in early January"
+  },
+  "grasshopperbank": {
+   "name": "Grasshopper Bank",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Senior Software Engineer, Core Platform"
+   ]
   }
  }
 }
