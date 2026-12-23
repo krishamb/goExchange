@@ -81227,5 +81227,53 @@
   "id": "d2188d209e3f",
   "added": "2026-12-23T19:57:56Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Thyme Care",
+  "title": "VP, Engineering",
+  "url": "https://jobs.ashbyhq.com/thyme-care/1dd9ee76-3c10-40b6-8957-9f19110b1067",
+  "apply_url": "https://jobs.ashbyhq.com/thyme-care/1dd9ee76-3c10-40b6-8957-9f19110b1067/application",
+  "note": "Posted 2026-12-23 (ashby); Remote; not stated. Employer date 2026-12-23 (Ashby publishedAt 20:08Z, hourly sweep 1223q). Leads software engineering across Thyme Care's tech organization, reporting to the SVP of Product (peer of the Data and Security & IT leaders). Remote; no pay stated, so the VP $250K floor does not apply. Thyme Care: 3 earlier applications to different roles (Sr Manager Analytics Engineering, Senior Data PM, Senior PM). Source: hourly 1223q + vc lane 12-23.",
+  "id": "035064e15335",
+  "added": "2026-12-23T20:41:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Interplay Learning",
+  "title": "Director of Data Analytics and AI",
+  "url": "https://ats.rippling.com/interplaylearning/jobs/b0d5a708-502b-4635-9a69-c2a4f1454cd6",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (rippling); Remote (U.S.); $175,000 - $200,000. Employer date 2026-12-18 (Rippling job createdOn 14:29 PT, read today through api.rippling.com's public board record). Engineering department, reports to the SVP of Engineering; leads 4 analysts / engineers and owns the BI and AI strategy for the business (dashboards and insight for Sales, CS, Product, Marketing). Flag: a BI / analytics leadership role - asks 6+ years in analytics / BI with 3+ years managing a team and says it writes no production code (data-leadership precedents: Aircall, Thatch, RevenueCat). Rippling: no bot (Turnstile). Interplay Learning: 0 applied + 1 listed (a different requisition, 'Director of Data and AI Engineering', on the Apply Myself lists Dec 2-16; this 12-18 posting may be that headcount retitled toward analytics). Source: hourly 1223q + vc lane 12-23.",
+  "id": "0d8d343eb5c9",
+  "added": "2026-12-23T20:41:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "polymer",
+  "company": "Collective Intuition",
+  "title": "Member of Technical Staff - Engineering",
+  "url": "https://careers.collectiveintuition.com/42430",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (polymer); San Francisco, CA (Propel board: on-site; the posting states no office-day count); not stated. Employer date 2026-12-18 (JSON-LD datePosted and 'Posted December 18, 2026' on the employer's Polymer careers page, read today). Found on Propel Venture Partners' own portfolio board (jobs.propel.vc, not Getro). Builds pipelines, knowledge graphs and long-running agents for enterprise AI training ('you'll run your own team'); no years or pay stated. Polymer ATS: no bot. Collective Intuition: 0 applied + 0 listed. Source: hourly 1223q + vc lane 12-23.",
+  "id": "5346b0ae5228",
+  "added": "2026-12-23T20:41:14Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Anomaly",
+  "title": "Forward-Deployed Software Engineer",
+  "url": "https://jobs.ashbyhq.com/findanomaly/e7c2911d-6b89-4745-9c30-77ff3a2fd384",
+  "apply_url": "https://jobs.ashbyhq.com/findanomaly/e7c2911d-6b89-4745-9c30-77ff3a2fd384/application",
+  "note": "Posted 2026-12-22 (ashby); Remote, United States (periodic travel to US client sites); $150K - $200K + equity. Employer date 2026-12-22 (Ashby publishedAt 19:08Z; org 'findanomaly' is not in boards.json - its public posting API was read today, 1 posting). Anomaly Insights: AI payer-intelligence for health systems / labs (backed by Sound Ventures, RRE, Madrona, Redesign Health); builds analytics and software tools with client teams; asks 5+ years software development, SQL / Python, healthcare claims knowledge a plus. Getro (RRE board) first showed it 12-23. Anomaly: 0 applied. Source: hourly 1223q + vc lane 12-23.",
+  "id": "dad7161c0cfb",
+  "added": "2026-12-23T20:41:14Z",
+  "sent": []
  }
 ]
