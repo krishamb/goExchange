@@ -447,15 +447,17 @@
     "2026-09-30",
     "2026-10-15",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-23"
    ],
-   "count": 7,
+   "count": 8,
    "roles": [
     "Sr. Software Engineer - Customer Facing Applied AI ",
     "Sr. Software Engineer - Investor Solutions",
     "Staff Software Engineer - Files Platform",
     "Staff Software Engineer - Developer Experience",
-    "Sr. Software Engineer - Customer Facing Full-Stack"
+    "Sr. Software Engineer - Customer Facing Full-Stack",
+    "Senior Product Manager - Platform Infrastructure"
    ],
    "rejected": true,
    "status": "rejected 2026-12-09 (a 'Sr.' role; the email preview cuts the title): Gmail 23:12Z"

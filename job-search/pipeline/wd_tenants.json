@@ -302,5 +302,6 @@
 {"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT", "tenant": "elevancehealth", "site": "ANT", "company": "Elevance Health", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://pru.wd5.myworkdayjobs.com/Careers", "tenant": "pru", "site": "Careers", "company": "Prudential Financial", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
 {"url": "https://aig.wd1.myworkdayjobs.com/aig", "tenant": "aig", "site": "aig", "company": "AIG", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
-{"url": "https://travelers.wd5.myworkdayjobs.com/External", "tenant": "travelers", "site": "External", "company": "Travelers", "added": "2026-12-23 (main session: Workday URL agent, executive search)"}
+{"url": "https://travelers.wd5.myworkdayjobs.com/External", "tenant": "travelers", "site": "External", "company": "Travelers", "added": "2026-12-23 (main session: Workday URL agent, executive search)"},
+{"url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers", "tenant": "pfizer", "site": "PfizerCareers", "company": "Pfizer", "added": "2026-12-23 (main session: Built In Director, Principal Software Engineer lead; site name unverified until the first search)"}
 ]
