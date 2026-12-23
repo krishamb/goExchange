@@ -1149,7 +1149,11 @@
     "Staff Developer Platform Engineer",
     "Principal Product Manager (AI)"
    ],
-   "status": "rejected 2026-10-22 (Staff Developer Platform Engineer)"
+   "status": "rejected 2026-10-22 (Staff Developer Platform Engineer) | rejected 2026-12-23 (Principal Product Manager (AI); other candidates more closely aligned)",
+   "rejected_roles": [
+    "Principal Product Manager (AI)"
+   ],
+   "rejected": true
   },
   "altitudeiq": {
    "company": "altitudeiq",
@@ -9233,11 +9237,15 @@
     "2026-12-18"
    ],
    "count": 3,
-   "status": "rejected 2026-10-20 (Principal Engineer, Agent Platform; Sr. Director - AI & Agentic Platform Engineering)",
+   "status": "rejected 2026-10-20 (Principal Engineer, Agent Platform; Sr. Director - AI & Agentic Platform Engineering) | rejected 2026-12-23 (Principal Software Engineer; Workday R225107; moved forward with other candidates)",
    "roles": [
     "Principal Software Engineer",
     "Data Product Manager, Inventory Management/ Product to Market"
-   ]
+   ],
+   "rejected_roles": [
+    "Principal Software Engineer"
+   ],
+   "rejected": true
   },
   "gapinc": {
    "name": "Gap Inc.",

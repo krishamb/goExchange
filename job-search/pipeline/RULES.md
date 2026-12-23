@@ -1789,3 +1789,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Oracle bot fixes (DTCC): code accepted -> apply-method chooser; a Terms page with one AGREE button before the form; work and
     education timeline entries counted; "already applied" only on an explicit notice; icon-only Next buttons (quick apply). DTCC
     and Kroll forms end with a typed "Full Name" e-signature -> Apply Myself.
+- 2026-12-23 ~09:05Z (ops): Breezy can e-mail "One more step! ... use the following code to verify your application" AFTER its page
+  says "Application Submitted" (Zero Hash Senior PM, 08:34Z). The application stays unverified until the 4-digit code is entered
+  on <tenant>.breezy.hr/q/<id> (a plain one-field form: no human check; robots.txt allows it). tools/breezy_verify.py <verify url>
+  <code> --submit enters it, on the same footing as the Greenhouse security-code relay (the bot itself still never reads mail).
+  Zero Hash verified 09:05Z ("Responses Submitted"). After each Breezy submission, check Gmail for this e-mail and verify.
