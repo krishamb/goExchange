@@ -20293,10 +20293,13 @@
   "soundcloud": {
    "name": "SoundCloud",
    "dates": [
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-23"
    ],
-   "count": 1,
-   "roles": [],
+   "count": 2,
+   "roles": [
+    "Director, Data Science & Analytics"
+   ],
    "status": "closed 2026-11-18 (Senior Full-Stack Engineer - Artist Success): role filled"
   },
   "sourcecodetechnologiesllc": {
@@ -36134,6 +36137,16 @@
    "count": 1,
    "roles": [
     "Staff Forward Deployed Engineer"
+   ]
+  },
+  "calm": {
+   "name": "Calm",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Director, Data Science"
    ]
   }
  }

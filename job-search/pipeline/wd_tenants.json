@@ -314,5 +314,6 @@
 {"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers", "tenant": "cigna", "site": "cignacareers", "company": "Cigna", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
 {"url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE", "tenant": "cboe", "site": "External_Career_CBOE", "company": "Cboe", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
 {"url": "https://blackbaud.wd1.myworkdayjobs.com/ExternalCareers", "tenant": "blackbaud", "site": "ExternalCareers", "company": "Blackbaud", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
-{"url": "https://db.wd3.myworkdayjobs.com/DBWebsite", "tenant": "db", "site": "DBWebsite", "company": "Deutsche Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"}
+{"url": "https://db.wd3.myworkdayjobs.com/DBWebsite", "tenant": "db", "site": "DBWebsite", "company": "Deutsche Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
+{"url": "https://travere.wd1.myworkdayjobs.com/TravereCareers", "tenant": "travere", "site": "TravereCareers", "company": "Travere Therapeutics", "added": "2026-12-23 (Built In row: Director, Enterprise Data Architecture & Engineering)"}
 ]

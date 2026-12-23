@@ -81155,5 +81155,77 @@
   "id": "9a0c1cf5fda8",
   "added": "2026-12-23T19:40:50Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Aledade",
+  "title": "VP, Product (AI Go-to-Market)",
+  "url": "https://jobs.lever.co/aledade/4ae05a84-b123-4bb9-bb90-88f43ed6dc9e",
+  "apply_url": "https://jobs.lever.co/aledade/4ae05a84-b123-4bb9-bb90-88f43ed6dc9e/apply",
+  "note": "Posted 2026-12-23 (Lever createdAt 2026-12-23T18:42Z, from the main session's hourly raw a1223p; no new request) (lever); Remote, United States; $260,000 - $330,000. Known Lever board 'aledade' (value-based primary care). Offline gap check of hourly raw a1223p: the hourly title rule drops 'Go-to-Market'. Newly created VP of Product Management role leading the product teams that design and ship agentic AI systems (prospect-research / outbound / inbound-triage agents, AI-ready digital front door) with engineering, analytics, marketing and sales; the posting says it is 'not a martech administration job' but a builder role. VP pay rule met (stated max $330K >= $250K). Main session: the saved text is the summary only (requirements list not in the raw; known Lever board, so not re-read here) - confirm it reads as product leadership, not a marketing role. [gate at build: ok (no cap / level rule this run, 1 prior)] Source: ashlev lane 1223.",
+  "id": "90ba66c31586",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Calm",
+  "title": "Director, Data Science",
+  "url": "https://job-boards.greenhouse.io/calm/jobs/8991285002",
+  "apply_url": "",
+  "note": "Posted 2026-12-17 (Greenhouse first_published 2026-12-17T23:14Z, from the main session's own saved stretch read; no new request; Warmada also shows Dec 17) (greenhouse); US Remote; $205,000 - $315,000 base (Calm pay tiers). Known Greenhouse board 'calm'. Found by an offline gap check of today's saved Greenhouse stretch files and by Warmada's list: the hourly title rule drops data-science titles, but data-science LEADERSHIP counts (RevenueCat Director of Data Science 12-21, Quince Director of Data Science 12-21, Aircall Head of Data 12-08). Leads and scales the data science team (8+ yrs DS / analytics, 3+ yrs managing), predictive engine for forecasting, experimentation. Consumer mental-health / subscription app. Note: the 12-18 vc lane left this role out under the older data-science title reading (vc_20261218e_lists.json); RULES 2026-12-21 (RevenueCat precedent) now counts data-science leadership, and it is not in reviewed_out.json. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
+  "id": "9e19c5b937be",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "SoundCloud",
+  "title": "Director, Data Science & Analytics",
+  "url": "https://job-boards.greenhouse.io/soundcloud71/jobs/8991684002",
+  "apply_url": "",
+  "note": "Posted 2026-12-18 (Greenhouse first_published 2026-12-18T18:12Z, from the main session's own saved stretch read; no new request) (greenhouse); New York (posting: flexible work culture, office collaboration plus work from home: hybrid, not 5 days on site); $230,000 - $270,000. Known Greenhouse board 'soundcloud71'. Offline gap check of today's saved Greenhouse stretch files: dropped by the hourly data-science title rule; data-science leadership counts (same precedents as Calm). Leads and develops the DS&A team, builds the analytical infrastructure and an ML-aware analytics capability (7+ yrs, 4+ leading data teams). Non-financial company, NYC senior role, not strictly on site. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
+  "id": "0762316f9738",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Spring Health",
+  "title": "Principal Product Manager, Network & Care Quality",
+  "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/9821d108-505d-49b7-9299-6139c466555d",
+  "apply_url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/9821d108-505d-49b7-9299-6139c466555d/application",
+  "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T20:58Z, from the main session's hourly raw a1223o; no new request) (ashby); New York City hybrid, 2-3 days a week at 60 Madison Ave (Ashby also lists San Francisco, CA hybrid); $214K - $245K + equity + bonus. Known Ashby board (UUID slug = Spring Health). Offline gap check of hourly raw a1223o: the hourly title rule drops the word 'Quality'. Product role (care engagement and quality roadmap for the provider network and payer partners; 10+ yrs PM, reports to the VP Care Innovation), not a clinical role. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
+  "id": "d5554401ef47",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Grindr",
+  "title": "Principal Technical Product Manager, Security & Privacy Infrastructure",
+  "url": "https://jobs.ashbyhq.com/Grindr%20LLC/5bd2d96e-5850-44cf-b30d-4748de574dc6",
+  "apply_url": "https://jobs.ashbyhq.com/Grindr%20LLC/5bd2d96e-5850-44cf-b30d-4748de574dc6/application",
+  "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T22:08Z, from hourly raw a1223o; no new request) (ashby); Hybrid: New York, San Francisco, Los Angeles or Chicago office, in person Tuesdays and Thursdays; $195,413 - $295,000 (multiple ranges). Known Ashby board 'Grindr LLC'. Offline gap check of a1223o: the hourly rule drops any title containing 'Security'. Technical PRODUCT manager (in scope): owns roadmap and delivery of an AI-enabled data-governance / privacy infrastructure platform that engineering teams adopt. Main session: confirm you read it as a product role, not a security-only role (the domain is security and privacy infrastructure). Pick the NYC or SF office. [gate at build: ok (no cap / level rule this run, 1 prior)] Source: ashlev lane 1223.",
+  "id": "d4a5976d0f58",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Titan AI",
+  "title": "Senior Platform & Infrastructure Engineer",
+  "url": "https://jobs.ashbyhq.com/titan-ai/a85f8f9f-59d7-457d-98ab-12d2b8da7433",
+  "apply_url": "https://jobs.ashbyhq.com/titan-ai/a85f8f9f-59d7-457d-98ab-12d2b8da7433/application",
+  "note": "Posted 2026-12-23 (Ashby publishedAt 2026-12-23T00:28Z, read by this lane) (ashby); United States, Remote (posting text: based in New York, San Francisco, Atlanta or Miami); $175K - $235K + equity. NEW Ashby board 'titan-ai' (not in boards.json; found in Warmada's list, confirmed on the posting API). Titan builds 'the operating system for banking': models, context and agents for banks (finance + AI). Platform / infrastructure engineering: Azure + GCP as code, Kubernetes platform with GPU node pools for model serving, Terraform, databases; on-call shared. Not an SRE / DevOps title (Titan's separate Senior DevOps Engineer posting was left out). harvest.py's own rules keep it (re-screen zzal1223_titan). [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
+  "id": "d2188d209e3f",
+  "added": "2026-12-23T19:57:56Z",
+  "sent": []
  }
 ]
