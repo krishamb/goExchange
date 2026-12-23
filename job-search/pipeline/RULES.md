@@ -1834,3 +1834,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-23 Workday throttling: 429s at 16:18Z / 17:18Z (pwc.wd3, ad-hoc GETs), 18:26Z (amat.wd1, first search), 19:30Z (micron.wd1,
   after ~25 requests), 20:29Z (travere.wd1, first lookup). Each pause held one hour, yet the first request after it was often refused.
   Next attempts start with tenants on other shards (wd5 / wd115 / wd12 / wd3) and send at most ~10 requests before the bot runs.
+- 2026-12-23 22:34Z: Workday answered 429 on the very first leadership search (ghr / Bank of America) ~29 min after the
+  last bot request and ~60 min after the last search; myworkdayjobs.com paused to ~23:34Z. Same pattern as 16:18Z,
+  17:18Z, 18:26Z, 19:30Z and 20:29Z: today's Workday allowance is small, so split tenant searches into batches of a few
+  tenants and put bot batches first when both are due.
+- 2026-12-23 22:30Z: Greenhouse stretch h1223f stopped at 250 boards with no refusal and no exit line (process gone a
+  few minutes after the turn ended); continued as h1223g with HARVEST_GH_CONTINUE=1 from gh_next 423.
