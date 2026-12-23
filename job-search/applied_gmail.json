@@ -1505,7 +1505,7 @@
     "Staff+ Software Engineer, Platform Connectivity"
    ],
    "via": "applicant's own application (Greenhouse confirmation email)",
-   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only); rejected 2026-12-01 (Tech Lead Manager, Growth Data Science): Greenhouse email 8:30 AM PT: not moving forward (this role only); rejected 2026-12-05 (Staff+ Software Engineer, Platform): Greenhouse email 6:28 PM PT: not moving forward (this role only); rejected 2026-12-07 (Engineering Manager, Agent Runtime Platform): not moving forward"
+   "status": "rejected 2026-10-22 (Manager of Applied AI Architecture, Startups); rejected 2026-11-24 (Pre-training Data Infrastructure Engineer): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, GRC Platform): Greenhouse email: not moving forward (this role only); rejected 2026-11-30 (Staff+ Software Engineer, Data Infrastructure): Greenhouse email 4:23 PM PT: not moving forward (this role only); rejected 2026-12-01 (Tech Lead Manager, Growth Data Science): Greenhouse email 8:30 AM PT: not moving forward (this role only); rejected 2026-12-05 (Staff+ Software Engineer, Platform): Greenhouse email 6:28 PM PT: not moving forward (this role only); rejected 2026-12-07 (Engineering Manager, Agent Runtime Platform): not moving forward; 2026-12-23: Anthropic Greenhouse note: only a limited number of applications per candidate per 180 days are processed (Anthropic stays on the never-apply list)"
   },
   "anttech": {
    "name": "Ant-Tech",
@@ -26061,7 +26061,7 @@
     "Vice President, Software Engineering - Monetization",
     "Senior Software Engineer - Search Ads"
    ],
-   "status": "rejected 2026-12-21 (Vice President, Software Engineering - Monetization): not moving forward; rejected 2026-11-06 (Senior Staff Software Engineer - Monetization): Gem email: moving forward with other candidates (decline); rejected 2026-12-07 (Senior Machine Learning Engineer - Search): Greenhouse email 12:15 PM PT: not moving forward; rejected 2026-12-07 (Senior Software Engineer, Cloud Engineering): Greenhouse email 12:15 PM PT: not moving forward"
+   "status": "rejected 2026-12-21 (Vice President, Software Engineering - Monetization): not moving forward; rejected 2026-11-06 (Senior Staff Software Engineer - Monetization): Gem email: moving forward with other candidates (decline); rejected 2026-12-07 (Senior Machine Learning Engineer - Search): Greenhouse email 12:15 PM PT: not moving forward; rejected 2026-12-07 (Senior Software Engineer, Cloud Engineering): Greenhouse email 12:15 PM PT: not moving forward; 2026-12-23: Nextdoor refused Senior Software Engineer - Search Ads (sent 12-22) as over its limit of 3 submissions per rolling 30 days (not reviewed); gates.py blocks Nextdoor until 2027-01-05"
   },
   "chargepoint": {
    "name": "ChargePoint",

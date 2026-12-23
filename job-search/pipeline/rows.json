@@ -18371,7 +18371,8 @@
   "apply_url": "",
   "employer_posted": "2026-12-02",
   "open_check": "True",
-  "fresh_note": "Greenhouse first published 2026-12-02, updated 12-03, open (boards-api 07:18Z). San Francisco hub, office 3+ days a week; $157K - $185K. Fit check: a go-to-market growth role (reports to Head of AI Strategic Initiatives, works with GTM leaders on pipeline and revenue), not core engineering. Not a bot row: required link to something the applicant built with AI plus a 100-word write-up."
+  "fresh_note": "Greenhouse first published 2026-12-02, updated 12-03, open (boards-api 07:18Z). San Francisco hub, office 3+ days a week; $157K - $185K. Fit check: a go-to-market growth role (reports to Head of AI Strategic Initiatives, works with GTM leaders on pipeline and revenue), not core engineering. Not a bot row: required link to something the applicant built with AI plus a 100-word write-up.",
+  "dropped": "2026-12-23T17:20:48Z: company application limit (3 per 30 days per its 12-23 email); blocked until 2027-01-05"
  },
  {
   "route": "apply_myself",
@@ -80839,6 +80840,18 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $220K \u2013 $350K \u2022 Offers Equity.  Source: hourly 1223m (Ashby): Ocrolus Sr PM SMB, Stuut AI x3.",
   "id": "e9b3ddd5ab72",
   "added": "2026-12-23T16:32:41Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "PreVeil",
+  "title": "Principal Product Manager, Collaboration & Productivity",
+  "url": "https://builtin.com/job/principal-product-manager-collaboration-productivity/13896373",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (rippling); location as posted; 175000-240000.  Source: hourly 1223n (Built In): PreVeil Principal PM (Rippling). | 2026-12-23T17:27:42Z: the employer posting is on PreVeil's Rippling board https://ats.rippling.com/preveil/jobs (no bot for Rippling): apply yourself; remote US, $175K-$240K, posted 2026-12-23.",
+  "id": "42cdfdaa5cc4",
+  "added": "2026-12-23T17:27:41Z",
   "sent": []
  }
 ]

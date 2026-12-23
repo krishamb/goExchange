@@ -79,7 +79,9 @@ def _never():
 NEVER = _never()
 EXTRA_NEVER = re.compile(r"global settlement|morgan stanley|apaca|alpaca|anchorage digital|anchorage labs|anchoragedigital|^anchorage\s|/anchorage(digital)?[/?]|jp ?morgan|j\.\s?p\.\s?morgan|jpmorganchase|\bjpmc\b|\bchase bank\b|\bjpmorgan chase\b", re.I)   # applicant 2026-11-25; JPMorgan Chase / JPMC: applicant 2026-12-23 ("Do not apply to JPMC"); alpaca: applicant 2026-12-16 ("No Alpaca Role, Please block them"); anchorage: applicant 2026-12-16 ("Leave Anchorage Digital, Morgan Stanley, Ripple")
 UNPAID = re.compile(r"\btravoom\b|\boleole\b", re.I)   # salary deferred until the company is funded (2026-11-28)
-APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex" + (r"|\bupstart\b" if time.time() < 1802736000 else "") + (r"|\bcheckr\b" if time.time() < 1799107200 else ""), re.I)   # 2026-12-19: Upstart caps candidates at 3 applications per 60 days (RULES 2026-12-17): blocked until 2027-02-15
+APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\bbill\.com/job|\bdropbox\b|^flex\b(?!\s*(ltd|limited|\.))|getflex" + (r"|\bupstart\b" if time.time() < 1802736000 else "") + (r"|\bcheckr\b|\bnextdoor\b" if time.time() < 1799107200 else ""), re.I)   # 2026-12-19: Upstart caps candidates at 3 applications per 60 days (RULES 2026-12-17): blocked until 2027-02-15
+# 2026-12-23: Nextdoor (max 3 submissions per rolling 30 days; its 12-23 email refused Senior Software Engineer - Search Ads of 12-22):
+#   blocked until 2027-01-05 with Checkr.
 # 2026-12-23: Checkr (max 3 roles per 30 days; its 12-23 email closed the latest application, most likely Staff PM, Client Activation
 #   & Onboarding of 12-22, as over the limit): blocked until 2027-01-05, when the 12-03 and 12-04 applications have left the window.
 # 2026-12-14: Dropbox (max 3 applications per 30 days; its email declined Principal PM, Tigris Agent Cloud as over the limit).
