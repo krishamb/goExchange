@@ -10925,7 +10925,11 @@
     "Lead Engineer, Analytics Platform & AI",
     "Engineering Manager / Architect, Analytics Platform & AI"
    ],
-   "status": "rejected 2026-10-19; again 2026-10-20 (Lead Engineer, Analytics Platform & AI)"
+   "status": "rejected 2026-10-19; again 2026-10-20 (Lead Engineer, Analytics Platform & AI) | rejected 2026-12-23 (Engineering Manager / Architect, Analytics Platform & AI; other candidates more closely matched)",
+   "rejected_roles": [
+    "Engineering Manager / Architect, Analytics Platform & AI"
+   ],
+   "rejected": true
   },
   "huronconsultinggroup": {
    "name": "Huron Consulting Group",
@@ -21244,7 +21248,11 @@
     "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)",
     "Principal Product Manager - Warehouse Systems"
    ],
-   "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration"
+   "status": "rejected 2026-10-10 (Lead Full Stack Engineer - AI Platform Team): hiring team did not select for further consideration | rejected 2026-12-23 (Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops); not selected)",
+   "rejected_roles": [
+    "Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)"
+   ],
+   "rejected": true
   },
   "taskclan": {
    "company": "taskclan",
