@@ -4270,5 +4270,17 @@
   "title": "DreamWorks Technology - Senior AI Software Engineer",
   "at": "2026-12-23T05:06:03Z",
   "why": "9 PM sweep 1223a Built In: Glendale, CA (Los Angeles area; not NYC / SF / remote)"
+ },
+ "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25331": {
+  "company": "Fortinet",
+  "title": "Senior Software Engineer",
+  "at": "2026-12-23T10:44:48Z",
+  "why": "Oracle sweep orc1223b: FortiSwitch build / packaging / toolchain systems (DevOps-style build engineering; out of scope)"
+ },
+ "https://job-boards.greenhouse.io/shift5/jobs/6303946004": {
+  "company": "Shift5",
+  "title": "Senior Reverse Engineer",
+  "at": "2026-12-23T10:44:48Z",
+  "why": "Greenhouse stretch h1223b: security reverse engineering (security-only)"
  }
 }
