@@ -1739,3 +1739,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Eli Lilly Senior PM Catalyze360 - lilly.wd5 / LLY; NBCUniversal Senior Staff AI Engineer - Mural and Director, AI Adoption -
   comcast.wd115 / Comcast_Careers: one Workday search each for the job links when Workday reopens in the morning). No
   Workday search tonight (refused at 00:00Z right after the bot run); LinkedIn guest search waits for its 24 h spacing (~07:47Z).
+- 2026-12-23 ~06:47Z (fix): JOBS_DIR/rejected.json is emptied and stays empty. tools/rejected.py treats every key there as
+  "never apply to this company again" (the applicant's 2026-10-02 rule), but the applicant replaced that on 2026-12-03:
+  "Do not apply to companies that rejected me for same role. Other roles fine". Rejections are recorded only in the ledger
+  (rejected_roles + status), which gates.py and apply.py rejected_same_role use to block the same role. The 16 company keys
+  added through 2026-12-22 (Conga, Zillow, GitLab, NYT, Zwift, MrBeast, The RealReal ...) had blocked other roles: Conga's
+  Staff Data Engineer was skipped at 06:45Z for that reason. The old list is kept privately as rejected_before_1223.json.

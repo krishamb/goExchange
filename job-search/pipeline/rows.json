@@ -80435,5 +80435,41 @@
   "id": "c16efb0a8283",
   "added": "2026-12-23T05:06:03Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Independence Pet Holdings",
+  "title": "Senior Engineer, Core Insurance Platform",
+  "url": "https://builtin.com/job/senior-engineer-core-insurance-platform/13872838",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 138639-207960. Built In card 2026-12-23: remote (US; Ohio / Maryland / Illinois / New York / North Carolina listed); $138,639 - $207,960. Core insurance platform engineering at a pet-insurance group. Employer posting not in the saved sweeps - apply from the Built In page / the company's careers site. Source: hourly sweep 1223b (Built In, posted 2026-12-23).",
+  "id": "c2970cad1019",
+  "added": "2026-12-23T06:07:41Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Bitwarden",
+  "title": "Senior Software Engineer (Billing)",
+  "url": "https://job-boards.greenhouse.io/bitwarden/jobs/8238555003",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; $180,000 - $215,000.  Source: Greenhouse read h1223a (Bitwarden, posted within 7 days).",
+  "id": "d0c04ce540b4",
+  "added": "2026-12-23T06:33:50Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Conga",
+  "title": "Staff Data Engineer",
+  "url": "https://job-boards.greenhouse.io/conga/jobs/5334833007",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; $159,130.18 to $229,900.00.  Source: Greenhouse read h1223a (Conga, posted within 7 days).",
+  "id": "3bfe44d4b3d3",
+  "added": "2026-12-23T06:45:30Z",
+  "sent": []
  }
 ]
