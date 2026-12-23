@@ -22,6 +22,7 @@ def norm(s):
     s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
 ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
+         "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
          "thomsonreutersus": "thomsonreuters",   # 2026-12-22 (dice lane): Dice names the company "Thomson Reuters U.S. Inc."
          "kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "echo" now names the company Kaon (Echo Neurotechnologies)
          "slashslash": "slash", "nicesystems": "nice", "niceltd": "nice", "hpdevelopmentlp": "hp", "hpinc": "hp",   # 2026-12-08: Dice company names (dice lane)

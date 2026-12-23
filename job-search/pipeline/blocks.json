@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798052693.5892828
+  "t": 1798053514.365844
  },
  "remotive.com_last": {
   "at_ts": 1798046450.6984508
@@ -849,10 +849,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1798015639.099653,
+  "until": 1798056856.5570607,
   "code": 429,
-  "at": "2026-12-23T07:47:19Z",
-  "note": "resolve1223 lane B (employer posting check): 429 on https://jobs.workable.com/api/v1/jobs?query=Director%20of%20Product%20senior%20living%20Medicaid%20billing (one-hour pause)"
+  "at": "2026-12-23T19:14:16Z",
+  "note": "lead lane 20261223 (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20product&location=United%20States&day_range=7 (one-hour pause) Workable public search"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 36,
-  "read": 310,
+  "i": 97,
+  "read": 370,
   "of": 2108,
-  "at": "2026-12-23T19:04:53Z",
+  "at": "2026-12-23T19:18:33Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1831,7 +1831,7 @@
   "i": 11,
   "read": 20,
   "of": 78,
-  "at": "2026-12-23T19:04:53Z",
+  "at": "2026-12-23T19:18:33Z",
   "partial": true
  },
  "app.jobvite.com": {
