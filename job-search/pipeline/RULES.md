@@ -1798,3 +1798,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   have a close personal relationship with (a) is a current HPE employee, or (b) is a government official with authority over HPE's
   business"): "No to both". Applicant also asked (~09:10Z) to apply to HPE "GMA Chief Technology Officer (CTO)" (req 1219434,
   Remote/Teleworker, California) with the executive resume: this clears the HPE interviewing hold for that one role only.
+- 2026-12-23 ~12:10Z (ops slip, fixed): rows_ingest.py was run on a whole hourly harvest file (a1223h.json, 73 kept) instead of
+  only the rows newkept.py reports as new. Harvest rows carry the board slug as company ("workos", "handshake"), so their row ids
+  differ from the existing rows and 69 duplicates (some of them reviewed-out roles) were added; they were removed within minutes
+  (every one matched an existing row or reviewed_out entry by URL). Rule: feed rows_ingest only the "new" rows from newkept.py.
