@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798010483.4541857
+  "t": 1798012493.5996172
  },
  "remotive.com_last": {
   "at_ts": 1797998511.4046886
@@ -28,14 +28,14 @@
   "at_ts": 1797998518.442178
  },
  "li_last": {
-  "t": 1797925593.656551
+  "t": 1798012024.0102892
  },
  "li_rot": {
-  "i": 1
+  "i": 2
  },
  "li_hist": {
   "t": [
-   1797925593.6724432
+   1798012024.023168
   ]
  },
  "himalayas.app": {
@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1797974375.8067448,
+  "until": 1798014729.58776,
   "code": 429,
-  "at": "2026-12-22T20:19:35Z",
-  "note": "builtin lane 20261222: 429 on https://apply.workable.com/api/v1/widget/accounts/jiffyshirts?details=true (one-hour pause)"
+  "at": "2026-12-23T07:32:09Z",
+  "note": "resolve1223 lane B (employer posting check): 429 on https://apply.workable.com/api/v1/widget/accounts/ecp-123?details=true (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -186,10 +186,10 @@
   "note": "ashlev lane 20261221 (Monday daily): 403 on https://startup.jobs/robots.txt (one-hour pause)"
  },
  "careers.amperecomputing.com": {
-  "until": 1797834998.9500694,
+  "until": 1798014922.9922507,
   "code": 403,
-  "at": "2026-12-21T05:36:38Z",
-  "note": "resolve1221 lane C2: 403 on https://careers.amperecomputing.com/jobs/18595978-principal-software-engineer (one-hour pause)"
+  "at": "2026-12-23T07:35:22Z",
+  "note": "resolve1223 lane A: 403 on https://careers.amperecomputing.com/robots.txt (one-hour pause)"
  },
  "www.bloomreach.com": {
   "until": 1796623179.7577164,
@@ -849,10 +849,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1797927050.9943998,
+  "until": 1798015639.099653,
   "code": 429,
-  "at": "2026-12-22T07:10:50Z",
-  "note": "leadA lane 20261222: 429 on https://jobs.workable.com/api/v1/jobs?query=head%20of%20product&location=United%20States&day_range=7 (one-hour pause)"
+  "at": "2026-12-23T07:47:19Z",
+  "note": "resolve1223 lane B (employer posting check): 429 on https://jobs.workable.com/api/v1/jobs?query=Director%20of%20Product%20senior%20living%20Medicaid%20billing (one-hour pause)"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -1586,10 +1586,10 @@
   "note": "resolver lane 3 20261217a: 403 on https://kinomatic.com/careers/ (one-hour pause)"
  },
  "www.kele.com": {
-  "until": 1797834519.203359,
+  "until": 1798015226.556375,
   "code": 403,
-  "at": "2026-12-21T05:28:39Z",
-  "note": "resolve1221 lane A: 403 on https://www.kele.com/careers (one-hour pause)"
+  "at": "2026-12-23T07:40:26Z",
+  "note": "resolve1223 lane A: 403 on https://www.kele.com/careers (one-hour pause)"
  },
  "www.sparklight.com": {
   "until": 1797498483.7823844,
@@ -1654,10 +1654,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1115,
-  "read": 310,
+  "i": 1276,
+  "read": 470,
   "of": 2098,
-  "at": "2026-12-23T07:21:23Z",
+  "at": "2026-12-23T07:54:52Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1666,10 +1666,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1797971476.7819302,
+  "until": 1798014500.8763618,
   "code": 403,
-  "at": "2026-12-22T19:31:16Z",
-  "note": "builtin lane 20261222: 403 on https://ats.rippling.com/topdoglaw/jobs (one-hour pause)"
+  "at": "2026-12-23T07:28:20Z",
+  "note": "resolve1223 lane B (employer posting check): 403 on https://ats.rippling.com/karoo-health/jobs (one-hour pause)"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1831,7 +1831,7 @@
   "i": 9,
   "read": 20,
   "of": 64,
-  "at": "2026-12-23T07:21:23Z",
+  "at": "2026-12-23T07:54:52Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -5006,10 +5006,28 @@
   "at": "2026-12-22T20:19:33Z",
   "note": "builtin lane 20261222: 429 on https://www.codeandtheory.com/robots.txt (one-hour pause)"
  },
- "api.ashbyhq.com": {
-  "until": 1798013809.09513,
-  "code": 401,
-  "at": "2026-12-23T07:16:49Z",
-  "note": "funded18 lane 20261223: 401 on https://api.ashbyhq.com/robots.txt (one-hour pause)"
+ "arcadia.io": {
+  "until": 1798014836.7192194,
+  "code": 403,
+  "at": "2026-12-23T07:33:56Z",
+  "note": "resolve1223 lane B (employer posting check): 403 on https://arcadia.io/careers (one-hour pause)"
+ },
+ "www.ever.ag": {
+  "until": 1798014840.197201,
+  "code": 403,
+  "at": "2026-12-23T07:34:00Z",
+  "note": "resolve1223 lane B (employer posting check): 403 on https://www.ever.ag/careers (one-hour pause)"
+ },
+ "ecommerceguide.com": {
+  "until": 1798015397.3616114,
+  "code": 429,
+  "at": "2026-12-23T07:43:17Z",
+  "note": "resolve1223 lane A: 429 on https://ecommerceguide.com/robots.txt (one-hour pause)"
+ },
+ "jobgether.com": {
+  "until": 1798015740.6755116,
+  "code": 403,
+  "at": "2026-12-23T07:49:00Z",
+  "note": "resolve1223 lane A: 403 on https://jobgether.com/offer/6b24b79229a150d7357e31ca-principal-ai-data-engineer (one-hour pause)"
  }
 }

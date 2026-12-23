@@ -1763,3 +1763,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     Technology & AI Officer recorded in the ledger as the applicant's own applications (2026-12-22 PT).
   * Next: bots for the job sites the Dec 21 check found without a human check (Deel's ATS; Breezy, BambooHR, JazzHR, Pinpoint and
     Comeet to be checked), run on roles new in the last 7 days; Built In roles resolved to the employer's site and sent to the bots.
+- 2026-12-23 ~07:40Z (ops): api.ashbyhq.com answers 401 to every non-API path, robots.txt included (funded18 lane 07:16Z, remote70
+  lane 12-21). That 401 is not a refusal of the posting API (RFC 9309: an unavailable robots.txt means no restrictions), so it no
+  longer pauses the host: the lane's one-hour pause was cleared so the 08:00Z hourly Ashby sweep runs. Lanes: do not read
+  api.ashbyhq.com/robots.txt; a 401/403/429 from the posting-api itself still pauses the host.
+- 2026-12-23 ~08:00Z (aisec32 lane): careers.celesta.vc is a Consider-powered VC board (like jobs.a16z.com): never fetch it.
+  careers.hadrian.io (Teamtailor) publishes "Content-Signal: ai-input=no" in robots.txt: do not read it (the applicant checks
+  Hadrian directly). Comeet hosts several Israeli security companies' boards (Tenzai 1B.002, Onyx Security BA.005, Vega C9.009,
+  Native 5A.00A, Linx 99.00C, Clover 7A.00A): their US openings were sales / customer-facing on 12-23.

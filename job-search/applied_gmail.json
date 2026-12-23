@@ -8696,12 +8696,17 @@
   "flodesk": {
    "name": "Flodesk",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-23"
    ],
-   "count": 2,
+   "count": 6,
    "roles": [
     "Senior Applied AI Engineer, Agent Quality & Evaluations",
-    "Sr. Product Manager, AI"
+    "Sr. Product Manager, AI",
+    "Product Lead, Growth",
+    "Senior Product Manager, Websites and New Surfaces",
+    "Staff Product Manager, Commerce",
+    "Staff Product Manager, Marketing Insights"
    ]
   },
   "floqast": {
@@ -25930,11 +25935,13 @@
   "conviva": {
    "name": "Conviva",
    "dates": [
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-22"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "AI/ML Engineer"
+    "AI/ML Engineer",
+    "Head of Infrastructure Engineering"
    ],
    "status": "rejected 2026-11-03 (AI/ML Engineer): Gmail: not proceeding to the next stage"
   },

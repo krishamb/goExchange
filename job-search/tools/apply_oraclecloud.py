@@ -84,6 +84,7 @@ def resume_for(item):
     return P["resume"]
 
 # ---- guards (never answered by the filler; the applicant answers these)
+APPLIED_NOTICE = re.compile(r"(?:you have|you.ve|you) already applied|already applied (?:to|for) this|you have applied (?:to|for) this (?:job|position|requisition|role)|you.ve applied (?:to|for) this", re.I)   # 2026-12-23
 AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote|answered)|(completed|filled( out)?|written|prepared) (this|the|my) (application|form) (myself|personally|on my own|without)|"
                      r"no (ai|artificial intelligence)\b|without (the )?(use of |help of |assistance of )?(any )?(ai|artificial intelligence|generative)|(ai|artificial intelligence) (was|were|has been|have been) (not )?used|"
                      r"(did|have) (not |n.t )?use[d]? (any )?(ai|artificial intelligence|chatgpt|generative)|are you an ai\b|ai agent (is|was) (applying|completing)|ai policy|ai assistance|"
@@ -749,9 +750,10 @@ async def required_blocks(page):
       const vis=!!(t&&(t.offsetParent||t.getClientRects().length));
       return {title:t?t.innerText.replace(/\s+/g,' ').trim():'', req:vis&&!!(t&&t.classList.contains('apply-flow-block__title--required')), comp:c?c[1]:'',
               invalid:vis?[...b.querySelectorAll('article.apply-flow-profile-item-tile--invalid')].filter(e=>e.offsetParent||e.getClientRects().length).map(e=>e.innerText.replace(/\s+/g,' ').trim().slice(0,140)):[],
-              items:[...b.querySelectorAll('article.apply-flow-profile-item-tile, [class*="timeline__item"], .skill-pill, [class*="cx-select-pill"]')].filter(e=>e.offsetParent).length,
+              items:[...b.querySelectorAll('article.apply-flow-profile-item-tile, [class*="timeline__item"], .beautiful-timeline-item, .skill-pill, [class*="cx-select-pill"]')].filter(e=>e.offsetParent).length,
               text:(b.innerText||'').replace(/\s+/g,' ').slice(0,300)};}).filter(x=>x.req||x.invalid.length)""")
 
+# 2026-12-23 DTCC: the 'Work and Education History' timeline lists its entries as .beautiful-timeline-item (counted above).
 # ---- profile items (Experience / Education) for a required block the site's resume parser left empty. Values come from
 # apply.py's rules: current employer and title, start year (start month: January, as in apply_workday.py), the degree,
 # school and field of study, and EDU_START / EDU_END. Nothing else is entered.
@@ -1027,7 +1029,12 @@ async def run_one(br, item):
         await dismiss_cookies(page)
         if await captcha_visible(page):
             job.report["result"] = "NOT SUBMITTED: captcha"; return job.report
-        if re.search(r"already applied|you have applied|you.ve applied", body, re.I):
+        # 2026-12-23 DTCC: "...the position for which you have applied" is a form question, not an applied notice -> only an explicit
+        # notice counts, and never while the form itself is on the page
+        _ap = APPLIED_NOTICE.search(body)
+        if _ap and not await page.locator("apply-flow-block, .apply-flow-block").count():   # 2026-12-23: keep the wording and a screenshot (DTCC reported this for drafts that were never submitted)
+            job.report["errors"].append("already-applied text: " + re.sub(r"\s+", " ", body[max(0, _ap.start() - 160):_ap.end() + 160]))
+            await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_already.png", full_page=True)
             job.report["result"] = "ALREADY APPLIED on this company's Oracle site"; return job.report
         # ---- email step
         if await page.locator('input[name="primary-email"]').count():
@@ -1082,11 +1089,18 @@ async def run_one(br, item):
                             await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_after_confirm.png", full_page=True)
                             job.report["errors"].append(re.sub(r"\s+", " ", b)[:300])
                             job.report["result"] = "NOT SUBMITTED: CONFIRM clicked but no confirmation seen (check the site before any retry)"; return job.report
-                    job.report["errors"].append(re.sub(r"\s+", " ", b)[:300])
-                    job.report["result"] = "NOT SUBMITTED: the verification code was not accepted"; return job.report
+                    # 2026-12-23 (DTCC): after an accepted code some tenants show the apply-method chooser ("Let's make this quick ...
+                    # You can also manually fill out your application") instead of the form; the chooser step below takes the manual path
+                    if not re.search(r"choose how you.d like to fill out your application|you can also manually fill out|let.s make this quick", b, re.I):
+                        job.report["errors"].append(re.sub(r"\s+", " ", b)[:300])
+                        job.report["result"] = "NOT SUBMITTED: the verification code was not accepted"; return job.report
+                    job.report.setdefault("notes", []).append("code accepted; the site shows the apply-method chooser")
         await save_state(ctx, page, sp, host)
         job.report["challenge"] = any(challenge)
-        if re.search(r"already applied|you have applied|you.ve applied", await text(page), re.I):
+        _ap_t = await text(page); _ap = APPLIED_NOTICE.search(_ap_t)
+        if _ap and not await page.locator("apply-flow-block, .apply-flow-block").count():   # 2026-12-23: keep the wording and a screenshot (DTCC reported this for drafts that were never submitted)
+            job.report["errors"].append("already-applied text: " + re.sub(r"\s+", " ", _ap_t[max(0, _ap.start() - 160):_ap.end() + 160]))
+            await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_already.png", full_page=True)
             job.report["result"] = "ALREADY APPLIED on this company's Oracle site"; return job.report
         for _ in range(25):   # slow tenants (Uber, Blue Shield): a blank page with a spinner for several seconds before the form renders
             if await page.locator("apply-flow-block, .apply-flow-block").count() or re.search(r"page has expired|something went wrong", await text(page), re.I): break
@@ -1103,6 +1117,22 @@ async def run_one(br, item):
                         if await page.locator("apply-flow-block, .apply-flow-block").count(): break
                     job.report.setdefault("notes", []).append("clicked RESUME APPLICATION on an expired page")
                 except Exception: pass
+        if not await page.locator("apply-flow-block, .apply-flow-block").count():
+            # 2026-12-23 DTCC: a returning session lands on a "Terms and Conditions" page (the recruitment privacy policy) with one
+            # AGREE button before the chooser / form (Mayo shows the same page inside the form; handled below). Terms acknowledgments
+            # are allowed (applicant 2026-12-14); AI-use / personal certifications never are.
+            _tb = await text(page)
+            if re.search(r"terms and conditions|privacy policy", _tb, re.I) and not AI_CERT.search(_tb):
+                ag = page.get_by_role("button", name=re.compile(r"^\s*(i )?agree\s*$|^\s*accept\s*$", re.I))
+                if await ag.count():
+                    try:
+                        await ag.first.click(timeout=5000); job.report["tc_agreed"] = True
+                        job.ans("Terms and Conditions (AGREE page)", "agreed")
+                        for _ in range(25):
+                            await page.wait_for_timeout(1000)
+                            if await page.locator("apply-flow-block, .apply-flow-block").count() or re.search(r"choose how you.d like to fill out your application|you can also manually fill out", await text(page), re.I): break
+                        job.report.setdefault("notes", []).append("agreed to the Terms and Conditions page before the form")
+                    except Exception: pass
         if not await page.locator("apply-flow-block, .apply-flow-block").count() and re.search(r"choose how you.d like to fill out your application|you can also manually fill out", await text(page), re.I):
             # 2026-11-18 Digital Realty: a chooser page ("Let's make this quick": upload a resume / Apply With LinkedIn / Apply with Indeed /
             # "You can also manually fill out your application") before the form. Take the manual path (never the LinkedIn / Indeed sign-ins).
