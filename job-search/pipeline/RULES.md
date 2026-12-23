@@ -1732,3 +1732,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   and (b) consent to be contacted about other roles: both "Yes, I agree" (applicant: consents to employer AI screening and
   never opts out). Given as per-item answers on the iRhythm retry (wd_batch_1222k); add them to an item's "answers" when the
   same wording appears. Blackstone's Workday form requires a GPA (Overall Result) in Education: not a saved fact -> Apply Myself.
+- 2026-12-23 05:06Z 9 PM PT routine (Tuesday Dec 22 PT): day count 37 (bots 29 + the applicant's own 8 from Gmail). Sent
+  LEADERSHIP_LIST_2026-12-23_0506Z (13 exec, 15 director, 4 crypto, 20 lead) and ALL_ROLES_2026-12-23_0506Z (153 Apply Myself
+  rows posted since 12-16; 87 older and 31 undated left out); LEAD_EXCLUDE kept the four rows queued for the morning bots off
+  the leadership list (Databricks Sr Staff Certification Platform Engineer - Greenhouse link pending a 'databricks' board read;
+  Eli Lilly Senior PM Catalyze360 - lilly.wd5 / LLY; NBCUniversal Senior Staff AI Engineer - Mural and Director, AI Adoption -
+  comcast.wd115 / Comcast_Careers: one Workday search each for the job links when Workday reopens in the morning). No
+  Workday search tonight (refused at 00:00Z right after the bot run); LinkedIn guest search waits for its 24 h spacing (~07:47Z).
