@@ -252,5 +252,12 @@
   "company": "Fortinet",
   "fin": false,
   "note": "2026-12-23T09:40:55Z svbig1 lane: Fortinet careers run on this Oracle site"
+ },
+ {
+  "host": "eofd.fa.us6.oraclecloud.com",
+  "site": "CX_1001",
+  "company": "Albertsons",
+  "fin": false,
+  "note": "2026-12-23T10:02:58Z exweb lane: Albertsons (Pleasanton) careers run on this Oracle site"
  }
 ]

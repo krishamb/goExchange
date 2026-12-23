@@ -288,5 +288,7 @@
 {"url": "https://kla.wd1.myworkdayjobs.com/Search", "tenant": "kla", "site": "Search", "company": "KLA", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"},
 {"url": "https://clorox.wd1.myworkdayjobs.com/Clorox", "tenant": "clorox", "site": "Clorox", "company": "Clorox", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"},
 {"url": "https://intel.wd1.myworkdayjobs.com/External", "tenant": "intel", "site": "External", "company": "Intel", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"},
-{"url": "https://ebay.wd5.myworkdayjobs.com/apply", "tenant": "ebay", "site": "apply", "company": "eBay", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"}
+{"url": "https://ebay.wd5.myworkdayjobs.com/apply", "tenant": "ebay", "site": "apply", "company": "eBay", "note": "2026-12-23T09:41:04Z svbig1 lane: the company's career site links to this Workday site (not yet searched)"},
+{"url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", "tenant": "hp", "site": "ExternalCareerSite", "company": "HP Inc.", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"},
+{"url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1", "tenant": "franklintempleton", "site": "Primary-External-1", "company": "Franklin Templeton", "note": "2026-12-23T10:02:58Z exweb lane: career site found by the 12-23 executive sweep (not yet searched)"}
 ]
