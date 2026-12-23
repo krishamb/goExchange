@@ -8201,13 +8201,15 @@
     "2026-09-29",
     "2026-10-15",
     "2026-10-16",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-23"
    ],
-   "count": 4,
+   "count": 5,
    "roles": [
     "Staff Software Engineer, Compute Platform",
     "Senior Backend Software Engineer (APIs)",
-    "VP, Product Technology"
+    "VP, Product Technology",
+    "Senior Software Engineer - Security Products"
    ],
    "status": "rejected 2026-11-14 (Senior Engineering Manager - Containers at Edge): Not moving forward"
   },
@@ -21706,6 +21708,10 @@
    "roles": [
     "Product Manager: Brokers",
     "Head of Data"
+   ],
+   "status": "rejected 2026-12-23 (Software Engineer: Backend): Thatch email: role filled",
+   "rejected_roles": [
+    "Software Engineer: Backend"
    ]
   },
   "thatgamecompany": {
@@ -22581,8 +22587,11 @@
     "Principal Product Manager",
     "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk"
    ],
-   "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.",
-   "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline."
+   "status": "rejected 2026-10-26 (Software Architect - Enterprise AI); rejected 2026-10-28 (Software Architect - Enterprise AI): Not moving forward after interviews; includes a candidate experience survey.; rejected 2026-12-23 (Principal Product Manager): Twilio email: not moving forward",
+   "note": "2026-12-05: the bot submitted Staff Software Engineer, Backend (job 8447760) although that posting says it is not eligible to be hired in San Francisco, Oakland, San Jose or the surrounding areas (a screening miss; harvest.py NOT_HERE now drops such postings). Expect a decline.",
+   "rejected_roles": [
+    "Principal Product Manager"
+   ]
   },
   "twin": {
    "company": "twin",
@@ -36115,6 +36124,16 @@
    "count": 1,
    "roles": [
     "Senior Software Engineer, Product (Full-stack, TypeScript)"
+   ]
+  },
+  "intercom": {
+   "name": "Intercom",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 1,
+   "roles": [
+    "Staff Forward Deployed Engineer"
    ]
   }
  }

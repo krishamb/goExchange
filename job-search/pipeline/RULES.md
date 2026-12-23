@@ -1821,3 +1821,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   two minutes after a Workday bot batch (PwC + HP) finished. The refusals track this machine's recent Workday traffic (bot
   page loads count), not only the User-Agent. Leave 15+ minutes between a bot batch and a search run, and run searches
   before bot batches when both are due.
+- 2026-12-23 ~11:45 AM PT: Greenhouse technology-experience checklists ("With which of the following do you have professional
+  experience?"): tick only the options the resume names explicitly (Fastly: Go, Rust, C/C++, Linux systems, Kubernetes; not Varnish,
+  network security or HTTP), via the per-item "answers" override. Fastly Senior SWE Security Products, Fin (Intercom) Staff FDE and
+  Addepar Senior PM Platform Infrastructure submitted through the Greenhouse bot (MAX_PER_COMPANY=10 SAME_LEVEL_OK=1 belongs on every
+  batch; without it the bot refuses a company with an earlier application).

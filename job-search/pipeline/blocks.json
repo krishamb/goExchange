@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798054189.2392356
+  "t": 1798054709.0294814
  },
  "remotive.com_last": {
   "at_ts": 1798046450.6984508
@@ -49,10 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798018380.6001692,
+  "until": 1798057935.8343017,
   "code": 429,
-  "at": "2026-12-23T08:33:00Z",
-  "note": "resolve1223 lane B (employer posting check): 429 on https://apply.workable.com/api/v1/widget/accounts/ecp-123?details=true (one-hour pause)"
+  "at": "2026-12-23T19:32:15Z",
+  "note": "vc lane 20261223: 429 on https://apply.workable.com/api/v1/widget/accounts/anza-xyz?details=true (one-hour pause)"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -1653,10 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 148,
-  "read": 420,
+  "i": 189,
+  "read": 460,
   "of": 2108,
-  "at": "2026-12-23T19:29:48Z",
+  "at": "2026-12-23T19:38:28Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1830,7 +1830,7 @@
   "i": 11,
   "read": 20,
   "of": 78,
-  "at": "2026-12-23T19:29:48Z",
+  "at": "2026-12-23T19:38:28Z",
   "partial": true
  },
  "app.jobvite.com": {
