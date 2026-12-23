@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798064997.3968627
+  "t": 1798066670.7846503
  },
  "remotive.com_last": {
   "at_ts": 1798046450.6984508
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798032284.287682,
+  "until": 1798070270.7370367,
   "code": 429,
-  "at": "2026-12-23T12:24:44Z"
+  "at": "2026-12-23T22:57:50Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -912,10 +912,10 @@
   "at": "2026-12-16T05:31:44Z"
  },
  "careers.northerntrust.com": {
-  "until": 1797712835.4188826,
+  "until": 1798069771.7951982,
   "code": 429,
-  "at": "2026-12-19T19:40:35Z",
-  "note": "refused the leadership lane 20261219g (probe_ph.py)"
+  "at": "2026-12-23T22:49:31Z",
+  "note": "exec2 lane 20261223 (ff.py): 429 on https://careers.northerntrust.com/robots.txt (one-hour pause) robots.txt"
  },
  "jobs.cmegroup.com": {
   "until": 1797412033.8722863,
@@ -1653,11 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 423,
-  "read": 250,
+  "i": 493,
+  "read": 90,
   "of": 2111,
-  "at": "2026-12-23T22:29:56Z",
-  "partial": true
+  "at": "2026-12-23T22:57:50Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1827,11 +1826,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 31,
+  "i": 51,
   "read": 20,
   "of": 86,
-  "at": "2026-12-23T22:29:56Z",
-  "partial": true
+  "at": "2026-12-23T22:57:50Z"
  },
  "app.jobvite.com": {
   "until": 1797869229.1235938,
@@ -4258,10 +4256,10 @@
   "note": "d1 lane 20261221c YC site scan: 503 on http://edurev.in (one-hour pause)"
  },
  "careers.key.com": {
-  "until": 1797891070.2286506,
+  "until": 1798069789.8107755,
   "code": 429,
-  "at": "2026-12-21T21:11:10Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 429 on https://careers.key.com (one-hour pause)"
+  "at": "2026-12-23T22:49:49Z",
+  "note": "exec2 lane 20261223 (ff.py): 429 on https://careers.key.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.mirantis.com": {
   "until": 1797891080.5421686,
@@ -5030,10 +5028,10 @@
   "note": "resolve1223 lane A: 403 on https://jobgether.com/offer/6b24b79229a150d7357e31ca-principal-ai-data-engineer (one-hour pause)"
  },
  "jobs.intel.com": {
-  "until": 1798021400.554286,
+  "until": 1798070109.123512,
   "code": 403,
-  "at": "2026-12-23T09:23:20Z",
-  "note": "svbig1 lane 20261223c (career-site sweep): 403 on https://jobs.intel.com/robots.txt (one-hour pause)"
+  "at": "2026-12-23T22:55:09Z",
+  "note": "exec2 lane 20261223 (ff.py): 403 on https://jobs.intel.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.levistrauss.com": {
   "until": 1798021944.2911668,
