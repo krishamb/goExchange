@@ -238,5 +238,19 @@
   "company": "Signature Aviation",
   "fin": false,
   "note": "2026-12-22T04:04:12Z hourly bi1222b lead (Lead AI Application Developer, remote US); jobs.signatureaviation.com fronts this Oracle site; robots.txt 404"
+ },
+ {
+  "host": "ehac.fa.us6.oraclecloud.com",
+  "site": "CX_1",
+  "company": "Williams-Sonoma",
+  "fin": false,
+  "note": "2026-12-23T09:40:55Z svbig2 lane: careers.williams-sonomainc.com fronts this Oracle site"
+ },
+ {
+  "host": "edel.fa.us2.oraclecloud.com",
+  "site": "CX_2001",
+  "company": "Fortinet",
+  "fin": false,
+  "note": "2026-12-23T09:40:55Z svbig1 lane: Fortinet careers run on this Oracle site"
  }
 ]
