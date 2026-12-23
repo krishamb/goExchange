@@ -14283,9 +14283,10 @@
     "2026-12-05",
     "2026-12-10",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-23"
    ],
-   "count": 8,
+   "count": 9,
    "roles": [
     "Senior Manager, AI and People Transformation",
     "Senior Software Engineer, Atlas Agent Engine",
@@ -14293,7 +14294,8 @@
     "Senior Software Engineer, Cloud Payments",
     "Senior Software Engineer, Atlas Clusters Platform",
     "Staff Data Product Manager, Finance",
-    "Manager, Product Management, Atlas Clusters"
+    "Manager, Product Management, Atlas Clusters",
+    "Director, Platform Infrastructure (Foundations)"
    ],
    "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application; rejected 2026-12-08 (Engineering Manager, Workload Resilience): MongoDB Recruiting email 11:45 AM PT: not proceeding with the application",
    "rejected": true
@@ -16068,12 +16070,14 @@
    "name": "Otter",
    "dates": [
     "2026-10-16",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-23"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Staff Software Engineer - Menu Platform",
-    "Senior Engineering Manager, Product"
+    "Senior Engineering Manager, Product",
+    "Software Engineering Manager"
    ],
    "status": "rejected 2026-12-04 (Senior Engineering Manager, Product): moving forward with other applicants"
   },
@@ -21415,12 +21419,14 @@
    "name": "Tebra",
    "dates": [
     "2026-10-15",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-23"
    ],
-   "count": 2,
+   "count": 3,
    "roles": [
     "Senior Software Engineer",
-    "AI Senior Forward Deployed Engineer"
+    "AI Senior Forward Deployed Engineer",
+    "Senior Machine Learning Engineer"
    ]
   },
   "techagisolutionsllcdice": {
@@ -24286,12 +24292,16 @@
   "yugabyte": {
    "name": "Yugabyte",
    "dates": [
-    "2026-10-05"
+    "2026-10-05",
+    "2026-12-23"
    ],
-   "count": 1,
+   "count": 2,
    "note": "rejected (do not re-apply)",
    "rejected": true,
-   "status": "rejected 2026-10-19"
+   "status": "rejected 2026-10-19",
+   "roles": [
+    "Applied AI Engineer"
+   ]
   },
   "yugabytedb": {
    "name": "YugabyteDB",
@@ -36150,6 +36160,17 @@
    "count": 1,
    "roles": [
     "Director, Data Science"
+   ]
+  },
+  "wk": {
+   "name": "wk",
+   "dates": [
+    "2026-12-23"
+   ],
+   "count": 2,
+   "roles": [
+    "Lead Technology Product Manager - Patient AI Workflows",
+    "Product Management Associate Director (Clinical Research Evidence & AI)"
    ]
   }
  }

@@ -80466,13 +80466,13 @@
   "builtin_url": "https://builtin.com/job/senior-product-manager-boater/13868304"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Travere Therapeutics",
   "title": "Director, Enterprise Data Architecture & Engineering",
   "url": "https://travere.wd1.myworkdayjobs.com/TravereCareers",
   "apply_url": "https://travere.wd1.myworkdayjobs.com/TravereCareers",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 189000-246000. Built In card 2026-12-23: San Diego, USA - Remote (Digital & Enterprise Technology); $189,000 - $246,000. Enterprise data architecture & engineering leadership. Travere's own posting not in the saved sweeps - apply from the Built In page / Travere's careers site. Source: hourly sweep 1222z (Built In, posted 2026-12-23). | 2026-12-23 resolved: Travere's Workday site (San Diego - Remote, $189-246K; enterprise data architecture leadership); job link needs one Workday search.",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 189000-246000. Built In card 2026-12-23: San Diego, USA - Remote (Digital & Enterprise Technology); $189,000 - $246,000. Enterprise data architecture & engineering leadership. Travere's own posting not in the saved sweeps - apply from the Built In page / Travere's careers site. Source: hourly sweep 1222z (Built In, posted 2026-12-23). | 2026-12-23 resolved: Travere's Workday site (San Diego - Remote, $189-246K; enterprise data architecture leadership); job link needs one Workday search. | 2026-12-23T22:23:17Z: Workday form filled and saved in the Travere account; held at review because it asks whether the applicant has a valid driver's license (not in saved facts). Waiting on the applicant; the bot can finish it once answered. Link: https://travere.wd1.myworkdayjobs.com/TravereCareers/job/San-Diego/Director--Enterprise-Data-Architecture---Engineering_R-101030",
   "id": "1cdab4853a21",
   "added": "2026-12-23T04:08:56Z",
   "sent": [],
@@ -80551,7 +80551,8 @@
   "id": "c2970cad1019",
   "added": "2026-12-23T06:07:41Z",
   "sent": [],
-  "builtin_url": "https://builtin.com/job/senior-engineer-core-insurance-platform/13872838"
+  "builtin_url": "https://builtin.com/job/senior-engineer-core-insurance-platform/13872838",
+  "dropped": "2026-12-23T21:36:06Z packaged insurance-platform delivery (EIS / Guidewire; 12+ years insurance IT delivery asked, system integrators) = corporate business systems"
  },
  {
   "route": "bot_hold",
@@ -80965,13 +80966,13 @@
   "builtin_url": "https://www.builtinsf.com/job/staff-forward-deployed-engineer/13896852"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "",
   "company": "Pfizer",
   "title": "Director, Principal Software Engineer - Strategic Engineering",
   "url": "https://www.builtinnyc.com/job/director-principal-software-engineer-strategic-engineering/13899325",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 158800-294300.  Source: hourly 1223o (Built In): Intercom Staff FDE, Pfizer Director Principal SWE. | 2026-12-23T18:34:34Z: Pfizer hires through Workday; look up the posting when the Workday pause ends (19:26Z) and send it to the Workday bot (NY hybrid, $158.8K-$294.3K, executive resume).",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 158800-294300.  Source: hourly 1223o (Built In): Intercom Staff FDE, Pfizer Director Principal SWE. | 2026-12-23T18:34:34Z: Pfizer hires through Workday; look up the posting when the Workday pause ends (19:26Z) and send it to the Workday bot (NY hybrid, $158.8K-$294.3K, executive resume). | 2026-12-23T22:23:17Z: Workday form stops at Pfizer's question whether the applicant or any immediate family member is a government official, government-agency employee or state-owned-enterprise representative in any country - applicant's answer. Draft saved in the Pfizer account. Link: https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--Principal-Software-Engineer---Strategic-Engineering_4969680-1",
   "id": "44eca75a98ad",
   "added": "2026-12-23T18:34:25Z",
   "sent": []
@@ -81037,13 +81038,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Pluralsight",
   "title": "Principal Enterprise Architect",
   "url": "https://builtin.com/job/principal-enterprise-architect/13863252",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); Remote, US (candidates within 45 miles of Westlake / Dallas, TX work on site Tue-Thu); $167,200 - $220,000. Workday: Pluralsight's careers page links https://pluralsight.wd1.myworkdayjobs.com/Careers (tenant pluralsight / site Careers, in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13863252, Built In date 2026-12-23, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: Principal Enterprise Architect in the Enterprise Transformation Office - sets process / technology architecture for the transformation portfolio AND builds and runs the office's AI platform in production (AI gateway, agent platform, shared record store, workflow automation, AI agents and integrations). Flag: internal enterprise architecture (corporate-IT flavor); kept because the applicant named enterprise architect roles as a target (2026-12-19: 'Principal AI Architect .. FDE, Enterprise architect'). Found on Built In's remote all-category leadership listing (/jobs/remote/it/expert-leader), which no sweep reads. Source: builtin lane 1223.",
+  "note": "Posted 2026-12-23 (workday); Remote, US (candidates within 45 miles of Westlake / Dallas, TX work on site Tue-Thu); $167,200 - $220,000. Workday: Pluralsight's careers page links https://pluralsight.wd1.myworkdayjobs.com/Careers (tenant pluralsight / site Careers, in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13863252, Built In date 2026-12-23, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: Principal Enterprise Architect in the Enterprise Transformation Office - sets process / technology architecture for the transformation portfolio AND builds and runs the office's AI platform in production (AI gateway, agent platform, shared record store, workflow automation, AI agents and integrations). Flag: internal enterprise architecture (corporate-IT flavor); kept because the applicant named enterprise architect roles as a target (2026-12-19: 'Principal AI Architect .. FDE, Enterprise architect'). Found on Built In's remote all-category leadership listing (/jobs/remote/it/expert-leader), which no sweep reads. Source: builtin lane 1223. | 2026-12-23T22:23:17Z: Workday bot could not create an account on Pluralsight's site (email chooser, no create-account form); apply on Pluralsight's Workday site: https://pluralsight.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Principal-Enterprise-Architect_R0014516",
   "id": "3667fe052f6b",
   "added": "2026-12-23T19:36:53Z",
   "sent": []
@@ -81085,13 +81086,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Intel",
   "title": "Edge Agentic AI and Models Product Manager",
   "url": "https://builtin.com/job/edge-agentic-ai-and-models-product-manager/13862556",
   "apply_url": "",
-  "note": "Posted 2026-12-22 (workday); Santa Clara, CA / Phoenix, AZ / Hillsboro, OR (hybrid work model; pick Santa Clara); $160,980 - $265,870. Workday tenant intel.wd1 / site External (in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13862556, Built In date 2026-12-22, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: software PM for Intel's Open Edge Platform (open-source edge AI software, AI suites, agentic AI and model selection for edge use cases) in the Edge Computing Group - software product, not silicon. Built In card from the national product-management expert-leader listing. Source: builtin lane 1223.",
+  "note": "Posted 2026-12-22 (workday); Santa Clara, CA / Phoenix, AZ / Hillsboro, OR (hybrid work model; pick Santa Clara); $160,980 - $265,870. Workday tenant intel.wd1 / site External (in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13862556, Built In date 2026-12-22, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: software PM for Intel's Open Edge Platform (open-source edge AI software, AI suites, agentic AI and model selection for edge use cases) in the Edge Computing Group - software product, not silicon. Built In card from the national product-management expert-leader listing. Source: builtin lane 1223. | 2026-12-23T22:23:17Z: Workday form stops at Intel's Q5 (own / control / economic interest in IP rights: patents, trademarks, copyrights) and Q6 (if hired, intended outside activities, select all) - applicant's answers. Draft saved in the Intel account. Link: https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Edge-Agentic-AI-and-Models-Product-Manager_JR0290292-1",
   "id": "51e54869eed7",
   "added": "2026-12-23T19:36:53Z",
   "sent": []
@@ -81149,12 +81150,13 @@
   "ats": "",
   "company": "Otter",
   "title": "Software Engineering Manager",
-  "url": "https://www.builtinsf.com/job/software-engineering-manager/13903634",
+  "url": "https://job-boards.greenhouse.io/otter/jobs/8935689002",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (employer site); location as posted; 203000-254000.  Source: hourly 1223p (Built In): Otter Software Engineering Manager (Greenhouse board otter). | 2026-12-23T19:41:00Z: employer board = Greenhouse 'otter' (read second in the next Greenhouse stretch, after intercom); Greenhouse bot once the posting is found. SF In-Office per Built In (5 days not stated), $203K-$254K.",
+  "note": "Posted 2026-12-23 (employer site); location as posted; 203000-254000.  Source: hourly 1223p (Built In): Otter Software Engineering Manager (Greenhouse board otter). | 2026-12-23T19:41:00Z: employer board = Greenhouse 'otter' (read second in the next Greenhouse stretch, after intercom); Greenhouse bot once the posting is found. SF In-Office per Built In (5 days not stated), $203K-$254K. | 2026-12-23: Greenhouse posting found (stretch h1223f, first published 12-23 17:05Z): https://job-boards.greenhouse.io/otter/jobs/8935689002",
   "id": "9a0c1cf5fda8",
   "added": "2026-12-23T19:40:50Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://www.builtinsf.com/job/software-engineering-manager/13903634"
  },
  {
   "route": "one_click",
@@ -81274,6 +81276,103 @@
   "note": "Posted 2026-12-22 (ashby); Remote, United States (periodic travel to US client sites); $150K - $200K + equity. Employer date 2026-12-22 (Ashby publishedAt 19:08Z; org 'findanomaly' is not in boards.json - its public posting API was read today, 1 posting). Anomaly Insights: AI payer-intelligence for health systems / labs (backed by Sound Ventures, RRE, Madrona, Redesign Health); builds analytics and software tools with client teams; asks 5+ years software development, SQL / Python, healthcare claims knowledge a plus. Getro (RRE board) first showed it 12-23. Anomaly: 0 applied. Source: hourly 1223q + vc lane 12-23.",
   "id": "dad7161c0cfb",
   "added": "2026-12-23T20:41:14Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Wolters Kluwer",
+  "title": "Product Management Associate Director (Clinical Research Evidence & AI)",
+  "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---New-York-City-NY/Product-Management-Associate-Director--Clinical-Research-Evidence---AI----Hybrid--NY-MA--R0061828_R0061828",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (workday); New York, NY (hybrid, 8 days a month; or Waltham, MA); $160,100 - $286,000. Employer start date 2026-12-22 (Workday). Found by the 21:31Z Workday title lookup on wk (Patient AI Workflows search). Health Research / Ovid: leads product management for clinical research evidence and AI, under the SVP General Management. NYC hybrid 8 days a month (not 5 days), $160.1-286K. Source: Workday lookups 1223 21:30Z.",
+  "id": "d7eea48082fb",
+  "added": "2026-12-23T21:36:06Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "MongoDB",
+  "title": "Director, Platform Infrastructure (Foundations)",
+  "url": "https://job-boards.greenhouse.io/mongodb/jobs/8431398",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); United States (no office named); $223,200 - $390,500 (Built In card). Greenhouse first published 2026-12-22 01:39Z (stretch h1223f checkpoint 1). Leads managers across Platform Infrastructure and Platform Engineering (cloud, network/edge, deployments, paved-path developer platform); asks 10+ years distributed systems / cloud infrastructure incl. 5+ years managing and 2+ years managing managers. Location 'United States' with no office named (the sweep's location rule wants an explicit remote word, so it was routed by hand). MongoDB: 7 prior applications, rejections for different roles. Source: Greenhouse h1223f checkpoint 1 + vc lane.",
+  "id": "56690255301e",
+  "added": "2026-12-23T21:40:24Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Yugabyte",
+  "title": "Applied AI Engineer",
+  "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4738153006",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); Sunnyvale, CA (hybrid, 2-3 days a week); $200,000 - $230,000. Greenhouse first published 2026-12-22 17:38Z. First Applied AI Engineer: hands-on technical expert building customer integrations and reference apps on Meko with product, engineering and sales (forward-deployed style). VC lane 12-23 (Getro). Source: Greenhouse h1223f checkpoint 1 + vc lane.",
+  "id": "27e7dd1fc0be",
+  "added": "2026-12-23T21:40:24Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Tailscale",
+  "title": "Software Engineer, Backend",
+  "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766389005",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); Remote (United States); $163,000 - $226,000 (US range, vc lane). Greenhouse first published 2026-12-22 15:57Z. Backend (Go) on API Foundations and other teams; remote, async-first. Tailscale: 5 prior applications (rejected for Engineering Manager 12-08; different role). VC lane 12-23 (Getro). Source: Greenhouse h1223f checkpoint 1 + vc lane.",
+  "id": "3801e4cd118a",
+  "added": "2026-12-23T21:40:24Z",
+  "sent": [],
+  "dropped": "2026-12-23T22:23:17Z Greenhouse bot level guard: unleveled 'Software Engineer, Backend' is below the applicant's minimum level (Staff / Lead / Manager and up)"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Tebra",
+  "title": "Senior Machine Learning Engineer",
+  "url": "https://job-boards.greenhouse.io/tebra/jobs/4764529005",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (greenhouse); location as posted; pay not stated.  Source: Greenhouse h1223f checkpoint 1.",
+  "id": "0ef2614b47d4",
+  "added": "2026-12-23T21:40:25Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "openart",
+  "title": "Senior AI Software Engineer",
+  "url": "https://jobs.ashbyhq.com/openart/9cde7b66-33c8-4017-be8f-8ce837164e95",
+  "apply_url": "https://jobs.ashbyhq.com/openart/9cde7b66-33c8-4017-be8f-8ce837164e95/application",
+  "note": "Posted 2026-12-23 (ashby); location as posted; pay not stated. Hourly sweep 1223r (Ashby, published 12-23). 7+ years; San Carlos hybrid 3 days a week; no pay stated Source: hourly 1223r.",
+  "id": "7fbcacf053c0",
+  "added": "2026-12-23T21:43:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "shiftsmart",
+  "title": "Senior / Staff Machine Learning Engineer",
+  "url": "https://jobs.ashbyhq.com/shiftsmart/13e5d2e1-f4e3-44eb-9333-bac8e853773e",
+  "apply_url": "https://jobs.ashbyhq.com/shiftsmart/13e5d2e1-f4e3-44eb-9333-bac8e853773e/application",
+  "note": "Posted 2026-12-23 (ashby); location as posted; $170K \u2013 $220K \u2022 Offers Equity. Hourly sweep 1223r (Ashby, published 12-23). 5+ years; NYC HQ typically 4 days in office (not 5); $170-220K Source: hourly 1223r.",
+  "id": "c4c22a361b4f",
+  "added": "2026-12-23T21:43:58Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "ninjatech.ai",
+  "title": "Sr Full Stack Engineer",
+  "url": "https://jobs.ashbyhq.com/ninjatech.ai/657bcd42-a8f1-4239-a4c0-4834bbbe8b81",
+  "apply_url": "https://jobs.ashbyhq.com/ninjatech.ai/657bcd42-a8f1-4239-a4c0-4834bbbe8b81/application",
+  "note": "Posted 2026-12-23 (ashby); location as posted; $160K \u2013 $200K \u2022 Offers Equity. Hourly sweep 1223r (Ashby, published 12-23). 8+ years; Los Altos on-site (no 5-day requirement stated); Ashby range $160-200K (text also says $165K salary) Source: hourly 1223r.",
+  "id": "48d066720646",
+  "added": "2026-12-23T21:43:58Z",
   "sent": []
  }
 ]
