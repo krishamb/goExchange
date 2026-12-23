@@ -20,7 +20,7 @@ for c in cands:
     _r23 = g.onsite_out(ti, str(c.get("location") or ""), str(c.get("workplace") or ""), str(c.get("note") or "") + " " + str(c.get("jd") or ""), max(_pv) if _pv else None)   # applicant 2026-12-23 on-site rules
     if _r23: dropped.append((co, ti, _r23)); continue
     ats = (c.get("ats") or "").lower()
-    route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday", "oraclecloud") else "apply_myself"   # 2026-12-15: Oracle Recruiting Cloud has a bot (tools/apply_oraclecloud.py)
+    route = "one_click" if ats in ("ashby", "lever") else "bot_hold" if ats in ("greenhouse", "workday", "oraclecloud", "kula", "pinpoint", "breezy", "bamboohr", "jazzhr") else "apply_myself"   # 2026-12-23: Kula / Pinpoint / Breezy / BambooHR / JazzHR bots (the last two stop at a tenant's visible CAPTCHA)   # 2026-12-15: Oracle Recruiting Cloud has a bot (tools/apply_oraclecloud.py)
     au = c.get("apply_url") or ""
     if not au and ats == "ashby": au = u.rstrip("/") + "/application"
     if not au and ats == "lever": au = u.rstrip("/") + "/apply"
