@@ -271,6 +271,11 @@ def allow(company, title, url="", extra=()):
     q_block = [x for x in q if not (not x.get("sent") and isinstance(x.get("dropped"), str) and re.search(r"(^|: )closed\b|closed on the employer|no longer on the employer", x["dropped"]))]
     if any(same_role(title, x.get("title")) for x in q_block): return False, "same role already queued / listed"
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
+    # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
+    # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
+    _live0 = [x for x in q if not x.get("dropped")]
+    _n0 = max(len(set(p["roles"])), int(p["count"] or 0))
+    if _n0 + len(_live0) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n0} applied + {len(_live0)} listed; {LIMIT_PER_COMPANY} per company)"
     if os.environ.get("GATES_NO_CAP"):
         # 2026-12-19 (builtin lane): the no-cap mode still keeps the applicant's 10-per-company limit (applicant 2026-12: "10 applications
         # per company per 45 days", applied + listed); the ledger count covers confirmations whose role title was not parsed

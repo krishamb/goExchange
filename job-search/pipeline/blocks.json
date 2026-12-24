@@ -848,10 +848,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1798056856.5570607,
+  "until": 1798142248.617432,
   "code": 429,
-  "at": "2026-12-23T19:14:16Z",
-  "note": "lead lane 20261223 (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20product&location=United%20States&day_range=7 (one-hour pause) Workable public search"
+  "at": "2026-12-24T18:57:28Z",
+  "note": "leadership lane 20261224d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=chief%20technology%20officer&location=United%20States&day_range=7 (one-hour pause) Workable public search"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -1664,10 +1664,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1798014500.8763618,
+  "until": 1798142666.0941584,
   "code": 403,
-  "at": "2026-12-23T07:28:20Z",
-  "note": "resolve1223 lane B (employer posting check): 403 on https://ats.rippling.com/karoo-health/jobs (one-hour pause)"
+  "at": "2026-12-24T19:04:26Z",
+  "note": "dice lane 20261224d employer check: https://ats.rippling.com/aalyria-careers/jobs/d8a09578-f2ec-4b2b-86de-75e247f92890"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,

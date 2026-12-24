@@ -1947,3 +1947,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     -> Apply Myself with the Built In link (www.upwind.io answered 429 -> paused 1 h; Comeet has no Upwind page);
     Qualified Digital AEM lead (consultancy, client site) and PreVeil Sr PM (same level bucket as the listed Principal PM) out.
   * Veeam rejected Senior Platform Engineer (ledger rejected_roles; other Veeam roles unaffected).
+- 2026-12-24 ~19:10Z: gates.allow now applies LIMIT_PER_COMPANY (2, applied + live listed rows) in BOTH modes. Before, only the
+  GATES_NO_CAP branch checked it; the default branch still used CAP = 3 + the level-bucket rule, so workday.py (default
+  mode) skipped only companies with 3+ and lanes running without GATES_NO_CAP let 2-application companies through (found by
+  the dice lane: Axon). Tested: Axon refused in both modes, Bosch (0 prior) allowed.
+  Dice lane 20261224d: Bosch Senior Software Engineer - Enterprise Agentic AI Platform (Sunnyvale hybrid, $175-195K, posted
+  12-22, 5+ years) -> Apply Myself (SmartRecruiters). Aalyria Senior SWE Network Planning & Simulation API (SF hybrid,
+  $218-225K, 8+ years) held: ats.rippling.com answered 403 at 19:04Z (paused to 20:04Z), employer date unconfirmed.

@@ -81878,5 +81878,17 @@
   "id": "65a53d101d49",
   "added": "2026-12-24T17:50:08Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Bosch",
+  "title": "Senior Software Engineer - Enterprise Agentic AI Platform",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/070cb059-da95-417d-97aa-99b5a0ef2fa0",
+  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/070cb059-da95-417d-97aa-99b5a0ef2fa0",
+  "note": "Posted 2026-12-22 (smartrecruiters); Sunnyvale, CA (SmartRecruiters workplace type: hybrid; no days-in-office requirement stated); $175,000 - $195,000 (US-California) + annual bonus + long-term incentive. Employer date 2026-12-22T21:09Z (SmartRecruiters datePosted on the job page); Dice 2026-12-24T16:10Z (Direct Hire, full-time). 5+ years asked; Python plus Go / Java / C++ / Rust; builds Bosch's enterprise-wide agentic AI platform (agent execution environments, orchestration, context / memory, enterprise integrations, observability). New company (0 prior; gate ok with and without GATES_NO_CAP). Dice listing: https://www.dice.com/job-detail/ac91c63a-c4df-4e8e-aa61-afe6d178cdf2 Source: dice lane 20261224d.",
+  "id": "65e2d5743d1c",
+  "added": "2026-12-24T19:11:07Z",
+  "sent": []
  }
 ]
