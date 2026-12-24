@@ -81842,5 +81842,41 @@
   "id": "1c2b2b1857c0",
   "added": "2026-12-24T17:40:50Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Ameriprise Financial",
+  "title": "Vice President - Forward Deployed Engineer",
+  "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise/job/Boston-Massachusetts/Vice-President---Forward-Deployed-Engineer_R26_3037-2",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; New York / New Jersey (Boston, Massachusetts / New York, New York / 2 Locations); pay up to $333K; Workday (bot). Source: Workday wd1224x leadership search.",
+  "id": "794c1de164d1",
+  "added": "2026-12-24T17:50:08Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Capital Group",
+  "title": "Senior Manager, AI Client Enablement Platform",
+  "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Los-Angeles/Senior-Manager--AI-Client-Enablement-Platform_JR7197",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-23; New York / New Jersey (Los Angeles / New York / Irvine / 3 Locations); pay up to $392K; Workday (bot). Source: Workday wd1224x leadership search.",
+  "id": "ef444fb35d54",
+  "added": "2026-12-24T17:50:08Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Vertex Inc",
+  "title": "Director - Tax Content & Regulatory Intelligence Technology",
+  "url": "https://vertexinc.wd1.myworkdayjobs.com/VertexInc/job/Remote---PA/Director---Tax-Research_JR102999-1",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-17; remote (US) (Remote - PA); pay up to $205K; Workday (bot). Check the description before applying: the posting's link slug reads 'Director - Tax Research' (could be a tax-domain research role). Source: Workday wd1224x leadership search.",
+  "id": "65a53d101d49",
+  "added": "2026-12-24T17:50:08Z",
+  "sent": []
  }
 ]

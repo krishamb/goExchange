@@ -1931,3 +1931,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     that do not exist (404). Access is temporarily blocked" on a second widget read -> apply.workable.com paused 1 h.
   * YC yc1224b: OneText Senior AI Engineer out (asks 3+ years, "experience level: any"). Oracle orc1224b: Marriott's
     tenant (ejwl) answered 429 -> paused 24 h by oracle.py.
+- 2026-12-24 ~17:55Z (Thursday 9:55 AM PT):
+  * Greenhouse h1224i read 398 boards (from board 301 after 20 priority boards) and was refused at 17:40:59Z; kept 2, both
+    seen before. gh_last 17:41:00Z -> next round allowed after 19:38:10Z (boards-api paused to 18:40:59Z).
+  * Workday answered 429 at 15:50Z (wd1224x search), then at 16:48:30Z and 17:49:03Z on single detail reads made right after
+    each 1 h pause -> myworkdayjobs.com paused 3 h (to 20:49:19Z). Pending bot batch SC/wd_batch_1224_pending.json:
+    Kohl's Full Stack Senior Software Engineer (main resume; Dice: 100% remote, 5 years, to $190.4K), Ameriprise VP Forward
+    Deployed Engineer, Capital Group Senior Manager AI Client Enablement Platform, Vertex Director Tax Content & Regulatory
+    Intelligence Technology (exec resume). Read the three "check_first" postings with SC/tools/wd_detail.py before the bot:
+    Ameriprise must be hybrid, not fully on-site (pay max $333K < $400K); Vertex must be a technology role, not tax research.
+    Merative Director Technology PM dropped by the company limit (2 applied).
+  * Dice dice1224b (DICE_HOURS=24, DICE_LEAD_HOURS=72, company limit on): 18 dice.com requests, 1 row (Kohl's).
+  * Built In hourly 1224n/1224o: IDT Sr PM Fraud out (its Lever posting: $140-150K, hybrid Newark NJ); Slate Technologies
+    Senior AI Architect -> Apply Myself (JazzHR form has a reCAPTCHA and a required cover letter); Upwind Senior Backend SWE
+    -> Apply Myself with the Built In link (www.upwind.io answered 429 -> paused 1 h; Comeet has no Upwind page);
+    Qualified Digital AEM lead (consultancy, client site) and PreVeil Sr PM (same level bucket as the listed Principal PM) out.
+  * Veeam rejected Senior Platform Engineer (ledger rejected_roles; other Veeam roles unaffected).
