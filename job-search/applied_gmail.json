@@ -13463,11 +13463,13 @@
   "materialbank": {
    "name": "Material Bank",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-24"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Applied AI Engineer"
+    "Applied AI Engineer",
+    "Staff Back End Engineer"
    ],
    "status": "rejected 2026-12-12 (Applied AI Engineer): Material Bank email 2:43 PM PT, not moving forward"
   },

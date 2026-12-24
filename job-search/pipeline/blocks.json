@@ -9,11 +9,11 @@
   "at_ts": 1798144404.4290087
  },
  "myworkdayjobs.com": {
-  "until": 1798145359.8850343,
+  "until": 1798153200,
   "code": 429,
-  "at": "2026-12-24T17:49:19Z",
+  "at": "2026-12-24T20:51:16Z",
   "host": "ameriprise.wd5.myworkdayjobs.com",
-  "why": "429 at 15:50Z (search), 16:48Z and 17:49Z (single detail reads right after each 1 h pause): paused 3 h"
+  "why": "429 at 15:50Z, 16:48Z, 17:49Z and 20:49Z (single reads right after each pause ended): paused to 23:00Z; next try one wd1 tenant first"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
