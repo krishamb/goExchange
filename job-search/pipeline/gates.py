@@ -24,6 +24,7 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
          "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
+         "walmartdataventures": "walmart",   # 2026-12-24 (LinkedIn li1224a): a Walmart business unit, same company for the limit
          "wk": "wolterskluwer", "otterai": "otter",   # 2026-12-24: record_bot stored two Wolters Kluwer Workday submissions under the tenant name "wk", and Otter.ai sits under two keys
          "splunk": "cisco",   # 2026-12-24 (dicejv lane): Splunk is part of Cisco - one company for the 2-per-company limit
          "ign": "ziffdavis", "ookla": "ziffdavis", "humblebundle": "ziffdavis", "retailmenot": "ziffdavis", "ziffdavisshopping": "ziffdavis",   # 2026-12-24: Ziff Davis brands share one Jobvite company
