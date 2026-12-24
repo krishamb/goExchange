@@ -20718,7 +20718,9 @@
   "added": "2026-12-04T00:00:11Z",
   "sent": [],
   "apply_url": "",
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -20735,7 +20737,9 @@
   "added": "2026-12-04T00:00:11Z",
   "sent": [],
   "apply_url": "",
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "dropped",
@@ -41906,7 +41910,9 @@
   "id": "e7435253b06e",
   "added": "2026-12-10T01:55:37Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "company": "illumio",
@@ -58550,7 +58556,9 @@
    "2026-12-14T05:03:28Z",
    "2026-12-15T05:01:26Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -61263,8 +61271,7 @@
   "added": "2026-12-14T19:25:21Z",
   "sent": [
    "ASHBY_AUTO_2026-12-19_1600Z"
-  ],
-  "dropped": null
+  ]
  },
  {
   "route": "one_click",
@@ -65101,7 +65108,9 @@
   "id": "94c07e6dd0b4",
   "added": "2026-12-15T22:26:22Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "dropped",
@@ -65127,7 +65136,9 @@
   "id": "22c352841b01",
   "added": "2026-12-15T22:26:22Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -68931,8 +68942,7 @@
   "added": "2026-12-17T00:01:54Z",
   "sent": [
    "2026-12-17T00:02:14Z"
-  ],
-  "dropped": null
+  ]
  },
  {
   "route": "one_click",
@@ -70585,7 +70595,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -71053,7 +71065,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -71359,7 +71373,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 7 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -71575,7 +71591,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -71666,7 +71684,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -73318,7 +73338,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -73847,7 +73869,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -74764,7 +74788,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -74801,7 +74827,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T02:50:07Z"
+  "updated": "2026-12-19T02:50:07Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -74819,7 +74847,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T02:50:07Z"
+  "updated": "2026-12-19T02:50:07Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -74837,7 +74867,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T02:50:07Z"
+  "updated": "2026-12-19T02:50:07Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -75046,7 +75078,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-17"
+  "posted": "2026-12-17",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -75402,7 +75436,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -75548,7 +75584,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T03:34:33Z"
+  "updated": "2026-12-19T03:34:33Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -75604,7 +75642,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T03:48:44Z"
+  "updated": "2026-12-19T03:48:44Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -75661,7 +75701,9 @@
    "2026-12-22T05:01:37Z"
   ],
   "updated": "2026-12-19T04:32:55Z",
-  "posted": "2026-12-18"
+  "posted": "2026-12-18",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -75729,7 +75771,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T05:15:31Z"
+  "updated": "2026-12-19T05:15:31Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "dropped",
@@ -75931,7 +75975,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "updated": "2026-12-19T06:58:19Z"
+  "updated": "2026-12-19T06:58:19Z",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -76646,7 +76692,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -76762,7 +76810,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-20"
+  "posted": "2026-12-20",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -76818,7 +76868,9 @@
   "sent": [
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -77137,7 +77189,9 @@
   "sent": [
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77149,7 +77203,9 @@
   "note": "Posted 2026-12-16 (ashby); Hybrid, San Francisco or New York; $170K \u2013 $400K + equity. OpenAI's deployment arm (DeployCo); OpenAI exception. Held for the Monday evening page. Source: hourly sweep 1221c + Thomson Reuters Workday check.",
   "id": "35360ec4e1cc",
   "added": "2026-12-21T02:49:34Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 196 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77175,7 +77231,9 @@
   "added": "2026-12-21T07:11:35Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -77189,7 +77247,9 @@
   "added": "2026-12-21T07:11:35Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -77380,7 +77440,9 @@
   "note": "Posted 2026-12-21 (ashby); Hybrid, Sunnyvale, CA; $250K \u2013 $300K \u2022 Offers Equity. Hourly Ashby sweep 1221p (posted 2026-12-21T15:31Z); bay area; pay $250K \u2013 $300K \u2022 Offers Equity. Source: hourly 1221p.",
   "id": "5741d3eaa05b",
   "added": "2026-12-21T16:00:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 5 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77416,7 +77478,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote, Remote; $200K \u2013 $220K \u2022 Offers Equity. Hourly Ashby sweep 1221p (posted 2026-12-21T14:59Z); remote (region unstated); pay $200K \u2013 $220K \u2022 Offers Equity. Source: hourly 1221p.",
   "id": "18d12513a8a1",
   "added": "2026-12-21T16:00:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77428,7 +77492,9 @@
   "note": "Posted 2026-12-18 (Ashby publishedAt 2026-12-18T20:27Z) (ashby); Menlo Park, CA (on-site) - posting text: 'Location: Bellevue, WA or Menlo Park, CA'; Ashby location field only says US-WA-Bellevue; $264K - $379.5K. Known board (boards.json ashby 'snowflake'), found by an offline cross-check of hourly raw a1221o: the sweep dropped it as 'location: on-site / hybrid outside the Bay Area' because the location field names Bellevue only, while the posting offers Menlo Park (same gap as the 12-11 Snowflake EM Data Lake note). Data-lake / lakehouse distributed systems, 15+ years. gates.allow ok (5 prior Snowflake). Not in rows.json / reviewed_out.json / lane files. [gate at build: ok (no cap / level rule this run, 5 prior)] Source: ashlev lane 2026-12-21.",
   "id": "83cad8a8c418",
   "added": "2026-12-21T16:18:15Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 5 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77546,7 +77612,9 @@
   "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $210K \u2013 $260K. Hourly sweep 12-21: ML compiler (MLIR) systems software, on-site Sunnyvale. Source: hourly 1221q.",
   "id": "435d12cbd70c",
   "added": "2026-12-21T17:01:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77558,7 +77626,9 @@
   "note": "Posted 2026-12-21 (ashby); on-site, Sunnyvale, CA (or Austin, TX); $210K \u2013 $260K. Hourly sweep 12-21: Linux kernel driver systems software, on-site Sunnyvale. Source: hourly 1221q.",
   "id": "3692b3adfcc6",
   "added": "2026-12-21T17:01:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77570,7 +77640,9 @@
   "note": "Posted 2026-12-21 (ashby); on-site, Palo Alto, CA (or Zurich / London); $228K \u2013 $343K. Hourly sweep 12-21: tech-lead-manager for forward-deployed ML at a world-model AI lab; in office Palo Alto. Source: hourly 1221q.",
   "id": "e626007d1389",
   "added": "2026-12-21T17:01:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77582,7 +77654,9 @@
   "note": "Posted 2026-12-21 (ashby); hybrid, San Francisco, CA; $180K \u2013 $230K. Hourly sweep 12-21: AI platform for credit funds and commercial banks (finance); SF hybrid. Third F2 role (Senior SWE and Staff AI Engineer applied earlier). Source: hourly 1221q.",
   "id": "40d7b59f6005",
   "added": "2026-12-21T17:01:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77666,7 +77740,9 @@
   "note": "Posted 2026-12-21 (ashby); hybrid, New York, NY (hybrid; HQ); $220K \u2013 $255K. Hourly sweep 12-21: AI research platform (non-financial); the posting calls it a senior product-engineer role (6+ years, TypeScript / Node), NY hybrid. Source: hourly 1221r.",
   "id": "f025d05e75e8",
   "added": "2026-12-21T18:01:19Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -77825,7 +77901,9 @@
   "added": "2026-12-21T19:35:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77837,7 +77915,9 @@
   "note": "Posted 2026-12-16 (ashby); San Francisco or New York City (posting text: on-site; Ashby workplaceType Hybrid) - SF counts in any mode; $200K - $350K + equity. Afternoon ashlev lane 12-21: Known board 'doctronic'. Dropped by harvest's title rule on the team words 'Applied Research'; the role is a generalist AI engineer (agentic reasoning, retrieval / grounding, safety layers, evals) for a clinical-AI company, not a research-scientist title. Different role from the listed Senior Data Engineer / EM Product (Nov 30 - Dec 1). gates.allow ok. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1221b.",
   "id": "9bef77edd605",
   "added": "2026-12-21T19:35:06Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -77876,7 +77956,9 @@
   "note": "Posted 2026-12-21 (ashby); remote / hybrid, Remote (US time zones), New York or San Francisco; not stated. Hourly sweep 12-21: control layer for enterprise AI agents (identity, policy, audit); asks 5+ years Python / TypeScript; unleveled, Bay Area option with 5+ years. Source: hourly 1221t.",
   "id": "028a7986c332",
   "added": "2026-12-21T20:01:03Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -77928,7 +78010,9 @@
   "added": "2026-12-21T20:02:57Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -77942,7 +78026,9 @@
   "added": "2026-12-21T20:02:57Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -78006,7 +78092,9 @@
   "id": "14d8a1125b2a",
   "added": "2026-12-21T20:38:35Z",
   "sent": [],
-  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
+  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78019,7 +78107,9 @@
   "id": "2ad61241c04e",
   "added": "2026-12-21T20:38:35Z",
   "sent": [],
-  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
+  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78110,7 +78200,9 @@
   "id": "530f8f9a8d03",
   "added": "2026-12-21T20:38:35Z",
   "sent": [],
-  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
+  "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78328,7 +78420,9 @@
   "id": "ca4430050fec",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -78354,7 +78448,9 @@
   "id": "347667b9ec89",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78367,7 +78463,9 @@
   "id": "a6e663a068d6",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78380,7 +78478,9 @@
   "id": "5af186e49247",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78393,7 +78493,9 @@
   "id": "8dec52bf8789",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78406,7 +78508,9 @@
   "id": "4037ad5861a5",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78419,7 +78523,9 @@
   "id": "117a2071c64d",
   "added": "2026-12-21T21:07:04Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -78504,7 +78610,9 @@
   "note": "Posted 2026-12-21 (ashby); Hybrid, San Francisco; $200K \u2013 $275K \u2022 Offers Equity. Posted 2026-12-21 (Ashby). Source: hourly 1221v. Lead (leveled); SF. Source: hourly 1221v.",
   "id": "c68d9d88ca66",
   "added": "2026-12-21T22:00:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78516,7 +78624,9 @@
   "note": "Posted 2026-12-21 (ashby); Hybrid, New York City, San Francisco; $150K \u2013 $240K \u2022 Offers Equity. Posted 2026-12-21 (Ashby). Source: hourly 1221v. Unleveled FDE: Bay Area rule (pay max $240K >= $180K); Stuut was on an applicant-named list. Source: hourly 1221v.",
   "id": "b73ddab3339a",
   "added": "2026-12-21T22:00:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -78733,7 +78843,9 @@
   "id": "9961dcfbca16",
   "added": "2026-12-21T22:18:27Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -78759,7 +78871,9 @@
   "id": "8200ffc65ef7",
   "added": "2026-12-21T22:18:27Z",
   "sent": [],
-  "released": true
+  "released": true,
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -78795,7 +78909,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote, New York - Remote, Austin - Remote, United States - Remote; pay not stated. Posted 2026-12-21 (Ashby). Source: hourly 1221w. Source: hourly 1221w.",
   "id": "c13c5e9dc018",
   "added": "2026-12-21T23:01:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78831,7 +78947,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote (US); pay not stated. Posted 2026-12-21 (Ashby). Source: hourly 1221w. AI Operator Lead: builds agents / automations embedded with commercial teams ('product manager meets AI builder'); Crux = clean-energy capital platform (finance). Source: hourly 1221w.",
   "id": "dc2e64093a2e",
   "added": "2026-12-21T23:01:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78843,7 +78961,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote, United States; pay not stated. Posted 2026-12-21 (Ashby). Source: hourly 1221w. Source: hourly 1221w.",
   "id": "856572c86d49",
   "added": "2026-12-21T23:01:20Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -78899,7 +79019,9 @@
   "note": "Posted 2026-12-21 (ashby); hybrid, New York, NY (hybrid); $220K \u2013 $245K \u2022 Offers Bonus. Posted 2026-12-21 (Ashby). Director (NY leadership counts any mode); Gen Digital = Norton / Avast / LifeLock / MoneyLion parent (tech company); $220K-$245K. Source: hourly 1221w. Source: hourly 1221w (Gen Digital).",
   "id": "345b6e94a022",
   "added": "2026-12-21T23:01:30Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -79021,7 +79143,9 @@
   "added": "2026-12-22T00:18:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79035,7 +79159,9 @@
   "added": "2026-12-22T00:18:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79114,7 +79240,9 @@
   "added": "2026-12-22T00:56:13Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79126,7 +79254,9 @@
   "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y.",
   "id": "0f940ed2bf20",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79150,7 +79280,9 @@
   "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y.",
   "id": "ba3f6ed75b5e",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79174,7 +79306,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote, United States; $190K \u2013 $220K. Posted 2026-12-21 (hourly sweep 1221y, ashby board archy); remote (US); United States; pay $190K \u2013 $220K. Source: hourly 1221y.",
   "id": "d438612926ba",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79186,7 +79320,9 @@
   "note": "Posted 2026-12-21 (ashby); Remote, Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San Francisco / Vancouver / Denver / Toronto; $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Posted 2026-12-21 (hourly sweep 1221y, ashby board ashby); bay area; Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San ; pay $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Source: hourly 1221y.",
   "id": "baa94d7fd6d5",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79263,7 +79399,9 @@
   "added": "2026-12-22T02:00:38Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -79299,7 +79437,9 @@
   "note": "Posted 2026-12-22 (greenhouse); New York City; $255,500 - $411,700. Posted 2026-12-22 (Greenhouse board squarespace, named read hfront1222b; Built In leads 1222a); new york hybrid; New York City; pay $255,500 - $411,700. Greenhouse (bot). Source: hourly 1222a + Greenhouse named read. | 2026-12-22T03:05:38Z: Squarespace's Greenhouse form carries a CAPTCHA (the bot filled the Senior Director form but the submit was held by it), so all Squarespace roles are yours to submit.",
   "id": "52f894bec3da",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79311,7 +79451,9 @@
   "note": "Posted 2026-12-22 (greenhouse); New York City; Remote, United States; $155,000 - $299,000. Posted 2026-12-22 (Greenhouse board squarespace, named read hfront1222b; Built In leads 1222a); new york hybrid; New York City; Remote, United States; pay $155,000 - $299,000. Greenhouse (bot). Source: hourly 1222a + Greenhouse named read. | 2026-12-22T03:05:38Z: Squarespace's Greenhouse form carries a CAPTCHA (the bot filled the Senior Director form but the submit was held by it), so all Squarespace roles are yours to submit.",
   "id": "3c34ad714132",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79323,7 +79465,9 @@
   "note": "Posted 2026-12-22 (greenhouse); New York City; $153,500 - $247,250. Posted 2026-12-22 (Greenhouse board squarespace, named read hfront1222b; Built In leads 1222a); new york hybrid; New York City; pay $153,500 - $247,250. Greenhouse (bot). Source: hourly 1222a + Greenhouse named read. | 2026-12-22T03:05:38Z: Squarespace's Greenhouse form carries a CAPTCHA (the bot filled the Senior Director form but the submit was held by it), so all Squarespace roles are yours to submit.",
   "id": "a249da6e1c5e",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79335,7 +79479,9 @@
   "note": "Posted 2026-12-22 (greenhouse); New York City; $255,500 - $411,700. Posted 2026-12-22 (Greenhouse board squarespace, named read hfront1222b; Built In leads 1222a); new york hybrid; New York City; pay $255,500 - $411,700. Greenhouse (bot). Source: hourly 1222a + Greenhouse named read. | 2026-12-22T03:05:38Z: Squarespace's Greenhouse form carries a CAPTCHA (the bot filled the Senior Director form but the submit was held by it), so all Squarespace roles are yours to submit.",
   "id": "51aef87dc01e",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -79373,7 +79519,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read.",
   "id": "65be9dc1fc7d",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79397,7 +79545,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read.",
   "id": "9e926278c42e",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79582,7 +79732,9 @@
   "note": "Posted 2026-12-17 (ashby); location as posted; $250K \u2013 $330K.  Source: offline NY re-screen rsnj1222b (2026-12-22: NY roles in any work mode unless 5 days a week required).",
   "id": "af4ef51bcb24",
   "added": "2026-12-22T08:31:15Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79754,7 +79906,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $193K \u2013 $210K \u2022 Offers Equity \u2022 Offers Bonus.  Source: hourly sweep 1222n (Ashby, posted 2026-12-22).",
   "id": "384ec07bdbee",
   "added": "2026-12-22T16:07:22Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -79863,7 +80017,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22).",
   "id": "b79e4c9f3d65",
   "added": "2026-12-22T17:07:27Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79875,7 +80031,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22).",
   "id": "ba16b27382da",
   "added": "2026-12-22T17:07:27Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79911,7 +80069,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $150K \u2013 $295K.  Source: hourly sweep 1222p (Ashby/Lever, posted 2026-12-22).",
   "id": "5ff3c0ff21c1",
   "added": "2026-12-22T18:08:08Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -79971,7 +80131,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222q (Ashby, posted 2026-12-22).",
   "id": "bf665460bf1e",
   "added": "2026-12-22T19:07:18Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -80021,7 +80183,9 @@
   "note": "Posted 2026-12-18 (workday); Basking Ridge, NJ (hybrid: at least 3 days a week in the office); $120,500 - $231,000. Dice 2026-12-18T21:59Z (Direct Hire); date unconfirmed (source re-dates) - Verizon reqs R-1104279 / R-1104870 carry Dice dates 12-19 / 12-16. Workday link as shown on the Dice page (tenant verizon.wd12 / verizon-careers, not in wd_tenants.json); no Workday request made. Apply Myself, not the bot: RULES 2026-12-22 ~08:35Z keeps Verizon roles on Apply Myself (no account-verification email reaches Gmail). Internal forward-deployed AI engineer for Verizon business units: production RAG systems (hybrid search, re-ranking, metadata filtering, caching) on trusted business data, LLM apps and agentic workflows, technical advisor to BU VPs / MDs; 6+ yrs (4+ shipping production software or LLM apps); prior forward-deployed / solutions / consulting experience asked. New Jersey senior title (Principal), not a financial firm. Not reached by earlier Dice lanes' rules (New Jersey was out until 2026-12-22 08:18Z). Gate: (True, 'ok (no cap / level rule this run, 1 prior)'). Source: dice lane 2026-12-22. | 2026-12-22: Apply Myself - Verizon's Workday site never sent the account-verification email (rows for Verizon stay on Apply Myself until you verify the account; check Gmail spam or use Forgot password).",
   "id": "ffff9d512396",
   "added": "2026-12-22T19:18:40Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80107,7 +80271,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $350K \u2013 $430K \u2022 Offers Equity.  Source: hourly sweep 1222r (Ashby, posted 2026-12-22).",
   "id": "988e8c0251f7",
   "added": "2026-12-22T20:07:19Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 5 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80131,7 +80297,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222r (Ashby, posted 2026-12-22).",
   "id": "ccd04fb1ce68",
   "added": "2026-12-22T20:07:19Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -80192,7 +80360,9 @@
   "note": "Posted 2026-12-21 (ashby); San Francisco, CA / New York, NY / Seattle, WA (posting: work from home or a hub office; must live within commuting distance of a hub; no office-day count); $246.5K - $290K + equity. Employer date 2026-12-21 (JSON-LD datePosted on the Ashby posting page, read today). Leads the backend / web / mobile engineers of the Buyer Growth product team (acquisition, activation and early-retention features; product engineering, not marketing). Getro (Redpoint board) first showed it 2026-12-22 12:54Z. Whatnot's Ashby board is in boards.json 'ashby_hosted' only (its posting API answers 404), so the hourly sweep never reads it. Whatnot: 1 applied + 1 listed (EM Applied AI). Source: vc lane 2026-12-22.",
   "id": "34db17b1d9af",
   "added": "2026-12-22T20:37:56Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80264,7 +80434,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $190K \u2013 $220K \u2022 Offers Bonus.  Source: hourly sweep 1222s (Ashby, posted 2026-12-22).",
   "id": "2082c529b75e",
   "added": "2026-12-22T21:09:18Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 4 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80288,7 +80460,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $162K \u2013 $219K \u2022 Offers Equity \u2022 Multiple Ranges.  Source: hourly sweep 1222t (Ashby + Built In, posted 2026-12-22).",
   "id": "7eb2601eaf8c",
   "added": "2026-12-22T22:06:53Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80326,7 +80500,9 @@
   "note": "Posted 2026-12-22 (lever); location as posted; pay not stated.  Source: hourly sweep 1222u (Lever, posted 2026-12-22).",
   "id": "cdb915f7325f",
   "added": "2026-12-22T23:02:22Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 5 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80376,7 +80552,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $250K \u2013 $330K \u2022 Offers Equity.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
   "id": "a8b27f491328",
   "added": "2026-12-23T01:06:52Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80388,7 +80566,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $180K \u2013 $275K \u2022 Offers Equity.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
   "id": "10aece56344c",
   "added": "2026-12-23T01:06:52Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80413,7 +80593,9 @@
   "id": "a267a40a7d5b",
   "added": "2026-12-23T01:06:52Z",
   "sent": [],
-  "builtin_url": "https://builtin.com/job/senior-product-manager-platform/13863616"
+  "builtin_url": "https://builtin.com/job/senior-product-manager-platform/13863616",
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -80450,7 +80632,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $200K \u2013 $235K \u2022 Offers Equity.  Source: hourly sweep 1222x (Ashby, posted 2026-12-22).",
   "id": "9382e85b004a",
   "added": "2026-12-23T02:08:47Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 6 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -80501,7 +80685,9 @@
   "note": "Posted 2026-12-23 (workday); location as posted; 157500-253000. Built In card 2026-12-23: San Francisco (in-office; no 5-day requirement stated); $157,500 - $253,000. Catalyze360 (Lilly's TuneLab / AI platform for biotech). NEEDS the Workday job link (one search on lilly.wd5 / LLY for 'Catalyze360') before the Workday bot runs. Source: hourly sweep 1222z (Built In, posted 2026-12-23).",
   "id": "0b44595c94bb",
   "added": "2026-12-23T04:08:56Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80661,7 +80847,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $160K \u2013 $220K \u2022 Offers Equity.  Source: hourly 1223h.",
   "id": "6232998c9803",
   "added": "2026-12-23T12:07:55Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80805,7 +80993,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $170K \u2013 $190K \u2022 Offers Equity.  Source: hourly 1223m (Ashby): Ocrolus Sr PM SMB, Stuut AI x3.",
   "id": "d0496fa5fd33",
   "added": "2026-12-23T16:32:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80829,7 +81019,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $150K \u2013 $220K \u2022 Offers Equity.  Source: hourly 1223m (Ashby): Ocrolus Sr PM SMB, Stuut AI x3.",
   "id": "c43cc00f53a8",
   "added": "2026-12-23T16:32:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80890,7 +81082,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $220K \u2013 $300K \u2022 Offers Equity.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "2ed9ac59b5ee",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80914,7 +81108,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $262.5K \u2013 $315K \u2022 Offers Equity.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "44cf16d9cb60",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 5 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -80975,7 +81171,9 @@
   "note": "Posted 2026-12-23 (employer site); location as posted; 158800-294300.  Source: hourly 1223o (Built In): Intercom Staff FDE, Pfizer Director Principal SWE. | 2026-12-23T18:34:34Z: Pfizer hires through Workday; look up the posting when the Workday pause ends (19:26Z) and send it to the Workday bot (NY hybrid, $158.8K-$294.3K, executive resume). | 2026-12-23T22:23:17Z: Workday form stops at Pfizer's question whether the applicant or any immediate family member is a government official, government-agency employee or state-owned-enterprise representative in any country - applicant's answer. Draft saved in the Pfizer account. Link: https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--Principal-Software-Engineer---Strategic-Engineering_4969680-1",
   "id": "44eca75a98ad",
   "added": "2026-12-23T18:34:25Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 3 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -80999,7 +81197,9 @@
   "note": "Posted 2026-12-23 (oraclecloud); Jersey City, NJ (hybrid: 3 days on site - Tue, Wed + one more - and 2 days remote); not stated. Employer date 2026-12-23 (DTCC Oracle Recruiting Cloud PostedDate, read ~19:00Z). Financial firm in New Jersey with a leadership title (Director): NJ hybrid is in (NJ senior / leadership rule 2026-12-22; only NJ on-site is out). Director, Product Management for the Unified Wealth & Investment Solutions (WIS) platform: platform vision and multi-year roadmap across Fund Solutions, Insurance & Retirement Solutions and Private Markets Solutions; common services, APIs, AI / agentic connectivity and unified data capabilities; reports to the Head of Product Management, WIS; market-facing (client and industry engagement, go-to-market). A different requisition from DTCC 'Product Manager Director' 215218 (posted 12-18, already listed). DTCC's Oracle form ends with a typed 'Full Name' e-signature (RULES 2026-12-23), so Apply Myself. Found by the lane's Oracle leadership pass (lead_oracle.py, DTCC tenant ebxr / CX_1). Gate: ok (no cap / level rule this run, 0 prior). Source: lead lane 1223: DTCC Product Manager Director UWIS (Oracle, signature). | 2026-12-23T19:29:50Z: Apply Myself: DTCC's Oracle form ends with a typed full-name signature (never signed by the bots). Jersey City hybrid 3 days, posted 2026-12-23; separate requisition from DTCC 215218.",
   "id": "3efbecc3806b",
   "added": "2026-12-23T19:29:44Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "bot_hold",
@@ -81059,7 +81259,9 @@
   "note": "Posted 2026-12-23 (smartrecruiters); Sunnyvale, CA (Set Schedule: on site weekly, share set by the leader; not strict 5 days); $184,500 - $265,500 (Region 1; Region 2 max $225,700). Employer date 2026-12-23: SmartRecruiters posting datePosted 2026-12-23T11:11Z (careers.intuitive.com sitemap lastmod matches), req JOB223070; careers page https://careers.intuitive.com/en/jobs/744000168722839/JOB223070/ai-product-engineerarchitect/. Role: shapes and delivers data, analytics and AI capabilities (reusable data products, semantic models, GenAI-enabled solutions) that improve operations decisions, starting with Service Supply Chain. Flag: internal operations data / AI architecture (business-facing, not the surgical-robot product); kept as an AI architect title (applicant 2026-12-19). Built In card 13893024 (national dev-engineering senior listing). Source: builtin lane 1223.",
   "id": "ec03a953f8e6",
   "added": "2026-12-23T19:36:53Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -81083,7 +81285,9 @@
   "note": "Posted 2026-12-23 (workday); Remote, US; $115,500 - $203,100. Workday tenant genesys.wd1 / site Genesys (in wd_tenants.json; earlier Genesys rows use https://genesys.wd1.myworkdayjobs.com/Genesys/job/..); no Workday request this round, so the link above is the Built In posting (card 13876386, Built In date 2026-12-23, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: builds and deploys production AI agents for customer experience (voice / chat / messaging; intent, actions, system integrations, human handoff), reusable patterns across customers; AWS. Flag: hands-on with customers / customer-facing teams (FDE-like). Genesys has 6 earlier applications (gate ok). Genesys 'Senior AI Platform Engineer' (IT Platforms & AI Enablement, SRE) was left out. [Also kept by the main session's 09:02Z hourly Built In run (harvest/bi_bi1223e_new.json) but not in rows.json or reviewed_out.json as of 19:35Z, so reported here.] Source: builtin lane 1223.",
   "id": "3e025695d741",
   "added": "2026-12-23T19:36:53Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 6 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "apply_myself",
@@ -81204,7 +81408,9 @@
   "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T20:58Z, from the main session's hourly raw a1223o; no new request) (ashby); New York City hybrid, 2-3 days a week at 60 Madison Ave (Ashby also lists San Francisco, CA hybrid); $214K - $245K + equity + bonus. Known Ashby board (UUID slug = Spring Health). Offline gap check of hourly raw a1223o: the hourly title rule drops the word 'Quality'. Product role (care engagement and quality roadmap for the provider network and payer partners; 10+ yrs PM, reports to the VP Care Innovation), not a clinical role. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
   "id": "d5554401ef47",
   "added": "2026-12-23T19:57:56Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
+  "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
   "route": "one_click",
@@ -81523,6 +81729,18 @@
   "note": "Posting date not shown (custom); 3 locations or remote (per MetaProp's portfolio board); pay not stated. Undated: H2's job site blocks automated reading (robots.txt), so the posting date, locations and pay were not checked. Apply only if it was posted on or after Dec 17, the location is remote US / NYC / Bay Area, and any stated pay max is at least $250K. Found on MetaProp's portfolio board (vc lane 12-24). Source: vc lane 12-24 (H2, undated).",
   "id": "d28b0943e950",
   "added": "2026-12-24T02:03:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "HUD",
+  "title": "Product Manager, Platform",
+  "url": "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf",
+  "apply_url": "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf/application",
+  "note": "Posted 2026-12-24 (ashby); San Francisco (on-site) or Remote (North America); $100K - $225K. Posted 2026-12-24 (Ashby). YC W25 AI training-data marketplace; owns the data-marketplace product. No years stated. Second HUD role (company limit 2). Source: hourly 1224b (HUD PM).",
+  "id": "92d3b9a21be9",
+  "added": "2026-12-24T04:38:01Z",
   "sent": []
  }
 ]

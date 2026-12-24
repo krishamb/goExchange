@@ -1878,3 +1878,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   tools/apply_jobvite.py. First run (jv1224a): 30 boards / 1,159 postings read, 0 kept (1,038 older than the window, 113 titles);
   app.jobvite.com answered 429 after ~33 requests 3.5 s apart (paused 1 h). Default gap is now 8 s (JV_GAP); run it at most
   twice a day, never right after a lane has read Jobvite.
+- 2026-12-24 ~05:21Z 9 PM PT routine (Wednesday Dec 23 PT): day count 30 (9 executive). Applied the applicant's 01:17Z rule to
+  the lists: 104 listed rows beyond 2 per company (applied + listed, senior-most kept) were marked dropped "company limit: 2 per
+  company ..." (61 unsent one_click, 41 apply_myself, 2 bot_hold: Eli Lilly Sr PM Catalyze360, Genesys Sr SWE CX AI Agents).
+  273 one_click rows already sent on earlier auto pages were left as they were. The Pfizer Director (Pfizer has 3), The RealReal
+  Sr Manager AI Pricing (2) and Nuro (4) questions are moot under the rule. Sent ASHBY_AUTO_2026-12-24_0521Z (1 role: HUD PM),
+  ALL_ROLES_2026-12-24_0521Z (75 Apply Myself rows posted since 12-17) and LEADERSHIP_LIST_2026-12-24_0521Z (6 exec, 14 director,
+  1 crypto, 9 lead). Ledger key fixes: record_bot stored Wolters Kluwer's two Workday submissions under the tenant name "wk", and
+  Otter.ai sits under "otter" and "otterai": gates.ALIAS now ties wk -> wolterskluwer and otterai -> otter. ("cadence" in the
+  ledger is Cadence Solutions, not Cadence Design Systems: no alias.) Greenhouse h1224b read 470 boards in 100 min with no
+  refusal (time limit); h1224c continues from board 1144 (HARVEST_GH_CONTINUE=1).
