@@ -81926,5 +81926,29 @@
   "id": "5ff7dcf2489c",
   "added": "2026-12-24T19:41:16Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Aalyria",
+  "title": "Senior Software Engineer, Network Planning & Simulation API",
+  "url": "https://ats.rippling.com/aalyria-careers/jobs/d8a09578-f2ec-4b2b-86de-75e247f92890",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (rippling); San Francisco, CA (hybrid); $218,000 - $225,000. First listed on Dice 2026-12-24 (not in any earlier Dice card file since 12-03); Rippling refused automated reading (403), so confirm on the posting that it is dated Dec 17 or later. Go / C++ / Java backend for network planning and simulation (aerospace networking software); 8+ years; export-control rules need a U.S. person (no clearance). Source: dice lane 20261224d. Source: dice lane 20261224d (Aalyria).",
+  "id": "db2d3685a9c5",
+  "added": "2026-12-24T20:05:35Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Material Bank",
+  "title": "Staff Back End Engineer",
+  "url": "https://job-boards.greenhouse.io/materialbank/jobs/8242539003",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (greenhouse); Remote; pay not stated. Posted 2026-12-24T17:59Z (Greenhouse first_published); remote; 8+ years backend incl. 3+ Go microservices; pay not stated. Source: Greenhouse round h1224j. Source: Greenhouse h1224j.",
+  "id": "0995e3663f96",
+  "added": "2026-12-24T20:06:08Z",
+  "sent": []
  }
 ]
