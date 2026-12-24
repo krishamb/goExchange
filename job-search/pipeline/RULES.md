@@ -1954,3 +1954,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Dice lane 20261224d: Bosch Senior Software Engineer - Enterprise Agentic AI Platform (Sunnyvale hybrid, $175-195K, posted
   12-22, 5+ years) -> Apply Myself (SmartRecruiters). Aalyria Senior SWE Network Planning & Simulation API (SF hybrid,
   $218-225K, 8+ years) held: ats.rippling.com answered 403 at 19:04Z (paused to 20:04Z), employer date unconfirmed.
+- 2026-12-24 ~21:10Z (Thursday 1:10 PM PT): Material Bank Staff Back End Engineer submitted (Greenhouse bot s248, code relayed),
+  Thursday's first. Greenhouse h1224j read 117 boards from board 682, refused 20:03:21Z (next round after 22:00:32Z).
+  Workday answered 429 again at 20:49:45Z (ameriprise wd5) after the 3 h pause -> paused to 23:00Z; next try ONE wd1 tenant
+  first (Jazz / Vertex / Capital Group are wd1). Pending Workday batch SC/wd_batch_1224_pending.json now has 5 roles (Kohl's,
+  Ameriprise, Capital Group, Vertex, Jazz). Day lanes 20261224d: Bosch, Aalyria (date unconfirmed; Rippling 403 twice),
+  OneText Engineering Leader, TriNet Lead Data PM (jobs.trinet.com 403) -> Apply Myself; Jazz -> Workday batch; TD Bank
+  Workday tenant + NinjaTrader board added. Rejections today: Veeam (Senior Platform Engineer), Bluebeam (Staff SWE),
+  Palmetto / palmettoclean (Senior Manager, Software Engineering), each role only.
