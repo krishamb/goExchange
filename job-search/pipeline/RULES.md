@@ -1888,3 +1888,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Otter.ai sits under "otter" and "otterai": gates.ALIAS now ties wk -> wolterskluwer and otterai -> otter. ("cadence" in the
   ledger is Cadence Solutions, not Cadence Design Systems: no alias.) Greenhouse h1224b read 470 boards in 100 min with no
   refusal (time limit); h1224c continues from board 1144 (HARVEST_GH_CONTINUE=1).
+- 2026-12-24 ~07:55Z: Greenhouse read 1,130 boards tonight (h1224b 470, h1224c 470, h1224d 100, h1224e 90) without a refusal until
+  07:42:32Z, ~20 min after the Collibra bot run (07:20-07:22Z, during a pause between stretches). Keep bot runs strictly between
+  rounds with 15+ min before the next stretch. boards-api paused to 08:42Z; next round after 09:39Z from board 1744. Fits tonight:
+  Collibra Director, Product Management, AI (submitted 07:22Z, exec resume; Wednesday PT total 31, 10 executive). LinkedIn guest
+  search li1224a (query 2, US remote, 07:49Z): 16 leads; 8 decided out (Walmart Data Ventures x2 - now aliased to Walmart, JLG
+  autonomy, Qualcomm PCIe, MITRE, BAE GPS, Magna ISP, DEXIS on-site PA); 8 sent to a resolver agent (BRIEF_20261224li.md).
