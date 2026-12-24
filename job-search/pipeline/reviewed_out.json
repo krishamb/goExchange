@@ -2948,8 +2948,8 @@
  "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Director--Thermal-Engineering_JR100685": {
   "company": "FormFactor",
   "title": "Director, Advanced Product Engineering",
-  "at": "2026-12-19T01:01:14Z",
-  "why": "hardware (thermal engineering)"
+  "at": "2026-12-24T15:50:56Z",
+  "why": "probe-card / semiconductor test hardware engineering (Workday wd1224x)"
  },
  "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/McLean-Virginia-US/Technical-Architect--Value-Platforms---Splunk--Remote-_2034538-1": {
   "company": "Cisco",
@@ -5418,16 +5418,16 @@
   "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area; pay max $114,000 under $180K (listed at Irvine, CA, United States)"
  },
  "https://jobs.jobvite.com/neogenomics/job/os5YAfwP": {
-  "company": "NeoGenomics Laboratories",
+  "company": "NeoGenomics",
   "title": "Senior Manager IT (DTS), Revenue Cycle Management Systems",
-  "at": "2026-12-24T02:00:56Z",
-  "why": "dicejv lane 12-24: corporate IT / business systems (revenue-cycle billing systems, IT department); posted 12-21, remote US"
+  "at": "2026-12-24T15:04:00Z",
+  "why": "corporate IT / business systems (Jobvite jv1224b)"
  },
  "https://jobs.jobvite.com/power-integrations/job/ozWfBfw5": {
   "company": "Power Integrations",
   "title": "Sr Staff Foundry Engineer",
-  "at": "2026-12-24T02:00:56Z",
-  "why": "dicejv lane 12-24: semiconductor foundry / process engineering (hardware); posted 12-17, San Jose, $220K max"
+  "at": "2026-12-24T15:04:00Z",
+  "why": "semiconductor foundry / hardware engineering (Jobvite jv1224b)"
  },
  "https://jobs.jobvite.com/tylertech/job/o4tTAfwK": {
   "company": "Tyler Technologies",
@@ -5878,5 +5878,17 @@
   "title": "Senior Data Engineer",
   "at": "2026-12-24T14:41:17Z",
   "why": "freelance developer marketplace (staffing / contract work)"
+ },
+ "https://jobs.jobvite.com/power-integrations/job/oySjAfw3": {
+  "company": "Power Integrations",
+  "title": "Principal System Engineer",
+  "at": "2026-12-24T15:04:00Z",
+  "why": "power-semiconductor systems (hardware) engineering (Jobvite jv1224b)"
+ },
+ "https://www.ycombinator.com/companies/onetext/jobs/xr0OnQ1-senior-ai-engineer": {
+  "company": "OneText",
+  "title": "Senior AI Engineer",
+  "at": "2026-12-24T16:00:53Z",
+  "why": "asks 3+ years ('Experience level: any'); pre-seed; $150-180K (yc1224b)"
  }
 }

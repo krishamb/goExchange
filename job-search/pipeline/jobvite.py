@@ -54,7 +54,8 @@ def xml_ok(m):
     return m.group(0) if (n in (9, 10, 13) or 0x20 <= n <= 0xD7FF or 0xE000 <= n <= 0xFFFD) else " "
 
 boards = json.load(open(BOARDS_P)); changed = False; posts = []; per = {}
-for b in boards:
+JV_START = int(os.environ.get("JV_START", "0"))   # 2026-12-24: resume after a refused pass (boards before this index are skipped)
+for b in boards[JV_START:]:
     if REFUSED: break
     slug = b["slug"]; cid = b.get("company_id")
     if not cid:

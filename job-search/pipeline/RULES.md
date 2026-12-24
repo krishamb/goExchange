@@ -1916,3 +1916,18 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (11:51Z, 14:19Z). 0 new. Paused to 15:19Z; next round after 16:16Z from board 301. 5:33 AM PT check-in: Corpay (payments) Senior
   Software Developer + Sr PM Airlines Crew Ops (remote) to Apply Myself - corpay.com answered 403 (paused 1 h); Arrow Solutions
   Enablement Architect (pre-sales) and Sigma Computing Finance Field CTO (Indeed alert; Sigma at the company limit, field / pre-sales) out.
+- 2026-12-24 ~16:00Z (Thursday morning PT):
+  * Jobvite: jobvite.py has JV_START=<board index> to resume after a refused pass. jv1224b (JV_START=33, JV_GAP=10) read the
+    remaining 25 boards with no refusal (10 s gaps work; 3.5 s drew a 429 at 03:57Z). Kept 3, all out by rule (Power
+    Integrations foundry + power-semiconductor systems = hardware; NeoGenomics Senior Manager IT = corporate IT).
+  * Workday leadership search wd1224x (WD_WORDS chief|vice president|vp|head of|director|distinguished, WD_GAP=5, 7 days,
+    company limit 2 applied, so 98 sites were skipped without requests): Workday answered 429 at cardlytics after 191 of
+    306 sites (~65 min). Kept 5: Ameriprise VP Forward Deployed Engineer (NY/Boston, to $333K, posted 12-17), Capital Group
+    Senior Manager AI Client Enablement Platform (NY/LA/Irvine, to $392K), Merative Director Technology Product Management
+    (remote US, to $247K), Vertex Director Tax Content & Regulatory Intelligence Technology (remote, to $205K; slug says Tax
+    Research - check), FormFactor Director (Livermore; probe-card hardware -> out). Resume the last 115 sites with
+    WD_RESUME=1 after the Workday bot run.
+  * Hourly 1224l/1224m: 0 new. Lemon.io (freelance marketplace) out. Workable answered "Too many requests for resources
+    that do not exist (404). Access is temporarily blocked" on a second widget read -> apply.workable.com paused 1 h.
+  * YC yc1224b: OneText Senior AI Engineer out (asks 3+ years, "experience level: any"). Oracle orc1224b: Marriott's
+    tenant (ejwl) answered 429 -> paused 24 h by oracle.py.
