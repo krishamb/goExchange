@@ -1873,3 +1873,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   moved to greenhouse_retired (their live boards are swept on Ashby: hightouch-inc, Superhuman, nightfall-ai). Ashby boards
   collinear-ai and climb-ai added (active US AI startups). www.finsmes.com answered 403 on robots.txt (paused 1 h). All six
   night lanes (alerts, ghnew, builtin, dicejv, vc, ashlev) found 0 new roles at companies under the 2-per-company limit.
+- 2026-12-24 ~03:57Z: new pipeline/jobvite.py sweep (Jobvite company XML feeds; 65 boards in jobvite_boards.json from the dicejv
+  lane). Each job is screened offline by harvest.py's own rules (HARVEST_FROM) and survivors become bot_hold rows for
+  tools/apply_jobvite.py. First run (jv1224a): 30 boards / 1,159 postings read, 0 kept (1,038 older than the window, 113 titles);
+  app.jobvite.com answered 429 after ~33 requests 3.5 s apart (paused 1 h). Default gap is now 8 s (JV_GAP); run it at most
+  twice a day, never right after a lane has read Jobvite.
