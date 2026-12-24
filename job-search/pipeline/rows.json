@@ -81240,7 +81240,8 @@
   "note": "Posted 2026-12-23 (ashby); Remote; not stated. Employer date 2026-12-23 (Ashby publishedAt 20:08Z, hourly sweep 1223q). Leads software engineering across Thyme Care's tech organization, reporting to the SVP of Product (peer of the Data and Security & IT leaders). Remote; no pay stated, so the VP $250K floor does not apply. Thyme Care: 3 earlier applications to different roles (Sr Manager Analytics Engineering, Senior Data PM, Senior PM). Source: hourly 1223q + vc lane 12-23.",
   "id": "035064e15335",
   "added": "2026-12-23T20:41:14Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-24T01:20:17Z applicant 2026-12-24: no more applications at companies already applied to twice (company limit 2)"
  },
  {
   "route": "apply_myself",
@@ -81349,7 +81350,8 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; pay not stated. Hourly sweep 1223r (Ashby, published 12-23). 7+ years; San Carlos hybrid 3 days a week; no pay stated Source: hourly 1223r.",
   "id": "7fbcacf053c0",
   "added": "2026-12-23T21:43:58Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-24T01:20:17Z applicant 2026-12-24: no more applications at companies already applied to twice (company limit 2)"
  },
  {
   "route": "one_click",
@@ -81433,7 +81435,8 @@
   "note": "Posted 2026-12-24 (ashby); location as posted; $217K \u2013 $294K \u2022 Offers Equity. SF hybrid, $217-294K; 3+ years managing engineers asked (hourly 1223u, published 12-24 00:33Z). Source: hourly 1223u.",
   "id": "0882bcb9ab96",
   "added": "2026-12-24T00:39:54Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-24T01:20:17Z applicant 2026-12-24: no more applications at companies already applied to twice (company limit 2)"
  },
  {
   "route": "one_click",
@@ -81457,7 +81460,8 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $240K \u2013 $325K \u2022 Offers Equity \u2022 Offers Bonus. SF, in person 3 days a week; $240-325K; 10+ years PM incl. 3+ years people management (hourly 1223u, published 12-23 23:44Z). Source: hourly 1223u.",
   "id": "1837aeaede72",
   "added": "2026-12-24T00:39:54Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-24T01:20:17Z applicant 2026-12-24: no more applications at companies already applied to twice (company limit 2)"
  },
  {
   "route": "one_click",
@@ -81481,6 +81485,7 @@
   "note": "Posted 2026-12-23 (greenhouse); location as posted; $200,000-$230,000. Greenhouse stretch h1223h (first published 12-23 15:22Z). NYC, no office-day count stated; $200-230K; 10+ years backend / distributed systems incl. 2+ years building AI products. Source: Greenhouse h1223h checkpoint 2.",
   "id": "70512fad0937",
   "added": "2026-12-24T01:16:03Z",
-  "sent": []
+  "sent": [],
+  "dropped": "2026-12-24T01:20:32Z applicant 2026-12-24: no more applications at companies already applied to twice (Courier Health: 2 prior); bot stopped at the security code, not submitted"
  }
 ]
