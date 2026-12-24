@@ -81033,7 +81033,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $220K \u2013 $350K \u2022 Offers Equity.  Source: hourly 1223m (Ashby): Ocrolus Sr PM SMB, Stuut AI x3.",
   "id": "e9b3ddd5ab72",
   "added": "2026-12-23T16:32:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 2 applied; slug alias fix)",
+  "dropped_at": "2026-12-24T08:07:21Z"
  },
  {
   "route": "apply_myself",

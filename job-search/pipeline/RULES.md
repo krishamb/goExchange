@@ -1901,3 +1901,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (Orlando hybrid, device company), Monolithic Power Systems (embedded firmware, on-site). gates.ALIAS ironcladhq -> ironclad:
   harvest.py gates Ashby rows by board slug, which missed the ledger's "Ironclad". startup.jobs, areti.io, ziprecruiter.com and
   soniresources.com (bot-verification page) refused the agent and are paused 1 h.
+- 2026-12-24 ~08:15Z: gates.ALIAS gained 45 hand-checked job-board slug -> ledger name pairs (hightouch-inc, stubhubinc,
+  fanaticsinc, machinifyinc, reflectionai, ...): harvest.py gates Ashby / Lever / Greenhouse rows by board slug, so a slug like
+  "stubhubinc" missed StubHub's interviewing block and the 2-per-company count. Ambiguous pairs were left alone (clearco vs
+  CLEAR, prosper-ai / prosperhealth vs Prosper, planet*, paradigm*, figureai vs Figure, lumaai vs Luma, latentlabs vs Latent,
+  paxoslabs vs Paxos, ...). Re-check of listed rows: 0 never / interviewing / rejected slips; 1 more row trimmed (Stuut MTS AI/ML).
