@@ -81754,5 +81754,17 @@
   "id": "92a27772d074",
   "added": "2026-12-24T07:18:49Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "linkedin",
+  "company": "Ospitek",
+  "title": "Principal Software Engineer",
+  "url": "https://www.linkedin.com/jobs/view/4504932016/",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (LinkedIn posting date: ~19:45Z per tonight's guest search li1224a, past-24-hour filter; LinkedIn id 4504932016 sits in the Dec 23 id range; ZipRecruiter's copy read 'Posted 15 hours ago' in search results) (linkedin); Remote (United States); candidates in Atlanta, GA or Dallas-Fort Worth, TX preferred (not required); $150,000 - $180,000. Ospitek Inc. (LinkedIn company 'Ospitek Inc.'): healthcare software for surgical facilities - real-time visibility into patient flow, clinical workflows and operational performance; the platform combines cloud software, IoT tracking, healthcare integrations, messaging and analytics (11-50 employees; Atlanta / Dallas / Cincinnati). Role: technical direction for the platform - architecture and technical leadership plus hands-on coding, production troubleshooting and mentoring; works closely with the VP of Product Engineering, product management and a distributed team. NO EMPLOYER CAREERS PAGE OR ATS FOUND: ospitek.com redirects to ospitek.net (Webflow site with no careers / jobs link; sitemap lists only home, leadership and video-library pages) and searches found no BambooHR / Workable / Rippling / JazzHR / Greenhouse / Lever / Ashby board, so this is a LinkedIn-native posting (mirrored on ZipRecruiter): apply on LinkedIn. The full description could not be read (LinkedIn not opened per the brief; ziprecruiter.com answered 403, paused 1 h), so years asked are unconfirmed - details above come from the ZipRecruiter copy as quoted in search results. Pay max $180K meets the $180K floor exactly. Software platform role, not device / firmware or clinical work. Skip it if LinkedIn shows 60+ applicants. Source: LinkedIn li1224a (United States, remote). Gate (GATES_NO_CAP=1): ok (no cap / level rule this run, 0 prior). Source: LinkedIn li1224a resolver (Ospitek).",
+  "id": "8c83d78122a9",
+  "added": "2026-12-24T08:05:44Z",
+  "sent": []
  }
 ]

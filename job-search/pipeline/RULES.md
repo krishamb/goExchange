@@ -1894,3 +1894,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Collibra Director, Product Management, AI (submitted 07:22Z, exec resume; Wednesday PT total 31, 10 executive). LinkedIn guest
   search li1224a (query 2, US remote, 07:49Z): 16 leads; 8 decided out (Walmart Data Ventures x2 - now aliased to Walmart, JLG
   autonomy, Qualcomm PCIe, MITRE, BAE GPS, Magna ISP, DEXIS on-site PA); 8 sent to a resolver agent (BRIEF_20261224li.md).
+- 2026-12-24 ~08:10Z (LinkedIn li1224a resolver, BRIEF_20261224li.md): 1 kept - Ospitek Principal Software Engineer (remote US,
+  $150-180K, LinkedIn-native: Ospitek has no careers page or ATS board) -> Apply Myself with the LinkedIn link (skip if 60+
+  applicants). Out: Alaska Airlines (Seattle hub, posted 11-09), Manhattan Associates (Atlanta on-site, posted 03-31; LinkedIn
+  re-date), Ironclad Principal Engineer (Ashby date 05-01; Ironclad at the limit), Aretiforce and Soni (staffing), Stryker
+  (Orlando hybrid, device company), Monolithic Power Systems (embedded firmware, on-site). gates.ALIAS ironcladhq -> ironclad:
+  harvest.py gates Ashby rows by board slug, which missed the ledger's "Ironclad". startup.jobs, areti.io, ziprecruiter.com and
+  soniresources.com (bot-verification page) refused the agent and are paused 1 h.

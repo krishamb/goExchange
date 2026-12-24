@@ -180,10 +180,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1797870003.6079423,
+  "until": 1798102561.3010092,
   "code": 403,
-  "at": "2026-12-21T15:20:03Z",
-  "note": "ashlev lane 20261221 (Monday daily): 403 on https://startup.jobs/robots.txt (one-hour pause)"
+  "at": "2026-12-24T07:56:01Z",
+  "note": "li lane 20261224li: 403 on a startup.jobs job page (one-hour pause)"
  },
  "careers.amperecomputing.com": {
   "until": 1798014922.9922507,
@@ -5073,5 +5073,23 @@
   "code": 200,
   "at": "2026-12-24T01:37:34Z",
   "note": "builtin lane 20261224n: /careers answered a bot-verification interstitial ('Please wait while your request is being verified'); not bypassed, host not used again (one-hour pause)"
+ },
+ "areti.io": {
+  "until": 1798102865.7520561,
+  "code": 403,
+  "at": "2026-12-24T08:01:05Z",
+  "note": "li lane 20261224li: 403 on https://areti.io/robots.txt (one-hour pause)"
+ },
+ "www.ziprecruiter.com": {
+  "until": 1798102906.2528808,
+  "code": 403,
+  "at": "2026-12-24T08:01:46Z",
+  "note": "li lane 20261224li: 403 on a ziprecruiter.com /Jobs/ search page (one-hour pause)"
+ },
+ "www.soniresources.com": {
+  "until": 1798103011.2075608,
+  "code": 200,
+  "at": "2026-12-24T08:03:31Z",
+  "note": "li lane 20261224li: /careers/ answered with a bot-verification interstitial ('Please wait while your request is being verified'); not bypassed (one-hour pause)"
  }
 }
