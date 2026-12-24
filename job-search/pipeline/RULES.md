@@ -1910,3 +1910,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   2,111-board rotation has been read since 03:37Z. Next stretch continues from board 76 (HARVEST_GH_CONTINUE=1: stopped by the time
   limit, no refusal). Overnight check-ins (00:33-02:33 PT): hourly sweeps 0 fits; Scopely Sr Director of Product (Jobicy re-date of
   a Nov 13 posting), INFICON (upstate NY instruments), TTEC Digital (CX consultancy) left out.
+- 2026-12-24 11:51:54Z: boards-api answered 429 after 128 boards of h1224g (76 -> 186); 0 kept. Paused to 12:51Z; next round
+  after 13:49Z from board 186. Overnight total since 03:37Z: ~1,850 Greenhouse boards read, one fit (Collibra, submitted).
