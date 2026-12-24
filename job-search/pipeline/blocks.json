@@ -5091,5 +5091,10 @@
   "code": 200,
   "at": "2026-12-24T08:03:31Z",
   "note": "li lane 20261224li: /careers/ answered with a bot-verification interstitial ('Please wait while your request is being verified'); not bypassed (one-hour pause)"
+ },
+ "www.corpay.com": {
+  "until": 1798123283.9306357,
+  "code": 403,
+  "at": "2026-12-24T13:41:23Z"
  }
 }
