@@ -81902,5 +81902,29 @@
   "id": "3082d9e427e7",
   "added": "2026-12-24T19:16:26Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "tally",
+  "company": "OneText",
+  "title": "Engineering Leader",
+  "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+  "apply_url": "https://tally.so/r/LD0a42",
+  "note": "Posted 2026-12-24 (employer's own posting: HN job story 'OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)' created 2026-12-24T07:01Z, linking the founders' gist, last edited 2026-12-24T18:30Z) (tally); Remote, anywhere with 4+ hours of overlap with US Pacific time (remote US fits); in person optional in the SF Bay Area; $150,000 - $200,000 + meaningful equity (stated; max clears the $180K floor). Not Ashby / Lever: OneText (YC W23; AI shopping / checkout agents over SMS, TypeScript / Node, tens of millions of webhooks and messages per hour) has no ATS board; the posting is a GitHub gist and applications go through a short Tally form (apply_url). Leads the engineering team (hire, mentor, review, priorities, architecture) and writes code; reports to the CEO; no algorithm interviews (CTO chat, CEO chat, paired build or paid take-home). No years stated; the posting offers no visa sponsorship. Company has 0 prior applications (gate ok); its YC 'Senior AI Engineer' was reviewed out on 12-24 (3+ years, $150-180K), a different role. Found via the HN Algolia job feed (1 job story since 12-23 19:00Z). [gate at build: ok (0 prior) | ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 20261224d.",
+  "id": "4967af2142b1",
+  "added": "2026-12-24T19:27:24Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "TriNet",
+  "title": "Lead Data Product Manager",
+  "url": "https://builtin.com/job/lead-data-product-manager/13948412",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (builtin); Remote (US) per Built In (also lists Atlanta / Dunwoody, GA); $108,700 - $217,375. Posted 2026-12-24 (Built In; remote flag on); HR / PEO company; data product management lead; pay up to $217K. TriNet's own job site (jobs.trinet.com) refused automated reading (403), so check on its posting there (search the title) that it is remote and dated Dec 17 or later. Source: hourly 1224q Built In. Source: hourly 1224q Built In.",
+  "id": "5ff7dcf2489c",
+  "added": "2026-12-24T19:41:16Z",
+  "sent": []
  }
 ]
