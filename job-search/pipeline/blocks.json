@@ -49,10 +49,9 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798057935.8343017,
-  "code": 429,
-  "at": "2026-12-23T19:32:15Z",
-  "note": "vc lane 20261223: 429 on https://apply.workable.com/api/v1/widget/accounts/anza-xyz?details=true (one-hour pause)"
+  "until": 1798126868.5999596,
+  "why": "2026-12-24 14:40Z: 'Too many requests for resources that do not exist (404). Access is temporarily blocked' on the AppGate widget read",
+  "at": "2026-12-24T14:41:08Z"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
