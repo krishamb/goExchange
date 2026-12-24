@@ -5423,11 +5423,13 @@
   "collibra": {
    "name": "Collibra",
    "dates": [
-    "2026-10-16"
+    "2026-10-16",
+    "2026-12-23"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Senior AI Engineer, Unstructured AI"
+    "Senior AI Engineer, Unstructured AI",
+    "Director, Product Management, AI"
    ],
    "status": "rejected 2026-10-18"
   },
