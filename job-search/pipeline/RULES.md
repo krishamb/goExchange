@@ -1962,3 +1962,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   OneText Engineering Leader, TriNet Lead Data PM (jobs.trinet.com 403) -> Apply Myself; Jazz -> Workday batch; TD Bank
   Workday tenant + NinjaTrader board added. Rejections today: Veeam (Senior Platform Engineer), Bluebeam (Staff SWE),
   Palmetto / palmettoclean (Senior Manager, Software Engineering), each role only.
+- 2026-12-24 ~23:05Z: Workday answered 429 on every read all day (15:50Z search; 16:48Z, 17:49Z, 20:49Z ameriprise wd5; 23:00Z
+  capgroup wd1), so the block is not per data center -> myworkdayjobs.com paused to 2026-12-25 15:00Z (7 AM PT). Ameriprise VP
+  FDE and Vertex Director (both posted Dec 17, leaving the 7-day window after Dec 24) moved to Apply Myself with notes (check
+  hybrid / check it is a technology role). Kohl's, Capital Group, Jazz stay in SC/wd_batch_1224_pending.json for the bot.
+  Greenhouse h1224k read 192 boards from board 780, refused 22:41:27Z, 0 new; next round after 00:38:37Z.

@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798142602.171819
+  "t": 1798152087.7909324
  },
  "remotive.com_last": {
   "at_ts": 1798137280.0154045
@@ -9,11 +9,11 @@
   "at_ts": 1798144404.4290087
  },
  "myworkdayjobs.com": {
-  "until": 1798153200,
+  "until": 1798210800,
   "code": 429,
-  "at": "2026-12-24T20:51:16Z",
-  "host": "ameriprise.wd5.myworkdayjobs.com",
-  "why": "429 at 15:50Z, 16:48Z, 17:49Z and 20:49Z (single reads right after each pause ended): paused to 23:00Z; next try one wd1 tenant first"
+  "at": "2026-12-24T23:01:50Z",
+  "host": "capgroup.wd1.myworkdayjobs.com",
+  "why": "429 on every read since 15:50Z Dec 24 (wd5 and wd1 tenants): paused to 2026-12-25 15:00Z"
  },
  "www.linkedin.com": {
   "until": 1797665602.7641113,
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798146201.9169197,
+  "until": 1798155687.397238,
   "code": 429,
-  "at": "2026-12-24T20:03:21Z"
+  "at": "2026-12-24T22:41:27Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1653,10 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 780,
-  "read": 117,
+  "i": 956,
+  "read": 192,
   "of": 2112,
-  "at": "2026-12-24T20:03:22Z"
+  "at": "2026-12-24T22:41:27Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1825,10 +1825,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 79,
+  "i": 13,
   "read": 20,
   "of": 86,
-  "at": "2026-12-24T20:03:22Z"
+  "at": "2026-12-24T22:41:27Z"
  },
  "app.jobvite.com": {
   "until": 1798088277.3955133,
