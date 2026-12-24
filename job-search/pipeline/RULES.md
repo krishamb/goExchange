@@ -1912,3 +1912,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   a Nov 13 posting), INFICON (upstate NY instruments), TTEC Digital (CX consultancy) left out.
 - 2026-12-24 11:51:54Z: boards-api answered 429 after 128 boards of h1224g (76 -> 186); 0 kept. Paused to 12:51Z; next round
   after 13:49Z from board 186. Overnight total since 03:37Z: ~1,850 Greenhouse boards read, one fit (Collibra, submitted).
+- 2026-12-24 14:19:30Z: boards-api answered 429 after 131 boards of h1224h (186 -> 301), the second refusal at ~130 boards today
+  (11:51Z, 14:19Z). 0 new. Paused to 15:19Z; next round after 16:16Z from board 301. 5:33 AM PT check-in: Corpay (payments) Senior
+  Software Developer + Sr PM Airlines Crew Ops (remote) to Apply Myself - corpay.com answered 403 (paused 1 h); Arrow Solutions
+  Enablement Architect (pre-sales) and Sigma Computing Finance Field CTO (Indeed alert; Sigma at the company limit, field / pre-sales) out.
