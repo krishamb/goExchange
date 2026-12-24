@@ -1868,3 +1868,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   went to Apply Myself undated, with a check-by-hand note. harvest.py now treats "all-remote team / company" as a remote phrase
   (Bitwarden false negative). Lane screens must call harvest.NO_hit(), not the bare NO regex, so data-science leadership
   titles are not dropped (the 12-19..12-23 vc lanes did; a re-screen of those 180 reads found nothing new).
+- 2026-12-24 ~02:21Z (ashlev lane, BRIEF_20261224n): 0 new roles (33 left out, recorded in reviewed_out). The only screen pass,
+  Upscale AI FDE Staff Engineer, is data-center networking hardware (out). Greenhouse tokens hightouch, grammarly and nightfall
+  moved to greenhouse_retired (their live boards are swept on Ashby: hightouch-inc, Superhuman, nightfall-ai). Ashby boards
+  collinear-ai and climb-ai added (active US AI startups). www.finsmes.com answered 403 on robots.txt (paused 1 h). All six
+  night lanes (alerts, ghnew, builtin, dicejv, vc, ashlev) found 0 new roles at companies under the 2-per-company limit.

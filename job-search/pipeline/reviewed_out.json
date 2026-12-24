@@ -5512,5 +5512,203 @@
   "title": "11 engineering / product titles",
   "at": "2026-12-24T02:03:41Z",
   "why": "vc lane 12-24: employer dates 2026-08-07 .. 12-08 (before the window); see other_boards"
+ },
+ "https://jobs.ashbyhq.com/cloaked/463c9b59-286f-4d65-a9bc-d396014ffa62": {
+  "company": "cloaked",
+  "title": "Staff Design Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: design engineering (design / front-end roles out)"
+ },
+ "https://jobs.ashbyhq.com/Preference-Model/abd8ec1e-9c30-404a-9045-b6114b508507": {
+  "company": "Preference-Model",
+  "title": "Member of Technical Staff - Research Engineer, Evals & RL Environments",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: research-engineer MTS (research ICs out)"
+ },
+ "https://jobs.ashbyhq.com/legora/e30a83fd-f911-4564-bbfa-68c98c68d08f": {
+  "company": "legora",
+  "title": "(Senior OR Staff) Detection & Response Engineer ",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: security operations / detection & response (security-only out)"
+ },
+ "https://jobs.ashbyhq.com/mandl/40223ad0-0675-465a-a786-f5eee8f89ec4": {
+  "company": "mandl",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled title; posting states no pay and no years (unleveled needs pay max >= $200K / Bay >= $180K or 5-6+ years)"
+ },
+ "https://jobs.ashbyhq.com/simpleclosure/6e189d6c-6436-4a28-822b-40265f4d5d6f": {
+  "company": "simpleclosure",
+  "title": "Forward Deployed Engineer, AI Data",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled title; no pay or years stated"
+ },
+ "https://jobs.ashbyhq.com/daisy-inc/27f288a7-a444-49a7-bc74-d02812bb739b": {
+  "company": "daisy-inc",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled title; no pay or years stated"
+ },
+ "https://jobs.ashbyhq.com/Arcfront/25286846-e36f-436c-ac7b-8c2709d87e45": {
+  "company": "Arcfront",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled title; no pay or years stated"
+ },
+ "https://jobs.ashbyhq.com/nowadays/59e6f83e-e0e2-4d03-a2f7-fbf5276cccef": {
+  "company": "nowadays",
+  "title": "Forward Deployed Engineer (Enterprise)",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled; pay $130K-$170K below the $180K floor"
+ },
+ "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd": {
+  "company": "parambil",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: unleveled; NYC in person 5 days a week (Parambil, RULES 12-22); pay max $180K"
+ },
+ "https://jobs.lever.co/redoxengine/01cf09b5-fb5e-43af-8b92-8fa0988be800": {
+  "company": "redoxengine",
+  "title": "Staff Security Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: security engineering (security-only out)"
+ },
+ "https://jobs.ashbyhq.com/apollo-graphql/ef31be52-3c71-46c2-bfad-1e900864dc1e": {
+  "company": "apollo-graphql",
+  "title": "Staff Security Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: security engineering (security-only out)"
+ },
+ "https://jobs.lever.co/everlywell/71e199c1-c9be-4738-bc73-8bc63cc8c476": {
+  "company": "everlywell",
+  "title": "Director of Security Engineering",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: security engineering leadership (security-only out)"
+ },
+ "https://jobs.ashbyhq.com/halluminate/cb25d12d-5467-4c35-b542-9d37702757a2": {
+  "company": "halluminate",
+  "title": "Member of Technical Staff - Security Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: security engineering MTS (security-only out)"
+ },
+ "https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c": {
+  "company": "lovable",
+  "title": "Solutions Architect",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: solutions architect (customer-facing out)"
+ },
+ "https://jobs.ashbyhq.com/WRITER/ba0463b1-b8ea-4e81-9d74-dce23db94e35": {
+  "company": "writer",
+  "title": "Senior solutions architect (West)",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: solutions architect (customer-facing out)"
+ },
+ "https://jobs.lever.co/quantum-health/4e59215d-0c9d-49e4-8767-62dcd9af5153": {
+  "company": "quantum-health",
+  "title": "Product Manager, Provider Cost & Quality",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: asks 4+ years of PM experience (under the 5-year floor); posting reads Dublin OH-based"
+ },
+ "https://jobs.ashbyhq.com/uforce/b7555f23-1b30-409a-bda9-c3d5666a905c": {
+  "company": "uforce",
+  "title": "Forward Deployed Engineer, US",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: FDE, US hybrid in Virginia (on-site / hybrid outside NY / NJ / Bay Area)"
+ },
+ "https://jobs.ashbyhq.com/flowengineering/b162b432-9e52-4e05-a6c5-088589d18c0c": {
+  "company": "flowengineering",
+  "title": "Solutions Architect ",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: solutions architect, Boston (customer-facing)"
+ },
+ "https://jobs.ashbyhq.com/skylo/ea9cad8f-2f93-46d3-9feb-547129f62a7c": {
+  "company": "skylo",
+  "title": "Solutions Architect, Skylo Government Systems",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: solutions architect, government systems (customer-facing)"
+ },
+ "https://jobs.ashbyhq.com/sovra/26f88d28-a8f2-410a-bcfd-205a74dc9c3a": {
+  "company": "sovra",
+  "title": "Solution Architect",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: solution architect (customer-facing)"
+ },
+ "https://jobs.lever.co/upscale-ai/a5c183cb-6020-4511-a251-b336cc4c3599": {
+  "company": "Upscale AI",
+  "title": "FDE Staff Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: kept by harvest rules, left out on reading: data-center switch ASIC / optics / RMA networking work (hardware / networking out); Santa Clara on-site, $184K-$198K, posted 12-22"
+ },
+ "https://jobs.ashbyhq.com/chiefai/982a422c-42a3-45a5-9e26-ae339113f40e": {
+  "company": "Chief AI",
+  "title": "Head of Engineering",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: posting closed (hosted page 404; board API 404)"
+ },
+ "https://jobs.ashbyhq.com/superduper/5520c82c-ad51-41e5-9be0-bde4f3a37e87": {
+  "company": "Superduper",
+  "title": "Full-Stack Blockchain Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: posting closed (hosted page 404)"
+ },
+ "https://jobs.ashbyhq.com/collinear-ai/6185b2f9-54fb-4bb6-a286-ce6e79db3cb8": {
+  "company": "Collinear AI",
+  "title": "MTS - Research (Offensive Security)",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: research / security and design roles (out by type)"
+ },
+ "https://jobs.ashbyhq.com/collinear-ai/f98fc275-65eb-4517-bce9-e548ca40ece3": {
+  "company": "Collinear AI",
+  "title": "Member of Design Staff",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: research / security and design roles (out by type)"
+ },
+ "https://jobs.ashbyhq.com/climb-ai/3fd962e6-ba48-4e8a-8ff5-37616a3fab32": {
+  "company": "Climb AI",
+  "title": "Solution Architect",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: customer-facing solution architect"
+ },
+ "https://jobs.ashbyhq.com/Netspend-Careers-Page/c1c2481f-4461-474e-a66a-1796915e8c74": {
+  "company": "Netspend",
+  "title": "Director, Platform Engineering",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: India (Noida) hybrid; Netspend's US postings in the window are Austin TX growth / marketing"
+ },
+ "https://jobs.ashbyhq.com/Netspend-Careers-Page/200b6785-e85a-4258-b1ac-528cc0efa56e": {
+  "company": "Netspend",
+  "title": "Software Engineer Lead - Backend Modernization",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: India (Noida) hybrid; Netspend's US postings in the window are Austin TX growth / marketing"
+ },
+ "https://jobs.ashbyhq.com/lemfi/8feb4676-5a31-477f-bb50-f3001f86e074": {
+  "company": "LemFi",
+  "title": "Staff Engineer - Credit",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: India remote"
+ },
+ "https://jobs.ashbyhq.com/hived": {
+  "company": "Hived",
+  "title": "(no engineering roles: Transport Manager NY, Director of Central Finance London)",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: seen in tonight's vc lane Getro data; no engineering / product role, board not read"
+ },
+ "https://jobs.lever.co/forbrightbank/76058d6a-dc2e-4f39-a179-1ecca0cc61e4": {
+  "company": "Forbright Bank",
+  "title": "Senior Cloud Resilience Engineer",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: pay max $170K below the $180K floor; reliability / resilience (SRE-type) role"
+ },
+ "https://jobs.lever.co/upscale-ai/7a5a1d4a-adfc-443c-929e-eca1e7b7aa66": {
+  "company": "Upscale AI",
+  "title": "Senior Principal CAD Engineer - SerDes AMS Design Environment",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: chip design / EDA CAD infrastructure (chip-company rule: EDA / CAD out)"
+ },
+ "https://jobs.lever.co/brillio-2/99fcaaa7-2171-4ddb-bed7-fcaf5cdf8c8c": {
+  "company": "Brillio",
+  "title": "Senior Architect, Network - R01575088",
+  "at": "2026-12-24T02:20:42Z",
+  "why": "ashlev lane 12-24: IT consulting delivery, network architect, NYC on-site at $84K-$106K"
  }
 }

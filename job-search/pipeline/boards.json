@@ -142,7 +142,6 @@
 "heygen",
 "hiddenlayer",
 "highnote",
-"hightouch",
 "honehealth",
 "honeycomb",
 "hootsuite",
@@ -1870,7 +1869,6 @@
 "firmpilotailawfirmmarketing",
 "brandwatch",
 "apartmentiq",
-"grammarly",
 "fetchrewards",
 "cerebral",
 "flipboard",
@@ -1921,7 +1919,6 @@
 "jfrog",
 "coveoen",
 "catonetworks",
-"nightfall",
 "tpgcareers",
 "mangroup",
 "xtxmarketstechnologies",
@@ -4682,7 +4679,9 @@
 "whatnot",
 "sainapse",
 "titan-ai",
-"findanomaly"
+"findanomaly",
+"collinear-ai",
+"climb-ai"
 ],
 "lever": [
 "1inch",
@@ -5275,6 +5274,9 @@
 "thirtymadison",
 "dnsfilter",
 "collectivei",
-"vultronai"
+"vultronai",
+"hightouch",
+"grammarly",
+"nightfall"
 ]
 }
