@@ -1848,3 +1848,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "comfortable with the salary / within this range" rule: the applicant's floor is a stated max >= $180K, "180K is fine").
   tools/apply.py now matches "compensation parameters / range / details align with your ..." too. Only for roles whose
   stated max clears the $180K floor (the gates already drop the rest).
+- 2026-12-24 01:17Z (applicant): "Do not keep applying to same companies over and over again. These are new jobs" (with
+  "This time of year there would be lots of jobs posted for 2027 hiring ... sweep ... apply automatically ... across
+  separate several agents"). -> gates.LIMIT_PER_COMPANY 10 -> 2 (applied + listed, all time); bots launch with
+  MAX_PER_COMPANY=2; lanes put companies with no prior application first. Courier Health Staff AI Engineer (3rd
+  application there) was not submitted (stopped at its security code).

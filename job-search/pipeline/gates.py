@@ -11,7 +11,8 @@ import json, os, re, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 JS = os.path.dirname(HERE)
 CAP = 3
-LIMIT_PER_COMPANY = int(os.environ.get("GATES_LIMIT", "10"))   # 2026-12-19: applied + listed roles per company (applicant: 10 per company)
+LIMIT_PER_COMPANY = int(os.environ.get("GATES_LIMIT", "2"))   # 2026-12-24 01:17Z applicant: "Do not keep applying to same companies over and over again.
+# These are new jobs" -> at most 2 roles per company (applied + listed, all time); was 10 since 2026-12-19. Companies never applied to come first.
 QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
