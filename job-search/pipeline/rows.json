@@ -81792,5 +81792,55 @@
   "id": "f60f6b7c66a2",
   "added": "2026-12-24T13:41:24Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "IDT",
+  "title": "Senior Product Manager, Fraud \u2013 BOSS Money (US)",
+  "url": "https://builtin.com/job/senior-product-manager-fraud-boss-money-us/13942294",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (builtin); Remote (US); pay not stated. Posted 2026-12-24 (Built In); remote US (Built In remote flag; also lists Newark / West New York NJ, Ohio); pay not stated; fintech (BOSS Money international money transfer) fraud-prevention product roadmap. Source: hourly 1224n Built In. Source: hourly 1224n Built In.",
+  "id": "0762649a3995",
+  "added": "2026-12-24T16:40:49Z",
+  "sent": [],
+  "dropped": "pay $140K-$150K on IDT's own Lever posting (under the $180K floor); hybrid Newark NJ (Lever 9614dcb9)",
+  "dropped_at": "2026-12-24T16:41:52Z"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Kohl's",
+  "title": "Full Stack Senior Software Engineer",
+  "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Full-Stack-Senior-Software-Engineer_R523337-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (workday); Remote (US); up to $190,400. Posted 2026-12-24 (Dice, Direct Hire); 100% remote; $114.0K-$190.4K; asks 5 years (labor-certification style text, #LI-DNP); Workday (bot). Dice listing: https://www.dice.com/job-detail/6def4451-32b0-41fa-9cf0-8b84ceb13e83 Source: Dice dice1224b.",
+  "id": "c925d8896541",
+  "added": "2026-12-24T16:55:16Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Slate Technologies",
+  "title": "Senior AI Architect",
+  "url": "https://slatetechnologies.applytojob.com/apply/2VewcP7obA/Senior-AI-Architect",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (jazzhr); SF Bay Area preferred; remote US considered; pay not stated. Posted 2026-12-24 (Built In SF); hands-on Senior AI Architect reporting to the CTO (construction / built-world AI); 7+ years incl. 3+ shipping production AI/ML; pay not stated. JazzHR form has a reCAPTCHA and a required cover letter, so no bot. Source: hourly 1224o Built In. Source: hourly 1224o Built In. | 2026-12-24: kept on Apply Myself (the JazzHR form shows a reCAPTCHA; the bot never solves one).",
+  "id": "ca242db28f82",
+  "added": "2026-12-24T17:40:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "builtin",
+  "company": "Upwind Security",
+  "title": "Senior Backend Software Engineer",
+  "url": "https://builtin.com/job/senior-backend-software-engineer/13943635",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (builtin); Remote (US) per Built In; pay not stated. Posted 2026-12-24 (Built In; remote, USA); cloud-security company, backend engineering (Java / C# / Python / Go); 6+ years; pay not stated. Upwind's careers site refused automated reading (429), so the employer link is unknown: apply from Built In (check the role is US-based; Upwind's other engineering roles sit in Israel). Source: hourly 1224o Built In. Source: hourly 1224o Built In.",
+  "id": "1c2b2b1857c0",
+  "added": "2026-12-24T17:40:50Z",
+  "sent": []
  }
 ]

@@ -23127,7 +23127,8 @@
    "status": "rejected 2026-12-11 (Technical Lead Manager, Forward Deployed Engineering): Veeam email 11:19 AM PT, not moving forward | 2026-12-16 9:15 AM PT: rejected (Staff Software Engineer, Graph & Graph APIs): email | 2026-12-16 9:45 AM PT: rejected (Staff Software Engineer, Connectors (DPSM)): email; rejected 2026-12-17 (Senior Software Engineer, Connector Framework)",
    "rejected_roles": [
     "Staff Software Engineer, Graph & Graph APIs",
-    "Staff Software Engineer, Connectors (DPSM)"
+    "Staff Software Engineer, Connectors (DPSM)",
+    "Senior Platform Engineer"
    ]
   },
   "veeamsoftware": {
