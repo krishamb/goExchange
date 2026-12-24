@@ -5308,5 +5308,191 @@
   "title": "Engineering Manager - TestRail",
   "at": "2026-12-24T01:53:54Z",
   "why": "builtin lane 12-24: gate: company limit (0 applied + 2 listed; 2 per company) - Sembi Senior AI Architect and Lead Software Engineer - TestRail are already listed; employer page undated (Working Nomads says 'Posted 1 week ago')"
+ },
+ "https://www.dice.com/job-detail/e2ff868a-04ef-4e12-9084-f5f7be6ec6ae": {
+  "company": "CACI International, Inc.",
+  "title": "Platform Infrastructure Lead",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: CACI: federal / clearance text on the posting; max $189.6K; infrastructure (DevOps-type) lead"
+ },
+ "https://www.dice.com/job-detail/818cdfb8-ae5c-41dd-a3f7-b8ff183d1f3a": {
+  "company": "CACI International, Inc.",
+  "title": "Lead Tenable Engineer, Engineering Resolution",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: CACI: Tenable vulnerability-tool engineer (security-only), federal / clearance"
+ },
+ "https://www.dice.com/job-detail/2c0e02df-8d52-4d2e-ace4-ee9a08d45293": {
+  "company": "CACI International, Inc.",
+  "title": "Azure API Senior Developer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: CACI: federal / clearance text on the posting"
+ },
+ "https://www.dice.com/job-detail/2fdd76f4-97b2-4269-a9c2-62ac80d36307": {
+  "company": "Stanley David and Associates",
+  "title": "OpenShift Platform Architect/Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Stanley David and Associates is a staffing firm (judged staffing by the 12-23 Dice lane too)"
+ },
+ "https://www.dice.com/job-detail/ac1c71b1-7e42-4e15-95c0-2a93f484e3ec": {
+  "company": "Parsons Services Company",
+  "title": "Lead Software Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Parsons: federal / clearance text on the posting"
+ },
+ "https://www.dice.com/job-detail/65dd3d97-fe6a-45d4-b6ce-fd664c21030c": {
+  "company": "Brightspeed",
+  "title": "Senior Engineer, Permitting and Joint Use",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Brightspeed: telecom outside-plant permitting / joint-use engineer (not software)"
+ },
+ "https://www.dice.com/job-detail/1cf137af-ce67-4f30-8131-9e64251193a0": {
+  "company": "Micron Technology, Inc.",
+  "title": "Director, ITP AI Development Infrastructure & Data Governance",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Micron: company limit (1 applied + 2 listed; 2 per company); also on-site San Jose, ITP (IT) org"
+ },
+ "https://www.dice.com/job-detail/3b4b6a51-0d38-4bfd-be91-d6a77eaf8437": {
+  "company": "Orion Business Innovations Careers",
+  "title": "Principal Data Architect – Databricks, Microsoft Fabric & AI",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Orion Business Innovations (Orion Innovation) is an IT consulting / services firm (consulting delivery); NY/NJ, $160-190K"
+ },
+ "https://www.dice.com/job-detail/faa8affa-4310-41ef-a503-f04b6922d8ba": {
+  "company": "City of New York",
+  "title": "Senior Product Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: City of New York: $150,000 stated (under the $180K floor), government"
+ },
+ "https://www.dice.com/job-detail/7d033083-3f60-40ba-bbe3-ed678866b020": {
+  "company": "Dar Group",
+  "title": "Senior Resident Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: Dar Group: civil / construction resident engineer (not software)"
+ },
+ "https://www.dice.com/job-detail/4451a9b7-9367-4e7c-87b8-39cc9f08e78c": {
+  "company": "Jonas Software",
+  "title": "Director of Engineering",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: pay max $140K (under the $180K floor)"
+ },
+ "https://www.dice.com/job-detail/67278dc8-495e-4e46-ac18-a8209b698173": {
+  "company": "Walmart Inc.",
+  "title": "Senior Director, Technology Operations, Marketplace",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: company limit (10 applied + 3 listed; 2 per company); technology operations (SRE-type)"
+ },
+ "https://www.dice.com/job-detail/817caf29-b09a-417e-bc8f-30ed0999f8fb": {
+  "company": "WorldQuant",
+  "title": "Senior Machine Learning Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: New York IC role at a financial firm (asset manager): NY/NJ only for leadership titles at financial firms"
+ },
+ "https://www.dice.com/job-detail/8b277581-3ba6-4d79-b5d1-131ca04565b7": {
+  "company": "Deutsche Bank",
+  "title": "Quantitative Trading Engineer (Java) - Vice President",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: bank VP individual-contributor title in New York (not leadership)"
+ },
+ "https://www.dice.com/job-detail/36f04cec-7c5b-4e61-b206-0f0fc314a7dc": {
+  "company": "Booking Holdings, Inc.",
+  "title": "Senior Director Architecture Enterprise Applications & Financial Systems",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: already queued / listed (gate: same role); enterprise applications / financial systems architecture (corporate IT / business systems), NY"
+ },
+ "https://www.dice.com/job-detail/2401ebee-6b43-4117-8513-4382035fafc3": {
+  "company": "S&P Global",
+  "title": "Lead AI/ML Engineer (hybrid 2 times a week NYC office)",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: already queued for the main session's Workday bot (BRIEF_20261223 'S&P Global Lead AI/ML')"
+ },
+ "https://jobs.jobvite.com/imagine-learning/job/ooCcBfwx": {
+  "company": "Imagine Learning",
+  "title": "Vice President, Product Management, STEM",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area and New York; gate: same role already applied; dup: already in vc_20261219f_lists.json () (listed at United States)"
+ },
+ "https://jobs.jobvite.com/loandepot/job/oWV3Afwe": {
+  "company": "loanDepot",
+  "title": "Sr Technical Accountant",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area; pay max $114,000 under $180K (listed at Irvine, CA, United States)"
+ },
+ "https://jobs.jobvite.com/neogenomics/job/os5YAfwP": {
+  "company": "NeoGenomics Laboratories",
+  "title": "Senior Manager IT (DTS), Revenue Cycle Management Systems",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: corporate IT / business systems (revenue-cycle billing systems, IT department); posted 12-21, remote US"
+ },
+ "https://jobs.jobvite.com/power-integrations/job/ozWfBfw5": {
+  "company": "Power Integrations",
+  "title": "Sr Staff Foundry Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: semiconductor foundry / process engineering (hardware); posted 12-17, San Jose, $220K max"
+ },
+ "https://jobs.jobvite.com/tylertech/job/o4tTAfwK": {
+  "company": "Tyler Technologies",
+  "title": "Vice President, Engineering",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area; dup: same role in builtin_20261219g_side.json: Vice President, Engineering () (listed at Overland Park, KS, United States, Troy, MI, United States)"
+ },
+ "https://jobs.jobvite.com/tylertech/job/o7peBfw5": {
+  "company": "Tyler Technologies",
+  "title": "Platform Product Manager, Payments",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area (listed at Denver, CO, United States, Overland Park, KS, United States, Troy, MI, United States)"
+ },
+ "https://jobs.jobvite.com/tylertech/job/o1haBfwN": {
+  "company": "Tyler Technologies",
+  "title": "Senior Product Manager",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area (listed at Overland Park, KS, United States)"
+ },
+ "https://jobs.jobvite.com/tylertech/job/ouwdBfwy": {
+  "company": "Tyler Technologies",
+  "title": "Lead Software Engineer, Payments",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area (listed at Overland Park, KS, United States, Troy, MI, United States)"
+ },
+ "https://jobs.jobvite.com/tylertech/job/oTJ2AfwY": {
+  "company": "Tyler Technologies",
+  "title": "Lead Technical Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: location: on-site / hybrid outside the Bay Area; clearance / federal (listed at Lansing, MI, United States, Overland Park, KS, United States, Plano, TX, United States, Troy, MI, United States, Yarmouth, ME, United States)"
+ },
+ "https://jobs.jobvite.com/thepashagroup/job/oJV3Afw1": {
+  "company": "The Pasha Group",
+  "title": "Director, Product Solutions",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: corporate IT: enterprise applications / ERP under the CIO (Information Technology dept), San Rafael CA, $200-240K; the job page carries no posting date (undated)"
+ },
+ "https://jobs.jobvite.com/metropolitantransportationauthority/job/oZvaBfwZ": {
+  "company": "Metropolitan Transportation Authority (Metro-North)",
+  "title": "Assistant Director Software - CTC Systems",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: pay $110,589-$138,236 (under the floor); railroad control-systems role, telework 1 day a week; no posting date on the page"
+ },
+ "https://jobs.jobvite.com/legalzoom": {
+  "company": "LegalZoom",
+  "title": "Head of Product, Business Manager",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: employer feed date 2026-12-07 (before 2026-12-17); Austin / Los Angeles / Mountain View"
+ },
+ "https://jobs.jobvite.com/shutterfly/jobs": {
+  "company": "Shutterfly",
+  "title": "Senior Principal Software Engineer",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: employer feed date 2026-12-08 (before 2026-12-17; remote US listing among office cities); a second copy dated 2026-11-02"
+ },
+ "https://jobs.jobvite.com/simaai/jobs?nl=1&fr=true": {
+  "company": "SiMa.ai (SiMa Technologies)",
+  "title": "Principal DFT Engineer; Principal Engineer, MLSoC - Emulation; MTS - Robotics and Physical AI; Sr. UAV Autonomy Engineer; Technical Director, Packaging Engineering",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: chip design / hardware / robotics / autonomy roles (out by role type); job pages redirect to sima.ai (not read)"
+ },
+ "https://jobs.jobvite.com/power-integrations/jobs": {
+  "company": "Power Integrations",
+  "title": "Enterprise AI Architect (Forward Deployed)",
+  "at": "2026-12-24T02:00:56Z",
+  "why": "dicejv lane 12-24: posted 2026-12-01 (before 2026-12-17)"
  }
 }

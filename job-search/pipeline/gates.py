@@ -24,6 +24,8 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
          "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
+         "splunk": "cisco",   # 2026-12-24 (dicejv lane): Splunk is part of Cisco - one company for the 2-per-company limit
+         "ign": "ziffdavis", "ookla": "ziffdavis", "humblebundle": "ziffdavis", "retailmenot": "ziffdavis", "ziffdavisshopping": "ziffdavis",   # 2026-12-24: Ziff Davis brands share one Jobvite company
          "thomsonreutersus": "thomsonreuters",   # 2026-12-22 (dice lane): Dice names the company "Thomson Reuters U.S. Inc."
          "kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "echo" now names the company Kaon (Echo Neurotechnologies)
          "slashslash": "slash", "nicesystems": "nice", "niceltd": "nice", "hpdevelopmentlp": "hp", "hpinc": "hp",   # 2026-12-08: Dice company names (dice lane)
