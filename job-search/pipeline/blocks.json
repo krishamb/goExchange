@@ -205,10 +205,10 @@
   "note": "AWS WAF JavaScript challenge (bot check, HTTP 202) on the home page to the lists3 lane agent (one request; www.dnotitia.com redirects to us.dnotitia.com); not solved, host paused 24 h"
  },
  "www.startuphub.ai": {
-  "until": 1797712491.72175,
+  "until": 1798080648.9232779,
   "code": 403,
-  "at": "2026-12-19T19:34:51Z",
-  "note": "ashlev lane 20261219g: 403 on https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026.md (one-hour pause)"
+  "at": "2026-12-24T01:50:48Z",
+  "note": "ghnew lane 20261224n: 403 on https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-16-2026.md (one-hour pause)"
  },
  "vcbeast.com": {
   "until": 1798079218.0808315,

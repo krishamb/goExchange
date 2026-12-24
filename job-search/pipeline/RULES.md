@@ -1853,3 +1853,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   separate several agents"). -> gates.LIMIT_PER_COMPANY 10 -> 2 (applied + listed, all time); bots launch with
   MAX_PER_COMPANY=2; lanes put companies with no prior application first. Courier Health Staff AI Engineer (3rd
   application there) was not submitted (stopped at its security code).
+- 2026-12-24 01:40Z: the Greenhouse round h1223h was refused (boards-api 429) ~17 s after a lane read six
+  job-boards.greenhouse.io pages; RULES 12-18 already suspected job-boards pages share boards-api's allowance. Lanes
+  must not read job-boards.greenhouse.io pages while a Greenhouse round runs (confirm Greenhouse finds between rounds,
+  or leave the confirmation to the main session's next round).

@@ -4990,5 +4990,323 @@
   "title": "Senior / Staff Structural Engineer",
   "at": "2026-12-24T01:44:39Z",
   "why": "structural / mechanical hardware engineering (Greenhouse h1223h)"
+ },
+ "https://job-boards.greenhouse.io/cognitiv/jobs/4567157009": {
+  "company": "Cognitiv",
+  "title": "ML Infrastructure Engineer, Feature Platform (AdTech)",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: asks 1-3 years ('someone early in their career'): junior (San Mateo hybrid 3 days, $185K-$215K)"
+ },
+ "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009": {
+  "company": "Cognitiv",
+  "title": "Software Engineer, ML Infrastructure (New Grad 2027)",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: new grad"
+ },
+ "https://job-boards.greenhouse.io/polyphron/jobs/4555612009": {
+  "company": "Polyphron",
+  "title": "Bioprocess Engineer and Scale-Up",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: manufacturing / bioprocess; before 12-17"
+ },
+ "https://job-boards.greenhouse.io/storyblocks/jobs/8511672": {
+  "company": "Storyblocks",
+  "title": "Account Executive",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: sales"
+ },
+ "https://job-boards.greenhouse.io/8451/jobs/8971208002": {
+  "company": "84.51°",
+  "title": "Lead AI/ML Engineer (P4023)",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: Cincinnati / Chicago on-site, not remote (board 8451 not in boards.json)"
+ },
+ "https://job-boards.greenhouse.io/gotion/jobs/8990932002": {
+  "company": "Gotion",
+  "title": "Senior Energy Storage Engineer",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: Manteno, Illinois; hardware / energy storage"
+ },
+ "https://job-boards.greenhouse.io/thetradedesk/jobs/5331574007; https://job-boards.greenhouse.io/thetradedesk/jobs/4891272007; https://job-boards.greenhouse.io/thetradedesk/jobs/5301897007": {
+  "company": "The Trade Desk",
+  "title": "GM Business Development (Retail); Senior GTM Enablement Director; Senior Director, Client Services",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: business development / GTM / client services"
+ },
+ "https://thinkofus.org/who-we-are/careers/job-position?gh_jid=4736190006": {
+  "company": "Think of Us",
+  "title": "Technology Product Manager",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: Washington, DC hybrid (3 office days)"
+ },
+ "https://wing.com/careers/8961223002?gh_jid=8961223002": {
+  "company": "Wing",
+  "title": "Staff Machine Learning Engineer, Autonomous Systems",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: drone autonomy (robotics line); company already at 2 applications"
+ },
+ "(t.me/s/web3hiring post, 2026-12-18; no link)": {
+  "company": "dtcpay",
+  "title": "Senior Product Manager",
+  "at": "2026-12-24T01:53:29Z",
+  "why": "ghnew lane 12-24: Singapore payments company, no US role"
+ },
+ "https://builtin.com/job/director-engineering/13922567": {
+  "company": "Jonas Software",
+  "title": "Director of Engineering",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($120K-$140K); also at the 2-per-company limit (gate)"
+ },
+ "https://www.builtinnyc.com/job/director-analytics-ai-solutions/13919351": {
+  "company": "Unlock Health",
+  "title": "Director, Analytics AI Solutions",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($140K-$160K); NYC in-office under $400K"
+ },
+ "https://www.builtinnyc.com/job/director-ai-platform-enablement/13919328": {
+  "company": "Unlock Health",
+  "title": "Director, AI Platform & Enablement",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($140K-$160K); NYC in-office under $400K"
+ },
+ "https://builtin.com/job/associate-director-ai-finance-solutions/13922511": {
+  "company": "Revolution Medicines",
+  "title": "Associate Director, AI Finance Solutions",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: internal Finance-function AI enablement (business systems): builds AI workflows for Accounting / FP&A / Tax teams, asks 10+ years in accounting / finance transformation; also at the 2-per-company limit (gate)"
+ },
+ "https://builtin.com/job/director-data-engineering/13920583": {
+  "company": "Fortegra Financial",
+  "title": "Director, Data Engineering",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($155K-$170K); Iselin NJ / Waltham / Jacksonville / DC in-office"
+ },
+ "https://builtin.com/job/director-client-data-platforms/13910843": {
+  "company": "Sun Life Financial, Inc.",
+  "title": "Director, Client Data Platforms",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: Toronto / King NC only (outside remote US, Bay Area, NYC, NJ)"
+ },
+ "https://builtin.com/job/senior-ai-engineer/13922921": {
+  "company": "Axos Bank",
+  "title": "Senior AI Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($100K-$120K); Irvine / San Diego"
+ },
+ "https://builtin.com/job/software-development-technical-lead/13922922": {
+  "company": "Axos Bank",
+  "title": "Software Development Technical Lead",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($110K-$140K); Omaha / Centennial / San Diego"
+ },
+ "https://builtin.com/job/sr-product-manager-magnetic-literacy/13923331": {
+  "company": "Curriculum Associates",
+  "title": "Sr. Product Manager - Magnetic Literacy",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($81.5K-$139.5K)"
+ },
+ "https://builtin.com/job/full-stack-ai-engineer-team-lead/13908111": {
+  "company": "Texas Capital Bank",
+  "title": "Full Stack AI Engineer Team Lead",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: Austin / Richardson TX on-site (bank, outside allowed locations)"
+ },
+ "https://builtin.com/job/data-architect/13906296": {
+  "company": "Velera",
+  "title": "Data Architect",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($110.1K-$176.2K)"
+ },
+ "https://builtin.com/job/agentic-training-engineer/13921578": {
+  "company": "Tilt (formerly Empower)",
+  "title": "Agentic Training Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: not engineering: the posting is an 'AI Training & Enablement Specialist' (learning & development, curates AI training for employees)"
+ },
+ "https://builtin.com/job/forward-deployed-engineer/13908739": {
+  "company": "Veltris",
+  "title": "Forward Deployed Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: client-facing consulting delivery (healthcare client discovery, workshops, pre-sales input, POCs at client sites; 3+ years client-facing asked)"
+ },
+ "https://builtin.com/job/sr-software-engineer/13911683": {
+  "company": "Lennar Corporation",
+  "title": "Sr Software Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: Miami FL / Irving TX in-office (Florida out since 2026-12-22)"
+ },
+ "https://builtin.com/job/engineer-senior/13919094": {
+  "company": "Federal Reserve System",
+  "title": "Engineer-Senior",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: pay below the $180K floor ($114.4K-$157.3K); Network SRE / network automation (Federal Reserve Bank of Richmond, NY listed)"
+ },
+ "https://www.builtinnyc.com/job/director-ai-consulting/13919342": {
+  "company": "Unlock Health",
+  "title": "Director, AI Consulting",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: consulting delivery title; sibling Director roles pay $140K-$160K (below floor); NYC in-office"
+ },
+ "https://builtin.com/job/fractional-director-it/13903750": {
+  "company": "CBIZ",
+  "title": "Fractional Director of IT",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: corporate IT / fractional consulting"
+ },
+ "https://builtin.com/job/drinking-water-technical-manager-ownership-opportunity/13919700": {
+  "company": "Woodard & Curran",
+  "title": "Drinking Water Technical Manager | Ownership Opportunity",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: civil / water engineering, not software"
+ },
+ "https://www.builtinnyc.com/job/discipline-engineer-water-wastewater/13908525": {
+  "company": "H2M architects + engineers",
+  "title": "Discipline Engineer | Water/Wastewater",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: civil / water engineering, not software"
+ },
+ "https://www.builtinsf.com/job/principal-water-wastewater-engineer/13894462": {
+  "company": "Stantec",
+  "title": "Principal Water/Wastewater Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: civil / water engineering, not software"
+ },
+ "https://builtin.com/job/enterprise-data-warehouse-engineer-dol/13907308": {
+  "company": "Horizon Industries",
+  "title": "Enterprise Data Warehouse Engineer (DOL)",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: federal contractor (Department of Labor program)"
+ },
+ "https://builtin.com/job/vice-president-software-engineer/13923221": {
+  "company": "Bank of America",
+  "title": "Vice President; Software Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: bank VP individual-contributor title; Pennington NJ in-office (NJ on-site out)"
+ },
+ "https://builtin.com/job/ach-cobol-payments-developer/13923223": {
+  "company": "Bank of America",
+  "title": "ACH Cobol Payments Developer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: unleveled bank developer role, in-office"
+ },
+ "https://builtin.com/job/digital-technology-senior-specialist-data-information-architecture/13905956": {
+  "company": "Baker Hughes",
+  "title": "Digital Technology Senior Specialist - Data & Information Architecture",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: corporate IT (Digital Technology function), in-office outside allowed locations"
+ },
+ "https://builtin.com/job/sr-manager-ai-delivery/13916946": {
+  "company": "BoldAge PACE",
+  "title": "Sr. Manager of AI Delivery",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: Oceanport NJ in-office (NJ on-site out)"
+ },
+ "https://builtin.com/job/senior-ai-engineer/13917369": {
+  "company": "Logic20/20",
+  "title": "Senior AI Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: consulting firm (client delivery)"
+ },
+ "https://builtin.com/job/forward-deployed-ai-engineer/13917361": {
+  "company": "Logic20/20",
+  "title": "Forward Deployed AI Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: consulting firm (client delivery); unleveled"
+ },
+ "https://builtin.com/job/oliver-wyman-senior-lead-ai-engineer/13906248": {
+  "company": "Oliver Wyman",
+  "title": "Oliver Wyman - Senior Lead AI Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: management consulting (client delivery), in-office"
+ },
+ "https://builtin.com/job/1814-senior-software-engineer/13918538": {
+  "company": "Sigma Defense Systems LLC",
+  "title": "1814 - Senior Software Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: defense contractor; Mount Laurel NJ in-office"
+ },
+ "https://builtin.com/job/senior-data-engineer/13909108": {
+  "company": "Unum",
+  "title": "Senior Data Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: insurer, in-office outside allowed locations"
+ },
+ "https://builtin.com/job/business-intelligence-solutions-data-warehouse-architect/13911843": {
+  "company": "Zentek Infosoft",
+  "title": "Business Intelligence Solutions/Data Warehouse Architect",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: IT staffing / services firm"
+ },
+ "https://builtin.com/job/data-warehouse-developer/13915440": {
+  "company": "Bright Vision Technologies",
+  "title": "Data Warehouse Developer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: IT staffing firm"
+ },
+ "https://builtin.com/job/full-stack-engineer/13923957": {
+  "company": "Allwyn Corp",
+  "title": "Full Stack Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: IT staffing firm; unleveled"
+ },
+ "https://builtin.com/job/claims-data-and-analytics-specialist/13922831": {
+  "company": "Everest",
+  "title": "Claims Data and Analytics Specialist",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: insurance claims analytics specialist (not senior engineering)"
+ },
+ "https://builtin.com/job/web-developer-web-accessibility-specialist/13909036": {
+  "company": "Info Origin Inc.",
+  "title": "Web Developer / Web Accessibility Specialist",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: front-end / accessibility, government IT"
+ },
+ "https://builtin.com/job/senior-cloud-resilience-engineer/13923109": {
+  "company": "Forbright Bank",
+  "title": "Senior Cloud Resilience Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: SRE / resilience role"
+ },
+ "https://builtin.com/job/sr-openshift-virtualization-engineer/13920896": {
+  "company": "Iron Bow Technologies",
+  "title": "Sr. OpenShift Virtualization Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: federal IT infrastructure"
+ },
+ "https://builtin.com/job/it-infrastructure-manager/13922585": {
+  "company": "Jacent",
+  "title": "IT Infrastructure Manager",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: corporate IT"
+ },
+ "https://builtin.com/job/senior-product-manager-iatf-16949/13919942": {
+  "company": "SGS",
+  "title": "Senior Product Manager IATF 16949",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: automotive quality-standard product (certification services), not software product"
+ },
+ "https://builtin.com/job/senior-offensive-security-engineer/13892445": {
+  "company": "Rocket",
+  "title": "Senior Offensive Security Engineer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: security-only; Michigan"
+ },
+ "https://builtin.com/job/technical-integration-specialist/13920983": {
+  "company": "Authenticom",
+  "title": "TECHNICAL INTEGRATION SPECIALIST",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: integration specialist, not senior engineering"
+ },
+ "https://builtin.com/job/senior-itom-servicenow-developer/13917928": {
+  "company": "Spectrum San Diego",
+  "title": "Senior ITOM ServiceNow Developer",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: corporate IT (ServiceNow ITOM)"
+ },
+ "https://sembi.applytojob.com/apply/Zmz0HN4fQ1/Engineering-Manager-TestRail": {
+  "company": "Sembi",
+  "title": "Engineering Manager - TestRail",
+  "at": "2026-12-24T01:53:54Z",
+  "why": "builtin lane 12-24: gate: company limit (0 applied + 2 listed; 2 per company) - Sembi Senior AI Architect and Lead Software Engineer - TestRail are already listed; employer page undated (Working Nomads says 'Posted 1 week ago')"
  }
 }

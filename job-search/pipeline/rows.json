@@ -81490,15 +81490,16 @@
  },
  {
   "route": "apply_myself",
-  "ats": "",
+  "ats": "jazzhr",
   "company": "Sembi",
   "title": "Senior AI Architect",
-  "url": "https://builtin.com/job/senior-ai-architect/13923321",
+  "url": "https://sembi.applytojob.com/apply/EoV2OFxuQg/Senior-AI-Architect",
   "apply_url": "",
-  "note": "Posted 2026-12-24 (employer site); Remote (USA); not stated. Built In 2026-12-24 (hourly 1223v): leads the architecture and evaluation framework of Sembi IQ (inference, agents, semantic search, MCP standards) across Sembi's test-management products (TestRail, Xray). Employer posting not found on Ashby, Lever or Greenhouse (all 404); apply from Built In or Sembi's careers page. New company (0 prior). Source: hourly 1223v.",
+  "note": "Posted 2026-12-24 (employer site); Remote (USA); not stated. Built In 2026-12-24 (hourly 1223v): leads the architecture and evaluation framework of Sembi IQ (inference, agents, semantic search, MCP standards) across Sembi's test-management products (TestRail, Xray). Employer posting not found on Ashby, Lever or Greenhouse (all 404); apply from Built In or Sembi's careers page. New company (0 prior). Source: hourly 1223v. | 2026-12-24T01:53:54Z: employer posting found on JazzHR (builtin lane): https://sembi.applytojob.com/apply/EoV2OFxuQg/Senior-AI-Architect (no posting date shown; 12-24 is Built In's date). Apply there.",
   "id": "363f6c477389",
   "added": "2026-12-24T01:39:21Z",
-  "sent": []
+  "sent": [],
+  "builtin_url": "https://builtin.com/job/senior-ai-architect/13923321"
  },
  {
   "route": "apply_myself",
