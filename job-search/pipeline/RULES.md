@@ -1843,3 +1843,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-23 23:35Z: Workday refused again (429 at troweprice after 36 postings, ~4 searches) one minute after the
   22:34Z pause ended; paused to ~00:35Z. Six refusals today: leave Workday to bot batches and single lookups for the
   rest of the day; leadership searches wait for a fresh day.
+- 2026-12-23 ~00:03Z Dec 24: Banyan Software's form asked "This role's base salary has a hard ceiling of $200,000 ... Do you
+  confirm that these compensation parameters align with your expectations?" -> Yes (same policy as the existing
+  "comfortable with the salary / within this range" rule: the applicant's floor is a stated max >= $180K, "180K is fine").
+  tools/apply.py now matches "compensation parameters / range / details align with your ..." too. Only for roles whose
+  stated max clears the $180K floor (the gates already drop the rest).
