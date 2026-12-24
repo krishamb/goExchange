@@ -1906,3 +1906,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "stubhubinc" missed StubHub's interviewing block and the 2-per-company count. Ambiguous pairs were left alone (clearco vs
   CLEAR, prosper-ai / prosperhealth vs Prosper, planet*, paradigm*, figureai vs Figure, lumaai vs Luma, latentlabs vs Latent,
   paxoslabs vs Paxos, ...). Re-check of listed rows: 0 never / interviewing / rejected slips; 1 more row trimmed (Stuut MTS AI/ML).
+- 2026-12-24 ~11:25Z: Greenhouse h1224f read 460 boards (1744 -> 2111 -> 76) in 100 min without a refusal; 4 kept, 0 new. The full
+  2,111-board rotation has been read since 03:37Z. Next stretch continues from board 76 (HARVEST_GH_CONTINUE=1: stopped by the time
+  limit, no refusal). Overnight check-ins (00:33-02:33 PT): hourly sweeps 0 fits; Scopely Sr Director of Product (Jobicy re-date of
+  a Nov 13 posting), INFICON (upstate NY instruments), TTEC Digital (CX consultancy) left out.
