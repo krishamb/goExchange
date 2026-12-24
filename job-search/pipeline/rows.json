@@ -81890,5 +81890,17 @@
   "id": "65e2d5743d1c",
   "added": "2026-12-24T19:11:07Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Jazz Pharmaceuticals",
+  "title": "Data Architect, Snowflake & Cloud Platforms",
+  "url": "https://vhr-jazz.wd1.myworkdayjobs.com/JazzPharmaceuticals/job/US---Home-Based---CA/Data-Architect--Snowflake---Cloud-Platforms_R040462",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (workday); Remote US (Workday location 'US - Home Based - CA'; #LI-Remote; US-based candidates only; careers page lists Palo Alto, CA 94304); $144,000 - $216,000. builtin lane 20261224d (Built In NATSR/CITY lists, card 13928079, listed ~05:00Z Dec 24). Employer date 2026-12-23 = datePosted in the JSON-LD of Jazz's own careers site (careers.jazzpharma.com, Radancy page fed by Workday; Job ID R040462); its Apply button goes to the Workday link above (no Workday request sent; main session confirms there). Data architect for Jazz's unified Snowflake platform, semantic layers and data products (Cortex AI, Snowpark, Fivetran, Collibra / Atlan), reports to the Enterprise Data Architect; 7+ years asked. Same kind of role as earlier sent enterprise data-architect rows (EVERSANA, Signant Health, Avery Dennison, Mercury Insurance, Travere). Gate: ok in both modes (plain and GATES_NO_CAP=1); Jazz has 1 prior application (Director, CX Advanced Analytics & AI Technical Suite Lead), so this row takes Jazz's 2nd and last slot. Workday tenant vhr-jazz.wd1 / JazzPharmaceuticals is not in wd_tenants.json. Source: builtin lane 20261224d.",
+  "id": "3082d9e427e7",
+  "added": "2026-12-24T19:16:26Z",
+  "sent": []
  }
 ]

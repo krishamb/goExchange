@@ -1920,10 +1920,10 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1797834241.787062,
-  "code": 403,
-  "at": "2026-12-21T05:24:01Z",
-  "note": "resolve1221 lane D (ATS feasibility, gem): 403 on https://jobs.gem.com/api/wpt (one-hour pause)"
+  "until": 1798143294.1153123,
+  "code": 503,
+  "at": "2026-12-24T19:14:54Z",
+  "note": "leadership lane 20261224d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,
@@ -4978,10 +4978,10 @@
   "why": "403 on /careers/ at 2026-12-22T00:01:09Z (first request after robots.txt)"
  },
  "api.gem.com": {
-  "until": 1797922992.7580419,
+  "until": 1798143285.9615521,
   "code": 403,
-  "at": "2026-12-22T06:03:12Z",
-  "note": "leadA lane 20261222: 403 on https://api.gem.com/robots.txt (one-hour pause)"
+  "at": "2026-12-24T19:14:45Z",
+  "note": "leadership lane 20261224d (ff.py): 403 on https://api.gem.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.teamworkonline.com": {
   "until": 1797929751.9243574,
