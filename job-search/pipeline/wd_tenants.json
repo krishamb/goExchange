@@ -316,5 +316,6 @@
 {"url": "https://blackbaud.wd1.myworkdayjobs.com/ExternalCareers", "tenant": "blackbaud", "site": "ExternalCareers", "company": "Blackbaud", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
 {"url": "https://db.wd3.myworkdayjobs.com/DBWebsite", "tenant": "db", "site": "DBWebsite", "company": "Deutsche Bank", "added": "2026-12-23 (lead lane: tenant seen on the company's careers site)"},
 {"url": "https://travere.wd1.myworkdayjobs.com/TravereCareers", "tenant": "travere", "site": "TravereCareers", "company": "Travere Therapeutics", "added": "2026-12-23 (Built In row: Director, Enterprise Data Architecture & Engineering)"},
-{"url": "https://vhr-jazz.wd1.myworkdayjobs.com/JazzPharmaceuticals", "tenant": "vhr-jazz", "site": "JazzPharmaceuticals", "company": "Jazz Pharmaceuticals", "added": "2026-12-24 (builtin lane: Data Architect, Snowflake & Cloud Platforms R040462)"}
+{"url": "https://vhr-jazz.wd1.myworkdayjobs.com/JazzPharmaceuticals", "tenant": "vhr-jazz", "site": "JazzPharmaceuticals", "company": "Jazz Pharmaceuticals", "added": "2026-12-24 (builtin lane: Data Architect, Snowflake & Cloud Platforms R040462)"},
+{"url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers", "tenant": "td", "site": "TD_Bank_Careers", "company": "TD Bank", "added": "2026-12-24 (leadership lane: AVP/MD Head of Investment Banking & Capital Markets Technology, req R_1500443)"}
 ]
