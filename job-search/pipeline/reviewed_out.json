@@ -5494,5 +5494,23 @@
   "title": "Enterprise AI Architect (Forward Deployed)",
   "at": "2026-12-24T02:00:56Z",
   "why": "dicejv lane 12-24: posted 2026-12-01 (before 2026-12-17)"
+ },
+ "https://job-boards.greenhouse.io/bitwarden/jobs/8238555003": {
+  "company": "Bitwarden",
+  "title": "Senior Software Engineer (Billing)",
+  "at": "2026-12-24T02:03:41Z",
+  "why": "vc lane 12-24: gate: same role already applied (the applicant applied to this title; Bitwarden is over the 2-per-company limit with 6 applied). Employer date 12-22, US remote, $180-215K; the lane screen first dropped it on Getro's 'Dallas on-site' work mode"
+ },
+ "https://jobs.ashbyhq.com/braintrust": {
+  "company": "Braintrust",
+  "title": "Software Engineer, Client Infrastructure / Software Engineer, Managed Agents",
+  "at": "2026-12-24T02:03:41Z",
+  "why": "vc lane 12-24: unleveled titles with no pay or years stated (remote / NYC / Seattle hybrid and SF / NYC / Seattle; Ashby employer dates 12-22; known board, hourly sweep)"
+ },
+ "https://jobs.metaprop.vc/jobs": {
+  "company": "MetaProp portfolio (BuildOps, Higharc, LightTable, Odin Labs, Uniti AI, Maybern, Attentive, Source)",
+  "title": "11 engineering / product titles",
+  "at": "2026-12-24T02:03:41Z",
+  "why": "vc lane 12-24: employer dates 2026-08-07 .. 12-08 (before the window); see other_boards"
  }
 }

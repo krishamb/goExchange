@@ -1857,3 +1857,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   job-boards.greenhouse.io pages; RULES 12-18 already suspected job-boards pages share boards-api's allowance. Lanes
   must not read job-boards.greenhouse.io pages while a Greenhouse round runs (confirm Greenhouse finds between rounds,
   or leave the confirmation to the main session's next round).
+- 2026-12-24 ~02:05Z (vc lane, BRIEF_20261224n): 0 new roles. Getro showed 3,600 postings first seen in the window; 3,009 were
+  already screened by the 12-19..12-23 vc lanes and the other 591 were listed, reviewed or failed the rules (mostly sales / ops
+  / non-US on Christmas Eve). 16 new Getro boards added to getro_boards_extra.json (14 with postings this week; careers.fil.org
+  and jobs.better.vc stale). These 19 VC boards are Consider-hosted: never read them (like a16z / celesta): careers.serena.vc,
+  jobs.alven.co, careers.westcap.com, careers.tidemarkcap.com, careers.atlasventure.com, jobs.augmentum.vc,
+  careers.greenfield.xyz, careers.fabric.vc, careers.owlvc.com, jobs.threshold.vc, careers.trilogyequity.com, jobs.startx.com,
+  jobs.illuminatefinancial.com, jobs.climactic.vc, careers.extantia.com, portfoliojobs.cultivationcapital.com, careers.night.co,
+  jobs.gaingels.com, jobs.mcjcollective.com. ats-hub.replit.app (H2's job site) disallows all crawlers: H2 VP of Engineering
+  went to Apply Myself undated, with a check-by-hand note. harvest.py now treats "all-remote team / company" as a remote phrase
+  (Bitwarden false negative). Lane screens must call harvest.NO_hit(), not the bare NO regex, so data-science leadership
+  titles are not dropped (the 12-19..12-23 vc lanes did; a re-screen of those 180 reads found nothing new).
