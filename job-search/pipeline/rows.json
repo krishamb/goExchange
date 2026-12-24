@@ -81487,5 +81487,29 @@
   "added": "2026-12-24T01:16:03Z",
   "sent": [],
   "dropped": "2026-12-24T01:20:32Z applicant 2026-12-24: no more applications at companies already applied to twice (Courier Health: 2 prior); bot stopped at the security code, not submitted"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Sembi",
+  "title": "Senior AI Architect",
+  "url": "https://builtin.com/job/senior-ai-architect/13923321",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (employer site); Remote (USA); not stated. Built In 2026-12-24 (hourly 1223v): leads the architecture and evaluation framework of Sembi IQ (inference, agents, semantic search, MCP standards) across Sembi's test-management products (TestRail, Xray). Employer posting not found on Ashby, Lever or Greenhouse (all 404); apply from Built In or Sembi's careers page. New company (0 prior). Source: hourly 1223v.",
+  "id": "363f6c477389",
+  "added": "2026-12-24T01:39:21Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "",
+  "company": "Vesta Innovations Inc.",
+  "title": "Engineering Manager",
+  "url": "https://jobicy.com/jobs/170948-engineering-manager-21",
+  "apply_url": "",
+  "note": "Posted 2026-12-23 (employer site); Remote (US); not stated. Jobicy feed (hourly 1223v), posted 2026-12-23, remote US; no employer link found. New company (0 prior). Source: hourly 1223v.",
+  "id": "ae2d49e9d66a",
+  "added": "2026-12-24T01:39:21Z",
+  "sent": []
  }
 ]

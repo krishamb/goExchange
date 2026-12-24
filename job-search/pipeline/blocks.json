@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1798075221.4440825
+  "t": 1798076348.3114214
  },
  "remotive.com_last": {
   "at_ts": 1798068847.794182
  },
  "jobicy.com_last": {
-  "at_ts": 1798061789.0635183
+  "at_ts": 1798076040.9580612
  },
  "myworkdayjobs.com": {
   "until": 1798072526.4054477,
@@ -211,10 +211,10 @@
   "note": "ashlev lane 20261219g: 403 on https://www.startuphub.ai/ai-news/funding-roundup/2026/startup-funding-roundup-december-14-2026.md (one-hour pause)"
  },
  "vcbeast.com": {
-  "until": 1797712503.2170587,
+  "until": 1798079218.0808315,
   "code": 429,
-  "at": "2026-12-19T19:35:03Z",
-  "note": "ashlev lane 20261219g: 429 on https://vcbeast.com/biggest-startup-funding-rounds-this-week/2026-12-18 (WebFetch) (one-hour pause)"
+  "at": "2026-12-24T01:26:58Z",
+  "note": "ghnew lane 20261224n: 429 Vercel Security Checkpoint on weekly funding pages (one-hour pause; 3 extra requests were sent after the first 429 before the loop stopped)"
  },
  "growthlist.co": {
   "until": 1796670288.9871228,
@@ -392,10 +392,10 @@
   "note": "vc1 lane 20261218d: 403 on https://careers.nea.com/jobs (one-hour pause)"
  },
  "www.finsmes.com": {
-  "until": 1797883533.253257,
+  "until": 1798079850.9291353,
   "code": 403,
-  "at": "2026-12-21T19:05:33Z",
-  "note": "ashlev lane 20261221b (Monday afternoon): 403 on https://www.finsmes.com/feed (one-hour pause)"
+  "at": "2026-12-24T01:37:30Z",
+  "note": "ashlev lane 20261224n (Dec 23 PT night): 403 on https://www.finsmes.com/robots.txt (one-hour pause)"
  },
  "cryptojobslist.com": {
   "until": 1797148957.9625607,
@@ -1653,10 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 593,
-  "read": 120,
+  "i": 684,
+  "read": 210,
   "of": 2113,
-  "at": "2026-12-24T01:20:21Z",
+  "at": "2026-12-24T01:39:08Z",
   "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
@@ -1830,7 +1830,7 @@
   "i": 71,
   "read": 20,
   "of": 86,
-  "at": "2026-12-24T01:20:21Z",
+  "at": "2026-12-24T01:39:08Z",
   "partial": true
  },
  "app.jobvite.com": {
@@ -5070,5 +5070,11 @@
   "code": 403,
   "at": "2026-12-23T19:27:39Z",
   "note": "builtin lane 20261223: 403 on https://www.deltadefense.com/robots.txt (one-hour pause)"
+ },
+ "www.sembi.com": {
+  "until": 1798079854.2663486,
+  "code": 200,
+  "at": "2026-12-24T01:37:34Z",
+  "note": "builtin lane 20261224n: /careers answered a bot-verification interstitial ('Please wait while your request is being verified'); not bypassed, host not used again (one-hour pause)"
  }
 }

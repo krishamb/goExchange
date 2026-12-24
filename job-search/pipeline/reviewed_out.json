@@ -4942,5 +4942,47 @@
   "title": "Staff Wire Harness Engineer",
   "at": "2026-12-24T01:16:03Z",
   "why": "robotics hardware (wire harness engineering) (Greenhouse h1223h)"
+ },
+ "https://job-boards.greenhouse.io/protonai/jobs/6305601004": {
+  "company": "Proton.ai",
+  "title": "Product Manager (EU)",
+  "at": "2026-12-24T01:24:51Z",
+  "why": "EU-based role (Greenhouse h1223h)"
+ },
+ "https://job-boards.greenhouse.io/tenstorrent/jobs/4969360007": {
+  "company": "Tenstorrent",
+  "title": "Product Manager- Enterprise Platform",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: gate: company limit (5 applied; 2 per company); Greenhouse first published 2026-11-10 (chips lane 12-13)"
+ },
+ "https://job-boards.greenhouse.io/roku/jobs/8457752": {
+  "company": "Roku",
+  "title": "Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: already applied 12-09 (ledger) and in rows (bot_hold 12-09)"
+ },
+ "https://jobs.ashbyhq.com/crux/bb506d50-f66c-44cd-8557-da8d645b1c10": {
+  "company": "Crux AI",
+  "title": "Senior Staff Engineer, Compute",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: already in rows (one_click 12-16); Crux AI has 3 applications (limit 2)"
+ },
+ "https://jobs.ashbyhq.com/FlowGen%20Labs/71c34e3a-f0e6-4fcf-a151-c9800f078c8e": {
+  "company": "FlowGen Labs",
+  "title": "Staff Software Engineer",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: already in rows (one_click 12-21)"
+ },
+ "https://careers.tscp.com/companies/revenue-management-solutions-llc/jobs/84389423-lead-software-engineer": {
+  "company": "Revenue Management Solutions",
+  "title": "Lead Software Engineer (Remote)",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: posted 2026-06-27 (portfolio board); not on the employer's Jobvite board (12-18 lane); ZipRecruiter copy is stale"
+ },
+ "https://careers-page.com/24-mag/job/X97V83V3": {
+  "company": "24-MAG",
+  "title": "AI/ML Engineer, Internal Platforms",
+  "at": "2026-12-24T01:30:21Z",
+  "why": "alerts lane 12-24: 24-MAG LLC is a consulting / contract-staffing firm (recruiter, law and hourly ML postings; ~210 remote contract roles): staffing excluded"
  }
 }
