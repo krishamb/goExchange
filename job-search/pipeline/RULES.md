@@ -1994,3 +1994,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     emails ("Zip Co Application", security codes for "Zip Co Limited"); merged into zipco. Zip (procurement, Ashby "zip") now
     has 0 applied + 1 listed (AP Automation); its Contract Orchestration role stays out by the level-bucket rule (both Staff).
   - wd_tenants.json: usbank skipped (429 on the first request of two runs in a row, 17:26Z and 18:54Z, each pausing all Workday).
+- 2026-12-25 ~19:58Z: Workday refused (429) within the first few requests three times today: usbank 17:26Z and 18:54Z
+  (0 postings read), PNC 19:57Z (9 postings read; a single wd_find search at 19:56:42Z had just succeeded). Each refusal
+  pauses all of Workday 1 h. Until Workday settles: run pending Workday BOT applications first after a pause ends, and
+  search only afterwards (+15 min) with WD_GAP=10. Leadership-search tenants still unread: truist, regions, bmo, fis,
+  cigna, cboe, blackbaud, db, travere, vhr-jazz, td (wd1224x, WD_RESUME=1).
