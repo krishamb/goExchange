@@ -1974,3 +1974,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   exclude these via the clickrun_queue_*.json glob. Workday holds (Kohl's, Capital Group, Jazz, NBCUniversal x2,
   Magnite) wait for Workday to reopen at 2026-12-25 15:00Z (wd_batch_1224_pending.json; NBCU and Magnite need
   their Workday links first).
+- 2026-12-25 05:00Z (9 PM PT routine, Thursday Dec 24 PT): day total 1 (Material Bank). Auto page: 0 new Ashby/Lever rows
+  (the 00:14Z catch-up page holds the 87 unapplied Dec 17-24 roles). Apply Myself list ALL_ROLES_2026-12-25_0500Z.html
+  (87 roles) and LEADERSHIP_LIST_2026-12-25_0500Z.html (34: exec 7, dir 15, crypto 1, lead 11) sent. Window note: the
+  lists' ROWS_POST_DAYS cut is computed from the UTC date, so at the 9 PM PT routine use ROWS_POST_DAYS=8 to keep
+  roles posted on the Pacific date 7 days back (Dec 17 here). Greenhouse rounds kept getting cut off earlier through the
+  day (398, 117, 192, 39, 12, 36 boards); next round after 06:49:59Z. Workday paused to 15:00Z.
