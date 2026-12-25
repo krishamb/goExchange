@@ -1510,7 +1510,7 @@ async def run_one(ctx, item, s):
         G["JOB_CHOICE_RULES"].append((r"^are you interested in relocating\??( if so,? where\??)?$", ["Nationwide", "Yes"]))
         # 2026-12-22 (Fiserv NJ): "Are you currently within commuting distance ...? If you are not ..., are you willing to relocate?"
         # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - he relocates to NYC
-        G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,160}willing to relocate|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))
+        G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,200}(willing to relocate|\bor relocate\b)|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))   # 2026-12-25 (Scholastic NYC): "willing to work remotely within a reasonable commutable distance of the New York, NY office ... or relocate at your own expense?" had answered No
     G["JOB_TEXT_RULES"] = []
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
