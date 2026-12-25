@@ -30,6 +30,7 @@ ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane):
          "ironcladhq": "ironclad",   # 2026-12-24 (LinkedIn resolver): harvest gates Ashby rows by the board slug "ironcladhq"; the ledger has "Ironclad"
          "walmartdataventures": "walmart",   # 2026-12-24 (LinkedIn li1224a): a Walmart business unit, same company for the limit
          "wk": "wolterskluwer", "otterai": "otter",   # 2026-12-24: record_bot stored two Wolters Kluwer Workday submissions under the tenant name "wk", and Otter.ai sits under two keys
+         "harnessinc": "harness", "zipcolimited": "zipco",   # 2026-12-25 (vc lane): Harness's Greenhouse slug counted 0 prior against the ledger's 2; Zip Co Limited sits under two ledger keys (zipco, zipcolimited); the former "zip" entry (a Zip Co application) moved into zipco, so Zip (procurement) no longer inherits it
          "splunk": "cisco",   # 2026-12-24 (dicejv lane): Splunk is part of Cisco - one company for the 2-per-company limit
          "ign": "ziffdavis", "ookla": "ziffdavis", "humblebundle": "ziffdavis", "retailmenot": "ziffdavis", "ziffdavisshopping": "ziffdavis",   # 2026-12-24: Ziff Davis brands share one Jobvite company
          "thomsonreutersus": "thomsonreuters",   # 2026-12-22 (dice lane): Dice names the company "Thomson Reuters U.S. Inc."

@@ -40654,7 +40654,8 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "outside the 7-day window (posted 2026-12-07); dropped 2026-12-25 to keep the 2-per-company count to current roles"
  },
  {
   "route": "apply_myself",
@@ -45987,7 +45988,8 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
   ],
-  "apply_url": ""
+  "apply_url": "",
+  "dropped": "outside the 7-day window (posted 2026-12-10); dropped 2026-12-25 to keep the 2-per-company count to current roles"
  },
  {
   "company": "Empower Pharmacy",
@@ -47761,7 +47763,8 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z"
-  ]
+  ],
+  "dropped": "outside the 7-day window (posted 2026-12-11); dropped 2026-12-25 to keep the 2-per-company count to current roles"
  },
  {
   "route": "one_click",
@@ -49094,7 +49097,8 @@
    "2026-12-18T05:00:25Z"
   ],
   "listing_url": "https://www.builtinnyc.com/job/c-sr-software-engineer/12922677",
-  "posted": "2026-12-04"
+  "posted": "2026-12-04",
+  "dropped": "outside the 7-day window (posted 2026-12-04); dropped 2026-12-25 to keep the 2-per-company count to current roles"
  },
  {
   "route": "apply_myself",
@@ -67863,7 +67867,8 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "outside the 7-day window (posted 2026-12-16); dropped 2026-12-25 to keep the 2-per-company count to current roles"
  },
  {
   "route": "apply_myself",
@@ -80690,25 +80695,25 @@
   "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "NBCUniversal",
   "title": "Senior Staff AI Engineer - Mural",
   "url": "https://builtin.com/job/senior-staff-ai-engineer-mural/13871058",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); location as posted; 145000-210000. Built In card 2026-12-23: New York, NY; 145000-210000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23).",
+  "note": "Posted 2026-12-23 (workday); location as posted; 145000-210000. Built In card 2026-12-23: New York, NY; 145000-210000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In link.",
   "id": "3bbcdd235e08",
   "added": "2026-12-23T05:06:03Z",
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "NBCUniversal",
   "title": "Director, AI Adoption",
   "url": "https://www.builtinnyc.com/job/director-ai-adoption/13871057",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); location as posted; 150000-200000. Built In card 2026-12-23: New York, NY; 150000-200000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23).",
+  "note": "Posted 2026-12-23 (workday); location as posted; 150000-200000. Built In card 2026-12-23: New York, NY; 150000-200000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In NYC link.",
   "id": "c9c00ce875f7",
   "added": "2026-12-23T05:06:03Z",
   "sent": []
@@ -81204,13 +81209,13 @@
   "dropped_at": "2026-12-24T05:19:53Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Magnite",
   "title": "Director, Product Management, Data Science",
   "url": "https://www.builtinnyc.com/job/director-product-management-data-science/13859598",
   "apply_url": "",
-  "note": "Posted 2026-12-22 (workday); New York, NY or San Francisco, CA (hybrid: in office Tue-Thu, remote Mon/Fri); $195,000 - $215,000 (same range for New York and San Francisco). Workday: Magnite's careers page (www.magnite.com/careers) links its board https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers (tenant osv-rubicon / site MagniteCareers, already in wd_tenants.json); no Workday request this round, so the job link above is the Built In posting (card 13859598, Built In date 2026-12-22, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: product leader for Magnite's data-science products in its sell-side ad platform (ad serving / SSP / DSP data; A/B tests and high-impact deployments; supervisory experience a plus). Magnite is ad tech, not a financial firm; NYC hybrid 3 days fits the NYC rule. Found on Built In NYC's product-management expert-leader listing (title dropped by builtin.py's title rule: 'data science' word). Source: builtin lane 1223.",
+  "note": "Posted 2026-12-22 (workday); New York, NY or San Francisco, CA (hybrid: in office Tue-Thu, remote Mon/Fri); $195,000 - $215,000 (same range for New York and San Francisco). Workday: Magnite's careers page (www.magnite.com/careers) links its board https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers (tenant osv-rubicon / site MagniteCareers, already in wd_tenants.json); no Workday request this round, so the job link above is the Built In posting (card 13859598, Built In date 2026-12-22, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: product leader for Magnite's data-science products in its sell-side ad platform (ad serving / SSP / DSP data; A/B tests and high-impact deployments; supervisory experience a plus). Magnite is ad tech, not a financial firm; NYC hybrid 3 days fits the NYC rule. Found on Built In NYC's product-management expert-leader listing (title dropped by builtin.py's title rule: 'data science' word). Source: builtin lane 1223. Magnite's Workday site (osv-rubicon) refused search requests (HTTP 422) on 2026-12-25; apply from the Built In NYC link.",
   "id": "76dacf04fd34",
   "added": "2026-12-23T19:36:53Z",
   "sent": []
@@ -81808,13 +81813,13 @@
   "dropped_at": "2026-12-24T16:41:52Z"
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Kohl's",
   "title": "Full Stack Senior Software Engineer",
   "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Full-Stack-Senior-Software-Engineer_R523337-1",
   "apply_url": "",
-  "note": "Posted 2026-12-24 (workday); Remote (US); up to $190,400. Posted 2026-12-24 (Dice, Direct Hire); 100% remote; $114.0K-$190.4K; asks 5 years (labor-certification style text, #LI-DNP); Workday (bot). Dice listing: https://www.dice.com/job-detail/6def4451-32b0-41fa-9cf0-8b84ceb13e83 Source: Dice dice1224b.",
+  "note": "Posted 2026-12-24 (workday); Remote (US); up to $190,400. Posted 2026-12-24 (Dice, Direct Hire); 100% remote; $114.0K-$190.4K; asks 5 years (labor-certification style text, #LI-DNP); Workday (bot). Dice listing: https://www.dice.com/job-detail/6def4451-32b0-41fa-9cf0-8b84ceb13e83 Source: Dice dice1224b. Workday bot 2026-12-25: Kohl's asks for an online assessment before submitting (bots never take assessments); the bot filled the earlier steps in the Kohl's Workday account.",
   "id": "c925d8896541",
   "added": "2026-12-24T16:55:16Z",
   "sent": []
@@ -81892,13 +81897,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Jazz Pharmaceuticals",
   "title": "Data Architect, Snowflake & Cloud Platforms",
   "url": "https://vhr-jazz.wd1.myworkdayjobs.com/JazzPharmaceuticals/job/US---Home-Based---CA/Data-Architect--Snowflake---Cloud-Platforms_R040462",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); Remote US (Workday location 'US - Home Based - CA'; #LI-Remote; US-based candidates only; careers page lists Palo Alto, CA 94304); $144,000 - $216,000. builtin lane 20261224d (Built In NATSR/CITY lists, card 13928079, listed ~05:00Z Dec 24). Employer date 2026-12-23 = datePosted in the JSON-LD of Jazz's own careers site (careers.jazzpharma.com, Radancy page fed by Workday; Job ID R040462); its Apply button goes to the Workday link above (no Workday request sent; main session confirms there). Data architect for Jazz's unified Snowflake platform, semantic layers and data products (Cortex AI, Snowpark, Fivetran, Collibra / Atlan), reports to the Enterprise Data Architect; 7+ years asked. Same kind of role as earlier sent enterprise data-architect rows (EVERSANA, Signant Health, Avery Dennison, Mercury Insurance, Travere). Gate: ok in both modes (plain and GATES_NO_CAP=1); Jazz has 1 prior application (Director, CX Advanced Analytics & AI Technical Suite Lead), so this row takes Jazz's 2nd and last slot. Workday tenant vhr-jazz.wd1 / JazzPharmaceuticals is not in wd_tenants.json. Source: builtin lane 20261224d.",
+  "note": "Posted 2026-12-23 (workday); Remote US (Workday location 'US - Home Based - CA'; #LI-Remote; US-based candidates only; careers page lists Palo Alto, CA 94304); $144,000 - $216,000. builtin lane 20261224d (Built In NATSR/CITY lists, card 13928079, listed ~05:00Z Dec 24). Employer date 2026-12-23 = datePosted in the JSON-LD of Jazz's own careers site (careers.jazzpharma.com, Radancy page fed by Workday; Job ID R040462); its Apply button goes to the Workday link above (no Workday request sent; main session confirms there). Data architect for Jazz's unified Snowflake platform, semantic layers and data products (Cortex AI, Snowpark, Fivetran, Collibra / Atlan), reports to the Enterprise Data Architect; 7+ years asked. Same kind of role as earlier sent enterprise data-architect rows (EVERSANA, Signant Health, Avery Dennison, Mercury Insurance, Travere). Gate: ok in both modes (plain and GATES_NO_CAP=1); Jazz has 1 prior application (Director, CX Advanced Analytics & AI Technical Suite Lead), so this row takes Jazz's 2nd and last slot. Workday tenant vhr-jazz.wd1 / JazzPharmaceuticals is not in wd_tenants.json. Source: builtin lane 20261224d. Workday bot 2026-12-25: Jazz's last step is a checkbox that 'is equivalent to a handwritten signature' (bots never sign); a filled draft is saved in the Jazz Workday account the bot created.",
   "id": "3082d9e427e7",
   "added": "2026-12-24T19:16:26Z",
   "sent": []
@@ -81961,6 +81966,54 @@
   "note": "Posted 2026-12-24 (builtin); Remote (US) per Built In (also lists Boulder, CO); $150,000 - $200,000. Posted 2026-12-24 (Built In; remote flag on); content-management / structured-content software; pay up to $200K. Flatirons' careers page shows openings in an embedded table (no public ATS link found): apply there or from Built In. Source: hourly 1224u Built In. Source: hourly 1224u Built In.",
   "id": "558821d0151e",
   "added": "2026-12-24T23:40:12Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "indeed",
+  "company": "Malloy Industries",
+  "title": "Chief Technology Officer (Escalate)",
+  "url": "https://www.indeed.com/viewjob?jk=d71ad91b10d26805",
+  "apply_url": "",
+  "note": "Posted 2026-12-24 (indeed); remote, Remote, Maryland, DC, or Northern Virginia; $160,000 - $190,000. Indeed job alert 2026-12-25 1:27 AM PT ('Easily apply' on Indeed only; no employer posting found). Product: Escalate (shift-start incident tooling). Remote is listed alongside MD / DC / Northern Virginia, so remote may be limited to that region; check before applying. Source: Indeed CTO alert 2026-12-25.",
+  "id": "a96575b6e07d",
+  "added": "2026-12-25T09:34:41Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Selective",
+  "title": "AI Business Lead- Excess & Surplus (Hybrid)",
+  "url": "https://selective.wd504.myworkdayjobs.com/Selective_Insurance_Careers/job/Short-Hills-NJ/AI-Business-Lead--Excess---Surplus--Hybrid-_JR100044",
+  "apply_url": "",
+  "note": "Posting date not shown (workday); location as posted; pay not stated. Posted 2026-12-18; New York / New Jersey (Short Hills, NJ / Hartford, CT / Charlotte, NC / 3 Locations); pay up to $220K; Workday (bot). Source: Workday leadership search 2026-12-25.",
+  "id": "796e87d02871",
+  "added": "2026-12-25T17:27:28Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Avartha",
+  "title": "Member of Technical Staff, Post-Training",
+  "url": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a",
+  "apply_url": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a/application",
+  "note": "Posted 2026-12-23 (employer's own date: Ashby publishedAt 2026-12-23T08:16Z) (ashby); SF Bay Area (Ashby workplace type OnSite; no office-day count stated, so not a 5-days-on-site posting); not stated. NEW Ashby board 'avartha' (not in boards.json), found through Warmada's San Francisco list. Avartha: real-time AI infrastructure, from GPU kernels to the agent harness, for voice agents; spun out of Georgia Tech's Systems for AI Lab; $7M inception round led by Air Street Capital. Role: applied ML post-training. Build pipelines that turn customer calls and outcomes into training examples and evals; fine-tune LLM, speech-to-text and text-to-speech models; compare SFT, preference optimization and RL. Works with the engineers who build the training and evaluation infrastructure. No years and no pay stated. The title has no research / scientist word. Precedents routed one_click: vinci 'Member of Technical Staff - RL Post-Training' and Profound 'Member of Technical Staff, Evals and Post-Training'. harvest.py's own rules keep it (offline HARVEST_FROM screen zzal1225d_ashby1). Company has 0 prior applications. Hand-review flag: this is an ML-training specialization. Avartha's other three postings of 12-23 (Founding Frontier Engineer, Founding Developer Relations Engineer, Founding Account Executive) are out (founding / devrel / sales titles). [gate at build: ok (0 prior) | ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 2026-12-25d.",
+  "id": "b79ce6ac45d5",
+  "added": "2026-12-25T19:14:33Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Scholastic",
+  "title": "Senior Data Engineer",
+  "url": "https://scholastic.wd5.myworkdayjobs.com/External",
+  "apply_url": "",
+  "note": "Posted 2026-12-25 (workday); New York, NY (557 Broadway office); posting: 'Remote work permitted within reasonable commuting distance of the New York, NY office' (Built In's card label says In-Office); $193,461 - $203,000. builtin lane 20261225d (Built In NYC dev-engineering/senior all-mode list - the hourly sweep reads only the NYC hybrid variant; card 13962207, listed ~07:00Z Dec 25). Date unconfirmed (source re-dates): 2026-12-25 is Built In's datePosted (validThrough 2027-01-24); the employer posting is Workday req R15996 on scholastic.wd5.myworkdayjobs.com/External (tenant already in wd_tenants.json; no Workday request sent) - confirm its posted date there (window: on/after 2026-12-18). Hands-on data engineering: ETL from S3 / Kafka / REST APIs / SQL Server into Redshift on AWS (EMR, Step Functions, Lambda, DynamoDB), in-house Python data framework, Jenkins / Bitbucket CI/CD, Docker / Terraform; leads and mentors junior engineers. Asks Bachelor's + 5 years (alternative Master's + 3). Job Family Group: Information Technology (internal data platform at a publisher). The text follows the labor-certification (PERM) ad format (EMPLOYER / TITLE / SALARY / LOCATION / CONTACT, alternative Master's path, mail-a-resume option): a real opening, but such ads are often written around an existing employee. Not fully on-site (remote work permitted within commuting distance of the NYC office), so the NY on-site $400K rule does not apply - but gates.onsite_out drops it if the row carries Built In's 'In-Office' label (see notes_for_main_session). Gate: ok in plain mode and with GATES_NO_CAP=1 (0 prior Scholastic applications); not in rows.json, reviewed_out.json or earlier lane files. Source: builtin lane 2026-12-25d.",
+  "id": "64f1be23e4e4",
+  "added": "2026-12-25T19:16:49Z",
   "sent": []
  }
 ]

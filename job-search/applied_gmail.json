@@ -4063,11 +4063,13 @@
   "capitalgroup": {
    "name": "Capital Group",
    "dates": [
-    "2026-10-15"
+    "2026-10-15",
+    "2026-12-25"
    ],
-   "count": 1,
+   "count": 2,
    "roles": [
-    "Enterprise AI Strategy Principal"
+    "Enterprise AI Strategy Principal",
+    "Senior Manager, AI Client Enablement Platform"
    ]
   },
   "capitalone": {
@@ -14308,7 +14310,10 @@
     "Director, Platform Infrastructure (Foundations)"
    ],
    "status": "rejected 2026-11-27 (Senior Manager, AI and People Transformation): MongoDB Recruiting email: not proceeding with the application; rejected 2026-12-08 (Engineering Manager, Workload Resilience): MongoDB Recruiting email 11:45 AM PT: not proceeding with the application",
-   "rejected": true
+   "rejected": true,
+   "rejected_roles": [
+    "Senior Software Engineer, Identity & Access Management (FedRamp)"
+   ]
   },
   "montecarlo": {
    "name": "Monte Carlo",
@@ -15482,7 +15487,8 @@
    "rejected_roles": [
     "Director, FSI Predictive Technology",
     "Senior Performance Modeling",
-    "Manager, Chip Software"
+    "Manager, Chip Software",
+    "Principal Engineer, CUDA UMD - GPU Kernel Scheduling"
    ]
   },
   "nxtlevel": {
@@ -24496,15 +24502,6 @@
    "rejected": true,
    "status": "rejected 2026-12-22 (Senior Product Manager, Onboarding & Activation, P751746; Workday email)"
   },
-  "zip": {
-   "name": "Zip",
-   "dates": [
-    "2026-09-30"
-   ],
-   "count": 1,
-   "roles": [],
-   "status": "rejected 2026-10-09 (Staff Engineer): thanked for application; not moving forward"
-  },
   "zipco": {
    "name": "Zip Co Limited (Greenhouse board name for Zip)",
    "dates": [
@@ -24513,8 +24510,14 @@
    ],
    "count": 2,
    "roles": [
-    "Senior Data Engineer"
-   ]
+    "Senior Data Engineer",
+    "Staff Engineer"
+   ],
+   "rejected_roles": [
+    "Staff Engineer"
+   ],
+   "status": "rejected 2026-10-09 (Staff Engineer): thanked for application; not moving forward",
+   "note": "2026-12-25: merged the former 'zip' entry (Sep 30 Staff Engineer application + Oct 9 rejection), which Gmail shows was Zip Co Limited, not Zip (procurement, Ashby board 'zip')"
   },
   "zipcolimited": {
    "company": "zipcolimited",
@@ -36027,6 +36030,11 @@
     "Senior Product Manager, Retention",
     "Senior Software Engineer",
     "Lead Product Manager, Digital Identity & Payments"
+   ],
+   "rejected_roles": [
+    "Senior Software Engineer",
+    "Lead Product Manager, Digital Identity & Payments",
+    "Senior Product Manager, Retention"
    ]
   },
   "newsweek": {
@@ -36215,6 +36223,16 @@
     "Sr. Product Manager"
    ],
    "via": "Gmail confirmation 2026-12-24 01:20Z (Lever; sent by the applicant from the auto page)"
+  },
+  "selective": {
+   "name": "selective",
+   "dates": [
+    "2026-12-25"
+   ],
+   "count": 1,
+   "roles": [
+    "AI Business Lead- Excess & Surplus (Hybrid)"
+   ]
   }
  }
 }

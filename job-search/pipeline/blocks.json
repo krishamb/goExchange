@@ -1,19 +1,18 @@
 {
  "gh_last": {
-  "t": 1798188104.718059
+  "t": 1798224659.8983862
  },
  "remotive.com_last": {
-  "at_ts": 1798186657.146154
+  "at_ts": 1798209266.1486154
  },
  "jobicy.com_last": {
-  "at_ts": 1798180451.411438
+  "at_ts": 1798216486.1198857
  },
  "myworkdayjobs.com": {
-  "until": 1798210800,
+  "until": 1798228488.9977648,
   "code": 429,
-  "at": "2026-12-24T23:01:50Z",
-  "host": "capgroup.wd1.myworkdayjobs.com",
-  "why": "429 on every read since 15:50Z Dec 24 (wd5 and wd1 tenants): paused to 2026-12-25 15:00Z"
+  "at": "2026-12-25T18:54:48Z",
+  "host": "usbank.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798191740.7773554,
@@ -26,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798186663.8349967
+  "at_ts": 1798209272.9659693
  },
  "li_last": {
   "t": 1798188140.4374619
@@ -40,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798140890.7659159,
+  "until": 1798212876.4495773,
   "code": 403,
-  "at": "2026-12-24T18:34:50Z"
+  "at": "2026-12-25T14:34:36Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -67,9 +66,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798191704.600574,
+  "until": 1798228259.7747495,
   "code": 429,
-  "at": "2026-12-25T08:41:44Z"
+  "at": "2026-12-25T18:50:59Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -884,10 +883,10 @@
   "note": "refused the crypto lane agent 20261214d (https://www.berachain.com/careers) public careers page"
  },
  "www.remoterocketship.com": {
-  "until": 1797870244.4556587,
+  "until": 1798228737.3040946,
   "code": 403,
-  "at": "2026-12-21T15:24:04Z",
-  "note": "ashlev lane 20261221 (Monday daily): 403 on https://www.remoterocketship.com/us (one-hour pause)"
+  "at": "2026-12-25T18:58:57Z",
+  "note": "leadership lane 20261225d (ff.py): 403 on https://www.remoterocketship.com/us/jobs/head-of-engineering/ (one-hour pause)"
  },
  "www.builtinsf.com": {
   "until": 1797359484.3029943,
@@ -1446,10 +1445,10 @@
   "note": "remote lane 20261216e: 403 on https://www.springboard.com/careers (one-hour pause)"
  },
  "github.com": {
-  "until": 1798056238.7362263,
+  "until": 1798229069.3121374,
   "code": 403,
-  "at": "2026-12-23T19:03:58Z",
-  "note": "ashlev lane 20261223 (Wednesday): 403 on https://github.com/robots.txt (one-hour pause)"
+  "at": "2026-12-25T19:04:29Z",
+  "note": "leadership lane 20261225d (ff.py): 403 on https://github.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.exploretock.com": {
   "until": 1797455478.3179784,
@@ -1653,10 +1652,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1496,
-  "read": 51,
+  "i": 1517,
+  "read": 11,
   "of": 2112,
-  "at": "2026-12-25T08:41:44Z"
+  "at": "2026-12-25T18:50:59Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1825,11 +1824,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 85,
-  "read": 20,
+  "i": 77,
+  "read": 11,
   "of": 86,
-  "at": "2026-12-25T08:29:19Z",
-  "partial": true
+  "at": "2026-12-25T18:50:59Z"
  },
  "app.jobvite.com": {
   "until": 1798088277.3955133,
@@ -5100,5 +5098,11 @@
   "until": 1798144875.9303606,
   "code": 403,
   "at": "2026-12-24T19:41:15Z"
+ },
+ "aistartupjobs.com": {
+  "until": 1798228827.4709055,
+  "code": 403,
+  "at": "2026-12-25T19:00:27Z",
+  "note": "leadership lane 20261225d (ff.py): 403 on https://aistartupjobs.com/robots.txt (one-hour pause) robots.txt"
  }
 }

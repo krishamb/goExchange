@@ -1985,3 +1985,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (08:41Z, 1 kept, already known). About 520 boards per allowance tonight. li.py now skips an employer-board lookup when
   that board host is paused in blocks.json (it used to send Greenhouse a request during a 429 pause). The daily LinkedIn
   guest search (li1225a) got 429 on its one request; www.linkedin.com paused per li.py.
+- 2026-12-25 ~19:20Z (main session, from the day lanes' reports):
+  - harvest.py NO title rule: "contract" stays excluded (contract jobs, Contractor, Contract-to-Hire) except when the word names
+    a product area: "Contract Orchestration / Management / Lifecycle / Intelligence / Platform / Analytics / Review"
+    (Zip's "Staff Software Engineer, Contract Orchestration" was dropped as a contract job). Smart Contract stays allowed.
+  - gates.py ALIAS: harnessinc -> harness (the Greenhouse slug counted 0 prior against the ledger's 2), zipcolimited -> zipco.
+  - Ledger: the former "zip" entry (Sep 30 Staff Engineer application, Oct 9 rejection) was Zip Co Limited per the Greenhouse
+    emails ("Zip Co Application", security codes for "Zip Co Limited"); merged into zipco. Zip (procurement, Ashby "zip") now
+    has 0 applied + 1 listed (AP Automation); its Contract Orchestration role stays out by the level-bucket rule (both Staff).
+  - wd_tenants.json: usbank skipped (429 on the first request of two runs in a row, 17:26Z and 18:54Z, each pausing all Workday).
