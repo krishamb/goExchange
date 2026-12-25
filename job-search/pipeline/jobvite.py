@@ -89,7 +89,12 @@ print(f"jobvite {tag}: boards {len(boards)} | read {len(per)} | postings {len(po
 
 # Screen offline with harvest.py's own rules (HARVEST_FROM: no requests are made).
 env = dict(os.environ, HARVEST_FROM=rawp); env.setdefault("GATES_NO_CAP", "1")
-r = subprocess.run([sys.executable, os.path.join(HERE, "harvest.py"), f"jvs{tag}", DAYS, "greenhouse"], env=env, cwd=HERE, capture_output=True, text=True)
+# 2026-12-25 (dice lane): feed dates are midnight UTC, so a plain 7-day cut dropped postings dated exactly 7 days back
+# (12/18 at 19:00Z Dec 25 is 7.8 days old). Cut by date instead: keep postings dated on/after (today in PT - DAYS).
+_now = datetime.datetime.now(datetime.timezone.utc); _pt_today = (_now - datetime.timedelta(hours=8)).date()
+_cut = datetime.datetime.combine(_pt_today - datetime.timedelta(days=float(DAYS)), datetime.time(0), datetime.timezone.utc)
+DAYS_EFF = "%.4f" % ((_now - _cut).total_seconds() / 86400 + 0.001)
+r = subprocess.run([sys.executable, os.path.join(HERE, "harvest.py"), f"jvs{tag}", DAYS_EFF, "greenhouse"], env=env, cwd=HERE, capture_output=True, text=True)
 for ln in (r.stdout or "").splitlines():
     if ln.startswith("harvest "): print(ln.replace("harvest ", "screen ", 1)[:600])
 if r.returncode: print("  screen failed:", (r.stderr or "")[-400:])
