@@ -10,9 +10,14 @@ import gates as g, rows as R
 src, label = sys.argv[1], sys.argv[2]
 cands = json.load(open(src))
 store = R.load(); ids = {x["id"] for x in store}; keep, dropped = [], []
+# 2026-12-25: roles hand-reviewed out live only in reviewed_out.json (not rows.json), so ingesting a whole sweep file
+# re-added 22 of them; skip any posting URL already reviewed out (env INGEST_REVIEWED_OK=1 to override)
+try: _RO = {} if os.environ.get("INGEST_REVIEWED_OK") else json.load(open(os.path.join(HERE, "reviewed_out.json")))
+except Exception: _RO = {}
 for c in cands:
     co, ti, u = (c.get("company") or "").strip(), (c.get("title") or "").strip(), (c.get("url") or "").strip()
     if not co or not ti or not u: dropped.append((co, ti, "missing field")); continue
+    if u in _RO or (c.get("apply_url") or "").strip() in _RO: dropped.append((co, ti, "reviewed out before: " + str((_RO.get(u) or _RO.get((c.get("apply_url") or "").strip()) or {}).get("why", ""))[:80])); continue
     ok, why = g.allow(co, ti, u, extra=keep)
     if not ok: dropped.append((co, ti, why)); continue
     _pv = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in __import__("re").findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", str(c.get("pay") or ""))]
