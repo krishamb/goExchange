@@ -1980,3 +1980,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   lists' ROWS_POST_DAYS cut is computed from the UTC date, so at the 9 PM PT routine use ROWS_POST_DAYS=8 to keep
   roles posted on the Pacific date 7 days back (Dec 17 here). Greenhouse rounds kept getting cut off earlier through the
   day (398, 117, 192, 39, 12, 36 boards); next round after 06:49:59Z. Workday paused to 15:00Z.
+- 2026-12-25 08:45Z: Greenhouse h1225a read 470 boards (06:50-08:30Z, ended by its own 6000 s timeout, not refused; 0 new),
+  then h1225b continued with HARVEST_GH_CONTINUE=1 HARVEST_GH_PRIORITY=0 from board 1445 and was refused after 51 boards
+  (08:41Z, 1 kept, already known). About 520 boards per allowance tonight. li.py now skips an employer-board lookup when
+  that board host is paused in blocks.json (it used to send Greenhouse a request during a 429 pause). The daily LinkedIn
+  guest search (li1225a) got 429 on its one request; www.linkedin.com paused per li.py.

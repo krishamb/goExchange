@@ -84,6 +84,10 @@ def board_lookup(co, ti):
     for a in ("ashby", "lever", "greenhouse"):
         slug = idx.get(a, {}).get(g.norm(co)) or idx.get(a, {}).get(g.key(co))
         if not slug: continue
+        # 2026-12-25: respect a paused board host (blocks.json) instead of sending it another request; the next
+        # sweep of that board family picks the role up.
+        _host = {"ashby": "api.ashbyhq.com", "lever": "api.lever.co", "greenhouse": "boards-api.greenhouse.io"}[a]
+        if time.time() < float(BLOCKS.get(_host, {}).get("until", 0) or 0): return a, "", None
         time.sleep(1)
         try:
             u = {"ashby": f"https://api.ashbyhq.com/posting-api/job-board/{slug}", "lever": f"https://api.lever.co/v0/postings/{slug}?mode=json",

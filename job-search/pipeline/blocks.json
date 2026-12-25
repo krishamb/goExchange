@@ -1,12 +1,12 @@
 {
  "gh_last": {
-  "t": 1798174369.6023502
+  "t": 1798188104.718059
  },
  "remotive.com_last": {
-  "at_ts": 1798162463.6677384
+  "at_ts": 1798186657.146154
  },
  "jobicy.com_last": {
-  "at_ts": 1798166058.4549828
+  "at_ts": 1798180451.411438
  },
  "myworkdayjobs.com": {
   "until": 1798210800,
@@ -16,9 +16,9 @@
   "why": "429 on every read since 15:50Z Dec 24 (wd5 and wd1 tenants): paused to 2026-12-25 15:00Z"
  },
  "www.linkedin.com": {
-  "until": 1797665602.7641113,
+  "until": 1798191740.7773554,
   "code": 429,
-  "at": "2026-12-19T06:33:22Z"
+  "at": "2026-12-25T08:42:20Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -26,17 +26,17 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798162470.32707
+  "at_ts": 1798186663.8349967
  },
  "li_last": {
-  "t": 1798098546.193938
+  "t": 1798188140.4374619
  },
  "li_rot": {
-  "i": 3
+  "i": 4
  },
  "li_hist": {
   "t": [
-   1798098546.209765
+   1798188140.4524846
   ]
  },
  "himalayas.app": {
@@ -67,9 +67,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798177969.4632835,
+  "until": 1798191704.600574,
   "code": 429,
-  "at": "2026-12-25T04:52:49Z"
+  "at": "2026-12-25T08:41:44Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1653,10 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 991,
-  "read": 36,
+  "i": 1496,
+  "read": 51,
   "of": 2112,
-  "at": "2026-12-25T04:52:49Z"
+  "at": "2026-12-25T08:41:44Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1825,10 +1825,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 65,
+  "i": 85,
   "read": 20,
   "of": 86,
-  "at": "2026-12-25T04:52:49Z"
+  "at": "2026-12-25T08:29:19Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1798088277.3955133,
