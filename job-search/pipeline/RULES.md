@@ -1999,3 +1999,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   pauses all of Workday 1 h. Until Workday settles: run pending Workday BOT applications first after a pause ends, and
   search only afterwards (+15 min) with WD_GAP=10. Leadership-search tenants still unread: truist, regions, bmo, fis,
   cigna, cboe, blackbaud, db, travere, vhr-jazz, td (wd1224x, WD_RESUME=1).
+- 2026-12-25 23:36Z: Workday refused again after 2 requests (Cboe; earlier today usbank x2, PNC, BMO x2), each pausing all of
+  Workday 1 h. bmo and usbank are now skip:ed in wd_tenants.json. No more Workday searches today; tomorrow (Dec 26, after
+  ~15:00Z) first one wd_find for Blackbaud "Senior Software Engineer, AI Core Platform" (Himalayas alert 12-25; 0 prior),
+  then the leadership search's last tenants (cboe, blackbaud, db, td) with WD_WORDS='chief|vice president|head of|director'
+  WD_GAP=10.
