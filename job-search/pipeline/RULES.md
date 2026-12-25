@@ -1967,3 +1967,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   FDE and Vertex Director (both posted Dec 17, leaving the 7-day window after Dec 24) moved to Apply Myself with notes (check
   hybrid / check it is a technology role). Kohl's, Capital Group, Jazz stay in SC/wd_batch_1224_pending.json for the bot.
   Greenhouse h1224k read 192 boards from board 780, refused 22:41:27Z, 0 new; next round after 00:38:37Z.
+- 2026-12-25 00:14Z (applicant: "Keep applying, we need to reach 100"): sent a catch-up auto page
+  (ASHBY_AUTO_2026-12-25_0014Z_CATCHUP_WIN.html, queue clickrun_queue_2026-12-25_0014Z_catchup.json):
+  87 Ashby/Lever roles posted Dec 17-24 that were on earlier pages but are not applied per Gmail/ledger.
+  Leadership first; 2-per-company limit counted against the ledger (9 roles skipped by it). Later auto pages
+  exclude these via the clickrun_queue_*.json glob. Workday holds (Kohl's, Capital Group, Jazz, NBCUniversal x2,
+  Magnite) wait for Workday to reopen at 2026-12-25 15:00Z (wd_batch_1224_pending.json; NBCU and Magnite need
+  their Workday links first).
