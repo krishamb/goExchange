@@ -2031,3 +2031,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-26 ~17:00Z: Greenhouse boards-api rounds 2 h apart read 197 (h1226c, 12:12Z), 16 (h1226d, 14:53Z) and
   10 boards (h1226e, 16:55Z) before each 429, so its limit is not resetting within 2 h. Next round spaced 4 h out
   (h1226f ~20:58Z); keep 4 h gaps while rounds keep ending in under 20 boards.
+- 2026-12-26 18:11Z: Workday refused again (429 on cboe after 5 postings; earlier today a 429 on the second request of
+  the morning). Blackbaud's AI Core Platform role is out (pay max $157.5K). No more Workday searches today; the
+  leadership search's last tenants (blackbaud, db, td) wait for Sunday Dec 27 ~15:05Z (WD_RESUME=1, WD_GAP=10).

@@ -9,10 +9,10 @@
   "at_ts": 1798299229.3375027
  },
  "myworkdayjobs.com": {
-  "until": 1798301172.3808665,
+  "until": 1798312297.8596501,
   "code": 429,
-  "at": "2026-12-26T15:06:12Z",
-  "note": "429 on the Blackbaud job-detail read (blackbaud.wd1, R0014963) 5 s after one search; one-hour pause"
+  "at": "2026-12-26T18:11:37Z",
+  "host": "cboe.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798191740.7773554,
