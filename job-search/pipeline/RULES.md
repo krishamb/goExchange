@@ -2028,3 +2028,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   resume facts (roles, employers, systems built; no invented numbers or claims). GSK Staff AI/ML Engineer (Foundation Models of
   Medicine, SF) went this way (the form did not show the essays this time). E-signatures, assessments and CAPTCHAs stay with
   the applicant. Workday tenant names that differ from the company (travere) get a gates.py alias so the ledger key matches.
+- 2026-12-26 ~17:00Z: Greenhouse boards-api rounds 2 h apart read 197 (h1226c, 12:12Z), 16 (h1226d, 14:53Z) and
+  10 boards (h1226e, 16:55Z) before each 429, so its limit is not resetting within 2 h. Next round spaced 4 h out
+  (h1226f ~20:58Z); keep 4 h gaps while rounds keep ending in under 20 boards.
