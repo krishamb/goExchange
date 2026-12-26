@@ -1810,6 +1810,7 @@ BAY_LBL=re.compile(r"bay area|san francisco|\bsf\b|santa clara|san jos[e\u00e9]|
 RELOC_CLAIM=re.compile(r"\b(willing|open|able|plan(ning)?|happy|ready|prepared)\b.{0,20}\breloca\w*|\bwill relocate\b|\brelocating\b",re.I)
 NY_LBL=re.compile(r"new york|\bnyc\b|manhattan|brooklyn",re.I)
 CLAIM_NEG=re.compile(r"^\s*no\b|\bnot\b|\bunable\b|\bcannot\b|\bcan'?t\b|\bdon'?t\b|\bwould not\b|\bwon'?t\b",re.I)   # a negated option ('No, I do not live nearby') is never a claim
+JOB_IN_BAY=False   # set per job by the Workday bot: the role's office is in the Bay Area, so 'I live within commuting distance' is true
 def mask_hear(texts,label):
     """'How did you hear about us?': never pick an option that claims a referral, an event, a recruiter or LinkedIn.
     Location questions: never a 'Santa Clara' outside the US (Santa Clara, Villa Clara, Cuba)."""
@@ -1822,7 +1823,7 @@ def mask_hear(texts,label):
         elif t and AUTH_LBL.search(label or "") and sponsor_claim(t): t=""
         elif t and STATUS_LBL.search(label or "") and status_claim(t): t=""   # 2026-12-18: never 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder' ... (U.S. citizen)
         elif t and DEG_LBL.search(label or "") and DEG_BAD.search(t): t=""   # 2026-12-19: never an in-progress / incomplete degree (his bachelor's is complete)
-        elif t and COMMUTE_CLAIM.search(t) and not CLAIM_NEG.search(t) and not BAY_LBL.search(label or ""): t=""   # 2026-12-19 Raymond James (St. Petersburg FL): never claim to live within commuting distance of an office outside the Bay Area
+        elif t and COMMUTE_CLAIM.search(t) and not CLAIM_NEG.search(t) and not BAY_LBL.search(label or "") and not JOB_IN_BAY: t=""   # 2026-12-19 Raymond James (St. Petersburg FL): never claim to live within commuting distance of an office outside the Bay Area
         elif t and RELOC_CLAIM.search(t) and not CLAIM_NEG.search(t) and not NY_LBL.search(label or ""): t=""   # he would relocate to New York City only (never claim it for another place)
         out.append(t)
     return out
