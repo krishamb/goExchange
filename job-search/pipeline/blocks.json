@@ -1918,10 +1918,10 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1798143294.1153123,
+  "until": 1798315898.3645182,
   "code": 503,
-  "at": "2026-12-24T19:14:54Z",
-  "note": "leadership lane 20261224d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
+  "at": "2026-12-26T19:11:38Z",
+  "note": "leadership lane 20261226d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,
