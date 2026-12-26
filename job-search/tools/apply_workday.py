@@ -531,6 +531,8 @@ async def listbox_choose(page, button, ranker, typeahead=""):
             await page.wait_for_timeout(400)
             bt, ot = norm((await button.inner_text()).strip()), norm(texts[k])
             if bt == ot or (len(bt) >= 6 and (ot.startswith(bt) or bt.startswith(ot))): return texts[k], texts   # CrowdStrike: the option adds a 'Region specific: ...' line the button does not show
+        try: LB_ERR.append("clicked option %d but the button shows: %s" % (k, (await button.inner_text()).strip()[:160]))   # 2026-12-26 Shipt: why a found option did not stick
+        except Exception: pass
         return None, texts
     except Exception as e:
         LB_ERR.append(f"{type(e).__name__}: {str(e).splitlines()[0][:120] if str(e) else ''}")
