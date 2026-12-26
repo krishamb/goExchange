@@ -2023,3 +2023,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     the Fed/CFPB; N/A), Solventum FDE AI & Automation (AI/automation experience Yes, resume-backed), Cadence Design Systems
     Lead SWE (never applied to Cadence Design Systems: the ledger's 'cadence' entry is Cadence Solutions; commitments No).
     Elavon (12-17), Solventum SDM (12-15), Pfizer (12-08) and the older Cadence drafts are outside the 7-day window.
+- 2026-12-26 ~01:15Z (autonomy follow-up): essay questions such as "Why did you choose to apply to <company>?" and "What makes
+  you a great candidate?" are no longer held for the applicant. The bot answers them with per-item overrides written only from
+  resume facts (roles, employers, systems built; no invented numbers or claims). GSK Staff AI/ML Engineer (Foundation Models of
+  Medicine, SF) went this way (the form did not show the essays this time). E-signatures, assessments and CAPTCHAs stay with
+  the applicant. Workday tenant names that differ from the company (travere) get a gates.py alias so the ledger key matches.

@@ -35,6 +35,7 @@ ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane):
          "ign": "ziffdavis", "ookla": "ziffdavis", "humblebundle": "ziffdavis", "retailmenot": "ziffdavis", "ziffdavisshopping": "ziffdavis",   # 2026-12-24: Ziff Davis brands share one Jobvite company
          "thomsonreutersus": "thomsonreuters",   # 2026-12-22 (dice lane): Dice names the company "Thomson Reuters U.S. Inc."
          "kaon": "echoneurotechnologies",   # 2026-12-09: the Greenhouse board "echo" now names the company Kaon (Echo Neurotechnologies)
+         "travere": "traveretherapeutics",   # 2026-12-26: the Workday tenant name
          "slashslash": "slash", "nicesystems": "nice", "niceltd": "nice", "hpdevelopmentlp": "hp", "hpinc": "hp",   # 2026-12-08: Dice company names (dice lane)
          "amazonwebservicesaws": "amazon", "amazonwebservices": "amazon", "aws": "amazon", "amazonscience": "amazon",
          "metaplatforms": "meta", "googledeepmind": "google", "alphabet": "google",
