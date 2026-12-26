@@ -2004,3 +2004,22 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ~15:00Z) first one wd_find for Blackbaud "Senior Software Engineer, AI Core Platform" (Himalayas alert 12-25; 0 prior),
   then the leadership search's last tenants (cboe, blackbaud, db, td) with WD_WORDS='chief|vice president|head of|director'
   WD_GAP=10.
+- 2026-12-26 ~00:05Z (applicant): "I do have a valid driver license, US Citizen, Open for relocating, Hybrid or REmote" and
+  "you should not ask any questions to me, Be autonomous".
+  * Driver's license questions -> Yes. Relocation questions -> Yes (open to relocating); apply.py / apply_workday.py updated.
+    Work modes: hybrid or remote (fully on-site roles still follow the 2026-12-22/23 on-site rules). The location scope
+    (remote US, SF Bay Area, NYC, NJ senior) is unchanged.
+  * NO MORE QUESTIONS TO THE APPLICANT. Gated questions are decided from the saved facts, the ledger and the two resumes:
+    family / relatives in government, SGO, relatives at the company -> No; outside activities, commitments to another
+    employer, second job, board seats -> None / No (Hyperion AI ended 06/2026); IP ownership (patents / trademarks /
+    copyrights) -> No (none on either resume); current employment by a named employer (e.g. Federal Reserve / CFPB) -> No;
+    "applied here before?" -> from the ledger; experience attestations -> Yes only where a resume supports them (AI agents,
+    LLM / generative AI, workflow automation, production delivery, AWS, Kafka, Jenkins, Terraform, SQL); unsupported
+    specifics (e.g. Redshift, Bitbucket, Docker years) -> the role goes to Apply Myself, no question asked.
+  * Still never done by a bot (role goes to Apply Myself silently): e-signatures / typed-name signatures, CAPTCHA or human
+    verification, assessments, SSN / DOB / ID numbers, references.
+  * Held Workday roles now answered (batch wd_batch_1226a.json, run after the Workday pause): Travere Director (driver's
+    license Yes), Intel Edge Agentic AI PM (IP No, outside activities None), Federal Reserve FedNow Sr SWE (not employed by
+    the Fed/CFPB; N/A), Solventum FDE AI & Automation (AI/automation experience Yes, resume-backed), Cadence Design Systems
+    Lead SWE (never applied to Cadence Design Systems: the ledger's 'cadence' entry is Cadence Solutions; commitments No).
+    Elavon (12-17), Solventum SDM (12-15), Pfizer (12-08) and the older Cadence drafts are outside the 7-day window.
