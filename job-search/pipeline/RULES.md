@@ -2034,3 +2034,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-26 18:11Z: Workday refused again (429 on cboe after 5 postings; earlier today a 429 on the second request of
   the morning). Blackbaud's AI Core Platform role is out (pay max $157.5K). No more Workday searches today; the
   leadership search's last tenants (blackbaud, db, td) wait for Sunday Dec 27 ~15:05Z (WD_RESUME=1, WD_GAP=10).
+- 2026-12-26 21:45Z: Greenhouse round h1226f (4 h after the 16:55Z 429) read 219 boards (7,144 postings) before a 403 at
+  21:44:57Z; 2 new kept, both Qualified Digital agency roles on site at a pharma client (out). Since 2 h gaps after big rounds
+  read only 16 and 10 boards earlier today, the next round (h1226g, from board 681) starts 4 h after this refusal (~01:45Z).
