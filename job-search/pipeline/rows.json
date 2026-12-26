@@ -81978,7 +81978,8 @@
   "note": "Posted 2026-12-24 (indeed); remote, Remote, Maryland, DC, or Northern Virginia; $160,000 - $190,000. Indeed job alert 2026-12-25 1:27 AM PT ('Easily apply' on Indeed only; no employer posting found). Product: Escalate (shift-start incident tooling). Remote is listed alongside MD / DC / Northern Virginia, so remote may be limited to that region; check before applying. Source: Indeed CTO alert 2026-12-25.",
   "id": "a96575b6e07d",
   "added": "2026-12-25T09:34:41Z",
-  "sent": []
+  "sent": [],
+  "dropped": "recruiter posting for a client (Malloy Industries places fractional executives; 'Escalate' is the client): recruiter-for-client postings are out (2026-12-26)"
  },
  {
   "route": "bot_hold",
