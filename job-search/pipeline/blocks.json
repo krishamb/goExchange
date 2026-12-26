@@ -847,10 +847,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1798142248.617432,
+  "until": 1798315013.6935918,
   "code": 429,
-  "at": "2026-12-24T18:57:28Z",
-  "note": "leadership lane 20261224d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=chief%20technology%20officer&location=United%20States&day_range=7 (one-hour pause) Workable public search"
+  "at": "2026-12-26T18:56:53Z",
+  "note": "leadership lane 20261226d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20engineering&location=United%20States&day_range=7 (one-hour pause) Workable public search"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -5104,5 +5104,11 @@
   "code": 403,
   "at": "2026-12-25T19:00:27Z",
   "note": "leadership lane 20261225d (ff.py): 403 on https://aistartupjobs.com/robots.txt (one-hour pause) robots.txt"
+ },
+ "www.workingincrypto.com": {
+  "until": 1798315359.2645924,
+  "code": 429,
+  "at": "2026-12-26T19:02:39Z",
+  "note": "leadership lane 20261226d (ff.py): 429 on https://www.workingincrypto.com/ (one-hour pause)"
  }
 }
