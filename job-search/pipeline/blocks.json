@@ -3,7 +3,7 @@
   "t": 1798272162.8471503
  },
  "remotive.com_last": {
-  "at_ts": 1798256045.9585822
+  "at_ts": 1798277654.6064248
  },
  "jobicy.com_last": {
   "at_ts": 1798270438.9422588
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798256052.6211522
+  "at_ts": 1798277661.249924
  },
  "li_last": {
   "t": 1798274580.8644736
@@ -39,10 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798245280.1376243,
+  "until": 1798281264.6888947,
   "code": 403,
-  "at": "2026-12-25T23:34:40Z",
-  "why": "403 on job pages (4 of 4) while looking up a Himalayas alert email's roles"
+  "at": "2026-12-26T09:34:24Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
