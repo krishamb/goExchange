@@ -43514,7 +43514,8 @@
    "2026-12-16T05:00:23Z",
    "2026-12-17T05:17:01Z"
   ],
-  "listing_url": "https://builtin.com/job/sr-director-engineering/13130164"
+  "listing_url": "https://builtin.com/job/sr-director-engineering/13130164",
+  "dropped": "outside the 7-day window (posted 2026-12-10/11; listed 12-17/19, not applied); frees Duck Creek's 2-per-company slot for its newer Senior Director, Software Architecture role (2026-12-26)"
  },
  {
   "company": "F\u00e9lix (felixpago)",
@@ -58500,7 +58501,8 @@
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
   ],
-  "listing_url": "https://builtin.com/job/senior-manager-agentic-operations-platform-engineering/13194374"
+  "listing_url": "https://builtin.com/job/senior-manager-agentic-operations-platform-engineering/13194374",
+  "dropped": "outside the 7-day window (posted 2026-12-10/11; listed 12-17/19, not applied); frees Duck Creek's 2-per-company slot for its newer Senior Director, Software Architecture role (2026-12-26)"
  },
  {
   "route": "apply_myself",
@@ -82039,6 +82041,18 @@
   "note": "Posted 2026-12-22 (lever); remote, United States (remote); pay not stated. Himalayas alert email 2026-12-25 23:21Z -> employer Lever board 'kinter' (createdAt 2026-12-22, remote US, full-time; pay not stated). Kinter builds AI agents for the expense side of the accounting close for mid-market finance teams (fintech). 0 prior applications. Source: Himalayas alert 1225.",
   "id": "3620831b00c5",
   "added": "2026-12-25T23:35:30Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Duck Creek Technologies",
+  "title": "Senior Director, Software Architecture",
+  "url": "https://builtin.com/job/senior-director-software-architecture/13969479",
+  "apply_url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers",
+  "note": "Posted 2026-12-25 (workday); remote, Remote (US; Built In remote leadership list; 7 locations); $234K-$275K. Posted 2026-12-25 (Built In; confirm the employer date on Duck Creek's Workday site). Leads Duck Creek's Software Architecture function (P&C-insurance SaaS); $234K-$275K; ~10% travel. Executive resume. Duck Creek's Workday wants your account's email verified and the verification email never arrived on 2026-12-15, so the bot cannot apply: sign in on Duck Creek's careers site ('Resend verification'), search the title and apply. Source: builtin lane 20261226d. Source: builtin lane 20261226d.",
+  "id": "2a71222d767b",
+  "added": "2026-12-26T19:05:03Z",
   "sent": []
  }
 ]
