@@ -82078,5 +82078,41 @@
   "id": "0dff00a27082",
   "added": "2026-12-26T22:39:21Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Constellation Payments",
+  "title": "Head of Product",
+  "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Philadelphia-PA--ProviderSoft/Head-of-Product_R56020",
+  "apply_url": "",
+  "note": "Posted 2026-12-22. Leadership lane 20261227d. Constellation Payment Processing (payments for software platforms; part of Jonas Software / Constellation Software). Runs Product and Engineering (Director of Product, Director of Engineering, QA Manager), reports to the CEO, owns the roadmap and R&D budget, leads an AI-driven development shift. Asks 12+ years in product or software engineering incl. 5+ leading multi-team orgs, and deep payments (PayFac / processor / gateway) experience. Pay not stated. Travel under 15%. Req R56020. Check the location before applying: Himalayas (a remote-only board) lists it as remote US, but the Workday site files it under Philadelphia, PA (ProviderSoft); skip it if the posting says on-site or hybrid in Philadelphia. This Workday site refuses automated requests (RULES 2026-12-19), so no bot. ",
+  "id": "3bc4ec7cc7f1",
+  "added": "2026-12-27T19:21:26Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Constellation Payments",
+  "title": "Director of Engineering",
+  "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Philadelphia-PA--ProviderSoft/Director-of-Engineering_R56026-1",
+  "apply_url": "",
+  "note": "Posted 2026-12-22. Leadership lane 20261227d. Constellation Payment Processing (payments platform). Leads all engineering on the payments platform, reports to the Head of Product; people manager; leads the move to AI coding agents and spec-driven development; builds three pods from Q2 2027; DevOps and SecOps report in. Asks 10+ years software engineering incl. 5+ leading teams and managers; Java / TypeScript / Python, AWS; money-movement experience (authorization, settlement, chargebacks, KYC / KYB, PCI). Pay not stated. Travel under 15%. Req R56026-1. Check the location before applying: Himalayas (a remote-only board) lists it as remote US, but the Workday site files it under Philadelphia, PA (ProviderSoft); skip it if the posting says on-site or hybrid in Philadelphia. This Workday site refuses automated requests (RULES 2026-12-19), so no bot. ",
+  "id": "6ebf115641fe",
+  "added": "2026-12-27T19:21:26Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Memorial Sloan Kettering Cancer Center",
+  "title": "Associate Director - Care Delivery AI",
+  "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Associate-Director---Care-Delivery-AI-_105227",
+  "apply_url": "https://careers.mskcc.org/vacancies/105227-associate-director-care-delivery-ai/",
+  "note": "Posted 2026-12-23 (Warmada list from Workday; MSK's own page has no date; req 105227 is in sequence with MSK's 12-24 req 105242). Ashby/Lever lane 20261227d. New York, NY hybrid (on site 3 times a month); $169,100-$278,800. Informatics & IT, reports to the VP of Epic; owns the Care Delivery AI roadmap (Epic AI, third-party healthcare AI, LLMs, agentic workflows) and AI technical leadership across teams. Asks 5+ years with healthcare applications (EHR / PACS / revenue cycle) and 5+ years leading teams. Applied AI leadership, not end-user IT. Workday bot with the executive resume.",
+  "id": "147eaf430d38",
+  "added": "2026-12-27T19:23:07Z",
+  "sent": []
  }
 ]

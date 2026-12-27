@@ -2045,3 +2045,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-27 10:48Z: Greenhouse round h1226i (4 h after the 06:17Z 429) read 138 boards (20 priority + 118; 3,823 postings) before a 429 at 10:47:59Z; 1 kept (Ultima Genomics Senior Systems Engineer), already reviewed, so 0 new. Next round h1227a from board 902, 4 h after this 429 (~14:49Z).
 - 2026-12-27 15:04Z: Greenhouse round h1227a (4 h after the 10:47Z 429) read 64 boards (20 priority + 44; 3,205 postings) before a 429 at 15:03:49Z; 0 kept. Next round h1227b from board 948, 4 h after this 429 (~19:05Z).
 - 2026-12-27 15:10Z: Sunday Workday step done. The leadership search (wd1224x, WD_WORDS chief|vice president|head of|director) read the last three sites: Blackbaud 15 postings, Deutsche Bank 78, TD Bank 52, then a 429 on td.wd3 at 15:09:38Z (every Workday tenant paused 1 h, to ~16:10Z). All 306 Workday sites are now covered for this pass; 10 kept, all already applied or listed, so 0 new. No more Workday searches today unless a new lead needs one job lookup.
+- 2026-12-27 19:30Z: Daily lanes 20261227d (brief lanes/BRIEF_20261227d.md, window on/after Dec 20, 2-per-company gate): builtin 0
+  (Built In nearly empty over the holiday; suggestion: add all-level remote dev / product / AI-ML lists to builtin.py, since
+  robots disallows /jobs/*mid-level and level-less cards never reach the /senior lists), vc 0 (One Step Software PM is
+  Wellfound-only and undated, out), dice + jobvite 0 (Trilon Group's Principal Data Platform Architect is a re-dated Oct 28
+  Pinpoint posting), ashlev 1 (Memorial Sloan Kettering Associate Director - Care Delivery AI, NYC hybrid, $169-279K) and
+  leadership 2 (Constellation Payments Head of Product + Director of Engineering, Dec 22; Jonas Software's Workday site
+  refuses bots, so both are on Apply Myself with a "check the location first" note: Himalayas lists them remote US, Workday
+  files them under Philadelphia). Ashby boards solanalabs and plasma (crypto) added to the hourly sweep. Constellation Payments
+  is gated as its own company (a separate Jonas business), not under "Jonas Software".
+- 2026-12-27 19:28Z: Memorial Sloan Kettering Associate Director - Care Delivery AI SUBMITTED by the Workday bot (executive
+  resume, tenant msk.wd108). Treated as applied-AI leadership, not corporate IT (it owns the care-delivery AI roadmap). The
+  first run stopped on two questions the bot had no rule for; tools/apply.py now answers "Desired Annual Pay" (desired
+  (annual |base )?pay -> $250,000 - $325,000; Workday's number field took 250000) and an explicit "Would you like to opt out
+  of this (AI) feature?" with No (the applicant consents to AI screening). Sunday Dec 27 PT: 1 application.
+- 2026-12-27 19:26Z: Greenhouse round h1227b (4 h after the 15:03Z 429) read 96 boards (20 priority + 76; 3,773 postings)
+  before a 429 at 19:25:56Z; 0 kept. Next round h1227c from board 1025, 4 h after this 429 (~23:27Z).
