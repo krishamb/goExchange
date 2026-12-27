@@ -2070,3 +2070,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Oracle orc1227a (40 career sites, 7 days): kept 3, all already listed. YC yc1227a: kept 2, both screened before
     (OneText Senior AI Engineer: 3+ years; JustAI Senior/Staff Platform Engineer: JustAI's careers page lists all four
     engineering roles incl. Head of Engineering as "In office, 5 days a week" in SF FiDi -> out, recorded in reviewed_out).
+- 2026-12-27 Greenhouse round h1227c (23:27Z, from board 1025): 20 priority boards + 19 others = 39 boards, 2,825 postings,
+  kept 0 (2,675 older than 7 days, 123 title, 15 location, 9 company limit); boards-api answered 429 at 23:36:45Z (paused 1 h).
+  Next round h1227d from board 1044 after 03:37:45Z (send_later at 03:38Z, 7:38 PM PT).
