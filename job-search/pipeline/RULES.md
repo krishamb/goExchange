@@ -2040,3 +2040,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-27 01:51Z: Greenhouse round h1226g (4 h after the 21:44:57Z 403) read only 25 boards (20 priority + 5) before a
   429; 0 kept. Rounds on Dec 26 UTC read 197, 16, 10, 219 and 25 boards, so a long wait does not fully refill the allowance
   in the daytime (overnight rounds read the most). Next round h1226h from board 686, 4 h after this 429 (~05:51Z).
+- 2026-12-27 06:17Z: Greenhouse round h1226h (4 h after the 01:51Z 429) read 117 boards (4,050 postings) before a 429; 0 kept.
+  Next round h1226i from board 784, 4 h after this 429 (~10:17Z).
