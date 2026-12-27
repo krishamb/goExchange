@@ -6130,5 +6130,23 @@
   "title": "Staff AI Research Engineer",
   "why": "robotics company, research engineer (hardware/robotics + research IC rules)",
   "at": "2026-12-27T12:34:54Z"
+ },
+ "https://builtin.com/job/chief-staff-cto/13713701": {
+  "company": "Dropbox",
+  "title": "Chief of Staff to CTO",
+  "why": "Chief of Staff (rule: out)",
+  "at": "2026-12-27T15:34:05Z"
+ },
+ "https://builtin.com/job/field-cto/13928714": {
+  "company": "Upwind Security",
+  "title": "Field CTO",
+  "why": "Field CTO = pre-sales / customer-facing; security-only company",
+  "at": "2026-12-27T15:34:05Z"
+ },
+ "https://builtin.com/job/finance-field-cto/13860262": {
+  "company": "Sigma Computing",
+  "title": "Finance Field CTO",
+  "why": "Field CTO = pre-sales / customer-facing",
+  "at": "2026-12-27T15:34:05Z"
  }
 }
