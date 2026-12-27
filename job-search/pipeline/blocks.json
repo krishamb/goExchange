@@ -138,10 +138,9 @@
   "why": "resolver lane 2 20261217a: 403 on a weworkremotely.com job page (one-hour pause)"
  },
  "builtin.com": {
-  "until": 1797868849.2081594,
+  "until": 1798411324.1522584,
   "code": 429,
-  "at": "2026-12-21T15:00:49Z",
-  "note": "builtin lane 20261221: 429 during builtin.py b1221 (IC sweep) at 15:00:49Z, ~67 Built In requests in ~3 min after b1221L; 1 h pause (builtin.py stops all Built In hosts)"
+  "at": "2026-12-27T21:42:04Z"
  },
  "lensa.com": {
   "until": 1796430926.7033303,

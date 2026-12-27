@@ -6154,5 +6154,29 @@
   "title": "Product Manager",
   "why": "Wellfound-only posting (cloud never fetches Wellfound), no employer date, seed-stage PM with pay not stated",
   "at": "2026-12-27T19:17:25Z"
+ },
+ "https://www.ycombinator.com/companies/justai/jobs/nkbbmuG-senior-staff-platform-engineer": {
+  "company": "JustAI",
+  "title": "Senior/Staff Platform Engineer",
+  "at": "2026-12-27T21:46:32Z",
+  "why": "JustAI (YC W24) careers page: San Francisco FiDi, in office 5 days a week -> out (applicant 2026-12-22: no 5-day on-site in NY or SF; strictly on-site exec out); $150-300K, 5-6+ years (yc1227a)"
+ },
+ "https://getjust.ai/careers#head-of-engineering": {
+  "company": "JustAI",
+  "title": "Head of Engineering",
+  "at": "2026-12-27T21:46:32Z",
+  "why": "JustAI (YC W24) careers page: San Francisco FiDi, in office 5 days a week -> out (applicant 2026-12-22: no 5-day on-site in NY or SF; strictly on-site exec out); $180-350K, 10+ years"
+ },
+ "https://getjust.ai/careers#senior-staff-data-engineer": {
+  "company": "JustAI",
+  "title": "Senior/Staff Data Engineer",
+  "at": "2026-12-27T21:46:32Z",
+  "why": "JustAI (YC W24) careers page: San Francisco FiDi, in office 5 days a week -> out (applicant 2026-12-22: no 5-day on-site in NY or SF; strictly on-site exec out); $150-300K, 6+ years"
+ },
+ "https://getjust.ai/careers#senior-staff-full-stack-product-engineer": {
+  "company": "JustAI",
+  "title": "Senior/Staff Full Stack Product Engineer",
+  "at": "2026-12-27T21:46:32Z",
+  "why": "JustAI (YC W24) careers page: San Francisco FiDi, in office 5 days a week -> out (applicant 2026-12-22: no 5-day on-site in NY or SF; strictly on-site exec out)"
  }
 }
