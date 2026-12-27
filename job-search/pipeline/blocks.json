@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798383829.7536037
+  "t": 1798398970.090079
  },
  "remotive.com_last": {
   "at_ts": 1798396458.7212965
@@ -39,9 +39,10 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798374867.804541,
+  "until": 1798402325.6215153,
   "code": 403,
-  "at": "2026-12-27T11:34:27Z"
+  "at": "2026-12-27T19:12:05Z",
+  "note": "leadership lane 20261227d (ff.py): 403 on https://himalayas.app/companies/constellation-payments/jobs/director-of-engineering-3022056536 (one-hour pause)"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -391,10 +392,10 @@
   "note": "vc1 lane 20261218d: 403 on https://careers.nea.com/jobs (one-hour pause)"
  },
  "www.finsmes.com": {
-  "until": 1798079850.9291353,
+  "until": 1798402134.1041164,
   "code": 403,
-  "at": "2026-12-24T01:37:30Z",
-  "note": "ashlev lane 20261224n (Dec 23 PT night): 403 on https://www.finsmes.com/robots.txt (one-hour pause)"
+  "at": "2026-12-27T19:08:54Z",
+  "note": "ashlev lane 20261227d (Dec 27 PT day): 403 on https://www.finsmes.com/robots.txt (one-hour pause)"
  },
  "cryptojobslist.com": {
   "until": 1797148957.9625607,
@@ -847,10 +848,10 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1798315013.6935918,
+  "until": 1798401572.6563807,
   "code": 429,
-  "at": "2026-12-26T18:56:53Z",
-  "note": "leadership lane 20261226d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20engineering&location=United%20States&day_range=7 (one-hour pause) Workable public search"
+  "at": "2026-12-27T18:59:32Z",
+  "note": "leadership lane 20261227d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20engineering&location=United%20States&day_range=7 (one-hour pause) Workable public search"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -1652,10 +1653,11 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 948,
-  "read": 64,
+  "i": 978,
+  "read": 50,
   "of": 2113,
-  "at": "2026-12-27T15:03:49Z"
+  "at": "2026-12-27T19:16:09Z",
+  "partial": true
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1824,10 +1826,11 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 85,
+  "i": 19,
   "read": 20,
   "of": 86,
-  "at": "2026-12-27T15:03:49Z"
+  "at": "2026-12-27T19:16:09Z",
+  "partial": true
  },
  "app.jobvite.com": {
   "until": 1798088277.3955133,
@@ -1853,9 +1856,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798289536.4570923,
+  "until": 1798401649.8161633,
   "code": 429,
-  "at": "2026-12-26T11:52:16Z"
+  "at": "2026-12-27T19:00:49Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -1918,10 +1921,10 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1798315898.3645182,
+  "until": 1798401820.1617744,
   "code": 503,
-  "at": "2026-12-26T19:11:38Z",
-  "note": "leadership lane 20261226d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
+  "at": "2026-12-27T19:03:40Z",
+  "note": "leadership lane 20261227d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,
