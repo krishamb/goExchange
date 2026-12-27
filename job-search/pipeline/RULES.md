@@ -2061,3 +2061,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   of this (AI) feature?" with No (the applicant consents to AI screening). Sunday Dec 27 PT: 1 application.
 - 2026-12-27 19:26Z: Greenhouse round h1227b (4 h after the 15:03Z 429) read 96 boards (20 priority + 76; 3,773 postings)
   before a 429 at 19:25:56Z; 0 kept. Next round h1227c from board 1025, 4 h after this 429 (~23:27Z).
+- 2026-12-27 ~21:35-21:52Z (1:35-1:52 PM PT) extra reads, all 0 new:
+  * Built In ALL-LEVEL lists (robots.txt allows /jobs/<mode>/<category> with daysSinceUpdated first; /jobs/*mid-level stays
+    disallowed): builtin.py biall1227a with BI_DAYS=7 over remote dev-engineering / ai-machine-learning / product-management /
+    data-analytics, builtinsf dev / AI-ML / product and builtinnyc hybrid dev / AI-ML / product -> 241 cards, 169 already
+    seen, 60 title, 0 rows; builtin.com answered 429 near the end (paused 1 h by builtin.py). Low yield: not worth repeating
+    (the leveled lists already catch the senior cards).
+  * Oracle orc1227a (40 career sites, 7 days): kept 3, all already listed. YC yc1227a: kept 2, both screened before
+    (OneText Senior AI Engineer: 3+ years; JustAI Senior/Staff Platform Engineer: JustAI's careers page lists all four
+    engineering roles incl. Head of Engineering as "In office, 5 days a week" in SF FiDi -> out, recorded in reviewed_out).
