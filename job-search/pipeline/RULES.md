@@ -2037,3 +2037,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-26 21:45Z: Greenhouse round h1226f (4 h after the 16:55Z 429) read 219 boards (7,144 postings) before a 403 at
   21:44:57Z; 2 new kept, both Qualified Digital agency roles on site at a pharma client (out). Since 2 h gaps after big rounds
   read only 16 and 10 boards earlier today, the next round (h1226g, from board 681) starts 4 h after this refusal (~01:45Z).
+- 2026-12-27 01:51Z: Greenhouse round h1226g (4 h after the 21:44:57Z 403) read only 25 boards (20 priority + 5) before a
+  429; 0 kept. Rounds on Dec 26 UTC read 197, 16, 10, 219 and 25 boards, so a long wait does not fully refill the allowance
+  in the daytime (overnight rounds read the most). Next round h1226h from board 686, 4 h after this 429 (~05:51Z).
