@@ -2042,3 +2042,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   in the daytime (overnight rounds read the most). Next round h1226h from board 686, 4 h after this 429 (~05:51Z).
 - 2026-12-27 06:17Z: Greenhouse round h1226h (4 h after the 01:51Z 429) read 117 boards (4,050 postings) before a 429; 0 kept.
   Next round h1226i from board 784, 4 h after this 429 (~10:17Z).
+- 2026-12-27 10:48Z: Greenhouse round h1226i (4 h after the 06:17Z 429) read 138 boards (20 priority + 118; 3,823 postings) before a 429 at 10:47:59Z; 1 kept (Ultima Genomics Senior Systems Engineer), already reviewed, so 0 new. Next round h1227a from board 902, 4 h after this 429 (~14:49Z).
