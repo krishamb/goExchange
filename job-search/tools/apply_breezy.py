@@ -1053,6 +1053,8 @@ async def at_end(page, job):
     if hits:   # never ticked, solved or bypassed
         job.report["result"] = "NOT SUBMITTED: captcha"; return
     btn = page.locator('form[name="form"] button[type="submit"]').first
+    if not await btn.count():   # 2026-12-28: Breezy's older (Angular) page template uses <button type="button" ng-click="apply()"> (Insightful)
+        btn = page.locator('button[ng-click="apply()"]:visible').filter(has_text=re.compile(r"submit application", re.I)).first
     if not await btn.count():
         job.report["result"] = ("DRY RUN: " if not SUBMIT else "NOT SUBMITTED: ") + "no 'Submit Application' button found"; return
     if not SUBMIT:
@@ -1077,7 +1079,7 @@ async def at_end(page, job):
             job.report["submitted"] = True; job.report["result"] = re.sub(r"\s+", " ", body)[:300]; job.report["confirmation_url"] = page.url
             await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_submitted.png", full_page=True); return
         errs = (await page.evaluate(FORM_ERRORS_JS)) if not form_left else []
-        busy = await page.locator('form[name="form"] button[type="submit"].submitting, form[name="form"] button[type="submit"][disabled]').count()
+        busy = await page.locator('form[name="form"] button[type="submit"].submitting, form[name="form"] button[type="submit"][disabled], button[ng-click="apply()"].submitting, button[ng-click="apply()"][disabled]').count()
         if (errs or FAIL.search(body)) and page.url == before and not busy:
             job.report["errors"] += [e[:200] for e in errs[:8]] or [FAIL.search(body).group(0)]
             break

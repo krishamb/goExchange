@@ -1,0 +1,2915 @@
+[
+{
+"ats": "breezy",
+"slug": "1up-health",
+"company": "1Up Health"
+},
+{
+"ats": "breezy",
+"slug": "25madison-llc",
+"company": "25madison"
+},
+{
+"ats": "breezy",
+"slug": "75f",
+"company": "75F"
+},
+{
+"ats": "breezy",
+"slug": "aarki",
+"company": "Aarki"
+},
+{
+"ats": "breezy",
+"slug": "ablefy",
+"company": "Ablefy "
+},
+{
+"ats": "breezy",
+"slug": "accelone",
+"company": "AccelOne",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "accrete-ai",
+"company": "Accrete"
+},
+{
+"ats": "breezy",
+"slug": "adnet-accountnet-inc",
+"company": "AdNet AccountNet",
+"skip": "staffing firm"
+},
+{
+"ats": "breezy",
+"slug": "adquick",
+"company": "AdQuick"
+},
+{
+"ats": "breezy",
+"slug": "advisorengine",
+"company": "AdvisorEngine"
+},
+{
+"ats": "breezy",
+"slug": "agbo",
+"company": "AGBO"
+},
+{
+"ats": "breezy",
+"slug": "aiden-technologies-inc",
+"company": "Aiden Technologies, Inc"
+},
+{
+"ats": "breezy",
+"slug": "aimpoint-digital",
+"company": "Aimpoint Digital",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "aja-labs-inc",
+"company": "Aja Labs"
+},
+{
+"ats": "breezy",
+"slug": "alasco",
+"company": "Alasco"
+},
+{
+"ats": "breezy",
+"slug": "allcares",
+"company": "All Cares"
+},
+{
+"ats": "breezy",
+"slug": "alliance",
+"company": "Alliance"
+},
+{
+"ats": "breezy",
+"slug": "allovue",
+"company": "Allovue"
+},
+{
+"ats": "breezy",
+"slug": "ameelio",
+"company": "Ameelio"
+},
+{
+"ats": "breezy",
+"slug": "anedot",
+"company": "Anedot"
+},
+{
+"ats": "breezy",
+"slug": "aprime-technology",
+"company": "APrime Technology",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "arbol",
+"company": "Arbol"
+},
+{
+"ats": "breezy",
+"slug": "arch-systems",
+"company": "Arch Systems"
+},
+{
+"ats": "breezy",
+"slug": "architect-io",
+"company": "Architect.io"
+},
+{
+"ats": "breezy",
+"slug": "arcspan",
+"company": "ArcSpan"
+},
+{
+"ats": "breezy",
+"slug": "arpio",
+"company": "Arpio"
+},
+{
+"ats": "breezy",
+"slug": "ascento-ag",
+"company": "Ascento AG"
+},
+{
+"ats": "breezy",
+"slug": "ash-wellness-inc",
+"company": "Ash"
+},
+{
+"ats": "breezy",
+"slug": "assignar",
+"company": "Assignar"
+},
+{
+"ats": "breezy",
+"slug": "astrata-inc",
+"company": "Astrata"
+},
+{
+"ats": "breezy",
+"slug": "atlas-technica",
+"company": "Atlas Technica"
+},
+{
+"ats": "breezy",
+"slug": "augintel-us",
+"company": "Augintel"
+},
+{
+"ats": "breezy",
+"slug": "ava-advisory-group",
+"company": "AVA Advisory Group",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "avatar-robotics",
+"company": "Avatar Robotics"
+},
+{
+"ats": "breezy",
+"slug": "axcend-chromatography",
+"company": "Axcend"
+},
+{
+"ats": "breezy",
+"slug": "barn2door-inc",
+"company": "Barn2Door"
+},
+{
+"ats": "breezy",
+"slug": "barupon-llc",
+"company": "BaRupOn"
+},
+{
+"ats": "breezy",
+"slug": "bear-robotics",
+"company": "Bear Robotics"
+},
+{
+"ats": "breezy",
+"slug": "beech-valley-solutions",
+"company": "Beech Valley Solutions",
+"skip": "staffing firm"
+},
+{
+"ats": "breezy",
+"slug": "beefree",
+"company": "Beefree"
+},
+{
+"ats": "breezy",
+"slug": "beetsbytes",
+"company": "BeetsBytes"
+},
+{
+"ats": "breezy",
+"slug": "beli",
+"company": "Beli"
+},
+{
+"ats": "breezy",
+"slug": "bendyworks",
+"company": "Bendyworks",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "benzinga",
+"company": "Benzinga"
+},
+{
+"ats": "breezy",
+"slug": "betclic-group",
+"company": "Betclic Group"
+},
+{
+"ats": "breezy",
+"slug": "betterpool",
+"company": "Splash Sports"
+},
+{
+"ats": "breezy",
+"slug": "bexorg",
+"company": "Bexorg"
+},
+{
+"ats": "breezy",
+"slug": "bitbean",
+"company": "Bitbean"
+},
+{
+"ats": "breezy",
+"slug": "bitdeer",
+"company": "Bitdeer Technologies Group"
+},
+{
+"ats": "breezy",
+"slug": "bitwave",
+"company": "Bitwave"
+},
+{
+"ats": "breezy",
+"slug": "blenderbox",
+"company": "Blenderbox"
+},
+{
+"ats": "breezy",
+"slug": "block-party",
+"company": "Block Party"
+},
+{
+"ats": "breezy",
+"slug": "blooming-health",
+"company": "Blooming Health"
+},
+{
+"ats": "breezy",
+"slug": "blue-orange-digital",
+"company": "Blue Orange Digital",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "bluetread",
+"company": "BlueTread"
+},
+{
+"ats": "breezy",
+"slug": "bond",
+"company": "Bond"
+},
+{
+"ats": "breezy",
+"slug": "bondex-app",
+"company": "Bondex"
+},
+{
+"ats": "breezy",
+"slug": "bonfy-ai",
+"company": "Bonfy.AI"
+},
+{
+"ats": "breezy",
+"slug": "bosun-25f9d5ec70da",
+"company": "Bosun"
+},
+{
+"ats": "breezy",
+"slug": "boxtro",
+"company": "Boxtro LLP 123"
+},
+{
+"ats": "breezy",
+"slug": "brachium",
+"company": "Brachium"
+},
+{
+"ats": "breezy",
+"slug": "brainbox-automations",
+"company": "Brain Box Automations"
+},
+{
+"ats": "breezy",
+"slug": "bridger-aerospace",
+"company": "Bridger Aerospace"
+},
+{
+"ats": "breezy",
+"slug": "ca-office-of-digital-innovation",
+"company": "CA Office of Data and Innovation"
+},
+{
+"ats": "breezy",
+"slug": "calbuco-consulting",
+"company": "Calbuco Consulting",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "caribou",
+"company": "Caribou"
+},
+{
+"ats": "breezy",
+"slug": "centrl",
+"company": "CENTRL"
+},
+{
+"ats": "breezy",
+"slug": "ceresti-health",
+"company": "Ceresti Health"
+},
+{
+"ats": "breezy",
+"slug": "cirro-bio",
+"company": "Cirro Bio"
+},
+{
+"ats": "breezy",
+"slug": "ciyis-llc",
+"company": "CIYIS",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "ckh-group",
+"company": "CKH Group"
+},
+{
+"ats": "breezy",
+"slug": "clarity-rcm",
+"company": "Clarity RCM"
+},
+{
+"ats": "breezy",
+"slug": "clean-air-task-force",
+"company": "Clean Air Task Force"
+},
+{
+"ats": "breezy",
+"slug": "clever-real-estate",
+"company": "Clever Real Estate"
+},
+{
+"ats": "breezy",
+"slug": "climavision",
+"company": "Climavision"
+},
+{
+"ats": "breezy",
+"slug": "collectiv",
+"company": "Collectiv",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "colonial-surety-company",
+"company": "Colonial Surety Company"
+},
+{
+"ats": "breezy",
+"slug": "commercialtribe-inc",
+"company": "CommercialTribe"
+},
+{
+"ats": "breezy",
+"slug": "commerzbank-poland",
+"company": "Commerzbank",
+"skip": "Poland only"
+},
+{
+"ats": "breezy",
+"slug": "committee-for-children",
+"company": "Committee for Children"
+},
+{
+"ats": "breezy",
+"slug": "comprehensive-rehab-consultants",
+"company": "Comprehensive Rehab Consultants"
+},
+{
+"ats": "breezy",
+"slug": "computer-information-concepts",
+"company": "Computer Information Concepts"
+},
+{
+"ats": "breezy",
+"slug": "computer-visionaries-ai",
+"company": "Computer Visionaries AI"
+},
+{
+"ats": "breezy",
+"slug": "concurrent-technologies-corporation",
+"company": "Concurrent Technologies Corporation",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "conserv",
+"company": "Conserv"
+},
+{
+"ats": "breezy",
+"slug": "continued",
+"company": "Continued"
+},
+{
+"ats": "breezy",
+"slug": "contrarian-thinking",
+"company": "Contrarian Thinking"
+},
+{
+"ats": "breezy",
+"slug": "converge-cybersecurity-insurance",
+"company": "Converge Insurance"
+},
+{
+"ats": "breezy",
+"slug": "corafone-inc",
+"company": "Corafone Inc."
+},
+{
+"ats": "breezy",
+"slug": "counterplay-games-inc",
+"company": "Counterplay Games"
+},
+{
+"ats": "breezy",
+"slug": "courted",
+"company": "Courted"
+},
+{
+"ats": "breezy",
+"slug": "critical-software",
+"company": "Critical Software"
+},
+{
+"ats": "breezy",
+"slug": "crodu",
+"company": "Crodu",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "cross-screen-media",
+"company": "Cross Screen Media"
+},
+{
+"ats": "breezy",
+"slug": "ctal25",
+"company": "CITA LABS"
+},
+{
+"ats": "breezy",
+"slug": "ctrl-llc",
+"company": "CTRL + LLC",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "cube-dev",
+"company": "Cube"
+},
+{
+"ats": "breezy",
+"slug": "curbee",
+"company": "Curbee"
+},
+{
+"ats": "breezy",
+"slug": "cytracom",
+"company": "Cytracom"
+},
+{
+"ats": "breezy",
+"slug": "d3",
+"company": "D3"
+},
+{
+"ats": "breezy",
+"slug": "datalere",
+"company": "Datalere",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "datamaxis",
+"company": "Datamaxis",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "defendify",
+"company": "Defendify"
+},
+{
+"ats": "breezy",
+"slug": "degate",
+"company": "DeGate"
+},
+{
+"ats": "breezy",
+"slug": "delan-associates-inc",
+"company": "Delan Associates",
+"skip": "staffing firm"
+},
+{
+"ats": "breezy",
+"slug": "destro-ai",
+"company": "Destro AI"
+},
+{
+"ats": "breezy",
+"slug": "dex-labs",
+"company": "DEX Labs"
+},
+{
+"ats": "breezy",
+"slug": "digital-fast-forward",
+"company": "Digital FastForward, Inc."
+},
+{
+"ats": "breezy",
+"slug": "doneverse",
+"company": "Doneverse"
+},
+{
+"ats": "breezy",
+"slug": "dozuki",
+"company": "Dozuki"
+},
+{
+"ats": "breezy",
+"slug": "drips",
+"company": "Drips"
+},
+{
+"ats": "breezy",
+"slug": "edfinity",
+"company": "Edfinity"
+},
+{
+"ats": "breezy",
+"slug": "eigenblue",
+"company": "eigenblue"
+},
+{
+"ats": "breezy",
+"slug": "elion",
+"company": "Elion"
+},
+{
+"ats": "breezy",
+"slug": "elvis-eckardt-recruitment-sales-solutions-limited",
+"company": "Elvis Eckardt Recruitment",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "envisio",
+"company": "Envisio"
+},
+{
+"ats": "breezy",
+"slug": "euler",
+"company": "EULER"
+},
+{
+"ats": "breezy",
+"slug": "expression-networks",
+"company": "Expression",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "exsquaredlatam",
+"company": "EX Squared LATAM",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "fairsquare",
+"company": "FairSquare"
+},
+{
+"ats": "breezy",
+"slug": "fbs-financial-business-systems",
+"company": "FBS"
+},
+{
+"ats": "breezy",
+"slug": "fennel-ai",
+"company": "Fennel AI"
+},
+{
+"ats": "breezy",
+"slug": "finch-ai",
+"company": "Finch"
+},
+{
+"ats": "breezy",
+"slug": "fitnext-co",
+"company": "FitNext Co."
+},
+{
+"ats": "breezy",
+"slug": "flipsidecrypto",
+"company": "Flipside Crypto"
+},
+{
+"ats": "breezy",
+"slug": "float-health",
+"company": "Float Health"
+},
+{
+"ats": "breezy",
+"slug": "forestown",
+"company": "Forestown"
+},
+{
+"ats": "breezy",
+"slug": "founder-s-cpa",
+"company": "Founder's CPA"
+},
+{
+"ats": "breezy",
+"slug": "founders-workshop",
+"company": "Founders Workshop"
+},
+{
+"ats": "breezy",
+"slug": "fractal-river",
+"company": "Fractal River"
+},
+{
+"ats": "breezy",
+"slug": "freyer-laureta-inc",
+"company": "Freyer & Laureta",
+"skip": "civil engineering firm"
+},
+{
+"ats": "breezy",
+"slug": "fulcrum-neuroscience-inc",
+"company": "Fulcrum Neuroscience"
+},
+{
+"ats": "breezy",
+"slug": "gaggle",
+"company": "Gaggle Net, Inc."
+},
+{
+"ats": "breezy",
+"slug": "gamebreaking-studios-inc",
+"company": "Gamebreaking Studios"
+},
+{
+"ats": "breezy",
+"slug": "gastronomous-technologies-inc",
+"company": "Gastronomous Technologies Inc."
+},
+{
+"ats": "breezy",
+"slug": "generate",
+"company": "Generate"
+},
+{
+"ats": "breezy",
+"slug": "gesture-us-inc",
+"company": "Gesture"
+},
+{
+"ats": "breezy",
+"slug": "getbridge",
+"company": "Bridge"
+},
+{
+"ats": "breezy",
+"slug": "getmyboat",
+"company": "Getmyboat & Boatsetter"
+},
+{
+"ats": "breezy",
+"slug": "givecampus",
+"company": "GiveCampus"
+},
+{
+"ats": "breezy",
+"slug": "givzey",
+"company": "Givzey"
+},
+{
+"ats": "breezy",
+"slug": "global-infotek-inc",
+"company": "Global InfoTek",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "goodwatch",
+"company": "Goodwatch"
+},
+{
+"ats": "breezy",
+"slug": "gozio",
+"company": "Gozio"
+},
+{
+"ats": "breezy",
+"slug": "gp-enterprise-solutions",
+"company": "GP Enterprise Solutions"
+},
+{
+"ats": "breezy",
+"slug": "gpfs",
+"company": "GP Fund Solutions"
+},
+{
+"ats": "breezy",
+"slug": "gpt-research",
+"company": "GPT Research"
+},
+{
+"ats": "breezy",
+"slug": "grand-ground-enterprise-llc",
+"company": "Grand Ground Enterprise",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "grid-united",
+"company": "Grid United"
+},
+{
+"ats": "breezy",
+"slug": "gripfusion",
+"company": "GripFusion"
+},
+{
+"ats": "breezy",
+"slug": "hatch-innovations-canada",
+"company": "Hatch"
+},
+{
+"ats": "breezy",
+"slug": "havocai",
+"company": "HavocAI",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "heirs-technologies",
+"company": "Heirs Technologies"
+},
+{
+"ats": "breezy",
+"slug": "helpware-inc",
+"company": "Helpware",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "hk-tech",
+"company": "HK Tech"
+},
+{
+"ats": "breezy",
+"slug": "home-alliance",
+"company": "A Hiring Group",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "hungerrush",
+"company": "HungerRush"
+},
+{
+"ats": "breezy",
+"slug": "impact-chw",
+"company": "IMPaCT Care"
+},
+{
+"ats": "breezy",
+"slug": "inallmedia-llc",
+"company": "In All Media",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "incubeta-global",
+"company": "Incubeta"
+},
+{
+"ats": "breezy",
+"slug": "inflection-point-learning",
+"company": "Inflection Point Learning"
+},
+{
+"ats": "breezy",
+"slug": "inhouseai",
+"company": "InHouseAI"
+},
+{
+"ats": "breezy",
+"slug": "inorg-global",
+"company": "Avyka",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "insightful",
+"company": "Insightful"
+},
+{
+"ats": "breezy",
+"slug": "integry",
+"company": "Integry"
+},
+{
+"ats": "breezy",
+"slug": "intellus-build",
+"company": "Intellus Build"
+},
+{
+"ats": "breezy",
+"slug": "international-consulting-associates-inc",
+"company": "ICA.ai",
+"skip": "federal consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "intiveo",
+"company": "Intiveo"
+},
+{
+"ats": "breezy",
+"slug": "invite-networks",
+"company": "INVITE Networks",
+"skip": "IT services firm"
+},
+{
+"ats": "breezy",
+"slug": "isaac-health",
+"company": "Isaac Health"
+},
+{
+"ats": "breezy",
+"slug": "ishir",
+"company": "ISHIR",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "jarvis-ml",
+"company": "Aidaptive"
+},
+{
+"ats": "breezy",
+"slug": "jbs-solutions",
+"company": "JBS",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "jobs",
+"company": "Breezy HR"
+},
+{
+"ats": "breezy",
+"slug": "joincitizen",
+"company": "Citizen"
+},
+{
+"ats": "breezy",
+"slug": "joom-group",
+"company": "Joom"
+},
+{
+"ats": "breezy",
+"slug": "kaipod-learning",
+"company": "KaiPod Learning"
+},
+{
+"ats": "breezy",
+"slug": "kastech-canada-inc",
+"company": "Kastech",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "kenect",
+"company": "Kenect"
+},
+{
+"ats": "breezy",
+"slug": "kiddiekredit",
+"company": "Kiddiekredit"
+},
+{
+"ats": "breezy",
+"slug": "kimmel-associates",
+"company": "Kimmel & Associates",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "kingsheart",
+"company": "KingsHeart"
+},
+{
+"ats": "breezy",
+"slug": "kitbash3d",
+"company": "KitBash3D"
+},
+{
+"ats": "breezy",
+"slug": "kitchenmate",
+"company": "KitchenMate"
+},
+{
+"ats": "breezy",
+"slug": "kreative-technologies-llc",
+"company": "Kreative Technologies",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "kredivo-group",
+"company": "Kredivo Group"
+},
+{
+"ats": "breezy",
+"slug": "latica-ai",
+"company": "Latica"
+},
+{
+"ats": "breezy",
+"slug": "lauretta-ai-llc",
+"company": "Lauretta AI LLC"
+},
+{
+"ats": "breezy",
+"slug": "lava",
+"company": "Lava"
+},
+{
+"ats": "breezy",
+"slug": "lethub",
+"company": "LetHub"
+},
+{
+"ats": "breezy",
+"slug": "leverage-digital",
+"company": "Leverage Digital"
+},
+{
+"ats": "breezy",
+"slug": "lexlegis",
+"company": "Lexlegis AI"
+},
+{
+"ats": "breezy",
+"slug": "localize",
+"company": "Localize"
+},
+{
+"ats": "breezy",
+"slug": "location3-media",
+"company": "Location3 Media"
+},
+{
+"ats": "breezy",
+"slug": "loginsoft-consulting-llc",
+"company": "Loginsoft Consulting",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "lovevery",
+"company": "Lovevery"
+},
+{
+"ats": "breezy",
+"slug": "ltg",
+"company": "LTG"
+},
+{
+"ats": "breezy",
+"slug": "lufco",
+"company": "LufCo",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "m7-health",
+"company": "M7 Health"
+},
+{
+"ats": "breezy",
+"slug": "mae-health",
+"company": "Mae Health"
+},
+{
+"ats": "breezy",
+"slug": "magellan-ai",
+"company": "Magellan AI"
+},
+{
+"ats": "breezy",
+"slug": "magpie-health-analytics",
+"company": "Magpie Health Analytics"
+},
+{
+"ats": "breezy",
+"slug": "mainstreaming-spa",
+"company": "MainStreaming"
+},
+{
+"ats": "breezy",
+"slug": "mantic",
+"company": "Mantic"
+},
+{
+"ats": "breezy",
+"slug": "marex",
+"company": "Marex"
+},
+{
+"ats": "breezy",
+"slug": "marlabs",
+"company": "Marlabs",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "matrix-technologies-inc",
+"company": "Matrix Technologies",
+"skip": "industrial automation contractor"
+},
+{
+"ats": "breezy",
+"slug": "matroid",
+"company": "Matroid"
+},
+{
+"ats": "breezy",
+"slug": "mawari-technologies-inc",
+"company": "Mawari Technologies"
+},
+{
+"ats": "breezy",
+"slug": "melior-technology-inc",
+"company": "Melior"
+},
+{
+"ats": "breezy",
+"slug": "melodyarc",
+"company": "MelodyArc"
+},
+{
+"ats": "breezy",
+"slug": "mem-labs-inc",
+"company": "Mem"
+},
+{
+"ats": "breezy",
+"slug": "milu-health",
+"company": "Milu Health"
+},
+{
+"ats": "breezy",
+"slug": "mind-computing",
+"company": "Mind Computing",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "minerva-project",
+"company": "Minerva Project"
+},
+{
+"ats": "breezy",
+"slug": "miravoice",
+"company": "Miravoice"
+},
+{
+"ats": "breezy",
+"slug": "mood",
+"company": "Mood"
+},
+{
+"ats": "breezy",
+"slug": "moser-consulting",
+"company": "Moser Consulting",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "nalpeiron-inc",
+"company": "Nalpeiron"
+},
+{
+"ats": "breezy",
+"slug": "national-funding",
+"company": "FairSquare"
+},
+{
+"ats": "breezy",
+"slug": "national-math-stars",
+"company": "National Math Stars"
+},
+{
+"ats": "breezy",
+"slug": "nationsbenefits",
+"company": "NationsBenefits, LLC"
+},
+{
+"ats": "breezy",
+"slug": "navaide",
+"company": "Navaide",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "nedasoft-inc",
+"company": "Nedasoft"
+},
+{
+"ats": "breezy",
+"slug": "netrix-global",
+"company": "Netrix Global",
+"skip": "IT services firm"
+},
+{
+"ats": "breezy",
+"slug": "neurelo",
+"company": "Neurelo"
+},
+{
+"ats": "breezy",
+"slug": "newworld-inc",
+"company": "NewWorld Inc."
+},
+{
+"ats": "breezy",
+"slug": "next-generation-inc",
+"company": "Next Generation",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "nexthire",
+"company": "Nexthire",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "ninjaholdings",
+"company": "NinjaHoldings"
+},
+{
+"ats": "breezy",
+"slug": "nlx",
+"company": "NLX"
+},
+{
+"ats": "breezy",
+"slug": "norbert-health",
+"company": "Norbert Health"
+},
+{
+"ats": "breezy",
+"slug": "norima-consulting",
+"company": "Norima Consulting",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "notably",
+"company": "Notably"
+},
+{
+"ats": "breezy",
+"slug": "novatti",
+"company": "Novatti"
+},
+{
+"ats": "breezy",
+"slug": "nplan",
+"company": "nPlan"
+},
+{
+"ats": "breezy",
+"slug": "nucleusteq",
+"company": "NucleusTeq",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "nuview",
+"company": "NuView Analytics"
+},
+{
+"ats": "breezy",
+"slug": "ontrac-solutions-llc",
+"company": "Ontrac Solutions",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "onyx-insight",
+"company": "ONYX Insight"
+},
+{
+"ats": "breezy",
+"slug": "open-contracting-partnership",
+"company": "Open Contracting Partnership"
+},
+{
+"ats": "breezy",
+"slug": "opensea",
+"company": "OpenSea"
+},
+{
+"ats": "breezy",
+"slug": "orchestry-software-inc",
+"company": "Orchestry Software"
+},
+{
+"ats": "breezy",
+"slug": "osec",
+"company": "OSec"
+},
+{
+"ats": "breezy",
+"slug": "oso-semiconductor",
+"company": "Oso Semiconductor Inc."
+},
+{
+"ats": "breezy",
+"slug": "ourassistants",
+"company": "OurAssistants"
+},
+{
+"ats": "breezy",
+"slug": "outside",
+"company": "Outside"
+},
+{
+"ats": "breezy",
+"slug": "own-abode",
+"company": "Abode Money"
+},
+{
+"ats": "breezy",
+"slug": "p3adaptive",
+"company": "P3 Adaptive",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "pagefreezer-software-inc",
+"company": "Pagefreezer"
+},
+{
+"ats": "breezy",
+"slug": "parallel-markets-inc",
+"company": "Parallel Markets"
+},
+{
+"ats": "breezy",
+"slug": "payroll-integrations",
+"company": "Payroll Integrations"
+},
+{
+"ats": "breezy",
+"slug": "peachy",
+"company": "Peachy"
+},
+{
+"ats": "breezy",
+"slug": "pelotech",
+"company": "Pelotech",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "penomo-b-v",
+"company": "penomo"
+},
+{
+"ats": "breezy",
+"slug": "pensa",
+"company": "Pensa"
+},
+{
+"ats": "breezy",
+"slug": "permutableai",
+"company": "Permutable AI"
+},
+{
+"ats": "breezy",
+"slug": "personified-tech",
+"company": "Personified Tech"
+},
+{
+"ats": "breezy",
+"slug": "planted-solar-inc",
+"company": "Planted Solar"
+},
+{
+"ats": "breezy",
+"slug": "playback-rewards",
+"company": "Playback Rewards"
+},
+{
+"ats": "breezy",
+"slug": "powerverse-development-ltd",
+"company": "Powerverse"
+},
+{
+"ats": "breezy",
+"slug": "precision-strategies",
+"company": "Precision"
+},
+{
+"ats": "breezy",
+"slug": "precitaste",
+"company": "PreciTaste"
+},
+{
+"ats": "breezy",
+"slug": "pri",
+"company": "PRI",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "primarymd",
+"company": "PrimaryMD"
+},
+{
+"ats": "breezy",
+"slug": "procense-inc",
+"company": "Procense, Inc."
+},
+{
+"ats": "breezy",
+"slug": "prodev",
+"company": "ProDev",
+"skip": "contractor marketplace"
+},
+{
+"ats": "breezy",
+"slug": "proexe-eu",
+"company": "Proexe",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "propelamerica",
+"company": "Propel America"
+},
+{
+"ats": "breezy",
+"slug": "property-meld",
+"company": "Property Meld"
+},
+{
+"ats": "breezy",
+"slug": "propertyradar-inc",
+"company": "PropertyRadar"
+},
+{
+"ats": "breezy",
+"slug": "prufrock-ventures",
+"company": "Prufrock Ventures"
+},
+{
+"ats": "breezy",
+"slug": "puloli-inc",
+"company": "Puloli"
+},
+{
+"ats": "breezy",
+"slug": "purple-unicorn",
+"company": "Purple Unicorn",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "quesst-technologies",
+"company": "Quesst Technologies"
+},
+{
+"ats": "breezy",
+"slug": "quickbridge-funding",
+"company": "Quickbridge"
+},
+{
+"ats": "breezy",
+"slug": "raid-base-inc",
+"company": "Raid Base"
+},
+{
+"ats": "breezy",
+"slug": "raynmaker",
+"company": "Raynmaker"
+},
+{
+"ats": "breezy",
+"slug": "rechat-inc",
+"company": "Rechat Inc"
+},
+{
+"ats": "breezy",
+"slug": "reconstruct-inc",
+"company": "Reconstruct"
+},
+{
+"ats": "breezy",
+"slug": "recovery",
+"company": "Recovery.com"
+},
+{
+"ats": "breezy",
+"slug": "recruiting",
+"company": "HIKINEX",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "refibuy-inc",
+"company": "ReFibuy, Inc."
+},
+{
+"ats": "breezy",
+"slug": "remote-craft",
+"company": "Remote Craft",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "rentengine",
+"company": "RentEngine"
+},
+{
+"ats": "breezy",
+"slug": "resultstack",
+"company": "ResultStack",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "retail-zipline",
+"company": "Zipline"
+},
+{
+"ats": "breezy",
+"slug": "revamp-engineering-inc",
+"company": "Revamp Engineering",
+"skip": "electrical engineering firm"
+},
+{
+"ats": "breezy",
+"slug": "reveleer",
+"company": "Reveleer"
+},
+{
+"ats": "breezy",
+"slug": "rhythmscience",
+"company": "RhythmScience"
+},
+{
+"ats": "breezy",
+"slug": "rightmove-health",
+"company": "RightMove Health"
+},
+{
+"ats": "breezy",
+"slug": "rinvio",
+"company": "Rinvio"
+},
+{
+"ats": "breezy",
+"slug": "rising-team",
+"company": "Rising Team"
+},
+{
+"ats": "breezy",
+"slug": "rootstock-software",
+"company": "Rootstock Software"
+},
+{
+"ats": "breezy",
+"slug": "rosemary-health",
+"company": "Rosemary Health"
+},
+{
+"ats": "breezy",
+"slug": "salesfloor-inc",
+"company": "Salesfloor"
+},
+{
+"ats": "breezy",
+"slug": "salesflow",
+"company": "Salesflow"
+},
+{
+"ats": "breezy",
+"slug": "salesrabbit",
+"company": "SalesRabbit"
+},
+{
+"ats": "breezy",
+"slug": "savas-labs",
+"company": "Savas Labs",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "scoutai",
+"company": "Scout AI",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "sd-solutions",
+"company": "SD Solutions",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "sealing-technologies-inc",
+"company": "Sealing Technologies",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "search-atlas",
+"company": "Search Atlas"
+},
+{
+"ats": "breezy",
+"slug": "seasats",
+"company": "Seasats",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "seashell",
+"company": "Seashell"
+},
+{
+"ats": "breezy",
+"slug": "second-unit-games",
+"company": "Second Unit Games"
+},
+{
+"ats": "breezy",
+"slug": "seeknow",
+"company": "Seek Now"
+},
+{
+"ats": "breezy",
+"slug": "sefaria",
+"company": "Sefaria"
+},
+{
+"ats": "breezy",
+"slug": "semsee",
+"company": "Semsee"
+},
+{
+"ats": "breezy",
+"slug": "serv-recruitment-agency",
+"company": "Serv Recruitment Agency",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "serverless-guru-llc",
+"company": "Serverless Guru",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "shopritex",
+"company": "ShopriteX"
+},
+{
+"ats": "breezy",
+"slug": "shuvel",
+"company": "Shuvel Digital",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "shyftoff",
+"company": "ShyftOff"
+},
+{
+"ats": "breezy",
+"slug": "silana",
+"company": "silana"
+},
+{
+"ats": "breezy",
+"slug": "simx-inc",
+"company": "SimX, Inc"
+},
+{
+"ats": "breezy",
+"slug": "sinai",
+"company": "SINAI Technologies"
+},
+{
+"ats": "breezy",
+"slug": "singlefile",
+"company": "SingleFile"
+},
+{
+"ats": "breezy",
+"slug": "skyspecs",
+"company": "SkySpecs"
+},
+{
+"ats": "breezy",
+"slug": "skywirenetworks",
+"company": "Skywire Networks"
+},
+{
+"ats": "breezy",
+"slug": "sleepres-inc",
+"company": "SleepRes, Inc."
+},
+{
+"ats": "breezy",
+"slug": "smallbusinessloans",
+"company": "Small Business Loans"
+},
+{
+"ats": "breezy",
+"slug": "social-discovery-ventures",
+"company": "Social Discovery Group"
+},
+{
+"ats": "breezy",
+"slug": "solen-software-group",
+"company": "Solen Software Group"
+},
+{
+"ats": "breezy",
+"slug": "soliant-consulting",
+"company": "Soliant Consulting",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "sourcemap-inc",
+"company": "Sourcemap"
+},
+{
+"ats": "breezy",
+"slug": "spara-technologies",
+"company": "Spara Technologies"
+},
+{
+"ats": "breezy",
+"slug": "sponsorunited",
+"company": "SponsorUnited"
+},
+{
+"ats": "breezy",
+"slug": "sports-reference-llc",
+"company": "Sports Reference"
+},
+{
+"ats": "breezy",
+"slug": "stack-influence",
+"company": "Stack Influence"
+},
+{
+"ats": "breezy",
+"slug": "stacklet",
+"company": "Stacklet"
+},
+{
+"ats": "breezy",
+"slug": "startupblink",
+"company": "StartupBlink"
+},
+{
+"ats": "breezy",
+"slug": "statusphere",
+"company": "Statusphere Inc"
+},
+{
+"ats": "breezy",
+"slug": "streamhub",
+"company": "Streamhub Limited"
+},
+{
+"ats": "breezy",
+"slug": "student-basic-needs-coalition",
+"company": "Student Basic Needs Coalition"
+},
+{
+"ats": "breezy",
+"slug": "subscribe",
+"company": "SUBSCRIBE"
+},
+{
+"ats": "breezy",
+"slug": "sunenergy1",
+"company": "SunEnergy1"
+},
+{
+"ats": "breezy",
+"slug": "superbench-pte-ltd",
+"company": "Superbench"
+},
+{
+"ats": "breezy",
+"slug": "superdispatch",
+"company": "Super Dispatch"
+},
+{
+"ats": "breezy",
+"slug": "swing-left",
+"company": "Swing Left and Vote Forward"
+},
+{
+"ats": "breezy",
+"slug": "swipejobs",
+"company": "swipejobs"
+},
+{
+"ats": "breezy",
+"slug": "talentc",
+"company": "talentC",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "talentuch",
+"company": "Talentuch",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "talon-hiring-solutions",
+"company": "Talon Hiring Solutions",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "taskforcetalent",
+"company": "Task Force Talent",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "tawk-to",
+"company": "tawk.to"
+},
+{
+"ats": "breezy",
+"slug": "tekton-labs",
+"company": "Tekton Labs",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "telus-agriculture",
+"company": "TELUS Agriculture & Consumer Goods"
+},
+{
+"ats": "breezy",
+"slug": "terrestris-global-solutions",
+"company": "Terrestris Global Solutions",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "test-yantra-eu-2",
+"company": "TestYantra Software Solutions",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "testbox",
+"company": "TestBox"
+},
+{
+"ats": "breezy",
+"slug": "the-dyrt",
+"company": "The Dyrt"
+},
+{
+"ats": "breezy",
+"slug": "themis-insight",
+"company": "Themis Insight",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "tidalpartners",
+"company": "Tidal Partners"
+},
+{
+"ats": "breezy",
+"slug": "time-doctor",
+"company": "Time Doctor"
+},
+{
+"ats": "breezy",
+"slug": "transak-inc",
+"company": "Transak"
+},
+{
+"ats": "breezy",
+"slug": "transparent-hiring",
+"company": "Transparent Hiring",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "triocompany",
+"company": "TrioComb"
+},
+{
+"ats": "breezy",
+"slug": "tristero",
+"company": "Tristero"
+},
+{
+"ats": "breezy",
+"slug": "trueline",
+"company": "Trueline",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "turaco",
+"company": "Turaco"
+},
+{
+"ats": "breezy",
+"slug": "tushy",
+"company": "Tushy"
+},
+{
+"ats": "breezy",
+"slug": "univers",
+"company": "Univers"
+},
+{
+"ats": "breezy",
+"slug": "urban-legend",
+"company": "Urban Legend"
+},
+{
+"ats": "breezy",
+"slug": "urrly",
+"company": "Urrly",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "us-digital-response",
+"company": "U.S. Digital Response"
+},
+{
+"ats": "breezy",
+"slug": "us-service-animals",
+"company": "US Service Animals"
+},
+{
+"ats": "breezy",
+"slug": "uvation",
+"company": "Uvation"
+},
+{
+"ats": "breezy",
+"slug": "vagaro",
+"company": "Vagaro"
+},
+{
+"ats": "breezy",
+"slug": "vale-concepts",
+"company": "Vale Concepts"
+},
+{
+"ats": "breezy",
+"slug": "valkyrie-aero",
+"company": "Valkyrie Aero",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "verity-ag",
+"company": "Verity"
+},
+{
+"ats": "breezy",
+"slug": "veta-virtual-inc",
+"company": "Veta Virtual",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "vetsez",
+"company": "VetsEZ",
+"skip": "federal contractor"
+},
+{
+"ats": "breezy",
+"slug": "vianai-systems",
+"company": "Vianai Systems"
+},
+{
+"ats": "breezy",
+"slug": "victory",
+"company": "Victory"
+},
+{
+"ats": "breezy",
+"slug": "victory-hr",
+"company": "Victory HR"
+},
+{
+"ats": "breezy",
+"slug": "vigil-global",
+"company": "TXP",
+"skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "vincere-health",
+"company": "Vincere Health"
+},
+{
+"ats": "breezy",
+"slug": "virtualitics",
+"company": "Virtualitics"
+},
+{
+"ats": "breezy",
+"slug": "voiceflow",
+"company": "Voiceflow"
+},
+{
+"ats": "breezy",
+"slug": "volt-labs-inc",
+"company": "Volt Labs Inc."
+},
+{
+"ats": "breezy",
+"slug": "voltify",
+"company": "Voltify"
+},
+{
+"ats": "breezy",
+"slug": "vontive",
+"company": "Vontive"
+},
+{
+"ats": "breezy",
+"slug": "wavetronix",
+"company": "Wavetronix"
+},
+{
+"ats": "breezy",
+"slug": "waylin-partners-llc",
+"company": "Waylin Partners",
+"skip": "consulting firm"
+},
+{
+"ats": "breezy",
+"slug": "wealthy-recruiting",
+"company": "Wealthy Group of Companies"
+},
+{
+"ats": "breezy",
+"slug": "web3-talent-collective",
+"company": "Web3 Talent Collective",
+"skip": "recruiting firm"
+},
+{
+"ats": "breezy",
+"slug": "web3-technologies-inc",
+"company": "Asphere"
+},
+{
+"ats": "breezy",
+"slug": "webox-jobs",
+"company": "WeBox"
+},
+{
+"ats": "breezy",
+"slug": "wellio",
+"company": "Wellio"
+},
+{
+"ats": "breezy",
+"slug": "wolf-games",
+"company": "Wolf Games"
+},
+{
+"ats": "breezy",
+"slug": "wongnai-media-co-ltd",
+"company": "LINE MAN Wongnai"
+},
+{
+"ats": "breezy",
+"slug": "world-makers-ltd",
+"company": "World Makers"
+},
+{
+"ats": "breezy",
+"slug": "www-timezest-com",
+"company": "TimeZest"
+},
+{
+"ats": "breezy",
+"slug": "yield-guild-games",
+"company": "Yield Guild Games"
+},
+{
+"ats": "breezy",
+"slug": "yourstake",
+"company": "YourStake"
+},
+{
+"ats": "breezy",
+"slug": "youtopia-llc",
+"company": "Youtopia"
+},
+{
+"ats": "breezy",
+"slug": "zact-inc",
+"company": "Zact Inc."
+},
+{
+"ats": "breezy",
+"slug": "zeno-power",
+"company": "Zeno Power"
+},
+{
+"ats": "breezy",
+"slug": "zero-hash",
+"company": "zerohash"
+},
+{
+"ats": "breezy",
+"slug": "zetier",
+"company": "Zetier",
+"skip": "defense contractor"
+},
+{
+"ats": "breezy",
+"slug": "zivtech",
+"company": "Zivtech"
+},
+{
+"ats": "pinpoint",
+"slug": "accelercomm",
+"company": "AccelerComm"
+},
+{
+"ats": "pinpoint",
+"slug": "advitaortho",
+"company": "Advita Ortho"
+},
+{
+"ats": "pinpoint",
+"slug": "agencyanalytics",
+"company": "AgencyAnalytics",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "aireon",
+"company": "Aireon"
+},
+{
+"ats": "pinpoint",
+"slug": "akka",
+"company": "Akka"
+},
+{
+"ats": "pinpoint",
+"slug": "alcumus",
+"company": "Veriforce"
+},
+{
+"ats": "pinpoint",
+"slug": "alti-global",
+"company": "AlTi Tiedemann Global"
+},
+{
+"ats": "pinpoint",
+"slug": "anthesisgroup",
+"company": "Anthesis Group",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "ardentprinciples",
+"company": "Ardent Principles",
+"skip": "defense contractor"
+},
+{
+"ats": "pinpoint",
+"slug": "arkatechture",
+"company": "Arkatechture"
+},
+{
+"ats": "pinpoint",
+"slug": "armis",
+"company": "Armis",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "article",
+"company": "Article"
+},
+{
+"ats": "pinpoint",
+"slug": "asc-es-reliable",
+"company": "ASC Engineered Solutions",
+"skip": "manufacturer"
+},
+{
+"ats": "pinpoint",
+"slug": "astranahealth",
+"company": "Astrana Health",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "astrolab",
+"company": "Astrolab"
+},
+{
+"ats": "pinpoint",
+"slug": "automatiq",
+"company": "Automatiq"
+},
+{
+"ats": "pinpoint",
+"slug": "bcs365",
+"company": "BCS365"
+},
+{
+"ats": "pinpoint",
+"slug": "betterlesson",
+"company": "BetterLesson",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "bighappy",
+"company": "Big Happy"
+},
+{
+"ats": "pinpoint",
+"slug": "bighatbiosciences",
+"company": "BigHat Biosciences"
+},
+{
+"ats": "pinpoint",
+"slug": "billie",
+"company": "Billie",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "bluemantis",
+"company": "Blue Mantis"
+},
+{
+"ats": "pinpoint",
+"slug": "blueprintbiosecurity",
+"company": "Blueprint Biosecurity"
+},
+{
+"ats": "pinpoint",
+"slug": "bluesentry",
+"company": "BSC Analytics",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "bright",
+"company": "Bright Software Group"
+},
+{
+"ats": "pinpoint",
+"slug": "buildarocketboy",
+"company": "Build A Rocket Boy"
+},
+{
+"ats": "pinpoint",
+"slug": "calbudgetcenter",
+"company": "California Budget & Policy Center"
+},
+{
+"ats": "pinpoint",
+"slug": "careersforyou",
+"company": "Lingoda"
+},
+{
+"ats": "pinpoint",
+"slug": "carto",
+"company": "CARTO"
+},
+{
+"ats": "pinpoint",
+"slug": "cdao",
+"company": "CDAO",
+"skip": "defense"
+},
+{
+"ats": "pinpoint",
+"slug": "cepton",
+"company": "Cepton",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "cfc",
+"company": "CFC"
+},
+{
+"ats": "pinpoint",
+"slug": "cfra",
+"company": "CFRA"
+},
+{
+"ats": "pinpoint",
+"slug": "clearlyrated",
+"company": "ClearlyRated"
+},
+{
+"ats": "pinpoint",
+"slug": "clearview",
+"company": "Clearview AI"
+},
+{
+"ats": "pinpoint",
+"slug": "cmap",
+"company": "CMap"
+},
+{
+"ats": "pinpoint",
+"slug": "codexis",
+"company": "Codexis",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "coforma",
+"company": "Coforma",
+"skip": "federal contractor"
+},
+{
+"ats": "pinpoint",
+"slug": "confluence",
+"company": "Confluence Technologies"
+},
+{
+"ats": "pinpoint",
+"slug": "cottonholdings",
+"company": "Cotton Holdings"
+},
+{
+"ats": "pinpoint",
+"slug": "d1a",
+"company": "Day One Agency"
+},
+{
+"ats": "pinpoint",
+"slug": "davies",
+"company": "Davies"
+},
+{
+"ats": "pinpoint",
+"slug": "deepseas",
+"company": "DeepSeas"
+},
+{
+"ats": "pinpoint",
+"slug": "desmos",
+"company": "Desmos Studio"
+},
+{
+"ats": "pinpoint",
+"slug": "desteia",
+"company": "Desteia"
+},
+{
+"ats": "pinpoint",
+"slug": "digitalscience",
+"company": "Digital Science"
+},
+{
+"ats": "pinpoint",
+"slug": "dofe",
+"company": "Duke of Edinburgh's Award"
+},
+{
+"ats": "pinpoint",
+"slug": "elliptic",
+"company": "Elliptic",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "emergn",
+"company": "Emergn",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "emumba",
+"company": "Emumba",
+"skip": "outsourcing firm"
+},
+{
+"ats": "pinpoint",
+"slug": "encompass",
+"company": "Encompass"
+},
+{
+"ats": "pinpoint",
+"slug": "endsight",
+"company": "Endsight"
+},
+{
+"ats": "pinpoint",
+"slug": "enhance",
+"company": "Enhance Group"
+},
+{
+"ats": "pinpoint",
+"slug": "enosisbd",
+"company": "Enosis Solutions",
+"skip": "outsourcing firm"
+},
+{
+"ats": "pinpoint",
+"slug": "eptura",
+"company": "Eptura"
+},
+{
+"ats": "pinpoint",
+"slug": "escalon-services",
+"company": "Escalon Services",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "esss",
+"company": "ESSS"
+},
+{
+"ats": "pinpoint",
+"slug": "everi",
+"company": "Everi"
+},
+{
+"ats": "pinpoint",
+"slug": "field",
+"company": "FIELD"
+},
+{
+"ats": "pinpoint",
+"slug": "fiveandfly",
+"company": "Five and Fly",
+"skip": "defense contractor"
+},
+{
+"ats": "pinpoint",
+"slug": "franklin-electric",
+"company": "Franklin Electric"
+},
+{
+"ats": "pinpoint",
+"slug": "gameplaygalaxy",
+"company": "Gameplay Galaxy",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "gappify",
+"company": "Gappify",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "gentrack",
+"company": "Gentrack"
+},
+{
+"ats": "pinpoint",
+"slug": "gloryglobal",
+"company": "GLORY"
+},
+{
+"ats": "pinpoint",
+"slug": "goenumerate",
+"company": "Enumerate",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "grasshopper",
+"company": "Grasshopper Bank"
+},
+{
+"ats": "pinpoint",
+"slug": "groupo",
+"company": "Group O"
+},
+{
+"ats": "pinpoint",
+"slug": "harnham",
+"company": "Harnham",
+"skip": "recruiting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "hazelcast",
+"company": "Hazelcast"
+},
+{
+"ats": "pinpoint",
+"slug": "hcfraudshield",
+"company": "Healthcare Fraud Shield"
+},
+{
+"ats": "pinpoint",
+"slug": "heapy",
+"company": "HEAPY",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "hirasmus",
+"company": "Hi Rasmus"
+},
+{
+"ats": "pinpoint",
+"slug": "hireguide",
+"company": "Hireguide",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "icario",
+"company": "Icario"
+},
+{
+"ats": "pinpoint",
+"slug": "impruvon",
+"company": "Impruvon Health"
+},
+{
+"ats": "pinpoint",
+"slug": "impulsespace",
+"company": "Impulse Space",
+"skip": "space hardware, on site in Los Angeles"
+},
+{
+"ats": "pinpoint",
+"slug": "inplanet-earth",
+"company": "InPlanet"
+},
+{
+"ats": "pinpoint",
+"slug": "intermedia",
+"company": "Intermedia Intelligent Communications"
+},
+{
+"ats": "pinpoint",
+"slug": "invictus-verus",
+"company": "Verus Mortgage Capital"
+},
+{
+"ats": "pinpoint",
+"slug": "knack",
+"company": "Knack",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "kriyatx",
+"company": "Kriya Therapeutics"
+},
+{
+"ats": "pinpoint",
+"slug": "kwi",
+"company": "KWI"
+},
+{
+"ats": "pinpoint",
+"slug": "lbresearch",
+"company": "LB Research"
+},
+{
+"ats": "pinpoint",
+"slug": "leighton",
+"company": "Leighton"
+},
+{
+"ats": "pinpoint",
+"slug": "magic",
+"company": "Magic"
+},
+{
+"ats": "pinpoint",
+"slug": "marchex",
+"company": "Marchex"
+},
+{
+"ats": "pinpoint",
+"slug": "migso-pcubed",
+"company": "MIGSO-PCUBED",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "multiplier",
+"company": "Multiplier",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "nccgroup",
+"company": "NCC Group"
+},
+{
+"ats": "pinpoint",
+"slug": "newfireglobal",
+"company": "Newfire Global Partners"
+},
+{
+"ats": "pinpoint",
+"slug": "nodalexchange",
+"company": "Nodal Exchange"
+},
+{
+"ats": "pinpoint",
+"slug": "nuvitek",
+"company": "Nuvitek",
+"skip": "federal contractor"
+},
+{
+"ats": "pinpoint",
+"slug": "nypl",
+"company": "The New York Public Library"
+},
+{
+"ats": "pinpoint",
+"slug": "oneapp",
+"company": "OneApp",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "oneplan",
+"company": "OnePlan"
+},
+{
+"ats": "pinpoint",
+"slug": "onlineriver",
+"company": "Online River",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "opportunityatwork",
+"company": "Opportunity@Work",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "ouswre",
+"company": "Under Secretary of War for Research & Engineering",
+"skip": "defense"
+},
+{
+"ats": "pinpoint",
+"slug": "pexcard",
+"company": "PEX"
+},
+{
+"ats": "pinpoint",
+"slug": "pipeworks",
+"company": "Pipeworks Studios"
+},
+{
+"ats": "pinpoint",
+"slug": "portnox",
+"company": "Portnox"
+},
+{
+"ats": "pinpoint",
+"slug": "precisionneuro",
+"company": "Precision Neuroscience"
+},
+{
+"ats": "pinpoint",
+"slug": "projectcanary",
+"company": "Project Canary"
+},
+{
+"ats": "pinpoint",
+"slug": "propelleraero",
+"company": "Propeller Aero",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "propellerindustries",
+"company": "Propeller Industries"
+},
+{
+"ats": "pinpoint",
+"slug": "prophetexchange",
+"company": "ProphetX"
+},
+{
+"ats": "pinpoint",
+"slug": "qellus",
+"company": "Qellus",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "qualitylogic",
+"company": "QualityLogic",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "ravelin",
+"company": "Ravelin"
+},
+{
+"ats": "pinpoint",
+"slug": "redcloverhr",
+"company": "Red Clover HR",
+"skip": "recruiting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "reimaginedcareers",
+"company": "Reimagined Parking"
+},
+{
+"ats": "pinpoint",
+"slug": "rewardgateway",
+"company": "Reward Gateway"
+},
+{
+"ats": "pinpoint",
+"slug": "rhonutrition",
+"company": "Rho Nutrition"
+},
+{
+"ats": "pinpoint",
+"slug": "riipen",
+"company": "Riipen",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "rockitmotors",
+"company": "Rockit Motors"
+},
+{
+"ats": "pinpoint",
+"slug": "sabio",
+"company": "Sabio"
+},
+{
+"ats": "pinpoint",
+"slug": "safetywing",
+"company": "SafetyWing"
+},
+{
+"ats": "pinpoint",
+"slug": "sevenpointscapital",
+"company": "Seven Points Capital"
+},
+{
+"ats": "pinpoint",
+"slug": "shieldtp",
+"company": "Shield Technology Partners"
+},
+{
+"ats": "pinpoint",
+"slug": "simpleclub",
+"company": "simpleclub"
+},
+{
+"ats": "pinpoint",
+"slug": "skims",
+"company": "SKIMS"
+},
+{
+"ats": "pinpoint",
+"slug": "skinspirit",
+"company": "SkinSpirit"
+},
+{
+"ats": "pinpoint",
+"slug": "smartthings",
+"company": "SmartThings"
+},
+{
+"ats": "pinpoint",
+"slug": "spiralyze",
+"company": "Spiralyze"
+},
+{
+"ats": "pinpoint",
+"slug": "sunking",
+"company": "Sun King"
+},
+{
+"ats": "pinpoint",
+"slug": "surgohealth",
+"company": "Surgo Health"
+},
+{
+"ats": "pinpoint",
+"slug": "tabby",
+"company": "Tabby"
+},
+{
+"ats": "pinpoint",
+"slug": "teaching-strategies",
+"company": "Teaching Strategies"
+},
+{
+"ats": "pinpoint",
+"slug": "techery",
+"company": "Techery",
+"skip": "outsourcing firm"
+},
+{
+"ats": "pinpoint",
+"slug": "telesolvconsulting",
+"company": "Telesolv Consulting",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "theinstantgroup",
+"company": "The Instant Group"
+},
+{
+"ats": "pinpoint",
+"slug": "themischgroup",
+"company": "The Misch Group",
+"skip": "recruiting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "thorne",
+"company": "Thorne"
+},
+{
+"ats": "pinpoint",
+"slug": "thoughtlogic",
+"company": "ThoughtLogic",
+"skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "tiro",
+"company": "Tiro"
+},
+{
+"ats": "pinpoint",
+"slug": "tithely",
+"company": "Tithely"
+},
+{
+"ats": "pinpoint",
+"slug": "tradecentric",
+"company": "TradeCentric"
+},
+{
+"ats": "pinpoint",
+"slug": "tradingtechnologies",
+"company": "Trading Technologies"
+},
+{
+"ats": "pinpoint",
+"slug": "trilongroup",
+"company": "Trilon Group"
+},
+{
+"ats": "pinpoint",
+"slug": "tripledotstudios",
+"company": "Tripledot Studios",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "updatepromise",
+"company": "UpdatePromise"
+},
+{
+"ats": "pinpoint",
+"slug": "upfronthealthcare",
+"company": "Upfront Healthcare",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "waymark",
+"company": "Waymark",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "wealthplus-inc",
+"company": "WealthPlus"
+},
+{
+"ats": "pinpoint",
+"slug": "weoneil",
+"company": "W.E. O'Neil",
+"skip": "construction firm"
+},
+{
+"ats": "pinpoint",
+"slug": "whiteswandata",
+"company": "White Swan Data"
+},
+{
+"ats": "pinpoint",
+"slug": "workwithus",
+"company": "Pinpoint"
+},
+{
+"ats": "pinpoint",
+"slug": "xeneta",
+"company": "Xeneta"
+},
+{
+"ats": "pinpoint",
+"slug": "ynab",
+"company": "YNAB"
+},
+{
+"ats": "pinpoint",
+"slug": "youlend",
+"company": "YouLend"
+},
+{
+"ats": "pinpoint",
+"slug": "zappi",
+"company": "Zappi"
+},
+{
+"ats": "pinpoint",
+"slug": "zencargo",
+"company": "Zencargo"
+}
+]

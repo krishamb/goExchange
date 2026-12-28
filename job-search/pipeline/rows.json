@@ -82125,5 +82125,41 @@
   "id": "147eaf430d38",
   "added": "2026-12-27T19:23:07Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FlowGen Labs",
+  "title": "Staff Software Engineer",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/f0597913-1e37-48c9-80a9-b664e499921e",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/f0597913-1e37-48c9-80a9-b664e499921e/application",
+  "note": "Posted 2026-12-26 (ashby); on-site (no day count), San Francisco; $225K - $450K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28.",
+  "id": "e92ef5440185",
+  "added": "2026-12-28T07:07:59Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FlowGen Labs",
+  "title": "Forward Deployed Engineer",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/515a1d76-85d8-472d-9a38-26e0362af44c",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/515a1d76-85d8-472d-9a38-26e0362af44c/application",
+  "note": "Posted 2026-12-26 (ashby); on-site (no day count), San Francisco; $200K - $375K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28.",
+  "id": "9a61810e44bd",
+  "added": "2026-12-28T07:07:59Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "NeuroScale",
+  "title": "Founding Software Engineer",
+  "url": "https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995",
+  "apply_url": "https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995/application",
+  "note": "Posted 2026-12-27 (ashby); remote, Remote (US); $150K - $200K plus $50K - $75K bonus. Agentic recruiting platform; asks for an ex-founder or ex-founding engineer. Source: re-post check 12-28.",
+  "id": "e7045ebb3dc6",
+  "added": "2026-12-28T07:07:59Z",
+  "sent": []
  }
 ]

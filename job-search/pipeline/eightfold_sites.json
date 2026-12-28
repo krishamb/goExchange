@@ -1,0 +1,43 @@
+[
+ {
+  "host": "careers.qualcomm.com",
+  "domain": "qualcomm.com",
+  "company": "Qualcomm"
+ },
+ {
+  "host": "careers.lamresearch.com",
+  "domain": "lamresearch.com",
+  "company": "Lam Research"
+ },
+ {
+  "host": "jobs.ericsson.com",
+  "domain": "ericsson.com",
+  "company": "Ericsson"
+ },
+ {
+  "host": "talent.bayer.com",
+  "domain": "bayer.com",
+  "company": "Bayer"
+ },
+ {
+  "host": "jobs.bms.com",
+  "domain": "bms.com",
+  "company": "Bristol Myers Squibb"
+ },
+ {
+  "host": "eaton.eightfold.ai",
+  "domain": "eaton.com",
+  "company": "Eaton"
+ },
+ {
+  "host": "apply.starbucks.com",
+  "domain": "starbucks.com",
+  "company": "Starbucks",
+  "queries": [
+   "software engineer",
+   "technology director",
+   "architect",
+   "product manager"
+  ]
+ }
+]

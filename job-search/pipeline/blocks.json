@@ -5109,5 +5109,11 @@
   "code": 429,
   "at": "2026-12-26T19:02:39Z",
   "note": "leadership lane 20261226d (ff.py): 429 on https://www.workingincrypto.com/ (one-hour pause)"
+ },
+ "eightfold.ai": {
+  "until": 1798444990.8094883,
+  "code": 429,
+  "at": "2026-12-28T07:03:10Z",
+  "host": "careers.qualcomm.com"
  }
 }
