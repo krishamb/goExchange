@@ -2314,3 +2314,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 ~19:17Z (me): Apply Myself run (ashby_fill/amrun.js, filler 2026.12.28.6; am_cards.py Start button): the page hands its list to the first job's window (window.name / postMessage, never the address); on each site the form
   is filled as before, the APPLICANT does the human check and presses Submit, and the next job opens after the site's confirmation (or "Sent, next" / "Skip"). Nothing is submitted by the script. Test: tools/amrun_test.py <user.js> <page>.
   Not in the run: hosts the script has no @match for (squarespace, zohorecruit.in ...); hosts whose Apply button leads to a matched site (jobs.workable.com, SuccessFactors career sites) come last.
+- 2026-12-28 ~19:50Z (filler 2026.12.28.7 and tools/apply.py; found by running the filler against 555 real questions from
+  90 public Lever forms and local copies of four forms from the one-click page):
+  - Background check / drug screen willingness -> Yes, also when the question says "criminal" (conviction questions stay No);
+    help from the employer to secure citizenship / residency -> No; government role / elected official -> No.
+  - A rule with the value "" leaves the question to the applicant (all bots and the filler): favourite things, core values,
+    racial equity, "not captured on your resume", age, employment record, ratings on a scale, years with tools or fields the
+    resumes do not show. "__ASK__" does the same for choice questions (other professions, micro-frontends, "one of the above
+    states").
+  - TECH_DEFAULT (the trading-systems paragraph) only where NO_TECH does not match and TECH_WORK + TECH_ASKS both do.
+  - place_claim(): an option saying he lives or is based outside the Bay Area, lives locally, or needs relocation support is
+    never picked; "willing to relocate" options are.
+  - Test tools live in the scratchpad (filler/corpus.js, filler/whichx.js, filler/lever_try.py).
