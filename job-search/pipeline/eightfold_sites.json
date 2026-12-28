@@ -39,5 +39,152 @@
    "architect",
    "product manager"
   ]
+ },
+ {
+  "host": "careers.lumen.com",
+  "domain": "lumen.com",
+  "company": "Lumen Technologies",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "careers.newyorklife.com",
+  "domain": "newyorklife.com",
+  "company": "New York Life",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "ukg.eightfold.ai",
+  "domain": "ukg.com",
+  "company": "UKG",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "symetra.eightfold.ai",
+  "domain": "symetra.com",
+  "company": "Symetra",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "fortive.eightfold.ai",
+  "domain": "fortive.com",
+  "company": "Fortive",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "ralliant.eightfold.ai",
+  "domain": "ralliant.com",
+  "company": "Ralliant",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "app.eightfold.ai",
+  "domain": "eightfold.ai",
+  "company": "Eightfold AI",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "jobs.dolby.com",
+  "domain": "dolby.com",
+  "company": "Dolby Laboratories",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "bostonscientific.eightfold.ai",
+  "domain": "bostonscientific.com",
+  "company": "Boston Scientific",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "trinet.eightfold.ai",
+  "domain": "trinet.com",
+  "company": "TriNet",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "careers.vizientinc.com",
+  "domain": "vizientinc.com",
+  "company": "Vizient",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "apply.usaajobs.com",
+  "domain": "usaa.com",
+  "company": "USAA",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "costar.eightfold.ai",
+  "domain": "costar.com",
+  "company": "CoStar Group",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "slb.eightfold.ai",
+  "domain": "slb.com",
+  "company": "SLB",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "teladochealth.eightfold.ai",
+  "domain": "teladochealth.com",
+  "company": "Teladoc Health",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "qlik.eightfold.ai",
+  "domain": "qlik.com",
+  "company": "Qlik",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "gigamon.eightfold.ai",
+  "domain": "gigamon.com",
+  "company": "Gigamon",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "careers.zebra.com",
+  "domain": "zebra.com",
+  "company": "Zebra Technologies",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "amdocs.eightfold.ai",
+  "domain": "amdocs.com",
+  "company": "Amdocs",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "libertymutual.eightfold.ai",
+  "domain": "libertymutual.com",
+  "company": "Liberty Mutual",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "app.eightfold.ai",
+  "domain": "tailoredbrands.com",
+  "company": "Tailored Brands",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "careers.gf.com",
+  "domain": "globalfoundries.com",
+  "company": "GlobalFoundries",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "prudential.eightfold.ai",
+  "domain": "prudential.com",
+  "company": "Prudential Financial",
+  "added": "2026-12-28",
+  "unconfirmed": true
  }
 ]

@@ -2087,3 +2087,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     Tally forms and Getro boards whose job says applicationMethod "on_job_board" (first ones sent tonight).
   * Check every rebuilt private file against the resume before a bot uses it: the rebuilt profile had picked up "Page 1 of 4" as part
     of the name; a dry-run picture showed it before anything was sent.
+- 2026-12-28 ~07:20Z (ops, night push, second note):
+  * Sweep scripts now live in the repository (the scratchpad was lost once): run_hourly.sh <tag> (Ashby/Lever, feeds, Built In),
+    run_extra.sh <tag> (Breezy + Pinpoint, Kula, European Greenhouse, Oracle, Jobvite; ~25 min, run it 2-3 times a day),
+    newkept.py (which kept roles are new), tools/wdreview.py (review relay for the Workday bot).
+  * New sources: smallats.py (Breezy 450 + Pinpoint 106 boards), kula.py (99 boards), 65 more Jobvite boards, eightfold.py (30 sites; reads
+    robots.txt first, 3 s or more between requests; its first run drew a 429), gh_eu.py opens only engineering / product titles.
+    Breezy's feed date moves when a posting is published again: the posting page's first date decides the 7-day window.
+  * newkept.py no longer treats a role as known when the only match is a row dropped as "closed": a company that re-posts a role under a
+    new link (FlowGen Labs, Dec 26) shows up again.
+  * Jobgether's Lever board re-posts other employers' openings without their name (103 in-scope titles this week). The gate refuses Jobgether
+    itself; agents trace the real employer (same title plus two matching facts) and the employer's own posting date decides.
+  * The private profile lost the street line with the old machine. Address-line fields carry the city-level address that the Greenhouse
+    rules already use, city and ZIP are filled as before. Put the street back into profile.json when the applicant sends it.

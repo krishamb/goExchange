@@ -39,6 +39,21 @@ def req(u):
             tmp = BLK + ".tmp%d" % os.getpid(); json.dump(b, open(tmp, "w"), indent=1); os.replace(tmp, BLK); print("  REFUSED", e.code, urllib.parse.urlsplit(u).hostname, "- Eightfold paused 1 h", flush=True)
         return None, f"http {e.code}"
     except Exception as e: return None, type(e).__name__
+def robots_ok(host):   # 2026-12-28: read before anything else on a host; the longest matching rule wins (Eightfold: "Disallow: /" plus "Allow: /careers", ...)
+    time.sleep(GAP)
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"https://{host}/robots.txt", headers=UA), timeout=30) as r: t = r.read(20000).decode("utf-8", "replace")
+    except Exception as e: return False, f"robots.txt: {getattr(e, 'code', type(e).__name__)}"
+    rules, star, prev = [], False, ""
+    for ln in t.splitlines():
+        k, _, v = ln.split("#")[0].partition(":"); k, v = k.strip().lower(), v.strip()
+        if k == "user-agent": star = (v == "*") or (star and prev == "user-agent")
+        elif star and k in ("allow", "disallow") and v: rules.append((len(v), k == "allow", v))
+        if k: prev = k
+    for path in ("/careers", "/api/pcsx/search", "/api/apply/v2/jobs"):
+        hit = max([r for r in rules if re.match(re.escape(r[2]).replace(r"\*", ".*").replace(r"\$", "$"), path)], default=(0, True, ""))
+        if not hit[1]: return False, f"robots.txt closes {path}"
+    return True, ""
 txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
 SITES = [s for s in json.load(open(os.path.join(HERE, "eightfold_sites.json"))) if not s.get("skip") and (not ONLY or s["host"] in ONLY)]
 keep, why = [], {}
@@ -48,6 +63,8 @@ for s in SITES:
     if STOP: break
     host, dom, co = s["host"], s["domain"], s["company"]; ok, w = g.allow(co, "")
     if not ok: W("gate (company)"); print(f"{co}: skipped ({w})", flush=True); continue
+    ok, w = robots_ok(host)
+    if not ok: W("robots"); print(f"{co}: skipped ({w})", flush=True); continue
     got, mode, err = {}, s.get("mode") or "new", ""
     for q in s.get("queries") or [""]:
         for start in range(0, PAGES * 10, 10):

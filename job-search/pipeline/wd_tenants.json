@@ -1068,7 +1068,7 @@
   "site": "CondeCareers",
   "company": "Conde Nast",
   "note": "2026-12-16 Workday-site agent; evidence: https://condenast.wd115.myworkdayjobs.com/en-US/CondeCareers/job/Director--Engineering--Front-End_R-24563-1 | Director, Engineering, Front End (New York)",
-  "company_site_name": "30450 Condé Nast Holdings Limited"
+  "company_site_name": "30450 Cond\u00e9 Nast Holdings Limited"
  },
  {
   "url": "https://meredith.wd5.myworkdayjobs.com/EXT",
@@ -3514,6 +3514,27 @@
   "tenant": "livenation",
   "site": "TMExternalSite",
   "company": "Ticketmaster (Live Nation)",
+  "added": "2026-12-28"
+ },
+ {
+  "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers",
+  "tenant": "vizient",
+  "site": "Vizient_Careers",
+  "company": "Vizient",
+  "added": "2026-12-28"
+ },
+ {
+  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External",
+  "tenant": "globalfoundries",
+  "site": "External",
+  "company": "GlobalFoundries",
+  "added": "2026-12-28"
+ },
+ {
+  "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers",
+  "tenant": "heinz",
+  "site": "KraftHeinz_Careers",
+  "company": "Kraft Heinz",
   "added": "2026-12-28"
  }
 ]

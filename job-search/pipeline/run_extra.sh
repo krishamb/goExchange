@@ -1,0 +1,15 @@
+#!/bin/bash
+# run_extra.sh <tag> -> one pass over the smaller application systems, each on its own host and at its own pace (added 2026-12-28):
+# Breezy + Pinpoint, Kula, European Greenhouse, Oracle Recruiting, Jobvite. About 25 minutes; then the new roles.
+# Not run here: Workday (workday.py, shared 429 limit), US Greenhouse (harvest.py rounds, 4 h apart), Eightfold (eightfold.py, slow).
+T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
+cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
+run() { local n=$1; shift; timeout 2400 "$@" > $H/x_${n}_$T.log 2>&1; echo "exit $?" >> $H/x_${n}_$T.log; }
+run small  python3 smallats.py $T 7 &
+run kula   python3 kula.py $T 7 &
+HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 run eu python3 gh_eu.py eu$T 7 &
+run oracle python3 oracle.py $T 7 &
+run jobvite python3 jobvite.py $T 7 &
+wait
+for n in small kula eu oracle jobvite; do echo "== $n: $(grep -v '^  ' $H/x_${n}_$T.log | tail -3 | tr '\n' ' ' | cut -c1-420)"; done
+python3 newkept.py $H/sa_$T.json $H/ku_$T.json $H/eu$T.json $H/orc_$T.json $H/jv_$T.json 2>&1 | cut -c1-300

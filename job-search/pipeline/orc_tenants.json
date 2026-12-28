@@ -273,5 +273,19 @@
   "company": "Cantor Fitzgerald / BGC",
   "fin": true,
   "added": "2026-12-23 (exec2 lane: answers; finance)"
+ },
+ {
+  "host": "ejta.fa.us6.oraclecloud.com",
+  "site": "CX_2001",
+  "company": "Fortive",
+  "fin": false,
+  "added": "2026-12-28"
+ },
+ {
+  "host": "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "CX_1",
+  "company": "TriNet",
+  "fin": false,
+  "added": "2026-12-28"
  }
 ]
