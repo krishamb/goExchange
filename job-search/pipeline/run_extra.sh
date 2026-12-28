@@ -14,3 +14,4 @@ run jobvite python3 jobvite.py $T 7 &
 wait
 for n in small kula ttrec eu oracle jobvite; do echo "== $n: $(grep -v '^  ' $H/x_${n}_$T.log | tail -3 | tr '\n' ' ' | cut -c1-420)"; done
 python3 newkept.py $H/sa_$T.json $H/ku_$T.json $H/tr_$T.json $H/eu$T.json $H/orc_$T.json $H/jv_$T.json 2>&1 | cut -c1-300
+python3 softnew.py $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand

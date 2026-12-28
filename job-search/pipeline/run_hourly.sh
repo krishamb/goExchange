@@ -11,3 +11,4 @@ wait
 ls -t $H/a1*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 ls -t $H/h1*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 python3 newkept.py $H/a$T.json $H/bi_bi$T.json $H/feeds_fd$T.json 2>&1 | cut -c1-300
+python3 softnew.py $H/a${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand

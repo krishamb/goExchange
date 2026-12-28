@@ -7,6 +7,11 @@ Sites (robots.txt read 2026-12-28):
   authentic  authenticjobs.com           ~80 roles (ClaudeBot allowed by name); closes /admin/, /post/edit/; direct link
   rwfa       www.realworkfromanywhere.com ~120 remote roles; closes /go/; direct link
   fgb        fairygodboss.com            ~50,000 roles of large employers; closes /apply/ and /jobs/*/*/apply; datePosted is the original day; no direct link
+  tjiy       thisjobisyours.com          ~2,900 startup roles; closes /api/; direct link; datePosted from the employer's own board (added 2026-12-28)
+  jpresso    jobspresso.co               ~100 remote roles a week; closes /*?; no direct link
+  vfizz      venturefizz.com             ~1,500 roles of Boston / New York / remote startups; ClaudeBot allowed by name, 10 s; direct link; datePosted is the original day
+(remote.io shows job data only behind a Turnstile check: only its map /sitemap-active-jobs.xml is usable, "<title>-at-<company>-<id>", re-post dates;
+dailyremote.com hides the company from non-members; remoteyeah.com is stale; useweb3.xyz has no jobs left.)
 (www.moaijobs.com answers 403 on job pages, www.inhersight.com has no JobPosting data: left out.)
 A page is opened only when the title in its address passes harvest.py's rules, its lastmod lies in the window and gates.allow() accepts company + title (where
 the address names the company); ld_seen.json keeps address -> posting day, so no page is read twice. LD_PAR threads per site (3), LD_GAP s per thread (1.0).
@@ -25,7 +30,11 @@ SITES = {  # name: (sitemap or index, sub-map regex or None, how many newest sub
  "authentic": ("https://authenticjobs.com/job-sitemap.xml", None, 0, r"/job/", lambda s: ("", s)),
  "rwfa": ("https://www.realworkfromanywhere.com/sitemap.xml", None, 0, r"/jobs/", lambda s: ("", re.sub(r"-\d+$", "", s))),
  "fgb": ("https://fairygodboss.com/_sitemap/site_map.xml", r"/jobs_\d+\.xml", 0, r"/jobs/[^/]+/", lambda s: ("", re.sub(r"-[0-9a-f]{32}$", "", s))),
+ "tjiy": ("https://thisjobisyours.com/sitemap.xml", None, 0, r"/jobs/", lambda s: (lambda p: (p[0] if p[1] else "", re.sub(r"^an?-", "", p[2] if p[1] else s)))(s.partition("-looking-for-"))),
+ "jpresso": ("https://jobspresso.co/sitemap_index.xml", r"/job_listing-sitemap\d+\.xml", 1, r"/job/", lambda s: ("", s)),
+ "vfizz": ("https://venturefizz.com/sitemap.xml", r"/job_listing-sitemap\d*\.xml", 0, r"/job/", lambda s: ("", s)),
 }
+SLOW = {"vfizz": (1, 10.0), "jpresso": (1, 2.0)}   # site: (threads, seconds between pages); venturefizz.com asks for 10 s
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}; LOCK = threading.Lock(); STOP = {}
@@ -48,10 +57,10 @@ def ts(s):
     try: return time.mktime(time.strptime(s[:19], "%Y-%m-%dT%H:%M:%S")) - time.timezone if s and "T" in s else (time.mktime(time.strptime(s[:10], "%Y-%m-%d")) - time.timezone if s else 0)
     except ValueError: return 0
 ATS = (("ashby", r"jobs\.ashbyhq\.com/"), ("greenhouse", r"greenhouse\.io/|gh_jid="), ("lever", r"jobs(\.eu)?\.lever\.co/"), ("workday", r"myworkdayjobs\.com/|myworkdaysite\.com/"), ("smartrecruiters", r"smartrecruiters\.com/"), ("bamboohr", r"bamboohr\.com/"), ("workable", r"workable\.com/"), ("rippling", r"ats\.rippling\.com/"), ("icims", r"icims\.com/"), ("jazzhr", r"applytojob\.com/"), ("jobvite", r"jobs\.jobvite\.com/"), ("pinpoint", r"pinpointhq\.com/"), ("breezy", r"breezy\.hr/"), ("oraclecloud", r"oraclecloud\.com/hcmUI"))
-def one(u):
-    b = get(u); time.sleep(GAP)
+def one(u, gap=GAP):
+    b = get(u); time.sleep(gap)
     for l in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', b, re.S):
-        try: d = json.loads(l)
+        try: d = json.loads(l, strict=False)
         except ValueError: continue
         for x in (d if isinstance(d, list) else d.get("@graph", [d])):
             if isinstance(x, dict) and x.get("@type") == "JobPosting": return row(u, x, b)
@@ -63,7 +72,7 @@ def row(u, x, b):
             if any(re.search(r, h) for _, r in ATS) and "simplify" not in h: A = html.unescape(h); break
     A = re.sub(r"[?&](utm_\w+|gh_src|source|ref)=[^&]*", "", A or u); L = x.get("jobLocation") or []; L = L if isinstance(L, list) else [L]; loc = []
     for p in L:
-        a = (p or {}).get("address") or {}; a = a if isinstance(a, dict) else {}; loc.append(", ".join(str(v) for v in (a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry")) if v))
+        a = (p or {}).get("address") or {}; loc += [a] if isinstance(a, str) else []; a = a if isinstance(a, dict) else {}; loc.append(", ".join(str(v) for v in (a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry")) if v))
     rq = x.get("applicantLocationRequirements") or []; rq = rq if isinstance(rq, list) else [rq]; rem = "TELECOMMUTE" in str(x.get("jobLocationType")) or bool(re.search(r"(?i)\bremote\b", " ".join(loc)))
     bs = x.get("baseSalary") or {}; bs = bs if isinstance(bs, dict) else {}; v = bs.get("value") or {}; v = v if isinstance(v, dict) else {}
     try: pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if bs.get("currency") in ("USD", None, "") and v.get("minValue") and v.get("maxValue") else ""
@@ -73,10 +82,10 @@ def row(u, x, b):
 def site(n):
     m, sub, last, rx, name = SITES[n]; h = m.split("/")[2]
     if time.time() < float(json.load(open(BLK)).get(h, {}).get("until", 0)): print("paused:", h, flush=True); return []
-    b = get(m); M = [m]; B = [b]
+    cd = lambda z: re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", z); par, gap = SLOW.get(n, (PAR, GAP)); b = cd(get(m)); M = [m]; B = [b]
     if sub:
         M = [u for u in re.findall(r"<loc>\s*(.*?)\s*</loc>", b) if re.search(sub, u)]; M = M[-last:] if last else M; B = []
-        for u in M: B.append(get(u)); time.sleep(GAP)
+        for u in M: time.sleep(gap); B.append(cd(get(u)))
     J = {}
     for b in B:
         for u, d in re.findall(r"<url>\s*<loc>\s*([^<]*?)\s*</loc>(?:\s*<lastmod>\s*([^<]*?)\s*</lastmod>)?", b):
@@ -92,8 +101,8 @@ def site(n):
             if not ok: skip[why.split("(")[0][:40]] = skip.get(why.split("(")[0][:40], 0) + 1; continue
         W.append(u)
     print(f"{n}: {len(J)} listings in {len(M)} maps, {len(W)} to open | gate {skip}", flush=True); raw, k, old = [], 0, 0
-    with cf.ThreadPoolExecutor(PAR) as ex:
-        for u, r in zip(W, ex.map(one, W)):
+    with cf.ThreadPoolExecutor(par) as ex:
+        for u, r in zip(W, ex.map(lambda w: one(w, gap), W)):
             if not r: continue
             k += 1; day = time.strftime("%Y-%m-%d", time.gmtime(r["ts"])) if r["ts"] else ""
             with LOCK: seen[u] = day

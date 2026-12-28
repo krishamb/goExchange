@@ -2355,3 +2355,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   - yc_map.py: ycombinator.com answers 404 to /jobs/sitemap when no Accept header is sent (the 18:17Z daily read was empty without a word);
     it now sends one and prints "EMPTY MAP" when the list does not load.
   - Aliases: "Walmart - Internal" = Walmart, "Coupang Internal" = Coupang.
+- 2026-12-28 ~21:55Z, 30 more job boards checked (robots rules read, one page or map each):
+  - Usable: thisjobisyours.com, jobspresso.co, venturefizz.com (ClaudeBot by name; 10 s) -> added to boards_ld.py (tjiy, jpresso, vfizz). devitjobs.com loads
+    its whole US list from /api/jobsLight when the page opens (not closed by robots): ~1,500 jobs with pay and true start day, mostly office jobs of large employers
+    (Amazon, NetApp, Capital One, Salesforce: all at the company limit) and defense; look at it once a week at most.
+  - First pass over all four: nothing new (every fitting title was already applied, listed, at the limit, or months old on the employer's own board).
+  - Not usable: www.careerbuilder.com and www.monster.com (403, bot check: do not retry), www.crunchboard.com 403, www.wallstreetoasis.com 403, www.keyvalues.com 503,
+    jobstash.xyz (connection reset), remote.io (data only behind Turnstile; its map lists "<title>-at-<company>", with re-post dates), dailyremote.com (hides company
+    and text from non-members), remoteyeah.com (stale), useweb3.xyz (no jobs left), hirebase.org (salary pages only), ctocraft.com (no job board), outerjoin.us (526),
+    ivyexec.com (sign-in), relocate.me / arbeitnow.com / flexa.careers / thehub.io (Europe).

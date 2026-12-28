@@ -4,11 +4,11 @@
 # web3.career, small-company boards (Paylocity, BambooHR, JobScore), 369 more Oracle sites, eFinancialCareers, about 400 employers' own career sites (sites_hosts.txt),
 # JazzHR's map of all its customers, two Jobboardly boards, Apple, SmartRecruiters' public search, ADP career centers, Gem and HiBob boards, topstartups.io,
 # sitemap-based boards (Mind the Product, RemoteSource, ProductJobs, Authentic Jobs, Real Work From Anywhere, Fairygodboss), ExecThread,
-# DirectEmployers career sites (desites_hosts.txt) and Eightfold sites through their job maps (e8map.py).
+# DirectEmployers career sites (desites_hosts.txt), Eightfold sites through their job maps (e8map.py) and Kariaa's index of 520,000 postings (kariaa.py, only pages not opened before).
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (li.py, once in 24 h), Eightfold's search service (eightfold.py, refuses quickly).
 # Same day again: only Teal and Y Combinator are worth it; they skip the pages read under earlier tags by themselves.
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
-[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: teal yc dj jt wk jg vc dice w3 cc orc efc site jazz jb ap srs gem hb ts ld et de e8]"; exit 1; }
+[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: teal yc dj jt wk jg vc dice w3 cc orc efc site jazz jb ap srs gem hb ts ld et de e8 ka]"; exit 1; }
 shift; ONLY=" $* "; cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
 want() { [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $1 "* ]]; }
 run() { local n=$1; shift; want "${n%_*}" || return 0; timeout 7000 env "$@" > $H/d_${n}_$T.log 2>&1; echo "exit $?" >> $H/d_${n}_$T.log; }
@@ -42,10 +42,12 @@ run ld   python3 boards_ld.py $T 7 &
 run et   python3 execthread.py $T 7 &
 run de   python3 desites.py $T 7 &
 run e8   E8_GAP=9 python3 e8map.py $T 7 &
+run ka   KA_PAR=2 KA_GAP=1.0 python3 kariaa.py $T 7 all &
 wait
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
-F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v${T}1 getro_v${T}2 ccs_paylocity_p$T ccs_bamboohr_b$T ccs_jobscore_j$T orc_cc$T efcs_e$T jazz_$T jbs_ba$T jbs_bd$T ap_$T ccs_adp_a$T srs_k_$T gem_$T hb_$T ld_k_$T de_$T e8m_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
+F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v${T}1 getro_v${T}2 ccs_paylocity_p$T ccs_bamboohr_b$T ccs_jobscore_j$T orc_cc$T efcs_e$T jazz_$T jbs_ba$T jbs_bd$T ap_$T ccs_adp_a$T srs_k_$T gem_$T hb_$T ld_k_$T de_$T e8m_$T ka_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -s $SC/lanes/dice_d$T.json ] && F="$F $SC/lanes/dice_d$T.json"
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
+python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first
 echo "Teal titles with only soft words: $H/tl_soft_$(date -u +%Y%m%d)_$T.json; web3.career rows: $H/web3c.json; topstartups leads and new boards: $H/ts_${T}_new.json, $H/ts_${T}_boards.json (check at the employer); ExecThread: $H/d_et_$T.log"

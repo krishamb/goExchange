@@ -79,24 +79,26 @@ def main():
             n += 1; m = UID.search(u)
             if not m or d[:10] < CD: continue
             win += 1; t = UID.sub("", u.rsplit("/", 1)[1]).replace("-", " ")
-            if m.group(1) in seen or not ns["ENG"].search(t) or ns["NO"].search(t) or BAD.search(t): continue
+            if seen.get(m.group(1), "gone1") != "gone1" or not ns["ENG"].search(t) or ns["NO"].search(t) or BAD.search(t): continue
             if not ns["LEVEL"].search(t) and (UNBAD.search(t) or not UNLEV.search(t)): continue
             k = 3 if not ns["LEVEL"].search(t) else 0 if LEAD.search(t) else 1 if STAFF.search(t) else 2
             if k <= DEPTH: W.append((k, d, u, m.group(1)))
     W.sort(key=lambda w: w[1], reverse=True); W.sort(key=lambda w: w[0]); c = collections.Counter(w[0] for w in W); W = W[:MAX]
     print(f"kariaa: {n} postings, {win} dated since {CD}, to open {dict(c)} (leadership / staff level / senior / no level), this run {len(W)} | {time.time() - t0:.0f} s", flush=True)
-    raw, k, old, rp = [], 0, 0, os.path.join(OUTD, f"ka_{tag}_raw.json")
+    raw, k, old, gone, rp = [], 0, 0, 0, os.path.join(OUTD, f"ka_{tag}_raw.json")
     def save():
         for o, p in ((seen, SEEN), (raw, rp)): json.dump(o, open(p + ".tmp", "w")); os.replace(p + ".tmp", p)
     with cf.ThreadPoolExecutor(PAR) as ex:
         for w, r in zip(W, ex.map(lambda w: one(w[2]), W)):
-            if not r: continue
+            if not r:   # no posting on the page (closed, or a passing fault): one more try on a later run, then never again
+                if not STOP[0]: gone += 1; seen[w[3]] = "gone" if seen.get(w[3]) == "gone1" else "gone1"
+                continue
             k += 1; seen[w[3]] = time.strftime("%Y-%m-%d", time.gmtime(r["ts"])) if r["ts"] else ""
             if r["ts"] < CUT: old += 1
             else: raw.append(r)
             if k % 50 == 0: save()
             if k % 250 == 0: print(f"  {k} read, {len(raw)} in the window | {time.time() - t0:.0f} s", flush=True)
-    save(); print(f"kariaa {tag}: opened {k}, older {old}, in the window {len(raw)} | {'REFUSED' if STOP[0] else 'no refusal'} | {time.time() - t0:.0f} s", flush=True)
+    save(); print(f"kariaa {tag}: opened {k}, older {old}, in the window {len(raw)}, no posting on {gone} pages | {'REFUSED' if STOP[0] else 'no refusal'} | {time.time() - t0:.0f} s", flush=True)
     screen(rp)
 def screen(rp):
     env = dict(os.environ, HARVEST_FROM=rp); [env.setdefault(a, b) for a, b in (("GATES_NO_CAP", "1"), ("HARVEST_ALL", "1"), ("HARVEST_UNLEVELED", "1"), ("HARVEST_UNLEV_BAY", "180000"))]
