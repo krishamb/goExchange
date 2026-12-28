@@ -1716,10 +1716,10 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1797971206.7101285,
+  "until": 1798473528.8132052,
   "code": 403,
-  "at": "2026-12-22T19:26:46Z",
-  "note": "lead lane 20261222 (ff.py): 403 on https://jobs.globalpayments.com/widgets (one-hour pause) Phenom refineSearch"
+  "at": "2026-12-28T14:58:48Z",
+  "note": "sites.py"
  },
  "www.citadelsecurities.com": {
   "until": 1797810792.3531795,
@@ -5312,6 +5312,12 @@
   "until": 1798472136.6702256,
   "code": 403,
   "at": "2026-12-28T14:35:36Z",
+  "note": "sites.py"
+ },
+ "careers.tripadvisor.com": {
+  "until": 1798473883.7143676,
+  "code": 429,
+  "at": "2026-12-28T15:04:43Z",
   "note": "sites.py"
  }
 }

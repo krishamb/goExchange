@@ -12,12 +12,19 @@ def when(t):
     return None
 a = b = 0
 for x in R:
-    m = W.search(x["jd"]); t = when(m.group(1)) if m else None; g = sfdate.age(x["url"]); v = min(q for q in (x["ts"], t or 9e9, g or 9e9))
+    m = W.search(x["jd"]); t = when(m.group(1)) if m else None; g = sfdate.age(x["url"]); g = g if g and g + 1.5 * 86400 < x["ts"] else None; v = min(q for q in (x["ts"], t or 9e9, g or 9e9))
     if v < x["ts"]: a += 1; x["ts"] = v; S[x["url"]] = v
 C = time.time() - 7.6 * 86400; RD = sfdate.redated([x["url"] for x in R if x["ts"] >= C], S)
 for x in R:
     if x["url"] in RD: x["ts"] = RD[x["url"]]; b += 1
-json.dump(R, open(H + f"{sys.argv[2]}_in.json", "w")); print(len(R), "postings |", a, "dates corrected by text or shared job number |", b, "re-posted old requisitions")
+KN = sfdate.known(); q = 0
+for x in R:
+    d = sfdate.seen_before(x, KN)
+    if d and d < time.strftime("%Y-%m-%d", time.gmtime(x["ts"])): x["ts"] = time.mktime(time.strptime(d, "%Y-%m-%d")) - time.timezone + 43200; q += 1
+p = 0
+for x in R:
+    if not any(x.get("locs") or []): x["locs"] = sfdate.place(x["url"], x["title"]); p += bool(x["locs"])
+json.dump(R, open(H + f"{sys.argv[2]}_in.json", "w")); print(len(R), "postings |", a, "dates corrected by text or shared job number |", b, "re-posted old requisitions |", p, "places read from the address |", q, "numbers already known with an earlier day")
 PY
-HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 HARVEST_ALL=1 HARVEST_FROM=$SC/harvest/$2_in.json GATES_NO_CAP=1 timeout 400 python3 harvest.py $2 7 all 2>/dev/null | grep -E "^harvest" | cut -c1-600
+HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 HARVEST_ALL=1 HARVEST_FROM=$SC/harvest/$2_in.json GATES_NO_CAP=1 timeout 1500 python3 harvest.py $2 7 all 2>/dev/null | grep -E "^harvest" | cut -c1-600
 GATES_NO_CAP=1 python3 $SC/tools/newkept.py $SC/harvest/$2.json 2>&1 | cut -c1-240

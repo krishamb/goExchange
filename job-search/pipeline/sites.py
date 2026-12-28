@@ -10,7 +10,7 @@ Pages already read are remembered across runs in harvest/sites_seen.json (addres
 The first 401 / 403 / 406 / 429 / 503 of a host pauses that host for 1 h in blocks.json and ends its part of the run."""
 import concurrent.futures as cf, datetime, gzip, html, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.request, urllib.robotparser
 from urllib.parse import unquote, urlsplit
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import sfdate; SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import sfdate; from sfdate import place; SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; MODE = sys.argv[3] if len(sys.argv) > 3 else "leveled"; ARG = sys.argv[4] if len(sys.argv) > 4 else "@" + os.path.join(HERE, "sites_hosts.txt")
 HOSTS = [l.split("#")[0].strip() for l in (open(ARG[1:]).read().split("\n") if ARG[0] == "@" else ARG.split(","))]; HOSTS = [h for h in dict.fromkeys(HOSTS) if h]
 BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("SITES_GAP") or 1.5); MAXS = float(os.environ.get("SITES_MAX") or 3000); CAP = int(os.environ.get("SITES_CAP") or 700); T0 = time.time()
@@ -33,7 +33,13 @@ def get(u, h):
         return None
     except Exception: return None
 def save():
-    with LOCK: [(json.dump(o, open(p + ".tmp", "w")), os.replace(p + ".tmp", p)) for o, p in ((list(raw.copy().values()), rp), (seen.copy(), sp))]
+    """own rows to sites_<tag>_raw.json; addresses read so far merged into the shared sites_seen.json (several runs may be going at once)"""
+    import fcntl
+    with LOCK, open(sp + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX); old = json.load(open(sp)) if os.path.exists(sp) else {}
+        for u, t in seen.copy().items():
+            if t or u not in old: old[u] = t
+        [(json.dump(o, open(p + ".tmp%d" % os.getpid(), "w")), os.replace(p + ".tmp%d" % os.getpid(), p)) for o, p in ((list(raw.copy().values()), rp), (old, sp))]
 def when(s):
     s = str(s or "").strip()
     for f in ("%Y-%m-%d", "%d %b %Y", "%a %b %d %H:%M:%S %Z %Y", "%m/%d/%Y", "%b %d, %Y", "%B %d, %Y"):
@@ -78,6 +84,17 @@ def page(u, b, h):
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""
     org = (j.get("hiringOrganization") or {}); org = org.get("name") if isinstance(org, dict) else org; et = j.get("employmentType"); et = " ".join(et) if isinstance(et, list) else str(et or "")
     return title, org, ts, locs, pay, jd, ap, et, j.get("jobLocationType") == "TELECOMMUTE" or bool(re.search(r"\b(remote|virtual)\b", " ".join(locs) + " " + title, re.I))
+FEED = {}
+def feed(b, h):
+    """SuccessFactors job feed: <item><title>Title (Place)</title><description>…</description><link>…</link>…<g:location>City, ST, US</g:location>"""
+    if "<item>" not in b[:400000] or "<g:id>" not in b[:4000000]: return
+    for it in re.findall(r"(?s)<item>(.*?)</item>", b):
+        g = lambda n: strip((re.search(rf"(?s)<{n}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{n}>", it) or [0, ""])[1]) if n != "description" else (re.search(r"(?s)<description>(.*?)</description>", it) or [0, ""])[1]
+        u, loc = g("link"), g("g:location"); t = g("title"); t = re.sub(r"\s*\(" + re.escape(loc) + r"\)$", "", t) if loc else t
+        if u and re.search(r"(?i),\s*(US|USA|United States)\b|^(US|USA|United States)\b|remote|virtual", loc + "," + (loc and "")): FEED.setdefault(h, {})[u.strip()] = (t, loc, g("g:employer"), it)
+def eff(ts, u):
+    """the date to use: the page's own one, unless the job's number is clearly older (1.5 days of tolerance)"""
+    a = sfdate.age(u); return a if a and ts and a + 1.5 * 86400 < ts else ts
 def site(h):
     st = {"map": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
     if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return h, st, "paused"
@@ -86,28 +103,32 @@ def site(h):
         gap = max(GAP, float(R.crawl_delay("*") or 0)); maps = [m.strip() for m in re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rb)] or [f"https://{h}/sitemap.xml"]; urls, todo, done = {}, maps[:4], set()
         if gap > 15: return h, st, f"asks for {gap:.0f} s between requests"
         while todo and len(done) < 14:
-            m = todo.pop(0); done.add(m); time.sleep(gap); b = get(m, h) or ""; L = [html.unescape(x) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</loc>", b)]
+            m = todo.pop(0); done.add(m); time.sleep(gap); b = get(m, h) or ""; feed(b, h)
+            for u in FEED.get(h, {}): urls[u] = 1
+            L = [html.unescape(x) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</loc>", b)]
             if "<sitemapindex" in b[:3000]: J = [x for x in L if re.search(r"job", x, re.I)] or L; todo += [x for x in J if x not in done]; continue
             for x in L: urls[x] = 1
         L = []; st["map"] = len(urls)
         for u in urls:
-            k = parts(u)
+            f = FEED.get(h, {}).get(u); k = (f[0], f[1], True) if f else parts(u)
             if not k or u in raw or (u in seen and seen[u] < CUT) or (u in seen and seen[u] == 0): continue
             t, pl, us = k
             if us is False or not ns["ENG"].search(t) or ns["NO"].search(t) or (MODE == "leveled" and not ns["LEVEL"].search(t)) or ns["NONUS"].search(t + " " + pl) or not ok(u): continue
-            if (sfdate.age(u) or 9e9) < CUT - 86400: seen[u] = sfdate.age(u); continue
+            if (sfdate.age(u) or 9e9) < CUT - 1.5 * 86400: seen[u] = sfdate.age(u); continue
             L.append((0 if re.search(r"\b(chief|cto|cio|vp|svp|evp|vice president|head|director)\b", t, re.I) else 1, u))
         st["titles"] = len(L); L = [u for _, u in sorted(L)][:CAP]
         for i, u in enumerate(L):
             if time.time() - T0 > MAXS: why = "time limit"; break
             OPEN[h] = (i, len(L)); time.sleep(gap); b = get(u, h)
             if not b: continue
-            st["opened"] += 1; title, org, ts, locs, pay, jd, ap, et, rem = page(u, b, h); a = sfdate.age(u); ts = min(ts, a) if ts and a else ts; seen[u] = ts   # SuccessFactors sites refresh the date they show
+            st["opened"] += 1; title, org, ts, locs, pay, jd, ap, et, rem = page(u, b, h); ts = eff(ts, u); seen[u] = ts   # SuccessFactors sites refresh the date they show
             if st["opened"] == 12 and st["undated"] == 11 and not ts: why = "no dates on 12 pages: page format not understood"; break
             if not ts: st["undated"] += 1; continue
             if ts < CUT: st["old"] += 1; continue
-            st["kept"] += 1; k = parts(u); co = org or h.split(".")[-2].title()
-            raw[u] = dict(ats=next((n for n, r in (("workday", r"myworkdayjobs"), ("oraclecloud", r"oraclecloud"), ("smartrecruiters", r"smartrecruiters"), ("greenhouse", r"greenhouse"), ("icims", r"icims")) if re.search(r, ap)), "other"), board=h, company=co, title=title or k[0], url=u, apply_url=ap, ts=ts, locs=locs or [k[1]], remote=rem, wp="", emp=et, pay=pay, jd=jd[:16000])
+            st["kept"] += 1; k = parts(u); f = FEED.get(h, {}).get(u)
+            if not any(locs): locs = [f[1]] if f else place(u, title)
+            co = org or h.split(".")[-2].title()
+            raw[u] = dict(ats=next((n for n, r in (("workday", r"myworkdayjobs"), ("oraclecloud", r"oraclecloud"), ("smartrecruiters", r"smartrecruiters"), ("greenhouse", r"greenhouse"), ("icims", r"icims")) if re.search(r, ap)), "other"), board=h, company=co, title=title or (f or k or [''])[0], url=u, apply_url=ap, ts=ts, locs=locs or [(k or ['', ''])[1]], remote=rem, wp="", emp=et, pay=pay, jd=jd[:16000])
     except Stop as e: why = str(e)
     except Exception as e: why = f"error {type(e).__name__}: {str(e)[:80]}"
     OPEN.pop(h, None); save(); return h, st, why
@@ -120,9 +141,13 @@ with cf.ThreadPoolExecutor(int(os.environ.get('SITES_PAR') or 40)) as ex:
         h, st, why = f.result(); print(f"{time.strftime('%H:%M:%SZ', time.gmtime())} {h}: {why} | {st}", flush=True)
 W = r"(?i)(?:posted (?:date|on)|date posted|posting date|opening date)\s*:?\s*(\d{4}-\d\d-\d\d|[A-Z][a-z]+ \d{1,2},? \d{4}|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}-[A-Z][a-z]{2}-\d{4})"
 for u, x in raw.items():   # a first-posted date written in the text wins over the page's own (refreshed) date
-    m = re.search(W, x["jd"]); t = when(m.group(1).replace("-", " ") if re.match(r"\d{1,2}-", m.group(1)) else m.group(1)) if m else 0; a = sfdate.age(u); x["ts"] = min(v for v in (x["ts"], t or 9e9, a or 9e9)); seen[u] = x["ts"]
+    m = re.search(W, x["jd"]); t = when(m.group(1).replace("-", " ") if re.match(r"\d{1,2}-", m.group(1)) else m.group(1)) if m else 0; x["ts"] = min(eff(x["ts"], u), t or 9e9); seen[u] = x["ts"]
 RD = sfdate.redated([u for u, x in raw.items() if x["ts"] >= CUT], seen)
 for u, t in RD.items(): raw[u]["ts"] = t; raw[u]["redated"] = 1
+HC = {}
+for u, t in seen.items():
+    if t: a = HC.setdefault(urlsplit(u).netloc, [0, 0]); a[0] += 1; a[1] += t >= CUT
+FR = sorted(h for h, (n, f) in HC.items() if n >= 8 and f > n * 0.5 and h in HOSTS); print("sites that refresh most of their dates (check the job number before listing a role): " + (", ".join(f"{h} {HC[h][1]}/{HC[h][0]}" for h in FR) or "none"))
 print(f"re-posted old requisitions left out: {len(RD)} | " + "; ".join(f"{raw[u]['company'][:18]}: {raw[u]['title'][:40]}" for u in list(RD)[:12]))
 save(); print(f"sites {tag}: {len(raw)} postings of the last {DAYS:g} days from {len(HOSTS)} hosts")
 r = subprocess.run([sys.executable, "harvest.py", f"sites_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", "HARVEST_ALL": "1", **os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=400); print((r.stdout + r.stderr)[-3000:])

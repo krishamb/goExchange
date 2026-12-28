@@ -79182,7 +79182,9 @@
   "added": "2026-12-22T00:18:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "company limit (2): replaced by SAP's Head Observability & Events Platform Engineering (Palo Alto), 2026-12-28",
+  "dropped_at": "2026-12-28T15:10:24Z"
  },
  {
   "route": "one_click",
@@ -82833,6 +82835,32 @@
   "note": "Posted 2026-12-27 (workday); New York, NY (also Atlanta, Washington DC); $112,700-$209,300. CNN's StoryHub newsroom planning product; office days not stated. You already have a Warner Bros. Discovery Workday account: sign in, or use Forgot password. Source: career sites s1228a.",
   "id": "946b5e6e7ab0",
   "added": "2026-12-28T14:48:50Z",
+  "sent": [],
+  "dropped": "older than it looks: its number (R000110336) sits next to R000110330 and R000110334, both posted Dec 18; the career site refreshes its dates",
+  "dropped_at": "2026-12-28T15:10:24Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "successfactors",
+  "company": "New York Life",
+  "title": "Corporate Vice President - Practice & Collaboration Engineering Lead",
+  "url": "https://jobs.newyorklife.com/job/New-York-Corporate-Vice-President-Practice-&-Collaboration-Engineering-Lead-NY-10001/1460390600/",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (successfactors); hybrid, New York, NY (hybrid, 3 days a week); $185,000-$264,500. leads several engineering teams through managers, architects and principal engineers: advisor CRM, client data platforms, integrations and AI for advisors; asks 18+ years in software / data engineering and leadership. New York Life's site closes its apply path to automated tools, so this one is yours: use the executive resume. Source: career sites s1228g.",
+  "id": "9c414f9d1633",
+  "added": "2026-12-28T15:02:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "SAP",
+  "title": "Head Observability & Events Platform Engineering",
+  "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168304837-head-observability-events-platform-engineering",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (smartrecruiters); Palo Alto, CA (posting: location agnostic for the ideal candidate); $274,300-$609,200. runs the observability and event platform (Kafka-type streaming, logs, metrics, audit) of SAP Business AI Platform with teams in several countries; wants platform strategy, cloud architecture, distributed systems and large-scale platform change. SmartRecruiters form (human check), so it is yours to send: use the executive resume. Takes SAP's second slot in place of the Senior Product Manager role. Source: career sites s1228h.",
+  "id": "f03bb28c929b",
+  "added": "2026-12-28T15:10:24Z",
   "sent": []
  }
 ]

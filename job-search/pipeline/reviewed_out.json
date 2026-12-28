@@ -8282,7 +8282,133 @@
  "https://careers.statestreet.com/global/en/job/STSTGLOBALR801985EXTERNALENGLOBAL/Head-of-Product-Fixed-Income-Vice-President": {
   "company": "State Street",
   "title": "Head of Product, Fixed Income, Vice President",
-  "why": "VP level, pay max $225K (needs $250K)",
-  "at": "2026-12-28T14:50:30Z"
+  "why": "VP pay tops out at $225,000 (rule: $250,000)",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://jobs.bswhealth.com/us/en/job/BSWHUS26019564EXTERNALENUS/Senior-AI-Product-Manager": {
+  "company": "Baylor Scott & White Health",
+  "title": "Senior AI Product Manager",
+  "why": "site refreshes every date (all postings show Dec 25-28); its number points to early December; asks 8-12 years of product management",
+  "at": "2026-12-28T15:02:05Z"
+ },
+ "https://careers.stanfordhealthcare.org/us/en/job/R2662579/Sr-AI-Architect": {
+  "company": "Stanford Health Care",
+  "title": "Sr AI Architect (career site)",
+  "why": "same requisition R2662579 already listed on 2026-12-19 (posted Dec 17); the site now shows Dec 25",
+  "at": "2026-12-28T15:02:05Z"
+ },
+ "https://www.careers.jnj.com/en/jobs/r-116106/technical-product-manager-clinical/": {
+  "company": "Johnson & Johnson",
+  "title": "Technical Product Manager - Clinical",
+  "why": "Raritan NJ, not a senior title; clinical-trial data platform background wanted",
+  "at": "2026-12-28T15:08:10Z"
+ },
+ "https://www.careers.jnj.com/en/jobs/r-117208/senior-manager-technology-engagement/": {
+  "company": "Johnson & Johnson",
+  "title": "Senior Manager, Technology Engagement",
+  "why": "executive communications role, not engineering",
+  "at": "2026-12-28T15:08:10Z"
+ },
+ "https://careers.gevernova.com/refuel-floor-technical-director/job/R5058329": {
+  "company": "GE Vernova",
+  "title": "Refuel Floor Technical Director",
+  "why": "nuclear plant field role",
+  "at": "2026-12-28T15:08:10Z"
+ },
+ "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-_NET-C-Application-Developer-KS-99999/1460771200/": {
+  "company": "Gainwell Technologies",
+  "title": "Senior .NET C# Application Developer",
+  "why": "IT services, .NET / C#",
+  "at": "2026-12-28T15:08:10Z"
+ },
+ "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Application-Developer-WA-99999/1460542800/": {
+  "company": "Gainwell Technologies",
+  "title": "Senior Application Developer",
+  "why": "IT services",
+  "at": "2026-12-28T15:08:10Z"
+ },
+ "https://careers.wbd.com/global/en/job/R000110330/Senior-Manager-Product-Management-NewsApps-CNN": {
+  "company": "Warner Bros. Discovery",
+  "title": "Senior Manager, Product Management, NewsApps, CNN",
+  "why": "posted Dec 18 (job numbers 110330-110336); the career site refreshes its dates",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://careers.wbd.com/global/en/job/R000110333/Senior-Product-Manager-Content-Intelligence-and-Search": {
+  "company": "Warner Bros. Discovery",
+  "title": "Senior Product Manager, Content Intelligence and Search",
+  "why": "posted Dec 18 (job numbers 110330-110336); the career site refreshes its dates",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://careers.wbd.com/global/en/job/R000110336/Senior-Product-Manager-Planning-Tool-Scheduling-and-Requests": {
+  "company": "Warner Bros. Discovery",
+  "title": "Senior Product Manager, Planning Tool",
+  "why": "posted Dec 18 (job numbers 110330-110336); the career site refreshes its dates",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://careers.therealreal.com/us/en/job/R13795/Senior-Manager-AI-Pricing": {
+  "company": "The RealReal",
+  "title": "Senior Manager, AI Pricing",
+  "why": "pricing science team: Master's/PhD and price-elasticity modelling required",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://www.careers.jnj.com/en/jobs/r-116346/sr-ai-full-stack-engineer-fde/": {
+  "company": "Johnson & Johnson",
+  "title": "Sr AI Full Stack Engineer- FDE",
+  "why": "pay tops out at $155,250; Raritan NJ",
+  "at": "2026-12-28T15:13:57Z"
+ },
+ "https://jobs.bechtel.com/us/en/job/BCFBCKUS302024EXTERNALENUS/Lead-Cost-Engineer": {
+  "company": "Bechtel Corporation",
+  "title": "Lead Cost Engineer",
+  "why": "construction cost engineering",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://jobs.merck.com/us/en/job/R431289/Global-Technical-Director-Poultry": {
+  "company": "Merck",
+  "title": "Global Technical Director - Poultry",
+  "why": "veterinary products",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://jobs.merck.com/us/en/job/R431710/Director-Clinical-Data-Management-Global-Data-Management-and-Standards": {
+  "company": "Merck",
+  "title": "Director, Clinical Data Management, Global Data Management and Standards",
+  "why": "clinical data management",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://careers.cencora.com/us/en/job/R2621363/Lead-Product-Management": {
+  "company": "Cencora",
+  "title": "Lead, Product Management",
+  "why": "pharma-services product role, pay tops out below $180K",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://careers.pnc.com/global/en/job/R243650/100165-Quantitative-Analytics-Model-Development-Lead-Data-Modeling-Analytics": {
+  "company": "PNC",
+  "title": "100165 - Quantitative Analytics & Model Development Lead - Data, Modeling & Analytics",
+  "why": "credit-risk modelling, in-office",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://jobs.wkkellogg.com/us/en/job/WKNWKIUS18303EXTERNALENUS/Kellogg-Integrated-Work-Systems-Manager": {
+  "company": "WK Kellogg",
+  "title": "Kellogg Integrated Work Systems Manager",
+  "why": "factory role",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://careers.cencora.com/us/en/job/R2620908/Director-Project-Management-Health-Systems": {
+  "company": "Cencora",
+  "title": "Director, Project Management Health Systems",
+  "why": "project management, not engineering",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://careers.elevancehealth.com/lead-software-engineer-senior-workday-servicenow/job/7CA7BC7A457E12C4F79670A990641D48": {
+  "company": "Elevance Health",
+  "title": "Lead Software Engineer Senior \u2013 Workday & ServiceNow",
+  "why": "corporate IT (Workday / ServiceNow)",
+  "at": "2026-12-28T15:15:05Z"
+ },
+ "https://careers.caterpillar.com/en/jobs/r0000404751/lead-forward-deployed-robotics-systems-engineer/": {
+  "company": "Caterpillar",
+  "title": "Lead Forward Deployed Robotics & Systems Engineer",
+  "why": "robotics field role",
+  "at": "2026-12-28T15:15:05Z"
  }
 }
