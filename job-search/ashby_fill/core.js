@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-28.3';
+const VERSION = '2026-12-28.4';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -1110,7 +1110,7 @@ async function batchStep(q) {
   buttons([['Stop batch', () => { q.stopped = 'by you'; S.set(Q_KEY, q); status('Batch stopped.'); buttons([['Run log', showLog], ['Download log', downloadLog]]); }], ['Run log', showLog], ['Download log', downloadLog]]);
   if (doneMap()[item.id]) {   // this browser already submitted this exact job (an earlier batch / the other window)
     report(q, item, { status: 'skipped', why: 'already submitted earlier from this browser', answered: 0 });
-    S.set(Q_KEY, q); await gap('Already submitted earlier - skipped'); advance(q); return true;
+    S.set(Q_KEY, q); await sleep(1500); advance(q); return true;   // nothing was sent, so no long wait
   }
   if (!await acquireLock(q)) return true;
   keepAlive();
@@ -1191,7 +1191,15 @@ function advance(q) {
   if (advance.once) return; advance.once = true;   // one job per page: never skip a job by advancing twice
   q = S.get(Q_KEY, q);
   if (q.stopped) return finish(q);
-  q.i += 1; S.set(Q_KEY, q);
+  q.i += 1;
+  // 2026-12-28: jobs this browser already submitted (from an earlier page) are passed over at once, without opening them
+  const sent = doneMap(); q.results = q.results || {};
+  for (; q.i < q.items.length && sent[q.items[q.i].id]; q.i++) {
+    const x = q.items[q.i]; if (q.results[x.id]) continue;
+    q.results[x.id] = { t: x.t, c: x.c, u: x.u, at: Date.now(), status: 'skipped', why: 'already submitted earlier from this browser', answered: 0 };
+    try { if (W.opener) W.opener.postMessage({ akf: 'result', id: x.id, res: q.results[x.id] }, '*'); } catch (e) {}
+  }
+  S.set(Q_KEY, q);
   if (q.i >= q.items.length) return finish(q);
   // hand the lock to the next job's page (2026-12-09): moving between Ashby and Lever can clear the tab's name in Chrome, and the
   // next page then got a new tab id and waited out this page's lock (up to 150 s, "Another window is applying right now")
@@ -1257,7 +1265,8 @@ async function boot() {
   if (hq) {
     const n = hq.items.length;
     const pz = (hq.pace || [PACE_MIN, PACE_MAX]).map(x => Math.round(x / 1000)).join('-');
-    const ok = (hq.auto && n === 1) ? true : confirm(`Filler v${VERSION} - after every application it counts down a random ${pz} s before opening the next one.\n\n${hq.auto ? 'AUTO-SUBMIT' : 'Fill'} ${n} application${n > 1 ? 's' : ''} for "${hq.name}"?\n\n` +
+    const sentN = hq.items.filter(x => doneMap()[x.id]).length;
+    const ok = (hq.auto && n === 1) ? true : confirm(`Filler v${VERSION} - after every application it counts down a random ${pz} s before opening the next one.\n\n${hq.auto ? 'AUTO-SUBMIT' : 'Fill'} ${n} application${n > 1 ? 's' : ''} for "${hq.name}"?\n${sentN ? `${sentN} of them were already sent from this browser and are skipped.\n` : ''}\n` +
       hq.items.slice(0, 20).map(x => `• ${x.c} - ${x.t}`).join('\n') + (n > 20 ? `\n...and ${n - 20} more` : '') +
       (hq.auto ? '\n\nEach form is submitted only if every required question is answered by your rules; anything else is left for you.' : ''));
     if (ok) S.set(Q_KEY, hq);
