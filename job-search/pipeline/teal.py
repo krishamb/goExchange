@@ -7,7 +7,7 @@ Step 1 reads the maps once a day (TEAL_MAPS=<yyyymmdd> to reuse) and keeps the p
 (structural, electrical, substation... engineering that harvest.py's sources never list). Step 2 opens the pages 1 s apart (TEAL_GAP), most senior titles first:
 "lead" = director and up, heads, managers; "eng" = the leveled engineering / product / architect titles; "all" = both, then unleveled ones.
 Step 3 lets harvest.py screen the rows offline (HARVEST_FROM: the same title, place, pay, window, never-apply, interviewing and per-company rules).
-Resumable: harvest/tl_<tag>_done.json, tl_<tag>_raw.json, kept rows tls_<tag>.json. TEAL_MAX pages per run (3000). The first 401 / 403 / 406 / 429 / 503
+Later the same day: TEAL_MAPS=<yyyymmdd>b (reads the maps again) TEAL_SKIP=<earlier tags>. Resumable: harvest/tl_<tag>_done.json, tl_<tag>_raw.json, kept rows tls_<tag>.json. TEAL_MAX pages per run (3000). The first 401 / 403 / 406 / 429 / 503
 pauses www.tealhq.com for 1 h in blocks.json and ends the run; the same command continues. Never apply through Teal: rows use the employer's link."""
 import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import gates as g
@@ -20,6 +20,13 @@ if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): prin
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO", "LEVEL"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 OUT = re.compile(r"structural|substation|transmission line|distribution|protecti(ve|on) (relay|and|control|system)|piping|pipeline integrity|hvac|mechanical|electrical|civil\b|geotech|bridge|highway|roadway|traffic|transportation|rail\b|transit|aviation|airport|water|wastewater|hydro|environmental|nuclear|reactor|petroleum|reservoir|drilling|subsea|chemical|process (engineer|chem|safety|development|control)|thermal|combustion|propulsion|aero|avionics|airframe|flight|spacecraft|satellite|payload|missile|weapon|radar|sonar|antenna|\brf\b|microwave|optic|photonic|laser|analog|mixed signal|asic|fpga|vlsi|\brtl\b|silicon|semiconductor|wafer|packaging|pcb|circuit|power electronics|motor|robot|mechatron|firmware|embedded|hardware|manufactur|industrial|tooling|machin|weld|casting|mold|plastics|material|metallurg|corrosion|quality|test (engineer|lead|manager)|validation|reliability|maintenance|facilit|plant|building|construction|architectural|studio|interior|landscape|project (engineer|architect|manager)|estimat|survey|surve|field (engineer|service|application)|fire |safety|plumb|sales|marketing|account|recruit|talent|nurs|clinic|medical|patient|pharma|bio|genom|lab\b|laborator|scientist|research|teach|instruct|professor|faculty|curriculum|chef|food|beverage|store|retail (?!tech)|merchan|warehouse|logistics|supply chain|procure|fleet|driver|real estate|property|leasing|hotel|event|music|film|video game artist|audio|acoustic|naval|marine|ship|vessel|cyber|security|soc\b|threat|penetration|network|telecom|wireless|voice|help ?desk|desktop|support|sap\b|s 4hana|abap|oracle (ebs|erp|fusion|hcm|cloud)|peoplesoft|workday|servicenow|salesforce|dynamics|sharepoint|power platform|palantir|guidewire|pega|mainframe|cobol|intern\b|internship|apprentice|co op|junior|entry level|associate (?!director|vice|principal)|cleared|clearance|ts sci|secret|polygraph|\bdod\b|navy|army|air force|federal|defense|german|french|spanish|mandarin|part time|contract\b|temporary|1099|corp to corp|c2c|w2", re.I)
+# "soft" words (2026-12-28): harvest.py's NO rule drops any title with them, e.g. "Director of Engineering, Asset Management" or "Principal Architect, Finance Systems". Senior titles
+# with a core engineering / product / technology noun and only soft words are kept apart in tl_soft_<map name>.json; open them with TEAL_MAPS=<file name without tl_maps_> after a look at the list.
+SOFTW = r"finance\b|financial planning|asset management|founding|operations\b|quality|reliability|detection|people|implementation|medical|pharma\w*|supply chain|business systems|r&d|\bpower\b|power\b|production engineer\w*|product architect|\bsoc\b|deployments\b|field|design\w*|analyst|\berp\b|telecom\w*|optics|safety"
+_no = re.search(r'^NO = re\.compile\((r".*"), re\.I\)$', src, re.M).group(1); _no = eval(_no); _words = [w for w in SOFTW.split("|")]
+for _w in _words: _no = _no.replace("|" + _w + "|", "|", 1)
+NO2 = re.compile(re.sub(r"\^\(\?:\(\?! - \).*$", "", _no).rstrip("|") or r"$^", re.I)   # the plain word group only, without the soft words and without the conditional marketing / legal / risk groups
+CORE = re.compile(r"\b(engineering|engineer|software|architect|architecture|technology|technologies|developer|cto|cio|chief (technology|information|product|data|ai|digital)|product (manager|management|lead|leader|director)|platforms?|machine learning|data engineering|digital assets?|blockchain|crypto|tokeni[sz]ation|ai)\b", re.I)
 LEADT = re.compile(r"\b(cto|cio|cdo|cpo|caio|chief|president|vp|svp|evp|avp|director|head|manager|mgr|managing)\b", re.I)
 class Stop(Exception): pass
 def get(u):
@@ -83,21 +90,24 @@ def screen():
     r = subprocess.run([sys.executable, "harvest.py", f"tls_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": q, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=600); print((r.stdout + r.stderr)[-9000:])
 mp, rp, dp = f"{OUTD}/tl_maps_{DAY}.json", f"{OUTD}/tl_{tag}_raw.json", f"{OUTD}/tl_{tag}_done.json"
 raw = {x["teal"]: x for x in json.load(open(rp))} if os.path.exists(rp) else {}; done = set(json.load(open(dp))) if os.path.exists(dp) else set()
+for _t in filter(None, os.environ.get("TEAL_SKIP", "").split(",")):   # TEAL_SKIP=a1228,a1228e: pages read under earlier tags are not opened again (a later run the same day reads only what is new)
+    if os.path.exists(f"{OUTD}/tl_{_t}_done.json"): done |= set(json.load(open(f"{OUTD}/tl_{_t}_done.json")))
 def save(): [(json.dump(o, open(p + ".tmp", "w")), os.replace(p + ".tmp", p)) for o, p in ((list(raw.values()), rp), (sorted(done), dp))]
 st = {"opened": 0, "row": 0}; stop = "no refusal"
 if WHAT == "screen": screen(); sys.exit(0)   # re-screen offline what has been read so far, also while a read is running
 try:
     if os.path.exists(mp): C = json.load(open(mp))
     else:
-        maps = re.findall(r"<loc>([^<]+teal-jobs-\d+\.xml)</loc>", get(f"https://{HOST}/sitemap-index.xml") or ""); C, seen, tot = [], set(), 0
+        maps = re.findall(r"<loc>([^<]+teal-jobs-\d+\.xml)</loc>", get(f"https://{HOST}/sitemap-index.xml") or ""); C, seen, tot, S = [], set(), 0, []
         for n, m in enumerate(maps):
             for u, d in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)", get(m) or ""):
                 tot += 1
                 if d[:10] < CUTD: continue
                 t = re.sub(r"_[^_]*$", "", u.rsplit("/", 1)[1]).replace("-", " ").strip()
                 if ns["ENG"].search(t) and not ns["NO"].search(t) and not OUT.search(t) and u not in seen: seen.add(u); C.append([t, u, d[:10]])
+                elif u not in seen and ns["LEVEL"].search(t) and CORE.search(t) and ns["NO"].search(t) and not NO2.search(t) and not OUT.search(t): seen.add(u); S.append([t, u, d[:10]])
             if n % 10 == 9: print(f"  maps {n + 1}/{len(maps)}: {tot} jobs, {len(C)} fit", flush=True)
-        json.dump(C, open(mp, "w")); print(f"maps read: {tot} jobs, {len(C)} with a fitting title in {DAYS} days", flush=True)
+        json.dump(S, open(f"{OUTD}/tl_soft_{DAY}.json", "w")); json.dump(C, open(mp, "w")); print(f"soft-word titles: {len(S)}"); print(f"maps read: {tot} jobs, {len(C)} with a fitting title in {DAYS} days", flush=True)
     A = [c for c in C if LEADT.search(c[0])]; B = [c for c in C if not LEADT.search(c[0]) and ns["LEVEL"].search(c[0])]; Z = [c for c in C if not LEADT.search(c[0]) and not ns["LEVEL"].search(c[0])]
     todo = {"lead": A, "eng": B, "all": A + B + Z, "none": []}[WHAT]; todo = [c for c in todo if c[1] not in done]; todo.sort(key=lambda c: (not LEADT.search(c[0]), rank(c[0])))
     print(f"titles: leadership {len(A)}, leveled {len(B)}, unleveled {len(Z)} | to open now {min(len(todo), MAX)} of {len(todo)}", flush=True)

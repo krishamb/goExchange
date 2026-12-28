@@ -81869,15 +81869,16 @@
  },
  {
   "route": "apply_myself",
-  "ats": "builtin",
+  "ats": "comeet",
   "company": "Upwind Security",
   "title": "Senior Backend Software Engineer",
-  "url": "https://builtin.com/job/senior-backend-software-engineer/13943635",
-  "apply_url": "",
-  "note": "Posted 2026-12-24 (builtin); Remote (US) per Built In; pay not stated. Posted 2026-12-24 (Built In; remote, USA); cloud-security company, backend engineering (Java / C# / Python / Go); 6+ years; pay not stated. Upwind's careers site refused automated reading (429), so the employer link is unknown: apply from Built In (check the role is US-based; Upwind's other engineering roles sit in Israel). Source: hourly 1224o Built In. Source: hourly 1224o Built In.",
+  "url": "https://comeet.com/jobs/upwind/49.004/senior-backend-software-engineer/92.77d",
+  "apply_url": "https://comeet.com/jobs/upwind/49.004/senior-backend-software-engineer/92.77d",
+  "note": "Cloud and AI security company; backend engineering (Java / C# / Python / Go); 6+ years; San Francisco (office days not stated); pay not stated. 2026-12-28: employer's own posting found (Comeet form with a human check, so the applicant sends it). Source: hourly 1224o Built In + Teal.",
   "id": "1c2b2b1857c0",
   "added": "2026-12-24T17:40:50Z",
-  "sent": []
+  "sent": [],
+  "location": "San Francisco, CA"
  },
  {
   "route": "apply_myself",
@@ -82640,6 +82641,30 @@
   "note": "Posted 2026-12-22 (phenom); Hybrid (3 or more days a week in the office), San Francisco, CA; $154,020 - $181,200. Leads the team that builds U.S. Bank's in-house server-inventory, infrastructure-governance and automation software across Azure, AWS and on-premises; 8+ years of software engineering and 5+ years leading engineers; .NET (preferred), Java or Python. Requisition 2026-0036650. The button leads to U.S. Bank's Workday site, which refused every automated request so far, so this one is for you. Use the executive resume. Source: National Labor Exchange a1228.",
   "id": "8c4dac3b0c68",
   "added": "2026-12-28T10:50:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Meta",
+  "title": "Software Engineer, Backend (Technical Leadership) - Ads Infra and Ranking",
+  "url": "https://www.tealhq.com/job/software-engineer-backend_7ea1a360c6a270b8ce782b76eacace3011ed4",
+  "apply_url": "https://www.tealhq.com/job/software-engineer-backend_7ea1a360c6a270b8ce782b76eacace3011ed4",
+  "note": "Posted 2026-12-22 (other); Sunnyvale, CA; $219,000 - $301,000. Open metacareers.com and search 'Ads Infra and Ranking' (the link opens a copy of the posting that leads there). Technical leader across several Ads infrastructure teams: multi-year roadmap, 12+ years of programming. Office days not stated; the date is the day the posting was found. Distinguished Architect resume. Source: Teal 12-28. Source: Teal 12-28 (Meta).",
+  "id": "c0d72fb38aff",
+  "added": "2026-12-28T11:28:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Meta",
+  "title": "Software Engineer, Full Stack - Ads Infra and Ranking",
+  "url": "https://www.tealhq.com/job/software-engineer-full-stack_7ea1a63b8f5995932fad8e0c1ccfbe04e3702",
+  "apply_url": "https://www.tealhq.com/job/software-engineer-full-stack_7ea1a63b8f5995932fad8e0c1ccfbe04e3702",
+  "note": "Posted 2026-12-22 (other); Menlo Park, CA; $219,000 - $301,000. Open metacareers.com and search 'Ads Infra and Ranking' (the link opens a copy of the posting that leads there). Technical leader across several Ads infrastructure teams: multi-year roadmap, 12+ years of programming. Office days not stated; the date is the day the posting was found. Distinguished Architect resume. Source: Teal 12-28. Source: Teal 12-28 (Meta).",
+  "id": "757658015ce5",
+  "added": "2026-12-28T11:28:01Z",
   "sent": []
  }
 ]
