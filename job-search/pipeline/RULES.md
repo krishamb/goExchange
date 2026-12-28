@@ -2115,3 +2115,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   for a typed signature). Address line 1 takes at most 30 characters. "Finish later" keeps a draft. RegEd's Data Architect draft waits for one answer only the applicant has.
   * tools: scratchpad oneoff/repl.py + rc.sh keep one browser page open and run small steps against it (output masked); copied to tools/page_repl.py.
   * ttrec.py (Teamtailor + Recruitee, 155 sites with US jobs, about 4 minutes) is part of run_extra.sh. First run: 111 postings in 7 days, 0 fits.
+- 2026-12-28 ~07:52Z (new sources tried): **himalayas.py** reads Himalayas' public search API (country=US, one seniority at a time,
+  newest first; robots.txt allows /jobs/api/*page=, /apply is never opened). Executive + Director for 7 days = 393 jobs, 9 kept, 0 fits
+  (Hashgraph Head of Product: employer date 2026-10-16, only re-listed there; so always check the employer's own date). 429 after 25
+  pages at 1.6 s: default gap now 5 s, then Manager + Senior. web3.career (robots allow all but /metrics; JSON-LD dates; `?page=N`,
+  16 a page): 186 in 7 days, all already held or out by rule. moaijobs.com/ai-jobs.rss: only boards we already read. DailyRemote hides
+  the employer's name; Remote Rocketship, hiring.cafe, echojobs, climatebase, aijobs.net and startup.jobs refuse automated reads;
+  The Muse's public API is gone. Dayforce and Comeet forms carry reCAPTCHA keys: not tried by bot.

@@ -39,9 +39,10 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798443289.4337914,
-  "code": 403,
-  "at": "2026-12-28T06:34:49Z"
+  "until": 1798447689.0605907,
+  "code": 429,
+  "at": "2026-12-28T07:48:09Z",
+  "note": "himalayas.py: refused, one-hour pause"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -90,10 +91,10 @@
   "note": "refused a radar agent 2026-11-30 ~21:00Z"
  },
  "climatebase.org": {
-  "until": 1797451257.2758465,
+  "until": 1801035999.7967777,
   "code": 403,
-  "at": "2026-12-16T19:00:57Z",
-  "note": "ashlev lane 20261216d: 403 on https://climatebase.org/robots.txt (one-hour pause)"
+  "at": "2026-12-28T07:46:39Z",
+  "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "jobs.polymer.co": {
   "until": 1796159040.4995193,
@@ -179,10 +180,10 @@
   "note": "refused a board_probe.py lookup (applicant-named list)"
  },
  "startup.jobs": {
-  "until": 1798102561.3010092,
+  "until": 1801035999.7967777,
   "code": 403,
-  "at": "2026-12-24T07:56:01Z",
-  "note": "li lane 20261224li: 403 on a startup.jobs job page (one-hour pause)"
+  "at": "2026-12-28T07:46:39Z",
+  "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "careers.amperecomputing.com": {
   "until": 1798014922.9922507,
@@ -883,10 +884,10 @@
   "note": "refused the crypto lane agent 20261214d (https://www.berachain.com/careers) public careers page"
  },
  "www.remoterocketship.com": {
-  "until": 1798228737.3040946,
+  "until": 1801036289.7726438,
   "code": 403,
-  "at": "2026-12-25T18:58:57Z",
-  "note": "leadership lane 20261225d (ff.py): 403 on https://www.remoterocketship.com/us/jobs/head-of-engineering/ (one-hour pause)"
+  "at": "2026-12-28T07:51:29Z",
+  "note": "listing pages refuse automated reads"
  },
  "www.builtinsf.com": {
   "until": 1797359484.3029943,
@@ -929,16 +930,16 @@
   "note": "banks lane 20261216n: challenge on https://careers.ice.com/sitemap.xml (one-hour pause)"
  },
  "hiring.cafe": {
-  "until": 1798022669.5549283,
+  "until": 1801035999.7967777,
   "code": 403,
-  "at": "2026-12-23T09:44:29Z",
-  "note": "refused the exweb lane agent (svexec executive-role employer-posting lookups): 403 on https://hiring.cafe/robots.txt (one-hour pause)"
+  "at": "2026-12-28T07:46:39Z",
+  "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "aijobs.net": {
-  "until": 1797870005.371401,
+  "until": 1801035999.7967777,
   "code": 403,
-  "at": "2026-12-21T15:20:05Z",
-  "note": "ashlev lane 20261221 (Monday daily): 403 on https://aijobs.net/robots.txt (one-hour pause)"
+  "at": "2026-12-28T07:46:39Z",
+  "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "mycareer.verizon.com": {
   "until": 1797451802.2422538,
@@ -5159,5 +5160,11 @@
   "code": 403,
   "at": "2026-12-28T07:43:34Z",
   "note": "Cloudflare challenge on the public jobs API; www.themuse.com/api/public/jobs is gone (404)"
+ },
+ "echojobs.io": {
+  "until": 1801035999.7967777,
+  "code": 429,
+  "at": "2026-12-28T07:46:39Z",
+  "note": "refused even robots.txt on 2026-12-28; not a usable source"
  }
 }
