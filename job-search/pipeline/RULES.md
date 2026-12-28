@@ -2138,3 +2138,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Refusals: boards-api.greenhouse.io 429 08:02:58Z (next round after 12:04Z), job-boards.eu.greenhouse.io 403 at 1.5 s apart (use
     GH_EU_GAP=5), myworkdayjobs.com 429 on the first request after its pause (07:56Z), himalayas.app 429 at 1.6 s apart (now 5 s),
     Eightfold 429 on the first request (08:14Z), Gem down (503 page). Gaps for the next Workday search: WD_GAP=5.
+
+- 2026-12-28 ~08:50Z (new sources, all written today; each pauses its host for 1 h at the first refusal and can be run again to continue):
+  - `workable.py <tag> [days] [remote,sf,sj,ny]`: jobs.workable.com, Workable's own search over every company on Workable (3,000 US remote jobs a
+    week, full text, dates). WK_GAP 7 s (429 at 1.2 s). Workable forms have a human check -> Apply Myself.
+  - `dejobs.py <tag> [days]`: National Labor Exchange (dejobs.org), 65 titles x remote / SF / NY in 8 min, mostly large employers already at the
+    limit. Open the employer's link once per fit (rr.jobsyn.org forwards to it).
+  - `jobtarget.py <tag> [days] [places|other]`: www.jobtarget.com. Remote jobs sit under the head office's city or "Other / Non-US, NY": the reader
+    now takes "remote" from the text. Never apply through JobTarget.
+  - `jobgether.py <tag> [days]`: Jobgether's agent feed hides some employers; its /offer/ pages answer 403 (never open them).
+  - Paylocity forms need no account and no CAPTCHA: `tools/page_repl.py` + `tools/rc.sh` + `tools/paylocity_step1.py.txt` (Key Data submitted this way).
+  - Rippling's board pages answer 403 to scripts: not read (30-day pause); careers.kellyocg.com bars this bot by name.

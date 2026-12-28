@@ -15,9 +15,9 @@
   "host": "csiweb.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
-  "until": 1798191740.7773554,
+  "until": 1798451176.9906292,
   "code": 429,
-  "at": "2026-12-25T08:42:20Z"
+  "at": "2026-12-28T08:46:16Z"
  },
  "jobs.jobvite.com": {
   "until": 1795879080,
@@ -28,20 +28,20 @@
   "at_ts": 1798439686.0293102
  },
  "li_last": {
-  "t": 1798361040.958103
+  "t": 1798447576.8393395
  },
  "li_rot": {
-  "i": 6
+  "i": 7
  },
  "li_hist": {
   "t": [
-   1798361040.975096
+   1798447576.8521802
   ]
  },
  "himalayas.app": {
-  "until": 1798447689.0605907,
+  "until": 1798451302.6205926,
   "code": 429,
-  "at": "2026-12-28T07:48:09Z",
+  "at": "2026-12-28T08:48:22Z",
   "note": "himalayas.py: refused, one-hour pause"
  },
  "jobs.ycventures.com": {
@@ -848,10 +848,8 @@
   "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
  },
  "jobs.workable.com": {
-  "until": 1798401572.6563807,
-  "code": 429,
-  "at": "2026-12-27T18:59:32Z",
-  "note": "leadership lane 20261227d (ff.py): 429 on https://jobs.workable.com/api/v1/jobs?query=vp%20of%20engineering&location=United%20States&day_range=7 (one-hour pause) Workable public search"
+  "until": 1798451266,
+  "why": "HTTP 429 on the 3rd api/v1/jobs request at 1.2 s spacing; use 6 s+ next time"
  },
  "jobs.gusto.com": {
   "until": 1797889946.5665555,
@@ -1664,10 +1662,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1798446179,
+  "until": 1801039813.6474774,
   "code": 403,
-  "at": "2026-12-28T07:22:59Z",
-  "note": "Jobgether batch A agent: 403; one-hour pause"
+  "at": "2026-12-28T08:50:13Z",
+  "note": "bot check on the first board page: do not read by script; roles found elsewhere go to Apply Myself"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -5020,10 +5018,10 @@
   "note": "resolve1223 lane A: 429 on https://ecommerceguide.com/robots.txt (one-hour pause)"
  },
  "jobgether.com": {
-  "until": 1798445999,
+  "until": 1798449711.3835666,
   "code": 403,
-  "at": "2026-12-28T07:19:59Z",
-  "note": "Jobgether batch A agent: 403 on an offer page (its public jobs feed had answered); one-hour pause for the whole host"
+  "at": "2026-12-28T08:21:51Z",
+  "note": "an /offer/ page refused (Cloudflare); never open offer pages, use only /astroapi/ai/jobs.json"
  },
  "jobs.intel.com": {
   "until": 1798070109.123512,

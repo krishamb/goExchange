@@ -35884,7 +35884,9 @@
    "2026-12-13T05:03:57Z",
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "apply_myself",
@@ -48692,7 +48694,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Wheels' Staff Engineer (R5711, posted 2026-12-24)",
+  "dropped_at": "2026-12-28T08:49:54Z"
  },
  {
   "route": "apply_myself",
@@ -57460,7 +57464,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by IBM's Confluent engineering lead (req 149520, posted 2026-12-24)",
+  "dropped_at": "2026-12-28T08:46:45Z"
  },
  {
   "route": "bot_hold",
@@ -61819,7 +61825,9 @@
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "one_click",
@@ -62141,7 +62149,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "apply_myself",
@@ -62177,7 +62187,9 @@
    "2026-12-17T05:17:01Z",
    "2026-12-18T05:00:25Z",
    "2026-12-19T05:16:28Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "dropped",
@@ -62366,7 +62378,9 @@
   "sent": [
    "2026-12-15T05:01:26Z",
    "2026-12-16T05:00:23Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "apply_myself",
@@ -62386,7 +62400,9 @@
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "apply_myself",
@@ -62406,7 +62422,9 @@
    "2026-12-19T05:16:28Z",
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "apply_myself",
@@ -71568,7 +71586,9 @@
    "2026-12-20T04:58:27Z",
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
-  ]
+  ],
+  "dropped": "older than the 7-day window; replaced by Akamai's Engineering Manager (job 4884, posted 2026-12-23)",
+  "dropped_at": "2026-12-28T08:42:14Z"
  },
  {
   "route": "bot_hold",
@@ -82210,6 +82230,54 @@
   "note": "Posted 2026-12-23 (workday); Hybrid, New York, NY (hybrid); $150,000 - $200,000. Player/coach lead of the data management platform engineering team at a bank; Midtown NYC, hybrid. Workday search wd1228b. Source: Workday search wd1228b.",
   "id": "7441d8608a10",
   "added": "2026-12-28T07:41:41Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oracle_manual",
+  "company": "Akamai Technologies",
+  "title": "Engineering Manager",
+  "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4884",
+  "apply_url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4884",
+  "note": "Posted 2026-12-23 (oracle_manual); Remote, Remote (United States); $151,800 - $273,200. Leads 5+ full-stack engineers building certificate workflow systems; Python / Java / TypeScript, LLM automation; 8+ years incl. 3 leading teams. Akamai's Oracle site emails a one-time code that has never reached Gmail for the bot (4 tries), so apply on Akamai's site yourself. Source: JobTarget sweep 2026-12-28.",
+  "id": "f19e98fdd4fd",
+  "added": "2026-12-28T08:42:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "ThoughtSpot",
+  "title": "Director, Product Management",
+  "url": "https://ats.rippling.com/thoughtspot/jobs/9a30661e-c2e0-40d7-acea-4fbdec3d8dcd",
+  "apply_url": "https://ats.rippling.com/thoughtspot/jobs/9a30661e-c2e0-40d7-acea-4fbdec3d8dcd",
+  "note": "Posted 2026-12-23 (rippling); Hybrid (3+ days in office), Mountain View, CA; pay not stated. Runs AgentSpot, ThoughtSpot's new product where people and AI agents work together; reports to the SVP of Product; asks for 8+ years in product, self-serve growth experience and founder instincts. Rippling form (human check), so apply yourself. Source: JobTarget sweep 2026-12-28.",
+  "id": "9a43da92e89e",
+  "added": "2026-12-28T08:42:14Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ibm careers",
+  "company": "IBM",
+  "title": "Confluent - Staff Software Developer (Engineering Manager, API / CLI / Terraform)",
+  "url": "https://ibm.dejobs.org/san-francisco-ca/confluent-staff-software-developer/62C728B4E40C401FB83DA414827AA814/job/?vs=0",
+  "apply_url": "https://ibm.dejobs.org/san-francisco-ca/confluent-staff-software-developer/62C728B4E40C401FB83DA414827AA814/job/?vs=0",
+  "note": "Posted 2026-12-24 (ibm careers); San Francisco, San Jose or New York; pay not stated. IBM req 149520. The text hires an engineering manager for Confluent Cloud's API gateway, CLI and Terraform team: 8+ years engineering, 2+ years managing backend teams, Go preferred (Java considered), API design, agent-friendly CLIs. IBM's careers site shows a bot check, so apply yourself; the button on this page opens IBM's own form. Source: National Labor Exchange sweep 2026-12-28.",
+  "id": "d061a415a34c",
+  "added": "2026-12-28T08:46:45Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Wheels, Inc.",
+  "title": "Staff Engineer",
+  "url": "https://wheels.wd5.myworkdayjobs.com/en-US/Wheels_Careers/job/Staff-Engineer_R5711",
+  "apply_url": "https://wheels.wd5.myworkdayjobs.com/en-US/Wheels_Careers/job/Staff-Engineer_R5711",
+  "note": "Posted 2026-12-24 (workday); Remote, Remote (US); $157,100 - $219,900. Sets technical direction across several teams, AI-enabled customer and driver products, reference implementations; 10+ years. Source: JobTarget sweep 2026-12-28 (other places).",
+  "id": "32e8808e6b2a",
+  "added": "2026-12-28T08:49:54Z",
   "sent": []
  }
 ]

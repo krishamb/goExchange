@@ -32,8 +32,18 @@
 },
 {
 "ats": "breezy",
+"slug": "accredible",
+"company": "Accredible"
+},
+{
+"ats": "breezy",
 "slug": "accrete-ai",
 "company": "Accrete"
+},
+{
+"ats": "breezy",
+"slug": "actzero-ai",
+"company": "Actzero Ai"
 },
 {
 "ats": "breezy",
@@ -94,13 +104,38 @@
 },
 {
 "ats": "breezy",
+"slug": "alooola",
+"company": "Alooola"
+},
+{
+"ats": "breezy",
+"slug": "althea-power",
+"company": "Althea Power"
+},
+{
+"ats": "breezy",
+"slug": "amazingtalker",
+"company": "AmazingTalker"
+},
+{
+"ats": "breezy",
 "slug": "ameelio",
 "company": "Ameelio"
 },
 {
 "ats": "breezy",
+"slug": "american-bar-foundation",
+"company": "American Bar Foundation"
+},
+{
+"ats": "breezy",
 "slug": "anedot",
 "company": "Anedot"
+},
+{
+"ats": "breezy",
+"slug": "apm-music",
+"company": "Apm Music"
 },
 {
 "ats": "breezy",
@@ -155,6 +190,11 @@
 },
 {
 "ats": "breezy",
+"slug": "atbs",
+"company": "ATBS"
+},
+{
+"ats": "breezy",
 "slug": "atlas-technica",
 "company": "Atlas Technica"
 },
@@ -181,6 +221,11 @@
 },
 {
 "ats": "breezy",
+"slug": "b-well-collective",
+"company": "B Well Collective"
+},
+{
+"ats": "breezy",
 "slug": "barn2door-inc",
 "company": "Barn2Door"
 },
@@ -191,8 +236,23 @@
 },
 {
 "ats": "breezy",
+"slug": "bbjlatavola",
+"company": "BBJ La Tavola"
+},
+{
+"ats": "breezy",
+"slug": "be-caring-ltd",
+"company": "Be Caring"
+},
+{
+"ats": "breezy",
 "slug": "bear-robotics",
 "company": "Bear Robotics"
+},
+{
+"ats": "breezy",
+"slug": "beatdapp",
+"company": "Beatdapp"
 },
 {
 "ats": "breezy",
@@ -230,6 +290,11 @@
 "ats": "breezy",
 "slug": "betclic-group",
 "company": "Betclic Group"
+},
+{
+"ats": "breezy",
+"slug": "betterme",
+"company": "BetterMe"
 },
 {
 "ats": "breezy",
@@ -324,6 +389,11 @@
 },
 {
 "ats": "breezy",
+"slug": "burly-boyz-moving-storage",
+"company": "Burly Boyz Moving & Storage"
+},
+{
+"ats": "breezy",
 "slug": "ca-office-of-digital-innovation",
 "company": "CA Office of Data and Innovation"
 },
@@ -335,8 +405,18 @@
 },
 {
 "ats": "breezy",
+"slug": "cardahealth",
+"company": "Carda Health"
+},
+{
+"ats": "breezy",
 "slug": "caribou",
 "company": "Caribou"
+},
+{
+"ats": "breezy",
+"slug": "cefaly-technology",
+"company": "CEFALY Technology"
 },
 {
 "ats": "breezy",
@@ -383,6 +463,16 @@
 "ats": "breezy",
 "slug": "climavision",
 "company": "Climavision"
+},
+{
+"ats": "breezy",
+"slug": "club-scikidzva",
+"company": "Club SciKidz"
+},
+{
+"ats": "breezy",
+"slug": "cogentlabs",
+"company": "Cogent Labs"
 },
 {
 "ats": "breezy",
@@ -459,6 +549,11 @@
 },
 {
 "ats": "breezy",
+"slug": "cornbread-hemp",
+"company": "Cornbread Hemp"
+},
+{
+"ats": "breezy",
 "slug": "counterplay-games-inc",
 "company": "Counterplay Games"
 },
@@ -516,6 +611,11 @@
 },
 {
 "ats": "breezy",
+"slug": "dalal-mehta-law-llc",
+"company": "Dalal & Mehta Law Firm"
+},
+{
+"ats": "breezy",
 "slug": "datalere",
 "company": "Datalere",
 "skip": "consulting firm"
@@ -530,6 +630,11 @@
 "ats": "breezy",
 "slug": "defendify",
 "company": "Defendify"
+},
+{
+"ats": "breezy",
+"slug": "degas-ltd",
+"company": "Degas Ltd"
 },
 {
 "ats": "breezy",
@@ -571,6 +676,11 @@
 "ats": "breezy",
 "slug": "drips",
 "company": "Drips"
+},
+{
+"ats": "breezy",
+"slug": "dss-valves",
+"company": "DSS Valves"
 },
 {
 "ats": "breezy",
@@ -617,8 +727,18 @@
 },
 {
 "ats": "breezy",
+"slug": "fabio-viviani-hospitality-group",
+"company": "Fabio Viviani Hospitality Group"
+},
+{
+"ats": "breezy",
 "slug": "fairsquare",
 "company": "FairSquare"
+},
+{
+"ats": "breezy",
+"slug": "faithful-america-c44c3a187796",
+"company": "Faithful America C44C3A187796"
 },
 {
 "ats": "breezy",
@@ -652,8 +772,18 @@
 },
 {
 "ats": "breezy",
+"slug": "flowkey",
+"company": "Flowkey"
+},
+{
+"ats": "breezy",
 "slug": "forestown",
 "company": "Forestown"
+},
+{
+"ats": "breezy",
+"slug": "foundation-for-jewish-camp",
+"company": "Foundation for Jewish Camp"
 },
 {
 "ats": "breezy",
@@ -669,6 +799,11 @@
 "ats": "breezy",
 "slug": "fractal-river",
 "company": "Fractal River"
+},
+{
+"ats": "breezy",
+"slug": "freeeup",
+"company": "FreeUp"
 },
 {
 "ats": "breezy",
@@ -703,6 +838,11 @@
 },
 {
 "ats": "breezy",
+"slug": "german-american-chambers-of-commerce",
+"company": "German American Chambers of Commerce"
+},
+{
+"ats": "breezy",
 "slug": "gesture-us-inc",
 "company": "Gesture"
 },
@@ -718,6 +858,11 @@
 },
 {
 "ats": "breezy",
+"slug": "giant-army",
+"company": "Giant Army"
+},
+{
+"ats": "breezy",
 "slug": "givecampus",
 "company": "GiveCampus"
 },
@@ -725,6 +870,21 @@
 "ats": "breezy",
 "slug": "givzey",
 "company": "Givzey"
+},
+{
+"ats": "breezy",
+"slug": "glenholme-healthcare",
+"company": "Glenholme Healthcare Ltd"
+},
+{
+"ats": "breezy",
+"slug": "glenholme-specialist-healthcare",
+"company": "Glenholme Specialist Healthcare"
+},
+{
+"ats": "breezy",
+"slug": "global-fund-for-children",
+"company": "Global Fund for Children"
 },
 {
 "ats": "breezy",
@@ -775,6 +935,21 @@
 },
 {
 "ats": "breezy",
+"slug": "gsd-staffing",
+"company": "GSD Staffing"
+},
+{
+"ats": "breezy",
+"slug": "handsome-brook-farms",
+"company": "Handsome Brook Farms"
+},
+{
+"ats": "breezy",
+"slug": "happity",
+"company": "Happity"
+},
+{
+"ats": "breezy",
 "slug": "hatch-innovations-canada",
 "company": "Hatch"
 },
@@ -794,6 +969,11 @@
 "slug": "helpware-inc",
 "company": "Helpware",
 "skip": "outsourcing firm"
+},
+{
+"ats": "breezy",
+"slug": "hidden-talent",
+"company": "Hidden Talent"
 },
 {
 "ats": "breezy",
@@ -874,6 +1054,11 @@
 "slug": "invite-networks",
 "company": "INVITE Networks",
 "skip": "IT services firm"
+},
+{
+"ats": "breezy",
+"slug": "involve",
+"company": "Involve"
 },
 {
 "ats": "breezy",
@@ -982,6 +1167,11 @@
 },
 {
 "ats": "breezy",
+"slug": "lemonlight",
+"company": "Lemonlight"
+},
+{
+"ats": "breezy",
 "slug": "lethub",
 "company": "LetHub"
 },
@@ -994,6 +1184,16 @@
 "ats": "breezy",
 "slug": "lexlegis",
 "company": "Lexlegis AI"
+},
+{
+"ats": "breezy",
+"slug": "likeme",
+"company": "Likeme"
+},
+{
+"ats": "breezy",
+"slug": "linnworks",
+"company": "Linnworks"
 },
 {
 "ats": "breezy",
@@ -1133,6 +1333,11 @@
 },
 {
 "ats": "breezy",
+"slug": "my-hero-va",
+"company": "My Hero Va"
+},
+{
+"ats": "breezy",
 "slug": "nalpeiron-inc",
 "company": "Nalpeiron"
 },
@@ -1239,6 +1444,21 @@
 },
 {
 "ats": "breezy",
+"slug": "o-keefe-media-group",
+"company": "O'Keefe Media Group"
+},
+{
+"ats": "breezy",
+"slug": "odisea-cultura",
+"company": "Odisea Cultura | Cultsure"
+},
+{
+"ats": "breezy",
+"slug": "oil-changers",
+"company": "Oil Changers"
+},
+{
+"ats": "breezy",
 "slug": "ontrac-solutions-llc",
 "company": "Ontrac Solutions",
 "skip": "consulting firm"
@@ -1342,6 +1562,11 @@
 },
 {
 "ats": "breezy",
+"slug": "physiocare-at-home",
+"company": "Physiocare At Home"
+},
+{
+"ats": "breezy",
 "slug": "planted-solar-inc",
 "company": "Planted Solar"
 },
@@ -1441,6 +1666,11 @@
 },
 {
 "ats": "breezy",
+"slug": "raisingthevillage",
+"company": "Raising The Village"
+},
+{
+"ats": "breezy",
 "slug": "raynmaker",
 "company": "Raynmaker"
 },
@@ -1480,6 +1710,11 @@
 "ats": "breezy",
 "slug": "rentengine",
 "company": "RentEngine"
+},
+{
+"ats": "breezy",
+"slug": "researchhub",
+"company": "ResearchHub"
 },
 {
 "ats": "breezy",
@@ -1622,6 +1857,11 @@
 },
 {
 "ats": "breezy",
+"slug": "sherpany",
+"company": "Sherpany"
+},
+{
+"ats": "breezy",
 "slug": "shopritex",
 "company": "ShopriteX"
 },
@@ -1678,6 +1918,11 @@
 },
 {
 "ats": "breezy",
+"slug": "snappycx",
+"company": "SnappyCX"
+},
+{
+"ats": "breezy",
 "slug": "social-discovery-ventures",
 "company": "Social Discovery Group"
 },
@@ -1714,6 +1959,11 @@
 },
 {
 "ats": "breezy",
+"slug": "srlabs",
+"company": "Srlabs"
+},
+{
+"ats": "breezy",
 "slug": "stack-influence",
 "company": "Stack Influence"
 },
@@ -1724,6 +1974,11 @@
 },
 {
 "ats": "breezy",
+"slug": "stake",
+"company": "Stake"
+},
+{
+"ats": "breezy",
 "slug": "startupblink",
 "company": "StartupBlink"
 },
@@ -1731,6 +1986,11 @@
 "ats": "breezy",
 "slug": "statusphere",
 "company": "Statusphere Inc"
+},
+{
+"ats": "breezy",
+"slug": "strategyzer-ag",
+"company": "Strategyzer Ag"
 },
 {
 "ats": "breezy",
@@ -1761,6 +2021,11 @@
 "ats": "breezy",
 "slug": "superdispatch",
 "company": "Super Dispatch"
+},
+{
+"ats": "breezy",
+"slug": "suzuki-school-hr",
+"company": "Suzuki School Hr"
 },
 {
 "ats": "breezy",
@@ -1814,6 +2079,11 @@
 },
 {
 "ats": "breezy",
+"slug": "tempo-libero-cooperativa-sociale-onlus",
+"company": "Tempo Libero Cooperativa Sociale ONLUS"
+},
+{
+"ats": "breezy",
 "slug": "terrestris-global-solutions",
 "company": "Terrestris Global Solutions",
 "skip": "federal contractor"
@@ -1831,8 +2101,33 @@
 },
 {
 "ats": "breezy",
+"slug": "texas-campaign-for-the-environment",
+"company": "Texas Campaign for the Environment"
+},
+{
+"ats": "breezy",
 "slug": "the-dyrt",
 "company": "The Dyrt"
+},
+{
+"ats": "breezy",
+"slug": "the-kidney-experts-pllc",
+"company": "The Kidney Experts, PLLC"
+},
+{
+"ats": "breezy",
+"slug": "the-luminos-fund",
+"company": "The Luminos Fund"
+},
+{
+"ats": "breezy",
+"slug": "thefaculty",
+"company": "The Faculty"
+},
+{
+"ats": "breezy",
+"slug": "thementoringalliance",
+"company": "Mentoring Alliance"
 },
 {
 "ats": "breezy",
@@ -1842,8 +2137,23 @@
 },
 {
 "ats": "breezy",
+"slug": "thesummitinstitute",
+"company": "Reliant Mission"
+},
+{
+"ats": "breezy",
 "slug": "tidalpartners",
 "company": "Tidal Partners"
+},
+{
+"ats": "breezy",
+"slug": "tigo",
+"company": "Tigo Guatemala"
+},
+{
+"ats": "breezy",
+"slug": "tile-stone-source",
+"company": "Tile Stone Source"
 },
 {
 "ats": "breezy",
@@ -1889,6 +2199,11 @@
 },
 {
 "ats": "breezy",
+"slug": "tuva",
+"company": "Tuva"
+},
+{
+"ats": "breezy",
 "slug": "univers",
 "company": "Univers"
 },
@@ -1920,6 +2235,11 @@
 },
 {
 "ats": "breezy",
+"slug": "v-thru",
+"company": "V-Thru"
+},
+{
+"ats": "breezy",
 "slug": "vagaro",
 "company": "Vagaro"
 },
@@ -1938,6 +2258,11 @@
 "ats": "breezy",
 "slug": "verity-ag",
 "company": "Verity"
+},
+{
+"ats": "breezy",
+"slug": "vert-environmental",
+"company": "Vert Environmental"
 },
 {
 "ats": "breezy",
@@ -1981,6 +2306,11 @@
 "ats": "breezy",
 "slug": "virtualitics",
 "company": "Virtualitics"
+},
+{
+"ats": "breezy",
+"slug": "vitacoco",
+"company": "Vitacoco"
 },
 {
 "ats": "breezy",
@@ -2041,6 +2371,11 @@
 },
 {
 "ats": "breezy",
+"slug": "westairgroupofcompanies",
+"company": "Westair Group of Companies"
+},
+{
+"ats": "breezy",
 "slug": "wolf-games",
 "company": "Wolf Games"
 },
@@ -2061,6 +2396,16 @@
 },
 {
 "ats": "breezy",
+"slug": "xciteauto",
+"company": "Xcite Automotive"
+},
+{
+"ats": "breezy",
+"slug": "xplor-education",
+"company": "Xplor Education"
+},
+{
+"ats": "breezy",
 "slug": "yield-guild-games",
 "company": "Yield Guild Games"
 },
@@ -2078,6 +2423,11 @@
 "ats": "breezy",
 "slug": "zact-inc",
 "company": "Zact Inc."
+},
+{
+"ats": "breezy",
+"slug": "zendar",
+"company": "Zendar"
 },
 {
 "ats": "breezy",
@@ -2102,8 +2452,18 @@
 },
 {
 "ats": "pinpoint",
+"slug": "aawdc",
+"company": "Aawdc"
+},
+{
+"ats": "pinpoint",
 "slug": "accelercomm",
 "company": "AccelerComm"
+},
+{
+"ats": "pinpoint",
+"slug": "accenture",
+"company": "Accenture"
 },
 {
 "ats": "pinpoint",
@@ -2120,6 +2480,11 @@
 "ats": "pinpoint",
 "slug": "aireon",
 "company": "Aireon"
+},
+{
+"ats": "pinpoint",
+"slug": "airtanker",
+"company": "Airtanker"
 },
 {
 "ats": "pinpoint",
@@ -2141,6 +2506,11 @@
 "slug": "anthesisgroup",
 "company": "Anthesis Group",
 "skip": "consulting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "apd",
+"company": "Apd"
 },
 {
 "ats": "pinpoint",
@@ -2172,6 +2542,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "astonmartinf1",
+"company": "Astonmartinf1"
+},
+{
+"ats": "pinpoint",
 "slug": "astranahealth",
 "company": "Astrana Health",
 "skip": "robots.txt closes the feed (2026-12-28)"
@@ -2185,6 +2560,11 @@
 "ats": "pinpoint",
 "slug": "automatiq",
 "company": "Automatiq"
+},
+{
+"ats": "pinpoint",
+"slug": "avaaz",
+"company": "Avaaz"
 },
 {
 "ats": "pinpoint",
@@ -2231,8 +2611,28 @@
 },
 {
 "ats": "pinpoint",
+"slug": "bmt",
+"company": "Bmt"
+},
+{
+"ats": "pinpoint",
+"slug": "bnc-ox-ac",
+"company": "Bnc Ox Ac"
+},
+{
+"ats": "pinpoint",
 "slug": "bright",
 "company": "Bright Software Group"
+},
+{
+"ats": "pinpoint",
+"slug": "brightteach",
+"company": "Brightteach"
+},
+{
+"ats": "pinpoint",
+"slug": "btny",
+"company": "Btny"
 },
 {
 "ats": "pinpoint",
@@ -2262,6 +2662,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "cdlsoftware",
+"company": "Cdlsoftware"
+},
+{
+"ats": "pinpoint",
 "slug": "cepton",
 "company": "Cepton",
 "skip": "robots.txt closes the feed (2026-12-28)"
@@ -2275,6 +2680,11 @@
 "ats": "pinpoint",
 "slug": "cfra",
 "company": "CFRA"
+},
+{
+"ats": "pinpoint",
+"slug": "cinven",
+"company": "Cinven"
 },
 {
 "ats": "pinpoint",
@@ -2293,6 +2703,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "cnps",
+"company": "Cnps"
+},
+{
+"ats": "pinpoint",
 "slug": "codexis",
 "company": "Codexis",
 "skip": "robots.txt closes the feed (2026-12-28)"
@@ -2302,6 +2717,11 @@
 "slug": "coforma",
 "company": "Coforma",
 "skip": "federal contractor"
+},
+{
+"ats": "pinpoint",
+"slug": "commonlit",
+"company": "Commonlit"
 },
 {
 "ats": "pinpoint",
@@ -2315,13 +2735,28 @@
 },
 {
 "ats": "pinpoint",
+"slug": "crcna",
+"company": "Crcna"
+},
+{
+"ats": "pinpoint",
 "slug": "d1a",
 "company": "Day One Agency"
 },
 {
 "ats": "pinpoint",
+"slug": "davidchipperfieldarchitects",
+"company": "Davidchipperfieldarchitects"
+},
+{
+"ats": "pinpoint",
 "slug": "davies",
 "company": "Davies"
+},
+{
+"ats": "pinpoint",
+"slug": "dbrand",
+"company": "Dbrand"
 },
 {
 "ats": "pinpoint",
@@ -2342,6 +2777,17 @@
 "ats": "pinpoint",
 "slug": "digitalscience",
 "company": "Digital Science"
+},
+{
+"ats": "pinpoint",
+"slug": "dimesociety",
+"company": "Dimesociety",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "discogsinc",
+"company": "Discogsinc"
 },
 {
 "ats": "pinpoint",
@@ -2426,6 +2872,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "frontline",
+"company": "Frontline"
+},
+{
+"ats": "pinpoint",
 "slug": "gameplaygalaxy",
 "company": "Gameplay Galaxy",
 "skip": "robots.txt closes the feed (2026-12-28)"
@@ -2464,6 +2915,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "gsttfoundation",
+"company": "Gsttfoundation"
+},
+{
+"ats": "pinpoint",
 "slug": "harnham",
 "company": "Harnham",
 "skip": "recruiting firm"
@@ -2486,6 +2942,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "hercampusmedia",
+"company": "Hercampusmedia"
+},
+{
+"ats": "pinpoint",
 "slug": "hirasmus",
 "company": "Hi Rasmus"
 },
@@ -2494,6 +2955,16 @@
 "slug": "hireguide",
 "company": "Hireguide",
 "skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "hollandamericagroup",
+"company": "Hollandamericagroup"
+},
+{
+"ats": "pinpoint",
+"slug": "holtgrp",
+"company": "Holtgrp"
 },
 {
 "ats": "pinpoint",
@@ -2513,8 +2984,24 @@
 },
 {
 "ats": "pinpoint",
+"slug": "indrive",
+"company": "Indrive"
+},
+{
+"ats": "pinpoint",
+"slug": "inmusicbrands",
+"company": "Inmusicbrands"
+},
+{
+"ats": "pinpoint",
 "slug": "inplanet-earth",
 "company": "InPlanet"
+},
+{
+"ats": "pinpoint",
+"slug": "intandem",
+"company": "Intandem",
+"skip": "robots.txt closes the feed (2026-12-28)"
 },
 {
 "ats": "pinpoint",
@@ -2525,6 +3012,37 @@
 "ats": "pinpoint",
 "slug": "invictus-verus",
 "company": "Verus Mortgage Capital"
+},
+{
+"ats": "pinpoint",
+"slug": "ipsos",
+"company": "Ipsos"
+},
+{
+"ats": "pinpoint",
+"slug": "itchen",
+"company": "Itchen"
+},
+{
+"ats": "pinpoint",
+"slug": "iterativescopes",
+"company": "Iterativescopes",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "jerseypost",
+"company": "Jerseypost"
+},
+{
+"ats": "pinpoint",
+"slug": "keck",
+"company": "Keck"
+},
+{
+"ats": "pinpoint",
+"slug": "ketteng",
+"company": "Ketteng"
 },
 {
 "ats": "pinpoint",
@@ -2554,6 +3072,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "londonyouth",
+"company": "Londonyouth"
+},
+{
+"ats": "pinpoint",
 "slug": "magic",
 "company": "Magic"
 },
@@ -2570,14 +3093,34 @@
 },
 {
 "ats": "pinpoint",
+"slug": "miller",
+"company": "Miller"
+},
+{
+"ats": "pinpoint",
+"slug": "mimeo-eu",
+"company": "Mimeo Eu"
+},
+{
+"ats": "pinpoint",
 "slug": "multiplier",
 "company": "Multiplier",
 "skip": "robots.txt closes the feed (2026-12-28)"
 },
 {
 "ats": "pinpoint",
+"slug": "natcen",
+"company": "Natcen"
+},
+{
+"ats": "pinpoint",
 "slug": "nccgroup",
 "company": "NCC Group"
+},
+{
+"ats": "pinpoint",
+"slug": "networkplus",
+"company": "Networkplus"
 },
 {
 "ats": "pinpoint",
@@ -2588,6 +3131,11 @@
 "ats": "pinpoint",
 "slug": "nodalexchange",
 "company": "Nodal Exchange"
+},
+{
+"ats": "pinpoint",
+"slug": "notonthehighstreet",
+"company": "Notonthehighstreet"
 },
 {
 "ats": "pinpoint",
@@ -2631,6 +3179,22 @@
 },
 {
 "ats": "pinpoint",
+"slug": "oxfordmetrics",
+"company": "Oxfordmetrics"
+},
+{
+"ats": "pinpoint",
+"slug": "pbp",
+"company": "Pbp"
+},
+{
+"ats": "pinpoint",
+"slug": "permanentequity",
+"company": "Permanentequity",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
 "slug": "pexcard",
 "company": "PEX"
 },
@@ -2641,6 +3205,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "porterdodson",
+"company": "Porterdodson"
+},
+{
+"ats": "pinpoint",
 "slug": "portnox",
 "company": "Portnox"
 },
@@ -2648,6 +3217,16 @@
 "ats": "pinpoint",
 "slug": "precisionneuro",
 "company": "Precision Neuroscience"
+},
+{
+"ats": "pinpoint",
+"slug": "premierleague",
+"company": "Premierleague"
+},
+{
+"ats": "pinpoint",
+"slug": "pridefoundation",
+"company": "Pridefoundation"
 },
 {
 "ats": "pinpoint",
@@ -2689,6 +3268,16 @@
 },
 {
 "ats": "pinpoint",
+"slug": "receptive",
+"company": "Receptive"
+},
+{
+"ats": "pinpoint",
+"slug": "reconomy",
+"company": "Reconomy"
+},
+{
+"ats": "pinpoint",
 "slug": "redcloverhr",
 "company": "Red Clover HR",
 "skip": "recruiting firm"
@@ -2716,6 +3305,12 @@
 },
 {
 "ats": "pinpoint",
+"slug": "rivalry",
+"company": "Rivalry",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
 "slug": "rockitmotors",
 "company": "Rockit Motors"
 },
@@ -2728,6 +3323,26 @@
 "ats": "pinpoint",
 "slug": "safetywing",
 "company": "SafetyWing"
+},
+{
+"ats": "pinpoint",
+"slug": "samsung",
+"company": "Samsung"
+},
+{
+"ats": "pinpoint",
+"slug": "sans",
+"company": "Sans"
+},
+{
+"ats": "pinpoint",
+"slug": "savannainstitute",
+"company": "Savannainstitute"
+},
+{
+"ats": "pinpoint",
+"slug": "scottishfa",
+"company": "Scottishfa"
 },
 {
 "ats": "pinpoint",
@@ -2761,8 +3376,28 @@
 },
 {
 "ats": "pinpoint",
+"slug": "spektrix",
+"company": "Spektrix"
+},
+{
+"ats": "pinpoint",
 "slug": "spiralyze",
 "company": "Spiralyze"
+},
+{
+"ats": "pinpoint",
+"slug": "squareone",
+"company": "Squareone"
+},
+{
+"ats": "pinpoint",
+"slug": "stacywitbeck",
+"company": "Stacywitbeck"
+},
+{
+"ats": "pinpoint",
+"slug": "stint",
+"company": "Stint"
 },
 {
 "ats": "pinpoint",
@@ -2798,6 +3433,33 @@
 },
 {
 "ats": "pinpoint",
+"slug": "tenovallc",
+"company": "Tenovallc",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
+"slug": "thearchco",
+"company": "Thearchco"
+},
+{
+"ats": "pinpoint",
+"slug": "thebulwark",
+"company": "Thebulwark"
+},
+{
+"ats": "pinpoint",
+"slug": "thecfocentre",
+"company": "Thecfocentre"
+},
+{
+"ats": "pinpoint",
+"slug": "theimpact",
+"company": "Theimpact",
+"skip": "robots.txt closes the feed (2026-12-28)"
+},
+{
+"ats": "pinpoint",
 "slug": "theinstantgroup",
 "company": "The Instant Group"
 },
@@ -2806,6 +3468,11 @@
 "slug": "themischgroup",
 "company": "The Misch Group",
 "skip": "recruiting firm"
+},
+{
+"ats": "pinpoint",
+"slug": "thompsonslaw",
+"company": "Thompsonslaw"
 },
 {
 "ats": "pinpoint",
@@ -2862,6 +3529,11 @@
 },
 {
 "ats": "pinpoint",
+"slug": "vadella",
+"company": "Vadella"
+},
+{
+"ats": "pinpoint",
 "slug": "waymark",
 "company": "Waymark",
 "skip": "robots.txt closes the feed (2026-12-28)"
@@ -2870,6 +3542,11 @@
 "ats": "pinpoint",
 "slug": "wealthplus-inc",
 "company": "WealthPlus"
+},
+{
+"ats": "pinpoint",
+"slug": "wearehuman8",
+"company": "Wearehuman8"
 },
 {
 "ats": "pinpoint",
@@ -2886,6 +3563,11 @@
 "ats": "pinpoint",
 "slug": "workwithus",
 "company": "Pinpoint"
+},
+{
+"ats": "pinpoint",
+"slug": "worldanimalprotection",
+"company": "Worldanimalprotection"
 },
 {
 "ats": "pinpoint",

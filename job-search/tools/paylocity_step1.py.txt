@@ -1,0 +1,30 @@
+# Pipe into tools/rc.sh <name> after opening https://recruiting.paylocity.com/Recruiting/Jobs/Apply/<JobId> with tools/page_repl.py.
+# Fills step 1 (resume, contact, address, dates, one work-history entry) and opens step 2, the employer's own questions. No account, no CAPTCHA (2026-12-28).
+# Step 3 (references) may be left blank; step 4 is a "true and complete" checkbox plus work authorization, then Submit. RESUME: "main" or "exec".
+RESUME = "main"
+F = {"main": "Ambarish_Krishnamurthy_Resume.pdf", "exec": "Ambarish_Krishnamurthy_Executive_Resume.pdf"}[RESUME]
+import os, datetime
+async with pg.expect_file_chooser(timeout=15000) as fc: await pg.get_by_role("button", name="Select Resume to Upload").click()
+await (await fc.value).set_files(os.path.join(os.environ.get("JOBS_DIR", "/tmp/claude-0/s/909031606041/scratchpad/f"), F)); await pg.wait_for_timeout(13000)
+for k in range(14):
+    b = pg.get_by_role("button", name="Delete This Work History"); n = await b.count()
+    if n <= 1: break
+    await b.nth(n - 1).click(); await pg.wait_for_timeout(600)
+async def combo(i, val):
+    c = pg.locator(f'[id="{i}"]')
+    if not await c.count(): return
+    await c.click(); await pg.wait_for_timeout(400); o = pg.get_by_role("option", name=re.compile("^" + val + "$", re.I))
+    if await o.count(): await o.first.click()
+    else: await pg.keyboard.press("Escape")
+    await pg.wait_for_timeout(300)
+await combo("info.smsOptedIn", "No"); await combo("info.haveYouWorkedWithUsBefore", "No"); await combo("workHistory.mayWeContactSupervisor.0", "No"); await combo("educationHistory.degreeId.0", "Bachelor")
+async def put(i, v):
+    e = pg.locator(f'[id="{i}"], [name="{i}"]').first
+    if await e.count(): await e.fill(v); await e.press("Tab")
+await put("info.email", P["email"]); await put("public-site-address-address-1", P["street"]); await put("public-site-address-city", "Santa Clara"); await put("public-site-address-county", "Santa Clara"); await put("public-site-address-zip", P["zip"])
+await pg.locator('input[type="date"][id="info.dateAvailableToStart"]').first.fill((datetime.date.today() + datetime.timedelta(days=14)).isoformat())
+r = pg.locator('input[type="radio"][name="info.howDidYouHearAboutUs"]')
+if await r.count(): await r.first.check(force=True)
+if "HYPERION" in (await pg.locator('[name="workHistory.companyName.0"]').first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
+out(await pg.evaluate("""() => ['info.firstName','info.lastName','info.dateAvailableToStart','public-site-address-city','workHistory.companyName.0','txt-workHistory-startDate-0','txt-workHistory-endDate-0'].map(n => n + ' = ' + ((document.getElementById(n) || document.getElementsByName(n)[0] || {}).value))"""))
+await shot("step1"); await pg.locator("#btn-submit").click(); await pg.wait_for_timeout(6000); await show(5000, 80); await shot("step2")
