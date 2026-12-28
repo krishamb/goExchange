@@ -5153,5 +5153,11 @@
   "code": 403,
   "at": "2026-12-28T07:30:13Z",
   "note": "night agents 2026-12-28: 403; one-hour pause (recorded when the agent reported)"
+ },
+ "api-v2.themuse.com": {
+  "until": 1798530214.2624552,
+  "code": 403,
+  "at": "2026-12-28T07:43:34Z",
+  "note": "Cloudflare challenge on the public jobs API; www.themuse.com/api/public/jobs is gone (404)"
  }
 }
