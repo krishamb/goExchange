@@ -178,7 +178,19 @@ def prior(company):
                              for m in re.findall(r"rejected[^()]{0,40}\(((?:[^()]|\([^()]*\)){3,160})\)", t, re.I)))
     rej = [r for x in rej for r in re.split(r";\s*", x) if r and not re.search(r"role not stated|unknown|not stated|do not re-?apply|never apply|re-?apply", r, re.I)]
     roles = list(dict.fromkeys(roles + rej))
-    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] or [0])}
+    # 2026-12-28: an entry's own count can lag behind its role list, and one employer can sit under two names (insightsoftware /
+    # Magnitude Software), so the number of clearly different roles counts as well.
+    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles))])}
+
+_NOT_A_ROLE = re.compile(r"(?i)recorded|filled|e-?mail|rejection|candidates?\b|recruiter|interview process|moved forward|\bworkday\b|^\s*$")
+@functools.lru_cache(maxsize=20000)
+def _distinct(roles):
+    out = []
+    for r in roles:
+        w = _words(r)
+        if not w or _NOT_A_ROLE.search(r): continue
+        if not any(w <= o or o <= w or same_role(r, q) for o, q in out): out.append((w, r))
+    return len(out)
 
 _LEGAL = re.compile(r"(?i)[\s,]+(inc|llc|ltd|corp|corporation|co|company|technologies|technology|group|holdings?|plc|gmbh|s\.?a)\.?$")
 @functools.lru_cache(maxsize=200000)   # 2026-12-28: pure functions, called ~40,000 times per allow()
