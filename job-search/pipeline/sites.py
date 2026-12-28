@@ -166,6 +166,7 @@ def site(h):
             OPEN[h] = (i, len(L)); time.sleep(gap); b = get(u, h)
             if not b: continue
             st["opened"] += 1; title, org, ts, locs, pay, jd, ap, et, rem = page(u, b, h); ts = eff(ts, u); seen[u] = ts   # SuccessFactors sites refresh the date they show
+            if not ts and h in HREAD and T0 - HREAD[h][0] < 6 * 86400 and (HREAD[h][1] == "all" or MODE == "leveled"): ts = seen[u] = T0; st["first seen"] = st.get("first seen", 0) + 1   # no date anywhere, but the site was read completely a few days ago and did not list it then
             if st["opened"] == 40 and st["undated"] == 39 and not ts: why = "no dates on 40 pages: page format not understood"; break
             if not ts: st["undated"] += 1; UND[u] = dict(company=org or h, title=title or (parts(u) or ["?"])[0], url=u, apply_url=ap, locs=locs or [(parts(u) or ["", ""])[1]], jd=jd[:6000]); continue
             if ts < CUT: st["old"] += 1; continue
@@ -173,10 +174,12 @@ def site(h):
             if not any(locs): locs = [f[1]] if f else place(u, title)
             co = org or h.split(".")[-2].title()
             raw[u] = dict(ats=next((n for n, r in (("workday", r"myworkdayjobs"), ("oraclecloud", r"oraclecloud"), ("smartrecruiters", r"smartrecruiters"), ("greenhouse", r"greenhouse"), ("icims", r"icims")) if re.search(r, ap)), "other"), board=h, company=co, title=title or (f or k or [''])[0], url=u, apply_url=ap, ts=ts, locs=locs or [(k or ['', ''])[1]], remote=rem, wp="", emp=et, pay=pay, jd=jd[:16000])
+        if why == "ok" and st["titles"] <= CAP: HNEW[h] = [T0, MODE]
     except Stop as e: why = str(e)
     except Exception as e: why = f"error {type(e).__name__}: {str(e)[:80]}"
     OPEN.pop(h, None); save(); return h, st, why
 OPEN = {}
+HP = f"{OUTD}/sites_hosts_read.json"; HREAD = json.load(open(HP)) if os.path.exists(HP) else {}; HNEW = {}   # host -> [start of its last complete read, mode]
 def beat():
     while True: time.sleep(60); print(f"  ... {time.strftime('%H:%M:%SZ', time.gmtime())} {len(raw)} postings kept | reading: " + ", ".join(f"{h} {a}/{b}" for h, (a, b) in sorted(OPEN.items(), key=lambda t: -t[1][1])[:9]), flush=True); save()
 threading.Thread(target=beat, daemon=True).start()
@@ -193,5 +196,7 @@ for u, t in seen.items():
     if t: a = HC.setdefault(urlsplit(u).netloc, [0, 0]); a[0] += 1; a[1] += t >= CUT
 FR = sorted(h for h, (n, f) in HC.items() if n >= 8 and f > n * 0.5 and h in HOSTS); print("sites that refresh most of their dates (check the job number before listing a role): " + (", ".join(f"{h} {HC[h][1]}/{HC[h][0]}" for h in FR) or "none"))
 print(f"re-posted old requisitions left out: {len(RD)} | " + "; ".join(f"{raw[u]['company'][:18]}: {raw[u]['title'][:40]}" for u in list(RD)[:12]))
+with open(HP + ".lock", "w") as lk:   # several runs may be going at once
+    import fcntl; fcntl.flock(lk, fcntl.LOCK_EX); o = json.load(open(HP)) if os.path.exists(HP) else {}; o.update(HNEW); json.dump(o, open(HP + ".tmp", "w")); os.replace(HP + ".tmp", HP)
 save(); print(f"sites {tag}: {len(raw)} postings of the last {DAYS:g} days from {len(HOSTS)} hosts")
 r = subprocess.run([sys.executable, "harvest.py", f"sites_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", "HARVEST_ALL": "1", **os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=400); print((r.stdout + r.stderr)[-3000:])

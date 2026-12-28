@@ -4,7 +4,7 @@ JazzHR's robots.txt (any <company>.applytojob.com) names five job maps at app.ja
 (104,270 addresses, about 7,300 companies on 2026-12-28; the title is in the address, the map has no posting date) and closes only /cb.
 1) the maps are read once a day (JZ_DAY names the copy) and screened offline with harvest.py's ENG / NO / LEVEL / NONUS title rules.
 2) each remaining posting page is opened once (JZ_PAR = 4 workers share one pace of one request per JZ_GAP = 0.5 s: all tenants sit on one server; 410 = closed); its JSON-LD carries datePosted,
-   place, TELECOMMUTE and the text. harvest/jazz_seen.json remembers address -> date, so the next run opens only new addresses.
+   place, TELECOMMUTE and the text; a page without a date counts as posted today when the job map of an earlier day (at most 6 days back) did not have it. harvest/jazz_seen.json remembers address -> date, so the next run opens only new addresses.
 3) harvest.py screens the rows offline (HARVEST_FROM) -> harvest/jazz_<tag>.json.
 Applying: tools/apply_jazzhr.py works only where the form shows no human check (raw row field "check"); the others are Apply Myself.
 The first 401 / 403 / 406 / 429 / 503 ends the run and pauses applytojob.com for an hour in blocks.json."""
@@ -51,6 +51,8 @@ for u in U:
 write(okco, gp); T.sort(key=lambda x: x[0]); st = {"opened": 0, "closed": 0, "old": 0, "undated": 0, "kept": 0}; why = "done"
 print(f"{time.strftime('%H:%M:%SZ', time.gmtime())} {len(U)} addresses | {len(T)} fitting titles to open ({sum(x[0] == 0 for x in T)} leadership)", flush=True)
 LOCK = threading.Lock(); NEXT = [time.time()]; HALT = []
+PM = sorted(f for f in os.listdir(OUTD) if re.match(r"jazz_map_\d{8}\.json$", f) and f < f"jazz_map_{DAY[:8]}.json" and time.time() - os.path.getmtime(f"{OUTD}/{f}") < 6 * 86400)
+PREV = {u.split("/apply/")[1].split("/")[0] for u in json.load(open(f"{OUTD}/{PM[-1]}")) if "/apply/" in u} if PM else set()   # job ids of the newest earlier map (at most 6 days old)
 def one(k):
     _, c, t, u = k
     if HALT or time.time() - T0 > MAXS: return
@@ -69,7 +71,9 @@ def one(k):
             if isinstance(o, dict) and o.get("@type") == "JobPosting": j = o
         q = lambda k: (re.search(rf'"{k}"\s*:\s*"([^"]*)"', b) or [0, ""])[1]   # some tenants' data block is not valid JSON
         d = str(j.get("datePosted") or q("datePosted"))[:10]
-        if not re.match(r"\d{4}-\d\d-\d\d$", d): st["undated"] += 1; seen[u] = 0; UND[u] = [c, t]; return
+        if not re.match(r"\d{4}-\d\d-\d\d$", d):
+            if PREV and u.split("/apply/")[1].split("/")[0] not in PREV: d = time.strftime("%Y-%m-%d", time.gmtime(T0 - 8 * 3600)); st["first seen"] = st.get("first seen", 0) + 1   # no date on the page, but the map of the day before did not have it
+            else: st["undated"] += 1; seen[u] = 0; UND[u] = [c, t]; return
         ts = datetime.datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=datetime.timezone.utc).timestamp(); seen[u] = ts
         if ts < CUT: st["old"] += 1; return
         a = (j.get("jobLocation") or {}); a = (a[0] if isinstance(a, list) and a else a or {}).get("address") or {}
