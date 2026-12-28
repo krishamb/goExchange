@@ -3,7 +3,7 @@
   "t": 1798444979.1077561
  },
  "remotive.com_last": {
-  "at_ts": 1798439679.5568376
+  "at_ts": 1798464410.0645447
  },
  "jobicy.com_last": {
   "at_ts": 1798461062.0455163
@@ -26,7 +26,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798439686.0293102
+  "at_ts": 1798464416.5805533
  },
  "li_last": {
   "t": 1798447576.8393395
@@ -5194,5 +5194,11 @@
  "www.linkup.com": {
   "until": 1801051126.752693,
   "why": "403 on its own sitemap 2026-12-28"
+ },
+ "www.jobcase.com": {
+  "until": 1801055793.8657086,
+  "code": 403,
+  "at": "2026-12-28T13:16:33Z",
+  "note": "job map answered 403 although robots.txt allows it: left alone for 30 days"
  }
 }

@@ -2216,3 +2216,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 Eightfold: 429 at 13:08Z (apply.starbucks.com, 6 s apart, 6th site); all Eightfold sites paused 1 h. 14 more sites are in eightfold_sites.json.
 - Micron: the bot's account from 2026-12-20 is on micron.wd1 (its password was lost with the old machine), so Micron's Workday roles are Apply Myself
   unless Micron's own careers page takes a guest application.
+- 2026-12-28 ~13:40Z (sources): new readers index_map.py (Index Ventures' portfolio, 7,330 jobs, sitemap-jobs.xml) and jobboardly.py
+  (www.aijobs.com and other Jobboardly boards). Index's datePosted is the LAST UPDATE, not the first posting (Via, Check, BrightHire looked
+  new and were from June to October): check the employer's own date first; run it at most weekly. Of its companies only 1 Greenhouse, 5 Ashby and
+  1 Lever board were missing here, all non-US: our board lists are complete for that portfolio. remote3.co re-dates its jobs too and
+  needs a sign-in to apply: use it only to spot employers. GoMining's Enterprise Architect is closed (not on its own Workable list).
+- 2026-12-28 ~13:40Z (filler 2026.12.28.2): a question about past work with AI agents / AI tools is answered from the resume; only questions
+  about THIS application, an interview, a policy, a certification or "are you an AI agent" count as AI-use declarations (core.js AI_USE).
+  Test harness: scratchpad filler/gaps.js (107 common questions) and aiuse.js; 2 of 107 are still open on purpose (what do you know about us;
+  pick your seniority level).
