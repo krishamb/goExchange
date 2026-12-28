@@ -1692,6 +1692,8 @@ _Q_KIN=r"\b(?:family (?:members? )?(?:or|and|/) friends?|friends? (?:or|and|/) f
 _A_HARD=next(v for p_,v in TEXT_RULES if "hardest thing (that )?you" in p_)   # the saved answer to 'hardest technical problem'
 _A_FIT=next(v for p_,v in TEXT_RULES if "relevant experience for this role" in p_)   # '25+ years building and leading ...'
 _Q_YEARSPLUS=r"\bhow many years\b.{0,120}\b(?:please|also|and)\b.{0,30}\b(?:detail|describe|explain|elaborate|summari[sz]e)\b|\bshare (?:any )?(?:additional|other|further) (?:experience|qualifications?|skills)\b"
+_Q_CONTING=r"\boffers?\b.{0,40}\bcontingent\b.{0,90}\b(background|references?)\b"   # Porter (Lever, 2026-12-28): "Are you comfortable with this format?" as a required text box
+_Q_COMPLETE=r"^\W*did you (completely |fully )?answer (all|every one)( of)?( the)? questions?\b"   # Porter: the filler never sends a form with an open required question
 FRONT_TEXT=[
  (_Q_REPORTS, "8 engineers today, for a banking and finance client. Before that: a team of 15+ at Hyperion AI (2023-2026), 75+ engineers, managers and partners at Yahoo Finance, and a 50+ organization at JPMorgan Chase."),
  (_Q_LINK, P.get("github") or "https://github.com/krishamb"),
@@ -1703,10 +1705,13 @@ FRONT_TEXT=[
  (_Q_PRIO, "I start from the outcome the customer or the business needs, rank the work by impact, risk and effort, and make the trade-offs explicit so everyone sees what moves and what waits. As Chief Architect at Yahoo Finance I aligned product, design, legal, security and compliance on one phased migration plan with agreed cutover and rollback points, which settled priorities before the teams started. At Hyperion AI measurements decided: a change to a model, prompt or tool went ahead only when it held up on the same evaluation scorecard."),
  (_Q_LAUNCH, "The largest was Yahoo Finance's move from bare metal to AWS, where I was Chief Architect for quotes, charts, portfolios, screeners and research: about 40M daily and 150M monthly users, quote streaming at about 5 ms, delivered in phases with agreed cutover and rollback steps. From zero, I built Hyperion AI's agentic platform as CTO and technical co-founder: MCP clients and 3 servers with 9 tools, a plan-validate-dispatch-replan loop with approval-gated actions, and an evaluation platform that compares models on the same versioned workloads."),
  (_Q_UNI, "University of Madras"),
+ (_Q_CONTING, "Yes, I am comfortable with a background check and with completed references."),
+ (_Q_COMPLETE, "Yes"),
  (_Q_YEARSPLUS, _A_FIT),
  (_YQ+r"(?=.*\bazure\b)", ""),
 ]+[(_YQ+r"(?=.*(?:"+_r+r"))", "" if _n is None else str(_n)) for _r,_n in YEARS_OF]
 FRONT_CHOICE=[
+ (_Q_COMPLETE, ["Yes","yes"]),
  (_YQ+r"(?=.*\bazure\b)", ["__ASK__"]),
  (_Q_KIN, ["No","no","None"]),
  (r"^(?:what|which)\b.{0,30}\b(?:stages?|sizes?|types?) (?:of )?(?:compan\w*|start-?ups?|organi[sz]ations?)\b.{0,40}\b(?:work\w*|experience)\b", ["__MULTI__","All of the above","Early stage","Early-stage","Early-stage startup","Startup","Public","Public company","Enterprise","Large enterprise","Fortune 500"]),
