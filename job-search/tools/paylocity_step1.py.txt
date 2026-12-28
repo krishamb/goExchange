@@ -4,7 +4,9 @@
 RESUME = "main"
 F = {"main": "Ambarish_Krishnamurthy_Resume.pdf", "exec": "Ambarish_Krishnamurthy_Executive_Resume.pdf"}[RESUME]
 import os, datetime
-async with pg.expect_file_chooser(timeout=15000) as fc: await pg.get_by_role("button", name="Select Resume to Upload").click()
+dlg = pg.locator(".modal-dialog")
+up = dlg.get_by_text("Upload Resume", exact=True).last if (await dlg.count() and await dlg.first.is_visible()) else pg.get_by_role("button", name="Select Resume to Upload")
+async with pg.expect_file_chooser(timeout=15000) as fc: await up.click()
 await (await fc.value).set_files(os.path.join(os.environ.get("JOBS_DIR", "/tmp/claude-0/s/909031606041/scratchpad/f"), F)); await pg.wait_for_timeout(13000)
 for k in range(14):
     b = pg.get_by_role("button", name="Delete This Work History"); n = await b.count()
@@ -17,7 +19,7 @@ async def combo(i, val):
     if await o.count(): await o.first.click()
     else: await pg.keyboard.press("Escape")
     await pg.wait_for_timeout(300)
-await combo("info.smsOptedIn", "No"); await combo("info.haveYouWorkedWithUsBefore", "No"); await combo("workHistory.mayWeContactSupervisor.0", "No"); await combo("educationHistory.degreeId.0", "Bachelor")
+await combo("info.smsOptedIn", "No"); await combo("info.haveYouWorkedWithUsBefore", "No"); await combo("info.haveYouAppliedWithUsBefore", "No"); await combo("workHistory.mayWeContactSupervisor.0", "No"); await combo("educationHistory.degreeId.0", "Bachelor")
 async def put(i, v):
     e = pg.locator(f'[id="{i}"], [name="{i}"]').first
     if await e.count(): await e.fill(v); await e.press("Tab")
@@ -25,6 +27,7 @@ await put("info.email", P["email"]); await put("public-site-address-address-1", 
 await pg.locator('input[type="date"][id="info.dateAvailableToStart"]').first.fill((datetime.date.today() + datetime.timedelta(days=14)).isoformat())
 r = pg.locator('input[type="radio"][name="info.howDidYouHearAboutUs"]')
 if await r.count(): await r.first.check(force=True)
-if "HYPERION" in (await pg.locator('[name="workHistory.companyName.0"]').first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
+wh = pg.locator('[name="workHistory.companyName.0"]')
+if await wh.count() and "HYPERION" in (await wh.first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
 out(await pg.evaluate("""() => ['info.firstName','info.lastName','info.dateAvailableToStart','public-site-address-city','workHistory.companyName.0','txt-workHistory-startDate-0','txt-workHistory-endDate-0'].map(n => n + ' = ' + ((document.getElementById(n) || document.getElementsByName(n)[0] || {}).value))"""))
 await shot("step1"); await pg.locator("#btn-submit").click(); await pg.wait_for_timeout(6000); await show(5000, 80); await shot("step2")

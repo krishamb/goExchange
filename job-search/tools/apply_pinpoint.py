@@ -780,8 +780,9 @@ FIELDS_JS = r"""()=>{
      if(c.tagName==='SELECT'){ kind='nselect'; [...c.options].forEach(o=>{ if(o.value!=='') opts.push(clean(o.text)); }); val=(c.selectedIndex>=0&&c.value!=='')?clean(c.options[c.selectedIndex].text):''; }
      else if(c.tagName==='TEXTAREA'){ kind='textarea'; val=c.value; }
      else if(c.getAttribute('role')==='combobox'&&c.closest('.react-select, [class*="-container"]')){ kind='select';
-       const lr=c.closest('.react-select, [class*="-container"]').querySelector('[id$="-live-region"]'); rsid=lr?lr.id.replace(/-live-region$/,''):'';
-       const sv=c.closest('.react-select, [class*="-container"]').querySelector('[class*="single-value"],[class*="singleValue"]'); val=sv?clean(sv.innerText):''; }
+       let box=c.closest('.react-select, [class*="-container"]'); for(let e=box,i=0;e&&i<6;e=e.parentElement,i++){ if(e.querySelector('[id$="-live-region"]')){ box=e; break; } }   // __input-container / __value-container sit inside the box (Flatirons, 2026-12-28)
+       const lr=box.querySelector('[id$="-live-region"]'); rsid=lr?lr.id.replace(/-live-region$/,''):'';
+       const sv=box.querySelector('[class*="single-value"],[class*="singleValue"]'); val=sv?clean(sv.innerText):''; }
      else if(itype==='file'){ kind='file'; }
      else if(itype==='checkbox'){ kind='checkbox'; opts=[label]; val=c.checked?label:''; }
      else { kind=itype==='tel'?'tel':itype==='date'?'date':itype==='number'?'number':'text'; val=c.value; if(c.readOnly||c.disabled) kind='readonly'; }
@@ -844,8 +845,10 @@ async def rselect_options(page, f):
         opts = await page.evaluate(RS_OPTS_JS, p)
         if opts: return opts
         try:
-            if attempt == 0:
-                await inp.scroll_into_view_if_needed(timeout=3000); await inp.click(timeout=3000)
+            if attempt == 0:   # the visible box: the input inside it is 1-2 px wide, and Country / State share its id with a hidden <select> (Flatirons, 2026-12-28)
+                box = page.locator(f'[id="{p}-live-region"]').locator('xpath=..').locator('[class*="control"]').first
+                if not await box.count(): box = inp
+                await box.scroll_into_view_if_needed(timeout=3000); await box.click(timeout=3000)
             else:
                 await inp.focus(); await page.keyboard.press("ArrowDown")   # opens the list; never Enter
         except Exception: pass

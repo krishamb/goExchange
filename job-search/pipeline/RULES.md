@@ -2156,3 +2156,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Simplify (simplify.jobs) is left out: its search service needs a key that is not ours to use.
 - Eightfold: some employers take a one-page application without an account at /careers/apply?pid=<id>. A form that REQUIRES consent to text messages
   (Tailored Brands) goes to Apply Myself: the applicant wants email only.
+- 2026-12-28: Lumen's careers site (Eightfold with sign-in) asks for a phone code after the emailed one: Apply Myself. Guest one-page Eightfold forms have no sign-in.
+- 2026-12-28 ~09:45Z: Pinpoint forms (`<company>.pinpointhq.com/.../applications/new`): the bot now reads dropdowns whose id sits on an outer
+  container (Flatirons Solutions, submitted 09:42Z). Essay questions ("tell us about...", "describe a time...") no longer match the LinkedIn / degree
+  rules in tools/apply.py. Teal helpers live in tools/: tlnext.sh (screen what is saved), tlreq.py (read), tladd.py (add rows), tlout.py (note roles left out),
+  verify_posting.py (the employer's own date, place, pay). careers.westinghousenuclear.com (SuccessFactors) closes its apply path to automated tools.
