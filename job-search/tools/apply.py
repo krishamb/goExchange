@@ -2437,7 +2437,8 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                 # the modal often carries the employer's own required questions: fall through to the generic filler below
             if ats=="greenhouse":
                 m=re.search(r"greenhouse\.io/([^/]+)/jobs/(\d+)",url)
-                if m: url=f"https://job-boards.greenhouse.io/embed/job_app?for={m.group(1)}&token={m.group(2)}"
+                _ghh="job-boards.eu.greenhouse.io" if ".eu.greenhouse.io" in url else "job-boards.greenhouse.io"   # 2026-12-28: European accounts live on their own host
+                if m: url=f"https://{_ghh}/embed/job_app?for={m.group(1)}&token={m.group(2)}"
                 elif re.search(r"gh_jid=(\d+)",url) and company:   # company site hosting a Greenhouse job (nuro.ai/careersitem?gh_jid=...): the board is the company slug
                     board=re.sub(r"[^a-z0-9]","",company.lower()); token=re.search(r"gh_jid=(\d+)",url).group(1)
                     url=f"https://job-boards.greenhouse.io/embed/job_app?for={board}&token={token}"

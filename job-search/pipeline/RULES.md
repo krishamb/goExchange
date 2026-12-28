@@ -2076,3 +2076,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 Greenhouse round h1227d (03:38Z, from board 1044): 20 priority boards + 27 others = 47 boards, 1,826 postings,
   kept 0 (1,758 older than 7 days, 56 title, 11 non-US); boards-api answered 429 at 03:48:40Z (paused 1 h).
   Next round h1227e from board 1072 after 07:49:40Z (send_later at 07:50Z, 11:50 PM PT).
+- 2026-12-28 ~07:00Z (ops, night push):
+  * workday.py has a newest-first mode (WD_NEWEST=1): it pages through a tenant's newest postings (WD_PAGES, 12 pages = 240 jobs)
+    instead of running search phrases; one pass over 132 tenants took ~25 min without a refusal. 162 more tenants found by an agent
+    are in wd_tenants.json ("added": "2026-12-28"). A 429 from any tenant still pauses all of Workday for 1 h.
+  * European Greenhouse accounts live on job-boards.eu.greenhouse.io (their API host is unreachable from here; the public pages work
+    and robots.txt allows them): gh_eu.py <tag> 7 [tokens] reads them, tokens in gh_eu_boards.json. tools/apply.py opens such
+    postings on the European host. First sweep of 26 boards: 74 postings in the window, 0 fits.
+  * New guest forms that a bot can send (no account, no human check): Teamtailor (tools/apply_teamtailor.py, dry run by default),
+    Tally forms and Getro boards whose job says applicationMethod "on_job_board" (first ones sent tonight).
+  * Check every rebuilt private file against the resume before a bot uses it: the rebuilt profile had picked up "Page 1 of 4" as part
+    of the name; a dry-run picture showed it before anything was sent.

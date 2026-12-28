@@ -81731,7 +81731,9 @@
   "note": "Posted 2026-12-23 (employer site); Remote (US); not stated. Jobicy feed (hourly 1223v), posted 2026-12-23, remote US; no employer link found. New company (0 prior). Source: hourly 1223v.",
   "id": "ae2d49e9d66a",
   "added": "2026-12-24T01:39:21Z",
-  "sent": []
+  "sent": [],
+  "dropped": "older than 7 days: published 2026-11-18 on Vesta's own Ashby board (Jobicy re-dated it)",
+  "dropped_at": "2026-12-28T06:44:24Z"
  },
  {
   "route": "apply_myself",
@@ -82070,7 +82072,9 @@
   "note": "Posted 2026-12-23 (company site); onsite, San Carlos, CA (on-site); pay not stated. Posted 2026-12-23 (estimated from the Greenhouse job id; Getro first listed it 2026-12-26 on Engine Ventures' board). Cypherbio (cypherbio.ai): ~7-person startup mapping cell-cell interactions with integrated experimental + computational platforms for new therapeutics; Head of Engineering (director level), on-site San Carlos (Bay Area); pay and years not stated. The company embeds a Greenhouse form whose board name is not public, so the bot cannot apply: open the link and apply on cypherbio.ai (executive resume). New company (0 prior). Source: vc lane 20261226d. Source: vc lane 20261226d.",
   "id": "a3a688b26934",
   "added": "2026-12-26T19:20:26Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: Greenhouse says the job board is no longer active and the company link opens an unrelated home page (checked 2026-12-28)",
+  "dropped_at": "2026-12-28T06:44:24Z"
  },
  {
   "route": "apply_myself",
@@ -82082,7 +82086,9 @@
   "note": "Posting date not shown (employer site); location as posted; pay not stated. Posted 2026-12-26 (Jobicy). Remote (US); $170K\u2013$180K. Payments company. Requires some experience in each of: C# / .NET Core, SQL Server and Oracle, SQL and NoSQL design, SSIS / Informatica / Talend, Business Objects / QlikView / SSRS, Smartsheet, Jira / Confluence, Git / SVN; your resumes show few of these (it reads like a labor-certification ad with a fixed skill list). Apply from Jobicy's Apply link or Convera's careers site (search REF# ME0826). One earlier Convera application (Sep 30). Source: hourly 1226hp (Jobicy).",
   "id": "0dff00a27082",
   "added": "2026-12-26T22:39:21Z",
-  "sent": []
+  "sent": [],
+  "dropped": "older than 7 days: published 2026-09-28 on Convera's own Greenhouse board (Jobicy re-dated it); fixed .NET / SSIS skill list",
+  "dropped_at": "2026-12-28T06:44:24Z"
  },
  {
   "route": "apply_myself",
