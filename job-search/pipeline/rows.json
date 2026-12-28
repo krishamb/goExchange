@@ -82974,5 +82974,31 @@
   "id": "350fa9162e78",
   "added": "2026-12-28T17:07:42Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "DaVita",
+  "title": "Sr Director, Enterprise Architecture (IT)",
+  "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1",
+  "apply_url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1/apply",
+  "note": "Posted 2026-12-21 (workday); Remote, Remote, US; $148,000 - $234,000. Posted 2026-12-21 (date in the posting, via RemoteSource); remote US; $148,000-$234,000. Leads DaVita's enterprise architecture program: reference architecture, governance, AI and agentic modernization, community of practice of solution architects. 15+ years IT, 10+ in senior leadership; healthcare IT preferred. Up to 25% travel. No earlier DaVita mail in Gmail. Source: RemoteSource Dec 28.",
+  "id": "468e0663098e",
+  "added": "2026-12-28T17:22:18Z",
+  "sent": [],
+  "dropped": "closed: DaVita's own career site answers 410 (checked 2026-12-28 17:27Z)",
+  "dropped_at": "2026-12-28T17:27:47Z"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Resend",
+  "title": "Data Engineer",
+  "url": "https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b",
+  "apply_url": "https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b/application",
+  "note": "Posted 2026-12-21 (ashby); Remote, Remote, Americas; $160,000 - $200,000. Posted 2026-12-21 (ashby); remote, Americas time zones; $160,000-$200,000. Plans and builds the data platform behind an e-mail API used by 6 million developers: ingestion, orchestration, real-time analytics, self-serve data for people and AI tools. Source: Resend, pay in the text, Dec 28.",
+  "id": "448a41bad85e",
+  "added": "2026-12-28T17:33:55Z",
+  "sent": []
  }
 ]

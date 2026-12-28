@@ -5164,10 +5164,9 @@
   "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "data.commoncrawl.org": {
-  "until": 1798479213.0,
+  "until": 1798482910.8249104,
   "code": 403,
-  "at": "2026-12-28T16:33:33Z",
-  "note": "one 403 while reading index blocks"
+  "at": "2026-12-28T17:35:10Z"
  },
  "job-boards.eu.greenhouse.io": {
   "until": 1798452808.099872,
@@ -5379,5 +5378,59 @@
   "code": 403,
   "at": "2026-12-28T16:37:57Z",
   "note": "sites.py"
+ },
+ "www.moaijobs.com": {
+  "until": 1801071507.6223426,
+  "code": 403,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "job pages refuse automated reads"
+ },
+ "www.cppjobs.com": {
+  "until": 1801071507.6223426,
+  "code": 403,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refuses automated reads"
+ },
+ "rustjobs.dev": {
+  "until": 1801071507.6223426,
+  "code": 429,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refused the first read"
+ },
+ "golang.cafe": {
+  "until": 1801071507.6223426,
+  "code": 429,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refused the first read"
+ },
+ "foorilla.com": {
+  "until": 1801071507.6223426,
+  "code": 403,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refuses automated reads"
+ },
+ "www.repvue.com": {
+  "until": 1801071507.6223426,
+  "code": 429,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refused the first read"
+ },
+ "jobs.acm.org": {
+  "until": 1801071507.6223426,
+  "code": 403,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refuses automated reads"
+ },
+ "www.jobtrak.com": {
+  "until": 1801071507.6223426,
+  "code": 403,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "refuses automated reads"
+ },
+ "jobs.thisweekinfintech.com": {
+  "until": 1801071507.6223426,
+  "code": 404,
+  "at": "2026-12-28T17:38:27Z",
+  "why": "Getro search answers 404"
  }
 }

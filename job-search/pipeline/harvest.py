@@ -126,10 +126,20 @@ def pay_max(s):
     return max(v) if v else None
 
 def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+# 2026-12-28: many Ashby / Lever / Greenhouse postings state the pay only in the text ("Comp: $160,000 - $200,000 USD"); without it an unleveled role
+# at $200K+ read as "no seniority" and a role under the pay floor slipped through. jd_pay returns the widest stated yearly range as "$a - $b", or "".
+_JDP = re.compile(r"(?:USD|US|U\.S\.)?\s?\$\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?:\.\d)?\s?[kK]|\d{5,6})(?:\.00)?(?:\s?/?\s?(?:USD|yr|year|annually|per year|base))?\s*(?:-|\u2013|\u2014|\u2212|to|and|through|up to)\s*(?:USD\s?)?\$?\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?:\.\d)?\s?[kK]|\d{5,6})\b(?!\s*(?:million|billion|[mMbB]\b|users|customers|employees|hour|/\s?h))", re.I)
+def jd_pay(t):
+    def n(a): a = a.replace(",", "").replace(" ", ""); return float(a[:-1]) * 1000 if a[-1] in "kK" else float(a)
+    R = []
+    for a, b in _JDP.findall(txt(html.unescape(t or ""))):
+        lo, hi = n(a), n(b)
+        if 40000 <= lo <= hi <= 1500000 and hi <= 5 * lo: R.append((lo, hi))
+    return f"${min(r[0] for r in R):,.0f} - ${max(r[1] for r in R):,.0f}" if R else ""
 # 2026-12-20 (vc lane): descriptions are cut at 6,000 characters, so a work mode or years line further down was lost - DataSnipper's
 # "Hybrid mode of work (at least 3 days onsite in our New York City office)" sat at character 6,946 and the role read as on-site.
 # jdcut keeps the first 6,000 characters plus every later sentence that names a work mode or years of experience (capped at 2,000).
-_JD_KEEP = re.compile(r"[^.;!?]{0,200}\b(?:hybrid|remote|on[- ]?site|in[- ](?:the[- ])?office|in[- ]person|days? (?:a|per|each) week|work from|relocat\w*|\d+\+?\s*(?:or more |plus )?years)\b[^.;!?]{0,200}", re.I)
+_JD_KEEP = re.compile(r"[^.;!?]{0,200}\b(?:hybrid|remote|on[- ]?site|in[- ](?:the[- ])?office|in[- ]person|days? (?:a|per|each) week|work from|relocat\w*|\d+\+?\s*(?:or more |plus )?years)\b[^.;!?]{0,200}|[^.;!?]{0,80}\$\s?\d{2,3}(?:,\d{3}|\s?k\b)[^.;!?]{0,120}", re.I)   # 2026-12-28: + pay sentences
 def jdcut(t, n=6000):
     t = t or ""
     if len(t) <= n: return t
@@ -362,6 +372,9 @@ for j in jobs:
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
     if not ENG.search(t) or NO_hit(t): W("title"); continue
+    if not pay_max(j.get("pay")):   # 2026-12-28: pay stated only in the text
+        _jp = jd_pay(j.get("jd"))
+        if _jp: j["pay"] = _jp; j["pay_src"] = "text"
     pass   # 2026-12-14 applicant: "There are so many Member of technical staff position in SF Hybrid, Do not leave any of them": MTS titles are IN (were dropped here since 2026-12-03)   # 2026-12-09: "Head of Technical Staff" (Inco AI) is leadership   # "Technical Staff: ..." reads as a staff level otherwise (2026-12-03)
     unlev = not LEVEL.search(t)
     if unlev and (not UNLEV or JUNIOR.search(t)): W("title"); continue

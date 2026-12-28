@@ -2280,3 +2280,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     in their own maps. Two Sigma: careers.twosigma.com/careers/OpenRoles (no dates; date it with eFinancialCareers ids).
   - eFinancialCareers ids by day (median): Dec 13 25079970, Dec 18 25093847, Dec 21 25103275, Dec 23 25108803, Dec 25 25115042, Dec 28 25120550.
   - www.governmentjobs.com search (sort=date) works; Bay Area + New York had nothing new. Paycom, Taleo: nothing usable.
+
+### 2026-12-28 ~17:40Z: pay in the text, faster gates, HiBob, one announcement rule
+- **Pay in the text.** harvest.py judged pay only from the pay field; many Ashby / Lever / Greenhouse postings state it only in the text (Resend: "Comp: $160,000 - $200,000 USD").
+  `jd_pay()` now takes the widest yearly range from the text when the field is empty ("pay_src": "text"), and `_JD_KEEP` keeps pay sentences beyond the 6,000-character cut.
+  All of today's saved raw files were screened again: 1 fit came back (Resend Data Engineer), the rest were hardware, federal, too low or already applied to.
+- **gates.py**: a second pattern named `_SUFFIX` had silently weakened `key()` ("Aptos Labs" no longer matched "Aptos"); renamed `_LEGAL`. norm / key / name_variants are cached (10x faster), same answers.
+  ALIAS: Fidelity Information Services = FIS, Prog Leasing = Progressive Leasing.
+- **Announce a role only after** the employer's own page shows it open (DaVita's was closed), its true posting day is read, sfdate has checked the job number, and the ledger shows no earlier application.
+- **HiBob** (`<company>.careers.hibob.com`): hibob.py; one request per employer to the list the page itself loads. No robots.txt.
+- Common Crawl's index server (data.commoncrawl.org) refuses after one or two blocks: ccblocks.py now stops at the first refusal and pauses it for an hour.
+- Voluntary "diverse candidate" / LGBTQ+ questions: the decline wording "Prefer not to disclose" / "Decline to Answer" is known to tools/apply.py now (Ares).

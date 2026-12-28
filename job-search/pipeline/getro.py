@@ -24,7 +24,7 @@ VC_ADDED = ["jobs.sapphireventures.com", "jobs.lererhippeau.com", "jobs.madrona.
             "jobs.nextview.vc", "jobs.basisset.com", "jobs.alleycorp.com", "jobs.summitpartners.com", "jobs.scalevp.com", "jobs.foundry.vc",
             "jobs.g2vp.com", "jobs.fprimecapital.com", "jobs.stripes.co", "jobs.oakhcft.com", "jobs.capitalfactory.com", "jobs.jumpcrypto.com",
             "jobs.nfx.com", "jobs.underscore.vc", "jobs.glasswing.vc", "jobs.ironspring.com", "jobs.lightbank.com", "jobs.trinityventures.com",
-            "jobs.uncorkcapital.com", "jobs.signalfire.com"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
+            "jobs.uncorkcapital.com", "jobs.signalfire.com", "jobs.battery.com"]   # Getro boards found 2026-11-29 (the old pipeline never read them)
 try: VC_EXTRA = json.load(open(os.path.join(HERE, "getro_boards_extra.json")))   # 76 boards found by the VC-board agent 2026-11-30
 except Exception: VC_EXTRA = []
 VC_ADDED = VC_ADDED + [b for b in VC_EXTRA if b not in VC_ADDED]   # exempt from the old-pipeline cutoff, like VC_ADDED
