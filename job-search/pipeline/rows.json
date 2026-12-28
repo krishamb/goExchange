@@ -77675,7 +77675,8 @@
   "note": "Posted 2026-12-21 (ashby); remote, Remote - United States; not stated. Hourly sweep 12-21: leads Vultr's forward-deployed engineers (AI cloud); remote US. Source: hourly 1221q.",
   "id": "7979e356dfa2",
   "added": "2026-12-21T17:01:35Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: no longer on the company's ashby board (2026-12-28T06:31:11Z check against the 05:34Z sweep)"
  },
  {
   "route": "bot_hold",
@@ -77776,7 +77777,8 @@
   "note": "Posted 2026-12-21 (ashby); on-site, San Francisco, CA (on-site); $225K \u2013 $450K. Hourly sweep 12-21: enterprise AI agents inside SAP environments (finance / operations workflows); SF on-site. Source: hourly 1221s.",
   "id": "b298e2ee46e5",
   "added": "2026-12-21T19:01:21Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: no longer on the company's ashby board (2026-12-28T06:31:11Z check against the 05:34Z sweep)"
  },
  {
   "route": "one_click",
@@ -77788,7 +77790,8 @@
   "note": "Posted 2026-12-21 (ashby); on-site, San Francisco, CA (on-site); $200K \u2013 $375K. Hourly sweep 12-21: builds and launches enterprise AI agents in customers' SAP environments; SF on-site. Source: hourly 1221s.",
   "id": "3dabe7ea628e",
   "added": "2026-12-21T19:01:21Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: no longer on the company's ashby board (2026-12-28T06:31:11Z check against the 05:34Z sweep)"
  },
  {
   "route": "one_click",
@@ -78414,7 +78417,8 @@
   "note": "Posted 2026-12-21 (ashby); onsite, San Francisco, CA; $221,187 base. Posted 2026-12-21 (Ashby). AI infrastructure (GPUaaS): LLM serving, distributed ML, GPU cluster orchestration. Unleveled; asks B.S. + 5 years (Bay Area rule: 5+ years or >= $180K, both met). Exact salary + mail-in instructions suggest a labor-certification posting; real role, may be filled internally. Source: hourly 1221u. Source: hourly 1221u.",
   "id": "145269a4fe93",
   "added": "2026-12-21T21:04:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: no longer on the company's ashby board (2026-12-28T06:31:11Z check against the 05:34Z sweep)"
  },
  {
   "route": "one_click",
@@ -80988,7 +80992,8 @@
   "note": "Posted 2026-12-22 (lever); location as posted; $142000 - $198667.  Source: hourly 1223l (Lever): Coupa Lead SWE, remote Bay Area.",
   "id": "9a4c8d211c8f",
   "added": "2026-12-23T16:19:56Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: no longer on the company's lever board (2026-12-28T06:31:11Z check against the 05:34Z sweep)"
  },
  {
   "route": "one_click",

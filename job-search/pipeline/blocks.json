@@ -3,7 +3,7 @@
   "t": 1798429720.1308608
  },
  "remotive.com_last": {
-  "at_ts": 1798418068.126575
+  "at_ts": 1798439679.5568376
  },
  "jobicy.com_last": {
   "at_ts": 1798436037.5378222
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798418083.9534748
+  "at_ts": 1798439686.0293102
  },
  "li_last": {
   "t": 1798361040.958103
@@ -39,10 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798402325.6215153,
+  "until": 1798443289.4337914,
   "code": 403,
-  "at": "2026-12-27T19:12:05Z",
-  "note": "leadership lane 20261227d (ff.py): 403 on https://himalayas.app/companies/constellation-payments/jobs/director-of-engineering-3022056536 (one-hour pause)"
+  "at": "2026-12-28T06:34:49Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
