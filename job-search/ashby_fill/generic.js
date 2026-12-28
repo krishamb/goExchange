@@ -501,7 +501,7 @@ function textAnswer(el, q, req, rep) {
   const isArea = el.tagName === 'TEXTAREA';
   const k = !isArea ? labelKey(q) : '';
   if (k) { const v = profileValue(k); if (v) return v; if (/^(email|phone|street|zip)$/.test(k)) { rep.setup = true; return null; } }
-  if (L.AI_TEXT.test(q)) { const v = pickText(q); if (v && L.AI_YES.test(v)) return v; rep.ask.push(q); return null; }
+  if (L.AI_USE.test(q)) { const v = pickText(q); if (v && L.AI_YES.test(v)) return v; rep.ask.push(q); return null; }
   if (!req && OPTIONAL_FLUFF.test(q)) return null;
   if (officeAsk(q, rep)) return null;
   if (/^\s*if you (selected|chose|answered|picked)\s*['"“‘]?other\b/i.test(q)) return 'N/A';

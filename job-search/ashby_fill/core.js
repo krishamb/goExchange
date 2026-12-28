@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-28.1';
+const VERSION = '2026-12-28.2';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -332,6 +332,12 @@ async function attach(input, f, entry) {
 
 // ---------------- answering one question ----------------
 const AI_TEXT = /ai policy|use of ai|ai assistance|ai tools? (in|during)|without (the use of )?ai|ai agent|are you an ai|automated (agent|applicant|submission)|(did|have) you use(d)? (any )?ai|(prepared|submitted|written|generated|completed).{0,40}\b(ai|artificial intelligence)\b/i;
+// "Tell us about your experience building AI agents" asks about the applicant's work, not about how this form was filled in, so the
+// normal rules answer it (2026-12-28: "ai agent" / "use of ai" alone had sent every such question to "For you" and stopped the run).
+// Anything that names this application, an interview, a policy, a certification or "are you an AI agent" stays with AI_TEXT.
+const AI_WORK = /\b(?:experiences?|buil[dt]|building|develop(?:ed|ing)?|design(?:ed|ing)?|shipp?(?:ed|ing)?|deploy(?:ed|ing|ment)?|work(?:ed|ing)? (?:with|on)|led|scal(?:ed|ing)|architect(?:ed|ing)?|projects?|production|evaluat(?:e|ed|ing)|orchestrat\w*|workflows?|day[- ]to[- ]day|daily|coding|engineering)\b/i;
+const AI_FORM = /\b(?:applications?|apply|applying|applicants?|submission|submit(?:ted|ting)?|submitting|this form|interviews?|assessments?|take[- ]home|hiring|recruit\w*|polic(?:y|ies)|certif\w*|attest\w*|confirm|acknowledge|agree|on (?:my|your) behalf|respond yes|instructions?|cover letter|resume|answers?|responses?)\b|\b(?:are|if) you(?:['’]re| are)? (?:an?|any) (?:ai|llm|bot|automated)\b/i;
+const AI_USE = { test: q => AI_TEXT.test(q) && !(AI_WORK.test(q) && !AI_FORM.test(q)) };
 const AI_YES = /^Yes\. I used AI tools/;   // the applicant's own AI-use disclosure (TEXT_RULES); nothing else answers an AI question
 // Open "why / tell me / describe" questions in their many wordings (applicant 2026-12-13: "fill up any Why questions in the box
 // ... Why this job, Tell me about, Describe"; Filevine asked "In 2-3 sentences, why does this specific role at Filevine interest
@@ -347,7 +353,7 @@ function normQ(q) {
 }
 const WHY_NOT = /\b(?:leav(?:e|ing)|left|quit|resign|laid off|let go|terminat|fired|gaps?|salary|compensation|pay|visa|sponsor|relocat|commut|why not)\b/i;
 const WHY_Q = /^why\b|\bwhy\b.{0,80}\b(?:interest|excit|appeal|attract|draw|want|apply|join|work (?:at|for|with|here)|this (?:role|position|job|opportunit|team|company))|\bwhat (?:about|excites|interests|attracts|draws|appeals to|motivates|inspires)\b.{0,60}\b(?:you|role|position|company|team|opportunit|mission|product)|\bwhat (?:makes|made|led|drew|draws|attracted|attracts|brought|brings) you\b.{0,40}\b(?:apply|interest|excit|want|join|consider|here|us|this)|\b(?:interest|excite|appeal)s? you (?:about|in|most|the most)\b|\breasons? (?:for|why) (?:you(?:'re| are) )?(?:apply|interest)|\bmotivat\w* (?:you )?to (?:apply|join)|\bdrawn to\b/i;
-const BRING_Q = /\bwhat (?:would|will|do|can) you (?:bring|contribute|add)\b|\bwhy (?:should|would) we hire\b|\bmakes? you (?:a |an )?(?:good|great|strong|ideal|right|qualified) (?:fit|candidate|match)\b|\bqualif(?:y|ies|ied) you\b|\bhow (?:does|do|will|would) your (?:experience|background|skills) (?:fit|match|align|prepare|make)\b/i;
+const BRING_Q = /\bwhat (?:would|will|do|can) you (?:bring|contribute|add)\b|\bwhy (?:should|would) we hire\b|\bmakes? you (?:a |an )?(?:good|great|strong|ideal|right|qualified) (?:fit|candidate|match)\b|\bqualif(?:y|ies|ied) you\b|\bwhat (?:makes|sets) you (?:exceptional|unique|stand out|apart|different)\b|\bhow (?:does|do|will|would) your (?:experience|background|skills) (?:fit|match|align|prepare|make)\b/i;
 function openAnswer(q) {
   const qn = normQ(q); if (!qn) return null;
   let v = qn !== q ? pick(qn, 'text') : null;
@@ -377,7 +383,7 @@ async function answerText(e, q, input, rep) {
   else if (SITE === 'lever' && /^urls\[linked/i.test(nm)) v = P.linkedin;
   else if (SITE === 'lever' && /^urls\[git/i.test(nm)) v = P.github;
   else if (SITE === 'lever' && /^urls\[/i.test(nm)) { if (!isRequired(e)) return !!cur.trim(); v = P.linkedin; }
-  else if (AI_TEXT.test(q)) { v = pick(q, 'text'); if (!(typeof v === 'string' && AI_YES.test(v))) { rep.ask.push(q); return false; } }
+  else if (AI_USE.test(q)) { v = pick(q, 'text'); if (!(typeof v === 'string' && AI_YES.test(v))) { rep.ask.push(q); return false; } }
   else if (!isRequired(e) && /^middle name|pronunciation|favou?rite|like (most|best) about|fun fact|hobb(y|ies)|nickname|^\s*if\s*[\'"“‘]?other\b|^\s*if you (selected|chose|answered|picked)\s*[\'"“‘]?(other|yes)\b|something you built with/i.test(q)) return !!cur.trim();
   else if (/^\s*if you (selected|chose|answered|picked)\s*[\'"“‘]?other\b/i.test(q)) v = 'N/A';
   else {
@@ -1282,7 +1288,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail
