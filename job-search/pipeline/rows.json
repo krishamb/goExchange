@@ -83182,5 +83182,41 @@
   "id": "269e86ac9863",
   "added": "2026-12-28T21:58:12Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "GC AI",
+  "title": "Member of Technical Staff, Applied Research",
+  "url": "https://jobs.ashbyhq.com/gc-ai/82203ed9-9928-48f3-bac7-b61e682e8768",
+  "apply_url": "https://jobs.ashbyhq.com/gc-ai/82203ed9-9928-48f3-bac7-b61e682e8768/application",
+  "note": "Posted 2026-12-28 (ashby); remote, Remote - United States; $147K \u2013 $476K. Posted 2026-12-28 (Ashby); remote US; $147K-$476K. Evals, benchmarks and post-training for legal AI agents; Hyperion's evaluation work fits. San Mateo company. Source: hourly sweep 1228r.",
+  "id": "5583d7710c66",
+  "added": "2026-12-28T23:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Porter",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26",
+  "apply_url": "https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26/apply",
+  "note": "Posted 2026-12-28 (lever); remote, Remote, US; pay not stated. Posted 2026-12-28 (Lever); remote US; pay not stated. Healthcare data platform: Python/Spark/AWS, 8+ years. Source: hourly sweep 1228r.",
+  "id": "70e263e5df2e",
+  "added": "2026-12-28T23:21:19Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Northwoods",
+  "title": "Senior Product Manager",
+  "url": "https://teamnorthwoods.bamboohr.com/careers/235",
+  "apply_url": "https://teamnorthwoods.bamboohr.com/careers/235",
+  "note": "Posted 2026-12-28 (other); remote, Remote, United States; pay not stated. Posted 2026-12-28 (employer's own page); remote US; pay not stated. Case-management software for state and county health and human services. The form has an 'I'm not a robot' box and asks for a few sentences on one of the company's core values. Source: hourly sweep 1228r.",
+  "id": "179bfc44ed7e",
+  "added": "2026-12-28T23:22:12Z",
+  "sent": []
  }
 ]
