@@ -68,9 +68,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798448578.9877536,
+  "until": 1798463133.4431279,
   "code": 429,
-  "at": "2026-12-28T08:02:58Z"
+  "at": "2026-12-28T12:05:33Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5185,5 +5185,13 @@
   "code": "403",
   "at": "2026-12-28T10:33:33Z",
   "note": "Vercel browser verification page on robots.txt and /about-us: apply by hand"
+ },
+ "www.hiringtempo.com": {
+  "until": 1801051126.752693,
+  "why": "Vercel Security Checkpoint (browser check) 2026-12-28"
+ },
+ "www.linkup.com": {
+  "until": 1801051126.752693,
+  "why": "403 on its own sitemap 2026-12-28"
  }
 }

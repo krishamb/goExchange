@@ -77765,12 +77765,10 @@
   "title": "Forward Deployed Engineer - New York",
   "url": "https://jobs.ashbyhq.com/conveo/dfc30f1e-fc7f-49d5-ab38-c3ee1b1b288c",
   "apply_url": "https://jobs.ashbyhq.com/conveo/dfc30f1e-fc7f-49d5-ab38-c3ee1b1b288c/application",
-  "note": "Posted 2026-12-21 (ashby); hybrid, New York, NY (hybrid; HQ); $220K \u2013 $255K. Hourly sweep 12-21: AI research platform (non-financial); the posting calls it a senior product-engineer role (6+ years, TypeScript / Node), NY hybrid. Source: hourly 1221r.",
+  "note": "Posted 2026-12-21 (ashby); hybrid, New York, NY (hybrid; HQ); $220K \u2013 $255K. Hourly sweep 12-21: AI research platform (non-financial); the posting calls it a senior product-engineer role (6+ years, TypeScript / Node), NY hybrid. Source: hourly 1221r. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "f025d05e75e8",
   "added": "2026-12-21T18:01:19Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "bot_hold",
@@ -78035,14 +78033,12 @@
   "title": "Director, Product Engineering",
   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26157632",
   "apply_url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MI_CS_1/job/26157632",
-  "note": "Posted 2026-12-21 (oracle); Remote (United States) or Bethesda, MD - the requisition itself states a 'Remote Pay Range', and its secondary location is 'United States'; Remote $121,700 - $204,700; Bethesda, MD $130,000 - $218,700 (requisition 'Additional Information'). Afternoon leadership lane 12-21: Employer date: Oracle Recruiting Cloud PostedDate 2026-12-21 (requisition 26157632, RequisitionType Management; same job on site CX). Leads the engineering teams (5 agile teams) that build and run Marriott's Revenue Management products and platforms (Global Revenue Strategy Platform), partnering with the Director of Product Management; 8+ years software engineering incl. 5+ years leading multiple teams; cloud, CI/CD, data engineering and AI a plus. The morning lane could not read this tenant (429 at 15:11Z). Not yet on careers.marriott.com (sitemap checked). Apply Myself because Marriott's Oracle form needs applicant-only answers (typed full-name signature, shift availability, military) - RULES 2026-12-20; the Oracle bot can try it if those are answered. Source: leadership lane 1221b.",
+  "note": "Posted 2026-12-21 (oracle); Remote (United States) or Bethesda, MD - the requisition itself states a 'Remote Pay Range', and its secondary location is 'United States'; Remote $121,700 - $204,700; Bethesda, MD $130,000 - $218,700 (requisition 'Additional Information'). Afternoon leadership lane 12-21: Employer date: Oracle Recruiting Cloud PostedDate 2026-12-21 (requisition 26157632, RequisitionType Management; same job on site CX). Leads the engineering teams (5 agile teams) that build and run Marriott's Revenue Management products and platforms (Global Revenue Strategy Platform), partnering with the Director of Product Management; 8+ years software engineering incl. 5+ years leading multiple teams; cloud, CI/CD, data engineering and AI a plus. The morning lane could not read this tenant (429 at 15:11Z). Not yet on careers.marriott.com (sitemap checked). Apply Myself because Marriott's Oracle form needs applicant-only answers (typed full-name signature, shift availability, military) - RULES 2026-12-20; the Oracle bot can try it if those are answered. Source: leadership lane 1221b. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "f04a4e03948d",
   "added": "2026-12-21T20:02:57Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -78937,12 +78933,10 @@
   "title": "Senior Machine Learning Engineer, Pricing & Customization",
   "url": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41",
   "apply_url": "https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41/application",
-  "note": "Posted 2026-12-21 (ashby); Remote, New York - Remote, Austin - Remote, United States - Remote; pay not stated. Posted 2026-12-21 (Ashby). Source: hourly 1221w. Source: hourly 1221w.",
+  "note": "Posted 2026-12-21 (ashby); Remote, New York - Remote, Austin - Remote, United States - Remote; pay not stated. Posted 2026-12-21 (Ashby). Source: hourly 1221w. Source: hourly 1221w. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "c13c5e9dc018",
   "added": "2026-12-21T23:01:20Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -79015,14 +79009,12 @@
   "title": "Technical Product Manager, Managed Kubernetes for AI Clouds",
   "url": "https://builtin.com/job/technical-product-manager-managed-kubernetes-ai-clouds-remote-us/13825996",
   "apply_url": "https://jobs.smartrecruiters.com/Mirantis",
-  "note": "Posted 2026-12-21 (smartrecruiters); remote, Remote (US); pay not stated. Posted 2026-12-21 (builtin); remote US. Mirantis hires on SmartRecruiters (jobs.smartrecruiters.com/Mirantis): find this title there. Source: Built In hourly 1221w. Source: hourly 1221w.",
+  "note": "Posted 2026-12-21 (smartrecruiters); remote, Remote (US); pay not stated. Posted 2026-12-21 (builtin); remote US. Mirantis hires on SmartRecruiters (jobs.smartrecruiters.com/Mirantis): find this title there. Source: Built In hourly 1221w. Source: hourly 1221w. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "d7c3bd1b6ffb",
   "added": "2026-12-21T23:01:20Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ],
-  "dropped": "company limit (Mirantis: 10 per company) (resolver 2026-12-23)",
-  "dropped_at": "2026-12-23T08:36:26Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -79185,14 +79177,12 @@
   "title": "Senior Product Manager, HCM Autonomous Suite, Palo Alto",
   "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168301894-senior-product-manager-hcm-autonomous-suite-palo-alto-",
   "apply_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168301894-senior-product-manager-hcm-autonomous-suite-palo-alto-",
-  "note": "Posted 2026-12-21 (employer site); Palo Alto, CA; pay not stated. Posted 2026-12-21 (SmartRecruiters sweep sr1221a); SF Bay Area (Palo Alto); pay not stated. SmartRecruiters has no bot: apply on the SmartRecruiters page. Source: Oracle orc1221a + SmartRecruiters sr1221a.",
+  "note": "Posted 2026-12-21 (employer site); Palo Alto, CA; pay not stated. Posted 2026-12-21 (SmartRecruiters sweep sr1221a); SF Bay Area (Palo Alto); pay not stated. SmartRecruiters has no bot: apply on the SmartRecruiters page. Source: Oracle orc1221a + SmartRecruiters sr1221a. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "9d1b4a5ee266",
   "added": "2026-12-22T00:18:06Z",
   "sent": [
    "2026-12-22T05:01:37Z"
-  ],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  ]
  },
  {
   "route": "one_click",
@@ -79282,12 +79272,10 @@
   "title": "Director of Product, Enterprise & New Products",
   "url": "https://jobs.ashbyhq.com/odysseyml/4fe25bb0-a4bb-45ea-af4f-4ba87b67517e",
   "apply_url": "https://jobs.ashbyhq.com/odysseyml/4fe25bb0-a4bb-45ea-af4f-4ba87b67517e/application",
-  "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y.",
+  "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "0f940ed2bf20",
   "added": "2026-12-22T01:01:26Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -79348,12 +79336,10 @@
   "title": "Data Engineer",
   "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
   "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670/application",
-  "note": "Posted 2026-12-21 (ashby); Remote, Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San Francisco / Vancouver / Denver / Toronto; $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Posted 2026-12-21 (hourly sweep 1221y, ashby board ashby); bay area; Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San ; pay $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Source: hourly 1221y.",
+  "note": "Posted 2026-12-21 (ashby); Remote, Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San Francisco / Vancouver / Denver / Toronto; $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Posted 2026-12-21 (hourly sweep 1221y, ashby board ashby); bay area; Remote - US / Austin / Los Angeles / Remote - Canada / Seattle / New York / San ; pay $180K \u2013 $240K \u2022 Offers Equity \u2022 Multiple Ranges. Source: hourly 1221y. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "baa94d7fd6d5",
   "added": "2026-12-22T01:01:26Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "apply_myself",
@@ -79573,12 +79559,10 @@
   "title": "Senior Software Engineer, GPU Cloud Platform",
   "url": "https://jobs.ashbyhq.com/gmi-cloud/c270981b-2378-4490-a799-6c2cf22f2d9b",
   "apply_url": "https://jobs.ashbyhq.com/gmi-cloud/c270981b-2378-4490-a799-6c2cf22f2d9b/application",
-  "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read.",
+  "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "9e926278c42e",
   "added": "2026-12-22T03:00:43Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -80047,12 +80031,10 @@
   "title": "Senior Forward Deployed Engineer",
   "url": "https://jobs.ashbyhq.com/Vultr/d454ece7-610c-4026-b9d8-b08df6ace57a",
   "apply_url": "https://jobs.ashbyhq.com/Vultr/d454ece7-610c-4026-b9d8-b08df6ace57a/application",
-  "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22).",
+  "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22). Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "b79e4c9f3d65",
   "added": "2026-12-22T17:07:27Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -80061,12 +80043,10 @@
   "title": "Staff Software Engineer, Improvement Loop",
   "url": "https://jobs.ashbyhq.com/norm/cd50b00c-0cd5-4dfd-9886-fbe492bd794e",
   "apply_url": "https://jobs.ashbyhq.com/norm/cd50b00c-0cd5-4dfd-9886-fbe492bd794e/application",
-  "note": "Posted 2026-12-22 (ashby); location as posted; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22).",
+  "note": "Posted 2026-12-22 (ashby); location as posted; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22). Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "ba16b27382da",
   "added": "2026-12-22T17:07:27Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -80390,12 +80370,10 @@
   "title": "Engineering Manager, Buyer Growth",
   "url": "https://jobs.ashbyhq.com/whatnot/e4685b63-8927-4ef7-bf2c-cbc61e69b374",
   "apply_url": "https://jobs.ashbyhq.com/whatnot/e4685b63-8927-4ef7-bf2c-cbc61e69b374/application",
-  "note": "Posted 2026-12-21 (ashby); San Francisco, CA / New York, NY / Seattle, WA (posting: work from home or a hub office; must live within commuting distance of a hub; no office-day count); $246.5K - $290K + equity. Employer date 2026-12-21 (JSON-LD datePosted on the Ashby posting page, read today). Leads the backend / web / mobile engineers of the Buyer Growth product team (acquisition, activation and early-retention features; product engineering, not marketing). Getro (Redpoint board) first showed it 2026-12-22 12:54Z. Whatnot's Ashby board is in boards.json 'ashby_hosted' only (its posting API answers 404), so the hourly sweep never reads it. Whatnot: 1 applied + 1 listed (EM Applied AI). Source: vc lane 2026-12-22.",
+  "note": "Posted 2026-12-21 (ashby); San Francisco, CA / New York, NY / Seattle, WA (posting: work from home or a hub office; must live within commuting distance of a hub; no office-day count); $246.5K - $290K + equity. Employer date 2026-12-21 (JSON-LD datePosted on the Ashby posting page, read today). Leads the backend / web / mobile engineers of the Buyer Growth product team (acquisition, activation and early-retention features; product engineering, not marketing). Getro (Redpoint board) first showed it 2026-12-22 12:54Z. Whatnot's Ashby board is in boards.json 'ashby_hosted' only (its posting API answers 404), so the hourly sweep never reads it. Whatnot: 1 applied + 1 listed (EM Applied AI). Source: vc lane 2026-12-22. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "34db17b1d9af",
   "added": "2026-12-22T20:37:56Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "bot_hold",
@@ -81230,12 +81208,10 @@
   "title": "Product Manager Director - Unified Wealth & Investment Solutions Platform",
   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215481",
   "apply_url": "",
-  "note": "Posted 2026-12-23 (oraclecloud); Jersey City, NJ (hybrid: 3 days on site - Tue, Wed + one more - and 2 days remote); not stated. Employer date 2026-12-23 (DTCC Oracle Recruiting Cloud PostedDate, read ~19:00Z). Financial firm in New Jersey with a leadership title (Director): NJ hybrid is in (NJ senior / leadership rule 2026-12-22; only NJ on-site is out). Director, Product Management for the Unified Wealth & Investment Solutions (WIS) platform: platform vision and multi-year roadmap across Fund Solutions, Insurance & Retirement Solutions and Private Markets Solutions; common services, APIs, AI / agentic connectivity and unified data capabilities; reports to the Head of Product Management, WIS; market-facing (client and industry engagement, go-to-market). A different requisition from DTCC 'Product Manager Director' 215218 (posted 12-18, already listed). DTCC's Oracle form ends with a typed 'Full Name' e-signature (RULES 2026-12-23), so Apply Myself. Found by the lane's Oracle leadership pass (lead_oracle.py, DTCC tenant ebxr / CX_1). Gate: ok (no cap / level rule this run, 0 prior). Source: lead lane 1223: DTCC Product Manager Director UWIS (Oracle, signature). | 2026-12-23T19:29:50Z: Apply Myself: DTCC's Oracle form ends with a typed full-name signature (never signed by the bots). Jersey City hybrid 3 days, posted 2026-12-23; separate requisition from DTCC 215218.",
+  "note": "Posted 2026-12-23 (oraclecloud); Jersey City, NJ (hybrid: 3 days on site - Tue, Wed + one more - and 2 days remote); not stated. Employer date 2026-12-23 (DTCC Oracle Recruiting Cloud PostedDate, read ~19:00Z). Financial firm in New Jersey with a leadership title (Director): NJ hybrid is in (NJ senior / leadership rule 2026-12-22; only NJ on-site is out). Director, Product Management for the Unified Wealth & Investment Solutions (WIS) platform: platform vision and multi-year roadmap across Fund Solutions, Insurance & Retirement Solutions and Private Markets Solutions; common services, APIs, AI / agentic connectivity and unified data capabilities; reports to the Head of Product Management, WIS; market-facing (client and industry engagement, go-to-market). A different requisition from DTCC 'Product Manager Director' 215218 (posted 12-18, already listed). DTCC's Oracle form ends with a typed 'Full Name' e-signature (RULES 2026-12-23), so Apply Myself. Found by the lane's Oracle leadership pass (lead_oracle.py, DTCC tenant ebxr / CX_1). Gate: ok (no cap / level rule this run, 0 prior). Source: lead lane 1223: DTCC Product Manager Director UWIS (Oracle, signature). | 2026-12-23T19:29:50Z: Apply Myself: DTCC's Oracle form ends with a typed full-name signature (never signed by the bots). Jersey City hybrid 3 days, posted 2026-12-23; separate requisition from DTCC 215218. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "3efbecc3806b",
   "added": "2026-12-23T19:29:44Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "apply_myself",
@@ -81441,12 +81417,10 @@
   "title": "Principal Product Manager, Network & Care Quality",
   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/9821d108-505d-49b7-9299-6139c466555d",
   "apply_url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/9821d108-505d-49b7-9299-6139c466555d/application",
-  "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T20:58Z, from the main session's hourly raw a1223o; no new request) (ashby); New York City hybrid, 2-3 days a week at 60 Madison Ave (Ashby also lists San Francisco, CA hybrid); $214K - $245K + equity + bonus. Known Ashby board (UUID slug = Spring Health). Offline gap check of hourly raw a1223o: the hourly title rule drops the word 'Quality'. Product role (care engagement and quality roadmap for the provider network and payer partners; 10+ yrs PM, reports to the VP Care Innovation), not a clinical role. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
+  "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T20:58Z, from the main session's hourly raw a1223o; no new request) (ashby); New York City hybrid, 2-3 days a week at 60 Madison Ave (Ashby also lists San Francisco, CA hybrid); $214K - $245K + equity + bonus. Known Ashby board (UUID slug = Spring Health). Offline gap check of hourly raw a1223o: the hourly title rule drops the word 'Quality'. Product role (care engagement and quality roadmap for the provider network and payer partners; 10+ yrs PM, reports to the VP Care Innovation), not a clinical role. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "d5554401ef47",
   "added": "2026-12-23T19:57:56Z",
-  "sent": [],
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 0 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "sent": []
  },
  {
   "route": "one_click",
@@ -82701,6 +82675,44 @@
   "note": "Posted 2026-12-23 (ashby); Hybrid (3 days a week in the office), New York, NY; $175,000 - $220,000. Cloud-cost management software. Builds AI chat agents, workflow automation and MCP / API integrations with customers; 4+ years. Published 2026-12-23. New York hybrid, three days a week. Distinguished Architect resume. Source: unleveled re-check 12-28.",
   "id": "f57c94f6ec13",
   "added": "2026-12-28T11:53:42Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "JustAI",
+  "title": "Head of Engineering",
+  "url": "https://www.ycombinator.com/companies/justai/jobs/2eUyvjE-head-of-engineering",
+  "apply_url": "https://www.ycombinator.com/companies/justai/jobs/2eUyvjE-head-of-engineering",
+  "note": "Posted 2026-12-21 (yc); San Francisco, CA; $180,000 - $350,000. Leads engineering at an AI marketing platform (customers include Notion, Experian, Acorns; Series A), about 70% hands-on, 30% managing; 11+ years; US citizen / visa. San Francisco Financial District, office days not stated. Posted 2026-12-21. Apply with your Y Combinator sign-in (the bot never signs in there). Executive resume. Source: Y Combinator full list 12-28.",
+  "id": "0f5156624b82",
+  "added": "2026-12-28T12:03:19Z",
+  "sent": [],
+  "dropped": "5 days a week in the office (applicant: no strictly on-site leadership roles)",
+  "dropped_at": "2026-12-28T12:13:41Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Octolane AI",
+  "title": "Member of Technical Staff, Applied AI",
+  "url": "https://www.ycombinator.com/companies/octolane-ai/jobs/SmzPAHX-member-of-technical-staff-applied-ai",
+  "apply_url": "https://www.ycombinator.com/companies/octolane-ai/jobs/SmzPAHX-member-of-technical-staff-applied-ai",
+  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns the LLM features and the evaluations that decide what ships. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28.",
+  "id": "fce0978b0441",
+  "added": "2026-12-28T12:17:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Octolane AI",
+  "title": "Member of Technical Staff, Infrastructure",
+  "url": "https://www.ycombinator.com/companies/octolane-ai/jobs/H2B0PdQ-member-of-technical-staff-infrastructure",
+  "apply_url": "https://www.ycombinator.com/companies/octolane-ai/jobs/H2B0PdQ-member-of-technical-staff-infrastructure",
+  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns production backend and infrastructure systems. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28.",
+  "id": "c406e45d1c64",
+  "added": "2026-12-28T12:17:10Z",
   "sent": []
  }
 ]

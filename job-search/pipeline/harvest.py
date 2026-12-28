@@ -210,7 +210,7 @@ def lever(slug):
         pay = f"${sr.get('min')} - ${sr.get('max')}" if sr.get("max") else ""
         out.append(dict(ats="lever", board=slug, company=slug, title=j.get("text") or "", url=j.get("hostedUrl") or "", ts=pts(j.get("createdAt")),
                         locs=[c.get("location") or ""] + list(c.get("allLocations") or []), remote=(j.get("workplaceType") == "remote"), wp=j.get("workplaceType") or "",
-                        emp=c.get("commitment") or "", pay=pay, jd=jdcut(txt(j.get("descriptionPlain") or j.get("description")))))
+                        emp=c.get("commitment") or "", pay=pay, jd=jdcut(" ".join([txt(j.get("descriptionPlain") or j.get("description"))] + [f"{l.get('text') or ''}: {txt(l.get('content'))}" for l in (j.get("lists") or [])] + [txt(j.get("additionalPlain") or j.get("additional"))]).strip())))   # 2026-12-28: requirements ("lists") and the closing text (years, office days, pay) were not read
     return out
 GH_DELAY = float(os.environ.get("HARVEST_GH_DELAY") or 0)   # 2026-12-17: seconds between Greenhouse requests (paced sweep after the 429s)
 def greenhouse(slug):
@@ -255,7 +255,7 @@ FROM = os.environ.get("HARVEST_FROM")   # re-screen saved rows (no requests), e.
 # would idle a still-open allowance for 2 hours. Never use it after a refusal (the boards-api pause in blocks.json still applies).
 if not FROM and "greenhouse" in ATS and NOW - float(BLOCKS.get("gh_last", {}).get("t", 0)) < 7000 and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_GH_CONTINUE"):   # a named-board re-sweep is exempt
     print("greenhouse skipped (harvested less than 2 h ago; every-other-hour rule)"); ATS = [a for a in ATS if a != "greenhouse"]
-B = json.load(open(os.path.join(HERE, "boards.json")))
+B = json.load(open(os.environ.get("HARVEST_BOARDS") or os.path.join(HERE, "boards.json")))   # HARVEST_BOARDS=<file>: a one-off read of another board list (2026-12-28)
 ASHBY_HOSTED = set(B.get("ashby_hosted") or [])   # 2026-12-15: Ashby boards read from their hosted page (posting API answers 404)
 try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
 except Exception: ADDED = {}

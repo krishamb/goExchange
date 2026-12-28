@@ -2185,3 +2185,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   list any more. gates.still_listed(): a listed role takes a slot only when it was posted (note date, else the day the row was added) in the
   last 9 days (GATES_LISTED_DAYS) or is on the newest auto page. Applications count all time, unchanged. gh_skip.py uses the same test, so
   23 Greenhouse boards came back into the rotation. "fin" is an alias of "intercom" in gates.ALIAS (one company, two boards).
+
+- 2026-12-28 ~12:05Z, sources:
+  - `yc_map.py <tag> [days] [leveled|all]`: every open role on ycombinator.com from /jobs/sitemap (~7,200 pages with title and change date).
+    yc.py reads only 3 pages of 50 postings and missed JustAI's Head of Engineering. Run once a day (new YCM_DAY per run, YCM_SKIP=<earlier tags>).
+    Applying needs the applicant's own Y Combinator sign-in: Apply Myself.
+  - 4dayweek.io (jobs map: 19,000 pages with title and company) and findwork.dev (6,000) are open, but both re-date old roles (their "Dec 23" was
+    May 27 or Oct 29 on the employer's board): use them for names only and check the employer's date.
+  - www.hiringtempo.com allows Claude in robots.txt but answers every page with a browser check; www.linkup.com refuses its own site map (403).
+    Both paused 30 days. www.talent.com lists pages without titles; careerjet, jora, joblist, swooped, nodesk, getwork, trueup close their job pages.
+  - Coverage check: of this week's leveled US roles on our own Ashby boards Teal had 62%, of the Lever ones 31%.
