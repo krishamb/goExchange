@@ -1,1007 +1,988 @@
 [
-{
-"slug": "alivecor",
-"company": "AliveCor",
-"company_id": "qxe9Vfwz"
-},
-{
-"slug": "amberstudiocareers",
-"company": "Amber Studio",
-"company_id": "qTSaVfwA"
-},
-{
-"slug": "anthology",
-"company": "Blackboard",
-"company_id": "q1RaVfwH"
-},
-{
-"slug": "bankerstoolbox",
-"company": "Abrigo",
-"company_id": "qODaVfwg"
-},
-{
-"slug": "barracuda-networks-inc",
-"company": "Barracuda Networks Inc.",
-"company_id": "qTN9Vfwu"
-},
-{
-"slug": "biomarin",
-"company": "BioMarin Pharmaceutical Inc.",
-"company_id": "quCaVfwV"
-},
-{
-"slug": "carfax",
-"company": "CARFAX",
-"company_id": "qLi9VfwR"
-},
-{
-"slug": "civicplus",
-"company": "CivicPlus, LLC",
-"company_id": "qq2bVfwi"
-},
-{
-"slug": "cmgfi",
-"company": "CMG Financial",
-"company_id": "qlfaVfwp"
-},
-{
-"slug": "compunetix",
-"company": "Compunetix",
-"company_id": "qJAaVfw8"
-},
-{
-"slug": "egnyte",
-"company": "Egnyte",
-"company_id": "qLHaVfwh"
-},
-{
-"slug": "emoneyadvisor-review",
-"company": "eMoney Advisor, LLC",
-"company_id": "qvxaVfwR"
-},
-{
-"slug": "emoneyadvisor",
-"company": "eMoney Advisor, LLC",
-"company_id": "qvxaVfwR"
-},
-{
-"slug": "enverus",
-"company": "Enverus",
-"company_id": "qpZaVfwd"
-},
-{
-"slug": "envestnet",
-"company": "Envestnet",
-"company_id": "q2TaVfwK"
-},
-{
-"slug": "exabeam",
-"company": "Exabeam",
-"company_id": "q31bVfwU"
-},
-{
-"slug": "ezra",
-"company": "Ezra",
-"company_id": "qCNaVfwe"
-},
-{
-"slug": "forescout",
-"company": "Forescout Technologies Inc.",
-"company_id": "qXJ9Vfwu"
-},
-{
-"slug": "funko",
-"company": "Funko",
-"company_id": "qDIaVfwa"
-},
-{
-"slug": "garten",
-"company": "garten",
-"company_id": "q0MaVfwB"
-},
-{
-"slug": "gigamon",
-"company": "Gigamon",
-"company_id": "qtA9VfwR"
-},
-{
-"slug": "healthmapsolutions",
-"company": "Healthmap Solutions",
-"company_id": "qxVbVfwi"
-},
-{
-"slug": "humble-bundle",
-"company": "Humble Bundle",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "iboss",
-"company": "iboss",
-"company_id": "qTIaVfwq"
-},
-{
-"slug": "ign",
-"company": "IGN",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "imagine-learning",
-"company": "Imagine Learning",
-"company_id": "qHQaVfwm"
-},
-{
-"slug": "inrix",
-"company": "INRIX",
-"company_id": "qi99Vfwf"
-},
-{
-"slug": "internetbrands",
-"company": "Internet Brands",
-"company_id": ""
-},
-{
-"slug": "ip-infusion",
-"company": "IP Infusion US Inc.",
-"company_id": "qWW9VfwG"
-},
-{
-"slug": "joinseasoned",
-"company": "Seasoned",
-"company_id": "qLMaVfwm"
-},
-{
-"slug": "kin",
-"company": "Kin Insurance",
-"company_id": "qdRaVfwT"
-},
-{
-"slug": "laborie",
-"company": "Laborie Medical Technologies Corp",
-"company_id": "q42bVfwW"
-},
-{
-"slug": "leadventure",
-"company": "LeadVenture",
-"company_id": "qTTaVfwB"
-},
-{
-"slug": "legalzoom",
-"company": "LegalZoom",
-"company_id": "qKKaVfwj"
-},
-{
-"slug": "loandepot",
-"company": "loanDepot",
-"company_id": "q859Vfw1"
-},
-{
-"slug": "mahealthcare",
-"company": "Medical Associates",
-"company_id": "qnOaVfw0"
-},
-{
-"slug": "mckinstry",
-"company": "McKinstry",
-"company_id": "q35bVfwY"
-},
-{
-"slug": "metropolitantransportationauthority",
-"company": "Metropolitan Transportation Authority",
-"company_id": ""
-},
-{
-"slug": "neogenomics",
-"company": "NeoGenomics Laboratories",
-"company_id": "qolaVfwy"
-},
-{
-"slug": "ookla",
-"company": "Ookla",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "opentrons",
-"company": "Opentrons",
-"company_id": "qs1bVfwj"
-},
-{
-"slug": "oreilly-media",
-"company": "O'Reilly Media",
-"company_id": "q319VfwS"
-},
-{
-"slug": "panynj",
-"company": "Port Authority of NY & NJ",
-"company_id": "qATaVfwi"
-},
-{
-"slug": "payscale",
-"company": "Payscale",
-"company_id": "q10bVfwR"
-},
-{
-"slug": "power-integrations",
-"company": "Power Integrations",
-"company_id": "qMY9Vfwy"
-},
-{
-"slug": "progress",
-"company": "Progress",
-"company_id": "q76aVfw2"
-},
-{
-"slug": "pulsepoint",
-"company": "PulsePoint",
-"company_id": ""
-},
-{
-"slug": "retailmenot",
-"company": "RetailMeNot",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "reveal",
-"company": "Reveal",
-"company_id": "q8UaVfwR"
-},
-{
-"slug": "revenuemanage",
-"company": "Revenue Management Solutions",
-"company_id": "qR1bVfwI"
-},
-{
-"slug": "riskspan",
-"company": "RiskSpan",
-"company_id": "qiO9VfwU"
-},
-{
-"slug": "sermo",
-"company": "Sermo",
-"company_id": "qYs9Vfwe"
-},
-{
-"slug": "shutterfly",
-"company": "Shutterfly",
-"company_id": "qGPaVfwk"
-},
-{
-"slug": "simaai",
-"company": "SiMa Technologies",
-"company_id": ""
-},
-{
-"slug": "thepashagroup",
-"company": "The Pasha Group",
-"company_id": ""
-},
-{
-"slug": "tylertech",
-"company": "Tyler Technologies",
-"company_id": "q6NaVfwI"
-},
-{
-"slug": "uplight",
-"company": "Uplight",
-"company_id": "qf79Vfwa"
-},
-{
-"slug": "vertafore",
-"company": "vertafore",
-"company_id": "qz09Vfwn"
-},
-{
-"slug": "veson",
-"company": "Veson Nautical",
-"company_id": "q5QaVfwK"
-},
-{
-"slug": "viking-cloud",
-"company": "VikingCloud",
-"company_id": "qfSaVfwW"
-},
-{
-"slug": "vistahigherlearning-careers",
-"company": "Vista Higher Learning",
-"company_id": "qw3bVfwp"
-},
-{
-"slug": "webmd",
-"company": "WebMD",
-"company_id": ""
-},
-{
-"slug": "worldpantry",
-"company": "WorldPantry.com",
-"company_id": "qsFaVfwW"
-},
-{
-"slug": "ziff-davis-shopping",
-"company": "Ziff Davis Shopping",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "ziffdavis",
-"company": "Ziff Davis",
-"company_id": "q2h9Vfw7"
-},
-{
-"slug": "enphase-energy",
-"company": "Enphase Energy",
-"company_id": "qu49Vfwm"
-},
-{
-"slug": "spok",
-"company": "Spok",
-"company_id": "qqlaVfwA"
-},
-{
-"slug": "resgroup",
-"company": "RES",
-"company_id": "qEYbVfws"
-},
-{
-"slug": "nrchealth",
-"company": "NRC Health",
-"company_id": "qXGaVfws"
-},
-{
-"slug": "glidewelldental",
-"company": "Glidewell Dental",
-"company_id": "qxDaVfwZ"
-},
-{
-"slug": "usana",
-"company": "USANA Health Sciences",
-"company_id": "qTZbVfwI"
-},
-{
-"slug": "zones",
-"company": "Zones LLC.",
-"company_id": "quKaVfw3"
-},
-{
-"slug": "dwt",
-"company": "Davis Wright Tremaine LLP",
-"company_id": "qcJaVfwK"
-},
-{
-"slug": "asus",
-"company": "ASUS USA",
-"company_id": "qXoaVfwa"
-},
-{
-"slug": "varonis-internal",
-"company": "Varonis",
-"company_id": "qTjaVfw1"
-},
-{
-"slug": "ovt",
-"company": "OMNIVISION",
-"company_id": "qsnaVfwE"
-},
-{
-"slug": "xperi",
-"company": "TiVo",
-"company_id": "q1h9Vfw6"
-},
-{
-"slug": "lowensteinsandler",
-"company": "Lowenstein Sandler",
-"company_id": "qsSaVfw9"
-},
-{
-"slug": "inogen",
-"company": "Inogen",
-"company_id": "qr2bVfwj"
-},
-{
-"slug": "orthodoxunion-jobs",
-"company": "The Orthodox Union",
-"company_id": "qT3bVfwM"
-},
-{
-"slug": "jacobyandmeyerscareers",
-"company": "Jacoby & Meyers",
-"company_id": "qYOaVfwB"
-},
-{
-"slug": "cpg",
-"company": "Church Pension Group Services Corporation",
-"company_id": "qbIaVfwI"
-},
-{
-"slug": "earthjustice",
-"company": "Earthjustice",
-"company_id": "qsT9Vfw9"
-},
-{
-"slug": "biofiredx",
-"company": "bioM\u00e9rieux",
-"company_id": "qm9aVfwk"
-},
-{
-"slug": "firstbank",
-"company": "FirstBank",
-"company_id": "qJYbVfwx"
-},
-{
-"slug": "medspeed",
-"company": "MedSpeed",
-"company_id": "qBIaVfw8"
-},
-{
-"slug": "mattamyhomes",
-"company": "Mattamy Homes",
-"company_id": "qzkaVfwI"
-},
-{
-"slug": "laserfiche",
-"company": "Laserfiche",
-"company_id": "qklaVfwu"
-},
-{
-"slug": "liferay",
-"company": "Liferay, Inc.",
-"company_id": "qzH9Vfw4"
-},
-{
-"slug": "newyork-public-radio",
-"company": "New York Public Radio",
-"company_id": "qIq9VfwW"
-},
-{
-"slug": "resolver",
-"company": "Resolver",
-"company_id": "quqaVfwJ"
-},
-{
-"slug": "gs1us",
-"company": "GS1 US",
-"company_id": "qXQaVfwC"
-},
-{
-"slug": "absolute",
-"company": "Absolute Security",
-"company_id": "ql9aVfwj"
-},
-{
-"slug": "brinkshome",
-"company": "Brinks Home",
-"company_id": "qaRaVfwQ"
-},
-{
-"slug": "nybg",
-"company": "New York Botanical Garden",
-"company_id": "qMhaVfwS"
-},
-{
-"slug": "voices",
-"company": "Voices",
-"company_id": "qeXbVfw1"
-},
-{
-"slug": "moneycorp",
-"company": "Moneycorp",
-"company_id": "qj1bVfwa"
-},
-{
-"slug": "cytomx",
-"company": "CytomX Therapeutics, Inc.",
-"company_id": "qBsaVfwS"
-},
-{
-"slug": "equitymethods",
-"company": "Equity Methods",
-"company_id": "qmHaVfwS"
-},
-{
-"slug": "teameip",
-"company": "Elite Insurance Partners",
-"company_id": "qBWbVfwn"
-},
-{
-"slug": "cjlogisticsamerica",
-"company": "CJ Logistics",
-"company_id": "qdNaVfwP"
-},
-{
-"slug": "microvision",
-"company": "MicroVision",
-"company_id": "q2GaVfwx"
-},
-{
-"slug": "starwoodcapitalgroup",
-"company": "Starwood Capital Group",
-"company_id": "qyFaVfw2"
-},
-{
-"slug": "nychdc",
-"company": "New York City Housing Development Corporation",
-"company_id": "q93bVfw2"
-},
-{
-"slug": "aspirepublicschools",
-"company": "Aspire Public Schools",
-"company_id": "qjBaVfwJ"
-},
-{
-"slug": "mercycorps",
-"company": "Prosper Global",
-"company_id": "qlhaVfwr"
-},
-{
-"slug": "ashcompanies",
-"company": "American Specialty Health Incorporated",
-"company_id": "qcLaVfwM"
-},
-{
-"slug": "clearviewfcu",
-"company": "Clearview Federal Credit Union",
-"company_id": "qXJaVfwv"
-},
-{
-"slug": "fullpower",
-"company": "Fullpower Technologies, Inc.",
-"company_id": "qRW9VfwB"
-},
-{
-"slug": "invue",
-"company": "Invue",
-"company_id": "qMtaVfw4"
-},
-{
-"slug": "spectrum-science-communications",
-"company": "Spectrum Science",
-"company_id": "qV2bVfwN"
-},
-{
-"slug": "incog",
-"company": "INCOG BioPharma Services",
-"company_id": "qyUaVfwh"
-},
-{
-"slug": "dmg",
-"company": "Divisions Maintenance Group",
-"company_id": "qi0bVfw8"
-},
-{
-"slug": "jacksonfamilywines",
-"company": "Jackson Family Wines",
-"company_id": "qdt9Vfwu"
-},
-{
-"slug": "evolus",
-"company": "Evolus",
-"company_id": "qEJaVfwc"
-},
-{
-"slug": "synqor-careers",
-"company": "SynQor",
-"company_id": "qG2bVfwy"
-},
-{
-"slug": "mini-circuits",
-"company": "Mini-Circuits",
-"company_id": "q7XbVfwU"
-},
-{
-"slug": "groups360",
-"company": "Groups360",
-"company_id": "qhZbVfw6"
-},
-{
-"slug": "openlending",
-"company": "Open Lending",
-"company_id": "qH5bVfwC"
-},
-{
-"slug": "dominionenterprises",
-"company": "Dominion Enterprises",
-"company_id": "qEAaVfw3"
-},
-{
-"slug": "vitalsource",
-"company": "VitalSource Technologies",
-"company_id": "qc0bVfw2"
-},
-{
-"slug": "nbbj",
-"company": "NBBJ",
-"company_id": "quAaVfwT"
-},
-{
-"slug": "sutrobio",
-"company": "Sutro Biopharma",
-"company_id": "qg0bVfw6"
-},
-{
-"slug": "gid",
-"company": "GID Investment Advisers LLC",
-"company_id": "qsLaVfw2"
-},
-{
-"slug": "aryaka",
-"company": "Aryaka Networks, Inc.",
-"company_id": "qQQaVfwv"
-},
-{
-"slug": "novo",
-"company": "Novo",
-"company_id": "qwY9Vfwi"
-},
-{
-"slug": "saama",
-"company": "Saama Technologies Inc",
-"company_id": "qEZaVfws"
-},
-{
-"slug": "cmimedia",
-"company": "CMI Media Group",
-"company_id": "qWfaVfw0"
-},
-{
-"slug": "zoomcare",
-"company": "ZoomCare",
-"company_id": "qURaVfwA"
-},
-{
-"slug": "probablymonsters",
-"company": "ProbablyMonsters",
-"company_id": "q4BaVfwu"
-},
-{
-"slug": "prosperglobal",
-"company": "Prosperglobal",
-"added": "2026-12-28",
-"company_id": "qlhaVfwr"
-},
-{
-"slug": "securityfinance",
-"company": "Securityfinance",
-"added": "2026-12-28",
-"company_id": "q34bVfwX"
-},
-{
-"slug": "multivac",
-"company": "Multivac",
-"added": "2026-12-28",
-"company_id": "q51bVfwW"
-},
-{
-"slug": "tibertechnologies",
-"company": "Tibertechnologies",
-"added": "2026-12-28",
-"company_id": "q5XbVfwS"
-},
-{
-"slug": "peninsulaopenspacetrust",
-"company": "Peninsulaopenspacetrust",
-"added": "2026-12-28",
-"company_id": "qgcaVfwh"
-},
-{
-"slug": "act-on-software",
-"company": "Act On Software",
-"added": "2026-12-28",
-"company_id": "qrl9VfwA"
-},
-{
-"slug": "monarchinvestment",
-"company": "Monarchinvestment",
-"added": "2026-12-28",
-"company_id": "qkpaVfwy"
-},
-{
-"slug": "nutanix",
-"company": "Nutanix",
-"added": "2026-12-28",
-"company_id": "qKr9VfwZ"
-},
-{
-"slug": "drillinginfo",
-"company": "Drillinginfo",
-"added": "2026-12-28",
-"company_id": "qpZaVfwd"
-},
-{
-"slug": "leantechio",
-"company": "Leantechio",
-"added": "2026-12-28",
-"company_id": "qqZbVfwf"
-},
-{
-"slug": "meltwater",
-"company": "Meltwater",
-"added": "2026-12-28",
-"company_id": "qi1bVfw9"
-},
-{
-"slug": "sysnetgs",
-"company": "Sysnetgs",
-"added": "2026-12-28",
-"company_id": "qfSaVfwW"
-},
-{
-"slug": "dotdash",
-"company": "Dotdash",
-"added": "2026-12-28",
-"company_id": "qZ1aVfwP"
-},
-{
-"slug": "varonis",
-"company": "Varonis",
-"added": "2026-12-28",
-"company_id": "qTjaVfw1"
-},
-{
-"slug": "catalyze-jobs",
-"company": "Catalyze Jobs",
-"added": "2026-12-28",
-"company_id": "qo0bVfwe"
-},
-{
-"slug": "linkapm",
-"company": "Linkapm",
-"added": "2026-12-28",
-"company_id": "q41bVfwV"
-},
-{
-"slug": "salsa",
-"company": "Salsa",
-"added": "2026-12-28",
-"company_id": "qvwaVfwQ"
-},
-{
-"slug": "antfinancial",
-"company": "Antfinancial",
-"added": "2026-12-28",
-"company_id": "qj2aVfwa"
-},
-{
-"slug": "liquid-robotics-inc",
-"company": "Liquid Robotics Inc",
-"added": "2026-12-28",
-"company_id": "qad9Vfwb"
-},
-{
-"slug": "ness",
-"company": "Ness",
-"added": "2026-12-28",
-"company_id": "qQ0bVfwG"
-},
-{
-"slug": "heitman",
-"company": "Heitman",
-"added": "2026-12-28",
-"company_id": "qZhaVfw5"
-},
-{
-"slug": "blackboard",
-"company": "Blackboard",
-"added": "2026-12-28",
-"company_id": "q1RaVfwH"
-},
-{
-"slug": "nlight",
-"company": "Nlight",
-"added": "2026-12-28",
-"company_id": "q2a9Vfw0"
-},
-{
-"slug": "firstbusinessbank",
-"company": "Firstbusinessbank",
-"added": "2026-12-28",
-"company_id": "qhkaVfwq"
-},
-{
-"slug": "cascade",
-"company": "Cascade",
-"added": "2026-12-28",
-"company_id": "qDNaVfwf"
-},
-{
-"slug": "triton-digital",
-"company": "Triton Digital",
-"added": "2026-12-28"
-},
-{
-"slug": "gsngames",
-"company": "Gsngames",
-"added": "2026-12-28"
-},
-{
-"slug": "gvwgroup",
-"company": "Gvwgroup",
-"added": "2026-12-28"
-},
-{
-"slug": "pathways",
-"company": "Pathways",
-"added": "2026-12-28"
-},
-{
-"slug": "excel",
-"company": "Excel",
-"added": "2026-12-28"
-},
-{
-"slug": "stelumar-advanced-manufacturing",
-"company": "Stelumar Advanced Manufacturing",
-"added": "2026-12-28"
-},
-{
-"slug": "mmgyglobal-careers",
-"company": "Mmgyglobal Careers",
-"added": "2026-12-28"
-},
-{
-"slug": "jobvite",
-"company": "Jobvite",
-"added": "2026-12-28"
-},
-{
-"slug": "vipdeskconnect",
-"company": "Vipdeskconnect",
-"added": "2026-12-28"
-},
-{
-"slug": "acmjobs",
-"company": "Acmjobs",
-"added": "2026-12-28"
-},
-{
-"slug": "everyday-health-consumer",
-"company": "Everyday Health Consumer",
-"added": "2026-12-28"
-},
-{
-"slug": "logrhythm",
-"company": "Logrhythm",
-"added": "2026-12-28"
-},
-{
-"slug": "aop-ica",
-"company": "Aop Ica",
-"added": "2026-12-28"
-},
-{
-"slug": "benchmark",
-"company": "Benchmark",
-"added": "2026-12-28"
-},
-{
-"slug": "calgaryzoo",
-"company": "Calgaryzoo",
-"added": "2026-12-28"
-},
-{
-"slug": "buildersmutual",
-"company": "Buildersmutual",
-"added": "2026-12-28"
-},
-{
-"slug": "techsmith",
-"company": "Techsmith",
-"added": "2026-12-28"
-},
-{
-"slug": "waldenplaceseniorliving",
-"company": "Waldenplaceseniorliving",
-"added": "2026-12-28"
-},
-{
-"slug": "mavenlink",
-"company": "Mavenlink",
-"added": "2026-12-28"
-},
-{
-"slug": "onedigital",
-"company": "Onedigital",
-"added": "2026-12-28"
-},
-{
-"slug": "worldfirst",
-"company": "Worldfirst",
-"added": "2026-12-28"
-},
-{
-"slug": "midwayusa",
-"company": "Midwayusa",
-"added": "2026-12-28"
-},
-{
-"slug": "idealconcepts",
-"company": "Idealconcepts",
-"added": "2026-12-28"
-},
-{
-"slug": "sequoialiving",
-"company": "Sequoialiving",
-"added": "2026-12-28"
-},
-{
-"slug": "sharpreesstealy",
-"company": "Sharpreesstealy",
-"added": "2026-12-28"
-},
-{
-"slug": "amba",
-"company": "Amba",
-"added": "2026-12-28"
-},
-{
-"slug": "everyday-health-professional",
-"company": "Everyday Health Professional",
-"added": "2026-12-28"
-},
-{
-"slug": "mashable",
-"company": "Mashable",
-"added": "2026-12-28"
-},
-{
-"slug": "vipre-security-group",
-"company": "Vipre Security Group",
-"added": "2026-12-28"
-},
-{
-"slug": "ayla-networks",
-"company": "Ayla Networks",
-"added": "2026-12-28"
-},
-{
-"slug": "imperva",
-"company": "Imperva",
-"added": "2026-12-28"
-},
-{
-"slug": "cbord",
-"company": "Cbord",
-"added": "2026-12-28"
-},
-{
-"slug": "webaction",
-"company": "Webaction",
-"added": "2026-12-28"
-},
-{
-"slug": "htc",
-"company": "Htc",
-"added": "2026-12-28"
-},
-{
-"slug": "flosports",
-"company": "Flosports",
-"added": "2026-12-28"
-},
-{
-"slug": "pps",
-"company": "Pps",
-"added": "2026-12-28"
-},
-{
-"slug": "relatient",
-"company": "Relatient",
-"added": "2026-12-28"
-},
-{
-"slug": "capitolbroadcastingcompany",
-"company": "Capitolbroadcastingcompany",
-"added": "2026-12-28"
-},
-{
-"slug": "natixis",
-"company": "Natixis",
-"added": "2026-12-28"
-},
-{
-"slug": "virbela",
-"company": "Virbela",
-"added": "2026-12-28"
-},
-{
-"slug": "vema",
-"company": "Vema",
-"added": "2026-12-28"
-}
+ {
+  "slug": "alivecor",
+  "company": "AliveCor",
+  "company_id": "qxe9Vfwz"
+ },
+ {
+  "slug": "amberstudiocareers",
+  "company": "Amber Studio",
+  "company_id": "qTSaVfwA"
+ },
+ {
+  "slug": "anthology",
+  "company": "Blackboard",
+  "company_id": "q1RaVfwH"
+ },
+ {
+  "slug": "bankerstoolbox",
+  "company": "Abrigo",
+  "company_id": "qODaVfwg"
+ },
+ {
+  "slug": "barracuda-networks-inc",
+  "company": "Barracuda Networks Inc.",
+  "company_id": "qTN9Vfwu"
+ },
+ {
+  "slug": "biomarin",
+  "company": "BioMarin Pharmaceutical Inc.",
+  "company_id": "quCaVfwV"
+ },
+ {
+  "slug": "carfax",
+  "company": "CARFAX",
+  "company_id": "qLi9VfwR"
+ },
+ {
+  "slug": "civicplus",
+  "company": "CivicPlus, LLC",
+  "company_id": "qq2bVfwi"
+ },
+ {
+  "slug": "cmgfi",
+  "company": "CMG Financial",
+  "company_id": "qlfaVfwp"
+ },
+ {
+  "slug": "compunetix",
+  "company": "Compunetix",
+  "company_id": "qJAaVfw8"
+ },
+ {
+  "slug": "egnyte",
+  "company": "Egnyte",
+  "company_id": "qLHaVfwh"
+ },
+ {
+  "slug": "emoneyadvisor-review",
+  "company": "eMoney Advisor, LLC",
+  "company_id": "qvxaVfwR"
+ },
+ {
+  "slug": "emoneyadvisor",
+  "company": "eMoney Advisor, LLC",
+  "company_id": "qvxaVfwR"
+ },
+ {
+  "slug": "enverus",
+  "company": "Enverus",
+  "company_id": "qpZaVfwd"
+ },
+ {
+  "slug": "envestnet",
+  "company": "Envestnet",
+  "company_id": "q2TaVfwK"
+ },
+ {
+  "slug": "exabeam",
+  "company": "Exabeam",
+  "company_id": "q31bVfwU"
+ },
+ {
+  "slug": "ezra",
+  "company": "Ezra",
+  "company_id": "qCNaVfwe"
+ },
+ {
+  "slug": "forescout",
+  "company": "Forescout Technologies Inc.",
+  "company_id": "qXJ9Vfwu"
+ },
+ {
+  "slug": "funko",
+  "company": "Funko",
+  "company_id": "qDIaVfwa"
+ },
+ {
+  "slug": "garten",
+  "company": "garten",
+  "company_id": "q0MaVfwB"
+ },
+ {
+  "slug": "gigamon",
+  "company": "Gigamon",
+  "company_id": "qtA9VfwR"
+ },
+ {
+  "slug": "healthmapsolutions",
+  "company": "Healthmap Solutions",
+  "company_id": "qxVbVfwi"
+ },
+ {
+  "slug": "humble-bundle",
+  "company": "Humble Bundle",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "iboss",
+  "company": "iboss",
+  "company_id": "qTIaVfwq"
+ },
+ {
+  "slug": "ign",
+  "company": "IGN",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "imagine-learning",
+  "company": "Imagine Learning",
+  "company_id": "qHQaVfwm"
+ },
+ {
+  "slug": "inrix",
+  "company": "INRIX",
+  "company_id": "qi99Vfwf"
+ },
+ {
+  "slug": "internetbrands",
+  "company": "Internet Brands",
+  "company_id": ""
+ },
+ {
+  "slug": "ip-infusion",
+  "company": "IP Infusion US Inc.",
+  "company_id": "qWW9VfwG"
+ },
+ {
+  "slug": "joinseasoned",
+  "company": "Seasoned",
+  "company_id": "qLMaVfwm"
+ },
+ {
+  "slug": "kin",
+  "company": "Kin Insurance",
+  "company_id": "qdRaVfwT"
+ },
+ {
+  "slug": "laborie",
+  "company": "Laborie Medical Technologies Corp",
+  "company_id": "q42bVfwW"
+ },
+ {
+  "slug": "leadventure",
+  "company": "LeadVenture",
+  "company_id": "qTTaVfwB"
+ },
+ {
+  "slug": "legalzoom",
+  "company": "LegalZoom",
+  "company_id": "qKKaVfwj"
+ },
+ {
+  "slug": "loandepot",
+  "company": "loanDepot",
+  "company_id": "q859Vfw1"
+ },
+ {
+  "slug": "mahealthcare",
+  "company": "Medical Associates",
+  "company_id": "qnOaVfw0"
+ },
+ {
+  "slug": "mckinstry",
+  "company": "McKinstry",
+  "company_id": "q35bVfwY"
+ },
+ {
+  "slug": "metropolitantransportationauthority",
+  "company": "Metropolitan Transportation Authority",
+  "company_id": ""
+ },
+ {
+  "slug": "neogenomics",
+  "company": "NeoGenomics Laboratories",
+  "company_id": "qolaVfwy"
+ },
+ {
+  "slug": "ookla",
+  "company": "Ookla",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "opentrons",
+  "company": "Opentrons",
+  "company_id": "qs1bVfwj"
+ },
+ {
+  "slug": "oreilly-media",
+  "company": "O'Reilly Media",
+  "company_id": "q319VfwS"
+ },
+ {
+  "slug": "panynj",
+  "company": "Port Authority of NY & NJ",
+  "company_id": "qATaVfwi"
+ },
+ {
+  "slug": "payscale",
+  "company": "Payscale",
+  "company_id": "q10bVfwR"
+ },
+ {
+  "slug": "power-integrations",
+  "company": "Power Integrations",
+  "company_id": "qMY9Vfwy"
+ },
+ {
+  "slug": "progress",
+  "company": "Progress",
+  "company_id": "q76aVfw2"
+ },
+ {
+  "slug": "pulsepoint",
+  "company": "PulsePoint",
+  "company_id": ""
+ },
+ {
+  "slug": "retailmenot",
+  "company": "RetailMeNot",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "reveal",
+  "company": "Reveal",
+  "company_id": "q8UaVfwR"
+ },
+ {
+  "slug": "revenuemanage",
+  "company": "Revenue Management Solutions",
+  "company_id": "qR1bVfwI"
+ },
+ {
+  "slug": "riskspan",
+  "company": "RiskSpan",
+  "company_id": "qiO9VfwU"
+ },
+ {
+  "slug": "sermo",
+  "company": "Sermo",
+  "company_id": "qYs9Vfwe"
+ },
+ {
+  "slug": "shutterfly",
+  "company": "Shutterfly",
+  "company_id": "qGPaVfwk"
+ },
+ {
+  "slug": "simaai",
+  "company": "SiMa Technologies",
+  "company_id": ""
+ },
+ {
+  "slug": "thepashagroup",
+  "company": "The Pasha Group",
+  "company_id": ""
+ },
+ {
+  "slug": "tylertech",
+  "company": "Tyler Technologies",
+  "company_id": "q6NaVfwI"
+ },
+ {
+  "slug": "uplight",
+  "company": "Uplight",
+  "company_id": "qf79Vfwa"
+ },
+ {
+  "slug": "vertafore",
+  "company": "vertafore",
+  "company_id": "qz09Vfwn"
+ },
+ {
+  "slug": "veson",
+  "company": "Veson Nautical",
+  "company_id": "q5QaVfwK"
+ },
+ {
+  "slug": "viking-cloud",
+  "company": "VikingCloud",
+  "company_id": "qfSaVfwW"
+ },
+ {
+  "slug": "vistahigherlearning-careers",
+  "company": "Vista Higher Learning",
+  "company_id": "qw3bVfwp"
+ },
+ {
+  "slug": "webmd",
+  "company": "WebMD",
+  "company_id": ""
+ },
+ {
+  "slug": "worldpantry",
+  "company": "WorldPantry.com",
+  "company_id": "qsFaVfwW"
+ },
+ {
+  "slug": "ziff-davis-shopping",
+  "company": "Ziff Davis Shopping",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "ziffdavis",
+  "company": "Ziff Davis",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "enphase-energy",
+  "company": "Enphase Energy",
+  "company_id": "qu49Vfwm"
+ },
+ {
+  "slug": "spok",
+  "company": "Spok",
+  "company_id": "qqlaVfwA"
+ },
+ {
+  "slug": "resgroup",
+  "company": "RES",
+  "company_id": "qEYbVfws"
+ },
+ {
+  "slug": "nrchealth",
+  "company": "NRC Health",
+  "company_id": "qXGaVfws"
+ },
+ {
+  "slug": "glidewelldental",
+  "company": "Glidewell Dental",
+  "company_id": "qxDaVfwZ"
+ },
+ {
+  "slug": "usana",
+  "company": "USANA Health Sciences",
+  "company_id": "qTZbVfwI"
+ },
+ {
+  "slug": "zones",
+  "company": "Zones LLC.",
+  "company_id": "quKaVfw3"
+ },
+ {
+  "slug": "dwt",
+  "company": "Davis Wright Tremaine LLP",
+  "company_id": "qcJaVfwK"
+ },
+ {
+  "slug": "asus",
+  "company": "ASUS USA",
+  "company_id": "qXoaVfwa"
+ },
+ {
+  "slug": "varonis-internal",
+  "company": "Varonis",
+  "company_id": "qTjaVfw1"
+ },
+ {
+  "slug": "ovt",
+  "company": "OMNIVISION",
+  "company_id": "qsnaVfwE"
+ },
+ {
+  "slug": "xperi",
+  "company": "TiVo",
+  "company_id": "q1h9Vfw6"
+ },
+ {
+  "slug": "lowensteinsandler",
+  "company": "Lowenstein Sandler",
+  "company_id": "qsSaVfw9"
+ },
+ {
+  "slug": "inogen",
+  "company": "Inogen",
+  "company_id": "qr2bVfwj"
+ },
+ {
+  "slug": "orthodoxunion-jobs",
+  "company": "The Orthodox Union",
+  "company_id": "qT3bVfwM"
+ },
+ {
+  "slug": "jacobyandmeyerscareers",
+  "company": "Jacoby & Meyers",
+  "company_id": "qYOaVfwB"
+ },
+ {
+  "slug": "cpg",
+  "company": "Church Pension Group Services Corporation",
+  "company_id": "qbIaVfwI"
+ },
+ {
+  "slug": "earthjustice",
+  "company": "Earthjustice",
+  "company_id": "qsT9Vfw9"
+ },
+ {
+  "slug": "biofiredx",
+  "company": "bioM\u00e9rieux",
+  "company_id": "qm9aVfwk"
+ },
+ {
+  "slug": "firstbank",
+  "company": "FirstBank",
+  "company_id": "qJYbVfwx"
+ },
+ {
+  "slug": "medspeed",
+  "company": "MedSpeed",
+  "company_id": "qBIaVfw8"
+ },
+ {
+  "slug": "mattamyhomes",
+  "company": "Mattamy Homes",
+  "company_id": "qzkaVfwI"
+ },
+ {
+  "slug": "laserfiche",
+  "company": "Laserfiche",
+  "company_id": "qklaVfwu"
+ },
+ {
+  "slug": "liferay",
+  "company": "Liferay, Inc.",
+  "company_id": "qzH9Vfw4"
+ },
+ {
+  "slug": "newyork-public-radio",
+  "company": "New York Public Radio",
+  "company_id": "qIq9VfwW"
+ },
+ {
+  "slug": "resolver",
+  "company": "Resolver",
+  "company_id": "quqaVfwJ"
+ },
+ {
+  "slug": "gs1us",
+  "company": "GS1 US",
+  "company_id": "qXQaVfwC"
+ },
+ {
+  "slug": "absolute",
+  "company": "Absolute Security",
+  "company_id": "ql9aVfwj"
+ },
+ {
+  "slug": "brinkshome",
+  "company": "Brinks Home",
+  "company_id": "qaRaVfwQ"
+ },
+ {
+  "slug": "nybg",
+  "company": "New York Botanical Garden",
+  "company_id": "qMhaVfwS"
+ },
+ {
+  "slug": "voices",
+  "company": "Voices",
+  "company_id": "qeXbVfw1"
+ },
+ {
+  "slug": "moneycorp",
+  "company": "Moneycorp",
+  "company_id": "qj1bVfwa"
+ },
+ {
+  "slug": "cytomx",
+  "company": "CytomX Therapeutics, Inc.",
+  "company_id": "qBsaVfwS"
+ },
+ {
+  "slug": "equitymethods",
+  "company": "Equity Methods",
+  "company_id": "qmHaVfwS"
+ },
+ {
+  "slug": "teameip",
+  "company": "Elite Insurance Partners",
+  "company_id": "qBWbVfwn"
+ },
+ {
+  "slug": "cjlogisticsamerica",
+  "company": "CJ Logistics",
+  "company_id": "qdNaVfwP"
+ },
+ {
+  "slug": "microvision",
+  "company": "MicroVision",
+  "company_id": "q2GaVfwx"
+ },
+ {
+  "slug": "starwoodcapitalgroup",
+  "company": "Starwood Capital Group",
+  "company_id": "qyFaVfw2"
+ },
+ {
+  "slug": "nychdc",
+  "company": "New York City Housing Development Corporation",
+  "company_id": "q93bVfw2"
+ },
+ {
+  "slug": "aspirepublicschools",
+  "company": "Aspire Public Schools",
+  "company_id": "qjBaVfwJ"
+ },
+ {
+  "slug": "mercycorps",
+  "company": "Prosper Global",
+  "company_id": "qlhaVfwr"
+ },
+ {
+  "slug": "ashcompanies",
+  "company": "American Specialty Health Incorporated",
+  "company_id": "qcLaVfwM"
+ },
+ {
+  "slug": "clearviewfcu",
+  "company": "Clearview Federal Credit Union",
+  "company_id": "qXJaVfwv"
+ },
+ {
+  "slug": "fullpower",
+  "company": "Fullpower Technologies, Inc.",
+  "company_id": "qRW9VfwB"
+ },
+ {
+  "slug": "invue",
+  "company": "Invue",
+  "company_id": "qMtaVfw4"
+ },
+ {
+  "slug": "spectrum-science-communications",
+  "company": "Spectrum Science",
+  "company_id": "qV2bVfwN"
+ },
+ {
+  "slug": "incog",
+  "company": "INCOG BioPharma Services",
+  "company_id": "qyUaVfwh"
+ },
+ {
+  "slug": "dmg",
+  "company": "Divisions Maintenance Group",
+  "company_id": "qi0bVfw8"
+ },
+ {
+  "slug": "jacksonfamilywines",
+  "company": "Jackson Family Wines",
+  "company_id": "qdt9Vfwu"
+ },
+ {
+  "slug": "evolus",
+  "company": "Evolus",
+  "company_id": "qEJaVfwc"
+ },
+ {
+  "slug": "synqor-careers",
+  "company": "SynQor",
+  "company_id": "qG2bVfwy"
+ },
+ {
+  "slug": "mini-circuits",
+  "company": "Mini-Circuits",
+  "company_id": "q7XbVfwU"
+ },
+ {
+  "slug": "groups360",
+  "company": "Groups360",
+  "company_id": "qhZbVfw6"
+ },
+ {
+  "slug": "openlending",
+  "company": "Open Lending",
+  "company_id": "qH5bVfwC"
+ },
+ {
+  "slug": "dominionenterprises",
+  "company": "Dominion Enterprises",
+  "company_id": "qEAaVfw3"
+ },
+ {
+  "slug": "vitalsource",
+  "company": "VitalSource Technologies",
+  "company_id": "qc0bVfw2"
+ },
+ {
+  "slug": "nbbj",
+  "company": "NBBJ",
+  "company_id": "quAaVfwT"
+ },
+ {
+  "slug": "sutrobio",
+  "company": "Sutro Biopharma",
+  "company_id": "qg0bVfw6"
+ },
+ {
+  "slug": "gid",
+  "company": "GID Investment Advisers LLC",
+  "company_id": "qsLaVfw2"
+ },
+ {
+  "slug": "aryaka",
+  "company": "Aryaka Networks, Inc.",
+  "company_id": "qQQaVfwv"
+ },
+ {
+  "slug": "novo",
+  "company": "Novo",
+  "company_id": "qwY9Vfwi"
+ },
+ {
+  "slug": "saama",
+  "company": "Saama Technologies Inc",
+  "company_id": "qEZaVfws"
+ },
+ {
+  "slug": "cmimedia",
+  "company": "CMI Media Group",
+  "company_id": "qWfaVfw0"
+ },
+ {
+  "slug": "zoomcare",
+  "company": "ZoomCare",
+  "company_id": "qURaVfwA"
+ },
+ {
+  "slug": "probablymonsters",
+  "company": "ProbablyMonsters",
+  "company_id": "q4BaVfwu"
+ },
+ {
+  "slug": "prosperglobal",
+  "company": "Prosperglobal",
+  "added": "2026-12-28",
+  "company_id": "qlhaVfwr"
+ },
+ {
+  "slug": "securityfinance",
+  "company": "Securityfinance",
+  "added": "2026-12-28",
+  "company_id": "q34bVfwX"
+ },
+ {
+  "slug": "multivac",
+  "company": "Multivac",
+  "added": "2026-12-28",
+  "company_id": "q51bVfwW"
+ },
+ {
+  "slug": "tibertechnologies",
+  "company": "Tibertechnologies",
+  "added": "2026-12-28",
+  "company_id": "q5XbVfwS"
+ },
+ {
+  "slug": "peninsulaopenspacetrust",
+  "company": "Peninsulaopenspacetrust",
+  "added": "2026-12-28",
+  "company_id": "qgcaVfwh"
+ },
+ {
+  "slug": "act-on-software",
+  "company": "Act On Software",
+  "added": "2026-12-28",
+  "company_id": "qrl9VfwA"
+ },
+ {
+  "slug": "monarchinvestment",
+  "company": "Monarchinvestment",
+  "added": "2026-12-28",
+  "company_id": "qkpaVfwy"
+ },
+ {
+  "slug": "nutanix",
+  "company": "Nutanix",
+  "added": "2026-12-28",
+  "company_id": "qKr9VfwZ"
+ },
+ {
+  "slug": "drillinginfo",
+  "company": "Drillinginfo",
+  "added": "2026-12-28",
+  "company_id": "qpZaVfwd"
+ },
+ {
+  "slug": "leantechio",
+  "company": "Leantechio",
+  "added": "2026-12-28",
+  "company_id": "qqZbVfwf"
+ },
+ {
+  "slug": "meltwater",
+  "company": "Meltwater",
+  "added": "2026-12-28",
+  "company_id": "qi1bVfw9"
+ },
+ {
+  "slug": "sysnetgs",
+  "company": "Sysnetgs",
+  "added": "2026-12-28",
+  "company_id": "qfSaVfwW"
+ },
+ {
+  "slug": "dotdash",
+  "company": "Dotdash",
+  "added": "2026-12-28",
+  "company_id": "qZ1aVfwP"
+ },
+ {
+  "slug": "varonis",
+  "company": "Varonis",
+  "added": "2026-12-28",
+  "company_id": "qTjaVfw1"
+ },
+ {
+  "slug": "catalyze-jobs",
+  "company": "Catalyze Jobs",
+  "added": "2026-12-28",
+  "company_id": "qo0bVfwe"
+ },
+ {
+  "slug": "linkapm",
+  "company": "Linkapm",
+  "added": "2026-12-28",
+  "company_id": "q41bVfwV"
+ },
+ {
+  "slug": "salsa",
+  "company": "Salsa",
+  "added": "2026-12-28",
+  "company_id": "qvwaVfwQ"
+ },
+ {
+  "slug": "antfinancial",
+  "company": "Antfinancial",
+  "added": "2026-12-28",
+  "company_id": "qj2aVfwa"
+ },
+ {
+  "slug": "liquid-robotics-inc",
+  "company": "Liquid Robotics Inc",
+  "added": "2026-12-28",
+  "company_id": "qad9Vfwb"
+ },
+ {
+  "slug": "ness",
+  "company": "Ness",
+  "added": "2026-12-28",
+  "company_id": "qQ0bVfwG"
+ },
+ {
+  "slug": "heitman",
+  "company": "Heitman",
+  "added": "2026-12-28",
+  "company_id": "qZhaVfw5"
+ },
+ {
+  "slug": "blackboard",
+  "company": "Blackboard",
+  "added": "2026-12-28",
+  "company_id": "q1RaVfwH"
+ },
+ {
+  "slug": "nlight",
+  "company": "Nlight",
+  "added": "2026-12-28",
+  "company_id": "q2a9Vfw0"
+ },
+ {
+  "slug": "firstbusinessbank",
+  "company": "Firstbusinessbank",
+  "added": "2026-12-28",
+  "company_id": "qhkaVfwq"
+ },
+ {
+  "slug": "cascade",
+  "company": "Cascade",
+  "added": "2026-12-28",
+  "company_id": "qDNaVfwf"
+ },
+ {
+  "slug": "triton-digital",
+  "company": "Triton Digital",
+  "added": "2026-12-28",
+  "company_id": "qQK9Vfwo"
+ },
+ {
+  "slug": "gsngames",
+  "company": "Gsngames",
+  "added": "2026-12-28",
+  "company_id": "qKPaVfwo"
+ },
+ {
+  "slug": "gvwgroup",
+  "company": "Gvwgroup",
+  "added": "2026-12-28",
+  "company_id": "quiaVfwB"
+ },
+ {
+  "slug": "pathways",
+  "company": "Pathways",
+  "added": "2026-12-28",
+  "company_id": "qz4bVfwt"
+ },
+ {
+  "slug": "excel",
+  "company": "Excel",
+  "added": "2026-12-28",
+  "company_id": "qqDaVfwS"
+ },
+ {
+  "slug": "stelumar-advanced-manufacturing",
+  "company": "Stelumar Advanced Manufacturing",
+  "added": "2026-12-28",
+  "company_id": "qzkaVfwI"
+ },
+ {
+  "slug": "mmgyglobal-careers",
+  "company": "Mmgyglobal Careers",
+  "added": "2026-12-28",
+  "company_id": "qNYbVfwB"
+ },
+ {
+  "slug": "jobvite",
+  "company": "Jobvite",
+  "added": "2026-12-28",
+  "company_id": "qHV9Vfwq"
+ },
+ {
+  "slug": "vipdeskconnect",
+  "company": "Vipdeskconnect",
+  "added": "2026-12-28",
+  "company_id": "qQfaVfwU"
+ },
+ {
+  "slug": "acmjobs",
+  "company": "Acmjobs",
+  "added": "2026-12-28",
+  "company_id": "qltaVfwD"
+ },
+ {
+  "slug": "everyday-health-consumer",
+  "company": "Everyday Health Consumer",
+  "added": "2026-12-28",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "logrhythm",
+  "company": "Logrhythm",
+  "added": "2026-12-28",
+  "company_id": "q31bVfwU"
+ },
+ {
+  "slug": "aop-ica",
+  "company": "Aop Ica",
+  "added": "2026-12-28",
+  "company_id": "qHQaVfwm"
+ },
+ {
+  "slug": "benchmark",
+  "company": "Benchmark",
+  "added": "2026-12-28",
+  "company_id": "qhBaVfwH"
+ },
+ {
+  "slug": "calgaryzoo",
+  "company": "Calgaryzoo",
+  "added": "2026-12-28",
+  "company_id": "qkJaVfwS"
+ },
+ {
+  "slug": "buildersmutual",
+  "company": "Buildersmutual",
+  "added": "2026-12-28",
+  "company_id": "qwBaVfwW"
+ },
+ {
+  "slug": "techsmith",
+  "company": "Techsmith",
+  "added": "2026-12-28",
+  "company_id": "qCwaVfwX"
+ },
+ {
+  "slug": "waldenplaceseniorliving",
+  "company": "Waldenplaceseniorliving",
+  "added": "2026-12-28",
+  "company_id": "qLBaVfwb"
+ },
+ {
+  "slug": "mavenlink",
+  "company": "Mavenlink",
+  "added": "2026-12-28",
+  "company_id": "qndaVfwp"
+ },
+ {
+  "slug": "onedigital",
+  "company": "Onedigital",
+  "added": "2026-12-28",
+  "company_id": "q389VfwZ"
+ },
+ {
+  "slug": "worldfirst",
+  "company": "Worldfirst",
+  "added": "2026-12-28",
+  "company_id": "qj2aVfwa"
+ },
+ {
+  "slug": "midwayusa",
+  "company": "Midwayusa",
+  "added": "2026-12-28",
+  "company_id": "qKj9VfwR"
+ },
+ {
+  "slug": "idealconcepts",
+  "company": "Idealconcepts",
+  "added": "2026-12-28",
+  "company_id": "qsEaVfwV"
+ },
+ {
+  "slug": "sequoialiving",
+  "company": "Sequoialiving",
+  "added": "2026-12-28",
+  "company_id": "qePaVfwS"
+ },
+ {
+  "slug": "sharpreesstealy",
+  "company": "Sharpreesstealy",
+  "added": "2026-12-28",
+  "company_id": "qzQaVfwe"
+ },
+ {
+  "slug": "everyday-health-professional",
+  "company": "Everyday Health Professional",
+  "added": "2026-12-28",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "mashable",
+  "company": "Mashable",
+  "added": "2026-12-28",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "vipre-security-group",
+  "company": "Vipre Security Group",
+  "added": "2026-12-28",
+  "company_id": "q2h9Vfw7"
+ },
+ {
+  "slug": "ayla-networks",
+  "company": "Ayla Networks",
+  "added": "2026-12-28",
+  "company_id": "q9N9VfwK"
+ },
+ {
+  "slug": "pps",
+  "company": "Pps",
+  "added": "2026-12-28",
+  "company_id": "qEZbVfwt"
+ },
+ {
+  "slug": "natixis",
+  "company": "Natixis",
+  "added": "2026-12-28",
+  "company_id": "qn69Vfwh"
+ }
 ]

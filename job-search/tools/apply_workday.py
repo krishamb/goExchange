@@ -1651,8 +1651,13 @@ async def main():
     REFUSED = {}
     def _refused_stop():
         if not REFUSED: return False
-        until = (datetime.datetime.utcnow() + datetime.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        ra = str(REFUSED.get("retry_after") or ""); hrs = max(1.0, min(48.0, int(ra) / 3600)) if ra.isdigit() else 1.0   # 2026-12-28: 1 h (or longer when Workday's Retry-After says so), like every other tool; it was 48 h (applicant 2026-12-14: "Do not pause anything")
+        until = (datetime.datetime.utcnow() + datetime.timedelta(hours=hrs)).strftime("%Y-%m-%dT%H:%M:%SZ")
         json.dump(dict(REFUSED, until=until), open(_RF, "w"))
+        try:   # the sweep tools and the next batch read this pause
+            _bp = os.path.join(HERE, "..", "pipeline", "blocks.json"); _d = json.load(open(_bp)); _d["myworkdayjobs.com"] = {"until": time.time() + hrs * 3600, "code": str(REFUSED.get("status")), "at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "host": REFUSED.get("host"), "note": "Workday bot"}
+            json.dump(_d, open(_bp + ".tmp", "w"), indent=1); os.replace(_bp + ".tmp", _bp)
+        except Exception as _e: print(json.dumps({"note": f"pause not written to blocks.json: {type(_e).__name__}"}), flush=True)
         print(json.dumps({"result": f"WORKDAY REFUSED: {REFUSED['host']} answered {REFUSED['status']} -> batch stopped, Workday paused until {until}"}), flush=True)
         return True
     async with async_playwright() as p:
@@ -1665,7 +1670,7 @@ async def main():
                 st = resp.status
                 if st in (429, 503) or (st in (403, 406) and resp.request.resource_type == "document"):
                     h = resp.url.split("/")[2] if "://" in resp.url else ""
-                    if re.search(r"myworkday(jobs|site)?\.com$", h) and not REFUSED: REFUSED.update(host=h, status=st, url=resp.url[:160])
+                    if re.search(r"myworkday(jobs|site)?\.com$", h) and not REFUSED: REFUSED.update(host=h, status=st, url=resp.url[:160], retry_after=(resp.headers or {}).get("retry-after"))
             except Exception: pass
         ctx.on("response", _on_resp)
         for n, item in enumerate(q):

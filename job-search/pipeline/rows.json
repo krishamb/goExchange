@@ -82581,5 +82581,29 @@
   "id": "367f9ec470d7",
   "added": "2026-12-28T10:11:56Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "AppGate",
+  "title": "Senior/Staff/Principal Backend Appliance Engineer",
+  "url": "https://jobs.workable.com/view/7XVaCEEzim4nyprAU6wri5/hybrid-senior%2Fstaff%2Fprincipal-backend-appliance-engineer-in-new-york-at-appgate-cybersecurity%2C-inc.",
+  "apply_url": "https://jobs.workable.com/view/7XVaCEEzim4nyprAU6wri5/hybrid-senior%2Fstaff%2Fprincipal-backend-appliance-engineer-in-new-york-at-appgate-cybersecurity%2C-inc.",
+  "note": "Posted 2026-12-21 (workable); Hybrid, New York, NY; $150,000 - $250,000. Python and Linux systems behind AppGate's secure-access appliance (service orchestration, TCP/IP, TLS, cryptography); 12+ years for Principal. Workable's form has a human check. Source: Workable 12-28.",
+  "id": "5108e8d7393a",
+  "added": "2026-12-28T10:17:48Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "TRIMEDX",
+  "title": "Senior Software Engineer",
+  "url": "https://trimedx.wd1.myworkdayjobs.com/TMX/job/Anywhere-CO/Senior-Software-Engineer_R15575",
+  "apply_url": "https://trimedx.wd1.myworkdayjobs.com/TMX/job/Anywhere-CO/Senior-Software-Engineer_R15575",
+  "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Full-stack SaaS for healthcare equipment operations; 'US CO Anywhere - Home Office'; pay not stated. Source: Teal -> Workday 12-28.",
+  "id": "5ad27aae3ed2",
+  "added": "2026-12-28T10:22:36Z",
+  "sent": []
  }
 ]
