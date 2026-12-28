@@ -1,9 +1,10 @@
 """oracle.py <tag> [days=7] -> Oracle Recruiting Cloud career sites (rebuilt 2026-11-28).
 
-For every tenant in orc_tenants.json (host, siteNumber, company, fin; rows with "skip" are left out) this runs one
-keyword search per leadership / senior word, newest first, through the public Candidate Experience REST API:
+For every tenant in orc_tenants.json (host, siteNumber, company, fin; rows with "skip" are left out) this reads the job list,
+newest first, 100 at a time until the window ends (since 2026-12-28; ORC_WORDS=a,b runs one keyword search per word instead),
+through the public Candidate Experience REST API:
   https://<host>/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations
-      &finder=findReqs;siteNumber=<site>,limit=50,keyword=<word>,sortBy=POSTING_DATES_DESC
+      &finder=findReqs;siteNumber=<site>,limit=100,offset=<n>,sortBy=POSTING_DATES_DESC
 Requisitions posted inside the window pass harvest.py's title rules and gates.allow; each survivor's details
 (recruitingCEJobRequisitionDetails) then decide location (workplace type, work location, secondary locations and the
 text: remote US or SF Bay Area only, financial institutions included) and pay (stated maximum >= $180K). Rows are
@@ -55,18 +56,35 @@ def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x o
 
 TEN = [t for t in json.load(open(os.path.join(HERE, "orc_tenants.json"))) if not t.get("skip")]
 if os.environ.get("ORC_ONLY"): TEN = [t for t in TEN if t["company"] in os.environ["ORC_ONLY"].split(",")]
+# 2026-12-28: the site's whole list, newest first, 100 at a time until the window ends (1-2 requests per site for most employers) replaces
+# the ten keyword searches; ORC_WORDS=... still runs keyword searches. The title rules below decide either way.
+def pages(host, site):
+    base = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations"
+            f"&finder=findReqs;siteNumber={site},")
+    if os.environ.get("ORC_WORDS"):
+        for w in WORDS:
+            d = get(base + f"limit=50,keyword={urllib.parse.quote(w)},sortBy=POSTING_DATES_DESC")
+            if d is None:
+                if host in REFUSED: return
+                continue
+            yield [r for it in d.get("items") or [] for r in it.get("requisitionList") or []]
+        return
+    off = 0
+    while off < 3000:
+        d = get(base + f"limit=100,offset={off},sortBy=POSTING_DATES_DESC")
+        L = [r for it in (d or {}).get("items") or [] for r in it.get("requisitionList") or []]
+        if not L: return
+        yield L
+        off += len(L); tot = int(((d.get("items") or [{}])[0]).get("TotalJobsCount") or 0)
+        if off >= tot or max((r.get("PostedDate") or "0000") for r in L[-3:]) < CUT: return
+
 keep, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
 for t in TEN:
     host, site, co = t["host"], t["site"], t["company"]; seen = set(); n = 0
-    for w in WORDS:
-        d = get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations"
-                f"&finder=findReqs;siteNumber={site},limit=50,keyword={urllib.parse.quote(w)},sortBy=POSTING_DATES_DESC")
-        if d is None:
-            if host in REFUSED: break
-            continue
-        for it in d.get("items") or []:
-            for r in it.get("requisitionList") or []:
+    for L in pages(host, site):
+        if True:
+            for r in L:
                 rid = r.get("Id"); ti = (r.get("Title") or "").strip()
                 if rid in seen: continue
                 seen.add(rid); n += 1

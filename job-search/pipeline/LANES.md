@@ -19,7 +19,9 @@ roles a lane finds go to the bot; Ashby / Lever roles go to the one-click file; 
 - Before any request, check pipeline/blocks.json for a pause on that host. Stop at the first 401 / 403 / 406 / 429 / 503
   from a host, record a 24 h pause for it in blocks.json ({"until": <epoch>, "code": N, "at": "<UTC>", "note": "..."},
   merging into the file as it is on disk), and send that host nothing more.
-- Never fetch indeed.com, theladders.com, the a16z / Consider boards or the seatgeek Greenhouse board. LinkedIn only
+- Never fetch these, not even one page (copy the list into every agent brief): indeed.com, theladders.com, glassdoor.com, jobright.ai,
+  freehire.me, ventureloop.com, metacareers.com, careers.hadrian.io, careers.celesta.vc, the a16z / Consider boards, the seatgeek and
+  spacexglobal Greenhouse boards, and any host paused in blocks.json. LinkedIn only
   through li.py (it enforces 2 requests / 24 h, 2 h apart). No full Greenhouse sweep (harvest.py ... greenhouse): the
   main session owns that clock; single Greenhouse job or board lookups at most one per 3 s. Ashby / Lever / other ATS
   lookups at most one per 2 s.

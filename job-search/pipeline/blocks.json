@@ -49,9 +49,10 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798126868.5999596,
-  "why": "2026-12-24 14:40Z: 'Too many requests for resources that do not exist (404). Access is temporarily blocked' on the AppGate widget read",
-  "at": "2026-12-24T14:41:08Z"
+  "until": 1798446059,
+  "code": 429,
+  "at": "2026-12-28T07:20:59Z",
+  "note": "Jobgether batch A agent: 429 on its only request; one-hour pause"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -1042,10 +1043,10 @@
   "note": "nyc lane 20261216e: 403 on https://www.kickstarter.com/jobs (one-hour pause)"
  },
  "www.warbyparker.com": {
-  "until": 1797796634.097088,
+  "until": 1798446613.6702793,
   "code": 403,
-  "at": "2026-12-20T18:57:14Z",
-  "note": "ashlev lane 20261220: 403 on https://www.warbyparker.com/careers (one-hour pause)"
+  "at": "2026-12-28T07:30:13Z",
+  "note": "night agents 2026-12-28: 403; one-hour pause (recorded when the agent reported)"
  },
  "bombas.com": {
   "until": 1797453809.0164905,
@@ -1662,9 +1663,10 @@
   "at": "2026-12-17T22:33:04Z"
  },
  "ats.rippling.com": {
-  "until": 1798146316.9580815,
+  "until": 1798446179,
   "code": 403,
-  "at": "2026-12-24T20:05:16Z"
+  "at": "2026-12-28T07:22:59Z",
+  "note": "Jobgether batch A agent: 403; one-hour pause"
  },
  "careers.joinvoy.com": {
   "until": 1797557724.0715854,
@@ -1852,9 +1854,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798401649.8161633,
+  "until": 1798446690.1194859,
   "code": 429,
-  "at": "2026-12-27T19:00:49Z"
+  "at": "2026-12-28T07:31:30Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -5005,10 +5007,10 @@
   "note": "resolve1223 lane B (employer posting check): 403 on https://arcadia.io/careers (one-hour pause)"
  },
  "www.ever.ag": {
-  "until": 1798014840.197201,
+  "until": 1798446613.6702793,
   "code": 403,
-  "at": "2026-12-23T07:34:00Z",
-  "note": "resolve1223 lane B (employer posting check): 403 on https://www.ever.ag/careers (one-hour pause)"
+  "at": "2026-12-28T07:30:13Z",
+  "note": "night agents 2026-12-28: 403; one-hour pause (recorded when the agent reported)"
  },
  "ecommerceguide.com": {
   "until": 1798015397.3616114,
@@ -5017,10 +5019,10 @@
   "note": "resolve1223 lane A: 429 on https://ecommerceguide.com/robots.txt (one-hour pause)"
  },
  "jobgether.com": {
-  "until": 1798015740.6755116,
+  "until": 1798445999,
   "code": 403,
-  "at": "2026-12-23T07:49:00Z",
-  "note": "resolve1223 lane A: 403 on https://jobgether.com/offer/6b24b79229a150d7357e31ca-principal-ai-data-engineer (one-hour pause)"
+  "at": "2026-12-28T07:19:59Z",
+  "note": "Jobgether batch A agent: 403 on an offer page (its public jobs feed had answered); one-hour pause for the whole host"
  },
  "jobs.intel.com": {
   "until": 1798070109.123512,
@@ -5115,5 +5117,41 @@
   "code": 429,
   "at": "2026-12-28T07:03:10Z",
   "host": "careers.qualcomm.com"
+ },
+ "www.logs.com": {
+  "until": 1798445999,
+  "code": 403,
+  "at": "2026-12-28T07:19:59Z",
+  "note": "Jobgether batch A agent: 403 on the LOGS Legal Group site; one-hour pause"
+ },
+ "harmoneyes.com": {
+  "until": 1798446323.6523263,
+  "code": 403,
+  "at": "2026-12-28T07:25:23Z",
+  "note": "Jobgether batch B agent (2026-12-28): 403; one-hour pause (recorded when the agent reported)"
+ },
+ "cai.io": {
+  "until": 1798446323.6523263,
+  "code": 403,
+  "at": "2026-12-28T07:25:23Z",
+  "note": "Jobgether batch B agent (2026-12-28): 403; one-hour pause (recorded when the agent reported)"
+ },
+ "wearedevelopers.com": {
+  "until": 1798446323.6523263,
+  "code": 403,
+  "at": "2026-12-28T07:25:23Z",
+  "note": "Jobgether batch B agent (2026-12-28): 403; one-hour pause (recorded when the agent reported)"
+ },
+ "www.ascensus.com": {
+  "until": 1798446613.6702793,
+  "code": 403,
+  "at": "2026-12-28T07:30:13Z",
+  "note": "night agents 2026-12-28: 403; one-hour pause (recorded when the agent reported)"
+ },
+ "www.exactpayments.com": {
+  "until": 1798446613.6702793,
+  "code": 403,
+  "at": "2026-12-28T07:30:13Z",
+  "note": "night agents 2026-12-28: 403; one-hour pause (recorded when the agent reported)"
  }
 }

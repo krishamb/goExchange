@@ -2100,3 +2100,18 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     itself; agents trace the real employer (same title plus two matching facts) and the employer's own posting date decides.
   * The private profile lost the street line with the old machine. Address-line fields carry the city-level address that the Greenhouse
     rules already use, city and ZIP are filled as before. Put the street back into profile.json when the applicant sends it.
+- 2026-12-28 ~07:30Z (ops): Greenhouse sweeps now leave out boards whose company the rules refuse anyway (gh_skip.py: at the 2-application
+  limit, never-apply, interviewing): 484 of 2,114 boards, so each round reaches about 30% more usable boards (HARVEST_GH_ALL=1 reads all).
+  * oracle.py reads each site newest first, 100 postings a page, instead of ten keyword searches; orc_tenants.json has 165 sites (121 new,
+    28 of them skipped as low value). Coherent's Oracle form ends with a typed e-signature ("I am signing and submitting this application"),
+    so its roles go to Apply Myself.
+  * Never open these mirrors or boards, in agents too (put the list in every brief): freehire.me, jobright.ai, theladders.com, indeed.com,
+    linkedin.com (main session only, once a day), glassdoor.com, VentureLoop, a16z / Consider-hosted boards, careers.celesta.vc,
+    careers.hadrian.io, metacareers.com. An agent opened about ten freehire.me pages tonight because its brief did not name the site.
+  * Eftsure's Teamtailor posting calls the employer "Relish": same company, already applied.
+  * The shared web search allowance (1,000 calls) ran out during tonight's agents; it refills at about 100 an hour. Give each agent a small budget.
+- 2026-12-28 ~07:40Z (ops): ADP Workforce Now careers (workforcenow.adp.com/mascsr/...) can be filled by a script: no robots rule, no human check, a guest sign-in with a
+  one-time code sent by email (pick email, not text), then personal data, resume, questions, self-ID, review and "Self-Attest & Submit" (not reached yet: check whether it asks
+  for a typed signature). Address line 1 takes at most 30 characters. "Finish later" keeps a draft. RegEd's Data Architect draft waits for one answer only the applicant has.
+  * tools: scratchpad oneoff/repl.py + rc.sh keep one browser page open and run small steps against it (output masked); copied to tools/page_repl.py.
+  * ttrec.py (Teamtailor + Recruitee, 155 sites with US jobs, about 4 minutes) is part of run_extra.sh. First run: 111 postings in 7 days, 0 fits.

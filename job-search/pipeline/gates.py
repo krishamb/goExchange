@@ -54,6 +54,7 @@ ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane):
          "walmartglobaltech": "walmart", "openaideploymentcompany": "openai", "franklintempletoninvestments": "franklintempleton", "franklintempletoncompanies": "franklintempleton",   # 2026-12-20 (dice lane): Dice's "Franklin Templeton Investments" passed the gate as new although rows.json lists its AI Solutions Director under "Franklin Templeton"
          "embeddingvc": "openart",   # 2026-12-18 (ashfresh lane): the embedding-vc Ashby board hosts OpenArt's postings
          "root": "rootinsurance",   # 2026-12-18 (dice lane): "Root Inc." / "Root" is Root Insurance (reviewed and applied under that name)
+         "relish": "eftsure",   # 2026-12-28: Eftsure's Teamtailor posting names the employer "Relish"
          "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 def key(s):

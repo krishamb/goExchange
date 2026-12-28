@@ -1,291 +1,1166 @@
 [
- {
-  "host": "eeho.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Oracle",
-  "fin": false
- },
- {
-  "host": "egug.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "American Express",
-  "fin": true
- },
- {
-  "host": "eofe.fa.us2.oraclecloud.com",
-  "site": "CX_3001",
-  "company": "BNY",
-  "fin": true
- },
- {
-  "host": "jpmc.fa.oraclecloud.com",
-  "site": "CX_1001",
-  "company": "JPMorganChase",
-  "fin": true
- },
- {
-  "host": "hcgn.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Citizens",
-  "fin": true
- },
- {
-  "host": "hctz.fa.us2.oraclecloud.com",
-  "site": "CX_1001",
-  "company": "onsemi",
-  "fin": false
- },
- {
-  "host": "emit.fa.ca3.oraclecloud.com",
-  "site": "CX_2001",
-  "company": "WSP",
-  "fin": false,
-  "skip": "engineering consulting firm (consulting delivery)"
- },
- {
-  "host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_2",
-  "company": "EXL",
-  "fin": false,
-  "skip": "analytics / BPO services firm (consulting delivery)"
- },
- {
-  "company": "Akamai Technologies",
-  "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "fin": false,
-  "note": "added 2026-12-15 (leadership lane): Akamai hires here, not on Workday. Its one-time-code email did not arrive on 12-15, so its rows go to Apply Myself."
- },
- {
-  "company": "Ford Motor Company",
-  "host": "efds.fa.em5.oraclecloud.com",
-  "site": "CX_1",
-  "fin": false,
-  "note": "added 2026-12-15 (leadership lane): Palo Alto (Advanced EV) software roles."
- },
- {
-  "company": "Stellarus",
-  "host": "ecge.fa.us2.oraclecloud.com",
-  "site": "CX_6001",
-  "fin": false,
-  "note": "added 2026-12-15 (leadership lane): Blue Shield of California's health-tech company (Oakland). Its form needs Education/Experience entries + typed name."
- },
- {
-  "company": "Infoblox",
-  "host": "efpv.fa.us6.oraclecloud.com",
-  "site": "CX_1",
-  "fin": false,
-  "note": "added 2026-12-15: its one-time-code email did not arrive on 12-14."
- },
- {
-  "host": "hdpc.fa.us2.oraclecloud.com",
-  "site": "LateralHiring",
-  "company": "Goldman Sachs",
-  "fin": true,
-  "note": "2026-12-17 mded lane: Goldman Sachs higher.gs.com roles live on this Oracle tenant"
- },
- {
-  "host": "fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Hertz",
-  "fin": false,
-  "note": "2026-12-18 wdsearch lane"
- },
- {
-  "host": "ebxr.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "DTCC",
-  "fin": true,
-  "note": "2026-12-18 wdsearch lane (Tampa office)"
- },
- {
-  "host": "hdid.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Jefferies",
-  "fin": true
- },
- {
-  "host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_2001",
-  "company": "Chubb",
-  "fin": true
- },
- {
-  "host": "ebwg.fa.us2.oraclecloud.com",
-  "site": "CX",
-  "company": "ACI Worldwide",
-  "fin": false
- },
- {
-  "host": "fa-etum-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "floridablue",
-  "company": "Florida Blue",
-  "fin": true
- },
- {
-  "host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Mayo Clinic",
-  "fin": false
- },
- {
-  "host": "hccz.fa.em3.oraclecloud.com",
-  "site": "CX_2",
-  "company": "Pearson",
-  "fin": false
- },
- {
-  "host": "icbpjb.fa.ocs.oraclecloud.com",
-  "site": "LazardProfessionalCareers",
-  "company": "Lazard",
-  "fin": true
- },
- {
-  "host": "ejwl.fa.us2.oraclecloud.com",
-  "site": "MI_CS_1",
-  "company": "Marriott",
-  "fin": false
- },
- {
-  "host": "ejwl.fa.us2.oraclecloud.com",
-  "site": "CX",
-  "company": "Marriott",
-  "fin": false
- },
- {
-  "host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Nokia",
-  "fin": false
- },
- {
-  "host": "ecge.fa.us2.oraclecloud.com",
-  "site": "CX_1003",
-  "company": "Blue Shield of California",
-  "fin": false
- },
- {
-  "host": "hcgn.fa.us2.oraclecloud.com",
-  "site": "CX_5001",
-  "company": "Citizens",
-  "fin": true
- },
- {
-  "host": "edyy.fa.us2.oraclecloud.com",
-  "site": "CX_2002",
-  "company": "Digital Remedy",
-  "fin": false
- },
- {
-  "host": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Verisk",
-  "fin": true,
-  "note": "2026-12-21T21:27:18Z g5 lane: Verisk; insurance data / AI analytics; many remote US roles"
- },
- {
-  "host": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CSXCareers",
-  "company": "CSX",
-  "fin": false,
-  "note": "2026-12-21T21:27:18Z g5 lane: CSX; Jacksonville FL HQ (Florida any mode); also site CX"
- },
- {
-  "host": "ebhz.fa.us2.oraclecloud.com",
-  "site": "Onity",
-  "company": "Onity Group",
-  "fin": true,
-  "note": "2026-12-21T21:27:18Z g5 lane: Onity Group (formerly Ocwen; West Palm Beach FL)"
- },
- {
-  "host": "ibpwjb.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "First Horizon",
-  "fin": true,
-  "note": "2026-12-21T21:27:18Z g5 lane: First Horizon (bank)"
- },
- {
-  "host": "eeab.fa.us2.oraclecloud.com",
-  "site": "CItizensCareers",
-  "company": "Citizens Property Insurance",
-  "fin": true,
-  "note": "2026-12-21T21:27:18Z g5 lane: Citizens Property Insurance (Florida)"
- },
- {
-  "host": "ejrz.fa.us2.oraclecloud.com",
-  "site": "CX_5001",
-  "company": "VITAS Healthcare",
-  "fin": false,
-  "note": "2026-12-21T21:27:18Z g5 lane: VITAS Healthcare (Miami); low value"
- },
- {
-  "host": "efuq.fa.us6.oraclecloud.com",
-  "site": "HiltonGrandVacations",
-  "company": "Hilton Grand Vacations",
-  "fin": false,
-  "note": "2026-12-21T21:32:32Z g4 lane: Hilton Grand Vacations (Orlando, FL)"
- },
- {
-  "host": "ecqf.fa.em2.oraclecloud.com",
-  "site": "IpsosCareers",
-  "company": "Ipsos",
-  "fin": false,
-  "note": "2026-12-21T21:38:38Z g3 lane (NYC US HQ)"
- },
- {
-  "host": "hdbt.fa.us2.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Signature Aviation",
-  "fin": false,
-  "note": "2026-12-22T04:04:12Z hourly bi1222b lead (Lead AI Application Developer, remote US); jobs.signatureaviation.com fronts this Oracle site; robots.txt 404"
- },
- {
-  "host": "ehac.fa.us6.oraclecloud.com",
-  "site": "CX_1",
-  "company": "Williams-Sonoma",
-  "fin": false,
-  "note": "2026-12-23T09:40:55Z svbig2 lane: careers.williams-sonomainc.com fronts this Oracle site"
- },
- {
-  "host": "edel.fa.us2.oraclecloud.com",
-  "site": "CX_2001",
-  "company": "Fortinet",
-  "fin": false,
-  "note": "2026-12-23T09:40:55Z svbig1 lane: Fortinet careers run on this Oracle site"
- },
- {
-  "host": "eofd.fa.us6.oraclecloud.com",
-  "site": "CX_1001",
-  "company": "Albertsons",
-  "fin": false,
-  "note": "2026-12-23T10:02:58Z exweb lane: Albertsons (Pleasanton) careers run on this Oracle site"
- },
- {
-  "host": "ibqbjb.fa.ocs.oraclecloud.com",
-  "site": "Honeywell",
-  "company": "Honeywell",
-  "fin": false,
-  "note": "2026-12-23T15:03:34Z careers.honeywell.com redirects to this Oracle site (site number Honeywell)"
- },
- {
-  "host": "hdow.fa.us6.oraclecloud.com",
-  "site": "CX_1003",
-  "company": "Cantor Fitzgerald / BGC",
-  "fin": true,
-  "added": "2026-12-23 (exec2 lane: answers; finance)"
- },
- {
-  "host": "ejta.fa.us6.oraclecloud.com",
-  "site": "CX_2001",
-  "company": "Fortive",
-  "fin": false,
-  "added": "2026-12-28"
- },
- {
-  "host": "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com",
-  "site": "CX_1",
-  "company": "TriNet",
-  "fin": false,
-  "added": "2026-12-28"
- }
+{
+"host": "eeho.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Oracle",
+"fin": false
+},
+{
+"host": "egug.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "American Express",
+"fin": true
+},
+{
+"host": "eofe.fa.us2.oraclecloud.com",
+"site": "CX_3001",
+"company": "BNY",
+"fin": true
+},
+{
+"host": "jpmc.fa.oraclecloud.com",
+"site": "CX_1001",
+"company": "JPMorganChase",
+"fin": true
+},
+{
+"host": "hcgn.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Citizens",
+"fin": true
+},
+{
+"host": "hctz.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "onsemi",
+"fin": false
+},
+{
+"host": "emit.fa.ca3.oraclecloud.com",
+"site": "CX_2001",
+"company": "WSP",
+"fin": false,
+"skip": "engineering consulting firm (consulting delivery)"
+},
+{
+"host": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2",
+"company": "EXL",
+"fin": false,
+"skip": "analytics / BPO services firm (consulting delivery)"
+},
+{
+"company": "Akamai Technologies",
+"host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"fin": false,
+"note": "added 2026-12-15 (leadership lane): Akamai hires here, not on Workday. Its one-time-code email did not arrive on 12-15, so its rows go to Apply Myself."
+},
+{
+"company": "Ford Motor Company",
+"host": "efds.fa.em5.oraclecloud.com",
+"site": "CX_1",
+"fin": false,
+"note": "added 2026-12-15 (leadership lane): Palo Alto (Advanced EV) software roles."
+},
+{
+"company": "Stellarus",
+"host": "ecge.fa.us2.oraclecloud.com",
+"site": "CX_6001",
+"fin": false,
+"note": "added 2026-12-15 (leadership lane): Blue Shield of California's health-tech company (Oakland). Its form needs Education/Experience entries + typed name."
+},
+{
+"company": "Infoblox",
+"host": "efpv.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"fin": false,
+"note": "added 2026-12-15: its one-time-code email did not arrive on 12-14."
+},
+{
+"host": "hdpc.fa.us2.oraclecloud.com",
+"site": "LateralHiring",
+"company": "Goldman Sachs",
+"fin": true,
+"note": "2026-12-17 mded lane: Goldman Sachs higher.gs.com roles live on this Oracle tenant"
+},
+{
+"host": "fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Hertz",
+"fin": false,
+"note": "2026-12-18 wdsearch lane"
+},
+{
+"host": "ebxr.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "DTCC",
+"fin": true,
+"note": "2026-12-18 wdsearch lane (Tampa office)"
+},
+{
+"host": "hdid.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Jefferies",
+"fin": true
+},
+{
+"host": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"company": "Chubb",
+"fin": true
+},
+{
+"host": "ebwg.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "ACI Worldwide",
+"fin": false
+},
+{
+"host": "fa-etum-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "floridablue",
+"company": "Florida Blue",
+"fin": true
+},
+{
+"host": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Mayo Clinic",
+"fin": false
+},
+{
+"host": "hccz.fa.em3.oraclecloud.com",
+"site": "CX_2",
+"company": "Pearson",
+"fin": false
+},
+{
+"host": "icbpjb.fa.ocs.oraclecloud.com",
+"site": "LazardProfessionalCareers",
+"company": "Lazard",
+"fin": true
+},
+{
+"host": "ejwl.fa.us2.oraclecloud.com",
+"site": "MI_CS_1",
+"company": "Marriott",
+"fin": false
+},
+{
+"host": "ejwl.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Marriott",
+"fin": false
+},
+{
+"host": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Nokia",
+"fin": false
+},
+{
+"host": "ecge.fa.us2.oraclecloud.com",
+"site": "CX_1003",
+"company": "Blue Shield of California",
+"fin": false
+},
+{
+"host": "hcgn.fa.us2.oraclecloud.com",
+"site": "CX_5001",
+"company": "Citizens",
+"fin": true
+},
+{
+"host": "edyy.fa.us2.oraclecloud.com",
+"site": "CX_2002",
+"company": "Digital Remedy",
+"fin": false
+},
+{
+"host": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Verisk",
+"fin": true,
+"note": "2026-12-21T21:27:18Z g5 lane: Verisk; insurance data / AI analytics; many remote US roles"
+},
+{
+"host": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CSXCareers",
+"company": "CSX",
+"fin": false,
+"note": "2026-12-21T21:27:18Z g5 lane: CSX; Jacksonville FL HQ (Florida any mode); also site CX"
+},
+{
+"host": "ebhz.fa.us2.oraclecloud.com",
+"site": "Onity",
+"company": "Onity Group",
+"fin": true,
+"note": "2026-12-21T21:27:18Z g5 lane: Onity Group (formerly Ocwen; West Palm Beach FL)"
+},
+{
+"host": "ibpwjb.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "First Horizon",
+"fin": true,
+"note": "2026-12-21T21:27:18Z g5 lane: First Horizon (bank)"
+},
+{
+"host": "eeab.fa.us2.oraclecloud.com",
+"site": "CItizensCareers",
+"company": "Citizens Property Insurance",
+"fin": true,
+"note": "2026-12-21T21:27:18Z g5 lane: Citizens Property Insurance (Florida)"
+},
+{
+"host": "ejrz.fa.us2.oraclecloud.com",
+"site": "CX_5001",
+"company": "VITAS Healthcare",
+"fin": false,
+"note": "2026-12-21T21:27:18Z g5 lane: VITAS Healthcare (Miami); low value"
+},
+{
+"host": "efuq.fa.us6.oraclecloud.com",
+"site": "HiltonGrandVacations",
+"company": "Hilton Grand Vacations",
+"fin": false,
+"note": "2026-12-21T21:32:32Z g4 lane: Hilton Grand Vacations (Orlando, FL)"
+},
+{
+"host": "ecqf.fa.em2.oraclecloud.com",
+"site": "IpsosCareers",
+"company": "Ipsos",
+"fin": false,
+"note": "2026-12-21T21:38:38Z g3 lane (NYC US HQ)"
+},
+{
+"host": "hdbt.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Signature Aviation",
+"fin": false,
+"note": "2026-12-22T04:04:12Z hourly bi1222b lead (Lead AI Application Developer, remote US); jobs.signatureaviation.com fronts this Oracle site; robots.txt 404"
+},
+{
+"host": "ehac.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"company": "Williams-Sonoma",
+"fin": false,
+"note": "2026-12-23T09:40:55Z svbig2 lane: careers.williams-sonomainc.com fronts this Oracle site"
+},
+{
+"host": "edel.fa.us2.oraclecloud.com",
+"site": "CX_2001",
+"company": "Fortinet",
+"fin": false,
+"note": "2026-12-23T09:40:55Z svbig1 lane: Fortinet careers run on this Oracle site"
+},
+{
+"host": "eofd.fa.us6.oraclecloud.com",
+"site": "CX_1001",
+"company": "Albertsons",
+"fin": false,
+"note": "2026-12-23T10:02:58Z exweb lane: Albertsons (Pleasanton) careers run on this Oracle site"
+},
+{
+"host": "ibqbjb.fa.ocs.oraclecloud.com",
+"site": "Honeywell",
+"company": "Honeywell",
+"fin": false,
+"note": "2026-12-23T15:03:34Z careers.honeywell.com redirects to this Oracle site (site number Honeywell)"
+},
+{
+"host": "hdow.fa.us6.oraclecloud.com",
+"site": "CX_1003",
+"company": "Cantor Fitzgerald / BGC",
+"fin": true,
+"added": "2026-12-23 (exec2 lane: answers; finance)"
+},
+{
+"host": "ejta.fa.us6.oraclecloud.com",
+"site": "CX_2001",
+"company": "Fortive",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "TriNet",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edmn.fa.us2.oraclecloud.com",
+"site": "CX_6001",
+"company": "Caesars Entertainment",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ecnf.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Tradeweb",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "hcwp.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Coherent",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-exew-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "RB Global",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "iaaviz.fa.ocs.oraclecloud.com",
+"site": "Jobs-at-Icertis",
+"company": "Icertis",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ejep.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Delta Dental of California",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-emad-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_6001",
+"company": "Majesco",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "careersearch.stanford.edu",
+"site": "Stanford",
+"company": "Stanford University",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "iazuqy.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "UCSF",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-emkq-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"company": "Ascot",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "hddl.fa.us2.oraclecloud.com",
+"site": "CX_2",
+"company": "NMDP",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eklm.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Wesco",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eczd.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Yum! Brands",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ejko.fa.us2.oraclecloud.com",
+"site": "CX_2",
+"company": "Emergent Holdings (AF Group)",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "ejcu.fa.us6.oraclecloud.com",
+"site": "CX_1033",
+"company": "Con Edison",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "GM Financial",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "StaplesInc",
+"company": "Staples",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edix.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Corsair",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hckd.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Molina Healthcare",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "egsd.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "State Bar of California",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hdep.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Digital Realty",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ekkk.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"company": "UnitedLex",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcjy.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Cooper Companies",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edqv.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "GCI",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hdow.fa.us6.oraclecloud.com",
+"site": "CX_1001",
+"company": "Newmark",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcxs.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Kroll",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "hczw.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "CSC",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ekgn.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"company": "Myriad Genetics",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "evac.fa.us2.oraclecloud.com",
+"site": "CX_2",
+"company": "Providence",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hdjq.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Emerson",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "egmn.fa.us2.oraclecloud.com",
+"site": "Harmonic",
+"company": "Harmonic",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ehtl.fa.us6.oraclecloud.com",
+"site": "CX",
+"company": "Resideo",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ebwb.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Hologic",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "NFCU",
+"company": "Navy Federal Credit Union",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "ebhu.fa.us2.oraclecloud.com",
+"site": "Careers",
+"company": "Cetera Financial Group",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "hcal.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Subaru of America",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcwt.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Denso",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ejko.fa.us2.oraclecloud.com",
+"site": "CX_3",
+"company": "Blue Cross Blue Shield of Michigan",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "hdde.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Rheem",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "egua.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Conduent",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "iadugs.fa.ocs.oraclecloud.com",
+"site": "CX_1001",
+"company": "Legrand",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ecsr.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Vanderbilt University",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "gka.fa.us1.oraclecloud.com",
+"site": "CX",
+"company": "Eastern Bank",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"company": "Computershare",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "eedu.fa.em3.oraclecloud.com",
+"site": "CX_1003",
+"company": "WTW",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "ebwh.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Macy's",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcml.fa.us2.oraclecloud.com",
+"site": "AEO-Careers",
+"company": "American Eagle Outfitters",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Berkshire Hathaway Energy",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "houstonisd-ibffqy.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Houston ISD",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eicl.fa.em5.oraclecloud.com",
+"site": "CORP",
+"company": "Carnival Corporation",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-elzs-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"company": "Manhattan District Attorney's Office",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-epcb-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"company": "Verint",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ebfr.fa.us2.oraclecloud.com",
+"site": "jobs",
+"company": "Oceaneering",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ecyq.fa.em2.oraclecloud.com",
+"site": "CX_1",
+"company": "DNV",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hbbq.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "American Bureau of Shipping",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "FirstEnergy",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "emje.fa.us6.oraclecloud.com",
+"site": "CX_1001",
+"company": "Southern Company",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hdnn.fa.us6.oraclecloud.com",
+"site": "CX",
+"company": "Arconic",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_26",
+"company": "Duracell",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ejia.fa.us6.oraclecloud.com",
+"site": "CX_1001",
+"company": "S&C Electric",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcor.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Midmark",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eoje.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Black Box",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"company": "Worthington Enterprises",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "iaxmqy.fa.ocs.oraclecloud.com",
+"site": "Wingstop-GSC",
+"company": "Wingstop",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eczy.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Acosta Group",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "ADT",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hdjm.fa.ca2.oraclecloud.com",
+"site": "CX_5",
+"company": "URUS Group",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "icfcjb.fa.ocs.oraclecloud.com",
+"site": "Aerospace",
+"company": "Honeywell Aerospace",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ecvz.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Adventist Health",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-eups-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "ULSolutionsCareers",
+"company": "UL Solutions",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Cummins",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-exty-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Howmet Aerospace",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "egup.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Vertiv",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edmn.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Caesars Entertainment",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "First Solar",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "cva.fa.us1.oraclecloud.com",
+"site": "CX_3",
+"company": "StandardAero",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "hcog.fa.em2.oraclecloud.com",
+"site": "CX_1",
+"company": "Intertek",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"company": "SCOR",
+"fin": true,
+"added": "2026-12-28"
+},
+{
+"host": "eduu.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "ICU Medical",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edbz.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Texas Instruments",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ejhp.fa.us6.oraclecloud.com",
+"site": "CX_2",
+"company": "Sherwin-Williams",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "egay.fa.us6.oraclecloud.com",
+"site": "CX_4001",
+"company": "NOV",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Community Health Systems",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Weatherford",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "etyy.fa.ap2.oraclecloud.com",
+"site": "CX_1",
+"company": "Kulicke & Soffa",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1002",
+"company": "UTHealth Houston",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "healthpartners",
+"company": "HealthPartners",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "eeug.fa.us6.oraclecloud.com",
+"site": "CX",
+"company": "Diebold Nixdorf",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ebgj.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Pella",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "tulane-ibqejb.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Tulane University",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "epyc.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Clean Harbors",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "edqo.fa.us2.oraclecloud.com",
+"site": "CX_3001",
+"company": "ITC Holdings",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "egoh.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Choctaw Nation of Oklahoma",
+"fin": false,
+"added": "2026-12-28"
+},
+{
+"host": "ehtl.fa.us6.oraclecloud.com",
+"site": "CX_2",
+"company": "ADI Global Distribution",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "ekkh.fa.us2.oraclecloud.com",
+"site": "CX_2002",
+"company": "Hormel Foods",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "University of Maine System",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eluq.fa.us2.oraclecloud.com",
+"site": "CX_2001",
+"company": "Kroger",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "egud.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "AutoZone",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "efet.fa.us2.oraclecloud.com",
+"site": "CX_1009",
+"company": "Hilton",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "ibnjjb.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Lifepoint Health",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "hdox.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"company": "Quest Diagnostics",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eodr.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Tenet Healthcare",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eppr.fa.us2.oraclecloud.com",
+"site": "CX_2",
+"company": "Northwell Health",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "emcm.fa.us2.oraclecloud.com",
+"site": "WMCareers",
+"company": "WM",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eimy.fa.us6.oraclecloud.com",
+"site": "CX_1",
+"company": "UW Health",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "erqh.fa.us2.oraclecloud.com",
+"site": "CX_1001",
+"company": "Atlantic Health System",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "elar.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Inova",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "ertr.fa.us2.oraclecloud.com",
+"site": "CX_3001",
+"company": "INTEGRIS Health",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "hcqq.fa.us2.oraclecloud.com",
+"site": "CX_5004",
+"company": "RH",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eswt.fa.us6.oraclecloud.com",
+"site": "CX_1001",
+"company": "UC Health",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "eljs.fa.us2.oraclecloud.com",
+"site": "CX",
+"company": "Tiffany & Co.",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "ibwujb.fa.ocs.oraclecloud.com",
+"site": "CX_1001",
+"company": "Ralliant",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "ekkf.fa.em2.oraclecloud.com",
+"site": "CX",
+"company": "Samsonite",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "fa-ewdg-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CynclyJobs",
+"company": "Cyncly",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "cbcz.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "OPEX",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "elrj.fa.us2.oraclecloud.com",
+"site": "CX_9001",
+"company": "Omnicell",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "emdz.fa.us2.oraclecloud.com",
+"site": "CX_2001",
+"company": "Rice University",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1",
+"company": "Arlington County",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "edxn.fa.us2.oraclecloud.com",
+"site": "CX_5001",
+"company": "BXP",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "fa-ewto-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1001",
+"company": "Milestone Systems",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "fa-emxf-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"company": "Tauck",
+"fin": false,
+"added": "2026-12-28",
+"skip": "low value: no US technology role seen (2026-12-28)"
+}
 ]

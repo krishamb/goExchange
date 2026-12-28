@@ -79931,7 +79931,9 @@
   "note": "Posted 2026-12-22 (greenhouse); location as posted; $180,000 \u2013 $260,000.  Source: Greenhouse h1222g (posted 2026-12-22).",
   "id": "6a98d2b9e6e6",
   "added": "2026-12-22T16:52:50Z",
-  "sent": []
+  "sent": [],
+  "dropped": "rejected before for this role (gates.py)",
+  "dropped_at": "2026-12-28T07:27:52Z"
  },
  {
   "route": "bot_hold",
@@ -82160,6 +82162,42 @@
   "note": "Posted 2026-12-27 (ashby); remote, Remote (US); $150K - $200K plus $50K - $75K bonus. Agentic recruiting platform; asks for an ex-founder or ex-founding engineer. Source: re-post check 12-28.",
   "id": "e7045ebb3dc6",
   "added": "2026-12-28T07:07:59Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "adp",
+  "company": "RegEd",
+  "title": "Data Architect",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=aa92f3b5-e9c1-43a1-85bf-a6c418e4cce7&ccId=19000101_000001&jobId=578035&lang=en_US&source=CC2",
+  "apply_url": "",
+  "note": "Draft saved 12-28 under Saved for Later in RegEd's ADP career center (sign in with your email code). Left for you: 'largest production dataset you have worked with directly' (your files give no size), the voluntary self-ID page and the final attestation. On the tools question the bot ticked only Python and Apache Spark, which your resume shows; add SQL Server, SSIS or the Azure tools if you have used them. Posted 2026-12-21 (adp); Remote, Remote (US; 24 hiring states incl. CA and NY); $100,000 - $200,000. Employer's ADP posting 2026-12-21, a new requisition for an opening that also ran from September to about Dec 10. Compliance software for insurance and brokerage firms; Databricks, ADLS Gen2, Unity Catalog, Purview; 10+ years. The posting says offers near the maximum are not typical. Source: Jobgether trace 12-28.",
+  "id": "135ff9642e43",
+  "added": "2026-12-28T07:25:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "HarmonEyes (RightEye)",
+  "title": "Principal Platform Engineer",
+  "url": "https://jobs.smartrecruiters.com/RightEye/744000168237490-principal-platform-engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (smartrecruiters); Remote, Remote (US); pay not stated. Leads a small team building an eye-tracking AI platform; Python and C++ (C++ fluency required), Terraform, OAuth. They only review applications that include a GitHub profile or personal website, the resume with a LinkedIn link, and a cover letter. SmartRecruiters stops bots. Source: Jobgether trace 12-28.",
+  "id": "19088de20bec",
+  "added": "2026-12-28T07:25:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "Coherent",
+  "title": "Principal Data Engineer",
+  "url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016301",
+  "apply_url": "",
+  "note": "Needs your typed e-signature at the end of the form, which the bot never gives. The bot's trial run could answer every other required question. Posted 2026-12-21 (oraclecloud); Hybrid, Santa Clara, CA (hybrid / remote); $108,750 - $186,188. Sets architecture and multi-year direction for data platforms; 9+ years; Python, SQL, streaming and batch, lakehouse.  Source: Oracle new sites 12-28.",
+  "id": "d2547c16b323",
+  "added": "2026-12-28T07:28:03Z",
   "sent": []
  }
 ]

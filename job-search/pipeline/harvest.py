@@ -270,13 +270,21 @@ if "greenhouse" in B and not os.environ.get("HARVEST_ONLY") and not os.environ.g
     GH_ROT = int((BLOCKS.get("gh_next") or {}).get("i", 0)) % len(B["greenhouse"])
     B["greenhouse"] = B["greenhouse"][GH_ROT:] + B["greenhouse"][:GH_ROT]
     if GH_ROT: print(f"  greenhouse: starting at board {GH_ROT} of {len(B['greenhouse'])} (where the last refused sweep stopped)", flush=True)
+# 2026-12-28: boards of companies the rules refuse whatever the role is (2 applications already sent or listed, never-apply,
+# interviewing) are not read: about 480 of 2,114, and Greenhouse answers only a few hundred board reads a day. HARVEST_GH_ALL=1 reads them too.
+GH_SKIP = {}
+if "greenhouse" in B and B["greenhouse"] and not FROM and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED") and not os.environ.get("HARVEST_GH_ALL"):
+    try:
+        import gh_skip; GH_SKIP = gh_skip.skip_boards(B["greenhouse"])
+        print(f"  greenhouse: {len(GH_SKIP)} boards left out (company at the application limit, never-apply or interviewing)", flush=True)
+    except Exception as _e: print("  greenhouse skip list failed:", repr(_e)[:200], flush=True)
 # 2026-12-19: Greenhouse allows roughly 13 board reads an hour, so a full pass takes ~6 days. Each stretch first reads a
 # rotating slice of pipeline/gh_priority.json (boards with fits / applications in the last 30 days, built by gh_priority.py;
 # HARVEST_GH_PRIORITY boards, default 20, 0 turns it off), then continues the normal rotation.
 GH_PRI, GH_PRI_I, GH_PRI_ALL = [], 0, []
 if "greenhouse" in B and B["greenhouse"] and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED"):
     try:
-        _gb = set(B["greenhouse"]); GH_PRI_ALL = [x for x in json.load(open(os.path.join(HERE, "gh_priority.json"))) if x in _gb]
+        _gb = set(B["greenhouse"]); GH_PRI_ALL = [x for x in json.load(open(os.path.join(HERE, "gh_priority.json"))) if x in _gb and x not in GH_SKIP]
     except Exception: GH_PRI_ALL = []
     _pn = int(os.environ.get("HARVEST_GH_PRIORITY", "20"))
     if GH_PRI_ALL and _pn > 0:
@@ -306,7 +314,7 @@ def _gh_checkpoint(_jobs):
             save_block("gh_pri_next", {"i": (GH_PRI_I + _pr) % len(GH_PRI_ALL), "read": _pr, "of": len(GH_PRI_ALL), "at": _now, "partial": True})
         _L = B.get("greenhouse") or []
         if _L:
-            _j = next((k for k, x in enumerate(_L) if x not in _rd), None)
+            _j = next((k for k, x in enumerate(_L) if x not in _rd and x not in GH_SKIP), None)
             save_block("gh_next", {"i": 0 if _j is None else (GH_ROT + _j) % len(_L), "read": len(_rd), "of": len(_L), "at": _now, "partial": True})
         save_block("gh_last", {"t": time.time()})
         print(f"  greenhouse checkpoint: {len(_rd)} boards read, {sum(1 for j in _jobs if j.get('ats') == 'greenhouse')} postings saved", flush=True)
@@ -314,6 +322,7 @@ def _gh_checkpoint(_jobs):
 for a in ([] if FROM else ATS):
     _order = B.get(a, [])
     if a == "greenhouse" and GH_PRI: _ps = set(GH_PRI); _order = GH_PRI + [x for x in _order if x not in _ps]   # priority boards first (see GH_PRI)
+    if a == "greenhouse" and GH_SKIP: _order = [x for x in _order if x not in GH_SKIP]
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
         for _k, res in enumerate(ex.map(FN[a], _order), 1):
             jobs.extend(res)
@@ -324,7 +333,7 @@ for a in ([] if FROM else ATS):
         print(f"  greenhouse: read {_pr} of {len(GH_PRI)} priority boards", flush=True)
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY"): save_block("gh_last", {"t": time.time()})   # only a full sweep resets the clock
     if a == "greenhouse" and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED") and B.get(a):
-        _L = B[a]; _j = next((k for k, x in enumerate(_L) if x not in GH_READ), None)
+        _L = B[a]; _j = next((k for k, x in enumerate(_L) if x not in GH_READ and x not in GH_SKIP), None)
         _nx = 0 if _j is None else (GH_ROT + _j) % len(_L)
         save_block("gh_next", {"i": _nx, "read": len(GH_READ), "of": len(_L), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
         print(f"  greenhouse: read {len(GH_READ)} of {len(_L)} boards; next sweep starts at board {_nx}", flush=True)
