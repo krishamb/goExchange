@@ -2364,3 +2364,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     jobstash.xyz (connection reset), remote.io (data only behind Turnstile; its map lists "<title>-at-<company>", with re-post dates), dailyremote.com (hides company
     and text from non-members), remoteyeah.com (stale), useweb3.xyz (no jobs left), hirebase.org (salary pages only), ctocraft.com (no job board), outerjoin.us (526),
     ivyexec.com (sign-in), relocate.me / arbeitnow.com / flexa.careers / thehub.io (Europe).
+- 2026-12-28 ~22:25Z (sweep repairs):
+  * gates.allow(extra=...): the roles a sweep keeps no longer use up a company's two places while it runs (up to 8 per company are shown, `RUN_PER_COMPANY`);
+    the applicant's limit of 2 is applied when roles are added (rows_ingest, strict=True) and by the bots. Before, two roles later ruled out by hand hid the rest.
+  * harvest.py: "Virtual" counts as remote; when a posting names no place or only "United States", place_from_text() takes the place its text states;
+    "sales" no longer blocks titles such as "Sales Systems Engineer". jobvite.py stops itself (JV_SECS), saves as it goes and continues where it stopped.
+  * The whole week (since Dec 21) was re-screened with these rules and read by hand: OneOncology (sent) was the only new fit. Phenom `createdDate` far before
+    `postedDate` = a re-post (BMO Principal Architect AI Platform: Aug 27 / Dec 23); Breezy pages keep "first posted" (Bitdeer: Sept 11 / Dec 28). Both out.

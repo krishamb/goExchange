@@ -18,7 +18,7 @@ for c in cands:
     co, ti, u = (c.get("company") or "").strip(), (c.get("title") or "").strip(), (c.get("url") or "").strip()
     if not co or not ti or not u: dropped.append((co, ti, "missing field")); continue
     if u in _RO or (c.get("apply_url") or "").strip() in _RO: dropped.append((co, ti, "reviewed out before: " + str((_RO.get(u) or _RO.get((c.get("apply_url") or "").strip()) or {}).get("why", ""))[:80])); continue
-    ok, why = g.allow(co, ti, u, extra=keep)
+    ok, why = g.allow(co, ti, u, extra=keep, strict=True)
     if not ok: dropped.append((co, ti, why)); continue
     _pv = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in __import__("re").findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", str(c.get("pay") or ""))]
     _pv = [x for x in _pv if x >= 1000]

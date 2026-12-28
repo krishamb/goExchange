@@ -40,7 +40,7 @@ def norm(s):
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
     s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
-ALIAS = {"walmartinternal": "walmart", "coupanginternal": "coupang", "magnitudesoftware": "insightsoftware", "ourahealth": "oura", "headwayco": "headway", "workosashby": "workos", "calmcom": "calm", "castlighthealth": "castlight", "veho": "vehotech", "atomspage": "atoms", "conveoai": "conveo", "oscar": "oscarhealth", "openloop": "openloophealth", "antora": "antoraenergy", "abcfitness": "abcfitnesssolutions", "firstcitizens": "firstcitizensbank", "cerebrassystems": "cerebras", "wellsfargobank": "wellsfargo", "spotifyusa": "spotify", "guidewiresoftware": "guidewire", "disneycareers": "disney", "synchronyfinancial": "synchrony", "coupasoftware": "coupa", "truistbank": "truist", "brownbrowninsurance": "brownbrown", "nttdataamericas": "nttdata", "tilthq": "tilt", "dtcccandidateexperience": "dtcc", "dtcccandidateexperiencesite": "dtcc", "thedepositorytrustclearingdtcc": "dtcc",   # 2026-12-28: the same employer under another name (Kariaa, Built In)
+ALIAS = {"walmartinternal": "walmart", "stytch": "twilio", "signalsciences": "fastly", "citymapper": "via", "viatransportation": "via", "nationalbasketballassociation": "nba", "coupanginternal": "coupang", "magnitudesoftware": "insightsoftware", "ourahealth": "oura", "headwayco": "headway", "workosashby": "workos", "calmcom": "calm", "castlighthealth": "castlight", "veho": "vehotech", "atomspage": "atoms", "conveoai": "conveo", "oscar": "oscarhealth", "openloop": "openloophealth", "antora": "antoraenergy", "abcfitness": "abcfitnesssolutions", "firstcitizens": "firstcitizensbank", "cerebrassystems": "cerebras", "wellsfargobank": "wellsfargo", "spotifyusa": "spotify", "guidewiresoftware": "guidewire", "disneycareers": "disney", "synchronyfinancial": "synchrony", "coupasoftware": "coupa", "truistbank": "truist", "brownbrowninsurance": "brownbrown", "nttdataamericas": "nttdata", "tilthq": "tilt", "dtcccandidateexperience": "dtcc", "dtcccandidateexperiencesite": "dtcc", "thedepositorytrustclearingdtcc": "dtcc",   # 2026-12-28: the same employer under another name (Kariaa, Built In)
          "inworld": "inworldai", "duckcreek": "duckcreektechnologies", "triumpharcade": "triumph", "triumphlabs": "triumph", "amigo": "concurrence", "amigoai": "concurrence", "fidelityinformationservices": "fis", "progleasing": "progressiveleasing", "intuitivesurgical": "intuitive", "sapcareers": "sap", "fisglobal": "fis", "marsh": "marshmclennan", "pncbank": "pnc", "pncfinancialservices": "pnc", "nbpnbaproperties": "nba", "nbanba": "nba", "bscbasketballservices": "nba", "disneyworldwideservices": "disney", "disneyentertainmentoperations": "disney", "waltdisneyattractionstechnology": "disney", "lucasfilmentcoltdllcpayrollsvc": "disney", "lucasfilm": "disney", "pixar": "disney", "newyorklifeinsurance": "newyorklife", "fin": "intercom", "aledadepbc": "aledade", "disneyentertainmentsport": "disney", "disneyentertainmentsports": "disney", "waltdisneypictures": "disney", "disneyparks": "disney", "waltdisneyparksandresorts": "disney", "alamedapayroll": "disney", "johnsonjohnsonservices": "johnsonjohnson", "thecignagroup": "cigna", "royalbankofcanada": "rbc", "rbccapitalmarkets": "rbc", "nscnbaservicescorp": "nba", "nbenbaentertainment": "nba", "wexwexus": "wexinc", "abbottlaboratories": "abbott", "mmccorporate": "marshmclennan", "veevasystems": "veeva", "citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
          "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
          # 2026-12-24: job-board slugs whose company sits in the ledger under the plain name (harvest.py gates Ashby / Lever /
@@ -281,8 +281,14 @@ def onsite_out(title, loc="", wp="", text="", pay_max=None):
     if pm < 400000: return f"fully on-site in New York / New Jersey under $400K (max ${pm:,.0f}; applicant 2026-12-23)"
     return ""
 
-def allow(company, title, url="", extra=()):
-    """extra: rows the calling sweep already kept in this run (dicts with company / title), counted like queued rows."""
+RUN_PER_COMPANY = 8   # 2026-12-28: roles of one company a single sweep may show; the applicant's limit (LIMIT_PER_COMPANY) is applied when roles are added (rows_ingest, strict=True)
+
+
+def allow(company, title, url="", extra=(), strict=False):
+    """extra: rows the calling sweep already kept in this run (dicts with company / title). They block the same role again; toward the company
+    limit they count only with strict=True (rows_ingest). Before 2026-12-28 the first two roles a sweep kept used up the company's two places
+    even when they were ruled out by hand afterwards, and hid better ones (BMO, Cencora, Bain)."""
+    _run_ids = set() if strict else {id(x) for x in extra}
     k1, k2 = norm(company), key(company)
     global VARIANTS_OF; VARIANTS_OF = {norm(v) for v in name_variants(company)}
     blob = " ".join([company or "", title or "", url or ""])
@@ -313,13 +319,14 @@ def allow(company, title, url="", extra=()):
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
     # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
     # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
-    _live0 = [x for x in q if not x.get("dropped") and still_listed(x)]
+    _live0 = [x for x in q if id(x) not in _run_ids and not x.get("dropped") and still_listed(x)]
     _n0 = max(len(set(p["roles"])), int(p["count"] or 0))
     if _n0 + len(_live0) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n0} applied + {len(_live0)} listed; {LIMIT_PER_COMPANY} per company)"
+    if _run_ids and sum(1 for x in q if id(x) in _run_ids) >= RUN_PER_COMPANY: return False, f"company limit ({RUN_PER_COMPANY} roles of this company kept in this sweep already)"
     if os.environ.get("GATES_NO_CAP"):
         # 2026-12-19 (builtin lane): the no-cap mode still keeps the applicant's 10-per-company limit (applicant 2026-12: "10 applications
         # per company per 45 days", applied + listed); the ledger count covers confirmations whose role title was not parsed
-        _live = [x for x in q if not x.get("dropped") and still_listed(x)]
+        _live = _live0
         _n = max(len(set(p["roles"])), int(p["count"] or 0))
         if _n + len(_live) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n} applied + {len(_live)} listed; {LIMIT_PER_COMPANY} per company)"
         return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
