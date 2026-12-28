@@ -2073,3 +2073,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-27 Greenhouse round h1227c (23:27Z, from board 1025): 20 priority boards + 19 others = 39 boards, 2,825 postings,
   kept 0 (2,675 older than 7 days, 123 title, 15 location, 9 company limit); boards-api answered 429 at 23:36:45Z (paused 1 h).
   Next round h1227d from board 1044 after 03:37:45Z (send_later at 03:38Z, 7:38 PM PT).
+- 2026-12-28 Greenhouse round h1227d (03:38Z, from board 1044): 20 priority boards + 27 others = 47 boards, 1,826 postings,
+  kept 0 (1,758 older than 7 days, 56 title, 11 non-US); boards-api answered 429 at 03:48:40Z (paused 1 h).
+  Next round h1227e from board 1072 after 07:49:40Z (send_later at 07:50Z, 11:50 PM PT).
