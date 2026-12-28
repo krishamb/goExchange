@@ -9,11 +9,10 @@
   "at_ts": 1798461062.0455163
  },
  "myworkdayjobs.com": {
-  "until": 1798466222.423885,
+  "until": 1798471185.8838959,
   "code": "429",
-  "at": "2026-12-28T12:57:02Z",
-  "host": "corpay.wd103.myworkdayjobs.com",
-  "note": "wdsm.py"
+  "at": "2026-12-28T14:19:45Z",
+  "host": "myhrabc.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -411,10 +410,10 @@
   "note": "refused the leadership lane 20261217g (lanefetch json)"
  },
  "careers.bankofamerica.com": {
-  "until": 1797668846.2518942,
+  "until": 1798471922.3142085,
   "code": 403,
-  "at": "2026-12-19T07:27:26Z",
-  "note": "arch lane 20261219e: 403 on https://careers.bankofamerica.com/services/jobssearchservlet?keywords=architect&start=0&rows=50&search=getAllJobs (one-hour pause)"
+  "at": "2026-12-28T14:32:02Z",
+  "note": "sites.py"
  },
  "1password.com": {
   "until": 1797155724.2436395,
@@ -911,10 +910,10 @@
   "at": "2026-12-16T05:31:44Z"
  },
  "careers.northerntrust.com": {
-  "until": 1798069771.7951982,
+  "until": 1798472055.537707,
   "code": 429,
-  "at": "2026-12-23T22:49:31Z",
-  "note": "exec2 lane 20261223 (ff.py): 429 on https://careers.northerntrust.com/robots.txt (one-hour pause) robots.txt"
+  "at": "2026-12-28T14:34:15Z",
+  "note": "sites.py"
  },
  "jobs.cmegroup.com": {
   "until": 1797412033.8722863,
@@ -1528,10 +1527,10 @@
   "note": "refused the lead3 lane agent 20261216r (https://ai-jobs.net/robots.txt)"
  },
  "group.bnpparibas": {
-  "until": 1797471976.4116163,
+  "until": 1798472070.5671954,
   "code": 403,
-  "at": "2026-12-17T00:46:16Z",
-  "note": "mded lane 20261217c: 403 on https://group.bnpparibas/robots.txt (one-hour pause)"
+  "at": "2026-12-28T14:34:30Z",
+  "note": "sites.py"
  },
  "apply.deloitte.com": {
   "until": 1797798470.229787,
@@ -1795,10 +1794,10 @@
   "note": "refused the leadership lane 20261221b (probe_ph.py)"
  },
  "careers.progressive.com": {
-  "until": 1797869168.8693538,
+  "until": 1798471941.0667431,
   "code": 403,
-  "at": "2026-12-21T15:06:08Z",
-  "note": "refused the leadership lane 20261221 (probe_ph.py)"
+  "at": "2026-12-28T14:32:21Z",
+  "note": "sites.py"
  },
  "cayuse.com": {
   "until": 1797714194.9252064,
@@ -5023,10 +5022,10 @@
   "note": "an /offer/ page refused (Cloudflare); never open offer pages, use only /astroapi/ai/jobs.json"
  },
  "jobs.intel.com": {
-  "until": 1798070109.123512,
+  "until": 1798472061.3625157,
   "code": 403,
-  "at": "2026-12-23T22:55:09Z",
-  "note": "exec2 lane 20261223 (ff.py): 403 on https://jobs.intel.com/robots.txt (one-hour pause) robots.txt"
+  "at": "2026-12-28T14:34:21Z",
+  "note": "sites.py"
  },
  "www.levistrauss.com": {
   "until": 1798021944.2911668,
@@ -5206,5 +5205,113 @@
   "code": 429,
   "at": "2026-12-28T13:43:23Z",
   "note": "ccsweep.py"
+ },
+ "careers.ihg.com": {
+  "until": 1798471951.0331702,
+  "code": 403,
+  "at": "2026-12-28T14:32:31Z",
+  "note": "sites.py"
+ },
+ "careers.lilly.com": {
+  "until": 1798471965.545142,
+  "code": 403,
+  "at": "2026-12-28T14:32:45Z",
+  "note": "sites.py"
+ },
+ "careers.vrtx.com": {
+  "until": 1798471968.1739287,
+  "code": 403,
+  "at": "2026-12-28T14:32:48Z",
+  "note": "sites.py"
+ },
+ "careers.hcahealthcare.com": {
+  "until": 1798471999.0858796,
+  "code": 403,
+  "at": "2026-12-28T14:33:19Z",
+  "note": "sites.py"
+ },
+ "jobs.thomsonreuters.com": {
+  "until": 1798472031.7204998,
+  "code": 429,
+  "at": "2026-12-28T14:33:51Z",
+  "note": "sites.py"
+ },
+ "careers.kyndryl.com": {
+  "until": 1798472059.8639457,
+  "code": 403,
+  "at": "2026-12-28T14:34:19Z",
+  "note": "sites.py"
+ },
+ "jobs.unisys.com": {
+  "until": 1798472060.1428988,
+  "code": 403,
+  "at": "2026-12-28T14:34:20Z",
+  "note": "sites.py"
+ },
+ "careers.santander.com": {
+  "until": 1798472069.3101668,
+  "code": 403,
+  "at": "2026-12-28T14:34:29Z",
+  "note": "sites.py"
+ },
+ "jobs.iqvia.com": {
+  "until": 1798472086.5361714,
+  "code": 403,
+  "at": "2026-12-28T14:34:46Z",
+  "note": "sites.py"
+ },
+ "careers.boehringer-ingelheim.com": {
+  "until": 1798472091.0253386,
+  "code": 403,
+  "at": "2026-12-28T14:34:51Z",
+  "note": "sites.py"
+ },
+ "careers.coca-colacompany.com": {
+  "until": 1798472103.8174398,
+  "code": 429,
+  "at": "2026-12-28T14:35:03Z",
+  "note": "sites.py"
+ },
+ "jobs.aa.com": {
+  "until": 1798472112.062802,
+  "code": 403,
+  "at": "2026-12-28T14:35:12Z",
+  "note": "sites.py"
+ },
+ "careers.enterprise.com": {
+  "until": 1798472113.3362787,
+  "code": 403,
+  "at": "2026-12-28T14:35:13Z",
+  "note": "sites.py"
+ },
+ "careers.rivian.com": {
+  "until": 1798472121.1648116,
+  "code": 403,
+  "at": "2026-12-28T14:35:21Z",
+  "note": "sites.py"
+ },
+ "careers.coned.com": {
+  "until": 1798472122.7888706,
+  "code": 403,
+  "at": "2026-12-28T14:35:22Z",
+  "note": "sites.py"
+ },
+ "careers.sonymusic.com": {
+  "until": 1798472126.7242076,
+  "code": 403,
+  "at": "2026-12-28T14:35:26Z",
+  "note": "sites.py"
+ },
+ "careers.autodesk.com": {
+  "until": 1798472131.1221254,
+  "code": 403,
+  "at": "2026-12-28T14:35:31Z",
+  "note": "sites.py"
+ },
+ "jobs.keysight.com": {
+  "until": 1798472136.6702256,
+  "code": 403,
+  "at": "2026-12-28T14:35:36Z",
+  "note": "sites.py"
  }
 }

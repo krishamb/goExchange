@@ -82728,13 +82728,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Micron Technology",
   "title": "Director, ITP AI Development Infrastructure & Data Governance",
   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706",
   "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706",
-  "note": "Posted 2026-12-21 (workday); office days not stated, San Jose, CA; $256,000 - $448,000. Leads the build / release platform, data governance and AI-tool adoption for Micron's AI & CAD engineering organization (hundreds of engineers); 12+ years, 5+ leading teams. Left out on 12-24 only because two older Micron roles were still counted against the company limit. Source: Teal / Dice -> Workday 12-28.",
+  "note": "Posted 2026-12-21 (workday); office days not stated, San Jose, CA; $256,000 - $448,000. Leads the build / release platform, data governance and AI-tool adoption for Micron's AI & CAD engineering organization (hundreds of engineers); 12+ years, 5+ leading teams. Left out on 12-24 only because two older Micron roles were still counted against the company limit. Source: Teal / Dice -> Workday 12-28. Apply yourself (2026-12-28): Micron's Workday already has an account under your email from Dec 20 and its password was lost with the old machine; use 'Forgot password' there, then apply.",
   "id": "07a8fdee16b1",
   "added": "2026-12-28T13:06:28Z",
   "sent": []
@@ -82797,6 +82797,42 @@
   "note": "Posted 2026-12-23 (workday); remote, New York (Virtual); $186,588 - $279,882. FreeWheel (Comcast) ad platform; employer date Dec 23; 'NY - Virtual'; 10+ years, 5+ leading distributed low-latency systems (Go/Java, gRPC, Kafka); ad-serving background wanted Source: NLx 2026-12-28. | needs you: Comcast's Workday site already has an account under your email (made Dec 9), and its password was lost with the old machine: use 'Forgot password' there, then apply",
   "id": "d2fff82041df",
   "added": "2026-12-28T14:04:46Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Avery Dennison",
+  "title": "Principal Software Engineer - Digital Media",
+  "url": "https://jobs.smartrecruiters.com/AveryDennison/744000168628839-principal-software-engineer-digital-media",
+  "apply_url": "https://jobs.smartrecruiters.com/AveryDennison/744000168628839-principal-software-engineer-digital-media",
+  "note": "Posted 2026-12-22 (smartrecruiters); remote, Remote (US); $120,000 - $180,000. 0-to-1 retail platform (shelf labels, digital screens), first as lead engineer, then builds the team; Java or Go back end; also wants Angular, React or Vue; 7+ years Source: re-check 2026-12-28.",
+  "id": "cac5ef8a05f7",
+  "added": "2026-12-28T14:19:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "NBA",
+  "title": "Staff Engineer, AI Engineering Practices",
+  "url": "https://careers.nba.com/job/JR001167/Staff-Engineer-AI-Engineering-Practices",
+  "apply_url": "https://nba.wd108.myworkdayjobs.com/nbacareers/job/Secaucus-USA---Remote/Staff-Engineer--AI-Engineering-Products_JR001167",
+  "note": "Posted 2026-12-28 (workday); remote, Remote, US (Secaucus NJ / New York office); $240,000-$260,000. posting title Senior Director; owns AI engineering standards, agentic coding and tool evaluations for all NBA software teams, reports to the VP of Software Engineering. WORK OPTION: Remote. You already have an NBA Workday account (Nov 24): sign in, or use Forgot password. Source: career sites s1228a.",
+  "id": "084d24b34bd1",
+  "added": "2026-12-28T14:48:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Warner Bros. Discovery",
+  "title": "Senior Product Manager, Planning Tool, Scheduling, and Requests",
+  "url": "https://careers.wbd.com/global/en/job/R000110336/Senior-Product-Manager-Planning-Tool-Scheduling-and-Requests",
+  "apply_url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/NY-New-York-30-Hudson-Yards/Senior-Product-Manager--Planning-Tool--Scheduling--and-Requests_R000110336",
+  "note": "Posted 2026-12-27 (workday); New York, NY (also Atlanta, Washington DC); $112,700-$209,300. CNN's StoryHub newsroom planning product; office days not stated. You already have a Warner Bros. Discovery Workday account: sign in, or use Forgot password. Source: career sites s1228a.",
+  "id": "946b5e6e7ab0",
+  "added": "2026-12-28T14:48:50Z",
   "sent": []
  }
 ]

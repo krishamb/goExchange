@@ -2238,3 +2238,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 Tencent: "investments by you and your family in unlisted companies" and "close friends at Tencent / its competitors, customers or
   suppliers" are not on file: __ASK__ rule added in tools/apply.py (the "family members" rule had answered both No; nothing was sent).
 - 2026-12-28 Eightfold: 429 again at 14:10:39Z on the first request (apply.careers.microsoft.com) one hour after the first refusal: leave it for hours.
+- 2026-12-28 Workday: 429 at 14:19:46Z on the first public read (myhrabc.wd5), three minutes after a bot batch that ran without trouble; paused to
+  15:19Z. Three of the last four public reads were refused while the bot's own pages load: queue likely fits for the bot straight from Teal's text and
+  let its review show place and pay, instead of reading the posting data first.
+- 2026-12-28 re-check of everything tonight's reads kept but never decided (189 titles): 1 new row (Avery Dennison); Pacaso's Principal Technical PM looked
+  new on Teal and was first published Nov 12. A role is only announced to the applicant after the employer's own date has been read.
+- 2026-12-28 ~14:55Z (career sites): `pipeline/sites.py` reads employers' own career sites (417 hosts in `sites_hosts.txt`): robots.txt, job map, then each fitting posting once.
+  Their dates are often refreshed, so three checks run before a role counts as new (`sfdate.py`): a first-posted date written in the text wins; SuccessFactors and Radancy
+  numbers come from shared counters and give the real age; on Phenom / Workday sites a posting whose number is lower than many postings that are weeks older was re-posted.
+  First pass: 1,542 postings that looked fresh -> 274 corrected, 446 re-posted; 22 kept, 2 listed (NBA Staff Engineer, AI Engineering Practices; Warner Bros. Discovery Senior PM).
+  RBC Director, Principal Engineer - AI (Jersey City): its text says first posted Dec 4 -> out. Mercer x2, GE HealthCare, Paramount, Avaya, eBay: old requisitions -> out.

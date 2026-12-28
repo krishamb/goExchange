@@ -1,0 +1,128 @@
+"""sites.py <tag> [days=7] [leveled|all] [host,host | @file] -> new roles on big employers' own career sites (added 2026-12-28).
+
+Radancy (jobs.citi.com, jobs.comcast.com), SuccessFactors (careers.smbcgroup.com) and Phenom (careers.truist.com) sites publish a job map and carry the
+posting on the page itself, so Workday-hosted roles can be read without touching Workday.
+1) robots.txt of each host (kept for the run): job pages must be open to "*" and to ClaudeBot, otherwise the host is left out.
+2) the job map(s): titles (and places, where the address has them) are screened with harvest.py's ENG / NO / LEVEL / NONUS.
+3) each remaining page is opened once, SITES_GAP (1.5 s) apart per host, up to 12 hosts side by side: title, own posting date, place, pay, text.
+4) harvest.py screens the rows offline (HARVEST_FROM) -> harvest/sites_<tag>.json.
+Pages already read are remembered across runs in harvest/sites_seen.json (address -> posting date), so a later run opens only new addresses.
+The first 401 / 403 / 406 / 429 / 503 of a host pauses that host for 1 h in blocks.json and ends its part of the run."""
+import concurrent.futures as cf, datetime, gzip, html, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.request, urllib.robotparser
+from urllib.parse import unquote, urlsplit
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import sfdate; SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
+tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; MODE = sys.argv[3] if len(sys.argv) > 3 else "leveled"; ARG = sys.argv[4] if len(sys.argv) > 4 else "@" + os.path.join(HERE, "sites_hosts.txt")
+HOSTS = [l.split("#")[0].strip() for l in (open(ARG[1:]).read().split("\n") if ARG[0] == "@" else ARG.split(","))]; HOSTS = [h for h in dict.fromkeys(HOSTS) if h]
+BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("SITES_GAP") or 1.5); MAXS = float(os.environ.get("SITES_MAX") or 3000); CAP = int(os.environ.get("SITES_CAP") or 700); T0 = time.time()
+CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400; LOCK = threading.Lock(); rp, sp = f"{OUTD}/sites_{tag}_raw.json", f"{OUTD}/sites_seen.json"
+raw = {x["url"]: x for x in json.load(open(rp))} if os.path.exists(rp) else {}; seen = json.load(open(sp)) if os.path.exists(sp) else {}
+src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
+for nm in ("ENG", "LEVEL", "NO", "NONUS"): exec(re.search(rf"^{nm} = re\.compile\(.*$", src, re.M).group(0).split("   # ")[0], ns)
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
+class Stop(Exception): pass
+def get(u, h):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45) as r: b = r.read()
+        b = gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b; return b.decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 406, 429, 503):
+            with LOCK:
+                d = json.load(open(BLK)); d[h] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": "sites.py"}
+                tmp = BLK + ".tmp%d" % os.getpid(); json.dump(d, open(tmp, "w"), indent=1); os.replace(tmp, BLK)
+            raise Stop(f"refused {e.code}")
+        return None
+    except Exception: return None
+def save():
+    with LOCK: [(json.dump(o, open(p + ".tmp", "w")), os.replace(p + ".tmp", p)) for o, p in ((list(raw.copy().values()), rp), (seen.copy(), sp))]
+def when(s):
+    s = str(s or "").strip()
+    for f in ("%Y-%m-%d", "%d %b %Y", "%a %b %d %H:%M:%S %Z %Y", "%m/%d/%Y", "%b %d, %Y", "%B %d, %Y"):
+        for t in (s, s[:10]):
+            try: return datetime.datetime.strptime(t, f).replace(tzinfo=datetime.timezone.utc).timestamp()
+            except ValueError: pass
+    m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", s); return datetime.datetime(*map(int, m.groups()), tzinfo=datetime.timezone.utc).timestamp() if m else 0
+strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>", " ", s or ""))))).strip()
+def parts(u):
+    """(title, place, us?) from a job page's address; None when the address is not a job page"""
+    p = [unquote(x) for x in urlsplit(html.unescape(u)).path.split("/") if x]; low = [x.lower() for x in p]
+    if any(re.fullmatch(r"(fr|de|es|pt|zh|ja|ko|pl|cz|cs|it|nl|tr|ru|sv|da|fi|no|hu|ro|he|ar|th|vi|id)([-_][a-z]{2,4})?|[a-z]+-(fr|de|es|pt|zh|ja|ko|pl|cs|it|nl|tr|ru)", x) for x in low[:2]): return None   # other language versions of the same job
+    if "jobs" in low and "job" not in low:                                                                                            # /en/jobs/<id>/<title>/ (Fidelity, Wells Fargo, J&J, GM)
+        r = p[low.index("jobs") + 1:]; return (r[1].replace("-", " "), "", None) if len(r) == 2 and re.search(r"\d{4,}", r[0]) else None
+    if "job" in low:
+        r = p[low.index("job") + 1:]
+        if len(r) == 1 and re.match(r"\d{4,}-.", r[0]): return r[0].split("-", 1)[1].replace("-", " "), "", None                      # /jobs/job/<id>-<title>/ (Gartner)
+        if len(r) == 1 and re.search(r"-jid-\d+$", r[0]): return re.sub(r"-jid-\d+$", "", r[0]).replace("-", " "), "", None          # /en/job/<title>-in-<place>-jid-<id> (AbbVie)
+        if len(r) == 1 and re.fullmatch(r"[0-9A-F]{32}|[A-Za-z]{0,3}\d{5,}", r[0]) and low.index("job"): return p[low.index("job") - 1].replace("-", " "), "", None   # /<title>/job/<hash or number> (Nationwide, GE Vernova, Labcorp)
+        if len(r) >= 4 and r[-1].isdigit() and r[-2].isdigit(): return r[1].replace("-", " "), r[0].replace("-", " "), None          # Radancy: /job/<place>/<title>/<org>/<id>
+        if len(r) == 2 and re.fullmatch(r"\d{6,}", r[1]):                                                                          # SuccessFactors: /job/<Place-Title-ST-ZIP>/<id>/
+            m = re.search(r"-(A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])(-\d{5}(-\d{4})?)?$", r[0]); return r[0].replace("-", " "), "", True if m else (None if re.search(r"(?i)remote|virtual|-US\b|-USA\b", r[0]) else False)
+        if len(r) >= 2 and len(r[0]) > 3: return r[1].replace("-", " "), "", None                                                    # Phenom: /us/en/job/<id>/<Title>
+    return None
+def page(u, b, h):
+    j = {}
+    for m in re.findall(r"(?s)<script[^>]*ld(?:\+|&#x2B;|&#43;|&plus;)json[^>]*>(.*?)</script>", b):
+        try: o = json.loads(m, strict=False)
+        except ValueError: continue
+        for o in (o if isinstance(o, list) else o.get("@graph") or [o]):
+            if isinstance(o, dict) and o.get("@type") == "JobPosting": j = o
+    tx = strip(b); mt = lambda n: (re.search(rf'itemprop="{n}"[^>]*content="([^"]*)"', b) or re.search(rf'content="([^"]*)"[^>]*itemprop="{n}"', b) or [0, ""])[1]
+    locs = []
+    for l in (j.get("jobLocation") if isinstance(j.get("jobLocation"), list) else [j.get("jobLocation") or {}]):
+        a = l.get("address") if isinstance(l, dict) else None
+        if isinstance(a, dict): c = a.get("addressCountry"); locs.append(", ".join(str(x) for x in (a.get("addressLocality"), a.get("addressRegion"), c.get("name") if isinstance(c, dict) else c) if x))
+        elif isinstance(a, str): locs.append(a)
+    if not locs: locs = [x for x in (mt("streetAddress"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
+    ts = when(j.get("datePosted") or mt("datePosted")); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
+    title = html.unescape(str(j.get("title") or "")) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
+    ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
+    bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""
+    org = (j.get("hiringOrganization") or {}); org = org.get("name") if isinstance(org, dict) else org; et = j.get("employmentType"); et = " ".join(et) if isinstance(et, list) else str(et or "")
+    return title, org, ts, locs, pay, jd, ap, et, j.get("jobLocationType") == "TELECOMMUTE" or bool(re.search(r"\b(remote|virtual)\b", " ".join(locs) + " " + title, re.I))
+def site(h):
+    st = {"map": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
+    if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return h, st, "paused"
+    try:
+        rb = get(f"https://{h}/robots.txt", h) or ""; R = urllib.robotparser.RobotFileParser(); R.parse([l for l in rb.splitlines()]); ok = lambda u: R.can_fetch("ClaudeBot", u) and R.can_fetch("*", u) if rb else True
+        gap = max(GAP, float(R.crawl_delay("*") or 0)); maps = [m.strip() for m in re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rb)] or [f"https://{h}/sitemap.xml"]; urls, todo, done = {}, maps[:4], set()
+        if gap > 15: return h, st, f"asks for {gap:.0f} s between requests"
+        while todo and len(done) < 14:
+            m = todo.pop(0); done.add(m); time.sleep(gap); b = get(m, h) or ""; L = [html.unescape(x) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</loc>", b)]
+            if "<sitemapindex" in b[:3000]: J = [x for x in L if re.search(r"job", x, re.I)] or L; todo += [x for x in J if x not in done]; continue
+            for x in L: urls[x] = 1
+        L = []; st["map"] = len(urls)
+        for u in urls:
+            k = parts(u)
+            if not k or u in raw or (u in seen and seen[u] < CUT) or (u in seen and seen[u] == 0): continue
+            t, pl, us = k
+            if us is False or not ns["ENG"].search(t) or ns["NO"].search(t) or (MODE == "leveled" and not ns["LEVEL"].search(t)) or ns["NONUS"].search(t + " " + pl) or not ok(u): continue
+            if (sfdate.age(u) or 9e9) < CUT - 86400: seen[u] = sfdate.age(u); continue
+            L.append((0 if re.search(r"\b(chief|cto|cio|vp|svp|evp|vice president|head|director)\b", t, re.I) else 1, u))
+        st["titles"] = len(L); L = [u for _, u in sorted(L)][:CAP]
+        for i, u in enumerate(L):
+            if time.time() - T0 > MAXS: why = "time limit"; break
+            OPEN[h] = (i, len(L)); time.sleep(gap); b = get(u, h)
+            if not b: continue
+            st["opened"] += 1; title, org, ts, locs, pay, jd, ap, et, rem = page(u, b, h); a = sfdate.age(u); ts = min(ts, a) if ts and a else ts; seen[u] = ts   # SuccessFactors sites refresh the date they show
+            if st["opened"] == 12 and st["undated"] == 11 and not ts: why = "no dates on 12 pages: page format not understood"; break
+            if not ts: st["undated"] += 1; continue
+            if ts < CUT: st["old"] += 1; continue
+            st["kept"] += 1; k = parts(u); co = org or h.split(".")[-2].title()
+            raw[u] = dict(ats=next((n for n, r in (("workday", r"myworkdayjobs"), ("oraclecloud", r"oraclecloud"), ("smartrecruiters", r"smartrecruiters"), ("greenhouse", r"greenhouse"), ("icims", r"icims")) if re.search(r, ap)), "other"), board=h, company=co, title=title or k[0], url=u, apply_url=ap, ts=ts, locs=locs or [k[1]], remote=rem, wp="", emp=et, pay=pay, jd=jd[:16000])
+    except Stop as e: why = str(e)
+    except Exception as e: why = f"error {type(e).__name__}: {str(e)[:80]}"
+    OPEN.pop(h, None); save(); return h, st, why
+OPEN = {}
+def beat():
+    while True: time.sleep(60); print(f"  ... {time.strftime('%H:%M:%SZ', time.gmtime())} {len(raw)} postings kept | reading: " + ", ".join(f"{h} {a}/{b}" for h, (a, b) in sorted(OPEN.items(), key=lambda t: -t[1][1])[:9]), flush=True); save()
+threading.Thread(target=beat, daemon=True).start()
+with cf.ThreadPoolExecutor(int(os.environ.get('SITES_PAR') or 40)) as ex:
+    for f in cf.as_completed([ex.submit(site, h) for h in HOSTS]):
+        h, st, why = f.result(); print(f"{time.strftime('%H:%M:%SZ', time.gmtime())} {h}: {why} | {st}", flush=True)
+W = r"(?i)(?:posted (?:date|on)|date posted|posting date|opening date)\s*:?\s*(\d{4}-\d\d-\d\d|[A-Z][a-z]+ \d{1,2},? \d{4}|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}-[A-Z][a-z]{2}-\d{4})"
+for u, x in raw.items():   # a first-posted date written in the text wins over the page's own (refreshed) date
+    m = re.search(W, x["jd"]); t = when(m.group(1).replace("-", " ") if re.match(r"\d{1,2}-", m.group(1)) else m.group(1)) if m else 0; a = sfdate.age(u); x["ts"] = min(v for v in (x["ts"], t or 9e9, a or 9e9)); seen[u] = x["ts"]
+RD = sfdate.redated([u for u, x in raw.items() if x["ts"] >= CUT], seen)
+for u, t in RD.items(): raw[u]["ts"] = t; raw[u]["redated"] = 1
+print(f"re-posted old requisitions left out: {len(RD)} | " + "; ".join(f"{raw[u]['company'][:18]}: {raw[u]['title'][:40]}" for u in list(RD)[:12]))
+save(); print(f"sites {tag}: {len(raw)} postings of the last {DAYS:g} days from {len(HOSTS)} hosts")
+r = subprocess.run([sys.executable, "harvest.py", f"sites_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", "HARVEST_ALL": "1", **os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=400); print((r.stdout + r.stderr)[-3000:])
