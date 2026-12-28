@@ -1,0 +1,49 @@
+"""am_cards.py [days=7] -> the applicant's Apply Myself page as short cards (added 2026-12-28): role, employer, place, pay, posting date, what it is and why a bot could not send it.
+Text per role comes from $SC/am_text.json ({row id: {group L/A/P/S, place, pay, what, why, found, n}}, written by $SC/tools/am_text_write.py; private, not in the repo); a row without text gets place / pay / first sentence out of its note.
+Leadership first, then architects and staff, product, senior engineers; inside a group in the order of that file, new rows (no text yet) by seniority after them.
+Output: $SC/APPLY_MYSELF_<date>_<time>Z.html (0600). No contact details in it."""
+import html, json, os, re, sys, time
+from urllib.parse import urlsplit
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import rows as R
+SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; DAYS = float(sys.argv[1]) if len(sys.argv) > 1 else 7
+SKIP = set(filter(None, os.environ.get("AM_SKIP", "").split(",")))   # row ids left off (e.g. a role the bot is trying right now)
+CUT = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600 - DAYS * 86400)); T = json.load(open(SC + "/am_text.json")) if os.path.exists(SC + "/am_text.json") else {}; e = html.escape
+FILL = re.compile(r"smartrecruiters|workable|rippling|zohorecruit|oraclecloud|ultipro|recruitingbypaycor|bamboohr|applytojob|workforcenow\.adp|murata|westinghouse|newyorklife|squarespace|greenhouse|jobvite|icims|teamtailor|pinpoint")
+G = [("L", "Leadership"), ("A", "Architects, principal and staff engineers"), ("P", "Product managers"), ("S", "Senior engineers")]
+def group(t): return "P" if re.search(r"(?i)product (manager|owner)", t) and not re.search(r"(?i)director|head|vp|vice president|chief", t) else "L" if re.search(r"(?i)director|head\b|vp\b|vice president|chief|\bcto\b|manager|president", t) else "A" if re.search(r"(?i)architect|principal|staff|lead|distinguished|technical staff", t) else "S"
+C = {k: [] for k, _ in G}
+for x in R.load():
+    if x.get("route") != "apply_myself" or x.get("dropped") or x["id"] in SKIP: continue
+    d = R.posted(x)[0]
+    if not d or d < CUT or R.applied(x): continue
+    t = T.get(x["id"]); n = re.sub(r"\s+", " ", x.get("note") or "")
+    if not t:
+        m = re.search(r"\$\s?\d{2,3},\d{3}(?:\s*(?:-|–|to)\s*\$?\s?\d{2,3},\d{3})?", n); parts = [p.strip() for p in n.split(";")]
+        t = dict(group=group(x["title"]), place=re.sub(r"\s*\(.*", "", x.get("location") or (parts[1].split(". ")[0] if len(parts) > 1 else "see the posting"))[:70], pay=m.group(0).replace(" - ", " – ") if m else "not stated", what=(n.split(". ")[1][:220] + ".") if ". " in n else "", why="The bot can't send this one.", found=False, n=500 + R.rank(x["title"]))
+    C[t["group"]].append((t["n"], d, x, t))
+now = time.gmtime(); N = sum(map(len, C.values())); day = lambda d: time.strftime("%b %-d", time.strptime(d, "%Y-%m-%d"))
+def card(x, d, t):
+    u = x.get("apply_url") or x["url"]; f = FILL.search(urlsplit(u).netloc) is not None
+    return (f'<li id="{x["id"]}"><label class="done"><input type="checkbox" aria-label="Done"></label><div><h3><a href="{e(u)}" target="_blank" rel="noopener">{e(x["title"])}</a></h3>'
+            f'<p class="co">{e(x["company"])}</p><p class="facts"><span>{e(t["place"])}</span><span>{"Pay " if t["pay"].startswith("not") else ""}{e(t["pay"])}</span><span>{"Found" if t.get("found") else "Posted"} {day(d)}</span></p>'
+            f'<p>{e(t["what"])}</p><p class="why"><b>Needs you:</b> {e(t["why"])}{" <span class=fill>Form filler works here</span>" if f else ""}</p></div></li>')
+B = "".join(f'<section><h2>{e(nm)} <span>{len(C[k])}</span></h2><ol>' + "".join(card(x, d, t) for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"]))) + "</ol></section>" for k, nm in G if C[k])
+nf = sum(1 for v in C.values() for _, _, x, _ in v if FILL.search(urlsplit(x.get("apply_url") or x["url"]).netloc))
+H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", now)}</title><style>
+:root{{--bg:#f6f7f5;--card:#fff;--ink:#1c2321;--soft:#5a6662;--line:#dde2de;--acc:#0b6b57;--tag:#e3f0ec}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#141917;--card:#1c2320;--ink:#e8ece9;--soft:#a3afaa;--line:#2d3733;--acc:#6fd0b7;--tag:#1f3b34}}}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}}
+main{{max-width:760px;margin:0 auto;padding:28px 16px 60px}}h1{{font-size:1.7rem;line-height:1.2;margin:0 0 8px}}header p{{margin:0 0 6px;color:var(--soft)}}
+h2{{font-size:1.15rem;margin:36px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}}h2 span{{color:var(--soft);font-weight:400}}
+ol{{list-style:none;margin:0;padding:0}}li{{display:grid;grid-template-columns:32px 1fr;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 14px 12px 8px;margin:0 0 10px}}
+li>div{{min-width:0;overflow-wrap:anywhere}}li p{{margin:4px 0 0}}h3{{font-size:1.05rem;line-height:1.3;margin:0}}a{{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}}a:focus-visible,input:focus-visible{{outline:3px solid var(--acc);outline-offset:2px}}
+.co{{font-weight:600}}.facts{{color:var(--soft);font-variant-numeric:tabular-nums}}.facts span+span::before{{content:" · "}}.why{{color:var(--soft)}}.why b{{color:var(--ink);font-weight:600}}
+.fill{{display:inline-block;background:var(--tag);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.85rem}}.done{{padding-top:2px;text-align:center}}.done input{{width:18px;height:18px;accent-color:var(--acc)}}
+li.off{{opacity:.45}}#left{{color:var(--ink);font-weight:600}}</style></head><body><main><header><h1>Apply Myself: {N} roles</h1>
+<p>Posted or found since {day(CUT)}, checked {time.strftime("%b %-d, %-I:%M %p", time.gmtime(time.time() - 8 * 3600))} PT. The strongest are first in each group.</p>
+<p>Your Chrome form filler fills {nf} of these forms. Check the answers, do the step named on the card, then submit.</p>
+<p>Use your Executive resume for leadership roles and the Distinguished Architect one for the rest. Tick a card when it's done. <span id="left"></span></p></header>{B}</main><script>
+(function(){{var K="am-done",S={{}};try{{S=JSON.parse(localStorage.getItem(K)||"{{}}")}}catch(e){{}}var L=[].slice.call(document.querySelectorAll("li"));
+function n(){{var k=L.filter(function(l){{return !l.classList.contains("off")}}).length;document.getElementById("left").textContent=k+" to go."}}
+L.forEach(function(l){{var c=l.querySelector("input");if(S[l.id]){{c.checked=true;l.classList.add("off")}}c.addEventListener("change",function(){{l.classList.toggle("off",c.checked);if(c.checked)S[l.id]=1;else delete S[l.id];try{{localStorage.setItem(K,JSON.stringify(S))}}catch(e){{}}n()}})}});n()}})();</script></body></html>'''
+p = f"{SC}/APPLY_MYSELF_{time.strftime('%Y-%m-%d_%H%MZ', now)}.html"; open(p, "w").write(H); os.chmod(p, 0o600); print(p, "| roles", N, {k: len(v) for k, v in C.items()}, "| filler", nf)
