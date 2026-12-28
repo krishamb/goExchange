@@ -1830,9 +1830,9 @@
   "at": "2026-12-28T08:02:59Z"
  },
  "app.jobvite.com": {
-  "until": 1798452022.5759795,
-  "code": 503,
-  "at": "2026-12-28T09:00:22Z"
+  "until": 1798480129.247241,
+  "code": 429,
+  "at": "2026-12-28T16:48:49Z"
  },
  "www.employbl.com": {
   "until": 1797889657.0267863,
@@ -5164,10 +5164,10 @@
   "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "data.commoncrawl.org": {
-  "until": 1798452084.487892,
+  "until": 1798479213.0,
   "code": 403,
-  "at": "2026-12-28T09:01:24Z",
-  "note": "cc_pages.py"
+  "at": "2026-12-28T16:33:33Z",
+  "note": "one 403 while reading index blocks"
  },
  "job-boards.eu.greenhouse.io": {
   "until": 1798452808.099872,
@@ -5348,6 +5348,36 @@
   "until": 1798476067.4950297,
   "code": 403,
   "at": "2026-12-28T15:41:07Z",
+  "note": "sites.py"
+ },
+ "jobs.hudsonrivertrading.com": {
+  "until": 1798479451.7438712,
+  "code": 403,
+  "at": "2026-12-28T16:37:31Z",
+  "note": "sites.py"
+ },
+ "www.bgcg.com": {
+  "until": 1798479454.7294486,
+  "code": 403,
+  "at": "2026-12-28T16:37:34Z",
+  "note": "sites.py"
+ },
+ "www.protective.com": {
+  "until": 1798479472.616621,
+  "code": 403,
+  "at": "2026-12-28T16:37:52Z",
+  "note": "sites.py"
+ },
+ "www.payoneer.com": {
+  "until": 1798479475.5223477,
+  "code": 403,
+  "at": "2026-12-28T16:37:55Z",
+  "note": "sites.py"
+ },
+ "www.toasttab.com": {
+  "until": 1798479477.6226268,
+  "code": 403,
+  "at": "2026-12-28T16:37:57Z",
   "note": "sites.py"
  }
 }

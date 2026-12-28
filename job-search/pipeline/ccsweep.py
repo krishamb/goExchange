@@ -1,7 +1,8 @@
 """ccsweep.py <system> <tag> [days=7] [core|broad|rest|all|<board,board,...>] -> small-company career pages (added 2026-12-28).
 
 Systems: paylocity (recruiting.paylocity.com, no robots.txt), bamboohr (<board>.bamboohr.com, robots.txt open), jobscore
-(careers.jobscore.com: robots.txt closes only /apply_flow/, so no bot may apply there), polymer (jobs.polymer.co, robots.txt open).
+(careers.jobscore.com: robots.txt closes only /apply_flow/, so no bot may apply there), polymer (jobs.polymer.co, robots.txt open),
+adp (workforcenow.adp.com career centers, no robots.txt; board = "<cid>|<ccId>", the company name is guessed from the job text: check it by hand).
 Boards: cc_<system>.json {board: {"name", "tier"}} from Common Crawl (cc_boards.py). Tier "core" = names that sound like software, data,
 finance or insurance; "broad" = other service companies; "rest". Rows with "skip" are left out.
 One list request per board. Titles must pass harvest.py's rules and gates.allow, places must be US remote / SF Bay / New York (NJ); only
@@ -14,7 +15,7 @@ import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
 OUTD = os.path.join(SC, "harvest"); SYS, tag = sys.argv[1], sys.argv[2]; DAYS = float(sys.argv[3]) if len(sys.argv) > 3 else 7; WHICH = sys.argv[4] if len(sys.argv) > 4 else "core"
-FAMILY = {"paylocity": "recruiting.paylocity.com", "bamboohr": "bamboohr.com", "jobscore": "careers.jobscore.com", "polymer": "jobs.polymer.co"}[SYS]
+FAMILY = {"paylocity": "recruiting.paylocity.com", "bamboohr": "bamboohr.com", "jobscore": "careers.jobscore.com", "polymer": "jobs.polymer.co", "adp": "workforcenow.adp.com"}[SYS]
 GAP = float(os.environ.get("CC_GAP") or 1.3); BLK = os.path.join(HERE, "blocks.json"); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36", "Accept": "text/html,application/json"}
 if time.time() < float(json.load(open(BLK)).get(FAMILY, {}).get("until", 0)): print("paused:", FAMILY); sys.exit(0)
@@ -70,6 +71,21 @@ def jobscore(b, n):
     for j in (js(get(f"https://{FAMILY}/jobs/{b}/feed.json")) or {}).get("jobs") or []:
         yield dict(title=j.get("title"), url=j.get("detail_url") or j.get("url") or "", ts=ts(j.get("opened_date") or j.get("open_date") or j.get("last_updated_date")), loc=", ".join(v for v in (j.get("city"), j.get("state"), j.get("country")) if v) or j.get("location") or "", remote=bool(re.search(r"(?i)^\s*(yes|remote|fully|100)", str(j.get("remote") or ""))) or bool(re.match(r"(?i)\s*remote", j.get("location") or "")), wp="Hybrid" if re.match(r"(?i)hybrid", str(j.get("remote") or "")) else "",
                    jd=txt(j.get("description")), pay=(j.get("formatted_public_compensation") or "").replace(".00", "") if "year" in (j.get("public_compensation_interval") or "") else "")
+ADPB = "https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions"
+def adp(b, n):
+    cid, cc = b.split("|"); q = f"cid={cid}&timeStamp={int(time.time() * 1000)}&lang=en_US&ccId={cc}&locale=en_US"; k = 0
+    while k < 400:
+        d = js(get(f"{ADPB}?{q}&$top=100&$skip={k}")) or {}; J = d.get("jobRequisitions") or []
+        for j in J:
+            L = [(x.get("nameCode") or {}).get("shortName") or ", ".join(v for v in ((x.get("address") or {}).get("cityName"), ((x.get("address") or {}).get("countrySubdivisionLevel1") or {}).get("codeValue")) if v) for x in j.get("requisitionLocations") or []]
+            S = {(f.get("nameCode") or {}).get("codeValue"): f.get("stringValue") for f in (j.get("customFieldGroup") or {}).get("stringFields") or []}; R = j.get("payGradeRange") or {}
+            yield dict(title=j.get("requisitionTitle"), url=f"https://{FAMILY}/mascsr/default/mdf/recruitment/recruitment.html?cid={cid}&ccId={cc}&jobId={S.get('ExternalJobID') or ''}&lang=en_US&source=CC2#{j['itemID']}", ts=ts(j.get("postDate")),
+                       loc="; ".join(v.strip() for v in L if v), remote=False, pay=money((R.get("minimumRate") or {}).get("amountValue"), (R.get("maximumRate") or {}).get("amountValue")), emp=(j.get("workLevelCode") or {}).get("shortName") or "")
+        k += len(J)
+        if not J or k >= int((d.get("meta") or {}).get("totalNumber") or 0): break
+def adp_open(u):
+    m = re.search(r"cid=([^&]+)&ccId=([^&]+).*#(.+)$", u); d = js(get(f"{ADPB}/{m[3]}?cid={m[1]}&timeStamp={int(time.time() * 1000)}&lang=en_US&ccId={m[2]}&locale=en_US")) or {}; t = txt(d.get("requisitionDescription"))
+    c = re.search(r"(?:About|Join|Why|At|Welcome to)\s+((?:[A-Z0-9][\w&.'-]*\s?){1,5})", t); return dict(jd=t, company=(c.group(1).strip() if c else "") or "ADP client " + m[1][:8])
 def place_ok(j):
     t = f"{j['loc']} {j['title']}"
     if ns["NONUS"].search(j["loc"]) and not re.search(r"(?i)united states|\busa?\b", j["loc"]): return ""
