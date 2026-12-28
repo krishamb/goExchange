@@ -44,6 +44,7 @@ wellfound = open(os.path.join(HERE, "wellfound.js")).read()
 builtin = open(os.path.join(HERE, "builtin.js")).read()   # the Built In Click Run (2026-12-03)
 ghrun = open(os.path.join(HERE, "ghrun.js")).read()   # the Greenhouse Click Run (2026-12-03)
 gmailcode = open(os.path.join(HERE, "gmailcode.js")).read()   # Greenhouse security codes from the Gmail tab (2026-12-03)
+amrun = open(os.path.join(HERE, "amrun.js")).read()   # the Apply Myself run (2026-12-28): the applicant submits, the next job opens by itself
 # generic.js (fill only) runs on these ATS domains; frames are allowed so embedded forms (iCIMS, Greenhouse embeds) fill too -
 # core.js still runs Ashby / Lever in the top window only
 GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://*.bamboohr.com/*",
@@ -75,7 +76,7 @@ header = f"""// ==UserScript==
 // @downloadURL  {RAW}
 // ==/UserScript==
 """
-body = rules + "\n" + wfdata + "\n" + generic + "\n" + wellfound + "\n" + builtin + "\n" + ghrun + "\n" + gmailcode + "\n" + core
+body = rules + "\n" + wfdata + "\n" + generic + "\n" + wellfound + "\n" + builtin + "\n" + ghrun + "\n" + gmailcode + "\n" + amrun + "\n" + core
 open(os.path.join(HERE, "ashby_fill.user.js"), "w").write(header + body)
 open(os.path.join(HERE, "ashby_fill.js"), "w").write(body)
 print(f"built {ver}: ashby_fill.user.js {len(header + body)//1024} KB, ashby_fill.js {len(body)//1024} KB")
