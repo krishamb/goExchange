@@ -2297,3 +2297,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   without saving", never "Apply and save" (that creates a Gem profile). /api/wpt answers 403 to visitors without a session: it is the page's own load-time statistics,
   not a refusal (read in Gem's script before the pause was cleared). jobs.gem.com and api.gem.com have no robots.txt rules. rows_ingest.py routes ats "gem" to bot_hold,
   record_bot.py reads gem_batch_*.json. run_daily.sh now also runs srs (SmartRecruiters search), cc_a (ADP), gem, hb (HiBob), ts (topstartups), ld (sitemap boards), et (ExecThread).
+- 2026-12-28 ~18:50Z (me): employers' own career sites, more ways a page states its posting day (sites.py page()): Verizon `article:published_time` / `DisplayDateString` ("Posted 13 Days Ago"); BMC (Avature)
+  "Date Published 21-Dec-2026"; Joveo's career-site software (thredUP, Joveo, others: a Next.js page whose own data holds `"jobDetails": {... "createdAt", "salary", "locations"}`). Undated pages are re-read once these are known.
+- 2026-12-28 (me): DirectEmployers-hosted career sites (careers.newscorp.com, pearson.jobs, jobs.ryder.com, careers.flowserve.com ... = desites_hosts.txt) load empty pages; `desites.py <tag>` asks each site's own
+  job search (robots.txt closes only /*feed/ and /*feeds/): `date_new` = first posting day, apply link rr.jobsyn.org/<GUID>10 forwards to the employer.
+- 2026-12-28 (me): Workday bot: the text of a terms page is saved in the review (`terms`), and the bot itself refuses terms that carry arbitration, a jury / class-action waiver or text-message consent.
+- 2026-12-28 (me): "Do you serve as a director, officer, adviser, consultant ... of any for-profit company" -> Yes only when "consultant" is part of the question (self-employed for a banking client, resume);
+  "currently serve as an officer / director" -> No (Hyperion AI ended 06/2026).
+- 2026-12-28 (me): a role is announced to the applicant only after its TRUE posting day, place, pay, earlier applications and open status have been read (Verizon's Head of Agentic AI Architecture was announced first: Dec 15).

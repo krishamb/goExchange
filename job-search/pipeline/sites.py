@@ -96,6 +96,7 @@ def ago(t):
     n = 0 if re.match("(?i)today|just", m.group(1)) else 1 if re.match("(?i)yesterday", m.group(1)) else int(m.group(2) or 1) * {"minute": 0, "hour": 1 / 24, "day": 1, "week": 7, "month": 30}[m.group(3).lower()]
     return T0 - n * 86400
 UND = {}   # fitting titles whose page shows no date: kept in sites_<tag>_undated.json for a look by hand (the date is on the employer's application system)
+STATES = "Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming"
 def page(u, b, h):
     j = {}
     for m in re.findall(r"(?s)<script[^>]*ld(?:\+|&#x2B;|&#43;|&plus;)json[^>]*>(.*?)</script>", b):
@@ -103,6 +104,14 @@ def page(u, b, h):
         except ValueError: continue
         for o in (o if isinstance(o, list) else o.get("@graph") or [o]):
             if isinstance(o, dict) and o.get("@type") == "JobPosting": j = o
+    if not j:   # 2026-12-28: Joveo's career-site software (thredUP, Coalfire, Joveo) keeps the job in the page's own data ("jobDetails": {... "createdAt": ...})
+        m = re.search(r'"jobDetails"\s*:\s*(?=\{)', b)
+        try: o = json.JSONDecoder().raw_decode(b[m.end():])[0] if m else {}
+        except ValueError: o = {}
+        if o.get("title") and o.get("createdAt"):
+            sal = o.get("salary") or {}; places = [", ".join(str(l[k]) for k in ("city", "state", "country") if l.get(k)) for l in (o.get("locations") or [o]) if isinstance(l, dict)]
+            j = {"@type": "JobPosting", "title": o["title"], "description": o.get("description") or "", "datePosted": o["createdAt"], "jobLocation": [{"address": x} for x in places if x][:6], "jobLocationType": "TELECOMMUTE" if o.get("jobLocationType") == "REMOTE" else "",
+                 "hiringOrganization": {"name": o.get("company")}, "employmentType": o.get("employmentType") or "", "baseSalary": {"value": {"minValue": sal.get("minSalary"), "maxValue": sal.get("maxSalary")}} if sal.get("maxSalary") else {}}
     tx = strip(b); mt = lambda n: (re.search(rf'itemprop="{n}"[^>]*content="([^"]*)"', b) or re.search(rf'content="([^"]*)"[^>]*itemprop="{n}"', b) or [0, ""])[1]
     locs = []
     for l in (j.get("jobLocation") if isinstance(j.get("jobLocation"), list) else [j.get("jobLocation") or {}]):
@@ -116,6 +125,16 @@ def page(u, b, h):
     rel = {m.group(0).lower() for m in re.finditer(r"(?i)\bposted\s*:?\s*(?:on\s*)?(?:today|yesterday|\d+\+?\s*(?:hour|day|week|month)s?\s+ago)", tx)}
     for o in (when((re.search(r'"postedDate"\s*:\s*"(20\d\d-\d\d-\d\d)', b[max(0, b.find('"jobDetail"')):]) or [0, ""])[1]), ago(tx) if len(rel) == 1 else 0):
         if o and (not ts or o < ts - 1.5 * 86400): ts = o
+    # 2026-12-28 (Verizon: 35 postings without a date): pages with no job-data block may still name the day in article:published_time, or in the page's own data
+    # ("DisplayDateString":"Posted 13 Days Ago"); the place may stand only in the page title ("..., San Francisco, United States of America | Verizon Careers")
+    if not ts:
+        ts = when((re.search(r'article:published_time\\?"[^>]{0,40}?content\\?"?[=:]\\?"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1]) or ago((re.search(r'DisplayDateString\\?"\s*:\s*\\?"([^"\\]{4,40})', b) or [0, ""])[1])
+        if not ts:   # BMC (Avature): "Date Published 21-Dec-2026"
+            m = re.search(r"(?i)\bdate (?:published|posted|opened)\W{0,3}(\d{1,2})[- ]([a-z]{3})[a-z]*[- ,]+(20\d\d)", tx)
+            if m: ts = when(f"{m.group(3)}-{'janfebmaraprmayjunjulaugsepoctnovdec'.index(m.group(2).lower()) // 3 + 1:02d}-{int(m.group(1)):02d}") if m.group(2).lower() in "jan feb mar apr may jun jul aug sep oct nov dec".split() else 0
+    if not [l for l in locs if l]:
+        m = re.search(r"([A-Z][A-Za-z.' -]{2,38}, (?:" + STATES + r"))\s+Job ID", tx) or re.search(r"<title>[^<|]*?,\s*([^,<|]{2,40},\s*(?:United States of America|United States|USA))\s*[|<]", b)
+        if m: locs = [re.sub(r"\s+", " ", m.group(1)).strip()]
     title = html.unescape(str(j.get("title") or "")) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
     ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""

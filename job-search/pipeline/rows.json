@@ -82138,9 +82138,9 @@
   "ats": "ashby",
   "company": "FlowGen Labs",
   "title": "Staff Software Engineer",
-  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/f0597913-1e37-48c9-80a9-b664e499921e",
-  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/f0597913-1e37-48c9-80a9-b664e499921e/application",
-  "note": "Posted 2026-12-26 (ashby); on-site (no day count), San Francisco; $225K - $450K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28.",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/d8a91881-ebb5-4545-972d-9ee67a2b1f86",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/d8a91881-ebb5-4545-972d-9ee67a2b1f86/application",
+  "note": "Posted 2026-12-28 (ashby); on-site (no day count), San Francisco; $225K - $450K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28. Re-posted again 2026-12-28 17:1xZ; earlier link f0597913 is closed.",
   "id": "e92ef5440185",
   "added": "2026-12-28T07:07:59Z",
   "sent": []
@@ -82150,9 +82150,9 @@
   "ats": "ashby",
   "company": "FlowGen Labs",
   "title": "Forward Deployed Engineer",
-  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/515a1d76-85d8-472d-9a38-26e0362af44c",
-  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/515a1d76-85d8-472d-9a38-26e0362af44c/application",
-  "note": "Posted 2026-12-26 (ashby); on-site (no day count), San Francisco; $200K - $375K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28.",
+  "url": "https://jobs.ashbyhq.com/FlowGen%20Labs/cad43554-0512-4b7c-bd8c-0d3038e23f6d",
+  "apply_url": "https://jobs.ashbyhq.com/FlowGen%20Labs/cad43554-0512-4b7c-bd8c-0d3038e23f6d/application",
+  "note": "Posted 2026-12-28 (ashby); on-site (no day count), San Francisco; $200K - $375K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28. Re-posted again 2026-12-28 17:1xZ; earlier link 515a1d76 is closed.",
   "id": "9a61810e44bd",
   "added": "2026-12-28T07:07:59Z",
   "sent": []
@@ -83059,6 +83059,30 @@
   "note": "Posted 2026-12-28 (rippling); remote, United States (remote); $170,000 - $210,000. Shown on Built In since 2026-12-28 (new listing); the employer's page has no date. Leads the next quoting platform: Go services, LLM features, agent workflows and their evaluation. Rippling's form blocks bots, so the applicant applies. Source: Built In 1228m.",
   "id": "6eff3ba2d163",
   "added": "2026-12-28T18:09:26Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "News Corp",
+  "title": "Senior Regional Technology Director",
+  "url": "https://careers.newscorp.com/new-york-ny/senior-regional-technology-director/7A6A3D94822B4AD0B6C419C6EC3A2810/job/",
+  "apply_url": "https://dowjones.wd1.myworkdayjobs.com/News_Corp_Careers/job/NYC---1211-Ave-of-the-Americas/Senior-Regional-Technology-Director_Job_Req_57102",
+  "note": "Posted 2026-12-21 (workday); hybrid (3 days a week in office), New York, NY; $240,000 - $285,000 + bonus. Executive role running News Corp's regional technology organization (~280-300 people): AI automation, cloud and infrastructure strategy, C-suite partner. Posted Dec 21 (site's own job search). Req Job_Req_57102. Source: DirectEmployers site search 1228.",
+  "id": "8e5266aa20ab",
+  "added": "2026-12-28T18:32:13Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Verizon",
+  "title": "Distinguished Engr-Full Stack",
+  "url": "https://mycareer.verizon.com/jobs/r-1101742/distinguished-engr-full-stack/",
+  "apply_url": "https://mycareer.verizon.com/jobs/r-1101742/distinguished-engr-full-stack/",
+  "note": "Posted 2026-12-24 (other); hybrid (3 days a week in office), Basking Ridge, NJ; $137,000 - $263,000. Architects and runs AI agents (LLMs, RAG, multi-agent orchestration) for Verizon Business quoting, ordering and service assurance; streaming pipelines on AWS / GCP. Posted Dec 24 (R-1101742). Apply Myself: a Verizon Workday account exists from Nov 11 and its password is lost (use Forgot password). Source: career sites (dates fixed) 1228.",
+  "id": "ff2392b99dc4",
+  "added": "2026-12-28T18:43:18Z",
   "sent": []
  }
 ]

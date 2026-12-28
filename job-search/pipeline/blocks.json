@@ -1716,9 +1716,9 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1798473528.8132052,
+  "until": 1798485563.1336606,
   "code": 403,
-  "at": "2026-12-28T14:58:48Z",
+  "at": "2026-12-28T18:19:23Z",
   "note": "sites.py"
  },
  "www.citadelsecurities.com": {
@@ -5341,9 +5341,9 @@
   "note": "sites.py"
  },
  "careers.expediagroup.com": {
-  "until": 1798475927.1943955,
+  "until": 1798485582.8531356,
   "code": 403,
-  "at": "2026-12-28T15:38:47Z",
+  "at": "2026-12-28T18:19:42Z",
   "note": "sites.py"
  },
  "careers.tsmc.com": {
@@ -5435,5 +5435,11 @@
   "code": 404,
   "at": "2026-12-28T17:38:27Z",
   "why": "Getro search answers 404"
+ },
+ "workforcenow.adp.com": {
+  "until": 1798485530.5892293,
+  "code": 503,
+  "at": "2026-12-28T18:18:50Z",
+  "note": "ccsweep.py"
  }
 }

@@ -795,6 +795,7 @@ async def date_field(page, box, lab):
     return await set_date(page, box, d.month, d.day, d.year)
 
 TYPED_SIGN_Q = re.compile(r"by typing (my|your) (full |legal )?name|typ(e|ing) (in )?(your|my) (full |legal )?name (as|to) (an? |your |my )?(acknowledg|confirm|consent|agree|attest|accept)|typ(e|ing) (in )?(your|my) (full |legal )?name (below|here|in the (box|field)|as (your|my|an?) (electronic |e-)?signature|to sign)|name (typed )?(below|here) (serves|acts|constitutes|will serve) as (my|your|an?) (electronic |e-|legal )?signature|\belectronic signature\b|\be-?signature\b", re.I)   # 2026-12-18 (ModMed); 2026-12-19 (simPRO): "(Please type your full name as acknowledgement)"
+TERMS_NEVER = re.compile(r"\barbitrat\w*|waiv\w*[^.]{0,80}\b(jury|class[- ]action|collective action|right to (a )?(trial|sue))|jury[- ]trial waiver|class[- ]action waiver|\b(consent|agree|opt[- ]?in)\w*\b[^.]{0,200}\b((text|sms) messag\w*|sms)\b|\b((text|sms) messag\w*|sms)\b[^.]{0,200}\b(consent|agree|opt[- ]?in)", re.I)   # 2026-12-28
 SIGN_BOX = re.compile(r"checking the box is equivalent to a handwritten signature|same authority as my original signature|equivalent to (my|a) (handwritten|written) signature|^\s*confirm consent\s*\*?\s*$", re.I)   # Crowe (Oct 17): a bare "Confirm Consent" box under the page's Terms and Conditions (accuracy, references, I-9, EEO)
 NO_AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote)|\b(did not|didn.t|have not|haven.t|never) (use|used|utilize|utilized)\b.{0,40}(\bai\b|artificial intelligence|generative|chatgpt)|(without|no) (the )?(use|help|assistance) of (any )?(ai\b|artificial intelligence|generative|chatgpt|automated tools)|my own (independent )?work|not (to )?(use|used) (any )?(ai\b|artificial intelligence|generative)", re.I)   # a no-AI / personally-completed certification is never signed by the bot
 DISC = re.compile(r"non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|yes, i (have|had) (a |an )?(disabilit|relative|family|conflict|financial|non-?compete|criminal|conviction)|^\s*i have a disability", re.I)   # 'Yes, I have read the Terms' is an acknowledgement, not a disclosure
@@ -1013,6 +1014,11 @@ async def fill_field(page, job, f):
         # and reported. Consent-only terms (privacy notice, recruiting texts: Zillow "Acknowledged") are ticked.
         try: _body = await page.inner_text("body")
         except Exception: _body = ""
+        # 2026-12-28 (News Corp "I knowingly and voluntarily accept the above"): keep the terms' own words for the review, and never
+        # tick a box under binding arbitration, a jury-trial / class-action waiver or a consent to text messages: the applicant's call
+        job.report["terms_text"] = re.sub(r"\s+", " ", _body)[:9000]
+        _w = TERMS_NEVER.search(_body)
+        if _w: job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> the terms contain '{_w.group(0)[:60]}': left for the applicant"); job.report["terms_waiver"] = True; return None
         if ATTEST.search(_body):
             if CERT_OK:   # applicant 2026-12-16: "Tick certification boxes"; terms that also ask consent to AI review are fine (applicant 2026-10-29/30: consents to employer AI screening, "I consent to AI Interviews, no problem", never opt out)
                 job.report.setdefault("cert_ticked", []).append(t[:120]); job.report["attestation_ticked"] = True
@@ -1481,7 +1487,7 @@ async def at_review(page, job, item):
     body = await text(page)
     ap = f"{OUT}/{job.tag}_wd_approve.txt"
     if os.path.exists(ap): os.remove(ap)   # 2026-11-02: clear a stale approval BEFORE the review is published - removing it afterwards deleted a reviewer's OK written within the same second (Aqua Finance timed out)
-    review = {"tag": job.tag, "url": job.url, "title": job.title, "company": item.get("company"), "ts": time.time(), "step": await active_step(page), "answers": job.report["answers"], "review": qa, "review_text": body[:15000]}
+    review = {"tag": job.tag, "url": job.url, "title": job.title, "company": item.get("company"), "ts": time.time(), "step": await active_step(page), "answers": job.report["answers"], "review": qa, "review_text": body[:15000], "terms": job.report.get("terms_text") or ""}
     json.dump(review, open(f"{OUT}/{job.tag}_wd_review.json", "w"), indent=1)
     await page.screenshot(path=f"{OUT}/{job.tag}_wd_review.png", full_page=True)
     job.report["review"] = qa

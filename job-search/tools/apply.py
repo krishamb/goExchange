@@ -897,7 +897,8 @@ CHOICE_RULES=[
  (r"at any time worked for|ever worked for .{0,60}(brands|subsidiar|affiliates)", ["No","no"]),
  (r"^what is your identity\??$", ["Male","Man","Prefer not to answer","I prefer not to answer"]),
  (r"^how do you identify\??\*?$", ["Male","Man","I choose not to respond","Prefer not to answer","I prefer not to answer","Decline to self-identify"]),   # CSAA (10-23) gender checkboxes (Female / Male / Nonbinary / ... / I choose not to respond): the applicant's gender is Male; any other list (e.g. race) gets the decline
- (r"serve as a director, officer, adviser|currently serve as an officer, director", ["Yes","yes"]),
+ (r"serve as a director, officer, adviser.{0,40}consultant", ["Yes","yes"]),   # 2026-12-28: true as "consultant" (self-employed for a banking client, resume)
+ (r"serve as a director, officer, adviser|currently serve as an officer, director", ["No","no"]),   # 2026-12-28: Hyperion AI ended 06/2026; no officer / director post since
  (r"related to,? or (do you )?have a close personal relationship with an employee", ["No","no"]),
  (r"type of employment desired", ["Full-Time","Full-time","Full Time","Regular Full-Time","Regular"]),
  (r"(seeking|looking for) a full[- ]time,? (or )?part[- ]time,? or (temporary|contract)|full[- ]time, part[- ]time,? or temporary(/contract)? (role|position|employment)", ["Full-time","Full-Time","Full Time","Full time","Regular Full-Time"]),   # Valeris (Oct 28): full-time only
