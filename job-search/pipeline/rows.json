@@ -82537,10 +82537,10 @@
   "route": "bot_hold",
   "ats": "workday",
   "company": "Netsmart",
-  "title": "Senior Data Engineer (PostgreSQL)",
+  "title": "Senior Data Engineer",
   "url": "https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Senior-Data-Engineer_R015859",
   "apply_url": "https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Senior-Data-Engineer_R015859",
-  "note": "Posted 2026-12-23 (workday); Remote, Remote (US); pay not stated. Healthcare software; PostgreSQL data engineering; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28.",
+  "note": "PostgreSQL data engineering. Posted 2026-12-23 (workday); Remote, Remote (US); pay not stated. Healthcare software; PostgreSQL data engineering; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28. Submitted 2026-12-28 by the bot.",
   "id": "701227b9d066",
   "added": "2026-12-28T09:59:11Z",
   "sent": []
@@ -82725,6 +82725,18 @@
   "note": "Posted 2026-12-21 (oraclecloud); not stated, New York, NY; $130,000 - $225,000. AI Hub team; BNY's site lists it as 'Director, POM Product Management Manager'. Owns the client-facing roadmap for AI platform capabilities: MCP offerings, agent-to-agent (A2A) interfaces, an enterprise client gateway, tool catalog. 18+ years. Office days not stated. The bot filled page 1 and attached the executive resume (draft saved: enter your email on BNY's site, then the emailed code). Page 2 needs facts only you have: political contributions to state / local candidates in the past two years, whether you or household family hold a 'Covered Fund' (Volcker rule) investment (check that answer), PCAOB bar, 'Do any of the following apply to you?', salary expectation, and your street address. Source: Oracle 12-28 (BNY AI Hub).",
   "id": "4b00ee33c194",
   "added": "2026-12-28T13:04:37Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Micron Technology",
+  "title": "Director, ITP AI Development Infrastructure & Data Governance",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706",
+  "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Director--ITP-AI-Development-Infrastructure---Data-Governance_JR120706",
+  "note": "Posted 2026-12-21 (workday); office days not stated, San Jose, CA; $256,000 - $448,000. Leads the build / release platform, data governance and AI-tool adoption for Micron's AI & CAD engineering organization (hundreds of engineers); 12+ years, 5+ leading teams. Left out on 12-24 only because two older Micron roles were still counted against the company limit. Source: Teal / Dice -> Workday 12-28.",
+  "id": "07a8fdee16b1",
+  "added": "2026-12-28T13:06:28Z",
   "sent": []
  }
 ]

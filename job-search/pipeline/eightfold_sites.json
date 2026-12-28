@@ -2,7 +2,8 @@
  {
   "host": "careers.qualcomm.com",
   "domain": "qualcomm.com",
-  "company": "Qualcomm"
+  "company": "Qualcomm",
+  "skip": "its application carries an arbitration agreement (Apply Myself only); refused reads 2026-12-28"
  },
  {
   "host": "careers.lamresearch.com",
@@ -186,5 +187,89 @@
   "company": "Prudential Financial",
   "added": "2026-12-28",
   "unconfirmed": true
+ },
+ {
+  "host": "apply.careers.microsoft.com",
+  "domain": "microsoft.com",
+  "company": "Microsoft",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "career.mlp.com",
+  "domain": "mlp.com",
+  "company": "Millennium Management",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "elcompanies.eightfold.ai",
+  "domain": "elcompanies.com",
+  "company": "Estee Lauder Companies",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "fisherinvestments.eightfold.ai",
+  "domain": "fi.com",
+  "company": "Fisher Investments",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "omnicell.eightfold.ai",
+  "domain": "omnicell.com",
+  "company": "Omnicell",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "10xgenomics.eightfold.ai",
+  "domain": "10xgenomics.com",
+  "company": "10x Genomics",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "samsungnext.eightfold.ai",
+  "domain": "samsungnext.com",
+  "company": "Samsung Next",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "curriculumassociates.eightfold.ai",
+  "domain": "cainc.com",
+  "company": "Curriculum Associates",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "trimble.eightfold.ai",
+  "domain": "trimble.com",
+  "company": "Trimble",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "wpengine.eightfold.ai",
+  "domain": "wpengine.com",
+  "company": "WP Engine",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "medtronic.eightfold.ai",
+  "domain": "medtronic.com",
+  "company": "Medtronic",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "aarp.eightfold.ai",
+  "domain": "aarp.org",
+  "company": "AARP",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "hasbro.eightfold.ai",
+  "domain": "hasbro.com",
+  "company": "Hasbro",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "bcg.eightfold.ai",
+  "domain": "bcg.com",
+  "company": "BCG",
+  "added": "2026-12-28"
  }
 ]

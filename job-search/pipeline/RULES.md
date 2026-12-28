@@ -2204,3 +2204,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "street" while the street address is not on file) so the filler gets the same answers.
 - 2026-12-28 Workday batch 1228e: TD Bank Head of Commercial Lending Technology, Wheels x2, Netsmart submitted. Circles asks
   the current salary as a number (Apply Myself); CSI Software Engineer III is below the bot's level guard (Apply Myself).
+- 2026-12-28 ~13:10Z: run_daily.sh <tag> runs the broad sources in one go (Teal, Y Combinator's map, National Labor Exchange, JobTarget, Workable,
+  Jobgether, Getro venture boards, Dice, web3.career, Paylocity / BambooHR / JobScore boards, 369 more Oracle sites, eFinancialCareers): once a day,
+  about 2 hours; "run_daily.sh <tag> teal yc" for the later rounds of a day (pages read under earlier tags are skipped by themselves).
+- 2026-12-28 BNY (Oracle) and any other form: personal or family investments ("Covered Fund", Volcker rule) and political contributions (state / local
+  candidates, past two years) are not on file, so the bots answer __ASK__ and the role goes to Apply Myself. (The "immediate family" rule had answered
+  the Volcker question No in a dry run; nothing was sent.) Willing to disclose contributions after an offer -> Yes, as before.
+- 2026-12-28 Oracle address autocomplete: while the street address is not on file the bot types the city-level line and picks NO street suggestion
+  (Coherent's unsent draft got a stranger's street line; no submitted form did).
+- 2026-12-28 Workday: 429 at 12:57:01Z on the first request after 16 quiet minutes (corpay.wd103), paused to 13:57Z.
+- 2026-12-28 Eightfold: 429 at 13:08Z (apply.starbucks.com, 6 s apart, 6th site); all Eightfold sites paused 1 h. 14 more sites are in eightfold_sites.json.
+- Micron: the bot's account from 2026-12-20 is on micron.wd1 (its password was lost with the old machine), so Micron's Workday roles are Apply Myself
+  unless Micron's own careers page takes a guest application.
