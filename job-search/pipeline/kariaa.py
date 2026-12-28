@@ -1,4 +1,4 @@
-"""kariaa.py <tag> [days=7] [lead|staff|all] -> www.kariaa.com, an index of ~520,000 open postings taken from the employers' own job sites (Greenhouse, Workday, iCIMS,
+"""kariaa.py <tag> [days=7] [lead|staff|all|unlev] -> www.kariaa.com, an index of ~520,000 open postings taken from the employers' own job sites (Greenhouse, Workday, iCIMS,
 SmartRecruiters, Ashby ...) and re-checked every hour (added 2026-12-28; it covers the Greenhouse boards that boards-api refuses to hand out).
 
 robots.txt (read 2026-12-28, groups for ClaudeBot / Claude-User / anthropic-ai included): everything open but /api/, /admin, /profile, /scouts, /datahouse/..., /my-kariaa,
@@ -6,14 +6,15 @@ robots.txt (read 2026-12-28, groups for ClaudeBot / Claude-User / anthropic-ai i
 found on the employer's own board). No sign-in, no "Kariaa applies for you".
 1. sitemap-jobs.xml -> 32 maps i0..i31 (34 requests, 1.2 s apart; kept in harvest/ka_maps/, KA_REUSE=1 uses the saved ones).
 2. An address is opened only when its lastmod lies in the window, its title passes harvest.py's ENG / LEVEL / NO rules and BAD below, and it was not opened before (harvest/ka_seen.json).
-   Order: leadership, then staff / principal / architect / lead, then senior; newest first. lead / staff / all = how far down that order to go. KA_MAX pages per run (default 1500).
+   Order: leadership, then staff / principal / architect / lead, then senior; newest first. lead / staff / all = how far down that order to go; unlev = also software / AI / data / product titles without a level
+   (kept by the final screen only with pay of $200K+ or 6+ years, Bay Area $180K+ or 5+ years). KA_MAX pages per run (default 1500).
 3. KA_PAR threads (2), KA_GAP s per thread (1.0). Saved every 50 pages. The first 401 / 403 / 406 / 429 / 503 pauses the host 1 h and ends the run.
 4. Final screen: harvest.py offline (HARVEST_FROM). datePosted can be the day Kariaa first saw the posting: check the employer's own date before announcing or applying.
 Output: harvest/ka_<tag>_raw.json, harvest/ka_<tag>.json (kept rows)."""
 import collections, concurrent.futures as cf, gzip, html, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); os.environ.setdefault("GATES_NO_CAP", "1")
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = os.path.join(SC, "harvest"); BLK = os.path.join(HERE, "blocks.json"); SEEN = os.path.join(OUTD, "ka_seen.json"); MAPS = os.path.join(OUTD, "ka_maps")
-tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; DEPTH = {"lead": 0, "staff": 1, "all": 2}[sys.argv[3] if len(sys.argv) > 3 else "all"]
+tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; DEPTH = {"lead": 0, "staff": 1, "all": 2, "unlev": 3}[sys.argv[3] if len(sys.argv) > 3 else "all"]
 PAR = int(os.environ.get("KA_PAR") or 2); GAP = float(os.environ.get("KA_GAP") or 1.0); MAX = int(os.environ.get("KA_MAX") or 1500); HOST = "www.kariaa.com"
 CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400; CD = time.strftime("%Y-%m-%d", time.gmtime(CUT))
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36", "Accept-Encoding": "gzip"}
@@ -21,6 +22,8 @@ src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 BAD = re.compile(r"\b(m w d|w m d|m f d|f m d|h f|m w x|f h|robot\w*|mechanical|electrical|civil|structural|field service|construction|hvac|plumb\w*|maintenance|manufactur\w*|process engineer|clinical|nurse|hardware|firmware|embedded|asic|fpga|rf|radar|avionic\w*|network|security|site reliability|sre|devops|qa|test|android|ios|mobile|front ?end|sales|solutions engineer|presales|support|chemical|quality|supply|packaging|geotech\w*|water|wastewater|traffic|roadway|bridge|environment\w*|landscape|power systems|automotive|aerospace|naval|nuclear|project engineer|salesforce|sap|workday|servicenow|data scientist|analyst|gmbh|berlin|munich|london|india|bengaluru|bangalore|hyderabad|pune|chennai|noida|gurgaon|canada|toronto|vancouver|montreal|uk|germany|france|paris|madrid|barcelona|spain|brasil|brazil|mexico|poland|warsaw|singapore|australia|sydney|melbourne|dubai|uae|saudi|israel|tel aviv|japan|tokyo|korea|china|shanghai|amsterdam|netherlands|ireland|dublin|zurich|latam|latin america|emea|apac|clearance|ts sci|polygraph|intern|internship|contract|chief engineer|bim|rail|bridge)\b", re.I)
 LEAD = re.compile(r"\b(cto|cio|cpo|cdo|chief|head|vp|svp|evp|avp|vice president|director|president)\b", re.I); STAFF = re.compile(r"\b(staff|principal|architect|lead|manager|distinguished|fellow|member of technical staff|mts|forward deployed)\b", re.I)
+UNLEV = re.compile(r"\b(software|back ?end|full ?stack|ai|ml|agent\w*|llm|machine learning|data|applied|forward deployed|infrastructure|platform|distributed|systems software|c|cloud platform|product|blockchain|protocol|smart contract|crypto|quant\w*|trading)\b.*\b(engineer|developer)\b|\bproduct manager\b|\btechnical staff\b", re.I)
+UNBAD = re.compile(r"\b(i|ii|iii|1|2|3|technician|support|it|bi|test|qa|automation tester|industrial|energy|thermal|network|sales|growth|mulesoft|sap|salesforce|servicenow|power ?bi|etl|wordpress|php|net|net sql|drupal|shopify|google|marketing|graduate|entry|new grad|2027|contract|freelance|part time|ios|android|react|angular|front ?end|web|ui|ux|game|unity|unreal|life400|cobol|abap|odoo|for hire|india|brazil|poland|mexico|colombia|argentina|philippines|remote india)\b", re.I)
 UID = re.compile(r"-([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$"); LOCK = threading.Lock(); STOP = [False]
 txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(x or "")))).strip()
 ATS = (("ashby", r"ashbyhq\.com"), ("greenhouse", r"greenhouse\.io"), ("lever", r"lever\.co"), ("workday", r"myworkday(jobs|site)\.com"), ("smartrecruiters", r"smartrecruiters\.com"), ("oraclecloud", r"oraclecloud\.com"), ("workable", r"workable\.com"),
@@ -76,11 +79,12 @@ def main():
             n += 1; m = UID.search(u)
             if not m or d[:10] < CD: continue
             win += 1; t = UID.sub("", u.rsplit("/", 1)[1]).replace("-", " ")
-            if m.group(1) in seen or not ns["ENG"].search(t) or not ns["LEVEL"].search(t) or ns["NO"].search(t) or BAD.search(t): continue
-            k = 0 if LEAD.search(t) else 1 if STAFF.search(t) else 2
+            if m.group(1) in seen or not ns["ENG"].search(t) or ns["NO"].search(t) or BAD.search(t): continue
+            if not ns["LEVEL"].search(t) and (UNBAD.search(t) or not UNLEV.search(t)): continue
+            k = 3 if not ns["LEVEL"].search(t) else 0 if LEAD.search(t) else 1 if STAFF.search(t) else 2
             if k <= DEPTH: W.append((k, d, u, m.group(1)))
     W.sort(key=lambda w: w[1], reverse=True); W.sort(key=lambda w: w[0]); c = collections.Counter(w[0] for w in W); W = W[:MAX]
-    print(f"kariaa: {n} postings, {win} dated since {CD}, to open {dict(c)} (leadership / staff level / senior), this run {len(W)} | {time.time() - t0:.0f} s", flush=True)
+    print(f"kariaa: {n} postings, {win} dated since {CD}, to open {dict(c)} (leadership / staff level / senior / no level), this run {len(W)} | {time.time() - t0:.0f} s", flush=True)
     raw, k, old, rp = [], 0, 0, os.path.join(OUTD, f"ka_{tag}_raw.json")
     def save():
         for o, p in ((seen, SEEN), (raw, rp)): json.dump(o, open(p + ".tmp", "w")); os.replace(p + ".tmp", p)
