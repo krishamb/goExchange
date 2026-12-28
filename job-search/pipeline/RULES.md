@@ -2311,3 +2311,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   off the 15 crypto boards at the end of the list.
 - 2026-12-28 (me): Confido Engineering Manager / Head of Engineering (NYC, Ashby label OnSite, $250-310K, posted Dec 28): out under the applicant's NY on-site rule (max under $400K); named in the summary, not listed.
 - 2026-12-28 (me): boards tried and not worth a reader: idealist.org (2,078 jobs, almost no technology), postjobfree.com (staffing copies), higheredjobs.com, ihire.com, nexxt.com.
+- 2026-12-28 ~19:17Z (me): Apply Myself run (ashby_fill/amrun.js, filler 2026.12.28.6; am_cards.py Start button): the page hands its list to the first job's window (window.name / postMessage, never the address); on each site the form
+  is filled as before, the APPLICANT does the human check and presses Submit, and the next job opens after the site's confirmation (or "Sent, next" / "Skip"). Nothing is submitted by the script. Test: tools/amrun_test.py <user.js> <page>.
+  Not in the run: hosts the script has no @match for (squarespace, zohorecruit.in ...); hosts whose Apply button leads to a matched site (jobs.workable.com, SuccessFactors career sites) come last.
