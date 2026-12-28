@@ -72,4 +72,4 @@ try:
 except Stop as e: stop = str(e)
 save(); print(f"efc {tag}: {len(raw)} recent postings | {stop} | {st}", flush=True)
 if raw:
-    r = subprocess.run([sys.executable, "harvest.py", f"efcs_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-3000:])
+    r = subprocess.run([sys.executable, "harvest.py", f"efcs_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", **os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-3000:])

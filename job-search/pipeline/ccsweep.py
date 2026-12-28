@@ -101,7 +101,7 @@ def main():
             if i % 40 == 39: save(); print(f"  ... {i + 1}/{len(want)} boards, {st}", flush=True)
     except Stop as e: stop = str(e)
     save(); print(f"ccsweep {SYS} {tag}: {st} | {stop} | {(time.time() - t0) / 60:.0f} min", flush=True)
-    env = dict(os.environ, HARVEST_FROM=rp); env.setdefault("GATES_NO_CAP", "1")
+    env = dict(os.environ, HARVEST_FROM=rp); env.setdefault("GATES_NO_CAP", "1"); env.setdefault("HARVEST_UNLEVELED", "1"); env.setdefault("HARVEST_UNLEV_BAY", "180000")
     r = subprocess.run([sys.executable, os.path.join(HERE, "harvest.py"), f"ccs_{SYS}_{tag}", str(DAYS), SYS], env=env, cwd=HERE, capture_output=True, text=True)
     for ln in (r.stdout or "").splitlines():
         if ln.startswith("harvest ") or ln.startswith("  2"): print(ln[:300])

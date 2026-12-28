@@ -87,7 +87,7 @@ def screen():
         if k in B: o = B[k]; o["locs"] += [l for l in y["locs"] if l not in o["locs"]]; o["remote"] |= y["remote"]; o["ts"] = min([t for t in (o["ts"], y["ts"]) if t] or [None]); o["pay"] = o["pay"] or y["pay"]
         else: B[k] = y
     q = rp.replace("_raw", "_fix"); json.dump(list(B.values()), open(q, "w"))
-    r = subprocess.run([sys.executable, "harvest.py", f"tls_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": q, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=600); print((r.stdout + r.stderr)[-9000:])
+    r = subprocess.run([sys.executable, "harvest.py", f"tls_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", **os.environ, "HARVEST_FROM": q, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=600); print((r.stdout + r.stderr)[-9000:])
 mp, rp, dp = f"{OUTD}/tl_maps_{DAY}.json", f"{OUTD}/tl_{tag}_raw.json", f"{OUTD}/tl_{tag}_done.json"
 raw = {x["teal"]: x for x in json.load(open(rp))} if os.path.exists(rp) else {}; done = set(json.load(open(dp))) if os.path.exists(dp) else set()
 for _t in filter(None, os.environ.get("TEAL_SKIP", "").split(",")):   # TEAL_SKIP=a1228,a1228e: pages read under earlier tags are not opened again (a later run the same day reads only what is new)

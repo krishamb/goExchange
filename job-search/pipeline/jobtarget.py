@@ -83,4 +83,4 @@ try:
 except Stop as e: stop = str(e)
 save(); print(f"jobtarget {tag} {WHICH}: {len(raw)} pages read | {stop} | {st}")
 fr = f"{OUTD}/jt_{tag}_from.json"; json.dump([{**x, "ats": x["ats"]} for x in raw.values()], open(fr, "w"))
-r = subprocess.run([sys.executable, "harvest.py", f"jts_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": fr, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-1500:])
+r = subprocess.run([sys.executable, "harvest.py", f"jts_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", **os.environ, "HARVEST_FROM": fr, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-1500:])

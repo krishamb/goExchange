@@ -54,4 +54,4 @@ try:
         save(); print(f"  {s}: done {st}", flush=True)
 except Stop as e: stop = str(e)
 save(); print(f"workable {tag}: {len(raw)} postings with a fitting title | {stop} | {st}")
-r = subprocess.run([sys.executable, "harvest.py", f"wks_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-6000:])
+r = subprocess.run([sys.executable, "harvest.py", f"wks_{tag}", str(int(DAYS)), "all"], cwd=HERE, env={"HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000", **os.environ, "HARVEST_FROM": rp, "GATES_NO_CAP": "1"}, capture_output=True, text=True, timeout=300); print((r.stdout + r.stderr)[-6000:])
