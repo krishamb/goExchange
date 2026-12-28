@@ -82192,7 +82192,7 @@
   "title": "Principal Data Engineer",
   "url": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016301",
   "apply_url": "",
-  "note": "Needs your typed e-signature at the end of the form, which the bot never gives. The bot's trial run could answer every other required question. Posted 2026-12-21 (oraclecloud); Hybrid, Santa Clara, CA (hybrid / remote); $108,750 - $186,188. Sets architecture and multi-year direction for data platforms; 9+ years; Python, SQL, streaming and batch, lakehouse.  Source: Oracle new sites 12-28.",
+  "note": "Needs your typed e-signature at the end of the form, which the bot never gives. The bot's trial run could answer every other required question. Posted 2026-12-21 (oraclecloud); Hybrid, Santa Clara, CA (hybrid / remote); $108,750 - $186,188. Sets architecture and multi-year direction for data platforms; 9+ years; Python, SQL, streaming and batch, lakehouse.  Source: Oracle new sites 12-28. 2026-12-28: check the street line in Coherent's draft before you sign: the bot had picked a wrong street suggestion ('Walsh').",
   "id": "d2547c16b323",
   "added": "2026-12-28T07:28:03Z",
   "sent": []
@@ -82713,6 +82713,18 @@
   "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns production backend and infrastructure systems. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28. Octolane asks for three things with the application: a link to something hard you built, a short note on what broke and how you fixed it, and an answer to 'A sync falls six hours behind for one customer. How do you catch up without hurting everyone else?' Draft you can edit: Give that customer's backlog its own queue and a fixed share of workers, so live traffic for everyone else keeps its capacity. Sync the newest changes first so what they see is current, then work backwards through the old ones. Make every write idempotent so replays are safe, slow down when the source's rate limit or our database gets tight, and show the customer how far behind they are.",
   "id": "c406e45d1c64",
   "added": "2026-12-28T12:17:10Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "oraclecloud",
+  "company": "BNY",
+  "title": "Director, Technical Product Manager - Client AI Products",
+  "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83580",
+  "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83580",
+  "note": "Posted 2026-12-21 (oraclecloud); not stated, New York, NY; $130,000 - $225,000. AI Hub team; BNY's site lists it as 'Director, POM Product Management Manager'. Owns the client-facing roadmap for AI platform capabilities: MCP offerings, agent-to-agent (A2A) interfaces, an enterprise client gateway, tool catalog. 18+ years. Office days not stated. The bot filled page 1 and attached the executive resume (draft saved: enter your email on BNY's site, then the emailed code). Page 2 needs facts only you have: political contributions to state / local candidates in the past two years, whether you or household family hold a 'Covered Fund' (Volcker rule) investment (check that answer), PCAOB bar, 'Do any of the following apply to you?', salary expectation, and your street address. Source: Oracle 12-28 (BNY AI Hub).",
+  "id": "4b00ee33c194",
+  "added": "2026-12-28T13:04:37Z",
   "sent": []
  }
 ]

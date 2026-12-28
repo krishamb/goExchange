@@ -9,10 +9,11 @@
   "at_ts": 1798461062.0455163
  },
  "myworkdayjobs.com": {
-  "until": 1798460396.970054,
+  "until": 1798466222.423885,
   "code": "429",
-  "at": "2026-12-28T11:19:56Z",
-  "host": "td.wd3.myworkdayjobs.com"
+  "at": "2026-12-28T12:57:02Z",
+  "host": "corpay.wd103.myworkdayjobs.com",
+  "note": "wdsm.py"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,

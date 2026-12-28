@@ -274,6 +274,10 @@ async def cx_choose(page, row, prefs, label, queries=(), ranker=None, inp=None):
                 await page.wait_for_timeout(2500); cells, texts = await cx_options(page, inp)
             if texts: seen = texts
             k = ranker(texts) if ranker else rank(texts, prefs, label)
+            for _ in range(5 if (ranker and q is not None and k is None) else 0):   # 2026-12-28 BNY: the ZIP list still showed the old entries 1.3 s after typing; wait for the searched list
+                await page.wait_for_timeout(1200); cells, texts = await cx_options(page, inp)
+                if texts: seen = texts; k = ranker(texts)
+                if k is not None: break
             if k is None:
                 await page.keyboard.press("Escape"); await page.wait_for_timeout(200); continue
             want = texts[k]
@@ -424,6 +428,7 @@ async def answer_field(page, job, f):
             await page.wait_for_timeout(2000)
             cells, texts = await cx_options(page, inp)
             k = next((i for i, t in enumerate(texts) if norm(cv)[:10] in norm(t) and (re.search(r"santa clara|\bca\b|california", t, re.I) or (P.get("zip") and P["zip"] in t))), None)
+            if not re.search(r"\d", cv): k = None   # 2026-12-28: while only a city-level line is on file, a suggestion would be somebody else's street (BNY dry run: 'Walsh')
             if k is not None:
                 await cells.nth(k).click(timeout=4000); await page.wait_for_timeout(1500)
             else:
