@@ -6,7 +6,7 @@ in the list without reading it (recruiting firms, defense contractors, ...). No 
   Pinpoint  https://<slug>.pinpointhq.com/postings.json  title, place, work mode, pay, description; no date, no country
 Every posting whose title passes harvest.py's title rules and whose place can fit then has its own public page read once for the
 JobPosting structured data (datePosted, description, country). Dates: Breezy = the feed's published_date (Breezy moves it when a
-posting is published again; when the page's datePosted is older, the row's note says so), Pinpoint = the page's datePosted. A
+posting is published again; when the page's datePosted is before the window, the role goes to sa_<tag>_again.json), Pinpoint = the page's datePosted. A
 posting without a date is never kept: it is listed in sa_<tag>_undated.json. Pinpoint lets a site name its offices without a city
 ("Crystal Building 40 W20th St"): those the screen cannot place are printed as "place not recognised" and listed in
 sa_<tag>_unsure.json for a person to read. Pinpoint dates are cached per posting
@@ -224,6 +224,10 @@ if __name__ == "__main__":
     rows = [{"route": "bot", "ats": j["ats"], "company": j["company"], "title": j["title"], "url": j["url"], "location": " / ".join(j["locs"]) + (f" ({j['wp']})" if j["wp"] else ""),
              "pay": j.get("pay") or "", "posted": j["posted"], "level": g.level(j["title"]),
              "note": "; ".join(x for x in (j.get("why_loc"), "posting page says first posted " + j["page_date"] if j.get("page_date") and j["page_date"] < SINCE else "", "countries " + ", ".join(j["countries"]) if j.get("countries") else "") if x)} for j in kept]
+    # Breezy moves published_date when an old posting is published again; the posting page keeps its first day. Such a role is old by the
+    # applicant's 7-day rule (Bitdeer 2026-12-28: feed said today, page said Sept 11): list it apart, never among the kept rows.
+    again = [x for x in rows if "posting page says first posted " in x["note"]]; rows = [x for x in rows if x not in again]; dump(f"sa_{TAG}_again.json", again)
+    for x in again: print("  published again, left out:", x["company"], "|", x["title"], "| feed", x["posted"], "|", x["note"][x["note"].index("posting page says"):][:44], flush=True)
     rows.sort(key=lambda x: (rank.get(x["level"], 9), x["posted"])); dump(f"sa_{TAG}.json", rows)
     got = {x["url"] for x in rows}
     unsure = [{k: p.get(k) for k in ("ats", "company", "title", "url", "locs", "wp", "pay", "posted", "countries")} for p in posts if p.get("unsure") and p["posted"] >= SINCE and p["url"] not in got
