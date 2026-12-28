@@ -82522,13 +82522,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "CSI (Computer Services, Inc.)",
   "title": "Software Engineer III (Senior Software Engineer)",
   "url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Valparaiso-IN-Corporate/Software-Engineer-III_R-100699",
   "apply_url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Valparaiso-IN-Corporate/Software-Engineer-III_R-100699",
-  "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Banking software company; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28.",
+  "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Banking software company; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28. 2026-12-28: the bot's level guard stops at 'Software Engineer III'; the posting calls it Senior. Your call.",
   "id": "478ecaf0685a",
   "added": "2026-12-28T09:59:11Z",
   "sent": []
@@ -82594,13 +82594,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Circles",
   "title": "Staff Software Engineer (CXOS)",
   "url": "https://circles.wd103.myworkdayjobs.com/Circles/job/United-States-of-America/Principal-Architect--CXOS-_R-100382",
   "apply_url": "https://circles.wd103.myworkdayjobs.com/Circles/job/United-States-of-America/Principal-Architect--CXOS-_R-100382",
-  "note": "Posted 2026-12-21 (workday); United States; pay not stated. Architecture lead for Circles' telecom SaaS platform (the link still says Principal Architect); 8+ years, 5+ as principal or senior architect; Java / Spring Boot or Go; microservices, DDD. Location is the United States; pay not stated. Source: Teal -> Workday 12-28.",
+  "note": "Posted 2026-12-21 (workday); United States; pay not stated. Architecture lead for Circles' telecom SaaS platform (the link still says Principal Architect); 8+ years, 5+ as principal or senior architect; Java / Spring Boot or Go; microservices, DDD. Location is the United States; pay not stated. Source: Teal -> Workday 12-28. 2026-12-28: filled by the bot up to the questions page; it requires your CURRENT annual salary as a number and has a date box labelled 'Current notice period in Months' (use the date you can start). Account exists on the Circles Workday site (Google sign-in or password reset gets you in); the resume and history are already saved in the draft.",
   "id": "79f155f9374d",
   "added": "2026-12-28T10:35:17Z",
   "sent": []
