@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-28.6';
+const VERSION = '2026-12-28.7';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -96,6 +96,7 @@ const AUTH = (typeof AKF_AUTH !== 'undefined' && AKF_AUTH) || { TEXT_RULES: [], 
 const AUTH_TEXT = compile(AUTH.TEXT_RULES), AUTH_CHOICE = compile(AUTH.CHOICE_RULES);
 const rx = (p, f) => new RegExp(p, f || '');
 const PERSONAL_Q = rx(...R.PERSONAL_Q), TECH_Q = rx(...R.TECH_Q), NOT_MINE = rx(...R.NOT_MINE);
+const NO_TECH = rx(...R.NO_TECH), TECH_WORK = rx(...R.TECH_WORK), TECH_ASKS = rx(...R.TECH_ASKS);   // 2026-12-28: when a trading-systems paragraph is no answer
 const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
 const STACK_TRUE = rx(R.STACK_TRUE, 'i'), ENV_TRUE = rx(R.ENV_TRUE, 'i'), OPTION_TRUE = rx(R.OPTION_TRUE, 'i');
 const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
@@ -133,12 +134,14 @@ const authMask = (texts, q) => texts.map(t => authBad(t, q) ? '' : t);
 function techAnswer(label) {
   let l = (label || '').toLowerCase();
   if (PERSONAL_Q.test(l) || !TECH_Q.test(l)) return null;
+  if (NO_TECH.test(l)) return null;   // other fields, tastes, ratings: left to the applicant
   if (/^\s*if (yes|so|applicable|other)\b/.test(l)) {
     if (/government|clearance|relative|referr|sponsor|visa|previous(ly)? (employ|work)|worked (for|at)|non-?compete|convict/.test(l)) return 'N/A';   // technical follow-ups are answered (applicant, 2026-10-08)
     l = l.replace(/^\s*if (yes|so|applicable)[,:]?\s*/, '');
   }
   const count = re => (l.match(new RegExp(re.source, 'g')) || []).length;
   const hits = TECH_BANK.map((b, i) => [count(b[0]), i, b]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, 2).map(x => x[2][1]);
+  if (!hits.length && !(TECH_WORK.test(l) && TECH_ASKS.test(l))) return null;   // the general paragraph only for open questions about engineering work
   let ans = hits.length ? hits.join(' ') : R.TECH_DEFAULT;
   return ans;   // applicant (2026-10-08): Yes to all technical questions - no 'rather than X' disclaimer
 }
@@ -156,10 +159,20 @@ function coverText(company, title, desc) {
   const cat = category(title, desc); company = company || 'your team';
   return `Dear ${company} Hiring Team,\n\nI am applying for the ${title} role. I bring the combination this position needs: the ability to design the architecture, build the critical software and lead engineering through delivery. Across 25+ years in financial technology, distributed systems and, most recently, agentic AI and open-model inference, I have worked where performance, correctness and trust are non-negotiable.\n\n${R.PARA[cat] || R.PARA.platform}\n\nI still write critical-path Python, Rust, C++ and Go, I use agentic engineering practices daily, and I measure what I build. I am based in Santa Clara, CA, fully authorized to work in the United States with no sponsorship required, open to remote, hybrid or relocation, and available to start immediately.\n\nI would welcome the chance to discuss how I can contribute to ${company}.\n\nSincerely,\nAmbarish Krishnamurthy\n${P.email} | ${P.phone} | ${P.linkedin}`;
 }
+// an option that says he lives or is based somewhere he is not (he lives in Santa Clara, California): never picked (apply.py place_claim)
+const LIVE_IN = /\b(?:i(?:['’]m| am| have been)?|am|are|is) (?:currently |already |now )?(?:live|living|reside|residing|based|located)\b.{0,25}?\b(?:in|near|within|around|to)\b(.{2,60})/i;
+const HOME_PLACE = /san francisco|bay area|\bsf\b|silicon valley|santa clara|san jose|palo alto|mountain view|sunnyvale|california|\bca\b|\busa?\b|\bu\.s\.?|united states|america|pacific|west coast|\bpst\b|remote|commut|one of (these|the)\b|\b(this|the) (area|city|location|region|office|country|state)\b/i;
+function placeClaim(t) {
+  const s = (t || '').toLowerCase();
+  if (/\b(live|living|based) locally\b/.test(s) && !/\b(not|don.?t|never)\b/.test(s)) return true;
+  if (/\b(require|need)\b.{0,20}\brelocation (support|assistance|package)/.test(s) && !/\b(not|don.?t|no)\b/.test(s)) return true;
+  const m = s.match(LIVE_IN);
+  return !!(m && !/\b(not|don.?t|never|outside|elsewhere)\b/.test(s.slice(0, m.index + m[0].length)) && !HOME_PLACE.test(m[0]));
+}
 // option text t satisfies preference pref (apply.py _match): equal, leading phrase, or (loose) whole-word
 function match(t, pref, strict) {
   const tl = (t || '').toLowerCase().trim(), pl = (pref || '').toLowerCase().trim();
-  if (!tl || !pl) return false;
+  if (!tl || !pl || placeClaim(tl)) return false;
   if (tl === pl || new RegExp('^' + esc(pl) + "($|[\\s,./:;()\\-'])").test(tl)) return true;
   if (strict) return false;
   return pl.length >= 3 && new RegExp('(^|[^a-z0-9])' + esc(pl) + '($|[^a-z0-9])').test(tl);

@@ -16,7 +16,7 @@ g = {"re": re, "json": json, "datetime": datetime, "os": os, "time": time, "P": 
 exec(src[src.index("first,last="):src.index("\n", src.index("first,last="))], g)
 exec(src[src.index("TEXT_RULES=["):src.index("\n]\n", src.index("CHOICE_RULES=[")) + 3], g)
 _i = src.index("\n_WA_F="); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", _i) + 1)], g)   # the work-authorization tables, put in front (2026-12-18)
-for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NOT_MINE=", "STACK_TRUE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q="):
+for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "STACK_TRUE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
 i = src.index("WHY_BY_CAT={"); exec(src[i:src.index("\n}\n", i) + 3], g)
 sys.path.insert(0, TOOLS); import cover
@@ -41,7 +41,7 @@ out = {
     "CHOICE_RULES": [[jsre(p), val(v)] for p, v in g["CHOICE_RULES"]],
     "PERSONAL_Q": [jsre(g["PERSONAL_Q"]), flags(g["PERSONAL_Q"])], "TECH_Q": [jsre(g["TECH_Q"]), flags(g["TECH_Q"])],
     "NOT_MINE": [jsre(g["NOT_MINE"]), flags(g["NOT_MINE"])],
-    "TECH_BANK": [[jsre(p), v] for p, v in g["TECH_BANK"]], "TECH_DEFAULT": g["TECH_DEFAULT"],
+    "TECH_BANK": [[jsre(p), v] for p, v in g["TECH_BANK"]], "TECH_DEFAULT": g["TECH_DEFAULT"], "NO_TECH": [jsre(g["NO_TECH"]), flags(g["NO_TECH"])], "TECH_WORK": [jsre(g["TECH_WORK"]), flags(g["TECH_WORK"])], "TECH_ASKS": [jsre(g["TECH_ASKS"]), flags(g["TECH_ASKS"])],
     "STACK_TRUE": jsre(g["STACK_TRUE"]), "ENV_TRUE": jsre(g["ENV_TRUE"]), "OPTION_TRUE": jsre(g["OPTION_TRUE"]),
     "NEVER_APPLY": jsre(g["NEVER_APPLY"]), "HEAR_BAD": jsre(g["HEAR_BAD"]), "HEAR_Q": jsre(g["HEAR_Q"]),
     "WHY_BY_CAT": g["WHY_BY_CAT"], "CATS": [[c, jsre(p)] for c, p in g["CATS"]], "PARA": g["PARA"],
