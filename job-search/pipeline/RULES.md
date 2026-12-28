@@ -2305,3 +2305,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 (me): "Do you serve as a director, officer, adviser, consultant ... of any for-profit company" -> Yes only when "consultant" is part of the question (self-employed for a banking client, resume);
   "currently serve as an officer / director" -> No (Hyperion AI ended 06/2026).
 - 2026-12-28 (me): a role is announced to the applicant only after its TRUE posting day, place, pay, earlier applications and open status have been read (Verizon's Head of Agentic AI Architecture was announced first: Dec 15).
+- 2026-12-28 ~19:03Z (me): Eightfold career sites: the search service refuses (429), but each site's robots.txt names its own job map (`/careers/sitemap_index.xml?domain=<domain>`): `e8map.py <tag> [days] [host,...]`
+  reads the maps (E8_GAP 9-10 s) and opens only new fitting postings (`/api/pcsx/position_details`). State: harvest/e8map_seen.json.
+- 2026-12-28 ~19:00Z (me): getro.py now saves after every board (getro_<tag>_part.json; the same tag continues). All 196 boards take ~70 min in one stream: run two halves (GETRO_BOARDS), crypto funds first; a 40-minute limit cut
+  off the 15 crypto boards at the end of the list.
+- 2026-12-28 (me): Confido Engineering Manager / Head of Engineering (NYC, Ashby label OnSite, $250-310K, posted Dec 28): out under the applicant's NY on-site rule (max under $400K); named in the summary, not listed.
+- 2026-12-28 (me): boards tried and not worth a reader: idealist.org (2,078 jobs, almost no technology), postjobfree.com (staffing copies), higheredjobs.com, ihire.com, nexxt.com.

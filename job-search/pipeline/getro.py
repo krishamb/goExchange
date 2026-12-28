@@ -64,7 +64,11 @@ newb = {a: set() for a in ("greenhouse", "ashby", "lever")}
 seen, keep, why, read = set(), [], {}, 0
 kept_ids = set()
 def W(k): why[k] = why.get(k, 0) + 1
+PART = os.path.join(OUTD, f"getro_{tag}_part.json"); DONEB = set()   # 2026-12-28: saved after every board (a run that hit its time limit lost 56 boards); the same tag continues
+if os.path.exists(PART):
+    _p = json.load(open(PART)); DONEB = set(_p["done"]); keep = _p["keep"]; why = _p["why"]; read = _p["read"]; kept_ids = set(_p["ids"]); newb = {a: set(v) for a, v in _p["newb"].items()}; print(f"continuing: {len(DONEB)} boards done, {len(keep)} kept")
 for b in BOARDS:
+    if b in DONEB: continue
     nb = 0
     for q in QUERIES:
         h, code = fetch(f"https://{b}/jobs?q={urllib.parse.quote(q)}")
@@ -122,7 +126,8 @@ for b in BOARDS:
             keep.append({"board": b, "company": co, "title": t, "url": u, "created": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(ts)), "locs": locs, "work_mode": wm,
                          "pay": f"{(j.get('compensationAmountMinCents') or 0)/100:.0f}-{(mx or 0)/100:.0f} {j.get('compensationCurrency') or ''}".strip() if mx else "", "why_loc": lw})
         time.sleep(1.5)
-    print(f"{b}: {nb} jobs")
+    print(f"{b}: {nb} jobs", flush=True); DONEB.add(b)
+    json.dump({"done": sorted(DONEB), "keep": keep, "why": why, "read": read, "ids": sorted(kept_ids, key=str), "newb": {a: sorted(v) for a, v in newb.items()}}, open(PART + ".tmp", "w")); os.replace(PART + ".tmp", PART)
 added = {a: sorted(x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}) for a, v in newb.items()}   # 2026-12-04: never-read boards (gates.NEVER_READ_BOARDS: seatgeek, spacexglobal) are never added to boards.json
 BA = os.path.join(HERE, "boards_added.json")   # boards added after the reset: harvest.py screens all their postings (no old-pipeline cutoff)
 try: ba = json.load(open(BA))
