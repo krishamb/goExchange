@@ -54,9 +54,20 @@ def xml_ok(m):
     return m.group(0) if (n in (9, 10, 13) or 0x20 <= n <= 0xD7FF or 0xE000 <= n <= 0xFFFD) else " "
 
 boards = json.load(open(BOARDS_P)); changed = False; posts = []; per = {}
-JV_START = int(os.environ.get("JV_START", "0"))   # 2026-12-24: resume after a refused pass (boards before this index are skipped)
-for b in boards[JV_START:]:
-    if REFUSED: break
+# 2026-12-28: a pass takes longer than the 40 minutes run_extra.sh allows and used to lose everything when it was stopped. Now it
+# stops by itself after JV_SECS, saves what it has, and the next pass goes on with the board after the last one read (jv_next.json).
+NEXT_P = os.path.join(OUTD, "jv_next.json"); T0 = time.time(); JV_SECS = float(os.environ.get("JV_SECS", "2100"))
+try: _nx = int(json.load(open(NEXT_P)).get("next", 0)) % max(1, len(boards))
+except Exception: _nx = 0
+JV_START = int(os.environ.get("JV_START", _nx))   # 2026-12-24: resume after a refused pass
+rawp = os.path.join(OUTD, f"jv_{tag}_raw.json"); _done = 0
+def _keep_progress():
+    json.dump(posts, open(rawp + ".tmp", "w")); os.replace(rawp + ".tmp", rawp)
+    json.dump({"next": (JV_START + _done) % max(1, len(boards)), "tag": tag}, open(NEXT_P, "w"))
+for b in boards[JV_START:] + boards[:JV_START]:
+    if REFUSED or time.time() - T0 > JV_SECS: break
+    if _done and _done % 10 == 0: _keep_progress()
+    _done += 1
     slug = b["slug"]; cid = b.get("company_id")
     if not cid:
         st, page = get(f"https://jobs.jobvite.com/{slug}/jobs")
@@ -84,8 +95,8 @@ for b in boards[JV_START:]:
     per[slug] = n
 if changed:
     tmp = BOARDS_P + ".tmp"; open(tmp, "w").write(json.dumps(boards, indent=0)); os.replace(tmp, BOARDS_P)
-rawp = os.path.join(OUTD, f"jv_{tag}_raw.json"); json.dump(posts, open(rawp, "w"))
-print(f"jobvite {tag}: boards {len(boards)} | read {len(per)} | postings {len(posts)} | refused {sorted(REFUSED)}", flush=True)
+_keep_progress()
+print(f"jobvite {tag}: boards {len(boards)} | started at {JV_START}, tried {_done} | read {len(per)} | postings {len(posts)} | refused {sorted(REFUSED)}", flush=True)
 
 # Screen offline with harvest.py's own rules (HARVEST_FROM: no requests are made).
 env = dict(os.environ, HARVEST_FROM=rawp); env.setdefault("GATES_NO_CAP", "1")

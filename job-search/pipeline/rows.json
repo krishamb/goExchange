@@ -83168,5 +83168,17 @@
   "id": "dbc96fdf5908",
   "added": "2026-12-28T21:41:33Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "OneOncology",
+  "title": "Lead Data Engineer",
+  "url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Lead-Data-Engineer_R-0000026235",
+  "apply_url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Lead-Data-Engineer_R-0000026235/apply",
+  "note": "Posted 2026-12-22 (workday); remote, United States (remote, or Austin / Nashville); pay not stated. Hands-on technical lead for a small data team: batch and streaming pipelines, Databricks, SQL/Python, code reviews. Remote possible. Date from Teal; the bot checks the page's own age. Source: career sites.",
+  "id": "269e86ac9863",
+  "added": "2026-12-28T21:58:12Z",
+  "sent": []
  }
 ]
