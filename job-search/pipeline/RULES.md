@@ -2326,3 +2326,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   - place_claim(): an option saying he lives or is based outside the Bay Area, lives locally, or needs relocation support is
     never picked; "willing to relocate" options are.
   - Test tools live in the scratchpad (filler/corpus.js, filler/whichx.js, filler/lever_try.py).
+- 2026-12-28 ~20:10Z (filler 2026.12.28.8, tools/apply.py FRONT_TEXT / FRONT_CHOICE / YEARS_OF, num_band / band_index): "How many years of
+  experience with X" is answered from the dates of the jobs in the resumes and the applicant's own statements (C++ 20, Python 12, Java 10,
+  C#/.NET 10, Spark/Databricks 10, credit industry 10, architecture 12, low latency 12, cloud 8, Go 6, Kubernetes 6, blockchain 6, startups 6,
+  AWS 5, Rust 4, GCP 4, finance 20, SQL 20, Linux/Unix 25, managing engineers 10; general experience stays 25). Azure, healthcare, product
+  management and any other industry or tool without a record are left to the applicant: never the 25-year total for one tool. Menus of ranges
+  are matched by number ("__YEARS__n", "__PAY__250000-325000"), the same in Python and JavaScript. New saved answers: employment status
+  (self-employed), direct reports, work link (GitHub), location + relocation, other interviews (no hard deadlines), early-stage work,
+  prioritizing, a product launched end to end (Yahoo Finance to AWS, then Hyperion's platform), university. Stories about conflict, failure or
+  letting someone go are the applicant's: no such story is on file. Tests: scratchpad filler/list.js, bands.js, bands.py, corpus.js.

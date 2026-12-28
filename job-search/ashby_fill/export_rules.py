@@ -16,6 +16,7 @@ g = {"re": re, "json": json, "datetime": datetime, "os": os, "time": time, "P": 
 exec(src[src.index("first,last="):src.index("\n", src.index("first,last="))], g)
 exec(src[src.index("TEXT_RULES=["):src.index("\n]\n", src.index("CHOICE_RULES=[")) + 3], g)
 _i = src.index("\n_WA_F="); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", _i) + 1)], g)   # the work-authorization tables, put in front (2026-12-18)
+_i = src.index("\n# ---- 2026-12-28: years of experience per technology or field"); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[len(WORKAUTH_TEXT):", _i) + 1)], g)   # years per subject and the open questions of 2026-12-28
 for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "STACK_TRUE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
 i = src.index("WHY_BY_CAT={"); exec(src[i:src.index("\n}\n", i) + 3], g)

@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-28.7';
+const VERSION = '2026-12-28.8';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -177,9 +177,38 @@ function match(t, pref, strict) {
   if (strict) return false;
   return pl.length >= 3 && new RegExp('(^|[^a-z0-9])' + esc(pl) + '($|[^a-z0-9])').test(tl);
 }
+// 2026-12-28: a menu of ranges ('3-5 years', '10+', 'Less than 1 year', '$180k - $220k'): the band that holds the number. tools/apply.py num_band / band_index, the same tests.
+function numBand(t, money) {
+  const s = String(t || '').toLowerCase().replace(/[\u2010-\u2015\u2212]/g, '-');
+  if (money && /\b(hour|hourly|hr|month|monthly|week|weekly|day|daily)\b|\/ ?h/.test(s)) return null;
+  if (!money && /^\s*(none|no experience|zero|n\/a|not applicable)\b/.test(s)) return [0, 0];
+  let v = [...s.matchAll(/(\d[\d,]*(?:\.\d+)?)\s*(k\b)?/g)].map(m => +m[1].replace(/,/g, '') * (m[2] ? 1000 : 1));
+  if (money) v = v.map(x => x < 1000 ? x * 1000 : x);
+  if (!v.length || v.length > 2) return null;
+  if (v.length === 2) return v[1] >= v[0] && /-|\bto\b|\band\b|~/.test(s) ? [v[0], v[1]] : null;
+  if (/\b(less|fewer|under|below|up to)\b|^\s*</.test(s)) return [0, /up to/.test(s) ? v[0] : v[0] - 0.01];
+  if (/\+|\bor (more|above|over|higher|greater)\b|\b(more|greater|over|above|at least|minimum)\b|^\s*>|\band (above|up|over)\b/.test(s)) return [v[0], 1e9];
+  return [v[0], v[0] + (money ? 0 : 0.99)];
+}
+function bandIndex(texts, token) {   // '__YEARS__6': the narrowest range that holds 6, else the highest one below it; '__PAY__250000-325000': the range that shares most with it
+  const money = token.startsWith('__PAY__'), B = [], one = texts.filter(Boolean).length < 2;
+  texts.forEach((t, i) => { const b = t && numBand(t, money); if (b) B.push([i, b]); });
+  if (!B.length) return -1;
+  const top = L => L.length ? L.reduce((a, b) => (b[0] > a[0] || (b[0] === a[0] && b[1] > a[1])) ? b : a)[2] : -1;
+  if (money) {
+    const [lo, hi] = token.slice(7).split('-').map(Number), shared = B.filter(([, b]) => Math.min(b[1], hi) >= Math.max(b[0], lo)).map(([i, b]) => [Math.min(b[1], hi) - Math.max(b[0], lo), -b[0], i]);
+    if (shared.length) return top(shared);
+    return one ? -1 : top(B.filter(([, b]) => b[1] < lo && b[1] >= 180000).map(([i, b]) => [b[1], i, i]));
+  }
+  const n = Number(token.slice(9)) + 0.5, inside = B.filter(([, b]) => b[0] <= n && n <= b[1]).map(([i, b]) => [-(Math.min(b[1], 100) - b[0]), -i, i]);
+  if (inside.length) return top(inside);
+  return one ? -1 : top(B.filter(([, b]) => b[1] > 0 && b[1] < n).map(([i, b]) => [b[1], i, i]));
+}
+const typedPref = prefs => prefs.find(p => typeof p === 'string' && !p.startsWith('__')) || '';   // what may be typed into a list to narrow it: never a token
 function bestIndex(texts, prefs) {
   for (const pv of prefs) {
     if (typeof pv !== 'string') continue;
+    if (/^__(YEARS|PAY)__/.test(pv)) { const b = bandIndex(texts, pv); if (b >= 0) return b; continue; }
     let i = texts.findIndex(t => t && t.toLowerCase().trim() === pv.toLowerCase().trim()); if (i >= 0) return i;
     for (const strict of [true, false]) { i = texts.findIndex(t => t && match(t, pv, strict)); if (i >= 0) return i; }
   }
@@ -476,7 +505,7 @@ async function answerCombo(e, q, input, rep) {
   let texts = authMask(opts.map(o => clean(o.innerText)).map(t => (HEAR_Q.test(q) && HEAR_BAD.test(t)) ? '' : t), q);
   let i = bestIndex(texts, prefs);
   if (i < 0) {   // long lists render part of their options: type the first preference to filter
-    setValue(input, prefs[0].slice(0, 20));
+    setValue(input, typedPref(prefs).slice(0, 20));
     opts = await waitFor(optionsNow, 5000, 250) || [];
     texts = authMask(opts.map(o => clean(o.innerText)), q); i = bestIndex(texts, prefs);
   }

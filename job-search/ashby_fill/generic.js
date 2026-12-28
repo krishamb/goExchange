@@ -668,7 +668,7 @@ async function doCombo(f, rep) {
   let texts = mask(opts.map(o => clean(o.textContent)), q), i = pickIn(texts);
   dbg('opened', q, opts.length, i, texts.slice(0, 5).join(' | '));
   if (i < 0 && el.tagName === 'INPUT' && !el.readOnly) {   // long or searched lists: type the answer to narrow it
-    setText(el, loc ? 'Santa Clara' : prefs[0].slice(0, 30), true);
+    setText(el, loc ? 'Santa Clara' : ((prefs.find(p => !/^__/.test(p)) || '').slice(0, 30)), true);
     for (const t of ['keydown', 'keypress', 'keyup']) { try { el.dispatchEvent(new KeyboardEvent(t, { key: 'a', bubbles: true, composed: true })); } catch (e) {} }   // some look-ups start on key events
     opts = await waitOpts(el, loc ? 7000 : 3500, o => pickIn(mask(o.map(x => clean(x.textContent)), q)) >= 0, before);
     texts = mask(opts.map(o => clean(o.textContent)), q); i = pickIn(texts);
