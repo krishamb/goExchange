@@ -1566,6 +1566,12 @@ async def run_one(ctx, item, s):
         body = await text(page)
         if re.search(r"no longer (available|accepting)|job (posting )?(is )?closed|page you are looking for doesn.t exist", body, re.I):
             job.report["result"] = "NOT SUBMITTED: job closed"; return job.report
+        # applicant 2026-12-19: only jobs of the last 7 days. The posting itself says how old it is ("Posted 17 Days Ago"); career sites and job boards often show only their last refresh
+        pm = re.search(r"Posted\s+(?:(\d+)\+?\s+Days?\s+Ago|Today|Yesterday)", body, re.I)
+        if pm:
+            job.report["posted_text"] = pm.group(0); log(job, pm.group(0))
+            if int(pm.group(1) or 0) > int(item.get("max_age") or os.environ.get("WD_MAX_AGE") or 7):
+                job.report["result"] = f"NOT SUBMITTED: too old ({pm.group(0)}; only jobs of the last 7 days)"; return job.report
         if await page.locator(CAPTCHA).count():
             job.report["result"] = "NOT SUBMITTED: captcha/bot check on the job page (not bypassed)"; return job.report
         if await page.locator(f'{A("legalNoticeDeclineButton")}:visible').count():   # cookie banner: strictly necessary cookies only

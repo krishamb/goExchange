@@ -2253,3 +2253,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Teamtailor, /<title>/job/<id>, /job/<title>/<place>/<id>, SuccessFactors states cut to four letters, pages without a title in the address), relative dates ("Posted 3 days ago"),
   WordPress publish dates and SuccessFactors job numbers as dates; fitting titles without any date go to sites_<tag>_undated.json. New reader jazz_map.py: JazzHR's own job maps list every
   public posting of all its customers (104,270 addresses, about 7,300 companies); robots.txt closes only /cb. Greenhouse job numbers are dated too (sfdate.gh_age, gaps over 10 days only).
+- 2026-12-28 ~15:55Z (true posting day): the schema.org "datePosted" on many employers' career sites is only the last refresh. Phenom sites (…/us/en/job/<id>/…) keep the true day in "postedDate"
+  (AutoNation Dec 21 / really Dec 11, Bread Financial Dec 25 / Dec 15, NBA Dec 28 / Dec 18); others show the application system's "Posted 17 Days Ago" on the page (Mimecast). sites.py now takes the
+  older of the two; `python3 -I tools/phdate.py <url>` shows all dates of a page; the Workday bot reads "Posted N Days Ago" on the posting and stops above 7 days (WD_MAX_AGE, item "max_age").
+  `python3 tools/amlive.py [since]` (run in pipeline/) re-reads every open Apply Myself role: closed ones, moved ones and dates that disagree. Run it before sending a list.
+  Never announce a role from a career site before this check. Dover's job pages and CareerPuck's need interfaces they close / do not serve as text: not readable.

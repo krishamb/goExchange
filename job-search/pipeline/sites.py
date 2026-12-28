@@ -111,6 +111,11 @@ def page(u, b, h):
         elif isinstance(a, str): locs.append(a)
     if not locs: locs = [x for x in (mt("streetAddress"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
     ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1]); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
+    # the date field is often only the last refresh (2026-12-28: AutoNation Dec 21 / really Dec 11, Bread Financial Dec 25 / Dec 15, Mimecast Dec 28 / 17 days ago, NBA Dec 28 / Dec 18):
+    # Phenom sites keep the true posting day in "postedDate", others show the application system's "Posted 17 Days Ago" once on the page. The older one counts.
+    rel = {m.group(0).lower() for m in re.finditer(r"(?i)\bposted\s*:?\s*(?:on\s*)?(?:today|yesterday|\d+\+?\s*(?:hour|day|week|month)s?\s+ago)", tx)}
+    for o in (when((re.search(r'"postedDate"\s*:\s*"(20\d\d-\d\d-\d\d)', b[max(0, b.find('"jobDetail"')):]) or [0, ""])[1]), ago(tx) if len(rel) == 1 else 0):
+        if o and (not ts or o < ts - 1.5 * 86400): ts = o
     title = html.unescape(str(j.get("title") or "")) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
     ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""

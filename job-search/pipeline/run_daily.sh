@@ -1,11 +1,12 @@
 #!/bin/bash
 # run_daily.sh <tag> -> the broad sources, once a day (about 2 hours): each on its own host and at its own pace, then the new roles (added 2026-12-28).
 # Teal (employer sites of every kind), Y Combinator's job map, National Labor Exchange, JobTarget, Workable, Jobgether, venture-capital boards (Getro), Dice,
-# web3.career, small-company boards (Paylocity, BambooHR, JobScore), 369 more Oracle sites, eFinancialCareers.
+# web3.career, small-company boards (Paylocity, BambooHR, JobScore), 369 more Oracle sites, eFinancialCareers, about 400 employers' own career sites (sites_hosts.txt),
+# JazzHR's map of all its customers, two Jobboardly boards, Apple.
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (li.py, once in 24 h), Eightfold (eightfold.py, slow).
 # Same day again: only Teal and Y Combinator are worth it; they skip the pages read under earlier tags by themselves.
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
-[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: teal yc dj jt wk jg vc dice w3 cc orc efc]"; exit 1; }
+[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: teal yc dj jt wk jg vc dice w3 cc orc efc site jazz jb ap]"; exit 1; }
 shift; ONLY=" $* "; cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
 want() { [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $1 "* ]]; }
 run() { local n=$1; shift; want "${n%_*}" || return 0; timeout 7000 env "$@" > $H/d_${n}_$T.log 2>&1; echo "exit $?" >> $H/d_${n}_$T.log; }
@@ -24,9 +25,15 @@ run cc_b CC_GAP=1.3 python3 ccsweep.py bamboohr b$T 7 core &
 run cc_j CC_GAP=1.3 python3 ccsweep.py jobscore j$T 7 all &
 run orc  ORC_CC=1 ORC_UNLEVELED=1 python3 oracle.py cc$T 7 &
 run efc  EFC_GAP=10 EFC_MAX=300 python3 efc.py e$T 7 &
+run site SITES_PAR=60 SITES_MAX=3000 SITES_CAP=400 python3 sites.py $T 7 all &
+run jazz JZ_GAP=0.5 JZ_PAR=4 JZ_MAX=5400 python3 jazz_map.py $T 7 all &
+run jb_a python3 jobboardly.py www.aijobs.com ba$T 7 all &
+run jb_d python3 jobboardly.py jobs.disabilitytalent.org bd$T 7 all &
+run ap   python3 apple.py $T 7 &
 wait
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
-F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v$T ccs_paylocity_p$T ccs_bamboohr_b$T ccs_jobscore_j$T orc_cc$T efcs_e$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
+F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v$T ccs_paylocity_p$T ccs_bamboohr_b$T ccs_jobscore_j$T orc_cc$T efcs_e$T jazz_$T jbs_ba$T jbs_bd$T ap_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -s $SC/lanes/dice_d$T.json ] && F="$F $SC/lanes/dice_d$T.json"
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
+[ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first
 echo "Teal titles with only soft words: $H/tl_soft_$(date -u +%Y%m%d)_$T.json; web3.career rows: $H/web3c.json"

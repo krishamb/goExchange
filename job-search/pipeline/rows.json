@@ -81843,7 +81843,9 @@
   "note": "Posted 2026-12-24 (jazzhr); SF Bay Area preferred; remote US considered; pay not stated. Posted 2026-12-24 (Built In SF); hands-on Senior AI Architect reporting to the CTO (construction / built-world AI); 7+ years incl. 3+ shipping production AI/ML; pay not stated. JazzHR form has a reCAPTCHA and a required cover letter, so no bot. Source: hourly 1224o Built In. Source: hourly 1224o Built In. | 2026-12-24: kept on Apply Myself (the JazzHR form shows a reCAPTCHA; the bot never solves one).",
   "id": "ca242db28f82",
   "added": "2026-12-24T17:40:50Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed (HTTP 410 on Dec 28)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "apply_myself",
@@ -81904,7 +81906,9 @@
   "note": "Posted 2026-12-22 (smartrecruiters); Sunnyvale, CA (SmartRecruiters workplace type: hybrid; no days-in-office requirement stated); $175,000 - $195,000 (US-California) + annual bonus + long-term incentive. Employer date 2026-12-22T21:09Z (SmartRecruiters datePosted on the job page); Dice 2026-12-24T16:10Z (Direct Hire, full-time). 5+ years asked; Python plus Go / Java / C++ / Rust; builds Bosch's enterprise-wide agentic AI platform (agent execution environments, orchestration, context / memory, enterprise integrations, observability). New company (0 prior; gate ok with and without GATES_NO_CAP). Dice listing: https://www.dice.com/job-detail/ac91c63a-c4df-4e8e-aa61-afe6d178cdf2 Source: dice lane 20261224d.",
   "id": "65e2d5743d1c",
   "added": "2026-12-24T19:11:07Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed (\"job has expired\" on Dec 28)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "apply_myself",
@@ -82825,7 +82829,9 @@
   "note": "Posted 2026-12-28 (workday); remote, Remote, US (Secaucus NJ / New York office); $240,000-$260,000. posting title Senior Director; owns AI engineering standards, agentic coding and tool evaluations for all NBA software teams, reports to the VP of Software Engineering. WORK OPTION: Remote. You already have an NBA Workday account (Nov 24): sign in, or use Forgot password. Source: career sites s1228a.",
   "id": "084d24b34bd1",
   "added": "2026-12-28T14:48:50Z",
-  "sent": []
+  "sent": [],
+  "dropped": "posted Dec 18, first opened Nov 16 (Phenom postedDate; the page's own date is only the last refresh)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "apply_myself",
@@ -82875,7 +82881,9 @@
   "note": "Posted 2026-12-21 (workday); remote, Remote (California, Texas or Florida); $193,000-$322,360. owns how AutoNation buys cars from consumers (offers, inspection, payout); reports to the VP, Product; leads product managers and works with data science on valuation models; asks 8+ years in product, 2+ leading product managers, up to 20% travel. Executive resume. Source: career sites s1228k.",
   "id": "205f0628ce91",
   "added": "2026-12-28T15:22:32Z",
-  "sent": []
+  "sent": [],
+  "dropped": "posted Dec 11 (Phenom postedDate; the page's own date is only the last refresh)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "bot_hold",
@@ -82887,7 +82895,9 @@
   "note": "Posted 2026-12-28 (workday); remote, United States (hybrid in Lexington MA, open to candidates anywhere in the US); $168,000-$252,000. leads the data platform team (engineers and managers across regions) behind Mimecast's reporting and AI; Snowflake, dbt and Tableau stack; 10+ years, 5+ leading. Your resumes do not list Snowflake or dbt. Executive resume. Source: career sites s1228k.",
   "id": "f4eb11629488",
   "added": "2026-12-28T15:22:32Z",
-  "sent": []
+  "sent": [],
+  "dropped": "posted 17 days ago (Workday text on Mimecast's page; its date field is only the last refresh)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "bot_hold",
@@ -82899,7 +82909,9 @@
   "note": "Posted 2026-12-25 (workday); remote, Remote or hybrid (3 to 4 office days per month only if within 60 miles of an office; California pay range given); $160,800-$279,600 (California). leads a cross-functional full-stack team of 6 to 10 for credit and payments systems; 8-10+ years, 3+ leading; Java, AWS, Azure. Asks for a basic cloud certification (AWS Cloud Practitioner or similar) or getting one within 90 days of hire. Executive resume. Source: career sites s1228m.",
   "id": "9266c8b82793",
   "added": "2026-12-28T15:29:45Z",
-  "sent": []
+  "sent": [],
+  "dropped": "posted Dec 15 (Phenom postedDate; the page's own date is only the last refresh)",
+  "dropped_at": "2026-12-28T15:55:49Z"
  },
  {
   "route": "apply_myself",
