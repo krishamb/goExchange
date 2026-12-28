@@ -2263,3 +2263,20 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 16:15Z (undated jobs): jazz_map.py and sites.py now date a job without any posting date by first appearance: JazzHR = its id was not in the newest earlier job map (at most 6 days old); career sites = the site was read completely within the last 6 days ($SC/harvest/sites_hosts_read.json, 573 hosts on 12-28) and did not list the address then. Such rows are "first seen", not an employer date: say so in the note.
 - 2026-12-28 16:25Z (Workday): the first scripted read after each pause was refused at 14:19:46Z, 15:19:51Z and 16:23:12Z (429), while the bot's browser session right before went through. So scripted reads of Workday posting data (wdread.py, wdsm.py, wdfind.py, wdmap.py, workday.py) are OFF until further notice: they only bring an hour's pause that also blocks the bot. The bot itself no longer makes one either: apply_workday.py takes place, remote type, pay and office days from the data the opened page loads (`POSTING`, `posting_facts`), logs one "posting: …" line, stops when the posted maximum is under $180K (VP / SVP / EVP / AVP $250K; item key "pay_ok" overrides) and fills "pay_max" by itself. A queue item needs "loc" or "where". New Workday roles are found through Teal, employers' own career sites, dejobs and the job feeds.
 - 2026-12-28: Pluralsight (Principal Enterprise Architect) submitted 16:22Z; the account-form fix (reopen "Apply Manually") and the "Posted N Days Ago" guard both worked on their first live use. Next: Ares Management VP AI Platform Engineering, batch 1228l at 17:24Z.
+- 2026-12-28 (readers added this morning, all committed; what they give and how to run them):
+  - **srsearch.py** `SR_GAP=1.3 GATES_NO_CAP=1 python3 srsearch.py <tag> 7`: every SmartRecruiters customer through the public search page of jobs.smartrecruiters.com
+    (no robots.txt; newest 100 per query, no paging). api.smartrecruiters.com closes everything: never ask it. Forms have a human check -> Apply Myself.
+  - **ccsweep.py adp** `CC_GAP=1.1 python3 ccsweep.py adp <tag> 7 core|broad|rest`: ~3,470 ADP career centers (cc_adp.json holds only client numbers). The company
+    name is guessed from the text; applying = page runner with the e-mailed one-time code.
+  - **boards_ld.py** `python3 boards_ld.py <tag> 7 [mtp,rsource,pjobs,authentic,rwfa,fgb]`: Mind the Product, RemoteSource, ProductJobs, Authentic Jobs, Real Work From
+    Anywhere, Fairygodboss (sitemaps + JobPosting data with the employer's own date; robots notes in the file). First run: product roles mostly known already.
+  - **execthread.py** `python3 execthread.py <tag> 7`: executive roles; three quarters hide the company (members only: never sign up). Match hidden ones by title,
+    place and pay to raw files of the other readers.
+  - Not usable: www.moaijobs.com (403 on job pages), www.inhersight.com (no job data), hirechain.io (no public list), cryptojobs.com (list needs scripts), cppjobs.com
+    (403), golangprojects.com (19 old jobs), works-hub.com (all months old), indiehackers / fintechcareers / dice.fm / jobs.greylock.com / comparably (close to
+    ClaudeBot), careervault, startupers (nothing), foorilla.com / jobtrak (403), virtualvocations (companies behind a paywall).
+  - jobs.sequoiacap.com, jobs.lsvp.com, jobs.kleinerperkins.com, jobs.usv.com, jobs.gv.com, jobs.contrary.com look like Consider boards: never fetch.
+  - Finance employers' own sites (192 hosts, s1228fin) and US Avature career sites (40 hosts, s1228av): 0 roles of the last 7 days; most big employers keep no jobs
+    in their own maps. Two Sigma: careers.twosigma.com/careers/OpenRoles (no dates; date it with eFinancialCareers ids).
+  - eFinancialCareers ids by day (median): Dec 13 25079970, Dec 18 25093847, Dec 21 25103275, Dec 23 25108803, Dec 25 25115042, Dec 28 25120550.
+  - www.governmentjobs.com search (sort=date) works; Bay Area + New York had nothing new. Paycom, Taleo: nothing usable.

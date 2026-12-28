@@ -6,7 +6,7 @@ applicant is not interviewing there, the company never rejected the applicant, a
 as one already applied to or queued, and its level bucket is not used yet at that company.
 Sources (all in the repository, no personal data): ../applied_gmail.json (Gmail ledger), ../interviewing.json,
 NEVER_APPLY in ../tools/apply.py, and queued.json here (rows listed in the files or bot queues)."""
-import json, os, re, time
+import functools, json, os, re, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 JS = os.path.dirname(HERE)
@@ -34,6 +34,7 @@ QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
 _SUFFIX = re.compile(r"\b(incorporated|inc|llc|corporation|corp|ltd|limited|technologies|technology|labs|hq|group|holdings|co|company|ai|io|com|job ?board|careers)\b")   # 2026-12-03: "Rubrik Job Board" (a Greenhouse company name) is Rubrik
+@functools.lru_cache(maxsize=200000)   # 2026-12-28: pure functions, called ~40,000 times per allow()
 def norm(s):
     import urllib.parse, unicodedata   # 2026-12-01: board slugs arrive URL-encoded ("Grindr%20LLC"); decode before comparing
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
@@ -75,6 +76,7 @@ ALIAS = {"intuitivesurgical": "intuitive", "sapcareers": "sap", "fisglobal": "fi
          "relish": "eftsure",   # 2026-12-28: Eftsure's Teamtailor posting names the employer "Relish"
          "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
+@functools.lru_cache(maxsize=200000)   # 2026-12-28: pure functions, called ~40,000 times per allow()
 def key(s):
     import urllib.parse
     s = urllib.parse.unquote(s or "")
@@ -120,9 +122,11 @@ APP_LIMIT = re.compile(r"\brobinhood\b|\bsmithrx\b|^bill(?:\.com| holdings)?\b|\
 # 2026-12-14: Flex (getflex.com; rent payments): max applications per role (50 days) / per company (90 days); its email declined
 #   Lead Product Manager, Risk (applied 2026-12-13). Applications to Flex since 2026-12-05; remove after 2027-03-06. Not Flex Ltd.   # 2026-12-03: Robinhood declined an application as over its per-candidate application limit; 2026-12-04: SmithRx (max 4 applications per 30 days, 6-month wait per position; drop it from here after 2027-01-03); 2026-12-11: BILL limits engineering applications to 3 per 90 days and the applicant reached it (BILL email 8:00 AM PT) - drop BILL from here after 2027-03-11
 
-ROWS = os.path.join(HERE, "rows.json")
+ROWS = os.path.join(HERE, "rows.json"); _QC = {}
 def queued():
     """Rows listed or waiting: queued.json plus the file rows in rows.json (rows.py), one entry per company + title."""
+    st = tuple(os.stat(f).st_mtime_ns if os.path.exists(f) else 0 for f in (QUEUED, ROWS))   # 2026-12-28: read the files again only when they changed (allow() calls this every time)
+    if _QC.get("st") == st: return list(_QC["v"])
     q = []
     for f in (QUEUED, ROWS):
         try: q += json.load(open(f))
@@ -131,7 +135,8 @@ def queued():
     for x in q:
         k = (key(x.get("company")), (x.get("title") or "").strip().lower())
         if k not in seen: seen.add(k); out.append(x)
-    return out
+    _QC.update(st=st, v=out)
+    return list(out)
 
 def add_queued(company, title, url, note=""):
     q = queued(); q.append({"company": company, "title": title, "url": url, "note": note}); json.dump(q, open(QUEUED, "w"), indent=0)
@@ -174,7 +179,8 @@ def prior(company):
     roles = list(dict.fromkeys(roles + rej))
     return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] or [0])}
 
-_SUFFIX = re.compile(r"(?i)[\s,]+(inc|llc|ltd|corp|corporation|co|company|technologies|technology|group|holdings?|plc|gmbh|s\.?a)\.?$")
+_LEGAL = re.compile(r"(?i)[\s,]+(inc|llc|ltd|corp|corporation|co|company|technologies|technology|group|holdings?|plc|gmbh|s\.?a)\.?$")
+@functools.lru_cache(maxsize=200000)   # 2026-12-28: pure functions, called ~40,000 times per allow()
 def name_variants(company):
     """2026-12-14: Built In / Dice list some employers under combined or decorated names ("tastytrade/ tastylive/ tastyfx/
     tastycrypto", "Acme, Inc. (Acme Health)"), which hid roles the applicant had already applied to (ledger key "tastytrade").
@@ -183,7 +189,7 @@ def name_variants(company):
     # later on 2026-12-14: also " + " (merged companies: "Coursera + Udemy" -> "Coursera"), a trailing domain
     # ("Aircall.io" -> "Aircall") and a trailing " AI" ("Unconventional AI" -> "Unconventional"); each hid an applied role.
     for v in [co] + [q.strip() for q in re.split(r"[/|,()]| - | \u2013 | \+ ", co)]:
-        b = _SUFFIX.sub("", v).strip(" ,.-")
+        b = _LEGAL.sub("", v).strip(" ,.-")   # 2026-12-28: this pattern was also called _SUFFIX, which silently weakened key() ("Aptos Labs" was no longer "Aptos")
         for w in (v, b, re.sub(r"(?i)\.(io|com|ai|co|net|org|app|dev|so|xyz|tech)$", "", b), re.sub(r"(?i)\s+ai$", "", b)):
             w = w.strip(" ,.-")
             if re.fullmatch(r"(?i)(inc|llc|ltd|corp|corporation|co|company|plc|gmbh|s\.?a)", w): continue   # a bare legal suffix
