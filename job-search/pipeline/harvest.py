@@ -13,6 +13,7 @@ OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
 ATS = (sys.argv[3] if len(sys.argv) > 3 else "ashby,lever,greenhouse").split(",")
 NOW = time.time(); CUT = NOW - DAYS * 86400
+CUT_DAY = ((NOW - 8 * 3600 - DAYS * 86400) // 86400) * 86400   # date-only postings (00:00Z): the whole day 7 days ago (Pacific) still counts (2026-12-28: Dec 21 roles were lost after 4 PM PT)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json"}
 BLK = os.path.join(HERE, "blocks.json"); LOCK = threading.RLock()   # 2026-12-14: get() holds LOCK while pause() takes it again; a plain Lock deadlocked every thread on the first refusal (h1214b and h1214c hung)
 try: BLOCKS = json.load(open(BLK))
@@ -357,7 +358,7 @@ NOT_HERE = re.compile(r"(?i)\b(?:not|isn['’]t)\s+(?:be\s+)?eligible\s+(?:to\s+
 JUNIOR_LV = re.compile(r"(?<![A-Za-z0-9&'/.])(?:I|II|III|IV)(?![A-Za-z0-9&'/.+])|(?i:\blevel\s*(?:[1-4]|iv|i{1,3})\b)|(?:^|[\s(\[,/–-])(?:L|IC|E|P|T|SDE|SWE|SE|MTS)[ -]?[1-4](?=\s*(?:[)\],/–-]|$))|(?i:\b(?:engineer|developer|scientist|analyst|architect|programmer|sde|swe|manager)\s*[–-]?\s*[1-4]\b(?!\s*(?:\+|years?|yrs)))")
 keep, seen = [], set()
 for j in jobs:
-    if not j["ts"] or j["ts"] < CUT: W("older than window"); continue
+    if not j["ts"] or j["ts"] < (min(CUT, CUT_DAY) if j["ts"] % 86400 == 0 or os.environ.get("HARVEST_FROM") else CUT): W("older than window"); continue   # HARVEST_FROM: other sites' dates, day by day
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
     if not ENG.search(t) or NO_hit(t): W("title"); continue

@@ -39,7 +39,7 @@ def norm(s):
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
     s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
-ALIAS = {"fin": "intercom", "aledadepbc": "aledade", "citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
+ALIAS = {"fin": "intercom", "aledadepbc": "aledade", "veevasystems": "veeva", "citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
          "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
          # 2026-12-24: job-board slugs whose company sits in the ledger under the plain name (harvest.py gates Ashby / Lever /
          # Greenhouse rows by board slug): only pairs checked by hand against the ledger names (StubHub = interviewing, Fanatics = never)

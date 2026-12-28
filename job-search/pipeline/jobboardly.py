@@ -9,7 +9,7 @@ The first 401 / 403 / 406 / 429 / 503 pauses the host for 1 h in blocks.json and
 import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
 HOST, tag = sys.argv[1], sys.argv[2]; DAYS = float(sys.argv[3]) if len(sys.argv) > 3 else 7; MODE = sys.argv[4] if len(sys.argv) > 4 else "all"
-BLK = os.path.join(HERE, "blocks.json"); GAP = max(1.0, float(os.environ.get("JB_GAP") or 1.1)); MAXS = float(os.environ.get("JB_MAX") or 1500); T0 = time.time(); CUT = T0 - DAYS * 86400
+BLK = os.path.join(HERE, "blocks.json"); GAP = max(1.0, float(os.environ.get("JB_GAP") or 1.1)); MAXS = float(os.environ.get("JB_MAX") or 1500); T0 = time.time(); CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 rp, dp = f"{OUTD}/jb_{tag}_raw.json", f"{OUTD}/jb_{tag}_done.json"
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}

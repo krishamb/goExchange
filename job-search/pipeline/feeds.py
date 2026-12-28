@@ -16,7 +16,7 @@ import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
 OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
-NOW = time.time(); CUT = NOW - DAYS * 86400
+NOW = time.time(); CUT = ((NOW - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 OLD_FEEDS = datetime.datetime(2026, 11, 28, 3, 40, tzinfo=datetime.timezone.utc).timestamp()   # the old feed lane ran hourly until the reset
 SRC = (os.environ.get("FEEDS") or "remoteok,wwr,remotive,jobicy,workingnomads,himalayas").split(",")
 MIN_GAP = {"remotive.com": 6 * 3600, "jobicy.com": 3 * 3600, "himalayas.app": 6 * 3600}   # Himalayas: 429 twice on 2026-11-27, so at most every 6 h

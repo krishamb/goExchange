@@ -66,7 +66,7 @@ def run(ats):
     print(f"  {ats}: {n} sites read", flush=True)
 T = [threading.Thread(target=run, args=(a,)) for a in ("teamtailor", "recruitee")]; [t.start() for t in T]; [t.join() for t in T]
 tmp = SITES + ".tmp"; json.dump(S, open(tmp, "w"), indent=0, ensure_ascii=True); os.replace(tmp, SITES)
-p = os.path.join(OUTD, f"tr_{tag}_raw.json"); json.dump(raw, open(p, "w")); cut = time.time() - DAYS * 86400
+p = os.path.join(OUTD, f"tr_{tag}_raw.json"); json.dump(raw, open(p, "w")); cut = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 print(f"ttrec {tag}: {len(raw)} postings, {sum(1 for x in raw if x['ts'] and x['ts'] >= cut)} in {DAYS:g} days | not read {log[:20]}", flush=True)
 r = subprocess.run([sys.executable, os.path.join(HERE, "harvest.py"), f"trs{tag}", str(DAYS), "teamtailor,recruitee"], env=dict(os.environ, HARVEST_FROM=p, GATES_NO_CAP="1"), cwd=HERE, capture_output=True, text=True)
 for ln in (r.stdout or "").splitlines():

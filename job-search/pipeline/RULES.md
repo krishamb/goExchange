@@ -2225,3 +2225,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   about THIS application, an interview, a policy, a certification or "are you an AI agent" count as AI-use declarations (core.js AI_USE).
   Test harness: scratchpad filler/gaps.js (107 common questions) and aiuse.js; 2 of 107 are still open on purpose (what do you know about us;
   pick your seniority level).
+- 2026-12-28 ~14:15Z (date window): roles that carry only a date (00:00Z) were lost for the whole seventh day, because the cut was "now minus 7 x 24 h".
+  harvest.py now has CUT_DAY and 12 readers cut at 00:00Z of the Pacific day N days ago. Everything saved that night was re-screened offline
+  (HARVEST_FROM; for Teal use the tl_<tag>_fix.json files, their places are cleaned): 2 more fits (Sidley, Tencent).
+- 2026-12-28 apple.py <tag> [days] reads Apple's own careers site (3 places x 9 search terms, 5 s apart, ~4 min). Applying needs the applicant's Apple
+  Account: Apply Myself. The Setup & Settings Senior Manager was read and left out (client UI, no Apple platform experience).
+- 2026-12-28 Workday accounts: after "create account" some sites go straight back to Sign In and refuse the new password, and no verification email
+  comes: that means the email already had an account there (Comcast, made 2026-12-09; probably Sidley). Its password is lost and is never reset by
+  the bot, so the role is Apply Myself with "use Forgot password". BEFORE queueing a Workday role search Gmail for
+  from:<tenant>@otp.workday.com OR from:<tenant>@myworkday.com in:anywhere: any older mail = old account = Apply Myself.
+- 2026-12-28 Comcast wants a password of 16+ characters: wf_creds.json now has a longer "strong" password for new accounts.
+- 2026-12-28 Tencent: "investments by you and your family in unlisted companies" and "close friends at Tencent / its competitors, customers or
+  suppliers" are not on file: __ASK__ rule added in tools/apply.py (the "family members" rule had answered both No; nothing was sent).
+- 2026-12-28 Eightfold: 429 again at 14:10:39Z on the first request (apply.careers.microsoft.com) one hour after the first refusal: leave it for hours.

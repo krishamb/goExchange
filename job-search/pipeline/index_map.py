@@ -12,7 +12,7 @@ import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); os.environ.setdefault("GATES_NO_CAP", "1"); import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"; HOST = "www.indexventures.com"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; MODE = sys.argv[3] if len(sys.argv) > 3 else "leveled"
-BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("IDX_GAP") or 1.0); MAXS = float(os.environ.get("IDX_MAX") or 1500); T0 = time.time(); CUT = T0 - DAYS * 86400
+BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("IDX_GAP") or 1.0); MAXS = float(os.environ.get("IDX_MAX") or 1500); T0 = time.time(); CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 DAY = os.environ.get("IDX_DAY") or time.strftime("%Y%m%d", time.gmtime()); mp = f"{OUTD}/index_map_{DAY}.xml"; rp, dp = f"{OUTD}/idx_{tag}_raw.json", f"{OUTD}/idx_{tag}_done.json"
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}

@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); imp
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
 OUTD = os.path.join(SC, "harvest"); SYS, tag = sys.argv[1], sys.argv[2]; DAYS = float(sys.argv[3]) if len(sys.argv) > 3 else 7; WHICH = sys.argv[4] if len(sys.argv) > 4 else "core"
 FAMILY = {"paylocity": "recruiting.paylocity.com", "bamboohr": "bamboohr.com", "jobscore": "careers.jobscore.com", "polymer": "jobs.polymer.co"}[SYS]
-GAP = float(os.environ.get("CC_GAP") or 1.3); BLK = os.path.join(HERE, "blocks.json"); CUT = time.time() - DAYS * 86400
+GAP = float(os.environ.get("CC_GAP") or 1.3); BLK = os.path.join(HERE, "blocks.json"); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36", "Accept": "text/html,application/json"}
 if time.time() < float(json.load(open(BLK)).get(FAMILY, {}).get("until", 0)): print("paused:", FAMILY); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}

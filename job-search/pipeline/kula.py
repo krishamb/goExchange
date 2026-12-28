@@ -51,7 +51,7 @@ def main():
                 tmp = BLK + ".tmp%d" % os.getpid(); json.dump(d, open(tmp, "w"), indent=1); os.replace(tmp, BLK); stop = f"refused {e.code} at {b['slug']}"; break
             gone.append(f"{b['slug']} {e.code}")
         except Exception as e: gone.append(f"{b['slug']} {type(e).__name__}")
-    p = os.path.join(OUTD, f"ku_{tag}_raw.json"); json.dump(raw, open(p, "w")); cut = time.time() - DAYS * 86400
+    p = os.path.join(OUTD, f"ku_{tag}_raw.json"); json.dump(raw, open(p, "w")); cut = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
     print(f"kula {tag}: {n} of {len(B)} boards, {len(raw)} jobs, {sum(1 for x in raw if x['ts'] and x['ts'] >= cut)} in {DAYS:g} days | not read {gone} | {stop or 'no refusal'}", flush=True)
     env = dict(os.environ, HARVEST_FROM=p); env.setdefault("GATES_NO_CAP", "1")
     r = subprocess.run([sys.executable, os.path.join(HERE, "harvest.py"), f"kus{tag}", str(DAYS), "kula"], env=env, cwd=HERE, capture_output=True, text=True)

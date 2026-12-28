@@ -14,7 +14,7 @@ import datetime, glob, gzip, html, json, os, re, subprocess, sys, time, urllib.e
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"; HOST = "www.jobtarget.com"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; WHICH = sys.argv[3] if len(sys.argv) > 3 else "places"
-BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("JT_GAP") or 1.2); CUT = time.time() - DAYS * 86400
+BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("JT_GAP") or 1.2); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "BAY", "NONUS"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)

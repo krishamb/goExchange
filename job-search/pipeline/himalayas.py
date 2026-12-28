@@ -18,7 +18,7 @@ if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): rais
 def pause(code):
     d = json.load(open(BLK)); d[HOST] = {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": "himalayas.py: refused, one-hour pause"}
     tmp = BLK + ".tmp%d" % os.getpid(); json.dump(d, open(tmp, "w"), indent=1); os.replace(tmp, BLK)
-cut = time.time() - DAYS * 86400; raw = {}; stop = False; P = os.path.join(OUTD, f"him_{tag}_raw.json")
+cut = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400; raw = {}; stop = False; P = os.path.join(OUTD, f"him_{tag}_raw.json")
 def save():
     tmp = P + ".tmp"; json.dump(list(raw.values()), open(tmp, "w")); os.replace(tmp, P)
 for s in SEN:

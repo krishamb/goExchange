@@ -13,7 +13,7 @@ import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import gates as g; from rows import rank
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"; HOST = "www.efinancialcareers.com"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; GAP = float(os.environ.get("EFC_GAP") or 10); MAXN = int(os.environ.get("EFC_MAX") or 400)
-BLK = os.path.join(HERE, "blocks.json"); CUT = time.time() - DAYS * 86400
+BLK = os.path.join(HERE, "blocks.json"); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)

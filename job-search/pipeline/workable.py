@@ -13,7 +13,7 @@ SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/s
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
 SCOPE = {"remote": {"location": "United States", "workplace": "remote"}, "sf": {"location": "San Francisco, California, United States"}, "sj": {"location": "San Jose, California, United States"}, "ny": {"location": "New York, New York, United States"}}
 WANT = sys.argv[3].split(",") if len(sys.argv) > 3 else list(SCOPE)
-GAP = float(os.environ.get("WK_GAP") or 7); BLK = os.path.join(HERE, "blocks.json"); CUT = time.time() - DAYS * 86400
+GAP = float(os.environ.get("WK_GAP") or 7); BLK = os.path.join(HERE, "blocks.json"); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)

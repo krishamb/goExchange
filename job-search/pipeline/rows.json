@@ -82722,7 +82722,7 @@
   "title": "Director, Technical Product Manager - Client AI Products",
   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83580",
   "apply_url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/83580",
-  "note": "Posted 2026-12-21 (oraclecloud); not stated, New York, NY; $130,000 - $225,000. AI Hub team; BNY's site lists it as 'Director, POM Product Management Manager'. Owns the client-facing roadmap for AI platform capabilities: MCP offerings, agent-to-agent (A2A) interfaces, an enterprise client gateway, tool catalog. 18+ years. Office days not stated. The bot filled page 1 and attached the executive resume (draft saved: enter your email on BNY's site, then the emailed code). Page 2 needs facts only you have: political contributions to state / local candidates in the past two years, whether you or household family hold a 'Covered Fund' (Volcker rule) investment (check that answer), PCAOB bar, 'Do any of the following apply to you?', salary expectation, and your street address. Source: Oracle 12-28 (BNY AI Hub).",
+  "note": "Posted 2026-12-21 (oraclecloud); not stated, New York, NY; $130,000 - $225,000. AI Hub team; BNY's site lists it as 'Director, POM Product Management Manager'. Owns the client-facing roadmap for AI platform capabilities: MCP offerings, agent-to-agent (A2A) interfaces, an enterprise client gateway, tool catalog. 18+ years. Office days not stated. The bot filled page 1 and attached the executive resume (draft saved: enter your email on BNY's site, then the emailed code). Page 2 needs facts only you have: political contributions to state / local candidates in the past two years, whether you or household family hold a 'Covered Fund' (Volcker rule) investment (check that answer), PCAOB bar, 'Do any of the following apply to you?', salary expectation, and your street address. Source: Oracle 12-28 (BNY AI Hub). | BNY emailed 'Complete Your Job Application - Director, POM Product Management Manager' on Dec 28 6:05 AM PT: that is this role; its link opens the saved draft",
   "id": "4b00ee33c194",
   "added": "2026-12-28T13:04:37Z",
   "sent": []
@@ -82737,6 +82737,66 @@
   "note": "Posted 2026-12-21 (workday); office days not stated, San Jose, CA; $256,000 - $448,000. Leads the build / release platform, data governance and AI-tool adoption for Micron's AI & CAD engineering organization (hundreds of engineers); 12+ years, 5+ leading teams. Left out on 12-24 only because two older Micron roles were still counted against the company limit. Source: Teal / Dice -> Workday 12-28.",
   "id": "07a8fdee16b1",
   "added": "2026-12-28T13:06:28Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "apple",
+  "company": "Apple",
+  "title": "Senior Software Platform Engineer, Apple Pay",
+  "url": "https://jobs.apple.com/en-us/details/200679060",
+  "apply_url": "https://jobs.apple.com/en-us/details/200679060",
+  "note": "Posted 2026-12-21 (apple); New York, NY; $184,700 - $324,800. Posted Dec 21 (Apple's own page). Internal developer platform for Wallet, Payments and Commerce: Go services, API design, distributed systems, Kubernetes, multi-region cloud; 6+ years. $184,700-324,800. Office days not stated. Applying needs your Apple Account sign-in, so it is yours to send. Use the Distinguished Architect resume. Source: apple careers 1228.",
+  "id": "7514c2018d43",
+  "added": "2026-12-28T13:46:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "apple",
+  "company": "Apple",
+  "title": "AI Application Engineer",
+  "url": "https://jobs.apple.com/en-us/details/200702820",
+  "apply_url": "https://jobs.apple.com/en-us/details/200702820",
+  "note": "Posted 2026-12-23 (apple); San Francisco Bay Area; $129,300 - $225,300. Posted Dec 23 (Apple's own page). Designs and deploys agentic AI systems and LLM tools for the Motion Sensing hardware teams: Python, generative AI, architecture; 5+ years preferred. Bay Area or San Diego; $129,300-225,300. Office days not stated. Applying needs your Apple Account sign-in, so it is yours to send. Use the Distinguished Architect resume. Source: apple careers 1228.",
+  "id": "7a01e98dc110",
+  "added": "2026-12-28T13:46:01Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Sidley Austin",
+  "title": "Software Development Senior Manager",
+  "url": "https://sidley.wd501.myworkdayjobs.com/US/job/Dallas/Software-Development-Senior-Manager_R02144",
+  "apply_url": "https://sidley.wd501.myworkdayjobs.com/US/job/Dallas/Software-Development-Senior-Manager_R02144",
+  "note": "Posted 2026-12-21 (workday); New York, NY (also Chicago, Dallas); $141,400 - $230,400. Found Dec 21 (Teal). Leads the firm's cloud automation platform: distributed architecture, .NET backend, Azure DevOps; manages and mentors engineers; 10+ years, 3+ years managing. NY pay $141,400-230,400. Office days not stated. .NET is not in either resume (the posting accepts comparable technologies). Source: teal re-screen 1228 (Dec 21 cut-off fix). | bot 2026-12-28 13:58Z: Sidley's site took the new account but wants its email verified, and no verification email came, so an account under your email probably exists already: use 'Forgot password' there, then apply",
+  "id": "9bc9f461bd29",
+  "added": "2026-12-28T13:50:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Tencent",
+  "title": "LLM Inference Platform Engineer",
+  "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/LLM-Inference-Platform-Engineer_R108487",
+  "apply_url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/LLM-Inference-Platform-Engineer_R108487",
+  "note": "Posted 2026-12-21 (workday); Palo Alto, CA; $110,000 - $207,200. Found Dec 21 (Teal). Production LLM inference services (vLLM / SGLang), TTFT and throughput tuning, Kubernetes, Python and Go; 3+ years backend / AI infrastructure. $110,000-207,200. Office days not stated. Source: teal re-screen 1228 (Dec 21 cut-off fix). | bot 2026-12-28 14:08Z: filled to the last question page, NOT sent; left for you: your and your family's investments in unlisted companies, close friends at Tencent / its competitors, customers or suppliers, and outside work or business opportunities (answers there: Yes / No)",
+  "id": "e22bdbe4aa8b",
+  "added": "2026-12-28T13:50:55Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Comcast",
+  "title": "Principal Architect, AdTech, Enterprise Architecture",
+  "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---Virtual---D/Principal-Architect--AdTech--Enterprise-Architecture_R450060",
+  "apply_url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---Virtual---D/Principal-Architect--AdTech--Enterprise-Architecture_R450060",
+  "note": "Posted 2026-12-23 (workday); remote, New York (Virtual); $186,588 - $279,882. FreeWheel (Comcast) ad platform; employer date Dec 23; 'NY - Virtual'; 10+ years, 5+ leading distributed low-latency systems (Go/Java, gRPC, Kafka); ad-serving background wanted Source: NLx 2026-12-28. | needs you: Comcast's Workday site already has an account under your email (made Dec 9), and its password was lost with the old machine: use 'Forgot password' there, then apply",
+  "id": "d2fff82041df",
+  "added": "2026-12-28T14:04:46Z",
   "sent": []
  }
 ]

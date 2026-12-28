@@ -18,7 +18,7 @@ Q = sys.argv[3].split("|") if len(sys.argv) > 3 else ["director of engineering",
     "senior manager software", "manager data engineering", "enterprise architect", "solutions architect", "software architect", "data architect", "cloud architect", "ai architect", "principal architect", "application architect", "technical architect", "principal software engineer", "principal engineer", "staff software engineer", "staff engineer", "distinguished engineer", "lead software engineer",
     "lead engineer", "technical lead", "tech lead", "senior software engineer", "senior software developer", "senior backend engineer", "senior data engineer", "lead data engineer", "principal data engineer", "ai engineer", "machine learning engineer", "forward deployed engineer", "principal product manager", "senior product manager", "group product manager", "product manager ai", "blockchain", "digital assets", "payments engineer", "platform engineer", "generative ai", "agentic ai"]
 PLACES = [("Remote", None), ("San Francisco, CA", 50), ("New York, NY", 25)]
-BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("DJ_GAP") or 1.5); MAXP = int(os.environ.get("DJ_PAGES") or 12); CUT = time.time() - DAYS * 86400
+BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("DJ_GAP") or 1.5); MAXP = int(os.environ.get("DJ_PAGES") or 12); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 if time.time() < float(json.load(open(BLK)).get(HOST, {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
