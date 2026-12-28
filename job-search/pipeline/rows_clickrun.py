@@ -10,7 +10,7 @@ import calendar, json, os, re, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import rows as R
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
-cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+cut = time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - days * 86400))
 q = []
 _ex = set()   # CLICKRUN_EXCLUDE=<queue.json,...>: leave out rows already on an earlier Click Run page (a supplemental page)
 import glob

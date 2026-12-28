@@ -11,7 +11,7 @@ import base64, glob, html as H, json, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g, rows as R
 days = float(sys.argv[1]) if len(sys.argv) > 1 else 7
-cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+cut = time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - days * 86400))
 RANK = {"exec": 0, "director": 1, "manager": 2, "staff": 3, "senior": 4}
 pick = []
 _ex = set()   # rows already on an earlier page of this kind (BI_EXCLUDE=none to include them again)

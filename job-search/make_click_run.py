@@ -133,6 +133,8 @@ tr = "\n".join(_hdr(j, rows[i-1] if i else None) +
     for i, j in enumerate(rows))
 
 us_path = os.path.join(HERE, "ashby_fill", "ashby_fill.user.js")
+_us = open(us_path, encoding="utf-8").read(6000)   # the published filler's own header: its version and the address Tampermonkey installs it from
+FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(r"@downloadURL\s+(\S+)", _us).group(1)
 ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 page = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Job Click Run</title><style>
@@ -151,7 +153,7 @@ code{{background:var(--line);padding:1px 6px;border-radius:5px;font-size:13px}}
 </style></head><body>
 <h1>Click Run (Ashby + Lever) — {len(rows)} live, never-applied roles{f" + {len(you_rows)} you finish" if you_rows else ""}</h1>
 <div id="prog"></div>
-<div class="box"><b>One-time setup (2 minutes):</b> install the <a href="https://www.tampermonkey.net/" target="_blank">Tampermonkey</a> Chrome extension → Tampermonkey menu → <i>Utilities</i> → <i>Import from file</i> → pick <code>{H.escape(us_path)}</code> → Install. Done forever (it auto-updates from the repo). Or on your Mac: <code>bash ~/ashby.sh setup</code> then <code>bash ~/ashby.sh fill</code>.</div>
+<div class="box"><b>First, update the form filler:</b> click the Tampermonkey icon in Chrome and choose <i>Check for userscript updates</i>. This page needs version {FILLER_V} or newer; an open application form shows the version in the filler's box. New computer? Install <a href="https://www.tampermonkey.net/" target="_blank" rel="noopener">Tampermonkey</a>, open <a href="{FILLER_URL}" target="_blank" rel="noopener">the filler</a>, press Install and fill in its Setup box once.</div>
 <div class="box"><b>Apply to all — one click, hands-free and paced:</b><br>
 <a class="start" id="start" href="{H.escape(start_href)}" target="_blank" rel="noopener">▶ Start — apply to all {len(rows)}</a><br>
 It opens <b>one tab</b>, confirms once, then fills and submits each role on its own, <b>waiting a random {PACE[0]//1000} to {PACE[1]//1000} seconds before each submission</b> so Ashby does not rate-limit you ("application submission unavailable"). <b>Keep it running:</b> on your Mac, first run <code>bash ~/ashby.sh fast</code> (restarts Chrome so a hidden run tab is not slowed, and keeps the Mac awake for 12 hours). Without it, keep the run's window on screen (the front tab of its own window, not minimized or covered) and the Mac awake: if Chrome slows a hidden tab, the run pauses, sends a desktop notification and shows ⏸ in the tab title; click the tab and it continues by itself. <b>Run it in ONE window only</b>: a second window now waits for the first (they share one lock), and a job this browser already submitted is skipped automatically. Rows you tick as done below are left out of the queue when you press Start. A captcha (mostly Lever) pops up a desktop notification: tick it and click Submit; after 10 minutes the run moves on without it. It stops after three Ashby blocks in a row (wait an hour, then press Start again).</div>

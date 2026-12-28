@@ -153,7 +153,7 @@ def main():
         # Mark rows whose posting has closed on the employer's Ashby / Lever / Greenhouse board (Workday and others: not checked).
         import re, urllib.error, urllib.request
         days = float(sys.argv[2]) if len(sys.argv) > 2 else 7
-        cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))
+        cut = time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - days * 86400))
         boards, stop, n_chk, closed = {}, set(), 0, []
         try: BLK = json.load(open(os.path.join(HERE, "blocks.json")))   # honor host pauses (2026-11-30: boards-api.greenhouse.io paused after a 429)
         except Exception: BLK = {}
@@ -185,7 +185,7 @@ def main():
         save(R); print(f"check: {n_chk} postings checked, {len(closed)} closed"); [print("  closed:", c) for c in closed]
     elif cmd == "build":
         mode = sys.argv[2] if len(sys.argv) > 2 else "new"; days = float(sys.argv[3]) if len(sys.argv) > 3 else 7
-        cut = os.environ.get("ROWS_SINCE") or time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - days * 86400))   # ROWS_SINCE=<UTC ISO>: rows added since then
+        cut = os.environ.get("ROWS_SINCE") or time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - days * 86400))   # ROWS_SINCE=<UTC ISO>: rows added since then
         pick = [x for x in R if not x.get("dropped") and (not x["sent"] if mode == "new" else x["added"] >= cut) and not applied(x)]
         if os.environ.get("ROWS_NO_ONECLICK"): pick = [x for x in pick if x["route"] != "one_click"]   # Ashby / Lever go out on Click Run pages (rows_clickrun.py), not as links
         if os.environ.get("ROWS_NO_BOTHOLD"): pick = [x for x in pick if x["route"] != "bot_hold"]   # 2026-12-09: roles queued for a running bot stay off the applicant's file (no double applications)
