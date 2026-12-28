@@ -80724,24 +80724,24 @@
  },
  {
   "route": "apply_myself",
-  "ats": "workday",
+  "ats": "smartrecruiters",
   "company": "NBCUniversal",
   "title": "Senior Staff AI Engineer - Mural",
   "url": "https://builtin.com/job/senior-staff-ai-engineer-mural/13871058",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); location as posted; 145000-210000. Built In card 2026-12-23: New York, NY; 145000-210000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In link.",
+  "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000168631789-senior-staff-ai-engineer-mural",
+  "note": "Posted 2026-12-23 (workday); location as posted; 145000-210000. Built In card 2026-12-23: New York, NY; 145000-210000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In link. | 2026-12-28: direct link to the employer's posting added.",
   "id": "3bbcdd235e08",
   "added": "2026-12-23T05:06:03Z",
   "sent": []
  },
  {
   "route": "apply_myself",
-  "ats": "workday",
+  "ats": "smartrecruiters",
   "company": "NBCUniversal",
   "title": "Director, AI Adoption",
   "url": "https://www.builtinnyc.com/job/director-ai-adoption/13871057",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); location as posted; 150000-200000. Built In card 2026-12-23: New York, NY; 150000-200000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In NYC link.",
+  "apply_url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000168592419-director-ai-adoption",
+  "note": "Posted 2026-12-23 (workday); location as posted; 150000-200000. Built In card 2026-12-23: New York, NY; 150000-200000. NBCUniversal posts on Comcast's Workday (comcast.wd115 / Comcast_Careers). NEEDS the Workday job link (one search there) before the Workday bot runs. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). NBCUniversal posts on SmartRecruiters (not on Comcast's Workday site); no bot for it - apply from the Built In NYC link. | 2026-12-28: direct link to the employer's posting added.",
   "id": "c9c00ce875f7",
   "added": "2026-12-23T05:06:03Z",
   "sent": []
@@ -81279,8 +81279,8 @@
   "company": "Pluralsight",
   "title": "Principal Enterprise Architect",
   "url": "https://builtin.com/job/principal-enterprise-architect/13863252",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (workday); Remote, US (candidates within 45 miles of Westlake / Dallas, TX work on site Tue-Thu); $167,200 - $220,000. Workday: Pluralsight's careers page links https://pluralsight.wd1.myworkdayjobs.com/Careers (tenant pluralsight / site Careers, in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13863252, Built In date 2026-12-23, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: Principal Enterprise Architect in the Enterprise Transformation Office - sets process / technology architecture for the transformation portfolio AND builds and runs the office's AI platform in production (AI gateway, agent platform, shared record store, workflow automation, AI agents and integrations). Flag: internal enterprise architecture (corporate-IT flavor); kept because the applicant named enterprise architect roles as a target (2026-12-19: 'Principal AI Architect .. FDE, Enterprise architect'). Found on Built In's remote all-category leadership listing (/jobs/remote/it/expert-leader), which no sweep reads. Source: builtin lane 1223. | 2026-12-23T22:23:17Z: Workday bot could not create an account on Pluralsight's site (email chooser, no create-account form); apply on Pluralsight's Workday site: https://pluralsight.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Principal-Enterprise-Architect_R0014516",
+  "apply_url": "https://pluralsight.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Principal-Enterprise-Architect_R0014516",
+  "note": "Posted 2026-12-23 (workday); Remote, US (candidates within 45 miles of Westlake / Dallas, TX work on site Tue-Thu); $167,200 - $220,000. Workday: Pluralsight's careers page links https://pluralsight.wd1.myworkdayjobs.com/Careers (tenant pluralsight / site Careers, in wd_tenants.json); no Workday request this round, so the link above is the Built In posting (card 13863252, Built In date 2026-12-23, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: Principal Enterprise Architect in the Enterprise Transformation Office - sets process / technology architecture for the transformation portfolio AND builds and runs the office's AI platform in production (AI gateway, agent platform, shared record store, workflow automation, AI agents and integrations). Flag: internal enterprise architecture (corporate-IT flavor); kept because the applicant named enterprise architect roles as a target (2026-12-19: 'Principal AI Architect .. FDE, Enterprise architect'). Found on Built In's remote all-category leadership listing (/jobs/remote/it/expert-leader), which no sweep reads. Source: builtin lane 1223. | 2026-12-23T22:23:17Z: Workday bot could not create an account on Pluralsight's site (email chooser, no create-account form); apply on Pluralsight's Workday site: https://pluralsight.wd1.myworkdayjobs.com/Careers/job/Remote---USA/Principal-Enterprise-Architect_R0014516 | 2026-12-28: direct link to the employer's posting added.",
   "id": "3667fe052f6b",
   "added": "2026-12-23T19:36:53Z",
   "sent": []
@@ -81961,7 +81961,9 @@
   "note": "Posted 2026-12-24 (builtin); Remote (US) per Built In (also lists Atlanta / Dunwoody, GA); $108,700 - $217,375. Posted 2026-12-24 (Built In; remote flag on); HR / PEO company; data product management lead; pay up to $217K. TriNet's own job site (jobs.trinet.com) refused automated reading (403), so check on its posting there (search the title) that it is remote and dated Dec 17 or later. Source: hourly 1224q Built In. Source: hourly 1224q Built In.",
   "id": "5ff7dcf2489c",
   "added": "2026-12-24T19:41:16Z",
-  "sent": []
+  "sent": [],
+  "dropped": "TriNet's own posting: external candidates are considered only for an in-office role in Atlanta (Built In said remote)",
+  "dropped_at": "2026-12-28T09:48:10Z"
  },
  {
   "route": "apply_myself",
@@ -82078,8 +82080,8 @@
   "company": "Duck Creek Technologies",
   "title": "Senior Director, Software Architecture",
   "url": "https://builtin.com/job/senior-director-software-architecture/13969479",
-  "apply_url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers",
-  "note": "Posted 2026-12-25 (workday); remote, Remote (US; Built In remote leadership list; 7 locations); $234K-$275K. Posted 2026-12-25 (Built In; confirm the employer date on Duck Creek's Workday site). Leads Duck Creek's Software Architecture function (P&C-insurance SaaS); $234K-$275K; ~10% travel. Executive resume. Duck Creek's Workday wants your account's email verified and the verification email never arrived on 2026-12-15, so the bot cannot apply: sign in on Duck Creek's careers site ('Resend verification'), search the title and apply. Source: builtin lane 20261226d. Source: builtin lane 20261226d.",
+  "apply_url": "https://duckcreek.wd1.myworkdayjobs.com/duckcreekcareers/job/Bay-Area-CA/Senior-Director--Software-Architecture_REQID553",
+  "note": "Posted 2026-12-25 (workday); remote, Remote (US; Built In remote leadership list; 7 locations); $234K-$275K. Posted 2026-12-25 (Built In; confirm the employer date on Duck Creek's Workday site). Leads Duck Creek's Software Architecture function (P&C-insurance SaaS); $234K-$275K; ~10% travel. Executive resume. Duck Creek's Workday wants your account's email verified and the verification email never arrived on 2026-12-15, so the bot cannot apply: sign in on Duck Creek's careers site ('Resend verification'), search the title and apply. Source: builtin lane 20261226d. Source: builtin lane 20261226d. | 2026-12-28: direct link to the employer's posting added.",
   "id": "2a71222d767b",
   "added": "2026-12-26T19:05:03Z",
   "sent": []
@@ -82482,6 +82484,102 @@
   "note": "Posted 2026-12-21 (rippling); Remote, Remote (US); pay not stated. 100% remote in the US; builds the in-store retail media platform in Rust, Java and TypeScript; distributed systems, technical lead for new products. Rippling form. Date is when Teal found it (Dec 21): check it is still open. Source: Teal index 2026-12-28. Source: Teal index a1228e.",
   "id": "77bf8a909a87",
   "added": "2026-12-28T09:41:34Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "Gridium",
+  "title": "Senior Software Engineer, Data Products",
+  "url": "https://jobs.workable.com/view/hNRD8Z9e4SxeVyUcwjyz4B/remote-senior-software-engineer%2C-data-products-in-united-states-at-gridium",
+  "apply_url": "https://jobs.workable.com/view/hNRD8Z9e4SxeVyUcwjyz4B/remote-senior-software-engineer%2C-data-products-in-united-states-at-gridium",
+  "note": "Posted 2026-12-21 (workable); Remote, Remote (US); pay not stated. Owns data reliability for an energy-savings platform; builds agentic workflows and evaluations with human approval. Pay not stated. Workable form (human check). Source: Workable a1228.",
+  "id": "628e5354db44",
+  "added": "2026-12-28T09:56:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "Fenix24",
+  "title": "Senior Software Engineer",
+  "url": "https://jobs.workable.com/view/3bn49rswqgSC3ZPKWfMtGY/remote-senior-software-engineer-in-united-states-at-fenix24",
+  "apply_url": "https://jobs.workable.com/view/3bn49rswqgSC3ZPKWfMtGY/remote-senior-software-engineer-in-united-states-at-fenix24",
+  "note": "Posted 2026-12-21 (workable); Remote, Remote (US); pay not stated. Cyber-recovery platform (Argos99): services and data pipelines on Azure, LLM APIs; 5+ years, Python plus Java / C++ / Rust. Pay not stated. Workable form (human check). Source: Workable a1228.",
+  "id": "6e34aa0b710c",
+  "added": "2026-12-28T09:56:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "A2Z Sync",
+  "title": "Senior Product Manager, Data & AI",
+  "url": "https://jobs.workable.com/view/9xKDu8RczzMpe6VUFT3Ef8/remote-senior-product-manager%2C-data-%26-ai-in-denver-at-a2z-sync",
+  "apply_url": "https://jobs.workable.com/view/9xKDu8RczzMpe6VUFT3Ef8/remote-senior-product-manager%2C-data-%26-ai-in-denver-at-a2z-sync",
+  "note": "Posted 2026-12-22 (workable); Remote, Remote (US); $160,000 - $180,000. Data and AI agents for car dealerships; hands-on SQL / Python and evaluation suites; asks 5+ years of product management. Fully remote anywhere in the US. Workable form (human check). Source: Workable a1228.",
+  "id": "2b87963c6119",
+  "added": "2026-12-28T09:56:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "TD Bank",
+  "title": "Full Stack Architect, Digital Assets & Tokenization",
+  "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Full-Stack-Architect--Digital-Assets---Tokenization_R_1502972",
+  "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Full-Stack-Architect--Digital-Assets---Tokenization_R_1502972",
+  "note": "Posted 2026-12-22 (workday); New York, NY; $160,000 - $300,000. Leads architecture and governance for tokenization of real-world assets, stablecoins and custody (EVM / Layer 2, MPC wallets, smart-contract audits, SWIFT / ISO 20022); 10+ years. Applicant 2026-12-16: 'Go after all banks crypto web3 positions'. Office days not stated in the text we have. Distinguished Architect resume. Source: Teal / NLX -> Workday 12-28.",
+  "id": "ce8e4bb165ff",
+  "added": "2026-12-28T09:59:11Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Wheels, Inc.",
+  "title": "Lead Engineer",
+  "url": "https://wheels.wd5.myworkdayjobs.com/Wheels_Careers/job/Lead-Engineer_R5710",
+  "apply_url": "https://wheels.wd5.myworkdayjobs.com/Wheels_Careers/job/Lead-Engineer_R5710",
+  "note": "Posted 2026-12-23 (workday); Remote, Remote (US); $129,800 - $181,800. Remote USA; technical lead for cross-team initiatives, AI-enabled capabilities; 7+ years. Source: Teal / NLX -> Workday 12-28.",
+  "id": "7fc1660220ea",
+  "added": "2026-12-28T09:59:11Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "CSI (Computer Services, Inc.)",
+  "title": "Software Engineer III (Senior Software Engineer)",
+  "url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Valparaiso-IN-Corporate/Software-Engineer-III_R-100699",
+  "apply_url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Valparaiso-IN-Corporate/Software-Engineer-III_R-100699",
+  "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Banking software company; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28.",
+  "id": "478ecaf0685a",
+  "added": "2026-12-28T09:59:11Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Netsmart",
+  "title": "Senior Data Engineer (PostgreSQL)",
+  "url": "https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Senior-Data-Engineer_R015859",
+  "apply_url": "https://ntst.wd1.myworkdayjobs.com/Careers/job/Overland-Park-KS/Senior-Data-Engineer_R015859",
+  "note": "Posted 2026-12-23 (workday); Remote, Remote (US); pay not stated. Healthcare software; PostgreSQL data engineering; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28.",
+  "id": "701227b9d066",
+  "added": "2026-12-28T09:59:11Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sourcerer",
+  "title": "Senior Software Engineer, Agent Infrastructure",
+  "url": "https://jobs.ashbyhq.com/sourcerer/834654b1-f07f-411e-a761-06b3ebef69cb",
+  "apply_url": "https://jobs.ashbyhq.com/sourcerer/834654b1-f07f-411e-a761-06b3ebef69cb",
+  "note": "Posted 2026-12-24 (ashby); On-site, San Francisco, CA (SF Bay Area); $180,000 - $230,000. Builds the systems AI agents run on for physical-goods purchasing (queues, transactional databases, retries, approvals); 5+ years; published Dec 24 on Ashby; on site in San Francisco, no strict 5-day wording. Source: Teal index 2026-12-28. Source: Teal index a1228e.",
+  "id": "367f9ec470d7",
+  "added": "2026-12-28T10:11:56Z",
   "sent": []
  }
 ]

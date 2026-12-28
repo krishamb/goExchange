@@ -2161,3 +2161,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   container (Flatirons Solutions, submitted 09:42Z). Essay questions ("tell us about...", "describe a time...") no longer match the LinkedIn / degree
   rules in tools/apply.py. Teal helpers live in tools/: tlnext.sh (screen what is saved), tlreq.py (read), tladd.py (add rows), tlout.py (note roles left out),
   verify_posting.py (the employer's own date, place, pay). careers.westinghousenuclear.com (SuccessFactors) closes its apply path to automated tools.
+- 2026-12-28 ~10:15Z sources: apply.workable.com/<account>/jobs.md is a plain list of every open job there with title, place, pay and the date it was first
+  posted (use it to check a Workable role's real age; job sites re-date them: Anvilogic's FDE was Dec 3, not Dec 22). jobs.disabilitytalent.org (robots.txt:
+  all but /rss/, crawl delay 1 s) has dated job maps (sitemap-jobs-1..14.xml) of large US employers (Mastercard, Bank of America, Workday, Genentech, T-Mobile,
+  Arrow, KLA, Blackbaud, Jazz): tools/dtal.py reads the fitting ones, most senior first. First read: 260 fitting titles since Dec 21, nothing new for us.
+- jobs.md / Teal showed 48 boards we did not track (14 Ashby, 10 Lever, 24 Greenhouse): added to boards.json.
