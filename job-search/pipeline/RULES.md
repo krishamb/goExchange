@@ -2371,3 +2371,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     "sales" no longer blocks titles such as "Sales Systems Engineer". jobvite.py stops itself (JV_SECS), saves as it goes and continues where it stopped.
   * The whole week (since Dec 21) was re-screened with these rules and read by hand: OneOncology (sent) was the only new fit. Phenom `createdDate` far before
     `postedDate` = a re-post (BMO Principal Architect AI Platform: Aug 27 / Dec 23); Breezy pages keep "first posted" (Bitdeer: Sept 11 / Dec 28). Both out.
+- 2026-12-28 22:40Z: the applicant's current one-click page is ASHBY_AUTO_2026-12-28_2240Z_WIN.html (79 roles, merged; replaces 1819Z). rows_clickrun.py,
+  rows_bi_clickrun.py and rows.py cut the "added" date by whole day now: the exact-hour cut had left 8 open roles off the 1819Z page and would have left off 12.
+  smallats.py lists roles whose posting page is older than the window apart (sa_<tag>_again.json) instead of trusting Breezy's re-publish date.
