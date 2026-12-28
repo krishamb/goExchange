@@ -9,10 +9,10 @@
   "at_ts": 1798436037.5378222
  },
  "myworkdayjobs.com": {
-  "until": 1798448186,
+  "until": 1798451921.9992015,
   "code": "429",
-  "at": "2026-12-28T07:56:26Z",
-  "host": "csiweb.wd1.myworkdayjobs.com"
+  "at": "2026-12-28T08:58:41Z",
+  "host": "wheels.wd5.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -1830,9 +1830,9 @@
   "at": "2026-12-28T08:02:59Z"
  },
  "app.jobvite.com": {
-  "until": 1798088277.3955133,
-  "code": 429,
-  "at": "2026-12-24T03:57:57Z"
+  "until": 1798452022.5759795,
+  "code": 503,
+  "at": "2026-12-28T09:00:22Z"
  },
  "www.employbl.com": {
   "until": 1797889657.0267863,
@@ -5166,10 +5166,10 @@
   "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "data.commoncrawl.org": {
-  "until": 1798448454.0993574,
-  "code": "403",
-  "at": "2026-12-28T08:00:54Z",
-  "note": "4 of ~250 index blocks answered 403 with 8 requests at a time; retry those later, one at a time"
+  "until": 1798452084.487892,
+  "code": 403,
+  "at": "2026-12-28T09:01:24Z",
+  "note": "cc_pages.py"
  },
  "job-boards.eu.greenhouse.io": {
   "until": 1798448709.9083436,

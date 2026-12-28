@@ -2149,3 +2149,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   - `jobgether.py <tag> [days]`: Jobgether's agent feed hides some employers; its /offer/ pages answer 403 (never open them).
   - Paylocity forms need no account and no CAPTCHA: `tools/page_repl.py` + `tools/rc.sh` + `tools/paylocity_step1.py.txt` (Key Data submitted this way).
   - Rippling's board pages answer 403 to scripts: not read (30-day pause); careers.kellyocg.com bars this bot by name.
+
+- 2026-12-28 ~01:00 AM PT, new sources: teal.py reads Teal's public job maps (www.tealhq.com, robots open; ~2.8 million openings, one request a second).
+  Teal's own "remote" flag is unreliable: work mode and place come from the text. Always confirm date, place and pay on the employer's own page and
+  apply there, never through Teal. wdmap.py reads a Workday career site's own job map (one request per company, then one per fitting posting).
+- Simplify (simplify.jobs) is left out: its search service needs a key that is not ours to use.
+- Eightfold: some employers take a one-page application without an account at /careers/apply?pid=<id>. A form that REQUIRES consent to text messages
+  (Tailored Brands) goes to Apply Myself: the applicant wants email only.

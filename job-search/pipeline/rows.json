@@ -82221,13 +82221,13 @@
   "sent": []
  },
  {
-  "route": "bot_hold",
+  "route": "apply_myself",
   "ats": "workday",
   "company": "Mizuho",
   "title": "Lead of Data Management Platform Engineering",
   "url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/Lead-of-Data-Management-Platform-Engineering_R7608-3",
   "apply_url": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas/job/NYC-1285/Lead-of-Data-Management-Platform-Engineering_R7608-3",
-  "note": "Posted 2026-12-23 (workday); Hybrid, New York, NY (hybrid); $150,000 - $200,000. Player/coach lead of the data management platform engineering team at a bank; Midtown NYC, hybrid. Workday search wd1228b. Source: Workday search wd1228b.",
+  "note": "Posted 2026-12-23 (workday); Hybrid, New York, NY (hybrid); $150,000 - $200,000. Player/coach lead of the data management platform engineering team at a bank; Midtown NYC, hybrid. Workday search wd1228b. Source: Workday search wd1228b. Bot stopped: 'Lead of ...' is not one of the approved leadership titles for New York banks (CTO / CIO / Head of / VP of Engineering / Director and up), so this one is the applicant's call.",
   "id": "7441d8608a10",
   "added": "2026-12-28T07:41:41Z",
   "sent": []
@@ -82278,6 +82278,90 @@
   "note": "Posted 2026-12-24 (workday); Remote, Remote (US); $157,100 - $219,900. Sets technical direction across several teams, AI-enabled customer and driver products, reference implementations; 10+ years. Source: JobTarget sweep 2026-12-28 (other places).",
   "id": "32e8808e6b2a",
   "added": "2026-12-28T08:49:54Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Tailored Brands",
+  "title": "VP, Data & AI",
+  "url": "https://apply.tailoredbrands.com/careers/job/46327389-vp-data-ai-5601-arnold-rd-2nd-floor-dublin-ca-united-states-94568",
+  "apply_url": "https://apply.tailoredbrands.com/careers/apply?pid=46327389",
+  "note": "Posted 2026-12-22 (eightfold); Hybrid, 3 days a week, Dublin, CA (SF Bay Area; or Houston / New York); $186,596 - $310,898. Reports to the CTO; owns data platform (Snowflake), BI, governance and the enterprise AI program; 30% bonus + 30% long-term incentive. One-page form, no account. Left to the applicant only because it requires agreeing to automated job text messages (applicant's rule: email only). Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "a0b8e0dadaca",
+  "added": "2026-12-28T09:05:04Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Patient Funding Alternatives",
+  "title": "Senior Vice President, Information Technology",
+  "url": "https://jobs.smartrecruiters.com/PatientFundingAlternatives/3743990017615556-senior-vice-president-information-technology",
+  "apply_url": "https://jobs.smartrecruiters.com/PatientFundingAlternatives/3743990017615556-senior-vice-president-information-technology",
+  "note": "Posted 2026-12-23 (smartrecruiters); Remote possible, Remote candidates considered (office: Woburn, MA); $250,000 - $280,000. Second in command to the CTO: runs the whole technology organization (applications, development, infrastructure, data, vendors). Boston-area candidates preferred, qualified remote candidates considered. SmartRecruiters shows a CAPTCHA, so the applicant sends it. Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "666885b87160",
+  "added": "2026-12-28T09:06:06Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Prime Finance",
+  "title": "Director, Data & AI",
+  "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07dc02468017e4b20e22b3c6b&id=8a78859ea2397f1201a27ffc86dc440c&source=&lang=en",
+  "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07dc02468017e4b20e22b3c6b&id=8a78859ea2397f1201a27ffc86dc440c&source=&lang=en",
+  "note": "Posted 2026-12-23 (other); New York, NY; $201,000 - $301,000. Leads the data platform, AI program and enterprise data models for a real-estate finance company; 10+ years technology in finance, 4+ leading; Microsoft Fabric. Office days not stated. The site (Paycor) does not allow automated reading, so the applicant sends it. Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "70a47aa781bb",
+  "added": "2026-12-28T09:07:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Sunny",
+  "title": "Director, Product Management, Data & AI",
+  "url": "https://ats.rippling.com/sunnybenefits/jobs/0cb46533-6c12-4d8e-a72c-3e9e79221650",
+  "apply_url": "https://ats.rippling.com/sunnybenefits/jobs/0cb46533-6c12-4d8e-a72c-3e9e79221650",
+  "note": "Posted 2026-12-22 (rippling); Remote, Remote (US); $150,000 - $200,000. Player-coach head of data and AI products at a health-benefits company, 2-3 product managers; US Eastern hours, 15% travel. Rippling form (refuses this machine). Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "fc4df1af655c",
+  "added": "2026-12-28T09:07:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "ukg",
+  "company": "AkitaBox (Rock Oak Capital)",
+  "title": "Director of Product",
+  "url": "https://recruiting2.ultipro.com/roc1013rosg/jobboard/5c86ad9a-88a0-4fff-91f7-d23308c86d53/opportunitydetail?opportunityid=5a93e682-f0ef-4d20-999b-5821109f2208",
+  "apply_url": "https://recruiting2.ultipro.com/roc1013rosg/jobboard/5c86ad9a-88a0-4fff-91f7-d23308c86d53/opportunitydetail?opportunityid=5a93e682-f0ef-4d20-999b-5821109f2208",
+  "note": "Posted 2026-12-22 (ukg); Remote, Remote (US); pay not stated. Director of Product at AkitaBox (facilities software, B2B SaaS), reports to the CEO, executive team. UKG form needs an account. Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "024a5ddddfc2",
+  "added": "2026-12-28T09:07:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "dayforce",
+  "company": "Dayforce",
+  "title": "Director, Product Management, Platform",
+  "url": "https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/106198",
+  "apply_url": "https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/106198",
+  "note": "Posted 2026-12-23 (dayforce); Remote, Remote (US); $161,000 - $251,600. Leads product managers for Dayforce's shared platform: APIs, identity and access, logging and AI trace, events and messaging. Dayforce's own site needs a sign-in, so the applicant sends it. Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "1246bf2d9571",
+  "added": "2026-12-28T09:10:15Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Murata (Resonant)",
+  "title": "AI Software Engineering Manager",
+  "url": "https://jobs.murata.com/Resonant/job/San-Mateo-AI-Software-Engineering-Manager-CA-94402/1460565200/",
+  "apply_url": "https://jobs.murata.com/Resonant/job/San-Mateo-AI-Software-Engineering-Manager-CA-94402/1460565200/",
+  "note": "Posted 2026-12-22 (other); Hybrid, San Mateo, CA (SF Bay Area); $120,000 - $250,000. Leads AI/ML and generative-AI tools (LLM, RAG, agents) for Resonant's engineers; hands-on plus team lead; hybrid in San Mateo. The apply path is closed to automated tools, so the applicant sends it. Source: Teal index 2026-12-28. Source: Teal index a1228.",
+  "id": "a9c33b129753",
+  "added": "2026-12-28T09:12:56Z",
   "sent": []
  }
 ]
