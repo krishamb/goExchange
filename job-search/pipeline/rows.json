@@ -82698,7 +82698,7 @@
   "title": "Member of Technical Staff, Applied AI",
   "url": "https://www.ycombinator.com/companies/octolane-ai/jobs/SmzPAHX-member-of-technical-staff-applied-ai",
   "apply_url": "https://www.ycombinator.com/companies/octolane-ai/jobs/SmzPAHX-member-of-technical-staff-applied-ai",
-  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns the LLM features and the evaluations that decide what ships. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28.",
+  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns the LLM features and the evaluations that decide what ships. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28. Octolane asks for three things with the application: a link to something hard you built, a short note on what broke and how you fixed it, and an answer to 'Users approve 95% of drafts, but replies are flat. What do you measure next?' Draft you can edit: Approval only says a draft was safe to send. I'd measure what happens after it goes out: replies, useful replies and meetings booked per draft, against a small group of emails people wrote themselves. I'd also track how much users change before approving, since untouched approvals can mean bland rather than good. Then I'd test drafts that use one real fact about the account against the current ones.",
   "id": "fce0978b0441",
   "added": "2026-12-28T12:17:10Z",
   "sent": []
@@ -82710,7 +82710,7 @@
   "title": "Member of Technical Staff, Infrastructure",
   "url": "https://www.ycombinator.com/companies/octolane-ai/jobs/H2B0PdQ-member-of-technical-staff-infrastructure",
   "apply_url": "https://www.ycombinator.com/companies/octolane-ai/jobs/H2B0PdQ-member-of-technical-staff-infrastructure",
-  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns production backend and infrastructure systems. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28.",
+  "note": "Posted 2026-12-24 (yc); on-site, San Francisco, CA; $180,000 - $250,000. AI-native CRM startup: owns production backend and infrastructure systems. In person in San Francisco (days not stated). Asks 4+ years. Apply with your Y Combinator sign-in (the bot never signs in there). Distinguished Architect resume. Source: Y Combinator full list 12-28. Octolane asks for three things with the application: a link to something hard you built, a short note on what broke and how you fixed it, and an answer to 'A sync falls six hours behind for one customer. How do you catch up without hurting everyone else?' Draft you can edit: Give that customer's backlog its own queue and a fixed share of workers, so live traffic for everyone else keeps its capacity. Sync the newest changes first so what they see is current, then work backwards through the old ones. Make every write idempotent so replays are safe, slow down when the source's rate limit or our database gets tight, and show the customer how far behind they are.",
   "id": "c406e45d1c64",
   "added": "2026-12-28T12:17:10Z",
   "sent": []

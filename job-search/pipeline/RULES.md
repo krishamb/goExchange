@@ -2195,3 +2195,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   - www.hiringtempo.com allows Claude in robots.txt but answers every page with a browser check; www.linkup.com refuses its own site map (403).
     Both paused 30 days. www.talent.com lists pages without titles; careerjet, jora, joblist, swooped, nodesk, getwork, trueup close their job pages.
   - Coverage check: of this week's leveled US roles on our own Ashby boards Teal had 62%, of the Lever ones 31%.
+- 2026-12-28 ~12:50Z saved answers corrected everywhere (tools/apply.py, and the browser filler v2026.12.28.1, whose exported
+  rules dated from 2026-10-30): sentences that still called Hyperion AI the current job ("I am currently CTO", "2023-present",
+  "October 2026", "our current project") are past tense now; "still employed with ...?" -> No; start = right away, within two
+  weeks. Current / past salary questions never get the expected range any more: text fields say the applicant prefers to
+  discuss it later, number-only fields stay empty (role goes to Apply Myself). Family-in-government questions -> No (rule of
+  2026-12-26). After any change to apply.py's answers run ashby_fill/build.py with the private profile (put a dummy in
+  "street" while the street address is not on file) so the filler gets the same answers.
+- 2026-12-28 Workday batch 1228e: TD Bank Head of Commercial Lending Technology, Wheels x2, Netsmart submitted. Circles asks
+  the current salary as a number (Apply Myself); CSI Software Engineer III is below the bot's level guard (Apply Myself).
