@@ -1,5 +1,133 @@
 [
  {
+  "host": "apply.careers.microsoft.com",
+  "domain": "microsoft.com",
+  "company": "Microsoft",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "explore.jobs.netflix.net",
+  "domain": "netflix.com",
+  "company": "Netflix"
+ },
+ {
+  "host": "jobs.twilio.com",
+  "domain": "twilio.com",
+  "company": "Twilio"
+ },
+ {
+  "host": "career.mlp.com",
+  "domain": "mlp.com",
+  "company": "Millennium Management",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "fisherinvestments.eightfold.ai",
+  "domain": "fi.com",
+  "company": "Fisher Investments",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "prudential.eightfold.ai",
+  "domain": "prudential.com",
+  "company": "Prudential Financial",
+  "added": "2026-12-28",
+  "unconfirmed": true
+ },
+ {
+  "host": "libertymutual.eightfold.ai",
+  "domain": "libertymutual.com",
+  "company": "Liberty Mutual",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "symetra.eightfold.ai",
+  "domain": "symetra.com",
+  "company": "Symetra",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "trimble.eightfold.ai",
+  "domain": "trimble.com",
+  "company": "Trimble",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "apply.hp.com",
+  "domain": "hp.com",
+  "company": "HP"
+ },
+ {
+  "host": "teladochealth.eightfold.ai",
+  "domain": "teladochealth.com",
+  "company": "Teladoc Health",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "apply.starbucks.com",
+  "domain": "starbucks.com",
+  "company": "Starbucks",
+  "queries": [
+   "software engineer",
+   "technology director",
+   "architect",
+   "product manager"
+  ]
+ },
+ {
+  "host": "ukg.eightfold.ai",
+  "domain": "ukg.com",
+  "company": "UKG",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "costar.eightfold.ai",
+  "domain": "costar.com",
+  "company": "CoStar Group",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "wpengine.eightfold.ai",
+  "domain": "wpengine.com",
+  "company": "WP Engine",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "omnicell.eightfold.ai",
+  "domain": "omnicell.com",
+  "company": "Omnicell",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "bostonscientific.eightfold.ai",
+  "domain": "bostonscientific.com",
+  "company": "Boston Scientific",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "medtronic.eightfold.ai",
+  "domain": "medtronic.com",
+  "company": "Medtronic",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "jobs.ford.com",
+  "domain": "ford.com",
+  "company": "Ford"
+ },
+ {
+  "host": "bcg.eightfold.ai",
+  "domain": "bcg.com",
+  "company": "BCG",
+  "added": "2026-12-28"
+ },
+ {
+  "host": "elcompanies.eightfold.ai",
+  "domain": "elcompanies.com",
+  "company": "Estee Lauder Companies",
+  "added": "2026-12-28"
+ },
+ {
   "host": "careers.qualcomm.com",
   "domain": "qualcomm.com",
   "company": "Qualcomm",
@@ -31,17 +159,6 @@
   "company": "Eaton"
  },
  {
-  "host": "apply.starbucks.com",
-  "domain": "starbucks.com",
-  "company": "Starbucks",
-  "queries": [
-   "software engineer",
-   "technology director",
-   "architect",
-   "product manager"
-  ]
- },
- {
   "host": "careers.lumen.com",
   "domain": "lumen.com",
   "company": "Lumen Technologies",
@@ -53,18 +170,6 @@
   "company": "New York Life",
   "added": "2026-12-28",
   "unconfirmed": true
- },
- {
-  "host": "ukg.eightfold.ai",
-  "domain": "ukg.com",
-  "company": "UKG",
-  "added": "2026-12-28"
- },
- {
-  "host": "symetra.eightfold.ai",
-  "domain": "symetra.com",
-  "company": "Symetra",
-  "added": "2026-12-28"
  },
  {
   "host": "fortive.eightfold.ai",
@@ -92,12 +197,6 @@
   "added": "2026-12-28"
  },
  {
-  "host": "bostonscientific.eightfold.ai",
-  "domain": "bostonscientific.com",
-  "company": "Boston Scientific",
-  "added": "2026-12-28"
- },
- {
   "host": "trinet.eightfold.ai",
   "domain": "trinet.com",
   "company": "TriNet",
@@ -118,21 +217,9 @@
   "unconfirmed": true
  },
  {
-  "host": "costar.eightfold.ai",
-  "domain": "costar.com",
-  "company": "CoStar Group",
-  "added": "2026-12-28"
- },
- {
   "host": "slb.eightfold.ai",
   "domain": "slb.com",
   "company": "SLB",
-  "added": "2026-12-28"
- },
- {
-  "host": "teladochealth.eightfold.ai",
-  "domain": "teladochealth.com",
-  "company": "Teladoc Health",
   "added": "2026-12-28"
  },
  {
@@ -162,12 +249,6 @@
   "added": "2026-12-28"
  },
  {
-  "host": "libertymutual.eightfold.ai",
-  "domain": "libertymutual.com",
-  "company": "Liberty Mutual",
-  "added": "2026-12-28"
- },
- {
   "host": "app.eightfold.ai",
   "domain": "tailoredbrands.com",
   "company": "Tailored Brands",
@@ -180,43 +261,6 @@
   "company": "GlobalFoundries",
   "added": "2026-12-28",
   "unconfirmed": true
- },
- {
-  "host": "prudential.eightfold.ai",
-  "domain": "prudential.com",
-  "company": "Prudential Financial",
-  "added": "2026-12-28",
-  "unconfirmed": true
- },
- {
-  "host": "apply.careers.microsoft.com",
-  "domain": "microsoft.com",
-  "company": "Microsoft",
-  "added": "2026-12-28"
- },
- {
-  "host": "career.mlp.com",
-  "domain": "mlp.com",
-  "company": "Millennium Management",
-  "added": "2026-12-28"
- },
- {
-  "host": "elcompanies.eightfold.ai",
-  "domain": "elcompanies.com",
-  "company": "Estee Lauder Companies",
-  "added": "2026-12-28"
- },
- {
-  "host": "fisherinvestments.eightfold.ai",
-  "domain": "fi.com",
-  "company": "Fisher Investments",
-  "added": "2026-12-28"
- },
- {
-  "host": "omnicell.eightfold.ai",
-  "domain": "omnicell.com",
-  "company": "Omnicell",
-  "added": "2026-12-28"
  },
  {
   "host": "10xgenomics.eightfold.ai",
@@ -237,24 +281,6 @@
   "added": "2026-12-28"
  },
  {
-  "host": "trimble.eightfold.ai",
-  "domain": "trimble.com",
-  "company": "Trimble",
-  "added": "2026-12-28"
- },
- {
-  "host": "wpengine.eightfold.ai",
-  "domain": "wpengine.com",
-  "company": "WP Engine",
-  "added": "2026-12-28"
- },
- {
-  "host": "medtronic.eightfold.ai",
-  "domain": "medtronic.com",
-  "company": "Medtronic",
-  "added": "2026-12-28"
- },
- {
   "host": "aarp.eightfold.ai",
   "domain": "aarp.org",
   "company": "AARP",
@@ -267,9 +293,13 @@
   "added": "2026-12-28"
  },
  {
-  "host": "bcg.eightfold.ai",
-  "domain": "bcg.com",
-  "company": "BCG",
-  "added": "2026-12-28"
+  "host": "jobs.circana.com",
+  "domain": "circana.com",
+  "company": "Circana"
+ },
+ {
+  "host": "jobs.whirlpool.com",
+  "domain": "whirlpool.com",
+  "company": "Whirlpool"
  }
 ]

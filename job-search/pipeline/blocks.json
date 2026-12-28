@@ -1918,8 +1918,11 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1798458882,
-  "why": "HTTP 503 (application error page) 2026-12-28 10:51Z"
+  "until": 1798483881.4061196,
+  "code": 403,
+  "at": "2026-12-28T17:51:21Z",
+  "note": "apply_gem.py: 403 on https://jobs.gem.com/api/wpt (one-hour pause) | cleared: /api/wpt is the page's own load-time statistics call (navigation timing, needs a session cookie); the posting page and its form data answered 200",
+  "cleared": "2026-12-28T17:56:20Z"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,
@@ -5110,9 +5113,9 @@
   "note": "leadership lane 20261226d (ff.py): 429 on https://www.workingincrypto.com/ (one-hour pause)"
  },
  "eightfold.ai": {
-  "until": 1798470639.4540076,
+  "until": 1798484481.0892527,
   "code": 429,
-  "at": "2026-12-28T14:10:39Z",
+  "at": "2026-12-28T18:01:21Z",
   "host": "apply.careers.microsoft.com"
  },
  "www.logs.com": {

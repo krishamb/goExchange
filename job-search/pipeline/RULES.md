@@ -2291,3 +2291,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - **HiBob** (`<company>.careers.hibob.com`): hibob.py; one request per employer to the list the page itself loads. No robots.txt.
 - Common Crawl's index server (data.commoncrawl.org) refuses after one or two blocks: ccblocks.py now stops at the first refusal and pauses it for an hour.
 - Voluntary "diverse candidate" / LGBTQ+ questions: the decline wording "Prefer not to disclose" / "Decline to Answer" is known to tools/apply.py now (Ares).
+
+- 2026-12-28 ~17:58Z (bot): Gem (jobs.gem.com) = guest form, no account, no human check (window.CAPTCHA_REQUIRED is false; checked on every page): tools/apply_gem.py
+  <queue.json> [--submit] (queue files gem_batch_<tag>.json, item keys as the Kula bot; "answers" for essays, office choice, privacy-notice radio). It clicks "Apply
+  without saving", never "Apply and save" (that creates a Gem profile). /api/wpt answers 403 to visitors without a session: it is the page's own load-time statistics,
+  not a refusal (read in Gem's script before the pause was cleared). jobs.gem.com and api.gem.com have no robots.txt rules. rows_ingest.py routes ats "gem" to bot_hold,
+  record_bot.py reads gem_batch_*.json. run_daily.sh now also runs srs (SmartRecruiters search), cc_a (ADP), gem, hb (HiBob), ts (topstartups), ld (sitemap boards), et (ExecThread).

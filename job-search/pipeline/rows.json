@@ -83000,5 +83000,65 @@
   "id": "448a41bad85e",
   "added": "2026-12-28T17:33:55Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "eightfold",
+  "company": "Microsoft",
+  "title": "Principal Product Manager - Copilot Agent Builder",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557016356",
+  "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557016356",
+  "note": "Posted 2026-12-21 (eightfold); remote, United States (remote, 0 days a week in the office); $188,000 - $304,200 (Bay Area / New York). Posted 2026-12-21 (Microsoft's own page). Owns how people build agents and skills across Copilot, Copilot Studio and Agent Builder; asks for 8-12 years in product, program management or software development. Applying needs a Microsoft sign-in, so the applicant applies. Source: Microsoft Copilot Agent Builder 2026-12-28.",
+  "id": "05bfa9ff7db8",
+  "added": "2026-12-28T18:01:17Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "lever",
+  "company": "Restaurant365",
+  "title": "Senior Director, US Engineering",
+  "url": "https://jobs.lever.co/restaurant365/1bd333da-8e2f-4cfb-a98b-6db3ca302eb7",
+  "apply_url": "https://jobs.lever.co/restaurant365/1bd333da-8e2f-4cfb-a98b-6db3ca302eb7/apply",
+  "note": "Posted 2026-12-28 (lever); hybrid, San Francisco Bay Area (also Irvine, Austin, Denver); $250,000 - $300,000. Posted 2026-12-28. Owns all of US engineering and its move to AI agents; reports to the CTO. In the office Tuesdays and Wednesdays. Executive resume. Source: hourly 1228m.",
+  "id": "60fe389b09de",
+  "added": "2026-12-28T18:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Gravie",
+  "title": "Staff Data Engineer",
+  "url": "https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c",
+  "apply_url": "https://jobs.ashbyhq.com/gravie/9a04c983-67d0-40e4-b3ea-c76d35a6078c/application",
+  "note": "Posted 2026-12-28 (ashby); remote, Remote (US); $170,250 - $227,000. Posted 2026-12-28. Architect of a real-time data platform (Kafka, Flink, AWS) for a health-benefits company; 8-15 years. Source: hourly 1228m.",
+  "id": "c9d2158023d4",
+  "added": "2026-12-28T18:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Scribe",
+  "title": "Senior Backend Engineer",
+  "url": "https://jobs.ashbyhq.com/scribe/28031cc3-1043-47ee-b856-4732c6fb04cb",
+  "apply_url": "https://jobs.ashbyhq.com/scribe/28031cc3-1043-47ee-b856-4732c6fb04cb/application",
+  "note": "Posted 2026-12-28 (ashby); remote, Remote (US) or San Francisco; $150,000 - $240,000. Posted 2026-12-28. Python / Go backend for a workflow-documentation platform with AI agents; 5+ years. Source: hourly 1228m.",
+  "id": "b3f9da22adb5",
+  "added": "2026-12-28T18:08:40Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "CommandLink",
+  "title": "Principal Software Engineer",
+  "url": "https://ats.rippling.com/commandlink/jobs/a4d812e8-5fb4-48a0-9a46-c9020b9c651e",
+  "apply_url": "https://ats.rippling.com/commandlink/jobs/a4d812e8-5fb4-48a0-9a46-c9020b9c651e/apply",
+  "note": "Posted 2026-12-28 (rippling); remote, United States (remote); $170,000 - $210,000. Shown on Built In since 2026-12-28 (new listing); the employer's page has no date. Leads the next quoting platform: Go services, LLM features, agent workflows and their evaluation. Rippling's form blocks bots, so the applicant applies. Source: Built In 1228m.",
+  "id": "6eff3ba2d163",
+  "added": "2026-12-28T18:09:26Z",
+  "sent": []
  }
 ]
