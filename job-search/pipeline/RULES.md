@@ -2166,3 +2166,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   all but /rss/, crawl delay 1 s) has dated job maps (sitemap-jobs-1..14.xml) of large US employers (Mastercard, Bank of America, Workday, Genentech, T-Mobile,
   Arrow, KLA, Blackbaud, Jazz): tools/dtal.py reads the fitting ones, most senior first. First read: 260 fitting titles since Dec 21, nothing new for us.
 - jobs.md / Teal showed 48 boards we did not track (14 Ashby, 10 Lever, 24 Greenhouse): added to boards.json.
+- 2026-12-28 ~11:20Z (ops), Workday bot: (1) My Experience always gets the Hyperion AI entry (01/2023-06/2026) and the
+  degree, required or not (applicant 2026-12-22: "Fill up all the questions like Employment info filling only hyperion AI");
+  if Workday rejects the step twice the optional entries are taken out again. (2) Queue items may carry "pay_max": a salary
+  question is then answered inside the posted range when it tops out under $325K. (3) The remote check also reads
+  jobRequisitionLocation (Wheels leaves "location" empty). (4) The profile's LinkedIn address needs the www. form: TD
+  rejects it without. (5) Never read a company's public Workday posting data while the bot is on that site: it answered 429
+  at 11:19:29Z. An application already at Review may still be sent; no new one starts during the 1-hour pause.
+  (6) After a refusal the bot pauses Workday 1 hour (longer only when Workday's Retry-After says so), like every other tool.
+- 2026-12-28 (sources read tonight): eFinancialCareers (efc.py): its date is NOT the employer's (an August role showed as
+  Dec 25), and most job pages were under maintenance at 10:45Z. Polymer: 23 boards, nothing in 7 days. Oracle's 369 extra
+  career sites (ORC_CC=1, ORC_UNLEVELED=1): 15 kept, 0 fit. Himalayas answers 429 after a few pages even at a 15 s gap.
+  jobs.gem.com shows an error page (503). hatz.ai shows a browser check to scripts: Apply Myself. Dayforce forms carry
+  reCAPTCHA. UKG job pages hold the posting as JSON in CandidateOpportunityDetail(...).

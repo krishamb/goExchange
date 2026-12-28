@@ -9,9 +9,9 @@
   "at_ts": 1798450237.0423691
  },
  "myworkdayjobs.com": {
-  "until": 1798455531.3742182,
+  "until": 1798460396.970054,
   "code": "429",
-  "at": "2026-12-28T09:58:51Z",
+  "at": "2026-12-28T11:19:56Z",
   "host": "td.wd3.myworkdayjobs.com"
  },
  "www.linkedin.com": {
@@ -39,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798451302.6205926,
+  "until": 1798458955.884101,
   "code": 429,
-  "at": "2026-12-28T08:48:22Z",
+  "at": "2026-12-28T10:55:55Z",
   "note": "himalayas.py: refused, one-hour pause"
  },
  "jobs.ycventures.com": {
@@ -1918,10 +1918,8 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1798448972.3532004,
-  "code": "503",
-  "at": "2026-12-28T08:09:32Z",
-  "note": "Heroku 'Application Error' page: Gem itself is down"
+  "until": 1798458882,
+  "why": "HTTP 503 (application error page) 2026-12-28 10:51Z"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,

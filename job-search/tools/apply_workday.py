@@ -61,7 +61,7 @@ def wd_remote_check(url):
         d = json.load(_ureq.urlopen(req, timeout=20, context=ctx)).get("jobPostingInfo") or {}
     except Exception:
         return None, ""
-    locs = [d.get("location") or ""] + list(d.get("additionalLocations") or [])
+    locs = [d.get("location") or (d.get("jobRequisitionLocation") or {}).get("descriptor") or ""] + list(d.get("additionalLocations") or [])   # Wheels 2026-12-28: "location" is blank and the place ('Remote - United States') is in jobRequisitionLocation
     txt = f"{'; '.join(l for l in locs if l)} (remoteType {d.get('remoteType')})"
     rt = (d.get("remoteType") or "").lower()
     if re.search(r"\bnon[- ]?remote\b|\bnot remote\b|\bno remote\b", rt): rt = ""   # Nike 10-26: remoteType 'Non-Remote Posting' is no remote signal ('remote' matched inside it)
@@ -877,6 +877,10 @@ async def fill_field(page, job, f):
         if v: return v
         job.report.setdefault("errors", []).append(f"override matched no option: {key[:80]}")
         return None
+    # ---- a posted range that tops out below the applicant's $250,000 - $325,000: answer inside it ("pay_max" in the queue item)
+    _pm = int(float(job.item.get("pay_max") or 0))
+    if 0 < _pm < 325000 and kind in ("text", "textarea") and re.search(r"salary|compensation|\bpay\b|hourly rate|earnings", low) and "deferred" not in low and (re.search(r"desired|expect|requir|target", low) or (re.search(r"minimum|range|what", low) and not re.search(r"\bcurrent(ly)?\b|previous|most recent|\blast\b", low))):   # TD's label says "Compensation Expectations ... not your current ..."
+        return await text_to(f"$250,000 - ${_pm:,}" if _pm >= 260000 else f"${min(_pm, 250000):,}")
     # ---- the fixed My Information fields
     if re.search(r"firstname$", fid, re.I) or re.search(r"^(given|first) name", low): return await text_to(FIRST)
     if re.search(r"lastname$", fid, re.I) or re.search(r"^(family|last) name|^surname", low): return await text_to(LAST)
@@ -1189,8 +1193,9 @@ async def fill_language(page, job, panel):
     job.ans("Language: English", done)
     return done
 async def experience_page(page, job, need=()):
-    """My Experience: attach the resume once. Work Experience / Education / Languages entries are added only when Workday
-    requires them (the section heading is starred, or its errors name the section): uploading the resume is enough otherwise."""
+    """My Experience: attach the resume once. The Work Experience (Hyperion AI only) and Education entries are always added
+    (applicant 2026-12-22: "Fill up all the questions like Employment info filling only hyperion AI"); if Workday then rejects
+    the step twice, drop_history() takes optional entries out again. Languages only when Workday requires them."""
     await upload_resume(page, job)
     g = page.locator('[role="group"][aria-labelledby="Languages-section"]')
     if await g.count():
@@ -1211,18 +1216,34 @@ async def experience_page(page, job, need=()):
         except Exception: head = ""
         panels = g.locator('[role="group"][aria-labelledby$="-panel"]')
         if not await panels.count():
-            if "*" not in head and kind not in need: continue
-            await g.locator(A("add-button")).first.click(timeout=4000); await page.wait_for_timeout(1500)
+            optional = "*" not in head and kind not in need
+            if optional and getattr(job, "no_history", False): continue
+            try: await g.locator(A("add-button")).first.click(timeout=4000); await page.wait_for_timeout(1500)
+            except Exception:
+                if optional: continue
+                raise
+            if optional: job.history_added = getattr(job, "history_added", 0) + 1
         for i in range(await panels.count()):
-            await fill_entry(page, job, kind, panels.nth(i))
+            try: await fill_entry(page, job, kind, panels.nth(i))
+            except Exception as e: log(job, f"{kind} entry: {type(e).__name__} {str(e)[:80]}")
     # Websites: a 'Websites 1' row whose URL is required (IAS) is filled with the applicant's LinkedIn profile; filled rows are kept
     g = page.locator('[role="group"][aria-labelledby="Websites-section"]')
     if await g.count():
         for inp in await g.locator('input[type="text"]:visible, input[type="url"]:visible').all():
             try:
                 if not (await inp.input_value()).strip():
-                    await fill(page, inp, "https://www.linkedin.com/in/ambarish-krishnamurthy-a72a762"); log(job, "website URL: LinkedIn profile")
+                    await fill(page, inp, P["linkedin"]); log(job, "website URL: LinkedIn profile")
             except Exception: pass
+
+async def drop_history(page, job):
+    """Take the optional Work Experience / Education entries out again (Workday kept rejecting the step with them)."""
+    n = 0
+    for sec in ("Work-Experience", "Education"):
+        panels = page.locator(f'[role="group"][aria-labelledby="{sec}-section"] [role="group"][aria-labelledby$="-panel"]')
+        for i in reversed(range(await panels.count())):
+            b = panels.nth(i).get_by_role("button", name=re.compile(r"^\s*delete", re.I))
+            if await b.count(): await b.first.click(timeout=4000); await page.wait_for_timeout(1000); n += 1
+    return n
 
 # ---- sign-in
 SIGNIN_UI = f'{A("signInContent")}:visible, {A("SignInWithEmailButton")}:visible, {A("signInSubmitButton")}:visible, {A("createAccountLink")}:visible, {A("createAccountSubmitButton")}:visible, {A("signInLink")}:visible, input{A("password")}:visible'
@@ -1604,6 +1625,9 @@ async def run_one(ctx, item, s):
                     # the form was filled before the draft had loaded into it: reload the step and fill it again (once)
                     repaired.add(("stale", raw)); log(job, f"stale form on '{step}' ({errs[0][:80]}): reloading the step")
                     await page.reload(wait_until="domcontentloaded", timeout=60000); await page.wait_for_timeout(3000)
+                    continue
+                if raw in repaired and re.search(r"experience", step, re.I) and getattr(job, "history_added", 0) and not getattr(job, "no_history", False):
+                    job.no_history = True; log(job, f"optional history entries taken out again: {await drop_history(page, job)} ({errs[:3]})")
                     continue
                 if raw in repaired:
                     job.report["errors"] = errs; await page.screenshot(path=f"{OUT}/{job.tag}_wd_error.png", full_page=True)
