@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798429720.1308608
+  "t": 1798444979.1077561
  },
  "remotive.com_last": {
   "at_ts": 1798439679.5568376
@@ -9,10 +9,10 @@
   "at_ts": 1798436037.5378222
  },
  "myworkdayjobs.com": {
-  "until": 1798444582.9455986,
-  "code": 429,
-  "at": "2026-12-28T06:56:22Z",
-  "host": "fifththird.wd5.myworkdayjobs.com"
+  "until": 1798448186,
+  "code": "429",
+  "at": "2026-12-28T07:56:26Z",
+  "host": "csiweb.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798191740.7773554,
@@ -68,9 +68,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798433320.0211897,
+  "until": 1798448578.9877536,
   "code": 429,
-  "at": "2026-12-28T03:48:40Z"
+  "at": "2026-12-28T08:02:58Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1653,10 +1653,10 @@
   "why": "403 Dec 17 17:28Z"
  },
  "gh_next": {
-  "i": 1072,
-  "read": 47,
+  "i": 1117,
+  "read": 61,
   "of": 2113,
-  "at": "2026-12-28T03:48:40Z"
+  "at": "2026-12-28T08:02:59Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1826,10 +1826,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 59,
+  "i": 19,
   "read": 20,
-  "of": 86,
-  "at": "2026-12-28T03:48:40Z"
+  "of": 20,
+  "at": "2026-12-28T08:02:59Z"
  },
  "app.jobvite.com": {
   "until": 1798088277.3955133,
@@ -1920,10 +1920,10 @@
   "note": "resolver lane C1 20261221: 403 on https://seer.bio/wp-admin/admin-ajax.php?action=seer_careers_jobs (one-hour pause)"
  },
  "jobs.gem.com": {
-  "until": 1798401820.1617744,
-  "code": 503,
-  "at": "2026-12-27T19:03:40Z",
-  "note": "leadership lane 20261227d (ff.py): 503 on https://jobs.gem.com/robots.txt (one-hour pause) robots.txt"
+  "until": 1798448972.3532004,
+  "code": "503",
+  "at": "2026-12-28T08:09:32Z",
+  "note": "Heroku 'Application Error' page: Gem itself is down"
  },
  "www.cars.com": {
   "until": 1797834300.6345768,
@@ -4978,10 +4978,10 @@
   "why": "403 on /careers/ at 2026-12-22T00:01:09Z (first request after robots.txt)"
  },
  "api.gem.com": {
-  "until": 1798143285.9615521,
-  "code": 403,
-  "at": "2026-12-24T19:14:45Z",
-  "note": "leadership lane 20261224d (ff.py): 403 on https://api.gem.com/robots.txt (one-hour pause) robots.txt"
+  "until": 1798448972.3532004,
+  "code": "503",
+  "at": "2026-12-28T08:09:32Z",
+  "note": "Heroku 'Application Error' page: Gem itself is down"
  },
  "www.teamworkonline.com": {
   "until": 1797929751.9243574,
@@ -5114,9 +5114,9 @@
   "note": "leadership lane 20261226d (ff.py): 429 on https://www.workingincrypto.com/ (one-hour pause)"
  },
  "eightfold.ai": {
-  "until": 1798444990.8094883,
+  "until": 1798449273.858974,
   "code": 429,
-  "at": "2026-12-28T07:03:10Z",
+  "at": "2026-12-28T08:14:33Z",
   "host": "careers.qualcomm.com"
  },
  "www.logs.com": {
@@ -5166,5 +5166,16 @@
   "code": 429,
   "at": "2026-12-28T07:46:39Z",
   "note": "refused even robots.txt on 2026-12-28; not a usable source"
+ },
+ "data.commoncrawl.org": {
+  "until": 1798448454.0993574,
+  "code": "403",
+  "at": "2026-12-28T08:00:54Z",
+  "note": "4 of ~250 index blocks answered 403 with 8 requests at a time; retry those later, one at a time"
+ },
+ "job-boards.eu.greenhouse.io": {
+  "until": 1798448709.9083436,
+  "code": 403,
+  "at": "2026-12-28T08:05:09Z"
  }
 }

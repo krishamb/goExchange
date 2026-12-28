@@ -2122,3 +2122,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   16 a page): 186 in 7 days, all already held or out by rule. moaijobs.com/ai-jobs.rss: only boards we already read. DailyRemote hides
   the employer's name; Remote Rocketship, hiring.cafe, echojobs, climatebase, aijobs.net and startup.jobs refuse automated reads;
   The Muse's public API is gone. Dayforce and Comeet forms carry reCAPTCHA keys: not tried by bot.
+- 2026-12-28 ~08:20Z: job boards found through Common Crawl (its raw index files on data.commoncrawl.org; its search server does not work
+  through our proxy). `cc_boards.py <idx file> <collection> <out> [systems]` lists every company board the crawl has seen on 22 job systems
+  (no job site is contacted). One download at a time: eight at a time drew 403s. New versus our lists: Ashby 545 (added, 90 dead ones
+  removed), Oracle 832 sites, Workday 2,015 employers (150 picked by name and added to wd_tenants.json), Greenhouse 3,758 US + 284 EU, Kula 40, Jobvite 137, Breezy /
+  Pinpoint 150, Teamtailor 1,437, Recruitee 1,081, Paylocity 5,601, BambooHR 5,343, Gem 757, JobScore 177, Rippling 682.
+  * First read: Ashby 545 boards / 7,570 jobs, Oracle 832 sites, Kula 40 boards / 356 jobs: 0 fits (last week of December).
+  * `ccsweep.py <system> <tag> [days] [core|broad|rest]` reads Paylocity, BambooHR and JobScore (one list request per company, details only
+    for titles and places that pass, final screen by harvest.py offline). Paylocity's form is a guest form without a human check (looked at 08:13Z).
+  * `cc_pages.py` ranks the new Greenhouse boards from the crawl's saved pages, so that the few hundred API requests per round go to US
+    software and finance employers first.
+  * robots.txt read tonight: hire.trakstar.com and recruitingbypaycor.com close everything; careers.jobscore.com closes /apply_flow/ (read
+    only, applying is Apply Myself); jobs.gusto.com answers a Cloudflare 403; himalayas.app closes /apply; BambooHR and Polymer are open;
+    recruiting.paylocity.com has none; app.dover.com closes /api/.
+  * Refusals: boards-api.greenhouse.io 429 08:02:58Z (next round after 12:04Z), job-boards.eu.greenhouse.io 403 at 1.5 s apart (use
+    GH_EU_GAP=5), myworkdayjobs.com 429 on the first request after its pause (07:56Z), himalayas.app 429 at 1.6 s apart (now 5 s),
+    Eightfold 429 on the first request (08:14Z), Gem down (503 page). Gaps for the next Workday search: WD_GAP=5.

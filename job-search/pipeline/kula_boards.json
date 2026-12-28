@@ -493,5 +493,245 @@
 "slug": "zamp-ai",
 "company": "Zamp",
 "added": "2026-12-28"
+},
+{
+"slug": "acko",
+"company": "Acko",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "aramya",
+"company": "Aramya",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "covalus",
+"company": "Covalus",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "diffraqtion",
+"company": "Diffraqtion",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "drest",
+"company": "Drest",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "evolo",
+"company": "Evolo",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "frontwisegroup",
+"company": "Frontwisegroup",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "goodera",
+"company": "Goodera",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "infeedo-ai",
+"company": "Infeedo Ai",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "moengage",
+"company": "Moengage",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "motion",
+"company": "Motion",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "nema-health",
+"company": "Nema Health",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "paxel",
+"company": "Paxel",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "protera",
+"company": "Protera",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "pseudolithic",
+"company": "Pseudolithic",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "robin",
+"company": "Robin",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "saas-labs",
+"company": "Saas Labs",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "sattva",
+"company": "Sattva",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "sochacapital",
+"company": "Sochacapital",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "sully",
+"company": "Sully",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "syncro",
+"company": "Syncro",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "trainual",
+"company": "Trainual",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "vidyard",
+"company": "Vidyard",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "virio",
+"company": "Virio",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "aftershoot",
+"company": "Aftershoot",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "beamberlin",
+"company": "Beamberlin",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "birdwatch",
+"company": "Birdwatch",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "cube84",
+"company": "Cube84",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "dreamteam",
+"company": "Dreamteam",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "goodera-hosts",
+"company": "Goodera Hosts",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "greatmany",
+"company": "Greatmany",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "i-genie",
+"company": "I Genie",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "juno",
+"company": "Juno",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "paperid",
+"company": "Paperid",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "product-school",
+"company": "Product School",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "realtyads",
+"company": "Realtyads",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "ringg",
+"company": "Ringg",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "stashaway",
+"company": "Stashaway",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "tenderly",
+"company": "Tenderly",
+"added": "2026-12-28",
+"src": "Common Crawl"
+},
+{
+"slug": "zeffy",
+"company": "Zeffy",
+"added": "2026-12-28",
+"src": "Common Crawl"
 }
 ]
