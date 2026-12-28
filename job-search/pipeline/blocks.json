@@ -68,9 +68,9 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798477848.2928436,
+  "until": 1798493970.832043,
   "code": 429,
-  "at": "2026-12-28T16:10:48Z"
+  "at": "2026-12-28T20:39:30Z"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1716,9 +1716,9 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1798485563.1336606,
+  "until": 1798495259.3955843,
   "code": 403,
-  "at": "2026-12-28T18:19:23Z",
+  "at": "2026-12-28T21:00:59Z",
   "note": "sites.py"
  },
  "www.citadelsecurities.com": {
@@ -5317,9 +5317,9 @@
   "note": "sites.py"
  },
  "careers.tripadvisor.com": {
-  "until": 1798473883.7143676,
+  "until": 1798495257.3477812,
   "code": 429,
-  "at": "2026-12-28T15:04:43Z",
+  "at": "2026-12-28T21:00:57Z",
   "note": "sites.py"
  },
  "careers.lyten.com": {

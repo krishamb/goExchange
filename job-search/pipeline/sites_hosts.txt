@@ -159,7 +159,6 @@ careers.caterpillar.com
 search-careers.gm.com
 careers.toyota.com
 www.kpmguscareers.com
-careers.cognizant.com
 jobs.ascension.org
 jobs.sutterhealth.org
 careers.nyp.org
@@ -237,8 +236,6 @@ www.edisoncareers.com
 www.foxcareers.com
 careers.nba.com
 careers.hearst.com
-careers.newscorp.com
-dowjones.jobs
 careers.wolterskluwer.com
 careers.servicenow.com
 careers.nutanix.com
@@ -268,11 +265,9 @@ jobsearch.createyourowncareer.com
 jobs.whirlpool.com
 jobs.nucor.com
 careers.mgmresorts.com
-careers.bakerhughes.com
 jobs.walgreens.com
 careers.molinahealthcare.com
 careers.hcsc.com
-providence.jobs
 careers.stanfordhealthcare.org
 careers.bio-rad.com
 jobs.sanofi.com
@@ -343,7 +338,6 @@ jobs.nytimes.com
 careers.nintendo.com
 careers.werner.com
 careers.newrez.com
-careers.waystar.com
 careers.capital.com
 jobs.churchdwight.com
 careers.coalfire.com
