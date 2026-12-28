@@ -29,6 +29,8 @@ try: VC_EXTRA = json.load(open(os.path.join(HERE, "getro_boards_extra.json")))  
 except Exception: VC_EXTRA = []
 VC_ADDED = VC_ADDED + [b for b in VC_EXTRA if b not in VC_ADDED]   # exempt from the old-pipeline cutoff, like VC_ADDED
 BOARDS = [b for b in (os.environ.get("GETRO_BOARDS") or ",".join(VC + VC_ADDED + CRYPTO)).split(",") if b]
+if os.environ.get("GETRO_HALF") in ("1", "2"):   # 2026-12-28: two runs side by side, the crypto funds first in both (one run needs ~70 minutes)
+    _o = [b for b in CRYPTO if b in BOARDS]; _o += [b for b in dict.fromkeys(BOARDS) if b not in _o]; BOARDS = _o[int(os.environ["GETRO_HALF"]) - 1::2]
 QUERIES = (os.environ.get("GETRO_QUERIES") or "CTO,VP,head,director,principal,staff,architect,manager,lead,senior,product").split(",")   # 2026-12-15 (vc lane): + senior, product   # single words (multi-word queries act as exact phrases)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 BLK = os.path.join(HERE, "blocks.json")
