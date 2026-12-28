@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlsplit
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import sfdate; from sfdate import place; SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; MODE = sys.argv[3] if len(sys.argv) > 3 else "leveled"; ARG = sys.argv[4] if len(sys.argv) > 4 else "@" + os.path.join(HERE, "sites_hosts.txt")
 HOSTS = [l.split("#")[0].strip() for l in (open(ARG[1:]).read().split("\n") if ARG[0] == "@" else ARG.split(","))]; HOSTS = [h for h in dict.fromkeys(HOSTS) if h]
-BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("SITES_GAP") or 1.5); MAXS = float(os.environ.get("SITES_MAX") or 3000); CAP = int(os.environ.get("SITES_CAP") or 700); T0 = time.time()
+BLK = os.path.join(HERE, "blocks.json"); GAP = float(os.environ.get("SITES_GAP") or 1.5); MAXS = float(os.environ.get("SITES_MAX") or 3000); CAP = int(os.environ.get("SITES_CAP") or 700); T0 = time.time(); NTMAX = int(os.environ.get("SITES_NOTITLE") or 250)
 CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400; LOCK = threading.Lock(); rp, sp = f"{OUTD}/sites_{tag}_raw.json", f"{OUTD}/sites_seen.json"
 raw = {x["url"]: x for x in json.load(open(rp))} if os.path.exists(rp) else {}; seen = json.load(open(sp)) if os.path.exists(sp) else {}
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
@@ -39,7 +39,7 @@ def save():
         fcntl.flock(lk, fcntl.LOCK_EX); old = json.load(open(sp)) if os.path.exists(sp) else {}
         for u, t in seen.copy().items():
             if t or u not in old: old[u] = t
-        [(json.dump(o, open(p + ".tmp%d" % os.getpid(), "w")), os.replace(p + ".tmp%d" % os.getpid(), p)) for o, p in ((list(raw.copy().values()), rp), (old, sp))]
+        [(json.dump(o, open(p + ".tmp%d" % os.getpid(), "w")), os.replace(p + ".tmp%d" % os.getpid(), p)) for o, p in ((list(raw.copy().values()), rp), (old, sp), (list(UND.copy().values()), rp.replace('_raw.json', '_undated.json')))]
 def when(s):
     s = str(s or "").strip()
     for f in ("%Y-%m-%d", "%d %b %Y", "%a %b %d %H:%M:%S %Z %Y", "%m/%d/%Y", "%b %d, %Y", "%B %d, %Y"):
@@ -48,22 +48,54 @@ def when(s):
             except ValueError: pass
     m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", s); return datetime.datetime(*map(int, m.groups()), tzinfo=datetime.timezone.utc).timestamp() if m else 0
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>", " ", s or ""))))).strip()
+ST2 = "A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
+ST4 = "Alab|Alas|Ariz|Arka|Cali|Colo|Conn|Dela|Dist|Flor|Geor|Hawa|Idah|Illi|Indi|Iowa|Kans|Kent|Loui|Mary|Mass|Mich|Minn|Miss|Mont|Nebr|Neva|Nort|Ohio|Okla|Oreg|Penn|Rhod|Sout|Tenn|Texa|Utah|Verm|Virg|Wash|West|Wisc|Wyom"
+UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+def unslug(x):
+    """a job title from one address segment: ids at either end removed"""
+    x = re.sub(rf"(?i)[-_]?{UUID}$", "", x); x = re.sub(r"(?i)[-_]jobs?--.*$|_\d{8}---.*$|\.html?$", "", x)
+    x = re.sub(r"(?i)[-_](?:(?:job|req|jr|r|us|id)[-_]?)?\d{4,}(?:[-_]\d{1,2})?(?:-en)?$", "", x); x = re.sub(r"(?i)^(?:(?:jr|r|req)[-_]?)?\d{4,}(?:-\d+)?[-_]", "", x)
+    return re.sub(r"[-_+]+", " ", x).strip()
+def words(x): return bool(re.search(r"[A-Za-z]{3,}", re.sub(rf"(?i){UUID}|^[0-9a-f]{{32}}$|^[A-Za-z]{{0,4}}[-_]?\d{{4,}}([-_]\d+)?$", "", x)))
 def parts(u):
-    """(title, place, us?) from a job page's address; None when the address is not a job page"""
+    """(title, place, us?) from a job page's address; None when the address is not a job page. Title "?": a job page whose address carries no title"""
     p = [unquote(x) for x in urlsplit(html.unescape(u)).path.split("/") if x]; low = [x.lower() for x in p]
-    if any(re.fullmatch(r"(fr|de|es|pt|zh|ja|ko|pl|cz|cs|it|nl|tr|ru|sv|da|fi|no|hu|ro|he|ar|th|vi|id)([-_][a-z]{2,4})?|[a-z]+-(fr|de|es|pt|zh|ja|ko|pl|cs|it|nl|tr|ru)", x) for x in low[:2]): return None   # other language versions of the same job
+    if any(re.fullmatch(r"(fr|de|es|pt|zh|ja|ko|pl|cz|cs|it|nl|tr|ru|sv|da|fi|no|hu|ro|he|ar|th|vi|id|bg|jp|kr|cn|tw|gr|sk|hr|lt|lv)([-_][a-z]{2,4})?|[a-z]+-(fr|de|es|pt|zh|ja|ko|pl|cs|it|nl|tr|ru)", x) for x in low[:2]): return None   # other language versions of the same job
+    if len(p) >= 4 and low[-1] == "job" and re.fullmatch(r"[0-9a-f]{32}", low[-2]): return unslug(p[-3]), p[-4].replace("-", " "), None    # DirectEmployers .jobs sites: /<place>/<title>/<hash>/job/
+    if "apply" in low: return None                                                                                                    # JazzHR etc.: jazz_map.py reads those
+    k = next((i for i, x in enumerate(low) if x in ("jobdetails", "jobdetail", "job-detail", "job-details", "jobs-details", "job-opening", "job-openings", "vacancies", "vacancy", "job-offers", "career-description", "openings", "positions")), None)
+    if k is not None:                                                                                                                 # /search/jobdetails/<title>/<uuid>, /vacancies/<id>-<title>, /Search/JobDetail/<id>/<title>
+        r = [x for x in p[k + 1:] if x]; w = [x for x in r if words(x)]
+        if not r or len(r) > 3 or (len(r) == 1 and not re.search(r"\d", r[0]) and "-" not in r[0]): return None
+        return (unslug(w[0]) if w else "?"), "", None
     if "jobs" in low and "job" not in low:                                                                                            # /en/jobs/<id>/<title>/ (Fidelity, Wells Fargo, J&J, GM)
-        r = p[low.index("jobs") + 1:]; return (r[1].replace("-", " "), "", None) if len(r) == 2 and re.search(r"\d{4,}", r[0]) else None
+        r = p[low.index("jobs") + 1:]
+        if len(r) == 2 and re.search(r"\d{4,}", r[0]) and words(r[1]): return r[1].replace("-", " "), "", None
+        if len(r) == 2 and re.fullmatch(rf"(?i){UUID}", r[1]): return unslug(r[0]), "", None                                         # /jobs/<title>/<uuid>
+        if len(r) == 3 and re.search(r"\d{6,}", r[0]) and words(r[2]): return unslug(r[2]), "", None                                 # /jobs/<SmartRecruiters id>/<number>/<title>
+        if len(r) == 1 and ("-" in r[0] or re.search(r"\d{5,}", r[0])): return (unslug(r[0]) if words(r[0]) else "?"), "", None       # /jobs/<id>-<title> (Teamtailor), /jobs/<title>-<place>
+        return None
     if "job" in low:
         r = p[low.index("job") + 1:]
-        if len(r) == 1 and re.match(r"\d{4,}-.", r[0]): return r[0].split("-", 1)[1].replace("-", " "), "", None                      # /jobs/job/<id>-<title>/ (Gartner)
+        if len(r) == 1 and re.match(r"\d{4,}-.", r[0]): return unslug(r[0]), "", None                                                  # /jobs/job/<id>-<title>/ (Gartner)
         if len(r) == 1 and re.search(r"-jid-\d+$", r[0]): return re.sub(r"-jid-\d+$", "", r[0]).replace("-", " "), "", None          # /en/job/<title>-in-<place>-jid-<id> (AbbVie)
-        if len(r) == 1 and re.fullmatch(r"[0-9A-F]{32}|[A-Za-z]{0,3}\d{5,}", r[0]) and low.index("job"): return p[low.index("job") - 1].replace("-", " "), "", None   # /<title>/job/<hash or number> (Nationwide, GE Vernova, Labcorp)
+        if len(r) == 1 and re.fullmatch(r"[0-9A-Fa-f]{32}|[A-Za-z]{0,4}[-_]?\d{4,}(-\d+)?", r[0]):                                   # /<title>/job/<hash or number> (Nationwide, GE Vernova, Labcorp, Nike, Equinix); /job/<number>
+            b = p[low.index("job") - 1] if low.index("job") else ""; return (b.replace("-", " ") if words(b) and not re.fullmatch(r"(en([-_]us)?|us|jobs?|careers?)", b.lower()) else "?"), "", None
+        if len(r) == 1: return ("?" if re.fullmatch(rf"(?i){UUID}", r[0]) else unslug(r[0]) if "-" in r[0] else None) and ("?" if re.fullmatch(rf"(?i){UUID}", r[0]) else unslug(r[0]), "", None)   # /job/<title>-<id>
         if len(r) >= 4 and r[-1].isdigit() and r[-2].isdigit(): return r[1].replace("-", " "), r[0].replace("-", " "), None          # Radancy: /job/<place>/<title>/<org>/<id>
-        if len(r) == 2 and re.fullmatch(r"\d{6,}", r[1]):                                                                          # SuccessFactors: /job/<Place-Title-ST-ZIP>/<id>/
-            m = re.search(r"-(A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])(-\d{5}(-\d{4})?)?$", r[0]); return r[0].replace("-", " "), "", True if m else (None if re.search(r"(?i)remote|virtual|-US\b|-USA\b", r[0]) else False)
+        if len(r) == 3 and not re.search(r"\d{3,}", r[0]) and re.fullmatch(r"[A-Za-z]{0,4}-?\d{4,}(-\d+)?", r[2]): return r[0].replace("-", " "), r[1].replace("-", " "), None   # /job/<title>/<place>/<id>/ (Expedia)
+        if len(r) == 2 and re.fullmatch(r"\d{6,}", r[1]):                                                                          # SuccessFactors: /job/<Place-Title-ST-ZIP>/<id>/ (some sites cut the state to four letters: "Cali", "Texa")
+            t = r[0]; us = bool(re.search(rf"-({ST2}|{ST4}|New)(-\d{{5}}(-\d{{4}})?)?$", t)) or (None if re.search(r"(?i)remote|virtual|home", t) or not re.search(r"-(\d{2}|[A-Z]{1,4}|[A-Z][a-z]{2,3})-([0-9A-Z]{3,7}(-[0-9A-Z]{3})?)$|-\d{4,6}$", t) else False)
+            return t.replace("-", " "), "", us
         if len(r) >= 2 and len(r[0]) > 3: return r[1].replace("-", " "), "", None                                                    # Phenom: /us/en/job/<id>/<Title>
     return None
+def ago(t):
+    """'Posted 3 days ago' / 'Posted today' in the page's text -> that day (0 when absent)"""
+    m = re.search(r"(?i)\bposted\s*:?\s*(?:on\s*)?(today|just now|yesterday|(?:(\d+)|an?)\+?\s*(minute|hour|day|week|month)s?\s+ago)", t)
+    if not m: return 0
+    n = 0 if re.match("(?i)today|just", m.group(1)) else 1 if re.match("(?i)yesterday", m.group(1)) else int(m.group(2) or 1) * {"minute": 0, "hour": 1 / 24, "day": 1, "week": 7, "month": 30}[m.group(3).lower()]
+    return T0 - n * 86400
+UND = {}   # fitting titles whose page shows no date: kept in sites_<tag>_undated.json for a look by hand (the date is on the employer's application system)
 def page(u, b, h):
     j = {}
     for m in re.findall(r"(?s)<script[^>]*ld(?:\+|&#x2B;|&#43;|&plus;)json[^>]*>(.*?)</script>", b):
@@ -78,7 +110,7 @@ def page(u, b, h):
         if isinstance(a, dict): c = a.get("addressCountry"); locs.append(", ".join(str(x) for x in (a.get("addressLocality"), a.get("addressRegion"), c.get("name") if isinstance(c, dict) else c) if x))
         elif isinstance(a, str): locs.append(a)
     if not locs: locs = [x for x in (mt("streetAddress"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
-    ts = when(j.get("datePosted") or mt("datePosted")); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
+    ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1]); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
     title = html.unescape(str(j.get("title") or "")) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
     ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""
@@ -94,7 +126,10 @@ def feed(b, h):
         if u and re.search(r"(?i),\s*(US|USA|United States)\b|^(US|USA|United States)\b|remote|virtual", loc + "," + (loc and "")): FEED.setdefault(h, {})[u.strip()] = (t, loc, g("g:employer"), it)
 def eff(ts, u):
     """the date to use: the page's own one, unless the job's number is clearly older (1.5 days of tolerance)"""
-    a = sfdate.age(u); return a if a and ts and a + 1.5 * 86400 < ts else ts
+    a = sfdate.age(u); b = sfdate.gh_age(u)
+    if not ts: return a or 0                       # no date on the page (Seagate): the SuccessFactors / Radancy / SmartRecruiters job number tells the day
+    if a and ts and a + 1.5 * 86400 < ts: return a
+    return b if b and ts and b + 10 * 86400 < ts else ts
 def site(h):
     st = {"map": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
     if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return h, st, "paused"
@@ -108,22 +143,26 @@ def site(h):
             L = [html.unescape(x) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</loc>", b)]
             if "<sitemapindex" in b[:3000]: J = [x for x in L if re.search(r"job", x, re.I)] or L; todo += [x for x in J if x not in done]; continue
             for x in L: urls[x] = 1
-        L = []; st["map"] = len(urls)
+        L = []; NT = []; st["map"] = len(urls)
         for u in urls:
             f = FEED.get(h, {}).get(u); k = (f[0], f[1], True) if f else parts(u)
             if not k or u in raw or (u in seen and seen[u] < CUT) or (u in seen and seen[u] == 0): continue
             t, pl, us = k
+            if t == "?":                                                                                                              # the address carries no title: opened only where the site has few such jobs
+                if ok(u): NT.append(u)
+                continue
             if us is False or not ns["ENG"].search(t) or ns["NO"].search(t) or (MODE == "leveled" and not ns["LEVEL"].search(t)) or ns["NONUS"].search(t + " " + pl) or not ok(u): continue
             if (sfdate.age(u) or 9e9) < CUT - 1.5 * 86400: seen[u] = sfdate.age(u); continue
             L.append((0 if re.search(r"\b(chief|cto|cio|vp|svp|evp|vice president|head|director)\b", t, re.I) else 1, u))
+        if len(NT) <= NTMAX: L += [(2, u) for u in NT if sfdate.gh_age(u) is None or sfdate.gh_age(u) > CUT - 12 * 86400]
         st["titles"] = len(L); L = [u for _, u in sorted(L)][:CAP]
         for i, u in enumerate(L):
             if time.time() - T0 > MAXS: why = "time limit"; break
             OPEN[h] = (i, len(L)); time.sleep(gap); b = get(u, h)
             if not b: continue
             st["opened"] += 1; title, org, ts, locs, pay, jd, ap, et, rem = page(u, b, h); ts = eff(ts, u); seen[u] = ts   # SuccessFactors sites refresh the date they show
-            if st["opened"] == 12 and st["undated"] == 11 and not ts: why = "no dates on 12 pages: page format not understood"; break
-            if not ts: st["undated"] += 1; continue
+            if st["opened"] == 40 and st["undated"] == 39 and not ts: why = "no dates on 40 pages: page format not understood"; break
+            if not ts: st["undated"] += 1; UND[u] = dict(company=org or h, title=title or (parts(u) or ["?"])[0], url=u, apply_url=ap, locs=locs or [(parts(u) or ["", ""])[1]], jd=jd[:6000]); continue
             if ts < CUT: st["old"] += 1; continue
             st["kept"] += 1; k = parts(u); f = FEED.get(h, {}).get(u)
             if not any(locs): locs = [f[1]] if f else place(u, title)

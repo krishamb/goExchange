@@ -9,10 +9,11 @@
   "at_ts": 1798461062.0455163
  },
  "myworkdayjobs.com": {
-  "until": 1798471185.8838959,
+  "until": 1798474791.7075891,
   "code": "429",
-  "at": "2026-12-28T14:19:45Z",
-  "host": "myhrabc.wd5.myworkdayjobs.com"
+  "at": "2026-12-28T15:19:51Z",
+  "host": "osv-rubicon.wd5.myworkdayjobs.com",
+  "note": "wdsm.py"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -5318,6 +5319,36 @@
   "until": 1798473883.7143676,
   "code": 429,
   "at": "2026-12-28T15:04:43Z",
+  "note": "sites.py"
+ },
+ "careers.lyten.com": {
+  "until": 1798474736.1349235,
+  "code": 403,
+  "at": "2026-12-28T15:18:56Z",
+  "note": "sites.py"
+ },
+ "jobs.lyten.com": {
+  "until": 1798474736.189018,
+  "code": 403,
+  "at": "2026-12-28T15:18:56Z",
+  "note": "sites.py"
+ },
+ "jobs.aapc.com": {
+  "until": 1798475230.6336935,
+  "code": 403,
+  "at": "2026-12-28T15:27:10Z",
+  "note": "sites.py"
+ },
+ "careers.expediagroup.com": {
+  "until": 1798475927.1943955,
+  "code": 403,
+  "at": "2026-12-28T15:38:47Z",
+  "note": "sites.py"
+ },
+ "careers.tsmc.com": {
+  "until": 1798476067.4950297,
+  "code": 403,
+  "at": "2026-12-28T15:41:07Z",
   "note": "sites.py"
  }
 }

@@ -1397,6 +1397,15 @@ async def auth(page, job, s):
         await click_button(page, "createAccountLink")
         try: await page.locator(f'input{A("verifyPassword")}').first.wait_for(state="visible", timeout=8000)
         except Exception: pass
+    if not await page.locator(f'input{A("verifyPassword")}').count():   # 2026-12-28 (Pluralsight): the refused sign-in can leave a view without the form; the application's own first step shows it
+        try:
+            await page.goto(re.sub(r"/apply.*$", "", job.url).rstrip("/") + "/apply/applyManually", wait_until="domcontentloaded", timeout=60000)
+            await page.locator(f'input{A("verifyPassword")}:visible, {A("createAccountLink")}:visible, {A("SignInWithEmailButton")}:visible').first.wait_for(state="visible", timeout=25000)
+            if await page.locator(f'{A("legalNoticeDeclineButton")}:visible').count(): await click_button(page, "legalNoticeDeclineButton", timeout=3000)
+            if not await page.locator(f'input{A("verifyPassword")}:visible').count():
+                if not await page.locator(f'{A("createAccountLink")}:visible').count(): await open_email_signin(page)
+                await click_button(page, "createAccountLink"); await page.locator(f'input{A("verifyPassword")}').first.wait_for(state="visible", timeout=10000)
+        except Exception as ex: log(job, f"create account: the application's first step did not show the form either ({type(ex).__name__})")
     if not await page.locator(f'input{A("verifyPassword")}').count():
         log(job, "create account: no create-account form (verifyPassword) after the chooser / link"); return "fail"
     log(job, "create account: form open")

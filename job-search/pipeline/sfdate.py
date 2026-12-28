@@ -56,6 +56,24 @@ def place(u, title):
     if not m: return []
     w = re.sub(r"[-_ ]+", " ", m.group(1)); t = re.sub(r"[-_ ]+", " ", title or ""); i = w.lower().find(t.lower()[:18]) if t else -1; return [f"{(w[:i].strip() + ', ') if i > 0 else ''}{m.group(2)}, US"]
 
+GHK = None
+def gh_age(u):
+    """about when a Greenhouse job number was given out (seven digits + 002...009, one counter per ending), from the dated Greenhouse roles in rows.json; None when unknown.
+    A draft can wait a week or two before it is published, so callers only use a gap of more than 10 days."""
+    global GHK
+    m = re.search(r"(?:gh_jid=|/jobs?/)(\d{7})(00[2-9])(?:\D|$)", u or "")
+    if not m: return None
+    if GHK is None:
+        import rows as R
+        GHK = {}
+        for x in R.load():
+            k = re.search(r"(?:gh_jid=|/jobs/)(\d{7})(00[2-9])(?:\D|$)", (x.get("url") or "") + " " + (x.get("apply_url") or "")); d = re.search(r"[Pp]osted[^0-9]{0,12}(\d{4}-\d\d-\d\d)", x.get("note") or "")
+            if k and d: GHK.setdefault(k.group(2), set()).add((int(k.group(1)), calendar.timegm(time.strptime(d.group(1), "%Y-%m-%d"))))
+        GHK = {k: sorted(v) for k, v in GHK.items()}
+    L = GHK.get(m.group(2)) or []; n = int(m.group(1))
+    if len(L) < 8: return None
+    i = sum(a < n for a, _ in L); near = sorted(d for _, d in L[max(0, i - 3):i + 3])
+    return near[len(near) // 2] if i < len(L) else None
 def known(rows=None):
     """{(company key, requisition number): earliest day this project saw or listed it}: rows.json (employer dates in its notes) and the postings saved in harvest/ (Workday, Teal)"""
     import glob, json

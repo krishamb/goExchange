@@ -80262,7 +80262,9 @@
   "note": "Posted 2026-12-21 (smartrecruiters); Sunnyvale, CA (Set Schedule: on site weekly, share set by the leader); $223,900 - $322,100 (Region 1; Region 2 $190,300 - $273,800). Employer date 2026-12-21: SmartRecruiters posting datePosted 2026-12-21T22:04Z (also careers.intuitive.com sitemap lastmod), req JOB223389; careers page https://careers.intuitive.com/en/jobs/744000168318654/JOB223389/staff-software-engineer/. Role: leads design of the Data-as-a-Service platform for Intuitive Digital (real-time and micro-batch pipelines ingesting robot, manufacturing and clinical data; self-service data APIs for 2,000+ engineers) - data platform engineering, not robot control / perception. Built In card 13836973 (national dev-engineering expert-leader listing). Source: builtin lane 2026-12-22.",
   "id": "b6be9c96518c",
   "added": "2026-12-22T19:54:07Z",
-  "sent": []
+  "sent": [],
+  "dropped": "replaced by Intuitive's Senior Manager, Employee Experience & AI Engineering (two per company; leadership first)",
+  "dropped_at": "2026-12-28T15:42:53Z"
  },
  {
   "route": "one_click",
@@ -82861,6 +82863,54 @@
   "note": "Posted 2026-12-21 (smartrecruiters); Palo Alto, CA (posting: location agnostic for the ideal candidate); $274,300-$609,200. runs the observability and event platform (Kafka-type streaming, logs, metrics, audit) of SAP Business AI Platform with teams in several countries; wants platform strategy, cloud architecture, distributed systems and large-scale platform change. SmartRecruiters form (human check), so it is yours to send: use the executive resume. Takes SAP's second slot in place of the Senior Product Manager role. Source: career sites s1228h.",
   "id": "f03bb28c929b",
   "added": "2026-12-28T15:10:24Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "AutoNation",
+  "title": "Director, Product",
+  "url": "https://autonation.wd5.myworkdayjobs.com/Careers/job/Remote---California/Director--Product_JR2026143821",
+  "apply_url": "https://careers.autonation.com/us/en/job/JR2026143821/Director-Product",
+  "note": "Posted 2026-12-21 (workday); remote, Remote (California, Texas or Florida); $193,000-$322,360. owns how AutoNation buys cars from consumers (offers, inspection, payout); reports to the VP, Product; leads product managers and works with data science on valuation models; asks 8+ years in product, 2+ leading product managers, up to 20% travel. Executive resume. Source: career sites s1228k.",
+  "id": "205f0628ce91",
+  "added": "2026-12-28T15:22:32Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Mimecast",
+  "title": "Director of Data Engineering",
+  "url": "https://mimecast.wd5.myworkdayjobs.com/Mimecast-Careers/job/United-States-of-America---Massachusetts---Lexington/Director-of-Data-Engineering_R6973-1",
+  "apply_url": "https://careers.mimecast.com/en/jobs/r6973/director-of-data-engineering/",
+  "note": "Posted 2026-12-28 (workday); remote, United States (hybrid in Lexington MA, open to candidates anywhere in the US); $168,000-$252,000. leads the data platform team (engineers and managers across regions) behind Mimecast's reporting and AI; Snowflake, dbt and Tableau stack; 10+ years, 5+ leading. Your resumes do not list Snowflake or dbt. Executive resume. Source: career sites s1228k.",
+  "id": "f4eb11629488",
+  "added": "2026-12-28T15:22:32Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Bread Financial",
+  "title": "Manager Software Engineering",
+  "url": "https://alliancedata.wd5.myworkdayjobs.com/breadfinancial_US/job/Columbus-OH/Manager-Software-Engineering_R1013576",
+  "apply_url": "https://careers.breadfinancial.com/us/en/job/R1013576/Manager-Software-Engineering",
+  "note": "Posted 2026-12-25 (workday); remote, Remote or hybrid (3 to 4 office days per month only if within 60 miles of an office; California pay range given); $160,800-$279,600 (California). leads a cross-functional full-stack team of 6 to 10 for credit and payments systems; 8-10+ years, 3+ leading; Java, AWS, Azure. Asks for a basic cloud certification (AWS Cloud Practitioner or similar) or getting one within 90 days of hire. Executive resume. Source: career sites s1228m.",
+  "id": "9266c8b82793",
+  "added": "2026-12-28T15:29:45Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Intuitive",
+  "title": "Sr Mgr, Employee Experience & AI Eng",
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000169009649",
+  "apply_url": "https://jobs.smartrecruiters.com/Intuitive/744000169009649",
+  "note": "Posted 2026-12-24 (smartrecruiters); hybrid, Sunnyvale, CA (on site weekly, share set by the leader; not strict 5 days); $191,200-$286,800. leads engineers building AI-enabled employee tools: LLMs, RAG, tool calling, agent orchestration, enterprise integration; 10+ years, people management. Human check on SmartRecruiters. Executive resume. Source: career sites s1228p.",
+  "id": "8af90a71590a",
+  "added": "2026-12-28T15:42:53Z",
   "sent": []
  }
 ]

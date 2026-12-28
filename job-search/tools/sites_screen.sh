@@ -12,7 +12,7 @@ def when(t):
     return None
 a = b = 0
 for x in R:
-    m = W.search(x["jd"]); t = when(m.group(1)) if m else None; g = sfdate.age(x["url"]); g = g if g and g + 1.5 * 86400 < x["ts"] else None; v = min(q for q in (x["ts"], t or 9e9, g or 9e9))
+    m = W.search(x["jd"]); t = when(m.group(1)) if m else None; g = sfdate.age(x["url"]); g = g if g and g + 1.5 * 86400 < x["ts"] else None; h = sfdate.gh_age(x["url"]); g = min(q for q in (g or 9e9, h if h and h + 10 * 86400 < x["ts"] else 9e9)); g = g if g < 9e9 else None; v = min(q for q in (x["ts"], t or 9e9, g or 9e9))
     if v < x["ts"]: a += 1; x["ts"] = v; S[x["url"]] = v
 C = time.time() - 7.6 * 86400; RD = sfdate.redated([x["url"] for x in R if x["ts"] >= C], S)
 for x in R:
