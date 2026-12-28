@@ -56,6 +56,11 @@ def txt(x): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x o
 
 TEN = [t for t in json.load(open(os.path.join(HERE, "orc_tenants.json"))) if not t.get("skip")]
 if os.environ.get("ORC_ONLY"): TEN = [t for t in TEN if t["company"] in os.environ["ORC_ONLY"].split(",")]
+# 2026-12-28: ORC_CC=1 reads the 369 other career sites with US jobs from orc_sites_cc.json instead (found in Common Crawl's index; the
+# employer's name then comes from the posting itself)
+if os.environ.get("ORC_CC"): TEN = [{"host": h, "site": s, "company": ""} for h, s in json.load(open(os.path.join(HERE, "orc_sites_cc.json"))).items() if not h.startswith("_") and h not in {t["host"] for t in TEN}]
+UNLEV = bool(os.environ.get("ORC_UNLEVELED"))   # titles without a level word: only with pay up to $200K+ (Bay Area $180K+) or 6+ years (Bay Area 5+) in the posting
+YRS = re.compile(r"\b(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*(?:years|yrs)\b", re.I)
 # 2026-12-28: the site's whole list, newest first, 100 at a time until the window ends (1-2 requests per site for most employers) replaces
 # the ten keyword searches; ORC_WORDS=... still runs keyword searches. The title rules below decide either way.
 def pages(host, site):
@@ -89,11 +94,16 @@ for t in TEN:
                 if rid in seen: continue
                 seen.add(rid); n += 1
                 if (r.get("PostedDate") or "0000") < CUT: W("older than window"); continue
-                if not ns["ENG"].search(ti) or not ns["LEVEL"].search(ti) or ns["NO"].search(ti): W("title"); continue
-                ok, gw = g.allow(co, ti)   # company-level gates first (cheap); the in-run cap is checked once the row passes location and pay
-                if not ok: W("gate: " + gw.split("(")[0].strip()); continue
+                if not ns["ENG"].search(ti) or not (UNLEV or ns["LEVEL"].search(ti)) or ns["NO"].search(ti): W("title"); continue
+                if t["company"]:
+                    ok, gw = g.allow(co, ti)   # company-level gates first (cheap); the in-run cap is checked once the row passes location and pay
+                    if not ok: W("gate: " + gw.split("(")[0].strip()); continue
                 dd = get(f'https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id="{rid}",siteNumber={site}')
                 x = ((dd or {}).get("items") or [{}])[0]
+                if not t["company"]:
+                    co = (x.get("LegalEmployer") or x.get("Organization") or host.split(".")[0]).strip()
+                    ok, gw = g.allow(co, ti)
+                    if not ok: W("gate: " + gw.split("(")[0].strip()); continue
                 body = txt(" ".join(str(x.get(k) or "") for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr", "CorporateDescriptionStr")))
                 wl = " / ".join(", ".join(filter(None, [l.get("TownOrCity"), l.get("Region2"), l.get("Country")])) for l in (x.get("workLocation") or []))
                 sec = " / ".join(s.get("Name") or "" for s in (r.get("secondaryLocations") or []))
@@ -110,12 +120,15 @@ for t in TEN:
                 if place != "remote (US)" and ns["STRICT5"].search(body): W("location: on site 5 days a week"); continue   # 2026-12-22 applicant
                 pm = pay_max(body)
                 if pm and pm < 180000: W("pay below floor"); continue
+                if not ns["LEVEL"].search(ti):
+                    yr = max([int(y) for y in YRS.findall(body) if int(y) <= 20] or [0]); inbay = place == "SF Bay Area"
+                    if not ((pm or 0) >= (180000 if inbay else 200000) or yr >= (5 if inbay else 6)): W("no level in the title, pay or years"); continue
                 ok, gw = g.allow(co, ti, extra=keep)
                 if not ok: W("gate (in-run cap): " + gw.split("(")[0].strip()); continue
                 keep.append({"route": "bot_hold", "ats": "oracle", "company": co, "title": ti,
                              "url": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}", "apply_url": "",
                              "note": f"Posted {r.get('PostedDate')}; {place} ({locs[:90]}); {('pay up to $%.0fK' % (pm / 1000)) if pm else 'pay not stated'}; Oracle Recruiting Cloud (bot)."})
-    print(f"{co}: {n} requisitions read")
+    if n or t["company"]: print(f"{t['company'] or host}: {n} requisitions read", flush=True)
 json.dump(keep, open(os.path.join(OUTD, f"orc_{tag}.json"), "w"), indent=0)
 print(f"oracle {tag}: tenants {len(TEN)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
 for k in keep: print(f"  {k['company'][:16]:16} | {k['title'][:62]:62} | {k['note'][:90]:90} | {k['url']}")
