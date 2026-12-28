@@ -13,6 +13,23 @@ JS = os.path.dirname(HERE)
 CAP = 3
 LIMIT_PER_COMPANY = int(os.environ.get("GATES_LIMIT", "2"))   # 2026-12-24 01:17Z applicant: "Do not keep applying to same companies over and over again.
 # These are new jobs" -> at most 2 roles per company (applied + listed, all time); was 10 since 2026-12-19. Companies never applied to come first.
+# 2026-12-28: a listed role counts toward that limit only while it can still reach the applicant: posted (date in its note, else the day the row was added) within
+# LISTED_DAYS (9; the applicant's files show 8 days), or on the newest auto page. 1,313 of the 1,487 listed, never-applied rows were weeks old and on no list any more,
+# yet they blocked fresh roles at their companies. Applications always count, all time: a company still never gets more than LIMIT_PER_COMPANY of them.
+LISTED_DAYS = float(os.environ.get("GATES_LISTED_DAYS") or 9); _LISTED = {}
+def still_listed(x):
+    if not (x.get("added") or x.get("note")): return True   # a role the calling sweep kept in this run, or an old hand-made queue entry
+    k = x.get("id") or (x.get("company"), x.get("title"), x.get("url"))
+    if k in _LISTED: return _LISTED[k]
+    import glob, time as _t, rows as _R
+    if "page" not in _LISTED:
+        pg = sorted(glob.glob(os.path.join(_R.SC, "clickrun_queue_*.json")), key=os.path.getmtime)[-1:]
+        try: _LISTED["page"] = {(key(y.get("company")), (y.get("title") or "").strip().lower()) for y in json.load(open(pg[0]))} if pg else set()
+        except Exception: _LISTED["page"] = set()
+    n = x.get("note") or ""; d = next((m.group(1) for m in (re.search(rx, n) for rx, _ in _R._POSTED) if m), None) or (x.get("added") or "")[:10]
+    if len(d) == 7: d += "-01"
+    _LISTED[k] = not d or d >= _t.strftime("%Y-%m-%d", _t.gmtime(_t.time() - LISTED_DAYS * 86400)) or (key(x.get("company")), (x.get("title") or "").strip().lower()) in _LISTED["page"]
+    return _LISTED[k]
 QUEUED = os.path.join(HERE, "queued.json")
 NO_LIMIT = {"nvidia", "openai", "anthropic", "xai", "meta"}   # applicant 2026-11-22: frontier labs / NVIDIA have no cap (frontier labs: finance roles only)
 
@@ -22,7 +39,7 @@ def norm(s):
     # 2026-12-03: fold accents before dropping non-ASCII ("ŌURA" is Oura, "Schrödinger" is Schrodinger); it used to become "ura"
     s = unicodedata.normalize("NFKD", urllib.parse.unquote(s or "")).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]", "", s.lower())
-ALIAS = {"citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
+ALIAS = {"fin": "intercom", "citigroup": "citi", "citibank": "citi",   # 2026-12-22 (builtin lane): Built In lists Citi roles under both names
          "clearwateranalyticscwan": "clearwateranalytics", "cwan": "clearwateranalytics",   # 2026-12-23 (dice lane): the ledger holds Clearwater under two names
          # 2026-12-24: job-board slugs whose company sits in the ledger under the plain name (harvest.py gates Ashby / Lever /
          # Greenhouse rows by board slug): only pairs checked by hand against the ledger names (StubHub = interviewing, Fanatics = never)
@@ -277,13 +294,13 @@ def allow(company, title, url="", extra=()):
     if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
     # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
     # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
-    _live0 = [x for x in q if not x.get("dropped")]
+    _live0 = [x for x in q if not x.get("dropped") and still_listed(x)]
     _n0 = max(len(set(p["roles"])), int(p["count"] or 0))
     if _n0 + len(_live0) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n0} applied + {len(_live0)} listed; {LIMIT_PER_COMPANY} per company)"
     if os.environ.get("GATES_NO_CAP"):
         # 2026-12-19 (builtin lane): the no-cap mode still keeps the applicant's 10-per-company limit (applicant 2026-12: "10 applications
         # per company per 45 days", applied + listed); the ledger count covers confirmations whose role title was not parsed
-        _live = [x for x in q if not x.get("dropped")]
+        _live = [x for x in q if not x.get("dropped") and still_listed(x)]
         _n = max(len(set(p["roles"])), int(p["count"] or 0))
         if _n + len(_live) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n} applied + {len(_live)} listed; {LIMIT_PER_COMPANY} per company)"
         return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"

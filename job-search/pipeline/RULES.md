@@ -2179,3 +2179,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   career sites (ORC_CC=1, ORC_UNLEVELED=1): 15 kept, 0 fit. Himalayas answers 429 after a few pages even at a 15 s gap.
   jobs.gem.com shows an error page (503). hatz.ai shows a browser check to scripts: Apply Myself. Dayforce forms carry
   reCAPTCHA. UKG job pages hold the posting as JSON in CandidateOpportunityDetail(...).
+
+- 2026-12-28 ~11:50Z (own fix): the limit of 2 per company is about APPLICATIONS (applicant: "Do not keep applying to same companies over
+  and over again"). Counting listed, never-applied roles was an addition of mine, and 1,313 of the 1,487 of them were weeks old and on no
+  list any more. gates.still_listed(): a listed role takes a slot only when it was posted (note date, else the day the row was added) in the
+  last 9 days (GATES_LISTED_DAYS) or is on the newest auto page. Applications count all time, unchanged. gh_skip.py uses the same test, so
+  23 Greenhouse boards came back into the rotation. "fin" is an alias of "intercom" in gates.ALIAS (one company, two boards).

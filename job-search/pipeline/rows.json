@@ -82666,5 +82666,29 @@
   "id": "757658015ce5",
   "added": "2026-12-28T11:28:01Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Fieldguide",
+  "title": "Senior or Staff Software Engineer, Agents (Financial Audit)",
+  "url": "https://jobs.ashbyhq.com/fieldguide/6daae127-98b8-47fe-be58-baddbd373c49",
+  "apply_url": "https://jobs.ashbyhq.com/fieldguide/6daae127-98b8-47fe-be58-baddbd373c49/application",
+  "note": "Posted 2026-12-24 (ashby); Hybrid, San Francisco, CA; $220,000 - $300,000. Builds AI agents for financial audit; audit and advisory automation company backed by Goldman Sachs Alternatives. Published 2026-12-24. San Francisco hybrid. Source: freed by the listed-role fix 12-28.",
+  "id": "13ec4b9d786a",
+  "added": "2026-12-28T11:49:50Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Bosch Group",
+  "title": "Staff Engineer \u2013 Agentic AI Enterprise Platform",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168809989-staff-engineer-agentic-ai-enterprise-platform",
+  "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168809989-staff-engineer-agentic-ai-enterprise-platform",
+  "note": "Posted 2026-12-23 (smartrecruiters); Sunnyvale, CA; $195,000 - $220,000. Architects Bosch's platform for building, deploying and running AI agents; 7+ years; distributed systems, Kubernetes, AWS / Azure / Google Cloud. Office days not stated. SmartRecruiters form (human check), so the applicant sends it. Distinguished Architect resume. Source: freed by the listed-role fix 12-28.",
+  "id": "0cf5586284f1",
+  "added": "2026-12-28T11:49:50Z",
+  "sent": []
  }
 ]

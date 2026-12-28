@@ -12,7 +12,7 @@ def skip_boards(boards):
         for u in (x.get("url"), x.get("apply_url")):
             m = re.search(r"greenhouse\.io/(?:embed/job_(?:app|board)[^#]*?[?&]for=)?([A-Za-z0-9_-]+)", u or "")
             if m and m.group(1).lower() not in ("embed", "v1"): names[m.group(1).lower()].add(x.get("company") or "")
-        if not x.get("dropped") and not R.applied(x): live[g.key(x.get("company") or "")] += 1
+        if not x.get("dropped") and not R.applied(x) and g.still_listed(x): live[g.key(x.get("company") or "")] += 1
     out = {}
     for b in boards:
         for n in [b] + sorted(n for n in names.get(b.lower(), ()) if n):
