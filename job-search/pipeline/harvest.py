@@ -330,6 +330,11 @@ def _gh_checkpoint(_jobs):
         save_block("gh_last", {"t": time.time()})
         print(f"  greenhouse checkpoint: {len(_rd)} boards read, {sum(1 for j in _jobs if j.get('ats') == 'greenhouse')} postings saved", flush=True)
     except Exception as _e: print("  greenhouse checkpoint failed:", repr(_e)[:200], flush=True)
+def _only_checkpoint(_jobs):   # 2026-12-28: a named-board run (HARVEST_ONLY) ran into its time limit after ~95 of 118 boards and kept nothing: it now saves every 10 boards too
+    try:
+        _p = os.path.join(OUTD, f"only_{tag}_raw.json"); json.dump(_jobs, open(_p + ".tmp", "w")); os.replace(_p + ".tmp", _p)
+        json.dump(sorted(GH_READ), open(os.path.join(OUTD, f"only_{tag}_read.json"), "w")); print(f"  named boards: {len(GH_READ)} read, {len(_jobs)} postings saved", flush=True)
+    except Exception as _e: print("  named-board checkpoint failed:", repr(_e)[:200], flush=True)
 for a in ([] if FROM else ATS):
     _order = B.get(a, [])
     if a == "greenhouse" and GH_PRI: _ps = set(GH_PRI); _order = GH_PRI + [x for x in _order if x not in _ps]   # priority boards first (see GH_PRI)
@@ -337,7 +342,8 @@ for a in ([] if FROM else ATS):
     with cf.ThreadPoolExecutor(WORKERS[a]) as ex:
         for _k, res in enumerate(ex.map(FN[a], _order), 1):
             jobs.extend(res)
-            if a == "greenhouse" and _k % 10 == 0: _gh_checkpoint(jobs)   # 2026-12-20: progress survives a container restart
+            if a == "greenhouse" and _k % 10 == 0: (_only_checkpoint if os.environ.get("HARVEST_ONLY") else _gh_checkpoint)(jobs)   # 2026-12-20: progress survives a container restart
+    if a == "greenhouse" and os.environ.get("HARVEST_ONLY"): _only_checkpoint(jobs)
     if a == "greenhouse" and GH_PRI:
         _pr = sum(1 for x in GH_PRI if x in GH_READ)
         save_block("gh_pri_next", {"i": (GH_PRI_I + _pr) % len(GH_PRI_ALL), "read": _pr, "of": len(GH_PRI_ALL), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})

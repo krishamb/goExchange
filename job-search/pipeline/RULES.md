@@ -2335,3 +2335,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (self-employed), direct reports, work link (GitHub), location + relocation, other interviews (no hard deadlines), early-stage work,
   prioritizing, a product launched end to end (Yahoo Finance to AWS, then Hyperion's platform), university. Stories about conflict, failure or
   letting someone go are the applicant's: no such story is on file. Tests: scratchpad filler/list.js, bands.js, bands.py, corpus.js.
+- 2026-12-28 ~20:40Z (new sources, robots.txt read the same day):
+  - **www.kariaa.com -> `kariaa.py <tag> [days=7] [lead|staff|all]`**: ~520,000 open postings taken from the employers' own sites, 32 maps with a lastmod per posting. Open to Claude's agents except /api/, /admin,
+    /profile, /scouts, /datahouse/..., /my-kariaa, /hr-management, /org-invite, /reset-password, /oauth, /go/. The Apply link is a /go/ address: never open it; the page names the employer's host, look the posting up
+    on the employer's own board (boards.json, web search). Never use its sign-in or "Kariaa applies for you". Good against the Greenhouse API refusals.
+  - standout.work (ClaudeBot group: closes /admin/, /api/, /internal/, /account/, /me, /chat/, /call/, /schedule/), fintechjobs.app, www.usaremotejobs.app, www.remoteitjobs.app, www.timoscout.com (all open): dated
+    sitemaps, JobPosting data on each page; their dates can be re-post dates. Read once on 2026-12-28 (285 + 121 postings opened: 1 new fit, Consilio). Low yield: at most every second day.
+  - A named-board run (HARVEST_ONLY) now saves every 10 boards (`only_<tag>_raw.json`, `only_<tag>_read.json`); gh_round.sh gives it 16 s per board instead of a fixed 20 minutes (118 boards were lost at 20:32Z).
+  - gates.py ALIAS joins split names: triumph-arcade / Triumph Labs, inworld-ai / Inworld, Duck Creek / Duck Creek Technologies.
