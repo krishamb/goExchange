@@ -48,11 +48,36 @@ import urllib.parse
 # Keep this comment OFF the ENG line: builtin / feeds / getro / yc / li / sr / oracle / workday / dice / company_list copy the line with
 # r"^ENG = re\.compile\(.*\)$", which needs the line to end with ")" (a trailing comment broke all of them at 07:41Z, dice lane 2026-12-13a).
 ENG = re.compile(r"engineer|engineering|software|platform|infrastructure|\bdata\b|\bai\b|\bml\b|machine learning|architect|\btechnology\b|\btechnical\b|developer|backend|back-end|full[- ]?stack|\bsystems\b|\bcto\b|chief technology|forward deployed|\btech lead|\bproduct (manager|management|lead|leader|director|executive)\b|\bhead of product\b|\bchief product\b|\bcpo\b|\b(vp|svp|evp|vice president|director|sr\.? director|senior director)\W{1,4}(of )?product\b(?!\s+(marketing|design|operations|ops|support|analytics))", re.I)
-LEVEL = re.compile(r"\b(cto|chief|avp|vp|svp|vice president|head of|director|manager|mgr|principal|staff|senior|sr\.?|lead|leader|architect|distinguished|fellow|cpo|mts)\b", re.I)   # 2026-12-28: + avp (The Hartford's "AVP, Software Engineering"; the VP pay floor in gates.py covers AVP too); 2026-12-22: + leader ("Engineering, Architecture & Intelligent Automation Leader", Underscore Marketing); 2026-12-10: "Mgr, Software Engineer" (NetApp, Dice lane)
-NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|counsel|intern\b|internship|junior|associate|founding|vc[- ]backed startups|civil engineer\w*|co-?founder|(?<!smart )(?<!smart-)contract(?!\w* (?:orchestration|management|lifecycle|intelligence|platform|analytics|review)\b)\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|business development|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))|^(?:(?! - )[^,–—(|:/])*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)|^(?!(?:(?! - )[^,–—(|:/])*?\b(?:engineer\w*|engineering|software|developer|product (?:manager|management|lead|leader|director)|head of (?:engineering|product)|cto|chief (?:technology|product) officer|technical staff|mts|full[- ]?stack|back[- ]?end)\b).*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)", re.I)
+LEVEL = re.compile(r"\b(cto|chief|avp|vp|svp|vice president|head of|director|manager|mgr|principal|staff|senior|sr\.?|lead|leader|architect|distinguished|fellow|cpo|mts|founding)\b", re.I)   # 2026-12-28: + avp (The Hartford's "AVP, Software Engineering"; the VP pay floor in gates.py covers AVP too); 2026-12-22: + leader ("Engineering, Architecture & Intelligent Automation Leader", Underscore Marketing); 2026-12-10: "Mgr, Software Engineer" (NetApp, Dice lane)
+NO = re.compile(r"\b(sales|pre-?sales|account (executive|manager|director)|solutions? (engineer|consultant|architect)\w*|customer (success|support|experience|engineer)\w*|technical success|\batlassian\b|\bjira\b|support engineer|technical support|product (owner|marketing|design)|design\w*|security|devsecops|devops|sre\b|site reliability|reliability|\bqa\b|quality|\btest\w*|front[- ]?end|\bios\b|android|mobile|hardware|firmware|\bembedded\b|\bsensors?\b|perception|\bslam\b|\bvio\b|3d reconstruction|calibration|mechanical|electrical|manufactur\w*|supplier|industriali[sz]ation|fpga|\bphy\b|\bddr\d?\b|serdes|signal integrity|\bnoc\b|micro-?architect\w*|oracle fusion|\berp\b|netsuite|\bsled\b|\bfederal\b|\bmid[- ]?level\b|\bmid to senior\b|\basic\b|\bsoc\b|silicon|\bchip|\brtl\b|verification|analog|physical design|\brf\b|research\w*|recruit\w*|talent|counsel|intern\b|internship|junior|associate|vc[- ]backed startups|civil engineer\w*|co-?founder|(?<!smart )(?<!smart-)contract(?!\w* (?:orchestration|management|lifecycle|intelligence|platform|analytics|review)\b)\w*|clearance|ts/sci|polygraph|field|implementation|professional services|technical writer|communications manager|teacher|tutor|medical|clinical (?:research|trial|operations|specialist|lab|nurse|pharmac\w*|scientist|coordinator|director|engineer\b)|nurse|pharma\w*|supply chain|finance\b|financial planning|business development|operations\b|people|hr\b|human resources|program manager|project manager|scrum|delivery manager|controls engineer|robotic controls|equipment engineer\w*|flight software|avionics|business systems|workplace platform\w*|aerodynamic\w*|propulsion|\bsolar\b|product experience|machine control\w*|motion control\w*|optical|laser|fiber|amplifier|photonic\w*|power\b|data center|site development|planner|data scientist|scientist|data science(?!\s+(platform|infra\w*|tool\w*))|developer advocate|developer relations|devrel|advocate|evangelist|community manager|(?:sales|revenue|customer|partner|field|go[- ]to[- ]market|gtm|marketing|seller|learning|technical|ai) enablement|engagement manager|consultant|asset management|cooling|safety|r&d|optics|mechatronics|controls\b|analyst|detection|incident response|\bcpu\b|\bgpu (design|architect)|master data|\bepic\b|robotics engineer|deployments\b|network (access|security|engineer\w*|architect\w*|operations|administrat\w*)|\bnac\b|wireless|enterprise connectivity|telecom\w*|\bsap\b|program management|program lead\w*|analytics engineer\w*|rtl2gds|\bae\b|applications? engineer\w*|server farm|sysadmin|system administrator|systems administrator|unified communications|quantum|production engineer\w*|product architect|\bgtm\b|go[- ]to[- ]market|revops|revenue operations|sales ?ops|salesforce (admin\w*|developer|architect))|^(?:(?! - )[^,–—(|:/])*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)|^(?!(?:(?! - )[^,–—(|:/])*?\b(?:engineer\w*|engineering|software|developer|product (?:manager|management|lead|leader|director)|head of (?:engineering|product)|cto|chief (?:technology|product) officer|technical staff|mts|full[- ]?stack|back[- ]?end)\b).*?\b(?:marketing|legal|partnerships?|creative|advertising|accounting|risk\b|compliance|governance|payroll|partner\b)", re.I)
 
 _DS = re.compile(r"\bdata scien(?:ce|tists?)\b", re.I)
 _DS_LEAD = re.compile(r"\b(?:director|head|vp|vice president|chief|svp|evp)\b", re.I)
+# 2026-12-28 (applicant: "Look for every senior Roles and do not leave even one", "Finance->Crypto->AI"): these words of NO only name a team, a field or a neighbouring function
+# ("Head of Infrastructure & Security", "Implementation Engineer", "Engineering Manager, Finance", "Associate Director ..."). A title that NO drops for nothing but soft words runs through the
+# rest of the screen and is saved apart in <tag>_soft.json (printed as "soft:"), to be judged by hand; before that date such titles vanished without a trace.
+SOFTW = (r"finance\b", r"financial planning", r"asset management", r"operations\b", "associate", "implementation", "security", "devops", "devsecops", r"sre\b", "site reliability", "reliability", "quality", "people", "talent", r"hr\b", "human resources",
+         r"business systems", r"workplace platform\w*", "medical", r"pharma\w*", "supply chain", "supplier", r"manufactur\w*", "field", "detection", "analyst", r"\berp\b", "netsuite", "oracle fusion", r"\bsap\b", "master data", r"\bepic\b",
+         r"production engineer\w*", "product architect", r"deployments\b", r"solutions? (engineer|consultant|architect)\w*", r"customer (success|support|experience|engineer)\w*", r"design\w*", r"research\w*", r"power\b", "data center", r"telecom\w*",
+         "quantum", "incident response", "engagement manager", "consultant", "program manager", "program management", r"program lead\w*", "delivery manager", "mobile", r"analytics engineer\w*", "safety", "r&d", "product experience", r"\bgtm\b", "go[- ]to[- ]market",
+         "revops", "revenue operations", r"network (access|security|engineer\w*|architect\w*|operations|administrat\w*)")
+def _no_words(rx):
+    """The alternatives of NO's first, plain word group (the conditional marketing / legal / risk groups after it are left out)."""
+    p = rx.pattern; out, d, c, i, br = [], 0, "", 3, False
+    while i < len(p):
+        ch = p[i]
+        if ch == "\\": c += p[i:i + 2]; i += 2; continue
+        if br: br = ch != "]"
+        elif ch == "[": br = True
+        elif ch == "(": d += 1
+        elif ch == ")":
+            if d == 0: out.append(c); return out
+            d -= 1
+        elif ch == "|" and d == 0: out.append(c); c = ""; i += 1; continue
+        c += ch; i += 1
+    return out
+_W = _no_words(NO); assert len(_W) > 120 and not [w for w in SOFTW if w not in _W], [w for w in SOFTW if w not in _W]
+NO_HARD = re.compile(r"\b(" + "|".join(w for w in _W if w not in SOFTW) + ")", re.I); SOFT = []
 def NO_hit(t):
     """NO.search(t), except data-science LEADERSHIP titles (RULES 2026-12-21: Director / Head / VP / Chief of Data Science count;
     data-science ICs stay out). Added 2026-12-23 after the ashlev lane found Calm and SoundCloud Director, Data Science roles the
@@ -238,10 +263,10 @@ def greenhouse(slug):
 
 # 2026-12-03 applicant ("Go crazy and Aggressive ... I want to hit the number 100 Today"): HARVEST_UNLEVELED=1 also keeps
 # unleveled engineering titles ("Software Engineer, Infrastructure") when the posting itself shows seniority: stated pay
-# maximum >= $200K, or 6+ years of experience asked. Junior, founding, MTS and co-founder titles stay out; rows carry
+# maximum >= $200K, or 6+ years of experience asked. Junior and co-founder titles stay out; rows carry
 # "unleveled": true and are reviewed by hand before they are routed.
 UNLEV = bool(os.environ.get("HARVEST_UNLEVELED"))
-JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern(?:s|ships?)?|apprentice\w*|associate|trainee|student|founding|co-?founder|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
+JUNIOR = re.compile(r"\b(junior|jr\.?|new grad\w*|graduate|entry|early[- ]career|intern(?:s|ships?)?|apprentice\w*|associate|trainee|student|co-?founder|i|ii|1|2|l[1-3]|e[1-4]|level [12])\b", re.I)
 YRS = re.compile(r"(\d{1,2})\s*\+?\s*(?:(?:-|\u2013|to)\s*\d{1,2}\s*\+?\s*)?years?(?:\s+of)?(?:(?:\s+[\w/&.-]+){0,6}?\s+(?:experience|exp\b)|\s+(?:of\s+)?(?:building|leading|managing|developing|designing|shipping|working|writing|delivering|in|with|as|at|on)\b)", re.I)   # 2026-12-18: "5+ years building integrations" counts (funded lane)
 def senior_signal(j):
     pm = pay_max(j.get("pay"))
@@ -250,7 +275,7 @@ def senior_signal(j):
     return bool(ys) and max(ys) >= 6
 # 2026-12-10 applicant ("Aggressively keep applying all SF Roles, Senior Roles"): HARVEST_UNLEV_BAY=<pay> (with HARVEST_UNLEVELED=1)
 # also keeps an unleveled engineering title in the SF Bay Area when its stated pay maximum is at least <pay> (180000 = the
-# applicant's pay floor) or it asks for 5+ years. Junior / founding / MTS titles stay out; rows carry "unleveled": true.
+# applicant's pay floor) or it asks for 5+ years. Junior titles stay out; rows carry "unleveled": true.
 UNLEV_BAY = float(os.environ.get("HARVEST_UNLEV_BAY") or 0)
 def bay_signal(j):
     if not UNLEV_BAY: return False
@@ -377,7 +402,9 @@ for j in jobs:
     if not j["ts"] or j["ts"] < (min(CUT, CUT_DAY) if j["ts"] % 86400 == 0 or os.environ.get("HARVEST_FROM") else CUT): W("older than window"); continue   # HARVEST_FROM: other sites' dates, day by day
     if j["ts"] < OLD_CUT.get(j["ats"], 0) and not os.environ.get("HARVEST_ALL") and j["board"].lower() not in ADDED.get(j["ats"], set()): W("screened by the old pipeline"); continue
     t = j["title"]
-    if not ENG.search(t) or NO_hit(t): W("title"); continue
+    if not ENG.search(t): W("title"); continue
+    _soft = NO_hit(t)
+    if _soft and (NO_HARD.search(t) or not (LEVEL.search(t) or senior_signal(j))): W("title"); continue
     if not pay_max(j.get("pay")):   # 2026-12-28: pay stated only in the text
         _jp = jd_pay(j.get("jd"))
         if _jp: j["pay"] = _jp; j["pay_src"] = "text"
@@ -422,8 +449,10 @@ for j in jobs:
     if k in seen: W("duplicate"); continue
     seen.add(k); j["posted_iso"] = iso(j["ts"]); j["why_loc"] = lw
     if unlev: j["unleveled"] = True
+    if _soft: j["soft"] = True; SOFT.append(j); W("title: soft words only (kept apart)"); continue
     keep.append(j)
 keep.sort(key=lambda j: -j["ts"])
 out = os.path.join(OUTD, f"{tag}.json"); json.dump(keep, open(out, "w"), indent=0)
 print(f"harvest {tag}: ats {ATS} | boards { {a: len(B.get(a, [])) for a in ATS} } | postings {len(jobs)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
+SOFT.sort(key=lambda j: -j["ts"]); json.dump(SOFT, open(os.path.join(OUTD, f"{tag}_soft.json"), "w"), indent=0)
 for j in keep: print(f"  {j['posted_iso']} | {j['ats']:10} | {j['company'][:24]:24} | {j['title'][:60]:60} | {' / '.join(x for x in j['locs'] if x)[:40]:40} | {j['pay'][:28]:28} | {j['url']}")

@@ -22,7 +22,8 @@ class Stop(Exception): pass
 def get(u):
     time.sleep(GAP)
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}), timeout=40) as r: return r.read().decode("utf-8", "replace")
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9", "Accept-Encoding": "gzip", "Accept": "*/*"}), timeout=40) as r:   # since 2026-12-28 the site answers 404 to /jobs/sitemap when no Accept header is sent (the 18:17Z daily read was empty)
+            b = r.read(); import gzip; return (gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             d = json.load(open(BLK)); d[HOST] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "note": "yc_map.py"}
@@ -35,7 +36,9 @@ for _t in filter(None, os.environ.get("YCM_SKIP", "").split(",")):   # pages ope
 def save(): [(json.dump(o, open(p + ".tmp", "w")), os.replace(p + ".tmp", p)) for o, p in ((list(raw.values()), rp), (sorted(done), dp))]
 stop, st = "no refusal", {"opened": 0, "gone": 0}
 try:
-    if not os.path.exists(mp): open(mp, "w").write(get(f"https://{HOST}/jobs/sitemap") or "")
+    if not os.path.exists(mp) or not os.path.getsize(mp):
+        _m = get(f"https://{HOST}/jobs/sitemap") or ""; open(mp, "w").write(_m)
+        if "<loc>" not in _m: print("EMPTY MAP: the list of jobs did not load"); sys.exit(1)
     L = []
     for m in re.finditer(r"<url>(.*?)</url>", open(mp).read(), re.S):
         k = re.search(r"<loc>https://www\.ycombinator\.com(/companies/([^/<]+)/jobs/([A-Za-z0-9_]+)-([^<]+))</loc>", m.group(1)); d = re.search(r"<lastmod>([^<]{10})", m.group(1))

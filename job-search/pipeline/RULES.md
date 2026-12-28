@@ -44,7 +44,10 @@ here, in the repository, and are committed after each change. Personal data neve
   QA, front-end, mobile, hardware / firmware / manufacturing, research / scientist (applied, research or data scientist;
   harvest.py drops any title with "scientist" since 2026-12-01, and "data science" titles since 2026-12-02 unless the
   title is a data science platform / infrastructure / tooling role).
-- Excluded titles: unleveled ("Software Engineer"), founding, MTS, co-founder.
+- Excluded titles: unleveled ("Software Engineer") unless the posting shows seniority or pay (rule below), co-founder.
+  **Founding titles are IN** (applicant 2026-10-19 10:40 PM PT, commit 7eeac68f: "Also include Senior Staff and Distinguished Engineer roles,
+  Founding Engineer AI, Founding Engineer"), MTS too (2026-12-13). This line wrongly listed "founding, MTS" as excluded from 2026-11-28 to
+  2026-12-28 (my own digest, not the applicant's words), so the sweeps dropped founding engineers for a month.
   Also any explicit junior level in the title: I / II / III / IV, L1-L4, "Engineer 2" (applicant 2026-10-16: "Do not apply to
   Senior Data Engineer II ... Apply to Level 5 and above"; tools/apply.py JUNIOR_LEVEL skips them, so screen them out first).
 - Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), consulting
@@ -196,7 +199,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   HARVEST_ALL=1, IC and leadership paths) widened to 60 days like Ashby / Lever. Greenhouse re-screens of a saved raw file
   (HARVEST_FROM) cost no requests; the every-other-hour Greenhouse clock still applies to live sweeps.
 - Unleveled engineering titles: `HARVEST_UNLEVELED=1` keeps titles with no level word when the posting shows seniority
-  (stated pay maximum >= $200K, or 6+ years of experience asked); junior / I / II / new grad / associate / founding / MTS /
+  (stated pay maximum >= $200K, or 6+ years of experience asked); junior / I / II / new grad / associate /
   co-founder titles stay out. Rows carry "unleveled": true. At most ONE unleveled role per company (record the others as
   dropped "second unleveled role at this company"), reviewed by hand like every Click Run batch (IT, hardware, marketing,
   devrel, SRE / tools, science, language requirements and East-Coast-only remote dropped).
@@ -2343,3 +2346,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     sitemaps, JobPosting data on each page; their dates can be re-post dates. Read once on 2026-12-28 (285 + 121 postings opened: 1 new fit, Consilio). Low yield: at most every second day.
   - A named-board run (HARVEST_ONLY) now saves every 10 boards (`only_<tag>_raw.json`, `only_<tag>_read.json`); gh_round.sh gives it 16 s per board instead of a fixed 20 minutes (118 boards were lost at 20:32Z).
   - gates.py ALIAS joins split names: triumph-arcade / Triumph Labs, inworld-ai / Inworld, Duck Creek / Duck Creek Technologies.
+- 2026-12-28 ~21:50Z (title-rule check against the applicant's own words):
+  - harvest.py: `founding` out of NO and JUNIOR, into LEVEL (all readers copy these lines). Same in harvest_teamwords.py.
+  - Titles that NO drops only for a soft word (security, implementation, operations, finance, associate, quality, people, supply chain ... = SOFTW in
+    harvest.py) now run through the whole screen and land in `harvest/<tag>_soft.json` (log lines "soft:"): look through them by hand. First pass over
+    26,281 saved postings since Dec 21: 104 soft roles, 4 worth adding (Pactfi Head of Infrastructure & Security, Posh AI Implementation Engineer;
+    with the founding titles Sourcerer and Avartha).
+  - yc_map.py: ycombinator.com answers 404 to /jobs/sitemap when no Accept header is sent (the 18:17Z daily read was empty without a word);
+    it now sends one and prints "EMPTY MAP" when the list does not load.
+  - Aliases: "Walmart - Internal" = Walmart, "Coupang Internal" = Coupang.

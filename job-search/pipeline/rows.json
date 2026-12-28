@@ -83096,5 +83096,77 @@
   "id": "bdb8521783bc",
   "added": "2026-12-28T20:21:24Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sourcerer",
+  "title": "Founding Engineer, Agent Payments",
+  "url": "https://jobs.ashbyhq.com/sourcerer/98f3be9f-cb1d-4d2d-9dae-caae3957763c",
+  "apply_url": "https://jobs.ashbyhq.com/sourcerer/98f3be9f-cb1d-4d2d-9dae-caae3957763c/application",
+  "note": "Posted 2026-12-24 (ashby); OnSite, San Francisco; $160K - $210K + equity. First engineer for payments made by AI agents: ledger, purchase authority, partner payouts, reconciliation. 4+ years, money-moving software. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
+  "id": "ab1b8ea6894f",
+  "added": "2026-12-28T21:39:48Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Avartha",
+  "title": "Founding Frontier Engineer",
+  "url": "https://jobs.ashbyhq.com/avartha/b784975e-1559-4cf7-8d8b-e83155a48dde",
+  "apply_url": "https://jobs.ashbyhq.com/avartha/b784975e-1559-4cf7-8d8b-e83155a48dde/application",
+  "note": "Posted 2026-12-23 (ashby); OnSite, SF Bay Area; pay not stated. Agent harness, SDKs, simulation and evaluation for real-time AI agents; about a quarter of the time with customers. $7M round led by Air Street Capital. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
+  "id": "bc2d7cd4dc5c",
+  "added": "2026-12-28T21:39:48Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Pactfi",
+  "title": "Head of Infrastructure & Security",
+  "url": "https://jobs.ashbyhq.com/pactfi/b3c2ec01-4518-4f15-b5ca-c75766acbea8",
+  "apply_url": "https://jobs.ashbyhq.com/pactfi/b3c2ec01-4518-4f15-b5ca-c75766acbea8/application",
+  "note": "Posted 2026-12-22 (ashby); Hybrid, New York, NY; $260K - $300K. First head of production, infrastructure, security and compliance at a private-credit platform (AWS, SOC 2, SLAs); asks for a SOC 2 Type II audit owned before. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
+  "id": "23960721fc1e",
+  "added": "2026-12-28T21:39:48Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Posh AI",
+  "title": "Implementation Engineer",
+  "url": "https://jobs.ashbyhq.com/posh-ai/855f9428-7125-4f4b-af2b-b782fcf91573",
+  "apply_url": "https://jobs.ashbyhq.com/posh-ai/855f9428-7125-4f4b-af2b-b782fcf91573/application",
+  "note": "Posted 2026-12-28 (ashby); Remote, Remote; $185K - $215K + equity. Builds and ships conversational-AI integrations at banks and credit unions, technical lead with the client (forward-deployed style); 5-10 years, Python / Node.js. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
+  "id": "d8fa0a9899f8",
+  "added": "2026-12-28T21:39:48Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Exin Therapeutics",
+  "title": "Founding Engineer, AI Agents & Experimental Infrastructure",
+  "url": "https://www.ycombinator.com/companies/exin-therapeutics/jobs/5qzm4GI-founding-engineer-ai-agents-experimental-infrastructure",
+  "apply_url": "https://www.ycombinator.com/companies/exin-therapeutics/jobs/5qzm4GI-founding-engineer-ai-agents-experimental-infrastructure",
+  "note": "Posted 2026-12-21 (yc); San Francisco; $150K - $200K + equity. Owns the whole software stack and the AI agents that run lab experiments; works with the two founders, path to CTO, hires the engineers. Y Combinator W25. Needs your Y Combinator sign-in. Source: Y Combinator founding roles 2026-12-28 21:45Z.",
+  "id": "eba3eff9478b",
+  "added": "2026-12-28T21:41:33Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Swarmageddon",
+  "title": "Founding Member of Technical Staff",
+  "url": "https://www.ycombinator.com/companies/swarmageddon/jobs/rlqUq0p-founding-member-of-technical-staff",
+  "apply_url": "https://www.ycombinator.com/companies/swarmageddon/jobs/rlqUq0p-founding-member-of-technical-staff",
+  "note": "Posted 2026-12-21 (yc); San Francisco; $150K - $300K + equity. One-line posting from a new Y Combinator company (F26) working on swarms of agents. Needs your Y Combinator sign-in. Source: Y Combinator founding roles 2026-12-28 21:45Z.",
+  "id": "dbc96fdf5908",
+  "added": "2026-12-28T21:41:33Z",
+  "sent": []
  }
 ]
