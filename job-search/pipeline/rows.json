@@ -82605,5 +82605,29 @@
   "id": "5ad27aae3ed2",
   "added": "2026-12-28T10:22:36Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "TD Bank",
+  "title": "Head - Commercial Lending Technology",
+  "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Head---Commercial-Lending-Technology_R_1528418",
+  "apply_url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Head---Commercial-Lending-Technology_R_1528418",
+  "note": "Posted 2026-12-21 (workday); Mount Laurel, NJ; $200,000 - $280,000. Leads engineering, architecture, delivery and support for the bank's commercial lending platforms; modernization, AI and automation; 10-15+ years of technology leadership. Office days are not stated in the text read so far. Source: Teal -> Workday 12-28.",
+  "id": "098dbd482bd5",
+  "added": "2026-12-28T10:35:17Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Circles",
+  "title": "Staff Software Engineer (CXOS)",
+  "url": "https://circles.wd103.myworkdayjobs.com/Circles/job/United-States-of-America/Principal-Architect--CXOS-_R-100382",
+  "apply_url": "https://circles.wd103.myworkdayjobs.com/Circles/job/United-States-of-America/Principal-Architect--CXOS-_R-100382",
+  "note": "Posted 2026-12-21 (workday); United States; pay not stated. Architecture lead for Circles' telecom SaaS platform (the link still says Principal Architect); 8+ years, 5+ as principal or senior architect; Java / Spring Boot or Go; microservices, DDD. Location is the United States; pay not stated. Source: Teal -> Workday 12-28.",
+  "id": "79f155f9374d",
+  "added": "2026-12-28T10:35:17Z",
+  "sent": []
  }
 ]
