@@ -57,6 +57,8 @@ try:
             seen.add(p[-1]); st["title"] += 1; j = (get(f"https://{s.netloc}/wday/cxs/{k}/{t['site']}/job/" + u.split("/job/", 1)[1], True) or {}); i = j.get("jobPostingInfo") or {}
             if not i: continue
             st["read"] += 1; jd = txt(i.get("jobDescription")); m = PAY.search(jd); locs = [l for l in [i.get("location")] + (i.get("additionalLocations") or []) if l]; rt = i.get("remoteType") or ""; day = i.get("startDate") or d[:10]
+            po = re.search(r"(\d+)\+?\s+Days?\s+Ago", i.get("postedOn") or "")   # "Posted 17 Days Ago" beats a refreshed start date
+            if po: day = min(day or "9", time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600 - int(po[1]) * 86400)))
             raw[u] = dict(ats="workday", board=co, company=((j.get("hiringOrganization") or {}).get("name") or co) if t.get("src") else co, title=i.get("title") or ti, url=i.get("externalUrl") or u, ts=calendar.timegm(time.strptime(day[:10], "%Y-%m-%d")) + 43200 if day else None, locs=locs, remote=bool(re.search(r"remote|virtual|telecommut", rt + " " + " ".join(locs), re.I)), wp=rt, emp=i.get("timeType") or "", pay=m.group(0) if m else "", jd=jd, lastmod=d)
             print(f"  + {day} | {co[:26]} | {raw[u]['title'][:70]} | {'; '.join(locs)[:50]} | {rt} | {raw[u]['pay']}", flush=True)
         amap[k] = [len(U), n]; done.add(k)

@@ -48,19 +48,12 @@ import ssl as _ssl, urllib.request as _ureq, html as _html
 _REM_LOC = re.compile(r"remote|virtual|telecommut|telework|work (from|at) home|home[- ]?based|\bwfh\b|^\s*home\s*[-:]\s*(united states|usa?\b|u\.s\.)", re.I)   # 'Home-United States' (Flexera Oct 22) and '<State> - Home Teleworkers' (CSAA Oct 23) are remote locations
 _STATE_ONLY = re.compile(r"\b(alabama|alaska|arizona|arkansas|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b|\b(AL|AK|AZ|AR|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b", re.I)
 _JD_REMOTE = re.compile(r"(?<!not )(?<!n't )\b(eligible to be (performed|worked|done) remotely|(this|the) (position|role|job) (is|can be) (performed |worked |done )?(fully[- ]|100% )?remote(ly)?\b|this is an? (fully[- ]|100% )?remote (position|role|job|opportunity)\b|\bwork flexibility\s*:\s*remote\b(?!\s*(or|/)\s*(hybrid|on-?site))|\blocations?\s*:\s*remote\b(?!\s*[-,–(/:]\s*[A-Za-z]))", re.I)   # Signet 11-12: 'Locations: REMOTE' header on an Irving, TX posting titled '(REMOTE)', remoteType None (a qualifier after it, e.g. 'Remote - TX', does not match); Sony 10-26: 'This position is eligible to be performed remotely' on a San Diego / Culver City posting with remoteType None; Stryker 10-28: 'Work Flexibility: Remote' header (Portage, MI posting, remoteType None); TransUnion 11-12: 'This is a remote position which may require occasional in-person attendance' (New York posting, remoteType None)
+POSTING = {}   # posting address -> the posting data its page loaded in the bot's browser (run_one's listener)
 def wd_remote_check(url):
-    """-> (is_remote: bool|None, where_text). None when the posting data could not be read (do not block then)."""
-    m = re.match(r"https://([^/]+)/(?:[a-z]{2}-[A-Z]{2}/)?([^/]+)/job/(.+?)(?:\?.*)?$", url or "")
-    if not m: return None, ""
-    host, site, path = m.groups(); tenant = host.split(".")[0]
-    cx = f"https://{host}/wday/cxs/{tenant}/{site}/job/{path}"
-    try:
-        ca = os.environ.get("SSL_CERT_FILE") or ("/root/.ccr/ca-bundle.crt" if os.path.exists("/root/.ccr/ca-bundle.crt") else None)
-        ctx = _ssl.create_default_context(cafile=ca) if ca else _ssl.create_default_context()
-        req = _ureq.Request(cx, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
-        d = json.load(_ureq.urlopen(req, timeout=20, context=ctx)).get("jobPostingInfo") or {}
-    except Exception:
-        return None, ""
+    """-> (is_remote: bool|None, where_text). None when the posting data is not there (do not block then).
+    2026-12-28: until today this read the posting with a script of its own; Workday refuses scripted reads (429 on the first one, three times in a row), so it uses what the opened page itself loaded."""
+    d = POSTING.get(url)
+    if not d: return None, ""
     locs = [d.get("location") or (d.get("jobRequisitionLocation") or {}).get("descriptor") or ""] + list(d.get("additionalLocations") or [])   # Wheels 2026-12-28: "location" is blank and the place ('Remote - United States') is in jobRequisitionLocation
     txt = f"{'; '.join(l for l in locs if l)} (remoteType {d.get('remoteType')})"
     rt = (d.get("remoteType") or "").lower()
@@ -88,6 +81,14 @@ def wd_remote_check(url):
         return True, txt + " [description: " + m.group(0) + "]"
     return False, txt
 
+_PAYR = re.compile(r"(?:\$|USD\s?)\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?=\s?[kK]\b))(?:\.\d+)?\s?([kK]\b)?(?:\s*(?:USD|per year|annually|a year|/\s?(?:yr|year)))?\s*(?:-|\u2013|\u2014|to|and|through)\s*(?:\$|USD\s?)?\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?=\s?[kK]\b))(?:\.\d+)?\s?([kK]\b)?", re.I)
+def posting_facts(d, body):
+    """-> (highest annual pay stated or None, [phrases on office days / remote]) of a posting"""
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _html.unescape((d or {}).get("jobDescription") or ""))) or re.sub(r"\s+", " ", body or "")
+    n = [int(m[2].replace(",", "")) * (1000 if m[3] else 1) for m in _PAYR.findall(t)]
+    n += [int(b.replace(",", "")) for b in re.findall(r"\d{2,3}(?:,\d{3})+(?:\.\d+)?\s*(?:-|\u2013|\u2014|to)\s*(\d{2,3}(?:,\d{3})+)(?:\.\d+)?\s*(?:USD|per year|annually)", t)]; n = [x for x in n if 60000 <= x <= 2000000]
+    ph = [t[max(0, m.start() - 70):m.end() + 60].strip() for m in re.finditer(r"(?i)\b(?:\d|one|two|three|four|five)\+? (?:days?|x)(?: (?:a|per|each))? ?(?:/ ?)?week|\bhybrid\b|\bon-?site\b|\bin[- ](?:the )?office\b|fully remote|100% remote", t)]
+    return (max(n) if n else None), ph[:4]
 exec(_seg("NEVER_APPLY=", "\n"), G)
 exec(_seg("JUNIOR_LEVEL=", "\n"), G); JUNIOR_LEVEL = G["JUNIOR_LEVEL"]
 exec(_seg("MIN_LEVEL_BELOW=", "\n"), G); MIN_LEVEL_BELOW = G["MIN_LEVEL_BELOW"]   # applicant 2026-10-17: minimum level Staff / Architect / Lead / Manager / Director / VP   # applicant 2026-10-16: explicit I-IV / L1-L4 levels are junior
@@ -1515,11 +1516,16 @@ async def open_apply(page):
 
 async def run_one(ctx, item, s):
     job = Job(item); page = await ctx.new_page(); rp = f"{OUT}/{job.tag}_wd_report.json"
+    async def _grab(r):   # the posting data the page asks Workday for itself
+        if "/wday/cxs/" not in r.url or "/job/" not in r.url or r.status != 200: return
+        try: _j = (await r.json()).get("jobPostingInfo")
+        except Exception: return
+        if _j: POSTING[job.url] = _j
+    page.on("response", lambda r: asyncio.ensure_future(_grab(r)))
     set_email(job_email(job) or DEFAULT_EMAIL)   # 2026-11-03: a row may name its own applicant email ("[profile:<key>]"); others use the default
     global SOURCE_SITE; _src = str(item.get("src") or ""); CUR_RESUME["v"] = item.get("resume")
-    if not item.get("loc") and not item.get("where"):   # 2026-12-09 Genentech: a queue item with no location made every relocation question answer
-        try: item["loc"] = wd_remote_check(item.get("url") or "")[1]   # 'not willing to relocate, remote only' for a Bay Area role: read the posting's own locations
-        except Exception: pass
+    if not item.get("loc") and not item.get("where"):   # 2026-12-09 Genentech: a queue item with no location made every relocation question answer 'not willing to relocate, remote only' for a Bay Area role
+        job.report["result"] = "NOT SUBMITTED: the queue item needs a place (loc / where)"; json.dump(job.report, open(rp, "w"), indent=1); await page.close(); return job.report
     SOURCE_SITE = "indeed" if re.search(r"indeed", _src, re.I) else ("dice" if re.search(r"\bdice\b", _src, re.I) else ("company" if re.search(r"site-careers|company-site|careers", _src, re.I) else "linkedin"))   # dice: R1 RCM 2026-10-30 (its list: Recruiting Boards > Dice, no LinkedIn)
     # per-job rules for the shared pick(): commutable distance / living near the office is Yes for Bay Area roles (he lives in
     # Santa Clara); elsewhere the rule says No and the COMMUTE_Q guard leaves it for the applicant
@@ -1555,10 +1561,6 @@ async def run_one(ctx, item, s):
             job.report["result"] = "NOT SUBMITTED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above)"; return job.report
         if JUNIOR_LEVEL.search(item.get("title", "") or ""):
             job.report["result"] = "NOT SUBMITTED: explicit junior level in the title (I-IV / L1-L4)"; return job.report
-        if (item.get("where") or "") == "remote":
-            _rem, _wt = wd_remote_check(job.url)
-            if _rem is False:
-                job.report["result"] = "NOT SUBMITTED: listed as remote but the posting is " + _wt; return job.report
         _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""), item.get("title", ""))
         if _lb:
             job.report["result"] = "NOT SUBMITTED: " + _lb; return job.report
@@ -1572,6 +1574,14 @@ async def run_one(ctx, item, s):
             job.report["posted_text"] = pm.group(0); log(job, pm.group(0))
             if int(pm.group(1) or 0) > int(item.get("max_age") or os.environ.get("WD_MAX_AGE") or 7):
                 job.report["result"] = f"NOT SUBMITTED: too old ({pm.group(0)}; only jobs of the last 7 days)"; return job.report
+        _d = POSTING.get(job.url) or {}; _top, _ph = posting_facts(_d, body); _wt = wd_remote_check(job.url)[1]
+        job.report["posting"] = {"where": _wt, "pay_top": _top, "mode": _ph}; log(job, f"posting: {_wt or 'place not read'} | pay up to {_top} | " + " / ".join(_ph))
+        if (item.get("where") or "") == "remote" and wd_remote_check(job.url)[0] is False:
+            job.report["result"] = "NOT SUBMITTED: listed as remote but the posting is " + _wt; return job.report
+        _floor = 250000 if re.search(r"\b(vp|svp|evp|avp|vice president)\b", item.get("title", ""), re.I) else 180000   # applicant 2026-12-19: VP roles only from $250,000 up
+        if _top and _top < _floor and not item.get("pay_ok"):
+            job.report["result"] = f"NOT SUBMITTED: pay tops out at ${_top:,} (floor ${_floor:,})"; return job.report
+        if _top and not item.get("pay_max"): item["pay_max"] = _top   # salary answers stay inside the posted range
         if await page.locator(CAPTCHA).count():
             job.report["result"] = "NOT SUBMITTED: captcha/bot check on the job page (not bypassed)"; return job.report
         if await page.locator(f'{A("legalNoticeDeclineButton")}:visible').count():   # cookie banner: strictly necessary cookies only

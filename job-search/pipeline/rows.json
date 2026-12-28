@@ -82587,7 +82587,9 @@
   "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Full-stack SaaS for healthcare equipment operations; 'US CO Anywhere - Home Office'; pay not stated. Source: Teal -> Workday 12-28.",
   "id": "5ad27aae3ed2",
   "added": "2026-12-28T10:22:36Z",
-  "sent": []
+  "sent": [],
+  "dropped": "home office limited to Colorado; pay not stated",
+  "dropped_at": "2026-12-28T16:25:53Z"
  },
  {
   "route": "bot_hold",
@@ -82923,6 +82925,30 @@
   "note": "Posted 2026-12-24 (smartrecruiters); hybrid, Sunnyvale, CA (on site weekly, share set by the leader; not strict 5 days); $191,200-$286,800. leads engineers building AI-enabled employee tools: LLMs, RAG, tool calling, agent orchestration, enterprise integration; 10+ years, people management. Human check on SmartRecruiters. Executive resume. Source: career sites s1228p.",
   "id": "8af90a71590a",
   "added": "2026-12-28T15:42:53Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Ares Management",
+  "title": "Vice President, AI Platform Engineering",
+  "url": "https://aresmgmt.wd1.myworkdayjobs.com/external/job/new-york-ny/vice-president--ai-platform-engineering_r8770",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (workday); New York, NY; not stated. Ares (asset manager): designs, builds and scales the firm's enterprise AI platform; reports to the Head of AI Platform & Engineering, may supervise; 8+ years software / platform engineering, 3+ years generative AI in production. Pay and office days not in the index text: the bot reads them on the posting (VP only from $250,000 up). Executive resume. Date is when Teal found it (Dec 22). Source: Teal / JazzHR 2026-12-28.",
+  "id": "98989d1eafab",
+  "added": "2026-12-28T16:25:27Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "jazzhr",
+  "company": "Points North",
+  "title": "Product Engineer",
+  "url": "https://pointsnorth.applytojob.com/apply/Ake0aYtOcP/Product-Engineer",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (jazzhr); remote, Remote (company in Bloomington, MN); not stated. Payroll-compliance software; small team builds a new product by directing AI coding agents and owns the design; 6+ years; Python, TypeScript and C# (C# is not in your resumes), MCP and agent experience. JazzHR form with a human check. Distinguished Architect resume. Source: Teal / JazzHR 2026-12-28.",
+  "id": "bc891a15456b",
+  "added": "2026-12-28T16:25:27Z",
   "sent": []
  }
 ]

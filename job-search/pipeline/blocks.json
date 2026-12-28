@@ -9,11 +9,10 @@
   "at_ts": 1798474437.442865
  },
  "myworkdayjobs.com": {
-  "until": 1798474791.7075891,
+  "until": 1798478586.8566504,
   "code": "429",
-  "at": "2026-12-28T15:19:51Z",
-  "host": "osv-rubicon.wd5.myworkdayjobs.com",
-  "note": "wdsm.py"
+  "at": "2026-12-28T16:23:06Z",
+  "host": "trimedx.wd1.myworkdayjobs.com"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -1854,9 +1853,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798446690.1194859,
+  "until": 1798478264.2958562,
   "code": 429,
-  "at": "2026-12-28T07:31:30Z"
+  "at": "2026-12-28T16:17:44Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,

@@ -74,7 +74,11 @@ def one(k):
         if not re.match(r"\d{4}-\d\d-\d\d$", d):
             if PREV and u.split("/apply/")[1].split("/")[0] not in PREV: d = time.strftime("%Y-%m-%d", time.gmtime(T0 - 8 * 3600)); st["first seen"] = st.get("first seen", 0) + 1   # no date on the page, but the map of the day before did not have it
             else: st["undated"] += 1; seen[u] = 0; UND[u] = [c, t]; return
-        ts = datetime.datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=datetime.timezone.utc).timestamp(); seen[u] = ts
+        ts = datetime.datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=datetime.timezone.utc).timestamp(); cr = re.search(r"job_(20\d{6})\d{6}_", b)   # the internal number carries the day the job was created
+        if cr:
+            c0 = datetime.datetime.strptime(cr[1], "%Y%m%d").replace(tzinfo=datetime.timezone.utc).timestamp()
+            if c0 < ts - 10 * 86400: ts = c0; st["re-posted"] = st.get("re-posted", 0) + 1
+        seen[u] = ts
         if ts < CUT: st["old"] += 1; return
         a = (j.get("jobLocation") or {}); a = (a[0] if isinstance(a, list) and a else a or {}).get("address") or {}
         a = a if isinstance(a, dict) and any(a.get(k) for k in ("addressLocality", "addressRegion")) else {k: q(k) for k in ("addressLocality", "addressRegion", "addressCountry")}; loc = ", ".join(x for x in (a.get("addressLocality"), a.get("addressRegion"), a.get("addressCountry") if isinstance(a.get("addressCountry"), str) else "") if x)
