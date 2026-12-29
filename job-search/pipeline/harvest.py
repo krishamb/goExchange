@@ -123,6 +123,7 @@ NY_LEAD = re.compile(r"\b(chief|cto|cio|ciso|cpo|head of|director|senior vice pr
 FLORIDA_OK = False
 def loc_ok(locs, remote, wp):
     s = " / ".join(l for l in locs if l)
+    s = re.sub(r"(?i)\b(tel[ -]?aviv(?:[ -]yafo)?|herzliya|haifa|ramat[ -]gan|petah[ -]tikva|jerusalem|netanya|ra'?anana|kfar saba|hod hasharon|yokneam)\b,\s*IL\b(?:\s*/\s*IL\b)?", r"\1, Israel", s)   # 2026-12-29: "IL" is Israel here, not Illinois
     if BAY_SURE.search(s) or (BAY.search(s) and not (NONUS.search(s) and not re.search(r"\bca\b|california|bay area", s, re.I))): return True, "bay area"   # 2026-12-04: "San Francisco / Toronto / London" and "SF Office" are Bay Area roles
     # 2026-12-17 ~6 PM PT applicant: "It is okay Apply to Florida based except GlobalSettlement" -> Florida roles count in any
     # work mode (Global Settlement stays on the never-apply list).

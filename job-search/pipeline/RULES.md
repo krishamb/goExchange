@@ -2638,3 +2638,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   to be in India and Mexico only: never name a role before reading its place). 293 careers pages that build their list by script were
   opened in a browser with every call to greenhouse.io blocked: 15 carry the job numbers in the company's own data address, four of
   them usable (Oportun, Next Insurance, Tavily, ShopMy closed by robots.txt); 78 ask Greenhouse themselves and stay out.
+- 2026-12-29 19:20Z **MyGreenhouse** (my.greenhouse.com / my.greenhouse.io, Greenhouse's candidate portal; sign-in by emailed code, so for the
+  applicant only: rule "never sign in to any job board"): its Jobs page searches all participating employers by title and place with filters
+  Date posted, Salary, Work type, Employment type; Jobs > Alerts emails new matches (help articles 43418495049499 and 38110627059099). If the
+  applicant sets alerts, their mails land in Gmail: read them hourly, take company and title from the text (never the tracking links), put the
+  company's board first in $SC/gh_first.txt and apply with the Greenhouse bot. That would close the gap the shared request limit leaves.
+- 2026-12-29: the Wellfound runner in the filler still works with company data of Dec 16 (cap 3, no age check): do not recommend it as it is.
+- 2026-12-29 association and nonprofit boards read for the first time: careerhq.asaecenter.org and careers.icba.org (YM Careers software;
+  sitemap-host.xml -> sitemap1.xml lists every job with its date; robots allow job pages), execsearches.com (/sitemap-jobs.xml). About 15
+  technology titles a week, nearly all on site in other cities or below $180K: at most weekly. careers.computer.org shows a Cloudflare check;
+  jobs.ieee.org, careers.cfainstitute.org, careers.simnet.org and jobs.philanthropy.com answer 403: leave alone.
+- harvest.py loc_ok: "Tel Aviv, IL" and the like are Israel, not Illinois.
