@@ -1,12 +1,20 @@
 """web3c.py [days=7] [maxpages=25]: newest listings on web3.career (public pages, JSON-LD JobPosting), newest first."""
-import html, json, re, sys, time, urllib.error, urllib.request
+import html, json, os, re, sys, time, urllib.error, urllib.request
+BLK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "blocks.json"); HOST = "web3.career"
+if time.time() < float((json.load(open(BLK)).get(HOST) or {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
+def pause(code):   # 2026-12-29: a refusal pauses the host for an hour, as in the other readers
+    B = json.load(open(BLK)); B[HOST] = {"until": time.time() + 3600, "why": f"HTTP {code}", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    open(BLK + ".tmp", "w").write(json.dumps(B, indent=1)); os.replace(BLK + ".tmp", BLK)
 D = float(sys.argv[1]) if len(sys.argv) > 1 else 7; MX = int(sys.argv[2]) if len(sys.argv) > 2 else 25
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"}
 cut = time.strftime("%Y-%m-%d", time.gmtime(time.time() - D * 86400)); out = {}
 for p in range(1, MX + 1):
     if p > 1: time.sleep(1.6)
     try: t = urllib.request.urlopen(urllib.request.Request(f"https://web3.career/?page={p}", headers=UA), timeout=40).read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e: print("page", p, "HTTP", e.code); break
+    except urllib.error.HTTPError as e:
+        print("page", p, "HTTP", e.code)
+        if e.code in (401, 403, 406, 429, 503): pause(e.code)
+        break
     J = []
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
         try: d = json.loads(m)
