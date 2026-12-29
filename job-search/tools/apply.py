@@ -872,7 +872,7 @@ CHOICE_RULES=[
  (r"experience with data governance and security architecture", ["I have designed and owned governance/security frameworks"]),   # SupplyHouse 2026-10-29: owned security/compliance design for regulated systems (CTO, Hyperion AI)
  (r"owned and built systems that make agent-authored changes safe at scale", ["Yes"]),   # Antora 2026-10-29: evaluation gates and replay tests on every AI-written change (Hyperion AI)
  (r"expected compensation range (for|of) (this|the) (position|role)", ["$250,000 - $259,999","$240,000 - $249,999","$230,000 - $239,999","$220,000 - $229,999","$250,000+","$200,000+","$200,000 +","$200,000 and above"]),   # Dutchie 2026-10-29: $10K bands; a mid band inside the applicant's $220K-$350K range
- (r"salary range you.?re targeting|targeting for your next opportunity|salary range (are you|you are) targeting", ["$300,001","$250,001 - $300,000","$250,000+","$250,000 +","$240,001 - $260,000","$240,001","$220,001 - $240,000","$220,001","$200,001 - $220,000"]),   # Torc 2026-10-30: $250,000+ top bucket; highest band inside his $220K-$350K range (OnBoard tops out at $220,001-$240,000)
+ (r"salary range you.?re targeting|targeting for your next opportunity|salary range (are you|you are) targeting", ["__PAY__250000-325000","$300,001","$250,001 - $300,000","$250,000+","$250,000 +","$240,001 - $260,000","$240,001","$220,001 - $240,000","$220,001","$200,001 - $220,000"]),   # Torc 2026-10-30: $250,000+ top bucket; highest band inside his $220K-$350K range (OnBoard tops out at $220,001-$240,000)
  (r"paid (work )?trial|mutual trial", ["Yes","yes"]),   # applicant 2026-10-12: willing to do a paid trial
  (r"experience in the credit industry|credit industry experience", ["Yes","yes"]),   # applicant 2026-10-12: 10+ years
  (r"(able|willing) to work .{0,30}eastern time|eastern time zone hours", ["Yes","yes"]),   # applicant 2026-10-12
@@ -1017,7 +1017,7 @@ CHOICE_RULES=[
  (r"^currency( type)?\??\*?$", ["USD","US Dollar","United States Dollar"]),   # 10-08 Sony
  (r"^are you a (current )?resident of (?!(the )?(united states|u\.?s\.?a?\b|america|california))[a-z .]+\?\*?$", ["No","no"]),   # applicant lives in Santa Clara, California (10-08 Sony: Massachusetts / Maryland)
  (r"please select the statement applicable to you", ["I am not listed on a sanctions list"]),   # 10-08 Sony sanctions statement (US citizen, not sanctioned); matches only that option
- (r"what annual salary do you expect for this role", ["300,000 - 325,000","300,000 - 350,000","$300,000 - $350,000","301,000 - 350,000"]),   # 10-08 Live Nation bands; applicant $220K-$350K, $300K-$350K band first as elsewhere
+ (r"what annual salary do you expect for this role", ["__PAY__250000-325000","250,000 - 300,000","$250,000 - $300,000","300,000 - 325,000","300,000 - 350,000","$300,000 - $350,000"]),   # 10-08 Live Nation bands; applicant $220K-$350K, $300K-$350K band first as elsewhere
  (r"have you ever been an employee or a contractor/contingent worker with", ["Not Applicable","No","no"]),   # 10-08 Elevance: never worked there
  (r"requires background checks of all new employees", ["I have read the above statement and wish to continue","I Acknowledge","I acknowledge","Acknowledge"]),   # 10-08 Western Union acknowledgement
  (r"how you would like to be contacted for scheduling interviews", ["Email","E-mail"]),   # 10-08 Western Union
@@ -1381,7 +1381,7 @@ CHOICE_RULES=[
  (r"provide evidence of your eligibility to work", ["Yes","yes"]),
  (r"legal/administrative action taken against your professional licen", ["No","no"]),
  (r"what shift are you available", ["Day","Days","Day Shift","First","1st Shift","First Shift"]),
- (r"what salary range are you expecting", ["301,000 - 350,000","300,000 - 350,000","$300,000+","$250,000+","$200,000+","$200,000 and above","Above $200,000","$250,000 - $300,000","$220,000 - $250,000","$200,000 - $250,000"]),
+ (r"what salary range are you expecting", ["__PAY__250000-325000","301,000 - 350,000","300,000 - 350,000","$300,000+","$250,000+","$200,000+","$200,000 and above","Above $200,000","$250,000 - $300,000","$220,000 - $250,000","$200,000 - $250,000"]),
  (r"which of these (programming )?languages have you (written|used|shipped).{0,40}production", ["Python","Go","Golang","Rust","C++","Java","C#","TypeScript","JavaScript","SQL"]),   # his production languages (resume)
  (r"hands-on experience with data engines", ["I've built high-throughput services or APIs on top of engines like ClickHouse, Druid, Pinot, or DuckDB"]),   # high-throughput streaming/data services (resume)
  (r"verify that a prompt or model change improves an agent", ["Run an automated offline evaluation dataset measuring deterministic assertions and task success rates."]),   # evaluation frameworks (Hyperion AI)
