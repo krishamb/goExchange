@@ -58,7 +58,7 @@ async def main():
                 if "confirms it" in t: break
             if "confirms it" in t:
                 if step == 0: await pg.screenshot(path=SCR + "/am_run2.png")
-                if step == 1: n += 1; await pg.wait_for_url(lambda u: u != pg.url, timeout=9000); print("  moved on by itself"); continue
+                if step == 1: n += 1; was = pg.url; await pg.wait_for_url(lambda u: u != was, timeout=9000); print("  moved on by itself"); continue
                 await pg.click("#akf-amrun button:has-text('Next now')"); n += 1
             else: print("  no confirmation seen, pressing 'Sent, next'"); await pg.click("#akf-amrun button:has-text('Sent, next')"); n += 1
             await pg.wait_for_timeout(400)

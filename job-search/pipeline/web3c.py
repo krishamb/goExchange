@@ -15,6 +15,10 @@ for p in range(1, MX + 1):
         print("page", p, "HTTP", e.code)
         if e.code in (401, 403, 406, 429, 503): pause(e.code)
         break
+    except (TimeoutError, OSError) as e:   # 2026-12-29: the site often stalls; keep what has been read, go on with the next page, stop at the third stall
+        print("page", p, type(e).__name__, flush=True); STALL = globals().get("STALL", 0) + 1
+        if STALL >= 3: break
+        time.sleep(8); continue
     J = []
     for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
         try: d = json.loads(m)

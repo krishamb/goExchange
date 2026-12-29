@@ -709,19 +709,27 @@ async def upload_resume(page, job):
                     job.ans("Resume", mine.search(near).group(0) + " (used the file already on the profile)"); return True
                 except Exception as e: job.report["errors"].append(f"resume Use click: {type(e).__name__}")
                 break
-    fin = page.locator('input[type="file"]')
-    n = await fin.count(); done = False
-    for i in range(n):
-        el = fin.nth(i)
-        lab = await el.evaluate("(e)=>{const l=e.id&&document.querySelector('label[for=\"'+CSS.escape(e.id)+'\"]'); const box=e.closest('resume-upload-button, cover-letter-upload-button, .attachment-upload-button, .file-upload-wrapper__section, apply-flow-block'); return ((l?l.innerText:'')+' | '+(box?box.tagName+' '+(box.innerText||'').slice(0,120):'')).replace(/\\s+/g,' ')}")
-        if re.search(r"cover letter", lab, re.I) and not re.search(r"resume|cv\b", lab.split("|")[0], re.I): continue
-        if re.search(r"resume|cv\b|RESUME-UPLOAD", lab, re.I) or (n == 1):
-            if os.path.basename(path).lower() in (await text(page)).lower(): done = True; break
-            await el.set_input_files(path); done = True
-            for _ in range(30):
-                await page.wait_for_timeout(1000)
-                if os.path.basename(path).lower() in (await text(page)).lower() or os.path.splitext(os.path.basename(path))[0].lower() in (await text(page)).lower(): break
-            break
+    # 2026-12-29: some sites start with an "Import your profile" box that takes a resume too, but only to read it ("We couldn't import your profile");
+    # the file must land in the resume slot of Supporting Documents: slots outside the import box first, one after another until the page shows the file
+    short = os.path.splitext(os.path.basename(path))[0].lower(); done = False; tried_in = set()
+    for _try in range(3):
+        fin = page.locator('input[type="file"]'); n = await fin.count(); cand = []
+        for i in range(n):
+            el = fin.nth(i)
+            lab = await el.evaluate("(e)=>{const l=e.id&&document.querySelector('label[for=\"'+CSS.escape(e.id)+'\"]'); const box=e.closest('resume-upload-button, cover-letter-upload-button, .attachment-upload-button, .file-upload-wrapper__section, apply-flow-block'); return ((l?l.innerText:'')+' | '+(box?box.tagName+' '+(box.innerText||'').slice(0,120):'')).replace(/\\s+/g,' ')}")
+            imp = await el.evaluate("(e)=>{const b=e.closest('apply-flow-block, .apply-flow-block, section'); const t=b?((b.querySelector('.apply-flow-block__title')||b).innerText||'').slice(0,80):''; return /import (your )?profile|profile import/i.test(t)}")
+            if re.search(r"cover letter", lab, re.I) and not re.search(r"resume|cv\b", lab.split("|")[0], re.I): continue
+            if re.search(r"resume|cv\b|RESUME-UPLOAD", lab, re.I) or n == 1:
+                key = (imp, re.sub(r"\W+", "", lab)[:60])
+                if key not in tried_in: cand.append((imp, i, key))
+        if not cand: break
+        if short in (await text(page)).lower(): done = True; break
+        imp, i, key = sorted(cand)[0]; tried_in.add(key)
+        await fin.nth(i).set_input_files(path); done = True
+        for _ in range(30 if imp or len(cand) == 1 else 15):
+            await page.wait_for_timeout(1000)
+            if short in (await text(page)).lower(): break
+        if short in (await page.content()).lower(): break
     if done:
         job.ans("Resume", os.path.basename(path))
         stem = os.path.splitext(os.path.basename(path))[0]

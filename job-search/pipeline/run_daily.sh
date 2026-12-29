@@ -45,7 +45,7 @@ run e8   E8_GAP=9 python3 e8map.py $T 7 &
 run ka   KA_PAR=2 KA_GAP=1.0 python3 kariaa.py $T 7 all &
 wait
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
-F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v${T}1 getro_v${T}2 ccs_paylocity_p$T ccs_bamboohr_b$T ccs_jobscore_j$T orc_cc$T efcs_e$T jazz_$T jbs_ba$T jbs_bd$T ap_$T ccs_adp_a$T srs_k_$T gem_$T hb_$T ld_k_$T de_$T e8m_$T ka_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
+F=""; for f in tls_$T ycms_$T djs_$T jts_$T wks_$T jg_$T getro_v${T}1 getro_v${T}2 cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T efcs_e$T jazz_$T jbs_ba$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T hb_$T ld_$T de_$T e8m_$T ka_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -s $SC/lanes/dice_d$T.json ] && F="$F $SC/lanes/dice_d$T.json"
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
 python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand

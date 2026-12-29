@@ -2471,3 +2471,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 ~04:40Z: ADP and BambooHR employers that job boards show but Common Crawl's index lacks (a CIO posting came in that way): `python3 cc_fromboards.py write` adds them to
   cc_adp.json / cc_bamboohr.json (102 + 38 on the first run); run it after each big Teal read. `run_cc.sh <tag>` reads ADP, Paylocity and BambooHR (core + broad) in about an hour.
   oracle.py saves after every site and goes on where it stopped (same tag).
+- 2026-12-29 ~05:10Z: ccsweep.py's kept roles are in cc_<system>_<tag>.json (not ccs_...), srsearch's in srs_<tag>.json, boards_ld's in ld_<tag>.json: run_daily.sh and run_cc.sh now read those
+  (the old names showed nothing new although a file had some; all of Dec 28's files were re-read by hand: nothing usable had been missed).
+  Oracle forms can start with an "Import your profile" box that also takes a file: apply_oraclecloud.py now fills the resume slot under Supporting Documents and checks that the file shows.
+  Index Ventures' "last published" is a re-publish date (a Dec 28 entry was first posted Dec 8 on the employer's page): check the employer's own datePosted before naming a role.

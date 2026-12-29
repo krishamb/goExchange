@@ -6,5 +6,5 @@ T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334
 ( for t in core broad; do CC_GAP=1.3 timeout 6000 python3 ccsweep.py paylocity p$T$t 7 $t > $H/d_ccp_$T$t.log 2>&1; echo "exit $?" >> $H/d_ccp_$T$t.log; done ) &
 ( for t in core broad; do CC_GAP=1.3 timeout 6000 python3 ccsweep.py bamboohr b$T$t 7 $t > $H/d_ccb_$T$t.log 2>&1; echo "exit $?" >> $H/d_ccb_$T$t.log; done ) &
 wait
-for f in $H/ccs_adp_a${T}*.json $H/ccs_paylocity_p${T}*.json $H/ccs_bamboohr_b${T}*.json; do case $f in *_soft.json) ;; *) python3 newkept.py $f 2>/dev/null | cut -c1-260;; esac; done
+for f in $H/cc_adp_a${T}*.json $H/cc_paylocity_p${T}*.json $H/cc_bamboohr_b${T}*.json; do case $f in *_raw.json|*_done.json) ;; *) python3 newkept.py $f 2>/dev/null | cut -c1-260;; esac; done
 python3 softnew.py $(ls $H/ccs_*${T}*_soft.json 2>/dev/null) 2>/dev/null | cut -c1-240

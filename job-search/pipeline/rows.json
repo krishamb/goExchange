@@ -83344,13 +83344,13 @@
  {
   "company": "Rush Street Interactive",
   "title": "Principal Engineer, AI Agents, Harnesses and Applied AI",
-  "url": "https://builtin.com/job/principal-engineer-ai-agents-harnesses-and-applied-ai/13994368",
-  "apply_url": "",
+  "url": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004",
+  "apply_url": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004",
   "ats": "greenhouse",
   "route": "bot_hold",
   "location": "Remote, continental US",
   "workplace": "remote",
-  "note": "Posted 2026-12-29 (Built In copy of the employer's Greenhouse posting); remote US; $184,239-241,814; sets the company's agent strategy and builds the reference harness (MCP, evaluation, access model). Board rushstreetinteractive on Greenhouse: read it first when the API pause ends (05:04Z), then the Greenhouse bot (architect resume).",
+  "note": "Posted 2026-12-28 (greenhouse first_published); remote US; $184,239-241,814; sets the company's agent strategy and builds the reference harness (MCP, evaluation, access model). Greenhouse bot (architect resume).",
   "added": "2026-12-29T02:44:16Z",
   "id": "0a8b8408368a"
  },
@@ -83527,5 +83527,17 @@
   "sent": [],
   "dropped": "not remote: Atlanta or Northridge (CA), Workday says 'Flexible'",
   "dropped_at": "2026-12-29T04:27:28Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Springfield Clinic",
+  "title": "Principal Solutions Architect - AI",
+  "url": "https://eify.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/9158",
+  "apply_url": "https://eify.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/9158/apply/email",
+  "note": "Posted 2026-12-22 (oraclecloud); remote, Remote, United States; $113,838 - $182,146. Posted 2026-12-22 (oracle); remote (US); pay $113,838-$182,146; enterprise AI strategy, reference architectures (RAG, generative AI), governance at a physician group. Source: oracle ccv1229. E-signature (typed full name) at the end of the Oracle form: applicant.",
+  "id": "f1a4d74d722d",
+  "added": "2026-12-29T04:53:12Z",
+  "sent": []
  }
 ]
