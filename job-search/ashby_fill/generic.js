@@ -149,6 +149,9 @@ function labelOf(el) {   // the control's own label: aria-labelledby, <label>, a
   if (!ls.length && el.closest) { const c = el.closest('label'); if (c) ls = [c]; }
   const t = clean(ls.map(strip).filter(Boolean).join(' '));
   if (t) return t;
+  if (!/^(radio|checkbox)$/.test(el.type || el.getAttribute('role') || '')) {   // Zoho Recruit names a field on its own wrapper (a label without "for" stands beside it): "First Name" next to the salutation menu and "Mobile" next to the country code had stayed blank
+    const z = el.closest && el.closest('[cx-prop-label]'), zl = z && clean(z.getAttribute('cx-prop-label') || ''); if (zl) return zl;
+  }
   return clean(el.getAttribute('aria-label') || '');
 }
 function sectionBox(g, mine) {   // a fieldset / group that holds other questions too: its legend is a heading of the form, not this control's question (2026-12-29, Pinpoint: "3.Questions" over every yes / no question, "1.Personal Details ... Apply with LinkedIn" over the address boxes, which got the LinkedIn address)
@@ -219,6 +222,8 @@ function questionOf_(el) {
 }
 function requiredOf(el, extra) {
   if (el.required || el.getAttribute('aria-required') === 'true') return true;
+  const zo = el.closest && el.closest('[cx-prop-label]');   // Zoho Recruit: the asterisk stands on the row, far above the control
+  if (zo) { const row = zo.closest('.crc-form-row'); return !!(row && /[*✱]/.test(row.textContent || '')) && !/^salutation\b/i.test(zo.getAttribute('cx-prop-label') || ''); }
   const g = el.closest && el.closest('[aria-required="true"], fieldset[required]'); if (g) return true;
   let t = '';
   try { t = (el.labels && el.labels[0] ? el.labels[0].textContent : '') || (byId(el, (el.getAttribute('aria-labelledby') || '').split(/\s+/)[0]) || {}).textContent || ''; } catch (e) {}
@@ -395,9 +400,30 @@ function pageCompany(slug) {   // the employer's own spelling on the page (title
 function runItem() {   // the Apply Myself run open in this tab: its list has the exact names of the employer and the job
   try { const q = S.get('amq', null), x = q && !q.over && q.items && q.items[q.i]; return x && sessionStorage.getItem('akf_am') === q.run ? { c: clean(x.c).replace(/\s*\([^)]*\)\s*$/, ''), t: clean(x.t) } : null; } catch (e) { return null; }
 }
+// Oracle's apply steps do not name the job ("Authentication screen ..."): the title read on the posting page is kept for this tab
+const ORACLE_ID = () => /(^|\.)oraclecloud\.com$/.test(HOST) ? (location.pathname.match(/\/job\/([\w-]+)/) || [])[1] : '';
+function oracleJob(id, set) { try { if (set) sessionStorage.setItem('akf_job_' + id, JSON.stringify(set)); return set || JSON.parse(sessionStorage.getItem('akf_job_' + id) || 'null'); } catch (e) { return null; } }
+function oracleNote() { const id = ORACLE_ID(); if (!id || /\/apply\b/.test(location.pathname)) return; const i = jobInfo_(); if (i.title) oracleJob(id, [i.title, i.company]); }
 function jobInfo() {
-  const run = runItem(), info = jobInfo_(); if (run) { if (run.c) info.company = run.c.slice(0, 60); if (run.t) info.title = run.t.slice(0, 120); }
+  const run = runItem(), info = jobInfo_(), id = ORACLE_ID(), old = id && oracleJob(id); if (old) { info.title = old[0] || info.title; info.company = old[1] || info.company; }
+  if (run) { if (run.c) info.company = run.c.slice(0, 60); if (run.t) info.title = run.t.slice(0, 120); }
   return info;
+}
+function ldJob() {   // the page's own job data (schema.org JobPosting): the exact title and employer; null when there is none or more than one
+  const out = [], walk = j => { if (!j || typeof j !== 'object') return; if (Array.isArray(j)) { j.forEach(walk); return; } if ([].concat(j['@type'] || []).includes('JobPosting')) out.push(j); if (j['@graph']) walk(j['@graph']); };
+  for (const x of document.querySelectorAll('script[type="application/ld+json"]')) { try { walk(JSON.parse(x.textContent)); } catch (e) {} }
+  if (out.length !== 1) return null;
+  const dec = v => clean(String(v || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&#0?39;|&#x27;|&apos;|&rsquo;/gi, "'").replace(/&quot;|&#34;/g, '"').replace(/&ndash;|&mdash;/g, '-').replace(/&amp;|&#38;/g, '&'));
+  const o = out[0].hiringOrganization, c = dec(typeof o === 'string' ? o : o && o.name), t = dec(out[0].title);
+  return c && t && c.length < 80 && !/^(confidential|undisclosed|n\/a|null)$/i.test(c) ? { title: t, company: c } : null;
+}
+const PLAIN_TITLE = /^(apply( now| here| online| for (this|the) (job|position|role|vacancy))?|(new |job |your |online |employment )?applications?( form| page)?|careers?( page| site| home| portal)?|career opportunities|jobs?( openings?| board| details?| description| listings?)?|jobs by workable|join (us|our team)|current openings|open(ings| positions| roles)|search|home|sign in|log ?in|thank you.*|cookies?|are you still .*|authentication screen.*|sorry\b.*|(an? )?(unknown |unexpected )?error\b.*|loading.*|please wait.*|smartrecruiters|bamboohr|workable|greenhouse|icims|jobvite|teamtailor|zoho recruit|adp|oracle)\W*$/i;
+function trimTitle(t, company) {   // the job title alone: without "Apply for", the employer's name or the site's own words around it
+  const co = squash(company || ''), bad = x => !clean(x) || PLAIN_TITLE.test(clean(x)) || (co && squash(clean(x).replace(/\s*(careers?|jobs|career page|career site)$/i, '')) === co);
+  const parts = clean(t || '').replace(/^(apply( now)? (for|to)( the)?( (position|role) of)?:?|(job )?application (for|to)( the)?( (position|role) of)?:?)\s+(?=\S)/i, '').split(/(\s+[-–—|@]\s+)/);
+  while (parts.length > 1 && bad(parts[parts.length - 1])) parts.splice(-2);
+  while (parts.length > 1 && bad(parts[0])) parts.splice(0, 2);
+  const r = clean(parts.join('')); return bad(r) ? '' : r;
 }
 function jobInfo_() {
   if (/(^|\.)wellfound\.com$/.test(HOST) && window.__AKF_WF_JOB) { const j = window.__AKF_WF_JOB; return { title: clean(j.title || '').slice(0, 120), company: clean(j.company || '').slice(0, 60), desc: clean(j.desc || '').slice(0, 6000) }; }
@@ -410,13 +436,16 @@ function jobInfo_() {
     const tt = dt.replace(/\s*\b(careers?|jobs|job board|recruiting|external|search for jobs)\b.*$/i, ''), slug = HOST.split('.')[0], c = tt && squash(tt) && (squash(tt) === squash(slug) || (slug.length >= 4 && squash(tt).startsWith(squash(slug)))) ? tt : pageCompany(slug.length > 4 ? slugCompany() : slug.toUpperCase());
     return { title: clean(t || h2).slice(0, 120), company: clean(c).slice(0, 60), desc: clean(document.body ? document.body.innerText : '').slice(0, 6000) };
   }
-  const m = dt.match(/^job application for (.+?) at (.+?)$/i) || dt.match(/^(.+?) at (.+?)(?: [-|–] .*)?$/i);
-  if (m) { title = m[1]; company = m[2]; }
-  const h1 = document.querySelector('h1');
-  if (!title) title = (h1 && txt(h1)) || meta('og:title') || dt.split(/\s+[-–|@]\s+/)[0];
+  const m1 = dt.match(/^job application for (.+?) at (.+?)$/i), ld = m1 ? null : ldJob(), m = m1 || (ld ? null : dt.match(/^(.+?) at (.+?)(?: [-|–] .*)?$/i));
+  if (m) { title = m[1]; company = m[2]; } else if (ld) { title = ld.title; company = ld.company; }
   if (!company) company = meta('og:site_name') || pageCompany(slugCompany());
-  title = clean(title).slice(0, 120); company = clean(company).replace(/\s*(careers?|jobs|job board|recruiting)$/i, '').slice(0, 60);
-  if (/^(apply|application|careers?|jobs?|join us|job details|job description|smartrecruiters|bamboohr|workable|greenhouse|icims)\b/i.test(title) || (company && title.toLowerCase() === company.toLowerCase())) title = '';
+  company = clean(company).replace(/\s*(careers?|jobs|job board|recruiting|(candidate experience|career|careers) site|candidate experience)$/i, '').replace(/^(.{3,}?)\s+[-–—|]\s+.*$/, '$1').slice(0, 60);
+  for (const x of dt.split(/\s+[-–—|@]\s+/)) {   // an abbreviation in the address, "... | <full name> Careers" in the page title: the full name when its initials are the short one
+    const n = clean(x).replace(/\s+(careers?|jobs)( page| site)?$/i, ''), ini = n.split(/\s+/).filter(w => !/^(the|of|and|for|&)$/i.test(w)).map(w => w[0]).join('').toLowerCase();
+    if (ini.length >= 3 && ini === squash(company)) { company = n.slice(0, 60); break; }
+  }
+  if (!title) for (const t of [...[...document.querySelectorAll('h1')].filter(shown).slice(0, 3).map(txt), meta('og:title'), dt]) { title = trimTitle(t, company); if (title) break; }   // Pinpoint's heading is just "Apply"; JazzHR's page title ends in "- <company> - Career Page"
+  title = trimTitle(title, company).slice(0, 120);
   if (/^(smartrecruiters|bamboohr|workable|greenhouse|icims|jobvite|rippling|oracle|adp|ukg|paycor|jazzhr|teamtailor|pinpoint|comeet|dover|gem)$/i.test(company)) company = pageCompany(slugCompany());
   return { title, company, desc: clean(document.body ? document.body.innerText : '').slice(0, 6000) };
 }
@@ -595,7 +624,7 @@ async function doText(f, rep) {
   if (v == null || v === '') return 'left';
   let val = String(v);
   const type = (el.getAttribute('type') || 'text').toLowerCase();
-  if (type === 'number') { const n = val.replace(/[$,\s]/g, ''); if (!/^-?\d+(\.\d+)?$/.test(n)) return 'left'; val = n; }
+  if (type === 'number' || (el.closest && el.closest('crux-number-component, crux-integer-component, crux-bigint-component, crux-decimal-component, crux-currency-component'))) { val = L.numberFrom(q, val); if (!val) { if (f.req) rep.ask.push(q); return 'left'; } }
   if (type === 'email' && !/@/.test(val)) return 'left';
   if (type === 'url' && !/^https?:\/\//i.test(val)) return 'left';
   if (el.maxLength > 0 && val.length > el.maxLength) { val = fitText(q, val, el.maxLength); if (!val) { if (f.req) rep.ask.push(q); return 'left'; } }
@@ -672,6 +701,7 @@ async function doSelect(f, rep) {
   rep.filled.push([q, texts[i]]);
   return 'filled';
 }
+const NO_CHOICE = /^-+\s*none\s*-+$/i;   // Zoho's empty menu reads "-None-"
 function comboValue(el) {   // what a combobox shows as chosen ('' when nothing / a placeholder)
   for (let p = el.parentElement, i = 0; p && i < 5; p = p.parentElement, i++) {
     if (p.querySelectorAll('[role="combobox"]').length > 1) break;
@@ -680,7 +710,7 @@ function comboValue(el) {   // what a combobox shows as chosen ('' when nothing 
   }
   if (el.tagName === 'INPUT') { const v = clean(el.value); return v && !WEAK.test(v) ? v : ''; }
   const t = strip(el) || clean(el.getAttribute('aria-label') || '').replace(clean(labelOf(el) || ''), '');
-  return t && !WEAK.test(t) ? t : '';
+  return t && !WEAK.test(t) && !NO_CHOICE.test(t) ? t : '';
 }
 function listFor(el) {
   for (const a of ['aria-controls', 'aria-owns', 'data-menu-id']) { const lb = byId(el, el.getAttribute(a)); if (lb) return lb; }
@@ -721,7 +751,7 @@ async function doCombo(f, rep) {
   dbg('combo', q, prefs[0]);
   const before = optsBefore();
   let opts = await openList(el, before);
-  let texts = mask(opts.map(o => clean(o.textContent)), q), i = pickIn(texts);
+  let texts = mask(opts.map(o => clean(o.textContent)).map(t => NO_CHOICE.test(t) ? '' : t), q), i = pickIn(texts);
   dbg('opened', q, opts.length, i, texts.slice(0, 5).join(' | '));
   if (i < 0 && el.tagName === 'INPUT' && !el.readOnly) {   // long or searched lists: type the answer to narrow it
     setText(el, loc ? 'Santa Clara' : ((prefs.find(p => !/^__/.test(p)) || '').slice(0, 30)), true);
@@ -752,8 +782,18 @@ async function tick(el) {
   if (!canClick(target)) return false;
   realClick(target); await sleep(150);
   if (!isOn(el) && target !== el && canClick(el)) { el.click(); await sleep(150); }
+  if (!isOn(el) && el.tagName !== 'INPUT') {   // Workable: the visible box ignores a click on itself; the space key or the label inside it work
+    await sleep(250);
+    if (!isOn(el)) { try { el.focus(); } catch (e) {} for (const t of ['keydown', 'keypress', 'keyup']) el.dispatchEvent(new KeyboardEvent(t, { key: ' ', code: 'Space', keyCode: 32, which: 32, bubbles: true, cancelable: true, composed: true })); await sleep(300); }
+    const l = !isOn(el) && el.querySelector('label'); if (l && canClick(l)) { realClick(l); await sleep(300); }
+  }
   if (isOn(el)) L.leave(el, false);
   return isOn(el);
+}
+function ariaAnswered(e) {   // a [role=radio] / [role=checkbox] question: answered when one of its options is on (null = another kind of field)
+  const r = e.getAttribute('role'); if (!/^(radio|checkbox)$/.test(r || '')) return null;
+  const box = e.closest('[role="radiogroup"], fieldset, [role="group"]');
+  return isOn(e) || !!(box && [...box.querySelectorAll('[role="' + r + '"]')].some(isOn));
 }
 async function doRadios(g, rep) {
   const ins = g.members, q = g.q;
@@ -1298,7 +1338,7 @@ function stillEmpty() {   // required questions on the page that are still unans
   const out = [];
   for (const [q, e] of allLeft) {
     if (!e.isConnected || !(shown(e) || shown(e.parentElement))) { allLeft.delete(q); continue; }
-    const answered = WDF.has(e) ? !!wdValue(WDF.get(e)) : e.tagName === 'SELECT' ? (e.selectedIndex >= 0 && !placeholderOpt(e.options[e.selectedIndex])) : /radio|checkbox/.test(e.type || '') ? !!(e.name && [...(e.form || document).querySelectorAll('input[name="' + CSS.escape(e.name) + '"]')].some(isOn)) || isOn(e) : !!comboValue(e) || !!clean(e.value || '');
+    const aria = ariaAnswered(e), answered = aria != null ? aria : WDF.has(e) ? !!wdValue(WDF.get(e)) : e.tagName === 'SELECT' ? (e.selectedIndex >= 0 && !placeholderOpt(e.options[e.selectedIndex])) : /radio|checkbox/.test(e.type || '') ? !!(e.name && [...(e.form || document).querySelectorAll('input[name="' + CSS.escape(e.name) + '"]')].some(isOn)) || isOn(e) : !!comboValue(e) || !!clean(e.value || '');
     if (answered) { allLeft.delete(q); continue; }
     out.push(q);
   }
@@ -1352,7 +1392,7 @@ function start() {
     }
   });
   try { mo.observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'aria-hidden', 'style', 'class'] }); } catch (e) {}
-  setInterval(() => { const s = sig(); if (s !== lastSig) { lastSig = s; schedule(600); } }, 2500);   // changes inside shadow roots / route changes
+  setInterval(() => { try { oracleNote(); } catch (e) {} const s = sig(); if (s !== lastSig) { lastSig = s; schedule(600); } }, 2500);   // changes inside shadow roots / route changes
 }
 start();
 }

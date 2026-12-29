@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-29.9';
+const VERSION = '2026-12-29.10';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -453,6 +453,15 @@ const ACK = /agree|acknowledge|consent|certify|confirm|privacy|terms|policy|accu
 const PERSONAL_CERT = /personally (completed|filled|prepared|written|wrote) (out )?(this|the|my) (application|form)|completed (this|the) application (myself|personally|on my own)/i;
 const BAY_OFFICE = [/santa clara/i, /san jose|sunnyvale|mountain view|palo alto|menlo park|cupertino|redwood city|san mateo/i, /san francisco|bay area|south san francisco|oakland/i, /remote.{0,15}(us|united states)|united states.{0,10}remote/i, /remote/i];
 
+function numberFrom(q, v) {   // a number-only box takes no words (2026-12-29: "$250,000 - $325,000 (negotiable ...)" left an Ashby salary box empty and the run skipped the job): the figure alone, '' when the answer holds none
+  const s = clean(String(v == null ? '' : v)), n = s.replace(/[$,\s]/g, '').replace(/(usd|\+)$/i, '');
+  if (/^-?\d+(\.\d+)?$/.test(n)) return n;
+  const pay = s.match(/^(?:usd|us)?\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d{5,7})\b/i); if (pay) return pay[1].replace(/,/g, '');
+  if (/notice period|how soon|when (can|could) you (start|join)|availab\w* to start/i.test(q)) { if (/\bdays?\b/i.test(q)) return '14'; if (/\bweeks?\b/i.test(q)) return '2'; }   // he can start within two weeks
+  const yrs = /\byears?\b|\byrs\b/i.test(q) && s.match(/^(?:about |around |over |more than |approximately )?(\d{1,2})\s*\+?\s*(?:years?|yrs)\b/i); if (yrs) return yrs[1];
+  const ppl = /\b(team|people|reports|engineers|headcount|size|managed)\b/i.test(q) && s.match(/^(?:about |around |over |more than |up to |approximately )?(\d{1,3})\s*\+?\s*(?:engineers|people|reports|developers|members)?\b/i); if (ppl) return ppl[1];
+  return '';
+}
 async function answerText(e, q, input, rep) {
   const path = e.getAttribute('data-field-path') || '';
   const cur = input.value || '';
@@ -484,6 +493,7 @@ async function answerText(e, q, input, rep) {
   }
   if (v == null || v === '') return !!cur.trim();
   if (cur.trim() && input.tagName === 'TEXTAREA' && !/cover letter/i.test(q)) return true;
+  if (input.type === 'number') { v = numberFrom(q, v); if (!v) { if (isRequired(e) && !cur.trim()) rep.ask.push(q); return !!cur.trim(); } }
   if (JOB.noAi && String(v).length > 140) { if (isRequired(e) && !cur.trim()) rep.ask.push(OWN_WORDS + q); return !!cur.trim(); }   // this employer asks for answers written without AI
   if (cur !== v) setValue(input, v);
   leave(input);
@@ -1393,7 +1403,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

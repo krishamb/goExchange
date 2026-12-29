@@ -50,7 +50,7 @@ amrun = open(os.path.join(HERE, "amrun.js")).read()   # the Apply Myself run (20
 GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://*.bamboohr.com/*",
     "https://ats.rippling.com/*", "https://jobs.gem.com/*", "https://*.successfactors.com/*", "https://*.successfactors.eu/*",
     "https://*.sapsf.com/*", "https://*.sapsf.eu/*", "https://*.pinpointhq.com/*", "https://workforcenow.adp.com/*", "https://myjobs.adp.com/*",
-    "https://*.teamtailor.com/*", "https://*.zohorecruit.com/*", "https://app.dover.com/*", "https://*.ultipro.com/*",
+    "https://*.teamtailor.com/*", "https://*.zohorecruit.com/*", "https://*.zohorecruit.eu/*", "https://*.zohorecruit.in/*", "https://app.dover.com/*", "https://*.ultipro.com/*",
     "https://recruitingbypaycor.com/*", "https://www.recruitingbypaycor.com/*", "https://*.applytojob.com/*", "https://*.clearcompany.com/*",
     "https://www.comeet.com/*", "https://*.oraclecloud.com/*", "https://jobs.jobvite.com/*", "https://app.jobvite.com/*",
     "https://job-boards.greenhouse.io/*", "https://job-boards.eu.greenhouse.io/*", "https://boards.greenhouse.io/*", "https://boards.eu.greenhouse.io/*",

@@ -2586,3 +2586,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29: leadership roles in other US cities (outside the applicant's NYC / SF / remote scope) would add only about a dozen real matches this week: not worth raising.
 - 2026-12-29: pay_max() converts other countries' dollars (CA$, A$, NZ$, S$, HK$, MX$, NT$, R$ and the codes CAD, AUD ... written on the amount itself) before the $180K floor: a remote Canada / US role at
   CA$154-193K (about US$113-141K) had passed as $193K. US amounts are untouched (88,553 saved pay strings compared).
+- 2026-12-29 17:25Z: form filler 2026.12.29.10, after testing 13 real forms with a made-up identity (nothing can be sent):
+  * Workable: yes / no questions (work authorization, sponsorship) had stayed open AND unreported: the visible box ignores a click on itself (the space key or the inner label works), and the "still open" check took the option's text for an answer.
+  * Zoho Recruit (.com, .eu, .in): first name, phone, currency, years of experience, expected salary and highest qualification had stayed blank unreported: labels are read from cx-prop-label, "-None-" counts as empty, the asterisk is
+    looked for on the row, number boxes get a plain number.
+  * Number-only boxes everywhere (also Ashby): "$250,000 - $325,000" cannot be typed there and left the box empty, so the automatic run skipped the job. Now 250000; years, team size and notice period (days / weeks) likewise.
+  * A question whether he can be in the office five days a week (or "Monday-Friday") is left to him in the filler and in every bot: such roles are out in New York and San Francisco (applicant 2026-12-22; replaces the
+    2026-09-30 answer "5 days on-site OK in the Bay Area").
+  * Job title and employer for the "why" answers come from the page's own job data (schema.org) first, then a cleaned heading: "Apply", "Career Page", "Candidate Experience Site" and tag lines are cut; Oracle's title is kept from the posting page.
+- An application form can state an office rule the posting does not mention: The Ride Platform's (Workable) asks for Monday-Friday in the office: dropped. Look at the form's questions before listing a role by hand.

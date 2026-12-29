@@ -957,7 +957,7 @@ CHOICE_RULES=[
  (r"drake software professional customer|taxact professional customer", ["No","no"]),
  (r"track and report certain payments and transfers of value", ["No","no"]),
  (r"previously applied for employment with", ["No","no"]),
- (r"highest level of education", ["Bachelor's Degree","Bachelors Degree","Bachelor's","Bachelor","Bachelors","BS/BA","BS / BA","B.S./B.A.","BA/BS","BA / BS","B.A./B.S.","Undergraduate"]),   # B.E. Computer Science (Formation Bio Oct 16 lists PhD / MBA / MS/MA / BS/BA)
+ (r"highest (level of education|(level of )?(education(al)? )?qualifications?\b)", ["Bachelor's Degree","Bachelors Degree","Bachelor's","Bachelor","Bachelors","BS/BA","BS / BA","B.S./B.A.","BA/BS","BA / BS","B.A./B.S.","Undergraduate"]),   # B.E. Computer Science (Formation Bio Oct 16 lists PhD / MBA / MS/MA / BS/BA)
  (r"commutable proximity to .{0,60}office|open to relocat\w* (before|to)", ["I am willing to relocate before starting employment","willing to relocate","Yes"]),
  (r"best describes your data leadership experience", ["I was the founding or first senior data leader and built the function from a small base"]),
  (r"identify as transgender", ["No","no","Decline to Answer","Decline to answer","I decline to answer"]),
@@ -1782,6 +1782,7 @@ _Q_FIRED=r"^(?!.*\b(?:military|armed forces|national guard|reserves)\b).*?\b(?:h
 _Q_VALUES=r"\b(?:which|what|one|any|some) of (?:our |these |those |the |the following )?(?:\w+ )?(?:core |company |corporate |cultural )?values\b|\b(?:core|company|our|these) values?\b.{0,120}\b(?:speaks?|resonat\w*|relate|stands? out|identify|embod\w*|lived?|connect\w*|most to you)\b"   # which of the employer's values speaks to him is the applicant's own choice (2026-12-29: "elaborate on one of values that speaks most to you" got a leadership paragraph that names none)
 _Q_EXT=r"^(your |work |office |home |mobile |business |cell |primary )?(phone|telephone|tel\.?|contact)? ?(number)? ?(ext\b\.?|extension)( (number|no\.?|#|code))?\s*(\(.{0,40}\))?\s*[*:]?\s*$"   # 2026-12-29: a phone extension box got the whole phone number from the phone rule; there is none, so it stays empty
 FRONT_TEXT=[
+ (r"^\W*(total |overall |relevant |work |professional )*(years of )?experience\W*(\(?in )?\(?(years|yrs)\)?\W*$", "25"),   # Zoho's standard field "Experience in Years"
  (_Q_EXT, ""),
  (_Q_VALUES, ""),
  (_Q_FIRED, ""),
@@ -1827,8 +1828,16 @@ _Q_RELATED=(r"^(?!.*\b(?:government\w*|officials?|politic\w*|public (?:office|se
  r"(?:are (?:you|any of your (?:family|relatives)[\w ]{0,20})|is (?:any(?:one| member)|a member)|do you have (?:any |a )?(?:immediate )?(?:family|relatives?)|do (?:any of )?your (?:family|relatives))\b[^?]{0,60}?(?:\brelated (?:to|by)|\brelatives?|\bfamily members?|family|relatives)\b[^?]{0,120}\b(?:employees?|associates?|staff|team members?|anyone|someone|colleagues?|works?|working|employed)\b")   # 2026-12-29: relatives at the hiring company: none (RULES 2026-12-26)
 _Q_MINYEARS=(r"^(?!.*\b(?:electrical|mechanical|civil|chemical|sales|security|data cent\w*|manufactur\w*|field|customer|support|solutions|product|project|program|network\w*|front[- ]?end|mobile|ios|android|salesforce|sap|servicenow|guidewire|react|angular|node(?:\.?js)?|ruby|scala|php|kotlin|swift|snowflake|dbt|tableau|health\w*|pharma\w*|biotech|embedded|firmware|hardware|robot\w*|games?|gaming|clearance|federal|government|director|executive|vp|c-level)\b)"
  r"(?:do|can) you (?:have|possess|bring)\b[^?]{0,40}?\b(?:[1-9]|1\d|2[0-5]|three|five|seven|eight|ten|twelve|fifteen|twenty)\s*(?:\+|or more|plus)?[ -]?\s*years?\b[^?]{0,60}\b(?:software|back[- ]?end|programming|distributed systems|technical architecture|system design)\b")   # "Do you have at least 8 years of experience across software engineering, ... or technical architecture?": 25+ years
+# 2026-12-29 (a Workable form: "This is an in-office role. Can you work from our Austin, TX, or San Francisco, CA, office Monday-Friday?" had been answered Yes): roles that REQUIRE five
+# days a week in the office are out in New York and in San Francisco (applicant 2026-12-22; replaces "5 days on-site OK in the Bay Area" of 2026-09-30), so the question stays with the applicant.
+_Q_OFFICE5=(r"^(?!.*\b(?:3|4|three|four)\s*(?:-|\u2013|\u2014|to|or)\s*(?:5|five)\b)(?!.*open to working (?:5|five) days onsite in one of our)(?!.*\b(?:remote|remotely|hybrid)\b)"
+ r"(?=.*\b(?:on[- ]?site|in[- ]?office|in[- ]?person|office|headquarters|hq)\b)"
+ r".*(?:\b(?:5|five)\s*(?:full\s*)?(?:days?|x)\b|\bmon(?:day)?s?\s*(?:-|\u2013|\u2014|to|through|thru)\s*fri(?:day)?s?\b|\b(?:every|each) (?:week|work|working |business )day\b)")
 FRONT_CHOICE=[
  (_Q_FIRED, ["__ASK__"]),
+ (_Q_OFFICE5, ["__ASK__"]),
+ (r"^\W*(salary |preferred )?currency\W*$", ["USD","US Dollar","US Dollars","United States Dollar","USD ($)","$"]),   # Zoho: a menu beside the salary box
+ (r"(available|able|willing) .{0,40}\bmon(day)?s?\s*(-|\u2013|\u2014|to|through|thru)\s*fri(day)?s?\b", ["Yes","yes"]),   # normal working days (questions about the office on those days are caught by the line above)
  (_Q_RELATED, ["No","no","None","Not applicable","N/A"]),
  (_Q_MINYEARS, ["Yes","yes","Y","True"]),
  (r"(hold|have) (an? |any )?(active|current|valid)[^?.]{0,30}professional licen[cs]es?\b", ["No","no"]),   # 2026-12-29 (an accounting firm's form): he holds no professional license
