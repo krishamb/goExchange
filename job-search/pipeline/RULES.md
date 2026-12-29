@@ -2628,3 +2628,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   hacker-careers.com, jobsignal.dev and jsonresume.org/jobs repeat the monthly Hacker News thread (hnjobs.py reads that itself).
 - Getro job pages hold `postedAt`, `deactivatedAt` and `status` in their page data: a quick way to date an undated opening on a
   company's own page when its investor runs a Getro board.
+- 2026-12-29 19:05Z: ownpages.py reads Greenhouse job lists that employers embed in their own careers page (absolute_url, title,
+  first_published), lets the employer's day decide (the job number only where no day is given) and drops numbers beyond the newest
+  ones seen (table TOP, 2026-12-29; it grows by 4,000 a day). 85 employers are read this way every hour, among them iCapital,
+  Point72, IMC, Trumid, PDT, Komodo Health, Zipline. New: gh_ownsites.py <raw.json…> looks for more after each Greenhouse round:
+  website from the text of the company's own postings, careers link from its home page, kept only when job numbers are on the page
+  (about one website in six). gh_round.sh runs it by itself.
