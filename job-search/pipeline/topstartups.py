@@ -29,7 +29,7 @@ def cards(b):
         m = re.search(r'id="startup-website-link"><h7[^>]*>(.*?)</h7>', c, re.S); t = re.search(r'<a href ="([^"]+)"[^>]*><h5[^>]*id="job-title">(.*?)</h5>', c, re.S); l = re.search(r'fa-map-marker-alt"></i>\s*(.*?)\s*</h7>', c, re.S); p = re.search(r"Posted:\s*([^<\n]+)", c); y = re.search(r"Experience:\s*([^<\n]+)", c)
         if m and t:
             s = (p.group(1) if p else "").strip().lower(); n = re.search(r"\d+", s); d = 0 if "today" in s or "hour" in s or "minute" in s else (int(n.group(0)) if n else 1) * (30 if "month" in s else 7 if "week" in s else 1)
-            yield {"company": html.unescape(m.group(1)).strip(), "title": re.sub(r"(?<=[a-z0-9)\]])New$", "", html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<[^>]+>\s*New\s*</[^>]+>", "", t.group(2))))).strip()).strip(), "url": html.unescape(t.group(1)), "loc": html.unescape(l.group(1)).strip() if l else "", "age": d, "yoe": y.group(1).strip() if y else ""}
+            yield {"company": html.unescape(m.group(1)).strip(), "title": re.sub(r"(?<=[A-Za-z0-9)\]])New$", "", html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<[^>]+>\s*New\s*</[^>]+>", "", t.group(2))))).strip()).strip(), "url": html.unescape(t.group(1)), "loc": html.unescape(l.group(1)).strip() if l else "", "age": d, "yoe": y.group(1).strip() if y else ""}
 A, n, cut = {}, 0, 0; t0 = time.time(); stop = False
 for role in ROLES:
     for pl in PLACES:

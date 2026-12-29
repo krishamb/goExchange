@@ -83673,5 +83673,29 @@
   "id": "e9bc1c92ee67",
   "added": "2026-12-29T19:33:56Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Modivcare",
+  "title": "Vice President of Engineering",
+  "url": "https://modivcare.wd1.myworkdayjobs.com/careers/job/Remote/Vice-President-of-Engineering_JR104144",
+  "apply_url": "https://modivcare.wd1.myworkdayjobs.com/careers/job/Remote/Vice-President-of-Engineering_JR104144",
+  "note": "Posted 2026-12-29 (other); remote, Remote, United States; $275,000 - $330,000. Posted 2026-12-29 (employer); Modivcare Monitoring, reports to the service line's CEO; software, QA/SDET, DevOps, infrastructure; 20+ years, 15+ leadership, VP Eng/CTO in a regulated environment; Workday JR104144; Workday sign-in needed. Found through ExecThread's hidden listing. Source: ExecThread + YC 2026-12-29.",
+  "id": "f5aa4b08501e",
+  "added": "2026-12-29T21:03:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "yc",
+  "company": "Asakana",
+  "title": "Founding Engineer",
+  "url": "https://www.ycombinator.com/companies/asakana/jobs/V5Q5VBm-founding-engineer",
+  "apply_url": "https://www.ycombinator.com/companies/asakana/jobs/V5Q5VBm-founding-engineer",
+  "note": "Posted 2026-12-29 (yc); on-site (days not stated), San Francisco, CA; $140K - $215K. Posted 2026-12-29 (employer, YC F26); in person in San Francisco, days not stated; AI agent for food distributors' orders; TypeScript, Python; apply on YC (sign-in) with 3-5 sentences in his own words. Source: ExecThread + YC 2026-12-29.",
+  "id": "e383919dec08",
+  "added": "2026-12-29T21:03:43Z",
+  "sent": []
  }
 ]

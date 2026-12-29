@@ -2673,3 +2673,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   are from August, a remote AI engineer job from June), Comeet jobs without a date that are months old by their running number, a "remote US" data lead whose own
   page says Chennai. 90 rejected leadership / AI titles were read too: all rightly out. topstartups.py glued its "New" badge to titles and can name the wrong
   employer: both fixed (the board's own name in the link is checked against the log as well).
+- 2026-12-29 21:05Z Greenhouse (US API): the next round now starts 1 hour after a refusal, like every other host (before: 2 hours, and 4-5 hours until Dec 28).
+  Reason: rounds after 4-5.7 h gaps read a few, a few, 14, 107, 76 and 3 boards, rounds after 2 h gaps 46, 39, 18 and 4, so the length of the pause hardly
+  matters; the allowance for keyless requests is shared and simply emptier in the US daytime. Unchanged: one request every 12 s, stop at the first refusal, no
+  other request to boards-api.greenhouse.io in between, no key, no reading of the board pages instead. If the hourly rounds read almost nothing for a day, go
+  back to 2 hours. harvest.py keeps its own floor of about 2 hours between two main rounds; the named boards of gh_first.txt come first in every round.
+- 2026-12-29 21:15Z ExecThread: a hidden listing with the words "Hiring Company Hidden Company" was taken from the employer's own careers site, so it can be found and
+  applied to; without them it is a recruiter's search. The last "About the Company" line (what the company does, public or private, age, head count) names the
+  employer after a guess or two: look at its own careers page (`siteboards.py`, `probe/fund/links.py`) or make ONE search on its public Workday page. First result:
+  a remote VP of Engineering role on the day it was posted. The reader now prints the company line and which kind it is, and reads infrastructure, payments and
+  field-CTO titles as well. `$SC/oneoff/et_hidden.py` rereads the last eight days with the company lines, `et_read.py <end of address> ...` one listing.
