@@ -76,6 +76,12 @@ ALIAS = {"particleresearch": "cronos", "particleresearchlimited": "cronos", "cro
          "root": "rootinsurance",   # 2026-12-18 (dice lane): "Root Inc." / "Root" is Root Insurance (reviewed and applied under that name)
          "relish": "eftsure",   # 2026-12-28: Eftsure's Teamtailor posting names the employer "Relish"
          "applied": "appliedintuition"}   # company-name variants of one employer (2026-12-04: Cash App roles are Block's; the ledger keys them under block; 2026-12-05: the ledger keys Kobie as Kobie Marketing)
+# 2026-12-29: more name pairs live in a private file (they come from the applications log, so they stay out of the repository)
+def _private_alias():
+    try: return json.load(open(os.path.join(os.environ.get("JOBS_DIR") or PRIVATE_DIR, "alias_private.json")))
+    except Exception: return {}
+PRIVATE_DIR = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/f"
+ALIAS.update({k: v for k, v in _private_alias().items() if k not in ALIAS})
 _COUNTRY = re.compile(r"[\s,]+(usa|u\.s\.a\.?)\s*$")   # 2026-12-01: "DoorDash USA" (a Greenhouse company name) is DoorDash
 @functools.lru_cache(maxsize=200000)   # 2026-12-28: pure functions, called ~40,000 times per allow()
 def key(s):
@@ -182,7 +188,23 @@ def prior(company):
     # Magnitude Software), so the number of clearly different roles counts as well.
     unnamed = any(re.search(r"reject", f"{v.get('status') or ''} {v.get('note') or ''}", re.I) and not v.get("rejected_roles") and not rej
                   and int(v.get("count") or 0) > len(v.get("roles") or []) for v in hits)
-    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "unnamed_rejection": unnamed, "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles))])}
+    # 2026-12-29: one employer can be filed under two names; an entry without a role name is an application of its own unless
+    # another entry has a date within two days of it.
+    extra, days = 0, [_day(d) for v in hits if v.get("roles") for d in (v.get("dates") or [])]
+    if len(hits) > 1:
+        for v in hits:
+            if v.get("roles") or not int(v.get("count") or 0): continue
+            for d in sorted({_day(d) for d in (v.get("dates") or [])} - {None}):
+                if not any(o and abs(o - d) <= 2 for o in days): extra += 1; days.append(d)
+    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "unnamed_rejection": unnamed,
+            "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles)) + extra])}
+
+def _day(d):
+    m = re.match(r"(\d{4})-(\d\d)-(\d\d)", str(d or ""))
+    if not m: return None
+    import datetime
+    try: return datetime.date(*map(int, m.groups())).toordinal()
+    except ValueError: return None
 
 _NOT_A_ROLE = re.compile(r"(?i)recorded|filled|e-?mail|rejection|candidates?\b|recruiter|interview process|moved forward|\bworkday\b|^\s*$")
 @functools.lru_cache(maxsize=20000)

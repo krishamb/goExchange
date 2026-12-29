@@ -2494,3 +2494,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 
 - 2026-12-29 Greenhouse round h1229a: started 06:32Z (5 h 27 min after the last refusal), refused 06:47:52Z after 76 boards (9
   named, 50 priority, 17 of the rotation, now at board 1139); 2 kept, nothing new. Next round 11:50Z, tag h1229b.
+- 2026-12-29 ~07:55Z: the machine **stays up after a turn while a tracked background command (Bash run_in_background) runs** (tested:
+  a waiter kept Paylocity and BambooHR reading from 07:03Z to 07:59Z between turns). So end a turn with such a waiter when a
+  long read is going; nohup / setsid alone is not enough.
+- 2026-12-29: ADP (3,468 employers), Paylocity (5,601) and BambooHR (5,343) have all been read once with the widened titles; the
+  "rest" tiers gave nothing usable. Daily: core lists; weekly: broad; the rest at most monthly.
+- 2026-12-29 ~08:15Z: some employers sit under two names in the applications log (board name and legal name), so the per-company
+  limit counted them apart. The pairs are joined through gates.ALIAS plus **alias_private.json** in the private folder: pairs that
+  come from the log are never written into this repository (nor into notes, comments or commit messages; the repository is public).
+  gates.prior() now also counts an entry without a role name as its own application unless another entry has a date within two days.
