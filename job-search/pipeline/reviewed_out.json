@@ -4946,8 +4946,8 @@
  "https://job-boards.greenhouse.io/protonai/jobs/6305601004": {
   "company": "Proton.ai",
   "title": "Product Manager (EU)",
-  "at": "2026-12-24T01:24:51Z",
-  "why": "EU-based role (Greenhouse h1223h)"
+  "why": "EU role",
+  "at": "2026-12-29T06:48:28Z"
  },
  "https://job-boards.greenhouse.io/tenstorrent/jobs/4969360007": {
   "company": "Tenstorrent",
@@ -13588,5 +13588,17 @@
   "title": "Principal Architect, Data and AI",
   "why": "needs Microsoft Purview / Fabric governance and Kimball modelling; presales advisory; window ends Dec 28",
   "at": "2026-12-29T05:54:39Z"
+ },
+ "https://job-boards.greenhouse.io/consilio/jobs/4567524009": {
+  "company": "Consilio",
+  "title": "Lead Consultant, AI & Analytics",
+  "why": "eDiscovery client consultant",
+  "at": "2026-12-29T06:48:28Z"
+ },
+ "https://job-boards.greenhouse.io/brighthire/jobs/6304757004": {
+  "company": "BrightHire",
+  "title": "Founding Solutions Engineer",
+  "why": "pre-sales solutions engineer",
+  "at": "2026-12-29T06:48:28Z"
  }
 }

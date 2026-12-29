@@ -2485,3 +2485,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   reason to leave a role out. Two came back that way (remote C#/.NET architect role on UKG; New York hybrid backend principal on
   Workable). A UKG posting page carries PostedDate in CandidateOpportunityDetail(...). argano.com answers 403 (address blocked):
   not read. Jobgether offer ids start with the discovery time in hex seconds (first 8 digits), not the posting day.
+
+- 2026-12-29 ~06:31Z: **the cloud machine is shut down a few minutes after a turn ends** (uptime 0 at the next wake-up; every
+  log stopped at 06:01:35Z, six minutes after the last reply). Nothing started with setsid / nohup survives that, also no
+  `sleep until ...` starter. So long reads run only while a turn is active; readers that remember what they read (ccsweep's
+  _done.json, oracle.py's _part.json) are simply started again with the same tag. A timed Greenhouse round needs the scheduled
+  message, not a background waiter.
+
+- 2026-12-29 Greenhouse round h1229a: started 06:32Z (5 h 27 min after the last refusal), refused 06:47:52Z after 76 boards (9
+  named, 50 priority, 17 of the rotation, now at board 1139); 2 kept, nothing new. Next round 11:50Z, tag h1229b.
