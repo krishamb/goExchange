@@ -2683,3 +2683,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   employer after a guess or two: look at its own careers page (`siteboards.py`, `probe/fund/links.py`) or make ONE search on its public Workday page. First result:
   a remote VP of Engineering role on the day it was posted. The reader now prints the company line and which kind it is, and reads infrastructure, payments and
   field-CTO titles as well. `$SC/oneoff/et_hidden.py` rereads the last eight days with the company lines, `et_read.py <end of address> ...` one listing.
+- 2026-12-29 21:26Z New source `remexec.py` (daily step `re`): remoteexecutivejobs.com, ~2,600 remote director / VP / head / chief roles in the US, about 60 a day; robots.txt open,
+  list pages carry title, company, pay and day. First read: 434 roles of the last 7 days, 35 not judged before, none usable (it repeats old and staffing-agency listings and has
+  no employer link), but a VP of Engineering role stood there within hours of its publication. Use it for leads and as a check of coverage. partech.com: Cloudflare block, don't retry.

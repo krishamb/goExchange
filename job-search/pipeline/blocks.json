@@ -5537,5 +5537,11 @@
   "code": 403,
   "why": "Cloudflare block page on /careers/: don't retry",
   "at": "2026-12-29T21:02:31Z"
+ },
+ "partech.com": {
+  "until": 1801171432.2754517,
+  "code": 403,
+  "at": "2026-12-29T21:23:52Z",
+  "note": "block page on /careers/"
  }
 }
