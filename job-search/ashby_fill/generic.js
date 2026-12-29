@@ -551,7 +551,7 @@ async function doText(f, rep) {
   if (isPhone && !/^\s*\+/.test(val) && /^\+(?!1\b|1\d{10}$)\d/.test(el.value.replace(/[\s()-]/g, '')) && (L.me() || {}).phone === val) {   // the applicant's number is a US one
     setText(el, '+1 ' + val); await sleep(60);
   }
-  rep.filled.push([q, val.slice(0, 70)]);
+  rep.filled.push([q, val.slice(0, 70)]); L.said(rep, q, val);
   return 'filled';
 }
 async function doDate(f, rep) {
@@ -800,6 +800,7 @@ async function doFile(f, rep) {
 
 // ---------------- one pass over the page ----------------
 let busy = false, again = false, timer = 0, lastKey = 0, lastRep = null, runs = 0, lastSig = '', ownFocus = null, lastPath = '';
+let saidNow = [];
 const allLeft = new Map(), allAsk = new Set(), allFilled = [];
 let resumeNote = '';
 function looksLikeForm(fields) {
@@ -821,7 +822,7 @@ async function fill(opts = {}) {
     const rs = roots();
     let fields = collect(rs);
     if (!opts.force && !looksLikeForm(fields)) { busy = false; if (manual) status('No application form found on this page yet.'); return null; }   // force: wellfound.js knows the modal is the form
-    if (lastPath !== location.pathname) { lastPath = location.pathname; allLeft.clear(); allAsk.clear(); allFilled.length = 0; filledTotal = 0; resumeNote = ''; }
+    if (lastPath !== location.pathname) { lastPath = location.pathname; saidNow = []; allLeft.clear(); allAsk.clear(); allFilled.length = 0; filledTotal = 0; resumeNote = ''; }
     setupJob();
     if (manual) for (const f of fields) { const s = st(f.el); s.done = false; s.tries = 0; }
     const active = deepActive();
@@ -873,6 +874,7 @@ async function fill(opts = {}) {
     for (const q of rep.ask) allAsk.add(q.slice(0, 90));
     for (const x of rep.filled) allFilled.push(x);
     filledTotal = new Set(allFilled.map(x => x[0])).size;
+    if ((rep.said || []).length) { saidNow = saidNow.filter(x => !rep.said.some(y => y[0] === x[0])).concat(rep.said); L.logSaid({ said: saidNow }); }   // several passes fill one form: keep all its written answers
     lastRep = rep; runs++;
     report(rep);
     return rep;

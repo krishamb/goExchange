@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-29.3';
+const VERSION = '2026-12-29.4';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -452,7 +452,7 @@ async function answerText(e, q, input, rep) {
   if (cur.trim() && input.tagName === 'TEXTAREA' && !/cover letter/i.test(q)) return true;
   if (cur !== v) setValue(input, v);
   leave(input);
-  rep.filled.push([q, String(v).slice(0, 60)]);
+  rep.filled.push([q, String(v).slice(0, 60)]); said(rep, q, v);
   return true;
 }
 async function answerLocation(e, q, input, rep) {
@@ -1032,12 +1032,23 @@ function biLandingOther() {   // Greenhouse: a one-job Greenhouse Click Run (ghr
   } catch (e) {}
 }
 const LOG_KEY = 'runlog';
+// 2026-12-29: the written answers each application got, kept in this browser only (newest 600 applications); they are part of "Download log"
+const SAID_KEY = 'said';
+function said(rep, q, v) { if (String(v).length > 60) (rep.said = rep.said || []).push([clean(q).slice(0, 160), String(v).slice(0, 1200)]); }
+function logSaid(rep, item) {
+  try {
+    if (!rep || !(rep.said || []).length) return;
+    const it = item || {}, u = it.u || location.href.split(/[?#]/)[0]; const L = (S.get(SAID_KEY, []) || []).filter(e => e.u !== u);
+    L.push({ at: new Date().toISOString(), c: it.c || JOB.company || '', t: it.t || JOB.title || '', u, a: rep.said }); S.set(SAID_KEY, L.slice(-600));
+  } catch (x) {}
+}
 function logRun(e) { try { const L = S.get(LOG_KEY, []) || []; L.push(Object.assign({ at: new Date().toISOString() }, e)); if (L.length > 4000) L.splice(0, L.length - 4000); S.set(LOG_KEY, L); } catch (x) {} }
 const LOG_LABEL = { submitted: 'SUBMITTED (confirmation seen)', unconfirmed: 'CLICKED SUBMIT - NO CONFIRMATION', needs: 'NOT SUBMITTED - needs an answer', blocked: 'BLOCKED by Ashby (spam / unavailable)', captcha: 'CAPTCHA - not submitted', closed: 'CLOSED / no form', skipped: 'SKIPPED - already submitted earlier', stuck: 'STUCK - moved on', error: 'ERROR', unknown: 'UNKNOWN' };
 function logCSV() {
   const L = S.get(LOG_KEY, []) || []; const cols = ['at', 'run', 'n', 'company', 'title', 'result', 'detail', 'answered', 'fill_s', 'confirm_s', 'url'];
   const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
-  return [cols.join(',')].concat(L.map(e => cols.map(c => q(e[c])).join(','))).join('\n');
+  const A = (S.get(SAID_KEY, []) || []).map(e => ({ at: e.at, company: e.c, title: e.t, url: e.u, result: 'WRITTEN ANSWERS', detail: e.a.map(([x, y]) => `Q: ${x} | A: ${y}`).join(' || ') }));
+  return [cols.join(',')].concat(L.concat(A).map(e => cols.map(c => q(e[c])).join(','))).join('\n');
 }
 function downloadLog() {
   try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([logCSV()], { type: 'text/csv' })); a.download = `ashby_run_log_${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.csv`; document.body.appendChild(a); a.click(); a.remove(); }
@@ -1202,6 +1213,7 @@ async function batchStep(q) {
     status(`Submitting ${item.c} - ${item.t}...`); res = await submitForm();
   }
   else res = { status: 'needs', why: (rep.missing.concat(rep.ask).concat(rep.human.map(x => 'for you (bots asked not to answer): ' + x)).concat(rep.office.map(x => 'office days: ' + x)).map(x => x.slice(0, 60)).join('; ') + (rep.notes.length ? ' || ' + rep.notes.filter(n => n !== 'second pass').slice(0, 3).join(' | ') : '')).replace(/^ \|\| /, '') || 'not auto-submitted' };
+  logSaid(rep, item);
   res.answered = rep.filled.length; res.fillSecs = Math.round((Date.now() - tFill) / 1000) - (res.confirmSecs || 0);
   if (res.status === 'captcha' || !q.auto) {   // the applicant reviews and clicks Submit; the next job opens after the site confirms
     status(summary(rep) + (res.status === 'captcha' ? `\n\n${res.why}` : '') + `\n\nWhen you click Submit and the site confirms, the next job opens by itself.${q.auto ? ' (Moves on by itself after 3 minutes.)' : ''}`);
@@ -1288,7 +1300,7 @@ async function run(opts = {}) {
   if (!HAS_GM && !opts.manual && !S.get('autofill', false)) { status('Click "Fill this application".'); buttons([['Fill this application', () => run({ manual: true }), true]]); return; }
   status('Filling...'); buttons([]);
   const qq = S.get(Q_KEY, null); const mine = qq && qq.items && qq.items.find(x => x.id === curJobId());   // per-job answers of this posting, if a run page sent them
-  const rep = await fillForm({ prior: opts.prior || [], answers: (mine && mine.a) || undefined });
+  const rep = await fillForm({ prior: opts.prior || [], answers: (mine && mine.a) || undefined }); logSaid(rep);
   // apply on its own when asked to and the form is complete (bookmarklet single-job auto-submit)
   if (opts.submit && rep.ready && !captchaChallenge()) {
     banner('Submitting your application…', true);
@@ -1342,9 +1354,9 @@ async function boot() {
   if (curJobId() && (auto || window.__AKF) && (SITE === 'ashby' || /\/apply\/?$/.test(location.pathname))) { await sleep(1500); return run({ manual: true, submit: !!(window.__AKF && window.__AKF.auto) }); }
   ui(); status('Open an application, then click Fill.'); buttons([['Fill this application', () => run({ manual: true }), true], ['Run log', showLog], ['Download log', downloadLog]]);
 }
-window.__AKF_LOADED = { run, fillForm, submitForm, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
+window.__AKF_LOADED = { run, fillForm, submitForm, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
-const LIB = { R, S, me, P, sub, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
+const LIB = { R, S, me, P, sub, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
