@@ -20,7 +20,10 @@ def get(u):
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r: return r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
-            b = json.load(open(BLK)); b[HOST] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+            b = json.load(open(BLK)); said = {k.lower(): str(v)[:160] for k, v in (e.headers or {}).items() if k.lower() in ("retry-after", "server", "x-cache", "via", "content-type", "cf-mitigated")}
+            try: said["body"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e.read()[:4000].decode("utf-8", "replace"))).strip()[:400]
+            except Exception: pass
+            b[HOST] = {"until": time.time() + 3600, "code": e.code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "said": said}
             tmp = BLK + ".tmp%d" % os.getpid(); json.dump(b, open(tmp, "w"), indent=1); os.replace(tmp, BLK); raise SystemExit(f"REFUSED {e.code}: host paused 1 h")
         return None
     except Exception as e: print("  ERR", u[:90], type(e).__name__, flush=True); return None

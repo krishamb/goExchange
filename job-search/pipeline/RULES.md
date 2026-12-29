@@ -2550,3 +2550,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 12:52Z: gates.no_ai_asked(): postings that ask for application answers written without AI (10 of 3,200 Ashby / Lever boards). The filler (core.js noAiAsked, generic.js) and the
   Greenhouse bot fill the facts there (up to 140 characters) and leave every written answer to the applicant ("your own words (no AI): ..."). Name such a request on the Apply Myself card.
 - 2026-12-29: Pinpoint forms with the company setting careers_site_form_captchas = true show a reCAPTCHA picture challenge on Submit: Apply Myself (the filler fills them).
+
+- 2026-12-29 ~13:05Z: **New source: The Muse (www.themuse.com)**, about 112,600 postings of large employers in 23 maps of 5,000 (`/sitemap.xml` -> `/sitemaps/jobs-<n>.xml`). robots.txt
+  closes only /apply/, /jobs/*/*/apply and /hiring/*?*&; job pages carry JobPosting data with the true first day (`datePosted`), all places and the pay; the map's lastmod is only the last
+  refresh, so an entry with an older lastmod can never be inside the window. The direct employer link is not on the page: find the posting on the employer's own site. Read with
+  `boards_ld.py <tag> 7 muse` (2 s, one thread; part of the daily `ld` step from now on). Its old public API sits behind a browser check: not used. The word-filter check
+  (`<scratchpad>/probe/muse/held.py`) showed only roles already decided.
+- ID.me: "all roles are on-site five days per week" unless the posting says otherwise (its form asks to confirm it): out. careers-inc.nttdata.com (SuccessFactors) re-dates everything daily:
+  judge by the requisition number (387,710 = Dec 29).
+- 2026-12-29 12:33Z: job-boards.eu.greenhouse.io refused (403) after about 340 pages in 35 minutes at 5 s: read at most ~100 boards (300 pages) in one go, then pause an hour. gh_eu.py now keeps
+  the refusal's own words in blocks.json ("said").
+- Employers whose own job page refused on 2026-12-29 12:06Z were taken out of ownpages_hosts.txt: don't add them again.

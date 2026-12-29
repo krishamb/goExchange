@@ -1720,9 +1720,9 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1798520710.6575065,
+  "until": 1798552447.7955844,
   "code": 403,
-  "at": "2026-12-29T04:05:10Z",
+  "at": "2026-12-29T12:54:07Z",
   "note": "sites.py"
  },
  "www.citadelsecurities.com": {
@@ -5457,9 +5457,9 @@
   "why": "403 on a job page 2026-12-29 02:07Z"
  },
  "web3.career": {
-  "until": 1798523861.6579237,
+  "until": 1798552510.1957576,
   "why": "HTTP 503",
-  "at": "2026-12-29T04:57:41Z"
+  "at": "2026-12-29T12:55:10Z"
  },
  "www.remotesource.com": {
   "until": 1798522507.501348,

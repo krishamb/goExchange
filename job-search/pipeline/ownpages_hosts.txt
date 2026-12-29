@@ -17,7 +17,6 @@ https://www.atlasairworldwide.com/careers/job-board/
 https://avantus.com/careers
 https://avathon.com/company/careers-job-listing/
 https://www.aweber.com/careers-application.htm
-https://www.axonius.com/company/careers/open-jobs
 https://bankrate.com/careers/current-openings
 https://www.betterment.com/careers/current-openings/job
 https://www.bill.com/job
@@ -40,8 +39,6 @@ https://careers.roblox.com/jobs/7528249
 https://careers.toasttab.com/jobs
 https://careers.upstart.com/jobs
 https://careers.withwaymo.com/jobs
-https://careers.workstream.us/
-https://www.carvana.com/careers/apply
 https://www.cedar.com/careers/open-roles
 https://www.charliehealth.com/careers
 https://www.clever.com/about/careers
@@ -81,7 +78,6 @@ https://gfiber.com/careers/job/
 https://www.guild.com/open-positions-at-guild
 https://www.harness.io/company/jobs/apply
 https://www.hbk.com/careers/careers-openings
-https://helsing.ai/jobs/4953558101
 https://www.himarley.com/job-openings
 https://www.housecallpro.com/careers/open-positions/
 https://www.indie.inc/careers/job-opportunities/
@@ -129,16 +125,12 @@ https://www.public.io/careers
 https://pubmatic.com/job/
 https://www.qualtrics.com/careers/us/en/job/8510143
 https://www.quantifind.com/open-positions/
-https://www.redventures.com/careers/positions/open
 https://www.refurbed.de/jobs/
 https://revolutional.com/job-openings/
 https://rqdclearing.com/job-detail/5374987008
-https://www.rubrik.com/company/careers/departments/job.8301296
 https://www.samsara.com/company/careers/roles/8141959
-https://seatgeek.com/jobs/7246461
 https://www.seekr.com/careers/
 https://sendbird.com/careers
-https://servicetrade.com/company/careers/careers-posting/8231704003
 https://www.sgh.com/careers/job-openings/view-job/8998948002
 https://www.simplepractice.com/careers/roles/6188158004
 https://www.skillsoft.com/about/job/apply
@@ -146,7 +138,6 @@ https://www.smxtech.com/careers/
 https://sofi.com/careers/job/8051251003
 https://sproutsocial.com/careers/open-positions/8148178/
 https://www.squarepoint-capital.com/open-opportunities
-https://www.squarespace.com/about/careers
 https://www.stitchfix.com/careers/jobs
 https://www.stmichaelsinc.com/jobs
 https://stripe.com/jobs/search
@@ -165,6 +156,4 @@ https://westmonroe.com/careers/job-details-experienced-professionals
 https://wing.com/careers/8961223002
 https://www.zipline.com/open-roles/7802961003
 https://www.zoominfo.com/careers
-https://www.zoro.com/careers/jobs
-https://www.ayahealthcare.com/corporate-careers/jobs/8204620
 https://www.revmed.com/careers-list/
