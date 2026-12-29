@@ -84,9 +84,16 @@ txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.u
 def jobs(b):
     """{number: (title, first_published)} on a page"""
     u = b.replace('\\"', '"').replace("\\/", "/").replace("&amp;", "&").replace("&quot;", '"'); J = {}
+    A = list(re.finditer(r'"absolute_url"\s*:\s*"[^"]*?(?<!\d)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])[^"]*"', u))
+    if len(A) >= 2:   # the page carries Greenhouse's own job list: take title and first day from each job's own entry (not department numbers)
+        for i, m in enumerate(A):
+            w = u[m.end():A[i + 1].start() if i + 1 < len(A) else m.end() + 60000]
+            t = re.search(r'"title"\s*:\s*"((?:[^"\\]|\\.){4,160})"', w); f = re.search(r'"first_published"\s*:\s*"(\d{4}-\d\d-\d\d)', w)
+            J[m.group(1)] = (txt(t.group(1)) if t else "", f.group(1) if f else "")
+        return {n: v for n, v in J.items() if real(n)}
     for m in re.finditer(r'(?:gh_jid=|/jobs?/|"(?:id|jobId|job_id|greenhouseId|ghId)"\s*:\s*"?|/)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])', u):
         n, p = m.group(1), m.start(1); w0 = max(0, p - 700); w = u[w0:p + 900]; best = None
-        for t in re.finditer(r'"(?:title|jobTitle|job_title|name)"\s*:\s*"([^"]{4,140})"', w):
+        for t in re.finditer(r'"(?:title|jobTitle|job_title|[Nn]ame)"\s*:\s*"([^"]{4,140})"', w):
             d = abs(w0 + t.start() - p); best = (d, t.group(1)) if best is None or d < best[0] else best
         a = re.search(r'<a\b[^>]*' + n + r'[^>]*>(.*?)</a>', u[max(0, p - 600):p + 1500], re.S); at = txt(a.group(1)) if a else ""
         if at and len(at) > 4 and not re.fullmatch(r"(?i)(apply|view|see|learn|read|open|details)\b.{0,24}", at): t = at[:160]
@@ -95,7 +102,7 @@ def jobs(b):
             h = re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", u[w0:p], re.S); t = txt(h[-1])[:160] if h else ""
         f = re.search(r'"(?:first_published|published_at|publishedAt)"\s*:\s*"(\d{4}-\d\d-\d\d)', w[max(0, p - w0 - 100):])
         if n not in J or (t and not J[n][0]): J[n] = (t, f.group(1) if f else "")
-    return J
+    return {n: v for n, v in J.items() if real(n)}
 def one(u):
     h = urlsplit(u).netloc.lower(); B = json.load(open(BLK)); st = {"host": h}
     nm = next((x for x in reversed(h.split(".")[:-1]) if x not in ("com", "co", "www", "careers", "jobs")), h)
@@ -115,8 +122,13 @@ def one(u):
         return st, {}
     except Stop as e: return st | {"why": str(e)}, {}
     except Exception as e: return st | {"why": f"error {type(e).__name__}: {str(e)[:80]}"}, {}
+TOP = {"002": 8997918, "003": 8242539, "004": 6304825, "005": 4766522, "006": 4738527, "007": 5336256, "008": 5520730, "009": 4562931, "101": 5089857, "102": 5089857, "103": 5089857}   # newest numbers seen on 2026-12-29, one counter per ending
+def real(n):
+    """a number far beyond the newest one seen for its ending is something else (office, department or page number)"""
+    room = 40000 + 4000 * max(0, (time.time() - 1798502400) / 86400)
+    return int(n) <= 8518000 + room if len(n) == 7 else int(n[:7]) <= TOP.get(n[7:], 0) + room
 def young(h, n):
-    if len(n) == 7: return MIN7 <= int(n) < MIN7 + 400000   # Greenhouse's 7-digit counter stood at 8,518,000 on 2026-12-28; bigger numbers are something else
+    if len(n) == 7: return int(n) >= MIN7
     a = sfdate.gh_age(f"https://x/jobs/{n}"); return a is None or a > CUT - 12 * 86400
 if __name__ == "__main__":
     T0 = time.time(); new, stats = [], []
@@ -124,7 +136,7 @@ if __name__ == "__main__":
         for st, J in ex.map(one, L):
             stats.append(st); h = st["host"]; old = set(SEEN.get(h) or [])
             for n, (t, d) in J.items():
-                if n in old or not young(h, n) or (d and d < time.strftime("%Y-%m-%d", time.gmtime(CUT))): continue
+                if n in old or (d < time.strftime("%Y-%m-%d", time.gmtime(CUT)) if d else not young(h, n)): continue   # the employer's own day decides; the number only where no day is given
                 new.append({"host": h, "n": n, "title": t, "first_published": d, "page": st.get("page")})
             if J: SEEN[h] = sorted(old | set(J))
     for p, o in ((okp, OK), (sp, SEEN), (f"{OUTD}/own_{tag}.json", new)): json.dump(o, open(p + ".tmp", "w"), indent=0); os.replace(p + ".tmp", p)
