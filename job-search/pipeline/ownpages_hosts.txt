@@ -157,3 +157,16 @@ https://wing.com/careers/8961223002
 https://www.zipline.com/open-roles/7802961003
 https://www.zoominfo.com/careers
 https://www.revmed.com/careers-list/
+#no https://www.ayahealthcare.com/corporate-careers/jobs/
+#no https://seatgeek.com/jobs
+#no https://www.rubrik.com/company/careers
+#no https://www.axonius.com/company/careers/open-jobs
+#no https://careers.workstream.us/
+#no https://www.carvana.com/careers/apply
+#no https://helsing.ai/jobs
+#no https://www.redventures.com/careers/positions/open
+#no https://servicetrade.com/company/careers
+#no https://www.squarespace.com/about/careers
+#no https://www.zoro.com/careers/jobs
+#no https://careers.hadrian.io/
+#no https://app.careerpuck.com/

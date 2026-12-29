@@ -17,7 +17,7 @@ okp, sp = OUTD + "/own_ok.json", OUTD + "/own_seen.json"; OK = json.load(open(ok
 def learn():
     """employers whose Greenhouse postings point to their own site, from the saved Greenhouse rounds: added to ownpages_hosts.txt (one address per host)"""
     import glob
-    hp = os.path.join(HERE, "ownpages_hosts.txt"); have = {urlsplit(l.strip()).netloc.lower().removeprefix("www.") for l in open(hp) if l.startswith("http")}; add = {}
+    hp = os.path.join(HERE, "ownpages_hosts.txt"); have = {urlsplit(l.strip().removeprefix("#no ")).netloc.lower().removeprefix("www.") for l in open(hp) if l.startswith(("http", "#no http"))}; add = {}   # "#no <address>" = refused or not to be read: never added again
     for f in sorted(glob.glob(OUTD + "/h1*_raw*.json") + glob.glob(OUTD + "/only_h1*_raw.json")):
         try: D = json.load(open(f))
         except Exception: continue

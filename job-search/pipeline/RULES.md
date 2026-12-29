@@ -2561,3 +2561,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 12:33Z: job-boards.eu.greenhouse.io refused (403) after about 340 pages in 35 minutes at 5 s: read at most ~100 boards (300 pages) in one go, then pause an hour. gh_eu.py now keeps
   the refusal's own words in blocks.json ("said").
 - Employers whose own job page refused on 2026-12-29 12:06Z were taken out of ownpages_hosts.txt: don't add them again.
+- 2026-12-29 14:00Z:
+  * Forms (tested on real pages with tools that let nothing be sent, a made-up address and a fake resume): JazzHR, Zoho, BambooHR, Workable, Pinpoint and Greenhouse
+    forms fill completely with filler 2026.12.29.7. Fixed there and in the bots: a question about a student / temporary visa status (F-1, J-1, CPT, OPT, H-1B) is No (U.S. citizen;
+    it got Yes from the "work authorization" rule; no application sent so far had it); a heading over a whole section of a form is not the question of its fields
+    (Pinpoint: the profile link landed in the address boxes); a field with a length limit gets a shorter true answer, never a cut-off one; relatives at the company: No;
+    which of the employer's values speaks to him: left to the applicant. The street address stays his (Setup in the filler has an optional field for it).
+  * SmartRecruiters opens a DataDome check at once in this machine's browser: only in the applicant's own browser. Embrace (Zoho) ends with an image code, JazzHR forms with
+    the "I'm not a robot" box, Workable with a check on Submit: Apply Myself stays right for all of them.
+  * job-boards.eu.greenhouse.io refused (Cloudflare) again at 13:40Z after ~50 pages at 7 s: at most ~45 boards per go, then an hour's pause (126 of the new boards left in $SC/probe/eu_left.txt).
+  * harvest.py: "fully remote roles / employees / ..." in a sentence about somebody else's arrangement does not make a role remote. ownpages_hosts.txt: a line "#no <address>" = refused, never added again.
+  * The Muse (www.themuse.com) is part of the daily read (boards_ld.py). Getro's and Jobicy's dates are often re-post dates: open the posting before listing a role.

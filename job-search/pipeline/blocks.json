@@ -6,7 +6,7 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798537853.663792
+  "at_ts": 1798552038.9000735
  },
  "myworkdayjobs.com": {
   "until": 1798549904.6060944,
@@ -5176,9 +5176,15 @@
   "at": "2026-12-28T22:09:07Z"
  },
  "job-boards.eu.greenhouse.io": {
-  "until": 1798551190.2921464,
+  "until": 1798555229.4660316,
   "code": 403,
-  "at": "2026-12-29T12:33:10Z"
+  "at": "2026-12-29T13:40:29Z",
+  "said": {
+   "content-type": "text/html; charset=UTF-8",
+   "cf-mitigated": "challenge",
+   "server": "cloudflare",
+   "body": "Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-conte"
+  }
  },
  "www.hatz.ai": {
   "until": 1798457613.6710753,
