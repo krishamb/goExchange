@@ -1539,10 +1539,9 @@
   "note": "leadership lane 20261220 (ff.py): 406 on https://apply.deloitte.com/en_US/careers/SearchJobs/managing%20director?listFilterMode=1&jobRecordsPerPage=50&jobSort=schemaField_3_70_3 (one-hour pause)"
  },
  "jobs.dayforcehcm.com": {
-  "until": 1797498610.9980955,
-  "code": 403,
-  "at": "2026-12-17T08:10:10Z",
-  "why": "resolver lane 2 20261217a: 403 on POST jobs.dayforcehcm.com/api/geo/allianthcm/jobposting/search (one-hour pause)"
+  "until": 1798512124.0633178,
+  "why": "403 on the job-list request at 01:28Z Dec 29; list not to be read",
+  "at": "2026-12-29T01:42:04Z"
  },
  "www.remotefront.com": {
   "until": 1797472995.4872856,

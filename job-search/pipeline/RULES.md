@@ -2393,3 +2393,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 Greenhouse priority list (gh_priority.py <N> <days>): now built from 90 days of rows plus the roles read by hand, without companies at the application limit (gh_skip): 155 boards instead of 20 usable ones. Rounds read 50 of them first (HARVEST_GH_PRIORITY=50). Rebuild it about once a week: `GATES_NO_CAP=1 python3 gh_priority.py 400 90`.
 - 2026-12-29 Lever forms: when a question's own label is only "Please choose from the following", the question is the heading of its card (filler 2026.12.28.11 reads it).
 - 2026-12-29 A Workday "I Acknowledge" box can carry binding arbitration and consent to texts and robocalls: the bot refuses it by itself (TERMS_NEVER); the role goes to Apply Myself with the filled draft.
+- 2026-12-29 01:40Z: new small-company systems looked at. **Comeet** (www.comeet.com/jobs/<employer>/<id>, robots open): comeet.py + comeet_boards.json (23
+  employers, grows from the harvest files). Comeet hides the posting day, but its posting number "AB.CDE" is the running number 0xDCABE and follows time
+  (490,500 = Dec 19 2026; 491,281 = Dec 28 2026), so every opening can be dated. First run: 985 openings, 1 US opening in the window, 0 fits. Forms carry reCAPTCHA.
+  **UKG Pro** (recruiting.ultipro.com): robots.txt closes */JobBoardView, which is the list request: not read. **Dayforce**: the list request answers 403 to
+  anything but its own page: not read, no way around it. **Zoho Recruit**: ~50 employers in the web index, mostly agencies: not worth reading.
+  Freshteam (<name>.freshteam.com/jobs, robots allow /jobs): 201 employers, mostly India.
+- Venture boards (Getro) can list a company's team page as openings ("Head of Engineering" = the person): open the employer's page before naming a role.
+  Notion career pages: the row's created_time in the page data is the posting day.
+  Freshteam read 01:45Z: 3,797 openings at 191 employers, 22 senior remote/US tech titles, all stale (2019-2021) or a recruiter's (RemoteStar, India): not worth reading again.
