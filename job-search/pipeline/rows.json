@@ -82541,7 +82541,9 @@
   "note": "Posted 2026-12-22 (workday); Remote, Remote (US); pay not stated. Banking software company; remote US; pay not stated. Source: Teal / NLX -> Workday 12-28. 2026-12-28: the bot's level guard stops at 'Software Engineer III'; the posting calls it Senior. Your call.",
   "id": "478ecaf0685a",
   "added": "2026-12-28T09:59:11Z",
-  "sent": []
+  "sent": [],
+  "dropped": "title has a level number (III): applicant's rule 2026-10-16",
+  "dropped_at": "2026-12-29T03:42:59Z"
  },
  {
   "route": "bot_hold",
@@ -83389,5 +83391,31 @@
   "id": "c54c2aa1c18c",
   "added": "2026-12-29T03:35:22Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Hearth",
+  "title": "Senior Software Engineer",
+  "url": "https://ats.rippling.com/hearth-careers/jobs/bcdeb645-9906-4c27-8f6d-4b254d43a0a3",
+  "apply_url": "https://ats.rippling.com/hearth-careers/jobs/bcdeb645-9906-4c27-8f6d-4b254d43a0a3",
+  "note": "Posted 2026-12-28 (other); Hybrid, New York, NY (hybrid, 3 days in Soho); pay not stated. Go monorepo, gRPC, Postgres, Kubernetes, own agent harness; payments and financing for contractors. Found Dec 28 on Teal; Rippling form with a human check. Source: teal s1229.",
+  "id": "22f5683eb8c8",
+  "added": "2026-12-29T03:39:00Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Sutter Health",
+  "title": "AI Solutions Architect III",
+  "url": "https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/San-Francisco/AI-Solutions-Architect-III_R-150340",
+  "apply_url": "https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/San-Francisco/AI-Solutions-Architect-III_R-150340",
+  "note": "Posted 2026-12-22 (workday); Hybrid, San Francisco, CA (hybrid); $163,426 - $245,149. 8 years; LLM / RAG / agents (LangChain, LangGraph), Python, enterprise integration. Hybrid San Francisco. III = the senior rung here (8 years required). Source: teal s1229 lv.",
+  "id": "7a16169163cb",
+  "added": "2026-12-29T03:41:03Z",
+  "sent": [],
+  "dropped": "title has a level number (III): applicant's rule 2026-10-16",
+  "dropped_at": "2026-12-29T03:42:41Z"
  }
 ]

@@ -480,7 +480,7 @@ for j in jobs:
     _r23 = g.onsite_out(t, " / ".join(j["locs"] or []), j["wp"] or "", txt(j.get("jd") or ""), pay_max(j["pay"]))   # applicant 2026-12-23: NJ on-site out; NY/NJ fully on-site needs $400K+; strictly on-site executive roles out
     if _r23: W("location: " + _r23); continue
     if NOT_HERE.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))): W("location: posting excludes the Bay Area / California"); continue
-    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue   # 2026-12-23: also 'Product Manager 4' (applicant 2026-10-16: level 5 and above)
+    if JUNIOR_LV.search(t): W("title: explicit junior level (I-IV)"); continue   # applicant 2026-10-16: "Apply to Level 5 and above ... If it is explicitly mention like I, II, III, IV do not apply" (whatever years or pay the posting names); 2026-12-23: also 'Product Manager 4'
     pm = pay_max(j["pay"])
     if pm is not None and pm < 180000: W("pay below floor"); continue
     if g.vp_pay_low(t, pm): W("VP pay under $250K"); continue   # applicant 2026-12-18 ~10:10 PM PT

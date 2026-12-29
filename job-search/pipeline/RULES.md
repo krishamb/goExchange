@@ -55,8 +55,10 @@ here, in the repository, and are committed after each change. Personal data neve
   **Founding titles are IN** (applicant 2026-10-19 10:40 PM PT, commit 7eeac68f: "Also include Senior Staff and Distinguished Engineer roles,
   Founding Engineer AI, Founding Engineer"), MTS too (2026-12-13). This line wrongly listed "founding, MTS" as excluded from 2026-11-28 to
   2026-12-28 (my own digest, not the applicant's words), so the sweeps dropped founding engineers for a month.
-  Also any explicit junior level in the title: I / II / III / IV, L1-L4, "Engineer 2" (applicant 2026-10-16: "Do not apply to
-  Senior Data Engineer II ... Apply to Level 5 and above"; tools/apply.py JUNIOR_LEVEL skips them, so screen them out first).
+  Also any explicit level in the title: I / II / III / IV, L1-L4, "Engineer 2" (applicant 2026-10-16: "Do not apply to
+  Senior Data Engineer II ... Apply to Level 5 and above ... If it is explicitly mention like I, II, III, IV do not apply"; tools/apply.py
+  JUNIOR_LEVEL skips them, so screen them out first). This holds even when the posting asks for 8+ years or pays well: the title decides
+  (2026-12-29: I loosened it for an "Architect III" for a few minutes, the bot's own check stopped the application, and it was put back).
 - Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
   Settlement Miami, Morgan Stanley, Apaca).
   Consulting firms (2026-12-29; the general exclusion has no recorded reason, and on 2026-12-16 the applicant asked for "Executive Director, Managing
