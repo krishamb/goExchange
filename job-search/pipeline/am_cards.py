@@ -9,9 +9,11 @@ SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/s
 SKIP = set(filter(None, os.environ.get("AM_SKIP", "").split(",")))   # row ids left off (e.g. a role the bot is trying right now)
 VER = re.search(r"const VERSION = '([^']+)'", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ashby_fill", "core.js")).read()).group(1).replace("-", ".")   # the published filler
 CUT = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600 - DAYS * 86400)); T = json.load(open(SC + "/am_text.json")) if os.path.exists(SC + "/am_text.json") else {}; e = html.escape
-FILL = re.compile(r"smartrecruiters|workable|rippling|zohorecruit|oraclecloud|ultipro|recruitingbypaycor|bamboohr|applytojob|workforcenow\.adp|murata|westinghouse|newyorklife|squarespace|greenhouse|jobvite|icims|teamtailor|pinpoint")
+FILL = re.compile(r"smartrecruiters|workable|rippling|zohorecruit|oraclecloud|ultipro|recruitingbypaycor|bamboohr|applytojob|workforcenow\.adp|murata|westinghouse|newyorklife|squarespace|greenhouse|jobvite|icims|teamtailor|pinpoint|myworkday|mycareer\.verizon|careers\.roberthalf")
 RUN1 = re.compile(r"^jobs\.smartrecruiters\.com$|\.icims\.com$|^apply\.workable\.com$|\.bamboohr\.com$|^ats\.rippling\.com$|^jobs\.gem\.com$|\.pinpointhq\.com$|^workforcenow\.adp\.com$|\.teamtailor\.com$|\.zohorecruit\.com$|\.ultipro\.com$|recruitingbypaycor\.com$|\.applytojob\.com$|\.oraclecloud\.com$|^(jobs|app)\.jobvite\.com$|greenhouse\.io$")   # the form filler runs on the page itself (ashby_fill/build.py GENERIC_MATCH)
 RUN2 = re.compile(r"^jobs\.workable\.com$|murata\.com$|westinghousenuclear\.com$|newyorklife\.com$")   # the page's Apply button leads to such a site: at the end of the run
+RUN3 = re.compile(r"\.myworkday(jobs|site)\.com$")   # Workday wants an account at each company, so these come last (filler from 2026.12.29.9)
+RUN4 = re.compile(r"^(mycareer\.verizon|careers\.roberthalf)\.com$")   # their Apply button leads to Workday
 G = [("L", "Leadership"), ("A", "Architects, principal and staff engineers"), ("P", "Product managers"), ("S", "Senior engineers")]
 def group(t): return "P" if re.search(r"(?i)product (manager|owner)", t) and not re.search(r"(?i)director|head|vp|vice president|chief", t) else "L" if re.search(r"(?i)director|head\b|vp\b|vice president|chief|\bcto\b|manager|president", t) else "A" if re.search(r"(?i)architect|principal|staff|lead|distinguished|technical staff", t) else "S"
 C = {k: [] for k, _ in G}
@@ -31,12 +33,12 @@ def card(x, d, t):
             f'<p class="co">{e(x["company"])}</p><p class="facts"><span>{e(t["place"])}</span><span>{"Pay " if t["pay"].startswith("not") else ""}{e(t["pay"])}</span><span>{"Found" if t.get("found") else "Posted"} {day(d)}</span></p>'
             f'<p>{e(t["what"])}</p><p class="why"><b>Needs you:</b> {e(t["why"])}{" <span class=fill>Form filler works here</span>" if f else ""}</p></div></li>')
 B = "".join(f'<section><h2>{e(nm)} <span>{len(C[k])}</span></h2><ol>' + "".join(card(x, d, t) for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"]))) + "</ol></section>" for k, nm in G if C[k])
-Q = [[], []]
+Q = [[], [], [], []]
 for k, _ in G:
     for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"])):
-        u = x.get("apply_url") or x["url"]; h_ = urlsplit(u).netloc.lower(); i = 0 if RUN1.search(h_) else 1 if RUN2.search(h_) else None
+        u = x.get("apply_url") or x["url"]; h_ = urlsplit(u).netloc.lower(); i = 0 if RUN1.search(h_) else 1 if RUN2.search(h_) else 2 if RUN3.search(h_) else 3 if RUN4.search(h_) else None
         if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"]})
-Q = Q[0] + Q[1]; QJ = json.dumps(Q).replace("</", "<\\/")
+Q = Q[0] + Q[1] + Q[2] + Q[3]; QJ = json.dumps(Q).replace("</", "<\\/")
 nf = sum(1 for v in C.values() for _, _, x, _ in v if FILL.search(urlsplit(x.get("apply_url") or x["url"]).netloc))
 H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", now)}</title><style>
 :root{{--bg:#f6f7f5;--card:#fff;--ink:#1c2321;--soft:#5a6662;--line:#dde2de;--acc:#0b6b57;--tag:#e3f0ec}}

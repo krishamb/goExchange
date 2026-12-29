@@ -53,14 +53,15 @@ GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", 
     "https://*.teamtailor.com/*", "https://*.zohorecruit.com/*", "https://app.dover.com/*", "https://*.ultipro.com/*",
     "https://recruitingbypaycor.com/*", "https://www.recruitingbypaycor.com/*", "https://*.applytojob.com/*", "https://*.clearcompany.com/*",
     "https://www.comeet.com/*", "https://*.oraclecloud.com/*", "https://jobs.jobvite.com/*", "https://app.jobvite.com/*",
-    "https://job-boards.greenhouse.io/*", "https://job-boards.eu.greenhouse.io/*", "https://boards.greenhouse.io/*", "https://boards.eu.greenhouse.io/*"]
+    "https://job-boards.greenhouse.io/*", "https://job-boards.eu.greenhouse.io/*", "https://boards.greenhouse.io/*", "https://boards.eu.greenhouse.io/*",
+    "https://*.myworkdayjobs.com/*", "https://*.myworkdaysite.com/*"]
 matches = "".join(f"// @match        {m}\n" for m in GENERIC_MATCH)
 ver = re.search(r"const VERSION = '([^']+)'", core).group(1)
 header = f"""// ==UserScript==
 // @name         Ashby filler (Ambarish)
 // @namespace    https://github.com/krishamb/goExchange
 // @version      {ver.replace('-', '.')}
-// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); on Built In it opens each Apply link and applies on Ashby / Lever (Built In Click Run); on Greenhouse it submits complete forms in a run (Greenhouse Click Run) and reads Greenhouse security codes from your Gmail tab; batch mode submits only fully answered forms. On SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
+// @description  Attaches your resume and answers Ashby and Lever application forms with your rules; on Wellfound it collects your job search and applies (Wellfound Click Run); on Built In it opens each Apply link and applies on Ashby / Lever (Built In Click Run); on Greenhouse it submits complete forms in a run (Greenhouse Click Run) and reads Greenhouse security codes from your Gmail tab; batch mode submits only fully answered forms. On Workday, SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle and the other ATS sites below it only fills the form: you review, answer the rest and submit.
 // @match        https://jobs.ashbyhq.com/*
 // @match        https://jobs.lever.co/*
 // @match        https://wellfound.com/*

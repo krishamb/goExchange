@@ -1780,7 +1780,9 @@ _A_STARTUPX=("I co-founded two companies: Motocho (2021-2022), where I built a s
 # in the resumes supports it either way, and such forms end with a signed statement: the applicant answers it himself. ("Have you had to let someone go?" is another question.)
 _Q_FIRED=r"^(?!.*\b(?:military|armed forces|national guard|reserves)\b).*?\b(?:have you|were you|did you)\b[^?]{0,40}\b(?:been |ever )?(?:fired|terminated|dismissed|discharged|let go|asked to (?:resign|leave)|involuntarily (?:terminated|separated))\b(?![^?]{0,30}(?:employees?|staff|someone|reports))"
 _Q_VALUES=r"\b(?:which|what|one|any|some) of (?:our |these |those |the |the following )?(?:\w+ )?(?:core |company |corporate |cultural )?values\b|\b(?:core|company|our|these) values?\b.{0,120}\b(?:speaks?|resonat\w*|relate|stands? out|identify|embod\w*|lived?|connect\w*|most to you)\b"   # which of the employer's values speaks to him is the applicant's own choice (2026-12-29: "elaborate on one of values that speaks most to you" got a leadership paragraph that names none)
+_Q_EXT=r"^(your |work |office |home |mobile |business |cell |primary )?(phone|telephone|tel\.?|contact)? ?(number)? ?(ext\b\.?|extension)( (number|no\.?|#|code))?\s*(\(.{0,40}\))?\s*[*:]?\s*$"   # 2026-12-29: a phone extension box got the whole phone number from the phone rule; there is none, so it stays empty
 FRONT_TEXT=[
+ (_Q_EXT, ""),
  (_Q_VALUES, ""),
  (_Q_FIRED, ""),
  (_Q_SALES, ""),

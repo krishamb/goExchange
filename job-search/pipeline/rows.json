@@ -81062,9 +81062,9 @@
   "ats": "rippling",
   "company": "PreVeil",
   "title": "Principal Product Manager, Collaboration & Productivity",
-  "url": "https://builtin.com/job/principal-product-manager-collaboration-productivity/13896373",
-  "apply_url": "",
-  "note": "Posted 2026-12-23 (rippling); location as posted; 175000-240000.  Source: hourly 1223n (Built In): PreVeil Principal PM (Rippling). | 2026-12-23T17:27:42Z: the employer posting is on PreVeil's Rippling board https://ats.rippling.com/preveil/jobs (no bot for Rippling): apply yourself; remote US, $175K-$240K, posted 2026-12-23.",
+  "url": "https://ats.rippling.com/preveil/jobs/d89e538c-661d-47e2-b491-3f9da924eb58",
+  "apply_url": "https://ats.rippling.com/preveil/jobs/d89e538c-661d-47e2-b491-3f9da924eb58",
+  "note": "Posted 2026-12-23 (rippling); location as posted; 175000-240000.  Source: hourly 1223n (Built In): PreVeil Principal PM (Rippling). | 2026-12-23T17:27:42Z: the employer posting is on PreVeil's Rippling board https://ats.rippling.com/preveil/jobs/d89e538c-661d-47e2-b491-3f9da924eb58 (no bot for Rippling): apply yourself; remote US, $175K-$240K, posted 2026-12-23.",
   "id": "42cdfdaa5cc4",
   "added": "2026-12-23T17:27:41Z",
   "sent": []
@@ -81799,7 +81799,9 @@
   "note": "Posted 2026-12-24 (builtin); Remote (US; listed under California); pay not stated. Posted 2026-12-24 (Built In). Corpay is a commercial-payments company (finance priority); remote US. Corpay's own careers site (corpay.com/careers) refused automated reading, so apply there by searching this title, or through Built In. Pay and years were not shown on Built In. Source: hourly 1224k (Corpay x2).",
   "id": "87a32529a9ca",
   "added": "2026-12-24T13:41:24Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: Built In says the job was removed 2026-12-29 01:02Z",
+  "dropped_at": "2026-12-29T14:12:49Z"
  },
  {
   "route": "apply_myself",
@@ -81811,7 +81813,9 @@
   "note": "Posted 2026-12-24 (builtin); Remote (US; listed under California); pay not stated. Posted 2026-12-24 (Built In). Corpay is a commercial-payments company (finance priority); remote US. Corpay's own careers site (corpay.com/careers) refused automated reading, so apply there by searching this title, or through Built In. Pay and years were not shown on Built In. Source: hourly 1224k (Corpay x2).",
   "id": "f60f6b7c66a2",
   "added": "2026-12-24T13:41:24Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: Built In says the job was removed 2026-12-29 01:02Z",
+  "dropped_at": "2026-12-29T14:12:49Z"
  },
  {
   "route": "apply_myself",

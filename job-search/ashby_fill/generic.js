@@ -1,9 +1,9 @@
 /* Any-ATS application filler (generic part of the Ashby filler userscript). build.py puts it before core.js; core.js calls
  * AKF_GENERIC(helpers) on every page that is not Ashby or Lever (SmartRecruiters, iCIMS, Workable, BambooHR, Rippling, Gem,
  * SuccessFactors, Pinpoint, ADP, Teamtailor, Zoho Recruit, Dover, UKG, Paycor, JazzHR, ClearCompany, Comeet, Oracle Cloud,
- * Jobvite, Greenhouse - the @match lines of the userscript header).
- * - FILL ONLY. It never clicks Submit / Apply / Next / Send (nor any submit button or link), never presses Enter, never signs
- *   in, and never touches a CAPTCHA (reCAPTCHA / hCaptcha / Turnstile / DataDome) or a field the page asks to leave blank.
+ * Jobvite, Greenhouse, Workday - the @match lines of the userscript header).
+ * - FILL ONLY. It never clicks Submit / Apply / Next / Send (nor any submit button or link), presses Enter only inside Workday's
+ *   search prompts, never signs in, and never touches a CAPTCHA (reCAPTCHA / hCaptcha / Turnstile / DataDome) or a field the page asks to leave blank.
  * - Answers come from the same tables as the Ashby / Lever filler (AKF_RULES TEXT_RULES / CHOICE_RULES, exported from
  *   tools/apply.py) and from the applicant's details kept in this browser (Setup: email, phone, street, ZIP, resume). Nothing
  *   personal is in the repository. A question the rules do not answer is left empty for the applicant; so is anything already
@@ -32,6 +32,7 @@ function pageOk() {
   if (/^app\.(teamtailor|pinpointhq)\.com$/.test(h)) return false;   // the recruiters' own app, not a careers site
   if (/(^|\.)clearcompany\.com$/.test(h)) return /career|job|apply|candidate|opening/.test(all);
   if (/(^|\.)dover\.com$/.test(h)) return /^\/(apply|jobs|careers)\b/.test(path);
+  if (/(^|\.)myworkday(jobs|site)\.com$/.test(h)) return /\/apply(\/|$)|\/login\b/.test(path);   // Workday: the application itself, not the job list
   if (/^app\.jobvite\.com$/.test(h)) return /^\/companyjobs\//.test(path);   // the legacy apply pages, not the recruiters' app
   return true;
 }
@@ -72,6 +73,7 @@ function offLimits(el) {
     if (el.closest(CAPTCHA_SEL)) return true;                    // CAPTCHA widgets are never touched
     if (el.closest(CHROME_SEL)) return true;                     // site search, menus, cookie banners
     if (el.closest('[aria-hidden="true"], [inert]')) return true;
+    if (el.closest('[data-automation-id="beecatcher"]')) return true;   // Workday's bot trap ("for robots only")
   } catch (e) {}
   const s = ((el.id || '') + ' ' + (el.getAttribute('name') || '') + ' ' + (typeof el.className === 'string' ? el.className : '') + ' ' + (el.getAttribute('autocomplete') || '')).toLowerCase();
   return /captcha|turnstile|honeypot|hpcsaf|requiredinput|iti__search|g-recaptcha|select2-search|chosen-search|bs-searchbox|choices__input--cloned|[_-]hp\b|\bhp[_-]/.test(s);
@@ -102,7 +104,8 @@ function realClick(el) {   // a mouse click as a person makes it: some widgets i
   ev(MouseEvent, 'mouseup', { buttons: 0, detail: 1 });
   ev(PE, 'click', { pointerType: 'mouse', isPrimary: true, detail: 1 });
 }
-function key(el, k) { for (const t of ['keydown', 'keyup']) { try { el.dispatchEvent(new KeyboardEvent(t, { key: k, code: k, bubbles: true, cancelable: true, composed: true })); } catch (e) {} } }
+const KEYCODE = { Enter: 13, Escape: 27, ArrowDown: 40, ArrowUp: 38, Tab: 9 };
+function key(el, k) { for (const t of ['keydown', 'keyup']) { try { el.dispatchEvent(new KeyboardEvent(t, { key: k, code: k, keyCode: KEYCODE[k] || 0, which: KEYCODE[k] || 0, bubbles: true, cancelable: true, composed: true })); } catch (e) {} } }
 let lastFocused = null;   // the last element the filler itself focused (blurred again at the end of a run)
 function focusIt(el) { try { el.focus({ preventScroll: true }); lastFocused = el; } catch (e) {} }
 function setText(el, v, keepFocus) {   // the native setter + input / change (+ blur): React, Angular and Vue all take it
@@ -389,11 +392,24 @@ function pageCompany(slug) {   // the employer's own spelling on the page (title
   for (const c of [...(document.title || '').split(/\s+[-\u2013|@\u00b7:]\s+/).slice(1), ...alts]) { const t = clean(c).replace(/\s*(careers?|jobs|job board|recruiting)$/i, ''), k = n(t); if (t.length <= 60 && k.length >= 3 && (k === want || (k.length >= 4 && want.startsWith(k)) || (want.length >= 5 && k.startsWith(want)))) return t; }
   return slug;
 }
+function runItem() {   // the Apply Myself run open in this tab: its list has the exact names of the employer and the job
+  try { const q = S.get('amq', null), x = q && !q.over && q.items && q.items[q.i]; return x && sessionStorage.getItem('akf_am') === q.run ? { c: clean(x.c).replace(/\s*\([^)]*\)\s*$/, ''), t: clean(x.t) } : null; } catch (e) { return null; }
+}
 function jobInfo() {
+  const run = runItem(), info = jobInfo_(); if (run) { if (run.c) info.company = run.c.slice(0, 60); if (run.t) info.title = run.t.slice(0, 120); }
+  return info;
+}
+function jobInfo_() {
   if (/(^|\.)wellfound\.com$/.test(HOST) && window.__AKF_WF_JOB) { const j = window.__AKF_WF_JOB; return { title: clean(j.title || '').slice(0, 120), company: clean(j.company || '').slice(0, 60), desc: clean(j.desc || '').slice(0, 6000) }; }
   const meta = n => { const m = document.querySelector(`meta[property="${n}"], meta[name="${n}"]`); return m ? clean(m.getAttribute('content') || '') : ''; };
   const dt = clean(document.title || '');
   let title = '', company = '';
+  if (WD) {   // the address names the job: /job/<place>/<Title-words>_<number>/apply
+    const p = location.pathname.match(/\/job\/(?:[^/]+\/)?([^/]+?)_[^/_]+(?:\/|$)/), h2 = [...document.querySelectorAll('h2, h3')].map(txt)[0] || '';
+    let t = ''; try { t = p ? decodeURIComponent(p[1]).replace(/-+/g, ' ') : ''; } catch (e) {}
+    const tt = dt.replace(/\s*\b(careers?|jobs|job board|recruiting|external|search for jobs)\b.*$/i, ''), slug = HOST.split('.')[0], c = tt && squash(tt) && (squash(tt) === squash(slug) || (slug.length >= 4 && squash(tt).startsWith(squash(slug)))) ? tt : pageCompany(slug.length > 4 ? slugCompany() : slug.toUpperCase());
+    return { title: clean(t || h2).slice(0, 120), company: clean(c).slice(0, 60), desc: clean(document.body ? document.body.innerText : '').slice(0, 6000) };
+  }
   const m = dt.match(/^job application for (.+?) at (.+?)$/i) || dt.match(/^(.+?) at (.+?)(?: [-|–] .*)?$/i);
   if (m) { title = m[1]; company = m[2]; }
   const h1 = document.querySelector('h1');
@@ -769,6 +785,7 @@ async function doChecks(g, rep) {
     const t = labs[0] || q, both = t + ' ' + q;
     if (NO_AI_CERT.test(both) || L.PERSONAL_CERT.test(both)) { rep.ask.push(t.slice(0, 90)); return 'left'; }
     if (/not a robot|i am (a )?human|captcha/i.test(both)) return 'left';
+    if (TERMS_NEVER.test(both)) { if (g.req) rep.ask.push('Your decision (arbitration, a waiver or text messages): ' + t.slice(0, 70)); return 'left'; }
     if (!g.req && /marketing|newsletter|future (job )?(opportunit|vacanc|roles?|positions?|openings?)|other (roles|positions|vacancies|openings|opportunities)|talent (community|pool|network)|keep me|stay in touch|text message|\bsms\b|job alerts|subscribe|promotional|similar (jobs|roles|positions)/i.test(both)) return 'left';
     if (/i understand.{0,100}((5|five) days?|fully on-?site|100% (in[- ]?office|on-?site)|every (week)?day in (the )?office)/i.test(both)) return 'left';
     if (officeAsk(both, rep)) return 'left';
@@ -838,6 +855,305 @@ async function doFile(f, rep) {
   return 'filled';
 }
 
+// ---------------- Workday (2026-12-29): the applicant signs in, presses "Save and Continue" and submits; each step fills itself ----------------
+// Same field handling as tools/apply_workday.py: every question sits in a formField- block; menus are buttons with a pop-up list,
+// "search" prompts can hold a tree (How did you hear > Job Board > LinkedIn), dates are three small number boxes.
+const WD = /(^|\.)myworkday(jobs|site)\.com$/.test(HOST);
+const aid = n => '[data-automation-id="' + n + '"]', FF = '[data-automation-id^="formField-"]';
+const squash = s => String(s || '').toLowerCase().replace(/[^a-z0-9+#]/g, '');
+const until = async (fn, ms) => { const t0 = Date.now(); for (;;) { let v = null; try { v = fn(); } catch (e) {} if (v || Date.now() - t0 > ms) return v; await sleep(150); } };
+const WDF = new WeakMap();   // formField block -> what it asks
+function wdOpen() {   // past sign-in, with questions or the resume upload on the page
+  if (qsa('input' + aid('password') + ', input[type="password"], ' + aid('signInContent')).some(shown)) return false;
+  return qsa(FF).some(shown) || qsa(aid('file-upload-drop-zone') + ', input' + aid('file-upload-input-ref')).some(x => shown(x) || shown(x.parentElement));
+}
+function wdScan(root) {
+  const out = [];
+  for (const box of (root || document).querySelectorAll(FF)) {
+    if (!shown(box) || (box.parentElement && box.parentElement.closest(FF)) || offLimits(box)) continue;
+    const has = s => box.querySelector(s), id = box.getAttribute('data-automation-id').slice(10);
+    const lab = has('legend, label, ' + aid('richText')), raw = (lab && (lab.innerText || lab.textContent)) || '';   // not txt(): it drops the asterisk of a required question
+    const kind = has('button[aria-haspopup="listbox"]') ? 'list' : has(aid('multiselectInputContainer') + ', ' + aid('searchBox')) ? 'prompt' : has('input[type="radio"]') ? 'radio' : has('input[type="checkbox"]') ? 'checkbox'
+      : has('[data-automation-id^="dateSection"]') ? 'date' : has('textarea, input:not([type="hidden"]):not([type="file"]):not([type="password"])') ? 'text' : '';
+    if (!kind) continue;
+    const g = box.closest('[role="group"][aria-labelledby$="-section"]');
+    const f = { box, id, kind, q: tidy(raw.replace(/\s*[*✱]\s*$/, '')) || humanize(id), req: /[*✱]/.test(raw) || !!has('[aria-required="true"], [required]'), sec: g ? g.getAttribute('aria-labelledby').replace(/-section$/, '') : '' };
+    if (/veteranstatus/i.test(id) && !/veteran/i.test(f.q)) f.q = 'Veteran status: ' + f.q;   // some tenants label it only "Please make a selection"
+    const s = st(box), sg = id + '|' + f.q; if (s.sig !== sg) { s.sig = sg; s.done = false; s.tries = 0; }
+    WDF.set(box, f); out.push(f);
+  }
+  return out;
+}
+const wdSelected = box => [...box.querySelectorAll(aid('selectedItem'))].map(txt).filter(Boolean);
+function wdValue(f) {
+  const { box, kind } = f;
+  if (kind === 'list') { const t = txt(box.querySelector('button[aria-haspopup="listbox"]')); return /^(select one|select|)$/i.test(t) ? '' : t; }
+  if (kind === 'prompt') return wdSelected(box).join('; ');
+  if (kind === 'radio' || kind === 'checkbox') return [...box.querySelectorAll('input')].some(isOn) ? 'on' : '';
+  if (kind === 'date') { const d = [...box.querySelectorAll('[data-automation-id$="-display"]')].map(txt); if (d.length) return d.every(x => /^\d+$/.test(x)) ? d.join('/') : ''; return [...box.querySelectorAll('input')].map(i => i.value).filter(Boolean).join('/'); }
+  const i = box.querySelector('textarea, input:not([type="hidden"])'); return clean(i && i.value);
+}
+const wdOpts = () => qsa('[role="listbox"]:not(' + aid('selectedItemList') + ') [role="option"]').filter(o => shown(o) && o.getAttribute('aria-disabled') !== 'true' && !o.closest(aid('selectedItemList')));
+const wdItems = () => qsa(aid('menuItem') + '[role="option"], ' + aid('promptOption')).filter(shown).map(el => el.closest('[role="option"]') || el).filter((e, i, a) => a.indexOf(e) === i && !e.closest(aid('selectedItemList')))   // not the choices already made
+  .map(el => ({ el, t: txt(el), sub: !!el.querySelector('[data-uxi-multiselectlistitem-hassidecharm="true"]') }));
+const wdHit = el => el.querySelector(aid('promptLeafNode') + ', ' + aid('promptOption')) || el;   // a row reacts only to a click inside it, not on its outer box
+async function wdShut(el) {   // close an open list or prompt
+  const open = () => wdOpts().length || wdItems().length;
+  for (const a of [deepActive(), el]) if (a && open()) { key(a, 'Escape'); await until(() => !open(), 500); }
+  if (open()) { L.leave(el, false); realClick(document.querySelector('h2, h3') || document.body); await until(() => !open(), 700); }
+}
+async function wdList(btn, pick) {   // a single-select: open it, choose, check that the button shows the choice
+  await wdShut(btn);
+  if (!canClick(btn)) return { texts: [] };
+  try { btn.scrollIntoView({ block: 'center' }); } catch (e) {}
+  realClick(btn);
+  let o = await until(() => { const x = wdOpts(); return x.length ? x : null; }, 4000) || [];
+  if (o.length) { await sleep(250); o = wdOpts(); }
+  const texts = o.map(x => clean(x.innerText || x.textContent)), i = pick(texts);
+  if (i == null || i < 0 || !o[i]) { await wdShut(btn); return { texts }; }
+  try { o[i].scrollIntoView({ block: 'nearest' }); } catch (e) {}
+  realClick(o[i]);
+  const want = squash(texts[i]), ok = await until(() => { const b = squash(txt(btn)); return b && (b === want || (b.length >= 6 && (want.startsWith(b) || b.startsWith(want)))); }, 3500);
+  if (!ok) await wdShut(btn);
+  return { texts, v: ok ? texts[i] : '' };
+}
+async function wdPrompt(box, query) {   // open a search prompt at its top level, or at the results of a search. Returns what Workday picked by itself (a single result)
+  const inp = box.querySelector('input:not([type="hidden"])'), before = wdSelected(box);
+  if (!inp) return [];
+  await wdShut(inp);
+  try { inp.scrollIntoView({ block: 'center' }); } catch (e) {}
+  realClick(inp); focusIt(inp);
+  if (query) {
+    setText(inp, query.slice(0, 40), true); await sleep(200); key(inp, 'Enter');
+    const title = () => qsa(aid('promptTitle')).filter(shown).map(txt).join(' ');
+    await until(() => wdSelected(box).length !== before.length || (/search results|no match/i.test(title()) && (wdItems().length || /no match/i.test(title()))), 8000);
+    await sleep(300);
+    return wdSelected(box).filter(x => !before.includes(x));
+  }
+  if (!await until(() => wdItems().length, 3500)) { const ic = box.querySelector(aid('promptIcon')); if (ic) { realClick(ic); await until(() => wdItems().length, 4000); } }
+  for (let n = 0; n < 3; n++) {   // it can reopen inside a sub-list: back to the top
+    const b = qsa(aid('backButton')).find(shown); if (!b) break;
+    const was = wdItems().map(x => x.t).join('|'); realClick(b); await until(() => wdItems().map(x => x.t).join('|') !== was, 3000);
+  }
+  return [];
+}
+function wdScroll(items) {   // the lists draw about 14 rows at a time
+  let p = items.length ? items[items.length - 1].el.parentElement : null;
+  while (p && !(p.scrollHeight > p.clientHeight + 4 && /(auto|scroll)/.test(getComputedStyle(p).overflowY))) p = p.parentElement;
+  if (!p) return false; const t = p.scrollTop; p.scrollTop = t + p.clientHeight * 0.8; return p.scrollTop !== t;
+}
+async function wdLevel() {   // every item of the open level
+  const seen = new Map();
+  for (let n = 0; n < 25; n++) {
+    const it = wdItems(); let fresh = 0;
+    for (const x of it) if (x.t && !seen.has(x.t)) { seen.set(x.t, x.sub); fresh++; }
+    if (!fresh || !wdScroll(it)) break;
+    await sleep(300);
+  }
+  return [...seen].map(([t, sub]) => ({ t, sub }));
+}
+async function wdClickItem(t) {
+  for (let n = 0; n < 25; n++) {
+    const it = wdItems(), x = it.find(i => i.t === t);
+    if (x) {
+      const was = it.map(i => i.t).join('|'); realClick(wdHit(x.el));
+      if (x.sub) await until(() => { const now = wdItems().map(i => i.t).join('|'); return now && now !== was; }, 5000); else await sleep(700);
+      return true;
+    }
+    if (!it.length || !wdScroll(it)) return false;
+    await sleep(300);
+  }
+  return false;
+}
+async function wdClear(box) { for (let n = 0; n < 6; n++) { const x = box.querySelector(aid('DELETE_charm')); if (!x) return; realClick(x); await sleep(450); } }
+async function wdPick(box, path) {   // click through a prompt to one item and check that it is the one selected
+  const auto = path[0][0] === '?' ? await wdPrompt(box, path[0].slice(1)) : (await wdPrompt(box), []);
+  let ok = auto.length === 1 && squash(auto[0]) === squash(path[path.length - 1]);
+  if (!ok) for (const t of path) { if (t[0] === '?') continue; ok = await wdClickItem(t); if (!ok) break; }
+  await wdShut(box.querySelector('input:not([type="hidden"])') || box);
+  const sel = wdSelected(box);
+  if (ok && sel.length === 1 && squash(sel[0]) === squash(path[path.length - 1])) return sel[0];
+  if (sel.length) await wdClear(box);   // never leave another item selected
+  return '';
+}
+function hearScore(t, cat) {   // apply_workday.py hear_score: LinkedIn is where the applicant finds roles; never a recruiter, referral, event or university
+  const l = String(t || '').trim().toLowerCase().replace(/^[^a-z0-9]+/, ''), c = String(cat || '').trim();
+  if (!l) return 0;
+  const bad = /recruit|inmail|message|referr|employee|learning|event|fair/.test(l);
+  if (/\blinked ?in\b/.test(l) && !bad) return 120;
+  if (/\blinked ?in\b/i.test(c) && !bad && /^(job (board|posting|post|ad)s?|posting|other|website)$/.test(l)) return 110;
+  if (/^(online |internet )?(job ?boards?|job postings?|job post site|job sites?|job search (site|engine)s?|job boards?\/websites?|online job (board|posting)s?)$/.test(l) || /^job (adverts?|advertisements?|ads?)( ?\/ ?job ?boards?)?$/.test(l) || (/^(internet|online)\s*[-\u2013:\/]\s*job (boards?|sites?|search)/.test(l) && !bad)) return 60;
+  if (/^(online |internet )?job ?(boards?|sites?|postings?)$/i.test(c) && /^other\b/.test(l)) return 55;
+  if (/^social( media| networks?| networking( sites?)?)?$/.test(l)) return 50;
+  if (/\bsocial (media|network)/.test(l) && !bad) return 45;
+  if (/^browsing the internet$|^internet( search)?$|^online( search)?$/.test(l)) return 30;
+  if (/^other\b|not listed/.test(l) && !/recruit|referr|employee|event/i.test(c)) return 20;
+  return 0;
+}
+function hearCat(c) {   // which branches of a source tree may hold it
+  if (/recruiter|referr|employee|event|fair|agency|universit|campus|school/i.test(c)) return 9;
+  if (/linked ?in|social|job ?boards?|recruiting (boards?|sites?|websites?)|online job|job posting|internet|online/i.test(c)) return 0;
+  if (/web|site|career|search/i.test(c)) return 1;
+  if (/other/i.test(c)) return 2;
+  return /job|posting|advert/i.test(c) ? 3 : 9;
+}
+const best = (texts, score) => { let k = -1, s = 0; texts.forEach((t, i) => { const v = score(t); if (v > s) { s = v; k = i; } }); return k; };
+async function wdSource(box) {   // "How Did You Hear About Us?" as a tree
+  await wdPrompt(box);
+  const top = await wdLevel(); let b = { s: 0, path: null };
+  const see = (t, path, cat) => { const s = hearScore(t, cat); if (s > b.s) b = { s, path }; };
+  for (const x of top) if (!x.sub) see(x.t, [x.t]);
+  if (b.s < 120) for (const c of top.filter(x => x.sub && hearCat(x.t) <= 3).sort((p, q) => hearCat(p.t) - hearCat(q.t))) {
+    await wdPrompt(box); if (!await wdClickItem(c.t)) continue;
+    for (const x of await wdLevel()) if (!x.sub) see(x.t, [c.t, x.t], c.t);
+    if (b.s >= 120) break;
+  }
+  if (b.s < 110) {   // a long or oddly grouped tree: search it
+    const auto = await wdPrompt(box, 'LinkedIn');
+    if (auto.length) await wdClear(box);
+    for (const t of auto.length ? auto : wdItems().filter(x => !x.sub).map(x => x.t)) if (hearScore(t) >= 110) see(t, ['?LinkedIn', t]);
+  }
+  if (!b.path) { await wdShut(box.querySelector('input') || box); return { texts: top.map(x => x.t) }; }
+  return { texts: top.map(x => x.t), v: await wdPick(box, b.path) };
+}
+async function wdSearch(box, prefs, q, words) {   // a flat prompt: search for the answer, take the item that is exactly it
+  let seen = [];
+  for (const w of (words || prefs.slice(0, 3))) {
+    const auto = await wdPrompt(box, w);
+    if (auto.length) { if (prefs.some(p => squash(p) === squash(auto[0]))) { await wdShut(box.querySelector('input') || box); return { texts: auto, v: auto[0] }; } await wdClear(box); continue; }
+    const it = wdItems().filter(x => !x.sub).map(x => x.t); seen = seen.concat(it);
+    dbg('wd-search', w, qsa(aid('promptTitle')).filter(shown).map(txt).join('/'), it.slice(0, 6).join(' | '), wdItems().length);
+    const t = it.find(x => prefs.some(p => squash(p) === squash(x))); if (!t) continue;
+    if (await wdClickItem(t)) { await wdShut(box.querySelector('input') || box); const sel = wdSelected(box); if (sel.some(x => squash(x) === squash(t))) return { texts: it, v: t }; if (sel.length) await wdClear(box); }
+  }
+  await wdShut(box.querySelector('input') || box);
+  return { texts: seen };
+}
+async function wdDate(box, mo, dy, yr) {
+  let last = null;
+  for (const [n, v] of [['Month', mo && String(mo).padStart(2, '0')], ['Day', dy && String(dy).padStart(2, '0')], ['Year', yr && String(yr)]]) {
+    const i = box.querySelector(aid('dateSection' + n + '-input')); if (!i || !v) continue;
+    setText(i, v, true); await sleep(120); last = i;
+  }
+  if (last) { L.leave(last, false); await sleep(250); }
+  return wdValue({ box, kind: 'date' });
+}
+const TERMS_NEVER = /\barbitrat\w*|\bfinal and binding\b[^.]{0,80}\b(resolution|decision|determination|award|procedure)|\bbinding (dispute|grievance|resolution|alternative dispute)|waiv\w*[^.]{0,80}\b(jury|class[- ]action|collective action|right to (a )?(trial|sue))|jury[- ]trial waiver|class[- ]action waiver|\b(consent|agree|opt[- ]?in)\w*\b[^.]{0,200}\b((text|sms) messag\w*|sms)\b|\b((text|sms) messag\w*|sms)\b[^.]{0,200}\b(consent|agree|opt[- ]?in)/i;   // apply_workday.py TERMS_NEVER: these terms are the applicant's own decision
+const WD_KEYS = [[/firstname$/i, 'first'], [/lastname$/i, 'last'], [/addressline1$/i, 'street'], [/(^|[-_])city$/i, 'city'], [/postalcode$/i, 'zip'], [/phonenumber$/i, 'phone']];
+async function wdOne(f, rep) {
+  const { box, id, kind, q } = f, low = q.toLowerCase();
+  if (wdValue(f)) return 'had';
+  if (NEVER_FILL.test(q)) return 'left';
+  if (/(middlename|preferredcheck|addressline[2-9]|extension)$/i.test(id) || /^(phone )?extension\b|^middle name/.test(low)) return 'left';
+  const hear = /(^|[-_])source$|sourceprompt/i.test(id) || L.HEAR_Q.test(q);
+  const done = r => { if (r.v) { rep.filled.push([q, String(r.v).slice(0, 70)]); return 'filled'; } if ((r.texts || []).length) { rep.options[q] = r.texts.filter(Boolean).slice(0, 12); return 'left'; } return 'fail'; };
+  const prefsFor = el => /disabilityForm$/i.test(id) ? ['English'] : /regionsubdivision1$/i.test(id) || /^county\b/.test(low) ? ['Santa Clara', 'Santa Clara County'] : /countryregion$/i.test(id) ? profilePrefs('state') : /^(country|countrydropdown)$/i.test(id) ? profilePrefs('country')
+    : /check one of the boxes below|^disabilitystatus/i.test(q + ' ' + id) ? choicePrefs(null, 'Please check one of the boxes below:', rep) : choicePrefs(el, q, rep);
+  if (kind === 'list') {
+    const btn = box.querySelector('button[aria-haspopup="listbox"]');
+    if (/phone(device)?type$/i.test(id) || /phone device type/.test(low)) return done(await wdList(btn, ts => { const g = ts.map((t, i) => [t, i]).filter(x => /mobile|cell/i.test(x[0]) && !/work|business|office|fax|pager/i.test(x[0])); const e = g.find(x => /^(personal )?(mobile|cell|cellular)( phone)?$/i.test(x[0])) || g[0]; return e ? e[1] : bestIndex(ts, ['Home', 'Personal']); }));
+    if (hear) return done(await wdList(btn, ts => best(ts, t => hearScore(t))));
+    const p = prefsFor(btn); if (!p) return 'left';
+    return done(await wdList(btn, ts => bestIndex(mask(ts, q), p)));
+  }
+  if (kind === 'prompt') {
+    if (/countryphonecode$/i.test(id)) return done(await wdSearch(box, ['United States of America (+1)', 'United States (+1)', 'USA (+1)', 'United States of America', 'United States'], q, ['United States']));
+    if (hear) return done(await wdSource(box));
+    if (/skills?$/i.test(id) || /add skills|^skills?\b/.test(low)) return 'left';
+    const p = prefsFor(box.querySelector('input')); if (!p) return 'left';
+    return done(await wdSearch(box, p, q));
+  }
+  if (kind === 'radio' || kind === 'checkbox') {
+    const members = [...box.querySelectorAll('input[type="' + kind + '"]')], g = { kind, members, el: members[0], q, req: f.req, opts: members.map(optionLabel) };
+    if (kind === 'radio') return await doRadios(g, rep);
+    if (members.length === 1) {
+      const all = g.opts[0] + ' ' + q;
+      if (L.ACK.test(all) || /acceptterms/i.test(id)) {
+        const w = clean(document.body.innerText).match(TERMS_NEVER);
+        if (w) { rep.ask.push('Terms with "' + w[0].slice(0, 40) + '": read them, then tick the box yourself'); return 'left'; }
+        if (/equivalent to (my|a) (handwritten|written) signature|same authority as my original signature/i.test(all)) { rep.ask.push('Signature box: ' + all.slice(0, 60)); return 'left'; }
+        if (/acceptterms/i.test(id) && !NO_AI_CERT.test(all)) { if (!await tick(members[0])) return 'fail'; rep.filled.push([q, 'checked']); return 'filled'; }
+      }
+    }
+    return await doChecks(g, rep);
+  }
+  if (kind === 'date') {
+    const iso = dateFor(/^date\s*$/i.test(q) ? 'signature date' : q, 'iso'); if (!iso) return 'left';
+    const [y, m, d] = iso.split('-').map(Number), v = await wdDate(box, m, d, y); if (!v) return 'fail';
+    rep.filled.push([q, v]); return 'filled';
+  }
+  const inp = box.querySelector('textarea, input:not([type="hidden"])');
+  const k = (WD_KEYS.find(x => x[0].test(id)) || [])[1];
+  if (k) {
+    let v = profileValue(k); if (!v) { rep.setup = true; return 'left'; }
+    if (k === 'phone') v = v.replace(/\D/g, '').slice(-10);
+    setText(inp, v); await sleep(80); if (!clean(inp.value)) return 'fail';
+    rep.filled.push([q, v.slice(0, 70)]); return 'filled';
+  }
+  if (/by typing (my|your)|typ(e|ing) (in )?(your|my) (full |legal )?name (as|to|below|here)/i.test(q)) { rep.ask.push('Signature: ' + q.slice(0, 70)); return 'left'; }
+  if (/twitter|facebook|instagram|tiktok/i.test(q + ' ' + id)) return 'left';
+  if (/numeric|currency/i.test(id) || inp.getAttribute('inputmode') === 'numeric' || box.querySelector('[data-automation-id*="numeric" i], [data-automation-id*="currency" i]')) {
+    const v = textAnswer(inp, q, f.req, rep), n = v && String(v).match(/\d[\d,]*(\.\d+)?/); if (!n) return 'left';
+    setText(inp, n[0].replace(/,/g, '')); await sleep(80); if (!clean(inp.value)) return 'fail';
+    rep.filled.push([q, clean(inp.value)]); return 'filled';
+  }
+  return await doText({ el: inp, q, req: f.req }, rep);
+}
+const wdEntries = sec => qsa('[role="group"][aria-labelledby="' + sec + '-section"] [role="group"][aria-labelledby$="-panel"]').filter(shown);
+let wdAdded = false;
+async function wdHistory(rep) {   // My Experience: Workday reads the resume itself; here only an empty first entry (the applicant: "Employment info filling only hyperion AI")
+  const sec = qsa('[role="group"][aria-labelledby="Work-Experience-section"]').find(shown); if (!sec) return;
+  let ps = wdEntries('Work-Experience');
+  if (!ps.length) {
+    const add = sec.querySelector(aid('add-button')) || [...sec.querySelectorAll('button')].find(b => /^add\b/i.test(txt(b)));
+    if (!add || wdAdded) return; wdAdded = true; realClick(add);
+    await until(() => (ps = wdEntries('Work-Experience')).length, 3000); if (!ps.length) return;
+    await sleep(400);
+  }
+  const by = {}; for (const f of wdScan(ps[0])) by[f.id.replace(/.*--/, '')] = f;
+  const org = PROF.org || 'Hyperion AI', val = k => by[k] ? wdValue(by[k]) : '';
+  if (val('companyName') && squash(val('companyName')) !== squash(org)) return;   // another employer, read from the resume: left as it is
+  const put = async (k, v) => { if (!by[k] || val(k) || !v) return; const i = by[k].box.querySelector('textarea, input:not([type="hidden"])'); setText(i, v); await sleep(80); rep.filled.push(['Work history: ' + by[k].q, v.slice(0, 60)]); st(by[k].box).done = true; };
+  const fresh = !val('companyName') && !val('jobTitle');
+  await put('jobTitle', (pickText('your current title') || '').split(' / ')[0]); await put('companyName', org); await put('location', fresh ? 'Santa Clara, CA' : '');
+  if (by.roleDescription && by.roleDescription.req) await put('roleDescription', pickText('Tell us about your most recent project'));
+  for (const [k, m, y] of [['startDate', 1, 2023], ['endDate', 6, 2026]]) if (by[k] && !val(k)) { const v = await wdDate(by[k].box, m, null, y); if (v) rep.filled.push(['Work history: ' + by[k].q, v]); }
+}
+async function wdDegree(rep) {   // an Education entry that is already open and still empty (none is added)
+  const p = wdEntries('Education')[0]; if (!p) return;
+  const by = {}; for (const f of wdScan(p)) by[f.id.replace(/.*--/, '')] = f;
+  const school = by.school || by.schoolName || by.schoolItem; if (!school || wdValue(school)) return;
+  for (const f of [school, by.degree, by.fieldOfStudy]) if (f && !wdValue(f)) { try { if (await wdOne(f, rep) === 'filled') st(f.box).done = true; } catch (e) { dbg('wd-error', f.q, String(e).slice(0, 80)); } await sleep(150); }
+  for (const [k, y] of [['firstYearAttended', 1991], ['lastYearAttended', 1995]]) if (by[k] && !wdValue(by[k])) { const v = await wdDate(by[k].box, null, null, y); if (v) rep.filled.push(['Education: ' + by[k].q, v]); }
+}
+async function wdPass(rep, record, skip, typing) {
+  for (const el of qsa('input[type="file"]')) {   // the resume first: Workday reads it
+    if (offLimits(el) || skip(el) || !(shown(el) || shown(el.parentElement) || shown(el.closest(aid('file-upload-drop-zone'))))) continue;
+    let head = ''; for (let p = el.parentElement, n = 0; p && n < 8 && !head; p = p.parentElement, n++) { const h = p.querySelector('h2, h3, h4, legend, label'); if (h) head = txt(h); }
+    if (/cover letter|certificat|transcript|portfolio|other doc/i.test(head) && !/resume|\bcv\b/i.test(head)) continue;
+    if (qsa(aid('file-upload-item-name')).some(shown)) { record(el, 'had', 'Resume', false); continue; }
+    const r = await doFile({ el, q: 'Resume/CV' }, rep); record(el, r, 'Resume/CV', false);
+    if (r === 'filled') await until(() => qsa(aid('file-upload-successful') + ', ' + aid('file-upload-item-name')).some(shown), 12000);
+    break;
+  }
+  if (typing()) return;
+  await wdHistory(rep);
+  await wdDegree(rep);
+  const seen = new Set();
+  for (let round = 0; round < 3; round++) {   // an answer can bring up another question
+    const fs = wdScan().filter(f => !seen.has(f.box) && !/^(Work-Experience|Education|Certifications|Languages)$/.test(f.sec) && !/^(workExperience|education|certification|language)-?\d*--/i.test(f.id));
+    if (!fs.length) break;
+    for (const f of fs) {
+      seen.add(f.box);
+      if (typing()) return;
+      if (skip(f.box) || !f.box.isConnected) continue;
+      let r = 'left'; try { r = await wdOne(f, rep); } catch (e) { r = 'fail'; dbg('wd-error', f.q, String(e).slice(0, 80)); }
+      dbg('wd', f.kind, f.id, f.q, r); record(f.box, r, f.q, f.req);
+      await sleep(120);
+    }
+  }
+}
+
 // ---------------- one pass over the page ----------------
 let busy = false, again = false, timer = 0, lastKey = 0, lastRep = null, runs = 0, lastSig = '', ownFocus = null, lastPath = '';
 let saidNow = [];
@@ -860,11 +1176,12 @@ async function fill(opts = {}) {
   const rep = { filled: [], ask: [], left: [], tech: [], options: {}, resume: '', setup: false, at: new Date().toISOString() };
   try {
     const rs = roots();
-    let fields = collect(rs);
-    if (!opts.force && !looksLikeForm(fields)) { busy = false; if (manual) status('No application form found on this page yet.'); return null; }   // force: wellfound.js knows the modal is the form
+    if (WD && !wdOpen()) { busy = false; if (qsa('input[type="password"]').some(shown)) status('Workday needs its own account at each company: sign in or create one here. If it says your email is already in use, choose "Forgot your password?". Each step after that fills itself.'); return null; }
+    let fields = WD ? [] : collect(rs);
+    if (!WD && !opts.force && !looksLikeForm(fields)) { busy = false; if (manual) status('No application form found on this page yet.'); return null; }   // force: wellfound.js knows the modal is the form
     if (lastPath !== location.pathname) { lastPath = location.pathname; saidNow = []; allLeft.clear(); allAsk.clear(); allFilled.length = 0; filledTotal = 0; resumeNote = ''; }
     setupJob();
-    if (manual) for (const f of fields) { const s = st(f.el); s.done = false; s.tries = 0; }
+    if (manual) for (const f of fields.concat(WD ? wdScan().map(x => ({ el: x.box })) : [])) { const s = st(f.el); s.done = false; s.tries = 0; }
     const active = deepActive();
     const skip = el => { const s = st(el); return !manual && (s.done || s.tries >= 2 || el === active); };
     const record = (el, r, q, req) => {
@@ -884,6 +1201,7 @@ async function fill(opts = {}) {
     if (attached) { await sleep(2500); fields = collect(roots()); }
     // 2) every other question, in page order
     const typing = () => !manual && Date.now() - lastKey < 1500;
+    if (WD) { await wdPass(rep, record, skip, typing); if (typing()) again = true; }
     for (const f of fields) {
       if (typing()) { again = true; break; }
       if (!/^(text|date|select|combo|toggle)$/.test(f.kind) || skip(f.el)) continue;
@@ -900,7 +1218,7 @@ async function fill(opts = {}) {
       } catch (e) { r = 'fail'; }
       record(f.el, r, f.q, f.req);
     }
-    for (const g of groups(collect(roots()))) {
+    for (const g of WD ? [] : groups(collect(roots()))) {
       if (typing()) { again = true; break; }
       if (skip(g.members[0])) continue;
       const gq = groupQuestion(g); g.q = gq.q; g.opts = gq.opts; g.req = g.members.some(m => requiredOf(m, g.q));
@@ -980,7 +1298,7 @@ function stillEmpty() {   // required questions on the page that are still unans
   const out = [];
   for (const [q, e] of allLeft) {
     if (!e.isConnected || !(shown(e) || shown(e.parentElement))) { allLeft.delete(q); continue; }
-    const answered = e.tagName === 'SELECT' ? (e.selectedIndex >= 0 && !placeholderOpt(e.options[e.selectedIndex])) : /radio|checkbox/.test(e.type || '') ? !!(e.name && [...(e.form || document).querySelectorAll('input[name="' + CSS.escape(e.name) + '"]')].some(isOn)) || isOn(e) : !!comboValue(e) || !!clean(e.value || '');
+    const answered = WDF.has(e) ? !!wdValue(WDF.get(e)) : e.tagName === 'SELECT' ? (e.selectedIndex >= 0 && !placeholderOpt(e.options[e.selectedIndex])) : /radio|checkbox/.test(e.type || '') ? !!(e.name && [...(e.form || document).querySelectorAll('input[name="' + CSS.escape(e.name) + '"]')].some(isOn)) || isOn(e) : !!comboValue(e) || !!clean(e.value || '');
     if (answered) { allLeft.delete(q); continue; }
     out.push(q);
   }

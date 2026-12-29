@@ -1,5 +1,5 @@
 """amrun_test.py <user.js> <APPLY_MYSELF page>: walks the Apply Myself run with fake job pages (every https request is answered here; nothing leaves this machine)."""
-import asyncio, json, sys, re
+import os, asyncio, json, sys, re
 from urllib.parse import urlsplit
 from playwright.async_api import async_playwright
 US = open(sys.argv[1]).read().split("// ==/UserScript==", 1)[1]; PAGE = "file://" + sys.argv[2]
@@ -38,6 +38,7 @@ async def main():
         for x in Q:
             h = re.sub(r"^[^.]+\.(?=applytojob|bamboohr|zohorecruit|fa\.)", "", urlsplit(x["u"]).netloc)
             if hosts.setdefault(h, 0) < (2 if "smart" in h or "rippling" in h else 1): hosts[h] += 1; keep.append(x)
+        if os.environ.get("ONLY"): keep = [x for x in Q if re.search(os.environ["ONLY"], x["u"])][:6]   # ONLY=<regex>: just these addresses
         keep = keep[:14] + [x for x in keep[14:] if "jobs.workable" in x["u"]][:1]; kid = {x["id"] for x in keep}
         await lst.evaluate("ids => localStorage.setItem('am-done', JSON.stringify(Object.fromEntries(ids.map(i => [i, 1]))))", [i for i in ids if i not in kid]); await lst.reload()
         print("queue", len(Q), "| test", len(keep), "| button:", await lst.inner_text("#go")); print("order:", [urlsplit(x["u"]).netloc for x in keep])
