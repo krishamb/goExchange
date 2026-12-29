@@ -3593,5 +3593,60 @@
 "ats": "pinpoint",
 "slug": "zencargo",
 "company": "Zencargo"
+},
+{
+"ats": "breezy",
+"slug": "respond-io",
+"company": "Respond.io"
+},
+{
+"ats": "breezy",
+"slug": "forge-nano",
+"company": "Forge Nano"
+},
+{
+"ats": "pinpoint",
+"slug": "stellexcapital",
+"company": "Stellex"
+},
+{
+"ats": "breezy",
+"slug": "zest-health",
+"company": "zest-health"
+},
+{
+"ats": "breezy",
+"slug": "jericho-security",
+"company": "jericho-security"
+},
+{
+"ats": "breezy",
+"slug": "glean-analytics-inc",
+"company": "glean-ai"
+},
+{
+"ats": "breezy",
+"slug": "proofpilot-inc",
+"company": "proofpilot"
+},
+{
+"ats": "breezy",
+"slug": "xl-batteries",
+"company": "xl-batteries"
+},
+{
+"ats": "breezy",
+"slug": "https-www-valerahealth-com-careers",
+"company": "valera-health"
+},
+{
+"ats": "breezy",
+"slug": "usual",
+"company": "Usual USD0"
+},
+{
+"ats": "breezy",
+"slug": "ankr-pbc",
+"company": "Ankr"
 }
 ]

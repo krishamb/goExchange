@@ -2607,3 +2607,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   First pass: ~1,300 companies, 38 new boards, no fresh posting that fits. Repeat monthly for new rounds only.
 - 2026-12-29 18:16Z form filler 2026.12.29.12: a "Where do you currently live?" menu that lists states, regions or countries (not towns) now gets California / United States instead of staying
   open; "Do you plan to move out of the state / country ..." is the applicant's own plan and is left to him (bots: __ASK__).
+- 2026-12-29 18:30Z second pass, funded companies: 2,359 companies' own websites read (aifunding.me, funding.alleywatch.com for two years of New York rounds, growjo.com, api.llama.fi). About 85
+  boards added (66 Ashby, 13 Lever, 23 Greenhouse names in the private first list, 10 Breezy, 1 HiBob, 2 Gem); 0 fresh fitting postings on them: the followed boards cover the hiring companies, the
+  week is thin. Six venture boards added from published lists (docs.google.com, venturecapitalcareers.com, nycstartups.beehiiv.com, Duke's career hub): careers.banktechventures.com,
+  careers.rippleworks.org, jobs.alphapartners.com, jobs.elementalimpact.com, jobs.leftlanecap.com, radical.getro.com. Closed or other software: careers.ivp.com, jobs.makersfund.com,
+  jobs.panteracapital.com, talent.techchange.org (Consider), careers.nea.com 403, jobs.500.co, jobs.alpaca.vc, jobs.climatedraft.org (robots), cmo2cro.substack.com closes to Claude (one page was
+  fetched before its robots.txt was read: deleted, not used). Always read robots.txt in its own step before the first page.
+- New daily step `own` (owntitles.py, owntitles_pages.json): ~730 companies whose own careers page carries openings that no job board has. The page shows no date, so a title counts as posted on the
+  day it is first seen; the first read is only the baseline (2026-12-29). talent.octopyd.com (Cognichip's application system): Vercel checkpoint, don't retry.
+- 2026-12-29 18:16-18:20Z Greenhouse round h1229e: 18 named boards, 445 postings, 0 usable, refused 18:20:27Z. Boards per round today: 39 (8:06 AM PT), 18 (10:16 AM PT); about 75 at night. The shared
+  allowance is emptier in the US daytime: from now on rounds at 21:00Z or later and through the night bring more than midday ones.
