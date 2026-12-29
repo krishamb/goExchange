@@ -158,7 +158,12 @@ STRICT5 = re.compile(r"(?i)\b(?:5|five)\s*(?:full\s*)?days?\s*(?:a|per|each)\s*w
 # 2026-12-29: real consulting firms (Slalom, Deloitte, Accenture, Cognizant, Capgemini, EPAM, Globant) left this list: gates.allow() lets their leadership / architect / AI titles through
 STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|infosys|wipro|\btcs\b|tata consultancy|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly|blue signal search|digivance", re.I)
 def pay_max(s):
-    v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
+    # 2026-12-29: other countries' dollars are converted roughly: "CA$154.4K - CA$193K" (a remote Canada / US role) had read as $193K and passed the $180K floor.
+    # Only a currency written on the amount itself counts ("CA$190K", "CAD $190,000", "$190,000 CAD"), so a US range elsewhere in the text keeps its value.
+    fx = {"CA": .73, "C": .73, "CAD": .73, "A": .66, "AU": .66, "AUD": .66, "NZ": .59, "NZD": .59, "S": .77, "SG": .77, "SGD": .77, "HK": .128, "HKD": .128, "MX": .055, "MXN": .055, "NT": .031, "TWD": .031, "R": .19, "BRL": .19}
+    code = "CAD|AUD|NZD|SGD|HKD|MXN|TWD|BRL"
+    v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) * fx.get(p1 or p2 or p3, 1) for p1, p2, a, k, p3 in
+         re.findall(r"(?:\b(" + code + r")\s?|\b(CA|C|AU|A|NZ|SG|S|HK|MX|NT|R)(?=\$))?\$\s?([\d,]*\d(?:\.\d+)?)\s*([kK]?)(?:\s?(" + code + r")\b)?", s or "")]
     v = [x for x in v if x >= 1000]
     return max(v) if v else None
 

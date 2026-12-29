@@ -2584,3 +2584,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   success, marketing, people. The technical rest is a handful (SRE / DevOps, research scientist, security analyst). SRE / DevOps was the agent's own exclusion, never the applicant's words: remote ones with a real
   overlap (blockchain infrastructure, banking AI on Kubernetes / Terraform / GCP) are now added by hand from the soft lists.
 - 2026-12-29: leadership roles in other US cities (outside the applicant's NYC / SF / remote scope) would add only about a dozen real matches this week: not worth raising.
+- 2026-12-29: pay_max() converts other countries' dollars (CA$, A$, NZ$, S$, HK$, MX$, NT$, R$ and the codes CAD, AUD ... written on the amount itself) before the $180K floor: a remote Canada / US role at
+  CA$154-193K (about US$113-141K) had passed as $193K. US amounts are untouched (88,553 saved pay strings compared).
