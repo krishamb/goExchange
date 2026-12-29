@@ -81,6 +81,10 @@ def cands(u):
     return list(dict.fromkeys(out))
 ID = re.compile(r"(?<!\d)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])")
 txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(x or "")))).strip()
+PLACE = {}
+def place(w):
+    """the place a job entry names: "location":{"name":"X"}, "location":"X" or "locations":{"x":"X"}"""
+    m = re.search(r'"(?:job_post_)?locations?(?:Name)?"\s*:\s*(?:\[?\{\s*"[^"]{1,60}"\s*:\s*)?"([^"]{2,120})"', w); return txt(m.group(1)) if m else ""
 def jobs(b):
     """{number: (title, first_published)} on a page"""
     u = b.replace('\\"', '"').replace("\\/", "/").replace("&amp;", "&").replace("&quot;", '"'); J = {}
@@ -90,6 +94,7 @@ def jobs(b):
             w = u[m.end():A[i + 1].start() if i + 1 < len(A) else m.end() + 60000]
             t = re.search(r'"title"\s*:\s*"((?:[^"\\]|\\.){4,160})"', w); f = re.search(r'"first_published"\s*:\s*"(\d{4}-\d\d-\d\d)', w)
             J[m.group(1)] = (txt(t.group(1)) if t else "", f.group(1) if f else "")
+            PLACE[m.group(1)] = place(w)
         return {n: v for n, v in J.items() if real(n)}
     for m in re.finditer(r'(?:gh_jid=|/jobs?/|"(?:id|jobId|job_id|greenhouseId|ghId)"\s*:\s*"?|/)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])', u):
         n, p = m.group(1), m.start(1); w0 = max(0, p - 700); w = u[w0:p + 900]; best = None
@@ -102,6 +107,7 @@ def jobs(b):
             h = re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", u[w0:p], re.S); t = txt(h[-1])[:160] if h else ""
         f = re.search(r'"(?:first_published|published_at|publishedAt)"\s*:\s*"(\d{4}-\d\d-\d\d)', w[max(0, p - w0 - 100):])
         if n not in J or (t and not J[n][0]): J[n] = (t, f.group(1) if f else "")
+        if not PLACE.get(n): PLACE[n] = place(re.split(r'"(?:id|jobId|job_id|ghId|greenhouseId)"\s*:', w[max(0, p - w0):])[0])
     return {n: v for n, v in J.items() if real(n)}
 def one(u):
     h = urlsplit(u).netloc.lower(); B = json.load(open(BLK)); st = {"host": h}
@@ -137,11 +143,12 @@ if __name__ == "__main__":
             stats.append(st); h = st["host"]; old = set(SEEN.get(h) or [])
             for n, (t, d) in J.items():
                 if n in old or (d < time.strftime("%Y-%m-%d", time.gmtime(CUT)) if d else not young(h, n)): continue   # the employer's own day decides; the number only where no day is given
-                new.append({"host": h, "n": n, "title": t, "first_published": d, "page": st.get("page")})
+                new.append({"host": h, "n": n, "title": t, "first_published": d, "place": PLACE.get(n, ""), "page": st.get("page")})
             if J: SEEN[h] = sorted(old | set(J))
     for p, o in ((okp, OK), (sp, SEEN), (f"{OUTD}/own_{tag}.json", new)): json.dump(o, open(p + ".tmp", "w"), indent=0); os.replace(p + ".tmp", p)
     c = {}
     for s in stats: c[s["why"]] = c.get(s["why"], 0) + 1
     print(f"ownpages {tag}: {len(L)} employers", c, "| new numbers", len(new), f"| {time.time() - T0:.0f} s")
-    hot = [x for x in new if not x["title"] or (ns["ENG"].search(x["title"]) and not ns["NO"].search(x["title"]))]
-    for x in sorted(hot, key=lambda x: (x["host"], x["n"])): print("  ", x["host"], "|", x["title"][:90] or "(no title)", "|", x["first_published"] or "-", "|", x["n"])
+    US = re.compile(r"united states|\busa?\b|u\.s\.|new york|nyc|san francisco|bay area|california|,\s*(?:ca|ny|nj)\b|new jersey", re.I); ab = lambda x: bool(ns["NONUS"].search(x["place"] + " " + x["title"]) or re.search(r"\b(?:MX|IN|India|Mexico|UK|EMEA|APAC|LATAM)\b", x["place"])) and not US.search(x["place"] + " " + x["title"])
+    hot = [x for x in new if (not x["title"] or (ns["ENG"].search(x["title"]) and not ns["NO"].search(x["title"]))) and not ab(x)]
+    for x in sorted(hot, key=lambda x: (x["host"], x["n"])): print("  ", x["host"], "|", x["title"][:90] or "(no title)", "|", x["place"][:40] or "place?", "|", x["first_published"] or "-", "|", x["n"])

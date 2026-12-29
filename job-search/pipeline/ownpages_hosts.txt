@@ -226,3 +226,8 @@ https://www.solo.io/company/careers
 https://www.axqcap.com/careers
 https://poly.ai/careers
 https://www.ladderlife.com/careers
+https://www.imc.com:443/us/careers/experienced-roles
+https://www.datarails.com/company/careers/
+https://oportun.com/wp-json/ocw-greenhouse/getjobs
+https://www.tavily.com/careers/jobs
+https://www.nextinsurance.com/nextjs-api/careers/

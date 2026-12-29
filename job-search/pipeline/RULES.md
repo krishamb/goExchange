@@ -2634,3 +2634,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Point72, IMC, Trumid, PDT, Komodo Health, Zipline. New: gh_ownsites.py <raw.json…> looks for more after each Greenhouse round:
   website from the text of the company's own postings, careers link from its home page, kept only when job numbers are on the page
   (about one website in six). gh_round.sh runs it by itself.
+- 2026-12-29 19:10Z: ownpages.py now shows the place of each opening and hides those abroad (two "brand-new" staff roles turned out
+  to be in India and Mexico only: never name a role before reading its place). 293 careers pages that build their list by script were
+  opened in a browser with every call to greenhouse.io blocked: 15 carry the job numbers in the company's own data address, four of
+  them usable (Oportun, Next Insurance, Tavily, ShopMy closed by robots.txt); 78 ask Greenhouse themselves and stay out.
