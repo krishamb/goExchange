@@ -2503,3 +2503,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   limit counted them apart. The pairs are joined through gates.ALIAS plus **alias_private.json** in the private folder: pairs that
   come from the log are never written into this repository (nor into notes, comments or commit messages; the repository is public).
   gates.prior() now also counts an entry without a role name as its own application unless another entry has a date within two days.
+- 2026-12-29 ~08:15Z: eFinancialCareers still answers "Scheduled Maintenance". Two of the 14 titles saved from its map were looked up in the
+  week's Ashby file: both are postings from October and November. Its job numbers therefore show re-posts, not new openings: low value,
+  one reading a week is enough once it is back, and only with a check of the employer's own posting day.
