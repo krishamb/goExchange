@@ -155,10 +155,10 @@
   "note": "Cloudflare JS challenge (403 'Just a moment...', cf_chl_opt) on /talent/job-opportunities to the lensa lane agent (4th request: robots.txt 200, /team-lead-software-engineer-jobs-hiring-remote 404, /team-lead-software-engineer-jobs 404); host paused 24 h"
  },
  "www.ayahealthcare.com": {
-  "until": 1796453228.0719202,
+  "until": 1798549571.6062095,
   "code": 403,
-  "at": "2026-12-04T06:47:08Z",
-  "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue)"
+  "at": "2026-12-29T12:06:11Z",
+  "note": "ownpages.py"
  },
  "careers.rocket.com": {
   "until": 1796453373.6227367,
@@ -1857,9 +1857,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798512525.9678943,
+  "until": 1798549305.1319392,
   "code": 429,
-  "at": "2026-12-29T01:48:45Z"
+  "at": "2026-12-29T12:01:45Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -1898,10 +1898,10 @@
   "note": "remote70 lane 20261221: 403 on https://www.gitguardian.com/careers (one-hour pause)"
  },
  "seatgeek.com": {
-  "until": 1797833680.0810971,
+  "until": 1798549604.1033864,
   "code": 403,
-  "at": "2026-12-21T05:14:40Z",
-  "note": "resolver lane C1 20261221: 403 on https://seatgeek.com/jobs (one-hour pause)"
+  "at": "2026-12-29T12:06:44Z",
+  "note": "ownpages.py"
  },
  "revance.com": {
   "until": 1797833716.5923035,
@@ -1971,10 +1971,10 @@
   "note": "leadership lane 20261221 (ff.py): 403 on https://www.figure.com/careers/ (one-hour pause)"
  },
  "www.rubrik.com": {
-  "until": 1797870033.4285357,
+  "until": 1798549603.9665062,
   "code": 403,
-  "at": "2026-12-21T15:20:33Z",
-  "note": "leadership lane 20261221 (ff.py): 403 on https://www.rubrik.com/company/careers/departments (one-hour pause)"
+  "at": "2026-12-29T12:06:43Z",
+  "note": "ownpages.py"
  },
  "buildertrend.com": {
   "until": 1797874332.595675,
@@ -5465,5 +5465,53 @@
   "until": 1798522507.501348,
   "code": 403,
   "at": "2026-12-29T04:35:07Z"
+ },
+ "www.axonius.com": {
+  "until": 1798549571.5402827,
+  "code": 429,
+  "at": "2026-12-29T12:06:11Z",
+  "note": "ownpages.py"
+ },
+ "careers.workstream.us": {
+  "until": 1798549576.8372934,
+  "code": 403,
+  "at": "2026-12-29T12:06:16Z",
+  "note": "ownpages.py"
+ },
+ "www.carvana.com": {
+  "until": 1798549576.9031832,
+  "code": 403,
+  "at": "2026-12-29T12:06:16Z",
+  "note": "ownpages.py"
+ },
+ "helsing.ai": {
+  "until": 1798549588.1113198,
+  "code": 429,
+  "at": "2026-12-29T12:06:28Z",
+  "note": "ownpages.py"
+ },
+ "www.redventures.com": {
+  "until": 1798549603.220916,
+  "code": 429,
+  "at": "2026-12-29T12:06:43Z",
+  "note": "ownpages.py"
+ },
+ "servicetrade.com": {
+  "until": 1798549604.262869,
+  "code": 403,
+  "at": "2026-12-29T12:06:44Z",
+  "note": "ownpages.py"
+ },
+ "www.squarespace.com": {
+  "until": 1798549606.7244346,
+  "code": 429,
+  "at": "2026-12-29T12:06:46Z",
+  "note": "ownpages.py"
+ },
+ "www.zoro.com": {
+  "until": 1798549612.6026442,
+  "code": 403,
+  "at": "2026-12-29T12:06:52Z",
+  "note": "ownpages.py"
  }
 }

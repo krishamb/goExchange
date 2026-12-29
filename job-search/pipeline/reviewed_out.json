@@ -9146,7 +9146,7 @@
  "https://jobs.ashbyhq.com/confido/b7b6c8ea-c20f-421f-b1f9-5325e0a12f76": {
   "company": "Confido",
   "title": "Engineering Manager/Head of Engineering",
-  "why": "NYC, Ashby label OnSite with no office days stated, max $310K: under the applicant's $400K floor for New York on-site roles (2026-12-23)",
+  "why": "NYC, on site: other postings of the company say 'NYC headquarters 5 days a week'; max $310K, under the $400K floor for New York on-site roles",
   "at": "2026-12-28T19:05:01Z"
  },
  "https://community.com/careers#senior-backend-software-engineer-d85164d8": {
@@ -13612,5 +13612,29 @@
   "title": "Senior Backend Engineer",
   "why": "must be located within about 4 hours of Central European Time; independent contractor",
   "at": "2026-12-29T11:58:26Z"
+ },
+ "https://www.simplepractice.com/careers/roles/6188158004": {
+  "company": "SimplePractice",
+  "title": "Head of AI Transformation",
+  "why": "first published 2026-09-10 (employer's own page), outside the 7-day window",
+  "at": "2026-12-29T12:04:11Z"
+ },
+ "https://www.simplepractice.com/careers/roles/6239692004": {
+  "company": "SimplePractice",
+  "title": "Engineering Manager, Practice Management",
+  "why": "first published 2026-11-13, outside the 7-day window",
+  "at": "2026-12-29T12:04:11Z"
+ },
+ "https://job-boards.greenhouse.io/openzeppelin/jobs/8237267003": {
+  "company": "OpenZeppelin",
+  "title": "Solutions Architect Lead, Open Source",
+  "why": "published 2026-12-16, outside the 7-day window",
+  "at": "2026-12-29T12:09:12Z"
+ },
+ "https://job-boards.greenhouse.io/pubmatic/jobs/5517340008": {
+  "company": "PubMatic",
+  "title": "Vice President, Product Management, CTV",
+  "why": "published 2026-12-21, outside the 7-day window",
+  "at": "2026-12-29T12:09:12Z"
  }
 }

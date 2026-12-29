@@ -2531,3 +2531,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * HARVEST_ONLY now reads the named boards in the order given (it used boards.json's order before, so a short round read the wrong ones), and named
     boards missing from boards.json are read too.
 - 2026-12-29: **www.timoscout.com answers 402 and its robots.txt says "Free for people and search engines. Other software needs paid access"**: not read any more.
+- 2026-12-29 12:10Z **ownpages.py** (new): employers that list their Greenhouse jobs on their own website can be read there (their robots.txt, then one page), without asking
+  Greenhouse for anything. 169 addresses in ownpages_hosts.txt (from links the employers published); 37 carry the job numbers in the page itself and are read hourly
+  (`ownpages.py <tag> 7 ok`, in run_hourly.sh; employers at the company limit are skipped), the others load their list from Greenhouse in the visitor's browser and stay unread.
+  It remembers every number (harvest/own_seen.json) and prints only new ones; the posting itself (published_at) decides the day. After a Greenhouse round: `ownpages.py x 7 learn`.
+  First pass: Nymbus ×2 (Dec 11, 15), OpenZeppelin Solutions Architect Lead (Dec 16), PubMatic VP Product CTV (Dec 21) are older than the window; nothing new.
+- 2026-12-29: SimplePractice's own roles page shows first_published for every job: Head of AI Transformation is from Sept 10 (boards showed it as new).
