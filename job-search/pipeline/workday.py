@@ -115,7 +115,7 @@ for t in TEN:
         ok, gw = g.allow(co, ti)
         if not ok: W("gate: " + gw.split("(")[0].strip()); continue
         dd = req(api + path)
-        if not dd: W("details not read"); continue
+        if not dd: W("details not read"); print(f"  details not read: {ti} | {j.get('postedOn')} | {j.get('locationsText')} | https://{host}/{site}{path}", flush=True); continue   # 2026-12-29: a refused read still shows the role
         x = dd.get("jobPostingInfo") or {}
         org = ((dd.get("hiringOrganization") or {}).get("name") or "").strip()
         if org: names[t["tenant"]] = org

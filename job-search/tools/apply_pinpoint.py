@@ -321,6 +321,11 @@ def five_days(text):
         if not _NEGATED.search(text[max(0, m.start() - 60):m.start()]): return m.group(0)
     return None
 
+# as pipeline/gates.py hybrid_stated (2026-12-29): the employer's own "Hybrid schedule" outweighs the page's bare "Workplace type: Onsite"
+HYB_STATED_TXT = re.compile(r"\bhybrid (?:work(?:ing|place)?\s*)?(?:schedule|arrangement|role|position|opportunity|basis|policy|set-?up|office)\b|\bhybrid work(?:ing)? (?:model|environment|week)\b|\b(?:role|position|job|schedule|workplace(?: type)?|location(?: type)?|work (?:type|mode|model|arrangement|location|style))\s*(?:is|:)\s*(?:an? )?hybrid\b", re.I)
+def hybrid_stated(text):
+    return any(not re.search(r"\b(?:not|no|never|non)\b[^.;]{0,30}$|\bnon-$|n't\b[^.;]{0,30}$", text[max(0, m.start() - 45):m.start()], re.I) for m in HYB_STATED_TXT.finditer(text or ""))
+
 def location_gate(item, desc=""):
     """(verdict, reason): verdict 'ok', 'out' or 'unknown' (the work mode is not stated; read the posting and decide again).
     The rule (applicant, 2026-10-08): remote roles in the USA; SF Bay Area roles in any work mode, never 5 days a week in the
@@ -346,7 +351,7 @@ def location_gate(item, desc=""):
     place = "NYC" if (NYC_RE.search(loc) or (not loc.strip() and where in ("nyc", "ny-hybrid"))) else "Los Angeles" if (LA_RE.search(loc) or where.startswith("la-")) else None
     if place:
         if five: return "out", f"{place} role with 5 days a week in the office (only {place} hybrid is allowed)"
-        if hybrid or (jd_hybrid and not onsite): return "ok", f"{place} hybrid"
+        if hybrid or (jd_hybrid and not onsite) or hybrid_stated(jd): return "ok", f"{place} hybrid" + (" (stated in the posting; the page's label says on-site)" if onsite and not hybrid else "")
         if onsite: return "out", f"{place} on-site (only {place} hybrid is allowed)"
         return "unknown", f"{place} role, work mode not stated (only {place} hybrid is allowed)"
     if hybrid or (jd_hybrid and not onsite and not REMOTE_RE.search(jd)): return "out", f"hybrid outside the SF Bay Area, NYC and Los Angeles ({loc.strip()[:60] or where})"
@@ -1036,7 +1041,9 @@ def posting_facts(pf):
     bs = jp.get("baseSalary") or {}
     if isinstance(bs, dict) and isinstance(bs.get("value"), dict):
         v = bs["value"]; sal = f"{bs.get('currency') or ''} {v.get('minValue')}-{v.get('maxValue')} / {v.get('unitText') or ''}".strip()
-    return {"workplace": wp or None, "location": lc or None, "where": where or None, "job_location_type": jp.get("jobLocationType"), "places": _places(jp), "countries": _countries(jp),
+    _jl = jp.get("jobLocation") or []; _ad = [((l or {}).get("address") or {}) for l in (_jl if isinstance(_jl, list) else [_jl])]
+    named = any(isinstance(a, dict) and (a.get("addressLocality") or a.get("addressRegion")) for a in _ad)   # some tenants name a building only ("Crystal Building 40 W20th St")
+    return {"place_named": named, "workplace": wp or None, "location": lc or None, "where": where or None, "job_location_type": jp.get("jobLocationType"), "places": _places(jp), "countries": _countries(jp),
             "date_posted": str(jp.get("datePosted") or "")[:10] or None, "valid_through": jp.get("validThrough"), "salary": sal or None, "employment_type": jp.get("employmentType")}
 
 async def dump(page, job, tag):
@@ -1249,7 +1256,7 @@ async def run_one(br, item):
         pf = posting_facts(raw)
         job.report["posting"] = pf
         if pf.get("where"):   # the page's own work mode and places decide the location gate
-            it2 = dict(item, where=pf["where"], loc=("Remote - " if pf["where"] == "remote" else "") + "; ".join(pf.get("places") or [pf.get("location") or ""]) + ((" (" + ", ".join(pf["countries"]) + ")") if pf.get("countries") else ""))
+            it2 = dict(item, where=pf["where"], loc=("Remote - " if pf["where"] == "remote" else (str(item.get("loc") or "") + "; ") if not pf.get("place_named") else "") + "; ".join(pf.get("places") or [pf.get("location") or ""]) + ((" (" + ", ".join(pf["countries"]) + ")") if pf.get("countries") else ""))
             lb2 = location_block(item.get("company", ""), job.url, it2["loc"], it2["where"], item.get("title", ""))
             if lb2:
                 job.report["result"] = "NOT SUBMITTED: location (" + lb2 + ")"; return job.report

@@ -2537,3 +2537,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   It remembers every number (harvest/own_seen.json) and prints only new ones; the posting itself (published_at) decides the day. After a Greenhouse round: `ownpages.py x 7 learn`.
   First pass: Nymbus ×2 (Dec 11, 15), OpenZeppelin Solutions Architect Lead (Dec 16), PubMatic VP Product CTV (Dec 21) are older than the window; nothing new.
 - 2026-12-29: SimplePractice's own roles page shows first_published for every job: Head of AI Transformation is from Sept 10 (boards showed it as new).
+- 2026-12-29 12:11Z Workday test after 19.8 quiet hours: the first scripted request (one search, 18 postings) was answered, the second (one posting's details) got 429. So the
+  allowance for scripts is about one request, waiting does not raise it, and scripted reads stay OFF. Only exception: a single search request (WD_ONLY=<tenant> WD_WORDS=<one phrase>
+  WD_PAGES=1) to settle one lead while no Workday application is waiting; workday.py now prints title, place and age of a role whose details it could not read.
+- 2026-12-29 12:28Z audit of my own hand-made decisions: 520 roles dated inside the window that were left out for "place, level, field or requirements" were listed again and 18 re-read in
+  full (U.S. Bank payments architecture leader, News Corp Sr AI Engineer, Avaya principal PM, Paramount data engineering manager, Form3, Hi Marley, Priceline ...): all stay out for hard
+  reasons (city offices, Canada, pay, first posting in Oct / Nov). When a whole batch is recorded with one generic reason, write the real reason for every leadership / AI / fintech title.
+- 2026-12-29 12:16Z: Prolific Senior Platform Engineer sent through the EU Greenhouse form (security code from eu.greenhouse-mail.io). The DevOps / SRE exclusion was my own (2026-10-06), not
+  the applicant's: such titles are on the hand-check ("soft") list; cloud-platform roles that rest on GCP / Kubernetes / Terraform / Python may be sent.
+- 2026-12-29 12:52Z: gates.hybrid_stated(): an employer's own "Hybrid schedule / hybrid role" outweighs a career site's bare "Onsite" label (gates.onsite_out, tools/apply_pinpoint.py); of 379
+  New York / New Jersey roles labelled on-site in one week two had been dropped wrongly. "Monday to Friday 9 to 5, hybrid schedule; on-site days ..." is not strict on-site.
+- 2026-12-29 12:52Z: gates.no_ai_asked(): postings that ask for application answers written without AI (10 of 3,200 Ashby / Lever boards). The filler (core.js noAiAsked, generic.js) and the
+  Greenhouse bot fill the facts there (up to 140 characters) and leave every written answer to the applicant ("your own words (no AI): ..."). Name such a request on the Apply Myself card.
+- 2026-12-29: Pinpoint forms with the company setting careers_site_form_captchas = true show a reCAPTCHA picture challenge on Submit: Apply Myself (the filler fills them).

@@ -6215,12 +6215,6 @@
   "at": "2026-12-28T07:13Z",
   "why": "hand-reviewed out 2026-12-28: first posted 2026-03-16, only re-published 12-21"
  },
- "https://nypl.pinpointhq.com/en/postings/eeaa06ae-5cc2-4967-81b5-0b25ebb7b1c9": {
-  "company": "The New York Public Library",
-  "title": "Director, Platform Engineering",
-  "why": "on-site in New York, $195K max (needs $400K)",
-  "at": "2026-12-28T09:07:51Z"
- },
  "https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36179": {
   "company": "Wesco",
   "title": "Director - Product Executive",
@@ -9488,7 +9482,7 @@
  "https://careers.newscorp.com/virtual-usa/sr-ai-engineer-remote-us/EDC7B40E36364486877583F6CEF5C8BA/job/": {
   "company": "Newscorp",
   "title": "sr ai engineer remote us",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
+  "why": "HarperCollins (Bible Gateway), first posted 2026-11-17, $130-165K",
   "at": "2026-12-28T22:24:39Z"
  },
  "https://jobs.workable.com/view/oM6Hw52MXezw5LEw4mPXP8/hybrid-linux-systems-engineer-in-palo-alto-at-vc2": {
@@ -10586,7 +10580,7 @@
  "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/minneapolis-mn/payments-technology-architecture--data---ai-leader_2026-0039265": {
   "company": "U.S. Bank",
   "title": "Payments Technology Architecture, Data & AI Leader",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
+  "why": "3+ days a week at a U.S. Bank location, listed for Minneapolis / Brookfield WI; $198.8-233.9K",
   "at": "2026-12-28T22:24:39Z"
  },
  "https://recruiting.ultipro.com/kem1001kemet/jobboard/42c49a99-6702-40dc-8e35-54d4707bcfb0/opportunitydetail?opportunityid=19f6393f-b2c9-41af-9a7a-acc1a4bb721b": {
@@ -10724,7 +10718,7 @@
  "https://careers.paramount.com/job/New-York-Data-Engineering-Manager-NY-10036/1414418100/": {
   "company": "Paramount",
   "title": "Data Engineering Manager",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
+  "why": "New York office role, $139-209K; the company asks for five office days a week in New York",
   "at": "2026-12-28T22:24:39Z"
  },
  "https://apply.workable.com/faro/j/5ECBD49F5A": {
@@ -10826,7 +10820,7 @@
  "https://careers.avaya.com/job/Virtual-Principal-Product-Manager-Platform-&-APIs/1451164933/": {
   "company": "Avaya",
   "title": "Principal Product Manager - Platform & APIs",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
+  "why": "job number from 2026-10-25, page re-dated Dec 23 (remote US, up to $234,100)",
   "at": "2026-12-28T22:24:39Z"
  },
  "https://careers.bv.com/job/Walnut-Creek-Water-&-Wastewater-Infrastructure-Planning-Leader-CA-94595/1400483833/": {
@@ -13636,5 +13630,11 @@
   "title": "Vice President, Product Management, CTV",
   "why": "published 2026-12-21, outside the 7-day window",
   "at": "2026-12-29T12:09:12Z"
+ },
+ "https://job-boards.eu.greenhouse.io/gsrmarkets/jobs/5043209101": {
+  "company": "GSR",
+  "title": "SRE Team Lead",
+  "why": "London, published 2026-11-20 (web3.career shows it as Anywhere, Dec 22)",
+  "at": "2026-12-29T12:18:50Z"
  }
 }

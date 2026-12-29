@@ -288,6 +288,12 @@ STRICT_ONSITE_TXT = re.compile(r"\bstrictly\s+(?:an?\s+)?(?:on[- ]?site|in[- ]of
 ONSITE_TXT = re.compile(r"\b(?:this|the) (?:role|position|job) is (?:an? )?(?:on[- ]?site|in[- ]office|in[- ]person)\b|\b(?:on[- ]?site|in[- ]office|in[- ]person) (?:role|position)\b|\bwork(?:ing)? (?:on[- ]?site|in[- ]office|in the office) (?:full[- ]time|every day|daily)\b", re.I)
 HYB_REM_TXT = re.compile(r"\bhybrid\b(?!\s+(?:retrieval|search|cloud|model|models|approach|architecture|rag|ranking|inference|ml|ai|systems?|workloads?|data|storage|deployment|environment|infrastructure|vector|quantum|computing))|\bremote\b(?!\s+(?:sensing|monitoring|patient|access|control|devices?|management))", re.I)
 
+# 2026-12-29: the employer's own words outweigh a career site's bare "Onsite" label ("Workplace type: Onsite" above "Hybrid schedule; on-site days per current IT department practice");
+# "this is not a hybrid role" does not count. Of 379 New York / New Jersey roles labelled on-site in one week, two were dropped wrongly by the label.
+HYB_STATED_TXT = re.compile(r"\bhybrid (?:work(?:ing|place)?\s*)?(?:schedule|arrangement|role|position|opportunity|basis|policy|set-?up|office)\b|\bhybrid work(?:ing)? (?:model|environment|week)\b|\b(?:role|position|job|schedule|workplace(?: type)?|location(?: type)?|work (?:type|mode|model|arrangement|location|style))\s*(?:is|:)\s*(?:an? )?hybrid\b", re.I)
+def hybrid_stated(text):
+    return any(not re.search(r"\b(?:not|no|never|non)\b[^.;]{0,30}$|\bnon-$|n't\b[^.;]{0,30}$", text[max(0, m.start() - 45):m.start()], re.I) for m in HYB_STATED_TXT.finditer(text or ""))
+
 def onsite_out(title, loc="", wp="", text="", pay_max=None):
     """Reason string when the applicant's 2026-12-23 on-site rules put the role out, else ''."""
     loc, wp, text, title = loc or "", (wp or "").strip(), text or "", title or ""
@@ -295,14 +301,38 @@ def onsite_out(title, loc="", wp="", text="", pay_max=None):
     except (TypeError, ValueError): pm = None
     w = wp.lower().replace("-", "").replace(" ", "")
     if w in ("remote", "hybrid") or re.search(r"\bremote\b|\bhybrid\b", loc, re.I): return ""
-    strict = bool(STRICT_ONSITE_TXT.search(text))
+    strict = any("hybrid" not in m.group(0).lower() for m in STRICT_ONSITE_TXT.finditer(text))   # "Monday to Friday from 9 to 5, hybrid schedule; on-site days per ..." is not strict
     onsite = bool(ONSITE_WP.match(wp) or w in ("onsite", "inoffice", "inperson") or strict or ONSITE_TXT.search(text) or re.search(r"\bon[- ]?site\b|\bin[- ]office\b", loc, re.I))
-    if onsite and not strict and HYB_REM_TXT.search(text) and not (ONSITE_WP.match(wp) or w in ("onsite", "inoffice", "inperson")): onsite = False
+    labelled = bool(ONSITE_WP.match(wp) or w in ("onsite", "inoffice", "inperson"))
+    if onsite and not strict and ((HYB_REM_TXT.search(text) and not labelled) or hybrid_stated(text)): onsite = False
     if strict and EXEC_TITLE.search(title): return "executive role strictly on-site (applicant 2026-12-23)"
     if not onsite or not NYNJ_RX.search(loc) or BAY_OPT_RX.search(loc): return ""
     if NJ_RX.search(loc) and not NY_ONLY_RX.search(loc): return "New Jersey on-site role (applicant 2026-12-23: no on-site roles in NJ)"
     if pm is None or pm < 1000: return "fully on-site in New York / New Jersey with no stated pay (applicant 2026-12-23: needs $400K+)"
     if pm < 400000: return f"fully on-site in New York / New Jersey under $400K (max ${pm:,.0f}; applicant 2026-12-23)"
+    return ""
+
+# 2026-12-29: employers that ask for application answers written without AI ("Please don't use AI to answer any of the questions as part of your application"; 10 of 3,200 Ashby / Lever
+# boards). Written answers there are the applicant's own: the filler and the bots leave them open. Company statements ("we don't use AI to review applications") do not count.
+_NAI=r"(?:AI|A\.I\.|LLMs?|ChatGPT|GPT|[Aa]rtificial [Ii]ntelligence)"
+_NAI_RX=[re.compile(r"\b(?:[Dd]o(?: not|n['’]?t)|DO NOT|DON['’]?T|[Nn]ot to|[Rr]efrain from|[Aa]void)\b[^.!?]{0,50}\b"+_NAI+r"\b[^.!?]{0,110}"),
+    re.compile(r"\b(?:[Ww]ithout|WITHOUT)\b[^.!?]{0,40}\b"+_NAI+r"\b[^.!?]{0,60}"),
+    re.compile(r"\b"+_NAI+r"\b[^.!?]{0,110}\b(?:disqualif\w+|not be (?:considered|accepted)|not (?:permitted|allowed|accepted)|prohibited)\b")]
+_NAI_USE=re.compile(r"\b(?:us(?:e|es|ed|ing)|rel(?:y|ying)|generated?|written|writ(?:e|ing)|submit\w*|assist\w*|help|answer\w*)\b",re.I)
+_NAI_MAT=re.compile(r"\b(?:your|the|this|their|our|an|in) (?:\w+ ){0,2}applications?\b|\bcover letters?\b|\banswers? to\b|\banswer (?:any|these|the|our|all)\b|\b(?:application|these|following|three|two|screening) (?:\w+ )?questions\b|\bapplication (?:materials?|answers?|responses?|questions?)\b|\bwrite prose\b|\bapplying\b|\b(?:or|and|,) answers\b",re.I)
+_NAI_CO=re.compile(r"\b(?:we|our team|the company)\b(?! (?:do )?(?:ask|request|require|expect|kindly|encourage))[^.!?]{0,25}$|\b(?:reviewed?|screened|assessed|evaluated?)\b[^.!?]{0,20}$|\bwhen $|\binterviews?\b[^.!?]{0,30}$",re.I)
+_NAI_JUST=re.compile(r"^\W*\w+(?:['\u2019]t| not)?\W+(?:just|only|simply|merely|need|have to|be)\b",re.I)
+def no_ai_asked(t):
+    for rx in _NAI_RX:
+        for m in rx.finditer(t):
+            s=m.group(0); w=t[max(0,m.start()-150):m.end()+40]; pre=t[max(0,m.start()-60):m.start()]
+            if not _NAI_USE.search(pre+s) or _NAI_CO.search(pre) or _NAI_JUST.search(s): continue
+            if re.search(r"\b(?:background|expertise|experience|degree|knowledge)\b|\bto (?:review|assess|screen|evaluate|decide|make)\b",s,re.I): continue
+            if not _NAI_MAT.search(w): continue
+            if re.search(r"\b(?:interviews?|conversations?|calls?|live)\b",s,re.I) and not _NAI_MAT.search(s): continue
+            return w
+    m=re.search(r"\bwrite your own (?:\w+ )?answers\b",t,re.I)
+    if m and re.search(r"\bAI\b|LLM|GPT",t[max(0,m.start()-300):m.end()+300]): return t[max(0,m.start()-150):m.end()+60]
     return ""
 
 RUN_PER_COMPANY = 8   # 2026-12-28: roles of one company a single sweep may show; the applicant's limit (LIMIT_PER_COMPANY) is applied when roles are added (rows_ingest, strict=True)

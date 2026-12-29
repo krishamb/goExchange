@@ -83601,5 +83601,29 @@
   "id": "96e70efe7d48",
   "added": "2026-12-29T11:58:27Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Prolific",
+  "title": "Senior Platform Engineer",
+  "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101",
+  "apply_url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101",
+  "note": "Posted 2026-12-29 (greenhouse); hybrid, New York, NY (hybrid); $200,000 - $250,000. Posted 2026-12-29 (greenhouse); New York hybrid; $200-250K; Cloud Platform team: GCP / GKE, Kubernetes, Terraform, Python / TypeScript Source: extra e1229b.",
+  "id": "c71ff13f379d",
+  "added": "2026-12-29T12:13:53Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "pinpoint",
+  "company": "The New York Public Library",
+  "title": "Director, Platform Engineering",
+  "url": "https://nypl.pinpointhq.com/en/postings/eeaa06ae-5cc2-4967-81b5-0b25ebb7b1c9",
+  "apply_url": "https://nypl.pinpointhq.com/en/postings/eeaa06ae-5cc2-4967-81b5-0b25ebb7b1c9",
+  "note": "Posted 2026-12-23 (pinpoint); hybrid, New York, NY (hybrid schedule); $185,000 - $195,000. Posted 2026-12-23 (posting page); New York, NY, \"Hybrid schedule; on-site days per current IT department practice\"; $185,000-195,000; leads DevOps/Platform Engineering and Internal Application Development (10 people); 10+ years platform / infrastructure, 5+ years managing Source: smallats e1229b: schedule stated as hybrid.; 2026-12-29 12:42Z: form filled completely by the bot, but Submit opens a reCAPTCHA picture challenge: the applicant finishes it (form filler works on pinpointhq.com; use the executive resume)",
+  "id": "b876dd864b98",
+  "added": "2026-12-29T12:35:41Z",
+  "sent": []
  }
 ]
