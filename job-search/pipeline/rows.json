@@ -83351,5 +83351,43 @@
   "note": "Posted 2026-12-29 (Built In copy of the employer's Greenhouse posting); remote US; $184,239-241,814; sets the company's agent strategy and builds the reference harness (MCP, evaluation, access model). Board rushstreetinteractive on Greenhouse: read it first when the API pause ends (05:04Z), then the Greenhouse bot (architect resume).",
   "added": "2026-12-29T02:44:16Z",
   "id": "0a8b8408368a"
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Obsidian Security",
+  "title": "Staff Platform Engineer - Data Processing",
+  "url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520730008",
+  "apply_url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520730008",
+  "note": "Posted 2026-12-28 (greenhouse); Palo Alto, CA; $231,000 - $261,000. Own page: published Dec 28; data platform (Kafka to a real-time analytical database, Go, Kubernetes). Source: Teal reread s1229.",
+  "id": "e615f3f4c061",
+  "added": "2026-12-29T03:29:16Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "IQVIA",
+  "title": "Principal AI Solutions Architect",
+  "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Greenwich-CT-United-States-of-America/Principal-AI-Solutions-Architect_R1586100",
+  "apply_url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Greenwich-CT-United-States-of-America/Principal-AI-Solutions-Architect_R1586100",
+  "note": "Posted 2026-12-22 (workday); Remote, Remote US; $117,500 - $327,200. Cedar Gate Technologies, an IQVIA business; agentic AI, RAG, Python, AWS, healthcare data. Source: Teal reread s1229.",
+  "id": "90451a3440f7",
+  "added": "2026-12-29T03:29:16Z",
+  "sent": [],
+  "dropped": "own page: hybrid 3 days in Greenwich CT or Burlington MA, not remote",
+  "dropped_at": "2026-12-29T03:31:27Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Robert Half",
+  "title": "Director, Data Services & Platform",
+  "url": "https://careers.roberthalf.com/global/en/job/ROHAGLOBALJR262581EXTERNALENGLOBAL/Director-Data-Services-Platform",
+  "apply_url": "https://careers.roberthalf.com/global/en/job/ROHAGLOBALJR262581EXTERNALENGLOBAL/Director-Data-Services-Platform",
+  "note": "Posted 2026-12-28 (other); Remote, Remote US (San Ramon, CA headquarters); $177,000 - $231,000. Corporate role (not staffing). Own page: created Dec 24, posted Dec 28, Remote. Workday tenant roberthalf.wd1 already has an account from October (Protiviti applications), password lost -> Forgot password. Source: cityfix s1229.",
+  "id": "c54c2aa1c18c",
+  "added": "2026-12-29T03:35:22Z",
+  "sent": []
  }
 ]

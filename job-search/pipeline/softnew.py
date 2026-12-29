@@ -14,6 +14,7 @@ known_ct = {k(x) for x in rows}
 for f in [a for a in sys.argv[1:] if not a.startswith("--")]:
     if not os.path.exists(f): continue
     for x in json.load(open(f)):
+        if isinstance(x, list): x = {"title": x[0], "url": x[1], "company": "", "posted": x[2] if len(x) > 2 else ""}   # teal.py's map titles
         if x.get("url") in seen or k(x) in seen or x.get("url") in known or k(x) in known_ct: continue
         seen |= {x.get("url"), k(x)}; n += 1
         if not seed: print("soft", time.strftime("%m-%d", time.gmtime(x["ts"])) if x.get("ts") else "-----", "|", x["company"][:24], "|", x["title"][:74], "|", "/".join(y for y in x.get("locs") or [] if y)[:32], "|", x.get("wp") or "", "|", str(x.get("pay") or "")[:26], "|", x.get("url"))
