@@ -24,9 +24,12 @@ async def put(i, v):
     e = pg.locator(f'[id="{i}"], [name="{i}"]').first
     if await e.count(): await e.fill(v); await e.press("Tab")
 await put("info.email", P["email"]); await put("public-site-address-address-1", P["street"]); await put("public-site-address-city", "Santa Clara"); await put("public-site-address-county", "Santa Clara"); await put("public-site-address-zip", P["zip"])
-await pg.locator('input[type="date"][id="info.dateAvailableToStart"]').first.fill((datetime.date.today() + datetime.timedelta(days=14)).isoformat())
+d = pg.locator('input[type="date"][id="info.dateAvailableToStart"]')   # some employers use a one-page form without it (2026-12-29)
+if await d.count(): await d.first.fill((datetime.date.today() + datetime.timedelta(days=14)).isoformat())
 r = pg.locator('input[type="radio"][name="info.howDidYouHearAboutUs"]')
-if await r.count(): await r.first.check(force=True)
+if await r.count():
+    t = await r.evaluate_all("els => els.map(e => ((e.labels && e.labels[0] && e.labels[0].innerText) || e.value || ''))")
+    await r.nth(next((i for i, x in enumerate(t) if re.search(r"(?i)web ?site|career", x)), 0)).check(force=True)
 wh = pg.locator('[name="workHistory.companyName.0"]')
 if await wh.count() and "HYPERION" in (await wh.first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
 out(await pg.evaluate("""() => ['info.firstName','info.lastName','info.dateAvailableToStart','public-site-address-city','workHistory.companyName.0','txt-workHistory-startDate-0','txt-workHistory-endDate-0'].map(n => n + ' = ' + ((document.getElementById(n) || document.getElementsByName(n)[0] || {}).value))"""))

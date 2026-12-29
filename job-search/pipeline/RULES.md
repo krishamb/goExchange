@@ -2383,3 +2383,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   number gives the month offline: about 8,196,000 = mid-September 2026, 8,300,000 = mid-October, 8,400,000 = Nov 17-20, 8,500,000 = Dec 16-28.
 - 2026-12-29 (fintechjobs.app company pages): 123 fintech / crypto companies traced to their application systems; only European or Brazilian
   boards were missing here (ppro, polar, creem, clearbank, moneybox, OpenPayd, copperco, etoroltd, fourthline added).
+- 2026-12-29 (public repository): this repository can be read by anyone. Commit messages and notes do not name companies the applicant applied to,
+  is interviewing with or was rejected by; reviewed_out.json says "done <date>" instead. applied_gmail.json changes stay on the machine.
+- 2026-12-29 (Paylocity): some employers use a one-page form without "available to start"; tools/paylocity_step1.py.txt now skips it and picks
+  the "website" answer for "How did you hear about us".
+- 2026-12-29 (evening read): scratchpad tools/cc_evening.sh reads the "broad" Paylocity and BambooHR employers a second time after the US
+  business day: a fitting role had been posted the same afternoon, hours after the morning pass.
