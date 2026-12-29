@@ -9506,8 +9506,8 @@
  "https://www.kariaa.com/jobs/lead-data-engineer-c6a2cb7e-7258-5f8c-9664-a6fdad75eeb3": {
   "company": "Forbes Advisor",
   "title": "Lead Data Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "why": "the employer's page says Chennai, India",
+  "at": "2026-12-29T20:57Z"
  },
  "https://www.kariaa.com/jobs/lead-backend-engineer-platform-data-9d98f93c-d13b-5811-a1ce-9394a0e3fa52": {
   "company": "HighLevel",
@@ -10598,8 +10598,8 @@
  "https://myjobs.adp.com/bloominsurance/cx/job-details?reqId=5001244929500": {
   "company": "Bloom",
   "title": "Senior Cloud Infrastructure Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "why": "cloud infrastructure and network operations role",
+  "at": "2026-12-29T20:57Z"
  },
  "https://candidateportal.ceipal.com/job-details/gvqwcjVmJwZ9BZmO2Lpp7md9CThcG3u4wNthfHoiAyY": {
   "company": "Elite WorkForce",
@@ -10802,8 +10802,8 @@
  "https://paycomonline.net/v4/ats/web.php/portal/518a90ce68b712867516b5a3986512da/jobs/283602": {
   "company": "Allied Benefit Systems",
   "title": "Senior AI Cloud Platform Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "why": "cloud / network platform engineer at a benefits administrator; Paycom form",
+  "at": "2026-12-29T20:57Z"
  },
  "https://dejobs.org/brooklyn/engineering-director-brooklyn-ny/1295F091B74A4AFC99D33209A75F2438/job/": {
   "company": "Compass Group, North America",
@@ -10832,8 +10832,8 @@
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad933d4d-2649-4054-8cc2-d704d60ff765&jobId=524152": {
   "company": "CarParts.com",
   "title": "Sr. Software Engineer, Backend (Commerce Platforms)",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "why": "needs 3+ years of e-commerce order management / catalog systems and in-person work in Long Beach",
+  "at": "2026-12-29T20:57Z"
  },
  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=997c62c3-b91e-420a-885f-913b617c7af2&ccId=19000101_000001&jobId=576059&lang=en_US&source=CC2#9200998489569_1": {
   "company": "T&M",
@@ -10892,8 +10892,8 @@
  "https://boards.greenhouse.io/brighthire/jobs/6017825004": {
   "company": "BrightHire",
   "title": "Staff / Principal Full Stack AI Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "why": "published 2026-06-09 on the employer's own form",
+  "at": "2026-12-29T20:57Z"
  },
  "https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-VA-Herndon/C-UAS-Systems-Architect---Integration-Lead_RQ232924": {
   "company": "GDIT",
@@ -13816,5 +13816,95 @@
   "title": "Chief Architect",
   "why": "first posted 2026-10-28 (Phenom postedDate); Dec 28 is only the last refresh",
   "at": "2026-12-29T20:43Z"
+ },
+ "https://bitdeer.breezy.hr/p/aa5d90212578-cloud-validation-release-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Cloud Validation & Release Engineer",
+  "why": "first posted 2026-08-27 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/b5310240ef04-control-plane-portal-api-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Control Plane / Portal / API Engineer",
+  "why": "first posted 2026-08-27 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/3ac7146f7627-principal-kubernetes-control-plane-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Principal Kubernetes Control Plane Engineer",
+  "why": "first posted 2026-08-19 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/898373230a63-solutions-engineer-model-studio": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Solutions Engineer (Model Studio)",
+  "why": "first posted 2026-10-13 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/c94013d36582-sr-gpu-cloud-k8s-expert-sre-sme": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Sr GPU Cloud K8S Expert (SRE SME)",
+  "why": "first posted 2026-08-12 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/54a9f94f2b5a-staff-ai-observability-telemetry-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Staff AI Observability & Telemetry Engineer",
+  "why": "first posted 2026-08-19 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/0d5a9003dc31-staff-ai-scheduling-orchestration-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Staff AI Scheduling & Orchestration Engineer",
+  "why": "first posted 2026-08-19 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://bitdeer.breezy.hr/p/0ca522264ec0-staff-maas-backend-engineer": {
+  "company": "Bitdeer Technologies Group",
+  "title": "Staff MaaS Backend Engineer",
+  "why": "first posted 2026-08-19 on its own page (re-published Dec 28)",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/majesticlabs/AA.004/product-manager---ai-sdk--model-serving-product-manager---us/00.57A": {
+  "company": "Majestic Labs",
+  "title": "Product Manager - AI SDK / Model-Serving Product Manager - US",
+  "why": "Comeet running number 479,242; MS/PhD required",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/nimbleway/09.00F/founding-forward-deployed-engineer/0D.470": {
+  "company": "NimbleWay",
+  "title": "Founding Forward Deployed Engineer",
+  "why": "Comeet running number 475,344: older than the 7-day window",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/vega/C9.009/solutions-architect-cto-office/DE.27C": {
+  "company": "Vega",
+  "title": "Solutions Architect, CTO Office",
+  "why": "Comeet running number 470,508: months old; security-operations product, customer escalations",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/majesticlabs/AA.004/product-manager---ai-infrastructure--server-hw---us/D4.F62": {
+  "company": "Majestic Labs",
+  "title": "Product Manager - AI Infrastructure  (Server HW) - US",
+  "why": "Comeet running number 458,050: months old; server hardware product",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/chaoslabs/E8.007/solutions-architect---ai/46.F6A": {
+  "company": "Chaos Labs",
+  "title": "Solutions Architect - AI",
+  "why": "Comeet running number 455,786: months old",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/nimbleway/09.00F/ai-ecosystem-engineer/D9.E66": {
+  "company": "NimbleWay",
+  "title": "AI Ecosystem Engineer",
+  "why": "Comeet running number 454,038: months old",
+  "at": "2026-12-29T20:57Z"
+ },
+ "https://www.comeet.com/jobs/vastdata/43.001/senior-solutions-engineer-ai-infrastructure/3E.B68": {
+  "company": "VAST Data",
+  "title": "Senior Solutions Engineer, AI Infrastructure",
+  "why": "Comeet running number 439,272: months old; pre-sales, storage / HPC",
+  "at": "2026-12-29T20:57Z"
  }
 }

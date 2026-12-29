@@ -29,7 +29,7 @@ def cards(b):
         m = re.search(r'id="startup-website-link"><h7[^>]*>(.*?)</h7>', c, re.S); t = re.search(r'<a href ="([^"]+)"[^>]*><h5[^>]*id="job-title">(.*?)</h5>', c, re.S); l = re.search(r'fa-map-marker-alt"></i>\s*(.*?)\s*</h7>', c, re.S); p = re.search(r"Posted:\s*([^<\n]+)", c); y = re.search(r"Experience:\s*([^<\n]+)", c)
         if m and t:
             s = (p.group(1) if p else "").strip().lower(); n = re.search(r"\d+", s); d = 0 if "today" in s or "hour" in s or "minute" in s else (int(n.group(0)) if n else 1) * (30 if "month" in s else 7 if "week" in s else 1)
-            yield {"company": html.unescape(m.group(1)).strip(), "title": html.unescape(re.sub(r"\s+", " ", t.group(2))).strip(), "url": html.unescape(t.group(1)), "loc": html.unescape(l.group(1)).strip() if l else "", "age": d, "yoe": y.group(1).strip() if y else ""}
+            yield {"company": html.unescape(m.group(1)).strip(), "title": re.sub(r"(?<=[a-z0-9)\]])New$", "", html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<[^>]+>\s*New\s*</[^>]+>", "", t.group(2))))).strip()).strip(), "url": html.unescape(t.group(1)), "loc": html.unescape(l.group(1)).strip() if l else "", "age": d, "yoe": y.group(1).strip() if y else ""}
 A, n, cut = {}, 0, 0; t0 = time.time(); stop = False
 for role in ROLES:
     for pl in PLACES:
@@ -57,6 +57,9 @@ for x in K:
     if u in RO or u.replace("/application", "") in RO: C["reviewed"] += 1; continue
     if (g.key(x["company"]), g.norm(x["title"])) in LS: C["listed"] += 1; continue
     ok, why = g.allow(x["company"], x["title"], x["url"])
+    # 2026-12-29: the site can list one employer's board under another company's name: the board's own name in the link is checked as well
+    _t = re.search(r"greenhouse\.io/([\w-]+)/jobs|jobs\.(?:ashbyhq\.com|lever\.co)/([^/?#]+)", x["url"] or "")
+    if ok and _t: ok, why = g.allow(_t.group(1) or _t.group(2), x["title"], x["url"])
     if not ok: C["gate: " + why.split("(")[0].strip()[:40]] += 1; continue
     N.append(dict(x, unlev=not NS["LEVEL"].search(x["title"])))
 json.dump(N, open(H + f"ts_{tag}_new.json", "w"), indent=1)

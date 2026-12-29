@@ -2668,3 +2668,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "3-5 days"; pay_max reads "$165,000-189,000" (currency named once) as 189,000. Kula's own "TEMPORARY" label on one employer's jobs is wrong (all full time).
   A career site's Dec 28 date was again only a refresh (Phenom postedDate Oct 28): read the first posting day before calling a role new. The recruiter board
   "True Talent" is on the applicant's own exclusion list (2026-10-04, commit 88b9475d): leave it.
+- 2026-12-29 21:00Z Second look at this week's judgment calls: 741 saved roles pass every hard rule (`$SC/oneoff/second_look.py` scores them against the resume words
+  and prints those on no list with the reason given earlier). The 170 best were read again; none is new: old postings re-dated by the site (Bitdeer's San Jose jobs
+  are from August, a remote AI engineer job from June), Comeet jobs without a date that are months old by their running number, a "remote US" data lead whose own
+  page says Chennai. 90 rejected leadership / AI titles were read too: all rightly out. topstartups.py glued its "New" badge to titles and can name the wrong
+  employer: both fixed (the board's own name in the link is checked against the log as well).
