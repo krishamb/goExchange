@@ -74,7 +74,7 @@ first,last=P["name"].split(" ",1)
 # label regex -> value ; order matters
 TEXT_RULES=[
   (r"(something|anything|project|tool|app|product|thing) (that )?you(.?ve| have)? (built|made|created|shipped) (with|using) (claude|cursor|copilot|ai\b|an ai|coding agent)", "At Hyperion AI I built our benchmarking and agent-evaluation platform with Claude Code as a daily tool: parallel reviews of the platform's subsystems, generating its test and replay harnesses, debugging, and code analysis, with every AI-written change going through the same evaluation gates and code review as hand-written code. That let a very small team build and keep correct a 121-measure scorecard with 13 comparability checks. I also run open-weight models (Qwen, gpt-oss, Llama) through llama.cpp and vLLM for agent work, and use RAG for research."),
-  (r"ever been (dismissed|discharged|terminated|let go|fired|asked (to resign|not to return))", "No"),
+  (r"ever been (dismissed|discharged|terminated|let go|fired|asked (to (resign|leave)|not to return))", ""),   # 2026-12-29: left to the applicant; the "No" of 2026-09-29 was never traced to anything he said
   (r"^if (you are |you.?re )?part[- ]time", ""),
   (r"(what|which) date would you|(commence|begin|start) (your )?employment|when would you be able to (start|begin|commence|join)", "I can start immediately - within two weeks of an offer at most."),
   (r"^(?!.*\b(this|the|your|our) (application|interview|assessment|exercise)\b).*(which|what) ai (coding |development |engineering |developer |programming )?(tools?|assistants?|agents?)\b.{0,60}\byou (use|used|using|rely)", "I use Claude Code daily for code analysis, debugging, test generation and parallel subsystem reviews, and I have led teams in adopting GitHub Copilot, Cursor and CodeRabbit. The delivery pipeline around the tool matters more to me than the tool itself: I design pipelines where agent-written code goes through automated pull-request reviews, security analysis, regression tests and quality gates before it is merged."),
@@ -489,7 +489,7 @@ CHOICE_RULES=[
   (r"^(choose|select|pick) (your )?salary period|^(salary|pay) (period|frequency)", ["Annual","Annually","Yearly","Per year","Year"]),
   (r"^gross or net", ["gross","Gross"]),
   (r"^(do|have) you .{0,40}(demonstrated|proven|prior|previous|strong|direct|extensive)?.{0,20}(technical|engineering|people|team) leadership\b", ["Yes","yes"]),
-  (r"ever been (dismissed|discharged|terminated|let go|fired)\b.{0,60}(employ\w*|job|position|work|role)", ["No","no"]),
+  (r"ever been (dismissed|discharged|terminated|let go|fired|asked to (resign|leave))\b.{0,80}(employ\w*|job|position|work|role)", ["__ASK__"]),   # 2026-12-29: his own fact, not on file
   (r"(contiguous |continental )?u\.?s\.? time[- ]?zones?|(overlap|align|work) (with|within|in|during) .{0,30}(pacific|eastern|central|mountain|\bpst\b|\best\b|\bet\b|\bpt\b) (standard |business )?(time|hours|working)", ["Yes, I will be working within","Yes","yes"]),
   (r"\bpolygraph\b", ["No","no","None"]),
   (r"^i declare that\b", ["Yes","yes","I agree","I declare"]),
@@ -1022,7 +1022,7 @@ CHOICE_RULES=[
  (r"requires background checks of all new employees", ["I have read the above statement and wish to continue","I Acknowledge","I acknowledge","Acknowledge"]),   # 10-08 Western Union acknowledgement
  (r"how you would like to be contacted for scheduling interviews", ["Email","E-mail"]),   # 10-08 Western Union
  (r"may use artificial intelligence in the application screening.{0,500}opt out", ["I consent","I agree","Opt in","Opt-in","Accept","Agree","I acknowledge"]),   # applicant: consent to AI screening (10-08 DIRECTV)
- (r"please indicate if you worked here previously|have you (ever )?worked here (before|previously)", ["No","no"]),   # 10-08 DoubleVerify: never worked there
+ (r"please indicate if you worked here previously|have you (ever )?(worked|been employed) here (before|previously)", ["No","no"]),   # 10-08 DoubleVerify: never worked there
  (r"willing to (submit|provide) (documentation|documents|proof|transcripts?)", ["Yes","yes"]),
  (r"(state|federal|oig|sam) exclusion list|excluded from (participating in )?(a |any )?federal(ly funded)? health ?care program", ["No","no"]),
  (r"permit .{0,80}to process your (personal )?data .{0,140}(artificial intelligence|\bai\b)|(uses|use|using) artificial intelligence \(ai\) to (help )?(match|evaluate|screen|review|assess)|consent to .{0,60}(use|using) (of )?(ai|artificial intelligence) (tools )?(to|in) (evaluat|screen|review|assess|match)", ["Yes","I agree","I consent","I acknowledge","I understand","Accept","Agree","Opt in"]),   # consent to the EMPLOYER's AI screening (applicant: consent -> Yes); not the 'did you use AI' certification, which stays __ASK__
@@ -1450,7 +1450,7 @@ CHOICE_RULES=[
  (r"on-?call", ["Yes","yes"]),
  (r"heard of .{0,30} before applying|heard of us before", ["Yes","yes"]),
  (r"contact your .{0,30}employers?", ["Yes","yes"]),
- (r"ever been fired|asked to resign|terminated from (a|any) (job|position)", ["No","no"]),
+ (r"ever been fired|asked to (resign|leave)|terminated from (a|any) (job|position|previous)", ["__ASK__"]),   # 2026-12-29: his own fact, not on file
  (r"essential functions of (this|the) job|with or without reasonable accom", ["Yes","yes"]),
  (r"authori[sz]ed to be employed", ["Yes","yes"]),
  (r"rate .{0,40}position in ai|compared to other tech companies", ["Excellent","4 - Among the leaders in the industry","Among the leaders in the industry","4"]),   # applicant: "Excellent"
@@ -1770,7 +1770,11 @@ _Q_STARTUPX=r"^(?!.*\b(?:how many|years|comfortable|excited|why)\b)(?=.*\b(?:des
 _A_STARTUPX=("I co-founded two companies: Motocho (2021-2022), where I built a smart order routing platform for crypto trading and scaled the engineering team to 35, and Hyperion AI (2023-2026), an agentic AI and "
  "digital-asset platform with a 15+ founding team. In both I set the architecture, hired, stayed in the critical code and worked with partners, so open questions, a fast pace and wide ownership are familiar "
  "ground.")
+# 2026-12-29: "Have you ever been terminated from or asked to leave a position?" had a saved "No" (2026-09-29, written by the assistant). Nothing he said and nothing
+# in the resumes supports it either way, and such forms end with a signed statement: the applicant answers it himself. ("Have you had to let someone go?" is another question.)
+_Q_FIRED=r"^(?!.*\b(?:military|armed forces|national guard|reserves)\b).*?\b(?:have you|were you|did you)\b[^?]{0,40}\b(?:been |ever )?(?:fired|terminated|dismissed|discharged|let go|asked to (?:resign|leave)|involuntarily (?:terminated|separated))\b(?![^?]{0,30}(?:employees?|staff|someone|reports))"
 FRONT_TEXT=[
+ (_Q_FIRED, ""),
  (_Q_SALES, ""),
  (_Q_VENDORBUILD, ""),
  (_Q_POC, _A_POC),
@@ -1810,6 +1814,7 @@ FRONT_TEXT=[
 _Q_WORKED_HERE=(r"^(?!.{0,160}\b(?:hyperion|yahoo|jp ?morgan|chase|morgan stanley|bank of america|merrill|barclays|bloomberg|cadence|ankr|motocho|mantara|hold brothers|compunnel|goldman|tradeweb|municipal credit|bea systems)\b)"
     r"\W*have you (?:ever |previously |at any time )*(?:worked|been employed) (?:for|at|by) (?!(?:an?|the|any|another|one|other|your)\b)[^?]{1,70}? as an? (?:employee|intern|contractor|consultant|temp\w*|contingent)\b")
 FRONT_CHOICE=[
+ (_Q_FIRED, ["__ASK__"]),
  (r"(hold|have) (an? |any )?(active|current|valid)[^?.]{0,30}professional licen[cs]es?\b", ["No","no"]),   # 2026-12-29 (an accounting firm's form): he holds no professional license
  (r"post[- ]employment (restriction|obligation|covenant)s?", ["No","no"]),   # same form: no non-compete, non-solicit or other post-employment restriction
  (r"(worked|work|working|employed|employee)[^?.]{0,20}\b(for |by |at )?(or )?an? client of|officer or board member of an?[^?.]{0,40}\bclient", ["__ASK__"]),   # whether a former employer is the hiring firm's client: only the applicant knows (RULES 2026-12-22, Fiserv)
