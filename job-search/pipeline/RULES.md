@@ -2686,3 +2686,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 21:26Z New source `remexec.py` (daily step `re`): remoteexecutivejobs.com, ~2,600 remote director / VP / head / chief roles in the US, about 60 a day; robots.txt open,
   list pages carry title, company, pay and day. First read: 434 roles of the last 7 days, 35 not judged before, none usable (it repeats old and staffing-agency listings and has
   no employer link), but a VP of Engineering role stood there within hours of its publication. Use it for leads and as a check of coverage. partech.com: Cloudflare block, don't retry.
+- 2026-12-29 21:35Z Don't edit `run_daily.sh`, `run_hourly.sh` or `gh_round.sh` while one of them is running: bash reads a script by position, so a changed file makes it run
+  half lines ("itles.py: command not found"). `et_match.py [days]` (after execthread.py and remexec.py) names the employers behind hidden listings by their titles.
