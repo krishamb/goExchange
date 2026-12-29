@@ -83551,5 +83551,43 @@
   "id": "46e754a89345",
   "added": "2026-12-29T05:14:54Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Orion Advisor Solutions",
+  "title": "Senior Software Architect",
+  "url": "https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers/job/Greater-Omaha-Area/Senior-Software-Architect_R2982",
+  "apply_url": "",
+  "note": "Posted 2026-12-21 (workday); remote, Remote US; $123,491 - $196,279. Posted 2026-12-21 (teal; employer date to be read by the bot); remote per Teal, Omaha / Philadelphia offices; $123,491 - $196,279; C# / .NET and AWS architecture for portfolio-management software. Source: second look 1229.",
+  "id": "9c464764e30c",
+  "added": "2026-12-29T05:43:43Z",
+  "sent": [],
+  "dropped": "not remote: hybrid in Omaha, Lehi, Philadelphia or Jacksonville (employer's own page, read by the bot 2026-12-29)",
+  "dropped_at": "2026-12-29T05:44:11Z"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "LOGS Legal Group",
+  "title": "Senior Staff Software Engineer",
+  "url": "https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=c368d7fe-350c-4665-9a0e-f1b688ae0692",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (other); remote, Remote US; pay not stated. Posted 2026-12-22 (teal); remote; C# / .NET / Azure platform for a law firm group. UKG account needed. Source: second look 1229.",
+  "id": "c361d546e22f",
+  "added": "2026-12-29T05:43:43Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workable",
+  "company": "Noble Panacea",
+  "title": "Principal Backend / Fullstack Engineer (E-commerce & Platform Integrations)",
+  "url": "https://jobs.workable.com/view/aavSGStdhFyPQKXdb8SEM5/hybrid-principal-backend-%2F-fullstack-engineer-(e-commerce-%26-platform-integrations)-in-new-york-at-noble-panacea",
+  "apply_url": "",
+  "note": "Posted 2026-12-22 (workable); hybrid, New York, NY; pay not stated. Posted 2026-12-22 (workable); New York hybrid; owns backend and API architecture (Node.js, TypeScript, payments, integrations). Workable form with a human check. Source: second look 1229.",
+  "id": "04a5df0f564e",
+  "added": "2026-12-29T05:43:43Z",
+  "sent": []
  }
 ]

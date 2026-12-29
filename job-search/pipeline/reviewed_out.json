@@ -4160,8 +4160,8 @@
  "https://jobs.lever.co/ttecdigital/02942efd-687f-4e35-8ce9-98334a27a15a": {
   "company": "TTEC Digital",
   "title": "Senior Manager, Data Engineering",
-  "at": "2026-12-22T22:06:53Z",
-  "why": "hourly 1222t feed: data-engineering manager at a CX consultancy (client delivery)"
+  "why": "closed (404 on 2026-12-29)",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371": {
   "company": "AppGate",
@@ -6134,8 +6134,8 @@
  "https://builtin.com/job/finance-field-cto/13860262": {
   "company": "Sigma Computing",
   "title": "Finance Field CTO",
-  "why": "Field CTO = pre-sales / customer-facing",
-  "at": "2026-12-27T15:34:05Z"
+  "why": "company limit (two per company)",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://wellfound.com/company/one-step/jobs/5426222-product-manager": {
   "company": "One Step Software",
@@ -6963,12 +6963,6 @@
   "company": "ConnexR Solutions",
   "title": "Oracle EPM Cloud Architect",
   "why": "Oracle EPM",
-  "at": "2026-12-28T09:45:29Z"
- },
- "https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=c368d7fe-350c-4665-9a0e-f1b688ae0692": {
-  "company": "LOGS Legal Group",
-  "title": "Senior Staff Software Engineer",
-  "why": "C# / Azure infrastructure",
   "at": "2026-12-28T09:45:29Z"
  },
  "https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=e05f5dd4-fdad-40d3-8b43-35d0854ea753": {
@@ -8099,12 +8093,6 @@
   "why": "UK contract",
   "at": "2026-12-28T14:21:25Z"
  },
- "https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers/job/Greater-Omaha-Area/Senior-Software-Architect_R2982": {
-  "company": "ORION",
-  "title": "Senior Software Architect",
-  "why": "deep C# / .NET expertise required, not in the resumes; Omaha / Philadelphia",
-  "at": "2026-12-28T14:21:25Z"
- },
  "https://jobs.lever.co/mulliganfunding/31483d10-4e79-444a-834b-0e8878d82591": {
   "company": "Mulligan Funding",
   "title": "Principal Product Manager, Lending & AI Strategy",
@@ -8151,12 +8139,6 @@
   "company": "Lynx Software Technologies",
   "title": "Senior Software Engineer ($10K Sign-on Bonus)",
   "why": "clearance, full time on site",
-  "at": "2026-12-28T14:21:25Z"
- },
- "https://jobs.workable.com/view/aavSGStdhFyPQKXdb8SEM5": {
-  "company": "Noble Panacea",
-  "title": "Principal Backend / Fullstack Engineer (E-commerce & Platform Integrations)",
-  "why": "consumer e-commerce shop platform, read before",
   "at": "2026-12-28T14:21:25Z"
  },
  "https://jobs.workable.com/view/5PYLVzGd2wKfMXiegdsPea": {
@@ -9122,26 +9104,26 @@
  "https://jobgether.com/offer/6b2c683029a150d7359f8e99-vice-president---enterprise-ai-architecture": {
   "company": "Argano",
   "title": "Vice President - Enterprise + AI Architecture",
-  "why": "consulting firm",
-  "at": "2026-12-28T18:54:29Z"
+  "why": "the paired Principal posting is weeks old on Built In (12987541); own site refuses this server",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://jobgether.com/offer/6b2c682429a150d7359f8b19-principal-enterprise-ai-architecture": {
   "company": "Argano",
   "title": "Principal Enterprise + AI Architecture",
-  "why": "consulting firm",
-  "at": "2026-12-28T18:54:29Z"
+  "why": "weeks old on Built In (12987541)",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://jobgether.com/offer/6b29ef6629a150d735933f84-principal-architect-data-and-ai": {
   "company": "HSO",
   "title": "Principal Architect, Data and AI",
-  "why": "Microsoft consulting partner",
-  "at": "2026-12-28T18:54:29Z"
+  "why": "needs Microsoft Purview / Fabric governance and Kimball modelling; presales advisory; window ends Dec 28",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://jobgether.com/offer/6b2c840729a150d735a03d1f-forward-deployed-engineer-agentic-ai": {
-  "company": "Redapt, Inc.",
+  "company": "Redapt",
   "title": "Forward Deployed Engineer, Agentic AI",
-  "why": "IT services / consulting",
-  "at": "2026-12-28T18:54:29Z"
+  "why": "first published 2026-08-19; hybrid in Las Vegas",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://jobgether.com/offer/6b2cae4e29a150d735a11266-forward-deployed-engineer-topline": {
   "company": "Futuri",
@@ -12068,8 +12050,8 @@
  "https://job-boards.greenhouse.io/redapt/jobs/5396488008": {
   "company": "Redapt",
   "title": "Forward Deployed Engineer, Agentic AI",
-  "why": "own page: hybrid Las Vegas, first published 2026-08-19 (Teal said remote, Dec 23)",
-  "at": "2026-12-28T23:23:46Z"
+  "why": "first published 2026-08-19; hybrid in Las Vegas",
+  "at": "2026-12-29T05:54:39Z"
  },
  "https://builtin.com/job/senior-product-manager/13987035": {
   "company": "Northwoods",
@@ -13594,5 +13576,17 @@
   "title": "Software Developer",
   "why": "labor-certification style notice, Los Angeles",
   "at": "2026-12-29T05:40:56Z"
+ },
+ "https://orionadvisor.wd1.myworkdayjobs.com/Orion_Careers/job/Greater-Omaha-Area/Senior-Software-Architect_R2982": {
+  "company": "ORION",
+  "title": "Senior Software Architect",
+  "why": "hybrid in Omaha, Lehi, Philadelphia or Jacksonville (own page)",
+  "at": "2026-12-29T05:44:11Z"
+ },
+ "https://job-boards.eu.greenhouse.io/hsogroupbv/jobs/5084985101": {
+  "company": "HSO Group B.V.",
+  "title": "Principal Architect, Data and AI",
+  "why": "needs Microsoft Purview / Fabric governance and Kimball modelling; presales advisory; window ends Dec 28",
+  "at": "2026-12-29T05:54:39Z"
  }
 }
