@@ -39,10 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798458955.884101,
-  "code": 429,
-  "at": "2026-12-28T10:55:55Z",
-  "note": "himalayas.py: refused, one-hour pause"
+  "until": 1798520854.1020145,
+  "why": "HTTP 403 on a job page (bot check)",
+  "at": "2026-12-29T04:07:34Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -1715,9 +1714,9 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1798516867.3471289,
+  "until": 1798520710.6575065,
   "code": 403,
-  "at": "2026-12-29T03:01:07Z",
+  "at": "2026-12-29T04:05:10Z",
   "note": "sites.py"
  },
  "www.citadelsecurities.com": {

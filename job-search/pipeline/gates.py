@@ -180,7 +180,9 @@ def prior(company):
     roles = list(dict.fromkeys(roles + rej))
     # 2026-12-28: an entry's own count can lag behind its role list, and one employer can sit under two names (insightsoftware /
     # Magnitude Software), so the number of clearly different roles counts as well.
-    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles))])}
+    unnamed = any(re.search(r"reject", f"{v.get('status') or ''} {v.get('note') or ''}", re.I) and not v.get("rejected_roles") and not rej
+                  and int(v.get("count") or 0) > len(v.get("roles") or []) for v in hits)
+    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "unnamed_rejection": unnamed, "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles))])}
 
 _NOT_A_ROLE = re.compile(r"(?i)recorded|filled|e-?mail|rejection|candidates?\b|recruiter|interview process|moved forward|\bworkday\b|^\s*$")
 @functools.lru_cache(maxsize=20000)
@@ -313,7 +315,7 @@ def allow(company, title, url="", extra=(), strict=False):
     p = prior(company)
     # applicant 2026-12-03 ~8:35 PM PT: "Do not apply to companies that rejected me for same role. Other roles fine" -> a
     # rejection blocks only the role(s) applied to (the ledger roles of a rejected company), never the company's other roles
-    if not nolimit and (k1 in REJECTED or k2 in REJECTED) and any(same_role(title, r) for r in p["roles"]): return False, "rejected the applicant before for this role"
+    if not nolimit and (k1 in REJECTED or k2 in REJECTED) and any(same_role(title, r) for r in (p["rejected_roles"] or p["roles"])): return False, "rejected the applicant before for this role"
     if any(same_role(title, r) for r in p["roles"]): return False, "same role already applied"
     if applied_any(company, title): return False, "same role already applied (under another name for this company)"
     slug = slug_of(url)
@@ -323,7 +325,10 @@ def allow(company, title, url="", extra=(), strict=False):
     # re-post of the same role under a new posting
     q_block = [x for x in q if not (not x.get("sent") and isinstance(x.get("dropped"), str) and re.search(r"(^|: )closed\b|closed on the employer|no longer on the employer", x["dropped"]))]
     if any(same_role(title, x.get("title")) for x in q_block): return False, "same role already queued / listed"
-    if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)"
+    # 2026-12-29: 128 ledger entries carry a rejection without the role's name (autumn applications). The applicant's rule ("Do not apply to
+    # companies that rejected me for same role") cannot be checked from the log then: say so, and look the role up in Gmail before applying.
+    unk = " - CHECK GMAIL: an earlier rejection has no role name on file" if p["unnamed_rejection"] else ""
+    if nolimit: return True, f"ok (no-limit company, {len(p['roles'])} prior)" + unk
     # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
     # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
     _live0 = [x for x in q if id(x) not in _run_ids and not x.get("dropped") and still_listed(x)]
@@ -336,13 +341,13 @@ def allow(company, title, url="", extra=(), strict=False):
         _live = _live0
         _n = max(len(set(p["roles"])), int(p["count"] or 0))
         if _n + len(_live) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n} applied + {len(_live)} listed; {LIMIT_PER_COMPANY} per company)"
-        return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)"   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
+        return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)" + unk   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
     q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
     n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed
     if n_applied + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"
     if level(title) in used and level(title) != "other": return False, f"level bucket '{level(title)}' already used at this company"
-    return True, f"ok ({len(p['roles'])} prior)"
+    return True, f"ok ({len(p['roles'])} prior)" + unk
 
 _BOARD_API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "https://api.lever.co/v0/postings/{}?mode=json",
               "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs"}

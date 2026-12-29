@@ -2451,3 +2451,20 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 ~03:55Z (answers): "Are you aware of having worked for a client of <the hiring firm>, or been an officer / board member of a client" (accounting
   and advisory firms, Fiserv) is the applicant's own knowledge: the bots leave it (Apply Myself). "Active professional license" and "post-employment
   restrictions" = No.
+- 2026-12-29 ~04:00Z (title words): harvest.py's ENG / LEVEL let through what the applicant asked for by name and what had been dropped before any other check:
+  CIO / CDO / CAIO, "Head of Digital Assets", "Blockchain Lead", "Head of Web3 / Crypto / Tokenization", "C++ Lead", "VP Eng", "Head of Tech", "GenAI Lead",
+  "Application Development", "MTS - ...", "Senior Director, Products" (his words: "CTO, CIO, Head of Eng, Senior Director ..."; "Focus on applying Digital Asset,
+  Web3, Crypto, Blockchain lead roles"; "C++ Manager"). Sales, marketing and compliance titles with the same words stay out. When these words change, read
+  the sources again that filter titles before saving (Teal, Kariaa, career sites, DirectEmployers, dejobs, JazzHR, YC, Index, Workable, Eightfold maps, JobTarget,
+  SmartRecruiters, Oracle, Built In, feeds, Dice, LinkedIn, Getro).
+- 2026-12-29 ~04:00Z (rejections): a rejection stored without a role name does not block anything, so gates.py now says "CHECK GMAIL: an earlier rejection has no role
+  name on file". Look the old role up before applying (his rule: not the same role again, other roles are fine).
+- 2026-12-29 ~04:15Z (applicant's own facts): "Have you ever been terminated from / dismissed from / asked to leave a job?" had a saved "No" that nobody ever got from him.
+  It is left to him now in every bot and in the filler (__ASK__), together with "10+ years in executive leadership" (the resumes show Director level from 2021).
+- 2026-12-29 ~04:20Z (ADP Workforce Now, guest form; no robots.txt; nothing to solve): Apply = #recruitment_jobDescription_apply; name / email / phone = #guestFirstName, #guestLastName,
+  #guestEmail, #login_view_phone; Continue = #recruitment_login_recaptcha; sdf-radio-button[value="EMAIL"], Send = #recruitment_login_guestLogin; code field #oneTimePassWord,
+  Verify = #recruitment_login_verifyOTP (the code mail comes from SecurityServices_NoReply within seconds). Then: second input[type=tel] is empty and required; country first
+  (typed + option), then address, city, ZIP, state; the text-message box stays unticked; Next = #ja_sv_cw_next_footer_btn; "Upload resume" opens a file chooser; questions =
+  #questionYes_<n> / #questionNo_<n>, #desiredSalaryId, sdf-select-simple; "Finish later" = #finishLaterApplication saves a draft under My Applications. Type with the keyboard in small
+  steps (the page went blank once after fast filling). Posting data: /mascsr/default/careercenter/public/events/staffing/v1/job-requisitions/<jobId>?cid=<cid>&timeStamp=<ms>&lang=en_US&ccId=19000101_000001&locale=en_US.
+- 2026-12-29 ~04:30Z: aijobs.com re-dates old requisitions and keeps places that are gone: a "new" San Francisco role was open in Nashville only, for 30+ days, on the firm's own site.

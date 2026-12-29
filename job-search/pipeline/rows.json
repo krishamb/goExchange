@@ -83477,5 +83477,55 @@
   "id": "893ddef94400",
   "added": "2026-12-29T03:56:28Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Verda",
+  "title": "MTS \u2013 Multi-Cluster Routing",
+  "url": "https://jobs.ashbyhq.com/verda/65b9fb3c-837c-4379-ac20-5e9afb03d778",
+  "apply_url": "https://jobs.ashbyhq.com/verda/65b9fb3c-837c-4379-ac20-5e9afb03d778/application",
+  "note": "Posted 2026-12-22 (ashby); Hybrid, San Francisco Bay Area; pay not stated. AI cloud; owns the request path of a multi-cluster inference service: gateway / proxy routing, failover, backpressure, Kubernetes service discovery. Source: wider title words 2026-12-29.",
+  "id": "690eed54bbf6",
+  "added": "2026-12-29T04:07:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "adp",
+  "company": "Oncology Nursing Society",
+  "title": "Chief Information Officer",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d494f3-18ae-4b66-af40-9ae1f6bec9b5&jobId=524330",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d494f3-18ae-4b66-af40-9ae1f6bec9b5&jobId=524330",
+  "note": "Posted 2026-12-23 (adp); Remote, Remote US; $243,148 - $322,172. Senior technology executive reporting to the CEO: strategy, architecture, data, AI, security, platforms. Draft saved on ADP 2026-12-29 04:28Z (guest sign-in by emailed code): two questions left for the applicant (15+ years technology strategy, 10+ years executive leadership).",
+  "id": "4d90861fde86",
+  "added": "2026-12-29T04:07:35Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "adp",
+  "company": "AAFCPAs",
+  "title": "Chief Information Officer",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bf9d9d4-54c4-40c2-a653-e0d1f599b72e&jobId=565296",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bf9d9d4-54c4-40c2-a653-e0d1f599b72e&jobId=565296",
+  "note": "Posted 2026-12-22 (adp); Remote, Remote US (Westborough, MA firm); $200,000 - $250,000. CPA and advisory firm, 400+ people; executive leadership team, reports to the COO; technology roadmap, AI, data integration, risk. Own page: remote, occasional travel. Source: wider title words 2026-12-29 (CIO).",
+  "id": "1fca4a76b86d",
+  "added": "2026-12-29T04:09:18Z",
+  "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "MiniMed",
+  "title": "Principal AI Engineer",
+  "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Atlanta-Georgia-United-States-of-America/Principal-AI-Engineer_R-801848",
+  "apply_url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Atlanta-Georgia-United-States-of-America/Principal-AI-Engineer_R-801848",
+  "note": "Posted 2026-12-21 (workday); Remote, Remote US; $138,000 - $261,000. found on aijobs.com + Teal 2026-12-29; enterprise AI agents (LangGraph, Databricks, RAG), 8+ years Source: aijobs 1229.",
+  "id": "f4ffe8d77778",
+  "added": "2026-12-29T04:26:13Z",
+  "sent": [],
+  "dropped": "not remote: Atlanta or Northridge (CA), Workday says 'Flexible'",
+  "dropped_at": "2026-12-29T04:27:28Z"
  }
 ]
