@@ -13,9 +13,10 @@ known = {s.lower(): s for s in B.get("greenhouse", [])}
 cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - 30 * 86400))
 SLUG = re.compile(r"(?:job-boards|boards)\.greenhouse\.io/(?:embed/job_app\?for=)?([A-Za-z0-9_-]+)", re.I)
 score, last, comp = collections.Counter(), {}, {}
+DAYS = int(sys.argv[2]) if len(sys.argv) > 2 else 30   # 2026-12-29: longer look-back (90 days), boards at the company limit left out with gh_skip, reviewed roles count too
+cut = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - DAYS * 86400))
 for x in R.load():
     if (x.get("added") or "") < cut: continue
-    if x.get("dropped") and not R.applied(x): continue
     s = (x.get("board") or "").lower()
     if not s:
         m = SLUG.search((x.get("apply_url") or "") + " " + (x.get("url") or ""))
@@ -23,6 +24,11 @@ for x in R.load():
     if s not in known: continue
     score[s] += 2 if R.applied(x) else 1; comp.setdefault(s, x.get("company") or s)
     last[s] = max(last.get(s, ""), x.get("added") or "")
+for u, v in json.load(open(os.path.join(HERE, "reviewed_out.json"))).items():   # a role that came as far as being read by hand: the board posts in the right field
+    m = SLUG.search(u)
+    if m and m.group(1).lower() in known: s = m.group(1).lower(); score[s] += 1; comp.setdefault(s, v.get("company") or s); last[s] = max(last.get(s, ""), v.get("at") or "")
+import gh_skip; _sk = {s.lower() for s in gh_skip.skip_boards(B.get("greenhouse", []))}
+for s in [s for s in score if s in _sk]: del score[s]
 ok = [s for s in score if g.allow(comp[s], "Staff Software Engineer", f"https://job-boards.greenhouse.io/{s}")[0]]
 top = sorted(ok, key=lambda s: (-score[s], last[s]), reverse=False)[:N]
 json.dump([known[s] for s in top], open(os.path.join(HERE, "gh_priority.json"), "w"), indent=1)

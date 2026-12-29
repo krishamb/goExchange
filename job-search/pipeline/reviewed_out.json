@@ -4790,8 +4790,8 @@
  "https://dejobs.org/jobs/79E6672E92354093B7A51C17BF3D0838": {
   "company": "Kelly Services",
   "title": "Sr. Director, AI Strategy & Transformation",
-  "at": "2026-12-23T23:23:02Z",
-  "why": "exec2 lane 12-23: already in pipeline files (URL)"
+  "at": "2026-12-29T01:05:18Z",
+  "why": "on the Apply Myself list since 2026-12-29 (final page needs arbitration + robocall consent)"
  },
  "https://jobs.smartrecruiters.com/Experian/744000167511549-director-agentic-ai-credit-risk-analytics": {
   "company": "Experian",
@@ -6356,14 +6356,14 @@
  "https://rr.jobsyn.org/79E6672E92354093B7A51C17BF3D0838": {
   "company": "Kelly Services",
   "title": "Sr. Director, AI Strategy & Transformation",
-  "why": "needs clinical-trial data experience (SDTM / ADaM / CDISC)",
-  "at": "2026-12-28"
+  "why": "on the Apply Myself list since 2026-12-29 (final page needs arbitration + robocall consent)",
+  "at": "2026-12-29T01:05:18Z"
  },
  "https://dejobs.org/remote/sr-director-ai-strategy-transformation/79E6672E92354093B7A51C17BF3D0838/job/": {
   "company": "Kelly Services",
   "title": "Sr. Director, AI Strategy & Transformation",
-  "why": "needs clinical-trial data experience (SDTM / ADaM / CDISC)",
-  "at": "2026-12-28"
+  "why": "on the Apply Myself list since 2026-12-29 (final page needs arbitration + robocall consent)",
+  "at": "2026-12-29T01:05:18Z"
  },
  "https://dejobs.org/remote/senior-product-manager-services/F222D107FFA94127B639F1FDBD1368C4/job/": {
   "company": "GN North America",
@@ -9323,12 +9323,6 @@
   "why": "government security compliance and IT operations",
   "at": "2026-12-28T21:48Z"
  },
- "https://himalayas.app/companies/grant-street-group/jobs/vp-software-quality-engineering": {
-  "company": "Grant Street Group",
-  "title": "VP, Software Quality Engineering",
-  "why": "quality-assurance leadership",
-  "at": "2026-12-28T21:48Z"
- },
  "https://jobs.jobvite.com/viking-cloud/job/oRRvAfwx": {
   "company": "VikingCloud",
   "title": "VP, Product Manager - Managed Security Services",
@@ -12188,8 +12182,8 @@
  "https://jobgether.com/offer/6b2b6aec29a150d7359b1070-sr.-director-ai-strategy-transformation": {
   "company": "Kelly",
   "title": "Sr. Director, AI Strategy & Transformation",
-  "why": "needs clinical-trial data experience (read 12-23)",
-  "at": "2026-12-29T00:21:18Z"
+  "why": "on the Apply Myself list since 2026-12-29 (final page needs arbitration + robocall consent)",
+  "at": "2026-12-29T01:05:18Z"
  },
  "https://jobgether.com/offer/6b2dd58d29a150d735a59f7a-technical-director-cbtc-and-rail-automation": {
   "company": "DB E.C.O. North America Inc.",
@@ -12394,5 +12388,23 @@
   "title": "Sunnyvale Town Engineer",
   "why": "civil / municipal engineer",
   "at": "2026-12-29T00:50:01Z"
+ },
+ "https://jobs.ashbyhq.com/phylo/ab4aa668-4675-4ba5-9d6c-1b1732ed69df": {
+  "company": "Phylo",
+  "title": "Member of Technical Staff - AI Research",
+  "why": "research scientist, PhD",
+  "at": "2026-12-29T01:05:18Z"
+ },
+ "https://www.careers-page.com/core-talent-finder/job/V638W6X8": {
+  "company": "Core Talent Finder",
+  "title": "Fintech Engineering Lead - Stablecoin & Payments Infrastructure",
+  "why": "recruiter for an unnamed client, undated, many old copies",
+  "at": "2026-12-29T01:05:18Z"
+ },
+ "https://job-boards.greenhouse.io/brainpop/jobs/4737080006": {
+  "company": "BrainPOP",
+  "title": "Product Director, Language & Literacy",
+  "why": "early-childhood and literacy education product role",
+  "at": "2026-12-29T01:05:43Z"
  }
 }

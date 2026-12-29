@@ -2389,3 +2389,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   the "website" answer for "How did you hear about us".
 - 2026-12-29 (evening read): scratchpad tools/cc_evening.sh reads the "broad" Paylocity and BambooHR employers a second time after the US
   business day: a fitting role had been posted the same afternoon, hours after the morning pass.
+- 2026-12-29 01:20Z Greenhouse round h1228j: 107 of 117 named boards read (3,391 postings, 2 kept, 0 usable), refused 01:04:24Z; next round 06:31Z. The regular rotation still stands at board 1117.
+- 2026-12-29 Greenhouse priority list (gh_priority.py <N> <days>): now built from 90 days of rows plus the roles read by hand, without companies at the application limit (gh_skip): 155 boards instead of 20 usable ones. Rounds read 50 of them first (HARVEST_GH_PRIORITY=50). Rebuild it about once a week: `GATES_NO_CAP=1 python3 gh_priority.py 400 90`.
+- 2026-12-29 Lever forms: when a question's own label is only "Please choose from the following", the question is the heading of its card (filler 2026.12.28.11 reads it).
+- 2026-12-29 A Workday "I Acknowledge" box can carry binding arbitration and consent to texts and robocalls: the bot refuses it by itself (TERMS_NEVER); the role goes to Apply Myself with the filled draft.
