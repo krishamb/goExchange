@@ -79,12 +79,12 @@ def cands(u):
         seg = seg[:-1]
         if seg: out.append(mk(seg))
     return list(dict.fromkeys(out))
-ID = re.compile(r"(?<!\d)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?!\d)")
+ID = re.compile(r"(?<!\d)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])")
 txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(x or "")))).strip()
 def jobs(b):
     """{number: (title, first_published)} on a page"""
     u = b.replace('\\"', '"').replace("\\/", "/").replace("&amp;", "&").replace("&quot;", '"'); J = {}
-    for m in re.finditer(r'(?:gh_jid=|/jobs?/|"(?:id|jobId|job_id|greenhouseId|ghId)"\s*:\s*"?|/)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?!\d)', u):
+    for m in re.finditer(r'(?:gh_jid=|/jobs?/|"(?:id|jobId|job_id|greenhouseId|ghId)"\s*:\s*"?|/)(\d{7}00[2-9]|[4-9]\d{6}|\d{7}10[1-3])(?![0-9A-Za-z])', u):
         n, p = m.group(1), m.start(1); w0 = max(0, p - 700); w = u[w0:p + 900]; best = None
         for t in re.finditer(r'"(?:title|jobTitle|job_title|name)"\s*:\s*"([^"]{4,140})"', w):
             d = abs(w0 + t.start() - p); best = (d, t.group(1)) if best is None or d < best[0] else best
@@ -116,7 +116,7 @@ def one(u):
     except Stop as e: return st | {"why": str(e)}, {}
     except Exception as e: return st | {"why": f"error {type(e).__name__}: {str(e)[:80]}"}, {}
 def young(h, n):
-    if len(n) == 7: return int(n) >= MIN7
+    if len(n) == 7: return MIN7 <= int(n) < MIN7 + 400000   # Greenhouse's 7-digit counter stood at 8,518,000 on 2026-12-28; bigger numbers are something else
     a = sfdate.gh_age(f"https://x/jobs/{n}"); return a is None or a > CUT - 12 * 86400
 if __name__ == "__main__":
     T0 = time.time(); new, stats = [], []

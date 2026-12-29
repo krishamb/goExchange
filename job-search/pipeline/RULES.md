@@ -2617,3 +2617,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   day it is first seen; the first read is only the baseline (2026-12-29). talent.octopyd.com (Cognichip's application system): Vercel checkpoint, don't retry.
 - 2026-12-29 18:16-18:20Z Greenhouse round h1229e: 18 named boards, 445 postings, 0 usable, refused 18:20:27Z. Boards per round today: 39 (8:06 AM PT), 18 (10:16 AM PT); about 75 at night. The shared
   allowance is emptier in the US daytime: from now on rounds at 21:00Z or later and through the night bring more than midday ones.
+- 2026-12-29 18:52Z: ownpages.py counted pieces of image file names ("/6790179d12a4…") as Greenhouse job numbers, so ten pages it
+  called working (three of them for days) held none. The pattern now needs a non-letter after the number and 7-digit numbers must lie
+  within 400,000 of the floor. 28 employers' own pages were added (65 working): followed Greenhouse companies whose website is known
+  from the funding lists; `$SC/probe/fund/careerlinks.py` finds the careers links, `ownpages.py <tag> 7 @<file>` tests them.
+- New sites looked at: jobpilot.suxrobgm.net (robots: /jobs open; site map with 44,000 postings gathered from LinkedIn, HiringCafe,
+  Indeed and Glassdoor; "first found" is ITS discovery day, not the posting day: all 7 leadership leads checked on the employers' own
+  sites were first posted between March and Dec 17; use only to name employers, at most weekly); careercorner.ai (company pages sit
+  behind a Vercel checkpoint: do not open them; its site map only names employers); matcha.fm (429 on robots.txt: leave alone);
+  hacker-careers.com, jobsignal.dev and jsonresume.org/jobs repeat the monthly Hacker News thread (hnjobs.py reads that itself).
+- Getro job pages hold `postedAt`, `deactivatedAt` and `status` in their page data: a quick way to date an undated opening on a
+  company's own page when its investor runs a Getro board.
