@@ -2435,3 +2435,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Hyperion AI; his own daily use of it may be mentioned. Pay bands always through "__PAY__250000-325000".
 - 2026-12-29: solutions-architect and customer-facing questions: sales figures (quota, deal size), co-selling, partner programs and "what did you build
   with our product" are the applicant's to answer.
+- 2026-12-29: whenever harvest.py's title words change, sources that filter titles before saving (teal, kariaa, sites, desites, dejobs, jazz_map, yc_map,
+  index_map, workable, e8map, jobtarget, srsearch) must be read again; their saved files cannot be re-screened. Done for the solutions-architect change
+  on Dec 29 UTC under the tag s1229.
+- 2026-12-29: rows_clickrun.py counts its 7 days in Pacific time, like am_cards.py.
