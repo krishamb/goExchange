@@ -5549,5 +5549,10 @@
   "code": 403,
   "at": "2026-12-29T22:04:09Z",
   "note": "Cloudflare block page"
+ },
+ "www.efinancialcareers.com": {
+  "until": 1801176559,
+  "at": "2026-12-29T22:49:19Z",
+  "why": "HTTP 405 'Human Verification' page (AWS WAF) on the site map 2026-12-29 22:49Z: do not read, do not work around"
  }
 }

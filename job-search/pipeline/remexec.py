@@ -39,7 +39,7 @@ def main():
             if not K or f"/page/{p + 1}/" not in t: break
         print(f"  {c}: {n} cards, {p} pages", flush=True); json.dump(list(A.values()), open(os.path.join(OUTD, f"re_{tag}_raw.json"), "w"))
         if stop: break
-    seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}; W = [x for x in A.values() if x["day"] >= CD]
+    seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}; W = [x for x in A.values() if x["day"] >= CD or not x["day"]]   # about one card in five has no date: shown once as "undated" (look the day up on the employer's own page)
     RO = {(g.key(v.get("company") or ""), g.norm(v.get("title") or "")) for v in json.load(open(os.path.join(HERE, "reviewed_out.json"))).values()}; OUT, C = [], {}
     LS = {(g.key(x.get("company") or ""), g.norm(x.get("title") or "")) for x in json.load(open(os.path.join(HERE, "rows.json")))}
     for x in sorted(W, key=lambda x: x["day"], reverse=True):
@@ -51,6 +51,6 @@ def main():
             if m and max(m) < (250000 if re.search(r"\b(vp|svp|evp|avp|vice president)\b", t, re.I) else 180000): why = "pay"
         if why: C[why] = C.get(why, 0) + 1; continue
         if x["url"] in seen: C["shown before"] = C.get("shown before", 0) + 1; continue
-        seen[x["url"]] = x["day"]; OUT.append(x); print(f"  + {x['day'][5:]} | {x['company'][:28]:28} | {t[:78]:78} | {x['loc'][:26]:26} | {x['pay']}", flush=True)
-    json.dump(OUT, open(os.path.join(OUTD, f"re_{tag}.json"), "w")); json.dump(seen, open(SEEN, "w")); print(f"remexec {tag}: {len(A)} roles, {len(W)} since {CD}, new {len(OUT)} | {C}")
+        seen[x["url"]] = x["day"] or "undated"; OUT.append(x); print(f"  + {x['day'][5:] or 'undated'} | {x['company'][:28]:28} | {t[:78]:78} | {x['loc'][:26]:26} | {x['pay']}", flush=True)
+    json.dump(OUT, open(os.path.join(OUTD, f"re_{tag}.json"), "w")); json.dump(seen, open(SEEN, "w")); print(f"remexec {tag}: {len(A)} roles, {sum(1 for x in W if x["day"])} since {CD}, {sum(1 for x in W if not x["day"])} undated, new {len(OUT)} | {C}")
 if __name__ == "__main__": main()

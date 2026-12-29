@@ -3476,8 +3476,8 @@
  "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers/job/New-York/Head-of-AI-Platform-Engineering---Execution-Plane_R000109570-1": {
   "company": "Guardian Life",
   "title": "Head of AI Platform Engineering - Execution Plane",
-  "at": "2026-12-20T23:21:43Z",
-  "why": "Guardian's Workday says Posted 30+ Days Ago (7-day rule)"
+  "why": "posted 2026-10-21 (own site)",
+  "at": "2026-12-29T22:50Z"
  },
  "https://www.builtinnyc.com/job/head-ai-platform-engineering-execution-plane/10103576": {
   "company": "Guardian Life",
@@ -14098,5 +14098,47 @@
   "title": "Head of Product",
   "why": "needs 3+ years running D2C subscription products (ARPU, paywalls)",
   "at": "2026-12-29T22:46Z"
+ },
+ "https://remoteexecutivejobs.com/jobs/head-of-ai-platform-engineering-execution-plane-the-guardian-life-insurance-company-of-ame-096c7512/": {
+  "company": "Guardian Life",
+  "title": "Head of AI Platform Engineering - Execution Plane",
+  "why": "posted 2026-10-21 (own site)",
+  "at": "2026-12-29T22:50Z"
+ },
+ "https://job-boards.greenhouse.io/emoneyadvisor/jobs/4433657009": {
+  "company": "eMoney Advisor",
+  "title": "VP, Product Management",
+  "why": "posted about 2026-10-21 (Greenhouse number)",
+  "at": "2026-12-29T22:53Z"
+ },
+ "https://job-boards.greenhouse.io/humanagency/jobs/7809958003": {
+  "company": "Human Agency",
+  "title": "Director, AI Transformation",
+  "why": "posted about 2026-11-03 (Greenhouse number)",
+  "at": "2026-12-29T22:53Z"
+ },
+ "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553387": {
+  "company": "Joyce University of Nursing and Health Sciences",
+  "title": "Chief Information Officer",
+  "why": "posted 2026-10-01 (own site)",
+  "at": "2026-12-29T22:53Z"
+ },
+ "https://remoteexecutivejobs.com/jobs/evp-chief-information-officer-lincoln-investment-1c7e712e/": {
+  "company": "Lincoln Investment",
+  "title": "EVP Chief Information Officer",
+  "why": "undated; own list is on Dayforce (not read)",
+  "at": "2026-12-29T22:53Z"
+ },
+ "https://remoteexecutivejobs.com/jobs/director-platform-and-infrastructure-shiftkey-5abaac5c/": {
+  "company": "ShiftKey",
+  "title": "Director, Platform & Infrastructure",
+  "why": "no longer on its own board",
+  "at": "2026-12-29T22:53Z"
+ },
+ "https://remoteexecutivejobs.com/jobs/director-of-cloud-architecture-and-platform-engineering-remote-healthmap-solutions-a9dad940/": {
+  "company": "Healthmap Solutions",
+  "title": "Director of Cloud Architecture & Platform Engineering (Remote)",
+  "why": "no longer on its own careers page",
+  "at": "2026-12-29T22:53Z"
  }
 }

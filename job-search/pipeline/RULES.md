@@ -2696,3 +2696,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     P&L, M&A, sales, budgets, FedRAMP ...) and for "N+ years" of healthcare or product management the question now stays with the applicant (__ASK__), in the bots and in the
     filler. Unchanged: Yes to technical questions (applicant 2026-10-08) and Yes to healthcare experience without a number (applicant 2026-09-30).
   Test: $SC/filler/edge.py (42 questions); 990 saved real questions: 4 answers changed, all as intended. Filler 2026.12.29.13.
+- 2026-12-29 22:50Z: www.efinancialcareers.com answers with a "Human Verification" page since today (after its maintenance): paused 30 days, efc.py stays off, no other route.
+  remexec.py also covers the categories executive-nonprofit, -finance, -operations and -healthcare (read once: 1,094 roles, 168 of the week, nothing new); the daily step keeps the
+  five technology categories.
