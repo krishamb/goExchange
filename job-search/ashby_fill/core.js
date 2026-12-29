@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-29.6';
+const VERSION = '2026-12-29.7';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -449,7 +449,7 @@ function openAnswer(q) {
 const BOT_ASK = /\bif you(?:['’]re| are) (?:a |an )?(?:bot|robot|ai\b|a\.i\.|llm|(?:large )?language model|automated|machine|chatgpt|gpt)|\bbots?(?: (?:and|or) ai)?,? (?:please )?(?:do not|don['’]?t|should not|shouldn['’]?t|must not|need not) (?:answer|respond|reply|fill|complete)|\b(?:ai|llm)s?(?: agents?)? (?:should|must) (?:not answer|leave)|\bhumans? only\b|\bonly (?:a )?humans? (?:should|can|may|will) (?:answer|respond)/i;
 const OWN_WORDS = 'your own words (no AI): ';   // short: the run page shows 60 characters of each open question
 const DISCLOSE = /non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|i have (a|an) (current|existing|ongoing)|i (was|have been) (previously )?(employed|terminated)|debarred|sanction|export/i;
-const ACK = /agree|acknowledge|consent|certify|confirm|privacy|terms|policy|accurate|true|^accept$|i accept|i have read/i;
+const ACK = /agree|acknowledge|consent|certify|confirm|privacy|terms|policy|accurate|true|^accept$|i accept|i have read|\b(allow|permit|authori[sz]e)\b.{0,60}\b(process|store|collect|retain|keep|use|handle)\w*\b.{0,60}\b(data|information|details)\b|\bprocess(ing)?( of)? (my|your) (personal )?(data|information|details)\b/i;
 const PERSONAL_CERT = /personally (completed|filled|prepared|written|wrote) (out )?(this|the|my) (application|form)|completed (this|the) application (myself|personally|on my own)/i;
 const BAY_OFFICE = [/santa clara/i, /san jose|sunnyvale|mountain view|palo alto|menlo park|cupertino|redwood city|san mateo/i, /san francisco|bay area|south san francisco|oakland/i, /remote.{0,15}(us|united states)|united states.{0,10}remote/i, /remote/i];
 

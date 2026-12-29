@@ -148,9 +148,30 @@ function labelOf(el) {   // the control's own label: aria-labelledby, <label>, a
   if (t) return t;
   return clean(el.getAttribute('aria-label') || '');
 }
-function groupLabel(el) {   // the question a group of controls answers: fieldset legend, role=group / radiogroup label
+function sectionBox(g, mine) {   // a fieldset / group that holds other questions too: its legend is a heading of the form, not this control's question (2026-12-29, Pinpoint: "3.Questions" over every yes / no question, "1.Personal Details ... Apply with LinkedIn" over the address boxes, which got the LinkedIn address)
+  const m0 = mine[0], other = [...g.querySelectorAll('input:not([type="hidden"]), select, textarea')].filter(x => !mine.includes(x) && shown(x));
+  if (m0.type === 'radio' && other.some(x => x.type === 'radio' && x.name !== m0.name)) return true;
+  return other.filter(x => !/^(radio|checkbox)$/.test(x.type || '')).length > 3;
+}
+function forLabel(m) {   // a label tied to the whole group of radios / boxes: its "for" is the part their ids share (Rails forms: ..._answer for ..._answer_true / ..._answer_false) or their name
+  if (m.length < 2) return '';
+  const ids = m.map(x => x.id || ''), cand = [], root = m[0].getRootNode();
+  if (ids.every(Boolean)) {
+    let c = ids[0];
+    for (const x of ids) { let i = 0; while (i < c.length && c[i] === x[i]) i++; c = c.slice(0, i); }
+    c = c.replace(/[_\-:.]+$/, ''); if (c.length > 3 && !ids.includes(c)) cand.push(c);
+  }
+  const nm = m[0].getAttribute('name') || ''; if (nm && !ids.includes(nm)) cand.push(nm);
+  for (const c of cand) {
+    let l = null; try { l = root.querySelector('label[for="' + CSS.escape(c) + '"]'); } catch (e) {}
+    const t = l && !m.some(x => l.contains(x)) ? strip(l) : '';
+    if (t.length > 3 && !WEAK.test(t)) return t;
+  }
+  return '';
+}
+function groupLabel(el, mine) {   // the question a group of controls answers: fieldset legend, role=group / radiogroup label
   const g = el.closest && el.closest('fieldset, [role="radiogroup"], [role="group"]');
-  if (!g) return '';
+  if (!g || sectionBox(g, mine || [el])) return '';
   const lg = g.tagName === 'FIELDSET' ? g.querySelector('legend') : null;
   if (lg && strip(lg)) return strip(lg);
   return ariaText(g, 'aria-labelledby') || clean(g.getAttribute('aria-label') || '');
@@ -362,6 +383,12 @@ function slugCompany() {
   const sub = HOST.split('.')[0].replace(/^(us|global|uk|eu)?(careers?|jobs|apply|application|hire|recruiting)\d*[-.]?/i, '');
   return /^(www|app|ats|recruiting|careers?|jobs|fa-\w+|workforcenow|myjobs)$/i.test(sub) || /oraclecloud|ultipro|adp|successfactors|sapsf/.test(HOST) ? '' : nice(sub);
 }
+function pageCompany(slug) {   // the employer's own spelling on the page (title, logo) for the name in the address: "Acme" for acme-xyz (2026-12-29: a letter began "Dear Acme Xyz Hiring Team")
+  const n = x => String(x || '').toLowerCase().replace(/[^a-z0-9]/g, ''), want = n(slug); if (want.length < 3) return slug;
+  let alts = []; try { alts = [...document.querySelectorAll('header img[alt], a img[alt], img[alt*="logo" i]')].slice(0, 8).map(i => i.alt.replace(/\s*\blogo\b\s*/ig, ' ')); } catch (e) {}
+  for (const c of [...(document.title || '').split(/\s+[-\u2013|@\u00b7:]\s+/).slice(1), ...alts]) { const t = clean(c).replace(/\s*(careers?|jobs|job board|recruiting)$/i, ''), k = n(t); if (t.length <= 60 && k.length >= 3 && (k === want || (k.length >= 4 && want.startsWith(k)) || (want.length >= 5 && k.startsWith(want)))) return t; }
+  return slug;
+}
 function jobInfo() {
   if (/(^|\.)wellfound\.com$/.test(HOST) && window.__AKF_WF_JOB) { const j = window.__AKF_WF_JOB; return { title: clean(j.title || '').slice(0, 120), company: clean(j.company || '').slice(0, 60), desc: clean(j.desc || '').slice(0, 6000) }; }
   const meta = n => { const m = document.querySelector(`meta[property="${n}"], meta[name="${n}"]`); return m ? clean(m.getAttribute('content') || '') : ''; };
@@ -371,10 +398,10 @@ function jobInfo() {
   if (m) { title = m[1]; company = m[2]; }
   const h1 = document.querySelector('h1');
   if (!title) title = (h1 && txt(h1)) || meta('og:title') || dt.split(/\s+[-–|@]\s+/)[0];
-  if (!company) company = meta('og:site_name') || slugCompany();
+  if (!company) company = meta('og:site_name') || pageCompany(slugCompany());
   title = clean(title).slice(0, 120); company = clean(company).replace(/\s*(careers?|jobs|job board|recruiting)$/i, '').slice(0, 60);
   if (/^(apply|application|careers?|jobs?|join us|job details|job description|smartrecruiters|bamboohr|workable|greenhouse|icims)\b/i.test(title) || (company && title.toLowerCase() === company.toLowerCase())) title = '';
-  if (/^(smartrecruiters|bamboohr|workable|greenhouse|icims|jobvite|rippling|oracle|adp|ukg|paycor|jazzhr|teamtailor|pinpoint|comeet|dover|gem)$/i.test(company)) company = slugCompany();
+  if (/^(smartrecruiters|bamboohr|workable|greenhouse|icims|jobvite|rippling|oracle|adp|ukg|paycor|jazzhr|teamtailor|pinpoint|comeet|dover|gem)$/i.test(company)) company = pageCompany(slugCompany());
   return { title, company, desc: clean(document.body ? document.body.innerText : '').slice(0, 6000) };
 }
 function setupJob() {
@@ -475,18 +502,21 @@ function groups(fields) {   // radios / checkboxes -> one entry per question
 }
 function groupQuestion(g) {
   const m = g.members, first = m[0];
-  const opts = m.map(optionLabel);
-  let q = groupLabel(first);
+  let opts = m.map(optionLabel);
+  let q = forLabel(m) || groupLabel(first, m);
   if (!q && m.length === 1) { q = optionLabel(first); const pre = prevText(first.closest('label') || first); if (pre && pre !== q && pre.length < 400) q = pre; }
   if (!q) {
     let box = first.parentElement;
     while (box && !m.every(x => box.contains(x))) box = box.parentElement;
     for (let p = box, i = 0; p && i < 5 && !q; p = p.parentElement, i++) {
       let t = strip(p); for (const o of opts) if (o) t = t.split(o).join(' ');
-      t = clean(t); if (t.length >= 3 && t.length <= 400) q = t; else if (t.length > 400) break;
+      t = clean(t); if (/^(\W|yes\b|no\b|true\b|false\b)*$/i.test(t)) t = '';   // only the options' own words
+      if (t.length >= 3 && t.length <= 400) q = t; else if (t.length > 400) break;
     }
     if (!q) q = prevText(first.closest('label') || first, false);
   }
+  const lead = clean(q).toLowerCase().replace(/[\s*?:.]+$/, '');   // "Do you have ...? yes" / "Do you have ...? no": the option is the last word
+  if (m.length > 1 && lead.length > 8 && opts.every(o => o.toLowerCase().startsWith(lead) && o.length > lead.length + 1)) opts = opts.map(o => clean(o.slice(lead.length).replace(/^[\s*?:.\-\u2013]+/, '')) || o);
   return { q: tidy(q), opts };
 }
 
@@ -531,6 +561,15 @@ function dateFor(q, fmt) {   // core.js answerDate: a start / availability date 
   const f = fmt.toLowerCase(), sep = (f.match(/[\/.\- ]/) || ['/'])[0];
   return f.split(/[\/.\- ]/).map(p => p[0] === 'm' ? mm : p[0] === 'd' ? dd : (p.length === 2 ? yy.slice(2) : yy)).join(sep);
 }
+const PAY_WANTED = /\b(expected|desired|target|minimum|required)\b.{0,30}\b(salary|pay|compensation|rate|ctc|base)\b|\b(salary|pay|compensation|ctc)\b.{0,30}\b(expectations?|expected|desired|requirements?|required)\b/i;
+function fitText(q, v, max) {   // a field with a length limit: a shorter true answer or whole sentences; '' = left to the applicant. Never a cut-off phrase (2026-12-29: "I prefer" in an 8-character field)
+  const first = list => list.find(s => s.length <= max) || '';
+  if (PAY_WANTED.test(q) && !/\b(current|present|existing|last|previous)\b/i.test(q)) return first(['$250,000 - $325,000', '$250,000', '250000', '250k']);
+  if (/notice period|how soon|when (can|could) you (start|join)|start date|available to start|availability to start/i.test(q)) return first(['Immediately, or within 2 weeks', 'Within 2 weeks', 'Immediately', '2 weeks']);
+  let end = -1;
+  for (let i = 0; i < max && i < v.length; i++) if (/[.!?]/.test(v[i]) && (i + 1 === v.length || /\s/.test(v[i + 1]))) end = i;
+  return end + 1 >= Math.min(60, max * 0.4) ? v.slice(0, end + 1).trim() : '';
+}
 async function doText(f, rep) {
   const el = f.el, q = f.q;
   if (clean(el.value)) return 'had';
@@ -543,7 +582,7 @@ async function doText(f, rep) {
   if (type === 'number') { const n = val.replace(/[$,\s]/g, ''); if (!/^-?\d+(\.\d+)?$/.test(n)) return 'left'; val = n; }
   if (type === 'email' && !/@/.test(val)) return 'left';
   if (type === 'url' && !/^https?:\/\//i.test(val)) return 'left';
-  if (el.maxLength > 0 && val.length > el.maxLength) val = val.slice(0, el.maxLength).trim();
+  if (el.maxLength > 0 && val.length > el.maxLength) { val = fitText(q, val, el.maxLength); if (!val) { if (f.req) rep.ask.push(q); return 'left'; } }
   if (JOB.noAi && val.length > 140) { if (f.req) rep.ask.push((L.OWN_WORDS + q).slice(0, 160)); return 'left'; }   // this employer asks for answers written without AI
   setText(el, val);
   await sleep(60);
