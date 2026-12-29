@@ -774,11 +774,19 @@ async function doCombo(f, rep) {
   let opts = await openList(el, before);
   let texts = mask(opts.map(o => clean(o.textContent)).map(t => NO_CHOICE.test(t) ? '' : t), q), i = pickIn(texts);
   dbg('opened', q, opts.length, i, texts.slice(0, 5).join(' | '));
+  const wr = loc && k !== 'city' ? pickRule(q, 'choice') : null, wide = Array.isArray(wr) && wr[0] !== '__ASK__' ? wr.filter(x => typeof x === 'string' && !/^__/.test(x)) : null;
+  if (i < 0 && wide && opts.length > 2 && /\bwhere (are|do) you\b/i.test(q)) i = bestIndex(texts, wide);   // a plain list of states, regions or countries (Squarespace: "Where do you currently live?" -> California)
   if (i < 0 && el.tagName === 'INPUT' && !el.readOnly) {   // long or searched lists: type the answer to narrow it
     setText(el, loc ? 'Santa Clara' : ((prefs.find(p => !/^__/.test(p)) || '').slice(0, 30)), true);
     for (const t of ['keydown', 'keypress', 'keyup']) { try { el.dispatchEvent(new KeyboardEvent(t, { key: 'a', bubbles: true, composed: true })); } catch (e) {} }   // some look-ups start on key events
     opts = await waitOpts(el, loc ? 7000 : 3500, o => pickIn(mask(o.map(x => clean(x.textContent)), q)) >= 0, before);
     texts = mask(opts.map(o => clean(o.textContent)), q); i = pickIn(texts);
+  }
+  if (i < 0 && wide) {   // nothing under the town's name: the answer by state, region or country, from a freshly opened list
+    if (el.tagName === 'INPUT' && !el.readOnly && clean(el.value)) setText(el, '', true);
+    closeList(el); await sleep(350); opts = await openList(el, optsBefore());
+    texts = mask(opts.map(o => clean(o.textContent)).map(t => NO_CHOICE.test(t) ? '' : t), q); i = bestIndex(texts, wide);
+    dbg('wide', q, opts.length, i, texts.slice(0, 5).join(' | '));
   }
   if (i < 0 || !canClick(opts[i])) {
     if (el.tagName === 'INPUT' && clean(el.value)) setText(el, '', true);

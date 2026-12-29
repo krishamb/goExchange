@@ -2605,3 +2605,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (`/api/v1/companies`, 1,652 AI companies; `/api/v1/rounds?from=&to=`), funding.alleywatch.com (funded New York companies by month, website on each company page; closes only /admin and
   /api/), growjo.com (city lists; the industry pages time out), api.llama.fi/protocols (crypto projects; /raises needs payment). query.wikidata.org closes /sparql: not used.
   First pass: ~1,300 companies, 38 new boards, no fresh posting that fits. Repeat monthly for new rounds only.
+- 2026-12-29 18:16Z form filler 2026.12.29.12: a "Where do you currently live?" menu that lists states, regions or countries (not towns) now gets California / United States instead of staying
+  open; "Do you plan to move out of the state / country ..." is the applicant's own plan and is left to him (bots: __ASK__).

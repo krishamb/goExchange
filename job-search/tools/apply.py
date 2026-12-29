@@ -1785,7 +1785,9 @@ _Q_EXT=r"^(your |work |office |home |mobile |business |cell |primary )?(phone|te
 _Q_SOCIAL=r"^\W*if (you (selected|chose|answered|picked) )?.{0,3}social media.{0,40}\b(which|what|specify|name)\b.{0,30}$|^\W*(please )?(specify |select |indicate |choose |if .{0,40}, )?(which|what|the|name of (the )?)\s*(social (media|network(ing)?)|online job board|job ?board|job site|job search (site|engine))( platform| site| channel| website| outlet| network)?s?( (did you|was it|have you|you) .{0,60})?\W*$"
 _Q_SCHOOL=r"^(?!.*(high school|secondary|diploma))(?:\W*(please )?(where|from (which|what)|(which|what) (school|university|college|institution|educational institution))\b.{0,60}\b(obtain|receiv|earn|attend|complet|graduat)\w*\b.{0,60}(degree|education|\?|$)|^\W*(name of )?(the )?(school|university|college|institution)( name| attended| or university)?\W*$)"
 _Q_BARRED=r"^\W*(have|are|were) you\b(?!.*(licen[cs]e|school|colleg|universit)).{0,60}\b(suspended|barred|debarred|disbarred|enjoined|censured)\b.{0,160}\b(sec|finra|pcaob|nfa|cftc|accounting oversight|securities|issuer|broker|dealer|exchange|regulat\w*|commission)\b"
+_Q_MOVEOUT=r"\b(?:plan|planning|intend|intending|expect|expecting) (?:to|on) (?:move|moving|relocate|relocating)\b.{0,40}\b(?:out of|from|outside|away)\b"   # Squarespace: "Do you plan to move out of the state/country in which you currently reside within the next 6-12 months?": his own plans, left to him
 FRONT_TEXT=[
+ (_Q_MOVEOUT, ""),
  (_Q_SOCIAL, "LinkedIn"),
  (_Q_SCHOOL, "University of Madras"),
  (r"^\W*(total |overall |relevant |work |professional )*(years of )?experience\W*(\(?in )?\(?(years|yrs)\)?\W*$", "25"),   # Zoho's standard field "Experience in Years"
@@ -1840,6 +1842,7 @@ _Q_OFFICE5=(r"^(?!.*\b(?:3|4|three|four)\s*(?:-|\u2013|\u2014|to|or)\s*(?:5|five
  r"(?=.*\b(?:on[- ]?site|in[- ]?office|in[- ]?person|office|headquarters|hq)\b)"
  r".*(?:\b(?:5|five)\s*(?:full\s*)?(?:days?|x)\b|\bmon(?:day)?s?\s*(?:-|\u2013|\u2014|to|through|thru)\s*fri(?:day)?s?\b|\b(?:every|each) (?:week|work|working |business )day\b)")
 FRONT_CHOICE=[
+ (_Q_MOVEOUT, ["__ASK__"]),
  (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
  (_Q_SCHOOL, ["University of Madras","Madras University","Other","Other - Not Listed","Other (not listed)","Not Listed","School Not Listed","Other University","Other School"]),
  (_Q_BARRED, ["No","no"]),
