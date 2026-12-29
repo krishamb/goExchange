@@ -2655,3 +2655,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   interviews_ended.json (company: date, only with a documented end: rejection, role filled, withdrawn) next to the other private files; gates._load_iv() leaves them
   out. Reason: applicant 2026-12-03 "Do not apply to companies that rejected me for same role. Other roles fine". The same-role rule and the limit of two per company
   still apply, so few of them really open up. When an interview process ends (Gmail), add the company there; when a new one starts, take it out.
+
+- 2026-12-29 20:20Z Company limit counted too high: gates.allow() took the larger of the ledger's count and the raw number of role strings, and that raw list also
+  holds spelling variants ("X - Y" / "X – Y", "(Remote)" added) and scraps of rejection notes ("role recorded from the rejection email", "position filled"). 45
+  employers with a single application stood at the limit of two and were skipped by every sweep, by gh_skip.py and by rows_gh_clickrun.py. All three use
+  prior()["count"] now, which counts clearly different roles. This week's saved postings of those employers were screened again: nothing that fits (a payments
+  company's roles are for Los Angeles residents only; a biotech's lead roles are laboratory systems; the rest place, degree or domain).

@@ -20,7 +20,7 @@ def skip_boards(boards):
             if k1 in g.NO_LIMIT or k2 in g.NO_LIMIT: break
             if g.NEVER.search(n) or g.EXTRA_NEVER.search(n): out[b] = "never-apply"; break
             if k1 in g.INTERVIEWING or k2 in g.INTERVIEWING: out[b] = "interviewing"; break
-            p = g.prior(n); na = max(len(set(p["roles"])), int(p["count"] or 0))
+            p = g.prior(n); na = int(p["count"] or 0)
             if na + live[k2] >= g.LIMIT_PER_COMPANY: out[b] = f"limit ({na} applied + {live[k2]} listed)"; break
     return out
 

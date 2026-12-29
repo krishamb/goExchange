@@ -41,7 +41,7 @@ for x in R.load():
     if x["id"] in _ex: continue
     if g.key(x.get("company")) in {g.key(c) for c in (os.environ.get("GH_SKIP_CO") or "").split(",") if c}: continue   # e.g. a confirmation that names no role
     if any(g.same_role(x.get("title"), t) for t in pr["roles"]): continue   # applied (Gmail ledger)
-    if g.level(x.get("title")) in {g.level(t) for t in pr["roles"]} or max(len(set(pr["roles"])), int(pr["count"] or 0)) >= g.CAP: continue   # level bucket used / 3 applied
+    if g.level(x.get("title")) in {g.level(t) for t in pr["roles"]} or int(pr["count"] or 0) >= g.CAP: continue   # level bucket used / 3 applied
     seen.add(e)
     pick.append({"u": e, "c": (x.get("company") or "")[:40], "t": (x.get("title") or "")[:70], "id": x["id"], "lvl": RANK.get(g.level(x.get("title")), 9)})
 pick.sort(key=lambda j: j["lvl"])

@@ -388,19 +388,21 @@ def allow(company, title, url="", extra=(), strict=False):
     # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
     # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
     _live0 = [x for x in q if id(x) not in _run_ids and not x.get("dropped") and still_listed(x)]
-    _n0 = max(len(set(p["roles"])), int(p["count"] or 0))
+    # 2026-12-29: p["count"] only. It already counts clearly different roles (_distinct); the raw list also holds spelling variants and scraps of rejection
+    # notes ("role recorded from the rejection email"), which had put 45 employers with one application at the limit of two.
+    _n0 = int(p["count"] or 0)
     if _n0 + len(_live0) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n0} applied + {len(_live0)} listed; {LIMIT_PER_COMPANY} per company)"
     if _run_ids and sum(1 for x in q if id(x) in _run_ids) >= RUN_PER_COMPANY: return False, f"company limit ({RUN_PER_COMPANY} roles of this company kept in this sweep already)"
     if os.environ.get("GATES_NO_CAP"):
         # 2026-12-19 (builtin lane): the no-cap mode still keeps the applicant's 10-per-company limit (applicant 2026-12: "10 applications
         # per company per 45 days", applied + listed); the ledger count covers confirmations whose role title was not parsed
         _live = _live0
-        _n = max(len(set(p["roles"])), int(p["count"] or 0))
+        _n = int(p["count"] or 0)
         if _n + len(_live) >= LIMIT_PER_COMPANY: return False, f"company limit ({_n} applied + {len(_live)} listed; {LIMIT_PER_COMPANY} per company)"
         return True, f"ok (no cap / level rule this run, {len(p['roles'])} prior)" + unk   # applicant 2026-12-03 "No rule ... I need at least 100 greenhouse jobs"
     q = [x for x in q if not (x.get("dropped") and not x.get("sent"))]   # 2026-12-01: a misfit recorded as dropped (never sent) still blocks that role above, but takes no cap / level slot
     used = [level(r) for r in p["roles"]] + [level(x.get("title")) for x in q]
-    n_applied = max(len(set(p["roles"])), int(p["count"] or 0))   # the ledger count covers confirmations whose role title was not parsed
+    n_applied = int(p["count"] or 0)   # the ledger count covers confirmations whose role title was not parsed
     if n_applied + len(q) >= CAP: return False, "company cap (3 roles, applied + queued)"
     if level(title) in used and level(title) != "other": return False, f"level bucket '{level(title)}' already used at this company"
     return True, f"ok ({len(p['roles'])} prior)" + unk
