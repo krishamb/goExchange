@@ -379,7 +379,7 @@ function jobInfo() {
 }
 function setupJob() {
   const info = jobInfo();
-  JOB.company = info.company; JOB.title = info.title; JOB.desc = info.desc;
+  JOB.company = info.company; JOB.title = info.title; JOB.desc = info.desc; JOB.noAi = L.noAiAsked(L.postingText());
   const head = document.title + ' ' + info.desc.slice(0, 4000);
   JOB.bay = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward/.test(head);
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid/i.test(info.desc));
@@ -544,6 +544,7 @@ async function doText(f, rep) {
   if (type === 'email' && !/@/.test(val)) return 'left';
   if (type === 'url' && !/^https?:\/\//i.test(val)) return 'left';
   if (el.maxLength > 0 && val.length > el.maxLength) val = val.slice(0, el.maxLength).trim();
+  if (JOB.noAi && val.length > 140) { if (f.req) rep.ask.push((L.OWN_WORDS + q).slice(0, 160)); return 'left'; }   // this employer asks for answers written without AI
   setText(el, val);
   await sleep(60);
   if (!clean(el.value)) return 'fail';

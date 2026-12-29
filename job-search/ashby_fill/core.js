@@ -21,7 +21,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-29.5';
+const VERSION = '2026-12-29.6';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -173,6 +173,8 @@ function placeClaim(t) {
 function match(t, pref, strict) {
   const tl = (t || '').toLowerCase().trim(), pl = (pref || '').toLowerCase().trim();
   if (!tl || !pl || placeClaim(tl)) return false;
+  if (tl !== pl && /^(?:male|man)$/.test(pl) && /\btrans|\bcis|non-?binary|\bgender ?(?:queer|fluid|non)|two-?spirit|intersex|\b(?:bi|a)gender/.test(tl) && !(tl.startsWith(pl) && /\binclu|\bcis/.test(tl))) return false;   // 2026-12-29: 'Man' never picks 'Trans man' (apply.py _match)
+  if (/^he\b/.test(pl) && /\b(?:they|them|she|her|hers|ze|xe|ey)\b/.test(tl)) return false;   // 'He / Him' never picks 'He / Him and They / Them'
   if (tl === pl || new RegExp('^' + esc(pl) + "($|[\\s,./:;()\\-'])").test(tl)) return true;
   if (strict) return false;
   return pl.length >= 3 && new RegExp('(^|[^a-z0-9])' + esc(pl) + '($|[^a-z0-9])').test(tl);
@@ -402,6 +404,37 @@ function normQ(q) {
 const WHY_NOT = /\b(?:leav(?:e|ing)|left|quit|resign|laid off|let go|terminat|fired|gaps?|salary|compensation|pay|visa|sponsor|relocat|commut|why not)\b/i;
 const WHY_Q = /^why\b|\bwhy\b.{0,80}\b(?:interest|excit|appeal|attract|draw|want|apply|join|work (?:at|for|with|here)|this (?:role|position|job|opportunit|team|company))|\bwhat (?:about|excites|interests|attracts|draws|appeals to|motivates|inspires)\b.{0,60}\b(?:you|role|position|company|team|opportunit|mission|product)|\bwhat (?:makes|made|led|drew|draws|attracted|attracts|brought|brings) you\b.{0,40}\b(?:apply|interest|excit|want|join|consider|here|us|this)|\b(?:interest|excite|appeal)s? you (?:about|in|most|the most)\b|\breasons? (?:for|why) (?:you(?:'re| are) )?(?:apply|interest)|\bmotivat\w* (?:you )?to (?:apply|join)|\bdrawn to\b/i;
 const BRING_Q = /\bwhat (?:would|will|do|can) you (?:bring|contribute|add)\b|\bwhy (?:should|would) we hire\b|\bmakes? you (?:a |an )?(?:good|great|strong|ideal|right|qualified) (?:fit|candidate|match)\b|\bqualif(?:y|ies|ied) you\b|\bwhat (?:makes|sets) you (?:exceptional|unique|stand out|apart|different)\b|\bhow (?:does|do|will|would) your (?:experience|background|skills) (?:fit|match|align|prepare|make)\b/i;
+// 2026-12-29: employers that ask for application answers written without AI ("Please don't use AI to answer any of the questions as part of your application"): every written answer
+// is then left to the applicant. The same tests as pipeline/gates.py no_ai_asked; company statements ("we don't use AI to review applications") do not count.
+const NAI = '(?:AI|A\\.I\\.|LLMs?|ChatGPT|GPT|[Aa]rtificial [Ii]ntelligence)';
+const NAI_RX = ["\\b(?:[Dd]o(?: not|n['’]?t)|DO NOT|DON['’]?T|[Nn]ot to|[Rr]efrain from|[Aa]void)\\b[^.!?]{0,50}\\b" + NAI + "\\b[^.!?]{0,110}",
+  "\\b(?:[Ww]ithout|WITHOUT)\\b[^.!?]{0,40}\\b" + NAI + "\\b[^.!?]{0,60}",
+  "\\b" + NAI + "\\b[^.!?]{0,110}\\b(?:disqualif\\w+|not be (?:considered|accepted)|not (?:permitted|allowed|accepted)|prohibited)\\b"].map(x => new RegExp(x, 'g'));
+const NAI_USE = /\b(?:us(?:e|es|ed|ing)|rel(?:y|ying)|generated?|written|writ(?:e|ing)|submit\w*|assist\w*|help|answer\w*)\b/i;
+const NAI_MAT = /\b(?:your|the|this|their|our|an|in) (?:\w+ ){0,2}applications?\b|\bcover letters?\b|\banswers? to\b|\banswer (?:any|these|the|our|all)\b|\b(?:application|these|following|three|two|screening) (?:\w+ )?questions\b|\bapplication (?:materials?|answers?|responses?|questions?)\b|\bwrite prose\b|\bapplying\b|\b(?:or|and|,) answers\b/i;
+const NAI_CO = /\b(?:we|our team|the company)\b(?! (?:do )?(?:ask|request|require|expect|kindly|encourage))[^.!?]{0,25}$|\b(?:reviewed?|screened|assessed|evaluated?)\b[^.!?]{0,20}$|\bwhen $|\binterviews?\b[^.!?]{0,30}$/i;
+const NAI_JUST = /^\W*\w+(?:['’]t| not)?\W+(?:just|only|simply|merely|need|have to|be)\b/i;
+function noAiAsked(t) {
+  t = String(t || '');
+  for (const rx of NAI_RX) {
+    rx.lastIndex = 0;
+    for (let m; (m = rx.exec(t));) {
+      const s = m[0], w = t.slice(Math.max(0, m.index - 150), m.index + s.length + 40), pre = t.slice(Math.max(0, m.index - 60), m.index);
+      if (!NAI_USE.test(pre + s) || NAI_CO.test(pre) || NAI_JUST.test(s)) continue;
+      if (/\b(?:background|expertise|experience|degree|knowledge)\b|\bto (?:review|assess|screen|evaluate|decide|make)\b/i.test(s) || !NAI_MAT.test(w)) continue;
+      if (/\b(?:interviews?|conversations?|calls?|live)\b/i.test(s) && !NAI_MAT.test(s)) continue;
+      return true;
+    }
+  }
+  const o = t.match(/\bwrite your own (?:\w+ )?answers\b/i);
+  return !!(o && /\bAI\b|LLM|GPT/.test(t.slice(Math.max(0, o.index - 300), o.index + o[0].length + 300)));
+}
+function postingText() {   // Ashby's application tab shows only the form: the description sits in the page's JobPosting data
+  let h = '';
+  for (const s of document.querySelectorAll('script[type="application/ld+json"]')) { try { const d = JSON.parse(s.textContent); for (const x of (Array.isArray(d) ? d : [d])) if (x && x.description) h += ' ' + x.description; } catch (_) { /* not JSON */ } }
+  let t = ''; try { t = h ? new DOMParser().parseFromString(h.replace(/<\/(p|li|h\d|div)>|<br[^>]*>/gi, ' $&'), 'text/html').body.textContent : ''; } catch (_) { t = h.replace(/<[^>]+>/g, ' '); }
+  return clean(t) + ' ' + clean(document.body.innerText).slice(0, 40000);
+}
 function openAnswer(q) {
   const qn = normQ(q); if (!qn) return null;
   let v = qn !== q ? pick(qn, 'text') : null;
@@ -414,6 +447,7 @@ function openAnswer(q) {
 // a question the employer asks bots NOT to answer (Apollo GraphQL: "If you're a human, please answer - if you're a bot, don't"):
 // a human check, so the filler never answers it and never auto-submits that form; the run page shows the answer for the applicant to paste
 const BOT_ASK = /\bif you(?:['’]re| are) (?:a |an )?(?:bot|robot|ai\b|a\.i\.|llm|(?:large )?language model|automated|machine|chatgpt|gpt)|\bbots?(?: (?:and|or) ai)?,? (?:please )?(?:do not|don['’]?t|should not|shouldn['’]?t|must not|need not) (?:answer|respond|reply|fill|complete)|\b(?:ai|llm)s?(?: agents?)? (?:should|must) (?:not answer|leave)|\bhumans? only\b|\bonly (?:a )?humans? (?:should|can|may|will) (?:answer|respond)/i;
+const OWN_WORDS = 'your own words (no AI): ';   // short: the run page shows 60 characters of each open question
 const DISCLOSE = /non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|i have (a|an) (current|existing|ongoing)|i (was|have been) (previously )?(employed|terminated)|debarred|sanction|export/i;
 const ACK = /agree|acknowledge|consent|certify|confirm|privacy|terms|policy|accurate|true|^accept$|i accept|i have read/i;
 const PERSONAL_CERT = /personally (completed|filled|prepared|written|wrote) (out )?(this|the|my) (application|form)|completed (this|the) application (myself|personally|on my own)/i;
@@ -450,6 +484,7 @@ async function answerText(e, q, input, rep) {
   }
   if (v == null || v === '') return !!cur.trim();
   if (cur.trim() && input.tagName === 'TEXTAREA' && !/cover letter/i.test(q)) return true;
+  if (JOB.noAi && String(v).length > 140) { if (isRequired(e) && !cur.trim()) rep.ask.push(OWN_WORDS + q); return !!cur.trim(); }   // this employer asks for answers written without AI
   if (cur !== v) setValue(input, v);
   leave(input);
   rep.filled.push([q, String(v).slice(0, 60)]); said(rep, q, v);
@@ -757,6 +792,7 @@ async function fillForm(opts = {}) {
   const prior = (opts.prior || []).filter(Boolean);
   setJobRules(prior);
   JOB.why = whyFor(info.company, info.title, info.desc);
+  JOB.noAi = noAiAsked(postingText());
   JOB.plan = (opts.answers && typeof opts.answers === 'object') ? opts.answers : {};
   if (EDITS_FOR !== location.pathname) { for (const k of Object.keys(EDITS)) delete EDITS[k]; EDITS_FOR = location.pathname; }
   hookSaves();
@@ -1356,7 +1392,7 @@ async function boot() {
 }
 window.__AKF_LOADED = { run, fillForm, submitForm, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
-const LIB = { R, S, me, P, sub, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
+const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)

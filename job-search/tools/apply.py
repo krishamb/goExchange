@@ -1513,7 +1513,7 @@ CHOICE_RULES=[
  (r"transgender", ["No","no","I don't wish to answer","Decline","Decline to Answer","Decline to answer","I decline to answer"]),
  (r"sexual orientation|lgbtq", ["I don't wish to answer","Decline To Self Identify","Decline","Prefer not to say","Prefer not to answer","I choose not to respond","I choose not to answer","Heterosexual","Straight","Decline to Answer","Decline to answer","I decline to answer"]),   # CSAA (10-23) words its decline "I choose not to respond"
  (r"first.generation", ["I don't wish to answer","Decline","Prefer not","No","no"]),
- (r"gender|sex\b|\bmale\b|female|\bman\b|woman", ["Male","Man","Cisgender man","Cis man","Cis-gender man"]),
+ (r"gender|sex\b|\bmale\b|female|\bman\b|woman", ["Male","Man","Prefer not to say","Prefer not to answer","I prefer not to say","I prefer not to answer","Prefer not to disclose","I don't wish to answer","I do not wish to answer","Decline to self-identify","Decline to answer","Cisgender man","Cis man","Cis-gender man"]),
  (r"programming language|language\(s\)|which language|coding language", ["Either","Both","Python","Go"]),
  (r"start (date )?month|^from month", ["January"]),
  (r"end (date )?month|^to month", ["September"]),
@@ -2034,6 +2034,8 @@ def _match(t,pref,strict=False,_ASIAN_SUB=re.compile(r"\b(east|southeast|south-e
     if place_claim(tl): return False   # 2026-12-28: 'Yes, I live in or near Warsaw', 'Yes, I am based in Paris', 'I live locally to the studio'
     _sg=_ASIAN_SUB.search(tl)
     if _sg and "asian" in pl and _sg.group(1).lower() not in pl and not _OURS.search(tl): return False
+    if tl!=pl and re.fullmatch(r"male|man",pl) and re.search(r"\btrans|\bcis|non-?binary|\bgender ?(?:queer|fluid|non)|two-?spirit|intersex|\b(?:bi|a)gender",tl) and not (tl.startswith(pl) and re.search(r"\binclu|\bcis",tl)): return False   # 2026-12-29: 'Man' never picks 'Trans man' / 'Transgender male' (New York library form without a plain 'Man')
+    if re.match(r"he\b",pl) and re.search(r"\b(?:they|them|she|her|hers|ze|xe|ey)\b",tl): return False   # 'He / Him' never picks 'He / Him and They / Them'
     if tl==pl or re.match(re.escape(pl)+r"($|[\s,./:;()\-'])",tl): return True
     if strict: return False
     return len(pl)>=3 and re.search(r"(^|[^a-z0-9])"+re.escape(pl)+r"($|[^a-z0-9])",tl) is not None
@@ -2969,6 +2971,16 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                             report.setdefault("generic_fallback",[]).append(key[:100])
                     cur=await h.input_value()
                     if cur.strip() and await h.evaluate("(el)=>el.tagName==='TEXTAREA'") and not re.search(r"cover letter",lab,re.I): continue   # keep a note already written (e.g. Wellfound)
+                    # 2026-12-29: an employer that asks for answers written without AI (pipeline/gates.py no_ai_asked) gets none from the bot: the applicant writes them
+                    if val and len(str(val))>140 and not any(k.lower() in (name+" "+lab).lower() for k in extra):   # short facts (notice period, pay) are still filled
+                        if "no_ai_asked" not in report:
+                            try:
+                                sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","pipeline")); from gates import no_ai_asked
+                                report["no_ai_asked"]=bool(no_ai_asked(re.sub(r"\s+"," ",await body_text(page))))
+                            except Exception as _e: report["no_ai_asked"]=False; report["no_ai_check"]=type(_e).__name__
+                        if report["no_ai_asked"]:
+                            if not cur.strip() and await is_required(h): report["unanswered"].append({"type":"text","label":key[:160],"name":name,"note":"the employer asks for answers written without AI: left to the applicant"})
+                            continue
                     if val:
                         if cur.strip()!=val: await fill_text(page,h,val)
                         report["filled"][key[:60]]=val[:40]
