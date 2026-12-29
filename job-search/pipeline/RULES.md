@@ -2425,3 +2425,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     move forward") had set off a relocation rule and answered Yes. No application was sent with it (36 saved answers checked).
   - xtalks.com answered 403 to a job page: paused, not to be retried.
   - Before calling a rule "my own invention", check how far the evidence reaches: tools usersaid.py only sees messages since 2026-12-27 (the container change); older words survive only in commit messages and in this file.
+- 2026-12-29, saved answers (tools/apply.py, tools/cover.py): only facts that stand in the two current resumes or that the applicant stated himself.
+  No figures, incidents, customer stories or preferences beyond them. A question that asks for a particular story with none on file stays with the
+  applicant (rule value "" or "__ASK__"). `tools/list_long_answers.py` lists every long answer for a check against the resumes; do that after each
+  resume change. Which employer a fact belongs to: Intel SGX exchange design = Ankr; Go/FastAPI services, Azure Functions gateways, smart order router =
+  Motocho; Jenkins and Puppet = Barclays Capital; Pinecone/RedisVector, MCP servers, evaluation scorecard = Hyperion AI (ended June 2026, past tense);
+  OpenAI/LangChain research assistants, Vertex AI work, OpenTelemetry/Prometheus/Grafana, TensorFlow/TFX = Yahoo Finance; journals and replay engines =
+  JPMorgan Chase; PostgreSQL, Temporal/Kafka, tokenized deposits, stablecoins, Fireblocks custody = the current client. vLLM: integration analysis at
+  Hyperion AI; his own daily use of it may be mentioned. Pay bands always through "__PAY__250000-325000".
+- 2026-12-29: solutions-architect and customer-facing questions: sales figures (quota, deal size), co-selling, partner programs and "what did you build
+  with our product" are the applicant's to answer.
