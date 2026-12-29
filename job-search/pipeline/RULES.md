@@ -2649,3 +2649,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   technology titles a week, nearly all on site in other cities or below $180K: at most weekly. careers.computer.org shows a Cloudflare check;
   jobs.ieee.org, careers.cfainstitute.org, careers.simnet.org and jobs.philanthropy.com answer 403: leave alone.
 - harvest.py loc_ok: "Tel Aviv, IL" and the like are Israel, not Illinois.
+
+- 2026-12-29 20:15Z Interviews that have ended: the interviewing block had covered every company the applicant ever interviewed with, for good. It is now only for
+  processes that are still open (or whose end is not on record) and for the companies the applicant named. Ended ones are listed in the private file
+  interviews_ended.json (company: date, only with a documented end: rejection, role filled, withdrawn) next to the other private files; gates._load_iv() leaves them
+  out. Reason: applicant 2026-12-21 "Do not apply to companies that rejected me for same role. Other roles fine". The same-role rule and the limit of two per company
+  still apply, so few of them really open up. When an interview process ends (Gmail), add the company there; when a new one starts, take it out.
