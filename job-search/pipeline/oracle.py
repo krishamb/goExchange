@@ -84,8 +84,14 @@ def pages(host, site):
         if off >= tot or max((r.get("PostedDate") or "0000") for r in L[-3:]) < CUT: return
 
 keep, why = [], {}
+# 2026-12-29: the state is saved after every site (the ORC_CC list takes ~28 min and a timeout used to lose everything); the same tag goes on where it stopped
+PART = os.path.join(OUTD, f"orc_{tag}_part.json"); DONE = set()
+if os.path.exists(PART): _p = json.load(open(PART)); keep, why, DONE = _p["keep"], _p["why"], set(_p["done"]); print(f"going on after {len(DONE)} sites", flush=True)
 def W(k): why[k] = why.get(k, 0) + 1
+def _part(h):
+    DONE.add(h); json.dump({"keep": keep, "why": why, "done": sorted(DONE)}, open(PART + ".tmp", "w")); os.replace(PART + ".tmp", PART)
 for t in TEN:
+    if t["host"] + "|" + t["site"] in DONE: continue
     host, site, co = t["host"], t["site"], t["company"]; seen = set(); n = 0
     for L in pages(host, site):
         if True:
@@ -129,6 +135,7 @@ for t in TEN:
                              "url": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{rid}", "apply_url": "",
                              "note": f"Posted {r.get('PostedDate')}; {place} ({locs[:90]}); {('pay up to $%.0fK' % (pm / 1000)) if pm else 'pay not stated'}; Oracle Recruiting Cloud (bot)."})
     if n or t["company"]: print(f"{t['company'] or host}: {n} requisitions read", flush=True)
+    if host not in REFUSED: _part(t["host"] + "|" + t["site"])
 json.dump(keep, open(os.path.join(OUTD, f"orc_{tag}.json"), "w"), indent=0)
 print(f"oracle {tag}: tenants {len(TEN)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
 for k in keep: print(f"  {k['company'][:16]:16} | {k['title'][:62]:62} | {k['note'][:90]:90} | {k['url']}")

@@ -2468,3 +2468,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   #questionYes_<n> / #questionNo_<n>, #desiredSalaryId, sdf-select-simple; "Finish later" = #finishLaterApplication saves a draft under My Applications. Type with the keyboard in small
   steps (the page went blank once after fast filling). Posting data: /mascsr/default/careercenter/public/events/staffing/v1/job-requisitions/<jobId>?cid=<cid>&timeStamp=<ms>&lang=en_US&ccId=19000101_000001&locale=en_US.
 - 2026-12-29 ~04:30Z: aijobs.com re-dates old requisitions and keeps places that are gone: a "new" San Francisco role was open in Nashville only, for 30+ days, on the firm's own site.
+- 2026-12-29 ~04:40Z: ADP and BambooHR employers that job boards show but Common Crawl's index lacks (a CIO posting came in that way): `python3 cc_fromboards.py write` adds them to
+  cc_adp.json / cc_bamboohr.json (102 + 38 on the first run); run it after each big Teal read. `run_cc.sh <tag>` reads ADP, Paylocity and BambooHR (core + broad) in about an hour.
+  oracle.py saves after every site and goes on where it stopped (same tag).
