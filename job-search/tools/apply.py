@@ -1694,7 +1694,13 @@ _A_FIT=next(v for p_,v in TEXT_RULES if "relevant experience for this role" in p
 _Q_YEARSPLUS=r"\bhow many years\b.{0,120}\b(?:please|also|and)\b.{0,30}\b(?:detail|describe|explain|elaborate|summari[sz]e)\b|\bshare (?:any )?(?:additional|other|further) (?:experience|qualifications?|skills)\b"
 _Q_CONTING=r"\boffers?\b.{0,40}\bcontingent\b.{0,90}\b(background|references?)\b"   # Porter (Lever, 2026-12-28): "Are you comfortable with this format?" as a required text box
 _Q_COMPLETE=r"^\W*did you (completely |fully )?answer (all|every one)( of)?( the)? questions?\b"   # Porter: the filler never sends a form with an open required question
+_Q_AIQA=r"^(?!.*\b(?:how many|years|this application|applying (?:to|for|at|through)|red[- ]?team\w*|penetration|take-?home|assessments?)\b)(?=.*\b(?:describe|tell us|share|explain|walk us|how (?:do|did|would|have)|what|experience)\b)(?=.*\b(?:ai|llms?|gen ?ai|agents?|agentic)\b)(?=.*(?:\bquality (?:practices?|assurance|engineering|standards?|strateg\w*|gates?)\b|\bqa\b|\bregression[- ](?:test\w*|suites?|checks?)\b|\buser[- ]acceptance\b|\bacceptance test\w*))"   # Grant Street (Lever, 2026-12-29)
+_A_AIQA=("At Hyperion AI I built the evaluation side of our platform: a 121-measure scorecard with 13 comparability checks, run manifests and JSONL traces, so each model or agent run can be replayed and compared with the last accepted one. "
+ "Changes, including AI-written code, had to pass replay and golden-output checks and code review, and agent actions ran under tool allowlists, schema validation, execution budgets and approval gates. "
+ "For my current banking client I designed delivery pipelines that combine coding agents with automated pull-request reviews, security analysis, regression tests and quality gates. "
+ "For user acceptance I agree the pass criteria with the business owner first, test on real cases, and keep those cases as the regression suite, so a prompt or model change cannot quietly undo a behavior people rely on.")
 FRONT_TEXT=[
+ (_Q_AIQA, _A_AIQA),
  (_Q_REPORTS, "8 engineers today, for a banking and finance client. Before that: a team of 15+ at Hyperion AI (2023-2026), 75+ engineers, managers and partners at Yahoo Finance, and a 50+ organization at JPMorgan Chase."),
  (_Q_LINK, P.get("github") or "https://github.com/krishamb"),
  (_Q_STATUS, "Self-employed: enterprise architect (digital assets) for a banking and finance client"),
