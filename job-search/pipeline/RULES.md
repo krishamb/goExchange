@@ -2653,5 +2653,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 20:15Z Interviews that have ended: the interviewing block had covered every company the applicant ever interviewed with, for good. It is now only for
   processes that are still open (or whose end is not on record) and for the companies the applicant named. Ended ones are listed in the private file
   interviews_ended.json (company: date, only with a documented end: rejection, role filled, withdrawn) next to the other private files; gates._load_iv() leaves them
-  out. Reason: applicant 2026-12-21 "Do not apply to companies that rejected me for same role. Other roles fine". The same-role rule and the limit of two per company
+  out. Reason: applicant 2026-12-03 "Do not apply to companies that rejected me for same role. Other roles fine". The same-role rule and the limit of two per company
   still apply, so few of them really open up. When an interview process ends (Gmail), add the company there; when a new one starts, take it out.

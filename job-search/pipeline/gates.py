@@ -107,7 +107,7 @@ LEDGER, REJECTED = _load_ledger()
 def _load_iv():
     try: d = json.load(open(os.path.join(JS, "interviewing.json")))
     except Exception: return set()
-    # 2026-12-29: a process that has ended no longer blocks the employer's other roles (applicant 2026-12-21: "Do not apply to companies that rejected me for
+    # 2026-12-29: a process that has ended no longer blocks the employer's other roles (applicant 2026-12-03: "Do not apply to companies that rejected me for
     # same role. Other roles fine"); which ones ended is kept in the private file interviews_ended.json {company: date}. The same-role and per-company rules still apply.
     try: over = set(json.load(open(os.path.join(os.environ.get("JOBS_DIR") or PRIVATE_DIR, "interviews_ended.json"))))
     except Exception: over = set()
