@@ -5543,5 +5543,11 @@
   "code": 403,
   "at": "2026-12-29T21:23:52Z",
   "note": "block page on /careers/"
+ },
+ "www.caldwell.com": {
+  "until": 1801173849.7824311,
+  "code": 403,
+  "at": "2026-12-29T22:04:09Z",
+  "note": "Cloudflare block page"
  }
 }
