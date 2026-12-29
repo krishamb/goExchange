@@ -284,6 +284,12 @@ def onsite_out(title, loc="", wp="", text="", pay_max=None):
 RUN_PER_COMPANY = 8   # 2026-12-28: roles of one company a single sweep may show; the applicant's limit (LIMIT_PER_COMPANY) is applied when roles are added (rows_ingest, strict=True)
 
 
+# 2026-12-29: consulting firms count for leadership, architect and AI / digital-asset titles only (applicant 2026-12-16: "Separate Agent go after Executive Director, Managing Director
+# Roles with Bank, Accenture, Deloitte, Big 4", "It can be Director Level or Senior Manager Level in Accenture")
+CONSULTING = re.compile(r"\b(slalom|deloitte|accenture|cognizant|capgemini|epam|globant|avanade|pwc|pricewaterhousecoopers|kpmg|ernst (?:&|and) young|west monroe|thoughtworks|publicis sapient|perficient|protiviti|guidehouse|genpact)\b|^\s*ey\s*$", re.I)
+CONSULT_OK = re.compile(r"\b(cto|cio|cdo|caio|chief|vp|svp|evp|vice president|head of|director|partner|principal|architect\w*|distinguished|senior manager|sr\.? manager|forward[- ]deployed|fde|agentic|gen ?ai|generative ai|ai|machine learning|ml|blockchain|web3|crypto|digital assets?|tokeni[sz]ation)\b", re.I)
+
+
 def allow(company, title, url="", extra=(), strict=False):
     """extra: rows the calling sweep already kept in this run (dicts with company / title). They block the same role again; toward the company
     limit they count only with strict=True (rows_ingest). Before 2026-12-28 the first two roles a sweep kept used up the company's two places
@@ -295,6 +301,7 @@ def allow(company, title, url="", extra=(), strict=False):
     if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
     if re.fullmatch(r"\s*cohere(\s*(ai|inc\.?|technologies|labs))?\s*", company or "", re.I): return False, "never-apply list"   # 2026-12-17: Cohere (AI lab) stays blocked even when a title starts with "Health"; Cohere Health is allowed (applicant)
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
+    if CONSULTING.search(company or "") and not CONSULT_OK.search(title or ""): return False, "consulting firm: only leadership / architect / AI titles"
     if APP_LIMIT.search(blob): return False, "company application limit reached"
     u0 = _ukey(url)
     if u0 and any(u0 in (_ukey(x.get("url")), _ukey(x.get("apply_url"), True))
