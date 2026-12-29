@@ -2661,3 +2661,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   employers with a single application stood at the limit of two and were skipped by every sweep, by gh_skip.py and by rows_gh_clickrun.py. All three use
   prior()["count"] now, which counts clearly different roles. This week's saved postings of those employers were screened again: nothing that fits (a payments
   company's roles are for Los Angeles residents only; a biotech's lead roles are laboratory systems; the rest place, degree or domain).
+- 2026-12-29 20:55Z Audit of every filter on this week's 19,931 saved postings (all sources; `$SC/oneoff/harvest_drops.py` = harvest.py that also writes
+  <tag>_drops.json with the reason of each drop; input built from all *_raw.json of the last four days). Drops looked at by hand: company limit, "already listed",
+  never-apply, staffing, not full-time, five office days, VP pay, frontier labs, pay floor. Two filters were wrong and are fixed:
+  STRICT5 now also catches "onsite in San Francisco 5 days per week" (315 more postings on Ashby / Lever; none of the roles on the applicant's pages), but not
+  "3-5 days"; pay_max reads "$165,000-189,000" (currency named once) as 189,000. Kula's own "TEMPORARY" label on one employer's jobs is wrong (all full time).
+  A career site's Dec 28 date was again only a refresh (Phenom postedDate Oct 28): read the first posting day before calling a role new. The recruiter board
+  "True Talent" is on the applicant's own exclusion list (2026-10-04, commit 88b9475d): leave it.
