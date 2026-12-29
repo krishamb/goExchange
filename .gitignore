@@ -1,3 +1,5 @@
 job-search/tools/out/
 __pycache__/
 job-search/pipeline/*.lock
+job-search/pipeline/*.png
+job-search/tools/*.png
