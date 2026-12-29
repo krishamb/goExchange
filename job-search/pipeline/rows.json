@@ -80604,15 +80604,15 @@
   "ats": "workable",
   "company": "ECP",
   "title": "Senior Product Manager, Platform",
-  "url": "https://apply.workable.com/ecp-123/",
-  "apply_url": "https://apply.workable.com/ecp-123/",
-  "note": "Posted 2026-12-23 (employer site); location as posted; pay not stated. Built In card 2026-12-23: remote in the US (ECP: senior-living operations software); pay not stated. ECP's own job board is not in the saved sweeps - apply from the Built In page / ECP's careers site. Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23). | 2026-12-23: ECP posts on Workable (apply.workable.com/ecp-123; Cloudflare check on submit): find the role there and apply.",
+  "url": "https://apply.workable.com/ecp-123/j/04F823A415/",
+  "apply_url": "https://apply.workable.com/ecp-123/j/04F823A415/",
+  "note": "Posted 2026-12-22 (employer site); Remote, US; pay not stated. Owns integrations, AI and insights for ECP's senior-living software; 6+ years of product management, hands-on with LLMs, agents or MCP. Workable form with a human check on submit. Source: ECP's own job list 2026-12-29.",
   "id": "a267a40a7d5b",
   "added": "2026-12-23T01:06:52Z",
   "sent": [],
   "builtin_url": "https://builtin.com/job/senior-product-manager-platform/13863616",
-  "dropped": "company limit: 2 per company, applied + listed (applicant 2026-12-24: do not keep applying to the same companies; 1 applied)",
-  "dropped_at": "2026-12-24T05:19:53Z"
+  "dropped": null,
+  "dropped_at": "2026-12-29T14:06:30Z"
  },
  {
   "route": "apply_myself",
@@ -80625,7 +80625,9 @@
   "id": "69cb15ac1190",
   "added": "2026-12-23T01:06:52Z",
   "sent": [],
-  "builtin_url": "https://builtin.com/job/director-product-management/13863663"
+  "builtin_url": "https://builtin.com/job/director-product-management/13863663",
+  "dropped": "10+ years of product management and 3+ managing product managers required, half the job is Medicaid billing; swapped for the AI platform product role at the same company",
+  "dropped_at": "2026-12-29T14:06:30Z"
  },
  {
   "route": "bot_hold",
@@ -81229,7 +81231,9 @@
   "note": "Posted 2026-12-22 (workday); New York, NY or San Francisco, CA (hybrid: in office Tue-Thu, remote Mon/Fri); $195,000 - $215,000 (same range for New York and San Francisco). Workday: Magnite's careers page (www.magnite.com/careers) links its board https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers (tenant osv-rubicon / site MagniteCareers, already in wd_tenants.json); no Workday request this round, so the job link above is the Built In posting (card 13859598, Built In date 2026-12-22, new card id). Date unconfirmed (source re-dates; Workday not requested). Role: product leader for Magnite's data-science products in its sell-side ad platform (ad serving / SSP / DSP data; A/B tests and high-impact deployments; supervisory experience a plus). Magnite is ad tech, not a financial firm; NYC hybrid 3 days fits the NYC rule. Found on Built In NYC's product-management expert-leader listing (title dropped by builtin.py's title rule: 'data science' word). Source: builtin lane 1223. Magnite's Workday site (osv-rubicon) refused search requests (HTTP 422) on 2026-12-25; apply from the Built In NYC link.",
   "id": "76dacf04fd34",
   "added": "2026-12-23T19:36:53Z",
-  "sent": []
+  "sent": [],
+  "dropped": "requires 8+ years of product management in digital advertising and deep ad-serving (SSP / DSP) knowledge",
+  "dropped_at": "2026-12-29T13:59:50Z"
  },
  {
   "route": "apply_myself",
@@ -82629,7 +82633,9 @@
   "note": "Posted 2026-12-22 (phenom); Hybrid (3 or more days a week in the office), San Francisco, CA; $154,020 - $181,200. Leads the team that builds U.S. Bank's in-house server-inventory, infrastructure-governance and automation software across Azure, AWS and on-premises; 8+ years of software engineering and 5+ years leading engineers; .NET (preferred), Java or Python. Requisition 2026-0036650. The button leads to U.S. Bank's Workday site, which refused every automated request so far, so this one is for you. Use the executive resume. Source: National Labor Exchange a1228.",
   "id": "8c4dac3b0c68",
   "added": "2026-12-28T10:50:33Z",
-  "sent": []
+  "sent": [],
+  "dropped": "requisition first opened in November, only re-posted Dec 21 (7-day rule)",
+  "dropped_at": "2026-12-29T14:00:07Z"
  },
  {
   "route": "apply_myself",

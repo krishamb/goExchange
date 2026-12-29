@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798548699.8199952,
+  "until": 1798556629.0931516,
   "code": 429,
-  "at": "2026-12-29T11:51:39Z",
+  "at": "2026-12-29T14:03:49Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 54ed1ff3e7905e9435409bad7eeb372a.cloudfront.net (CloudFront)",
+   "via": "1.1 a1df6d6150d749ef6922ff69e92bb5b6.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -847,10 +847,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "job-boards.greenhouse.io": {
-  "until": 1797473433.5867712,
-  "code": 403,
-  "at": "2026-12-17T01:10:33Z",
-  "note": "charterA lane 20261217d: 403 on https://job-boards.greenhouse.io/payoneer/jobs/8210296 (one-hour pause)"
+  "until": 1798556749.7535107,
+  "code": 429,
+  "at": "2026-12-29T14:05:49Z",
+  "why": "one posting page answered 429 at the open-check"
  },
  "jobs.workable.com": {
   "until": 1798451266,
