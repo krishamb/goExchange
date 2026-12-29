@@ -238,8 +238,18 @@ def ashby(slug):
                         ts=pts(j.get("publishedAt")), locs=locs, remote=bool(j.get("isRemote")), wp=j.get("workplaceType") or "",
                         emp=j.get("employmentType") or "", pay=(j.get("compensation") or {}).get("compensationTierSummary") or "", jd=jdcut(txt(j.get("descriptionHtml")))))
     return out
+# 2026-12-28: api.lever.co's robots.txt asks for one request a second (Crawl-delay: 1; seen today, the sweep had been reading faster).
+# Requests now start 1 s apart; the threads only overlap their waiting. All 775 boards would take 13 minutes, so the hourly sweep
+# (HARVEST_LEVER_HALF=1) reads every second board, alternating, next to Ashby, and takes the other half's postings from the last
+# a*_raw.json, so each raw file still holds every board (at most about two hours old).
+_LV_LOCK, _LV_AT, LV_READ = threading.Lock(), [0.0], set()
+def _lv_slot():
+    with _LV_LOCK: t = max(time.time(), _LV_AT[0]); _LV_AT[0] = t + 1.0
+    time.sleep(max(0.0, t - time.time()))
 def lever(slug):
+    if "api.lever.co" not in REFUSED and not paused("api.lever.co"): _lv_slot()
     d = get(f"https://api.lever.co/v0/postings/{urllib.parse.quote(urllib.parse.unquote(slug))}?mode=json")
+    if d is not None: LV_READ.add(slug)
     out = []
     for j in d or []:
         c = j.get("categories") or {}; sr = j.get("salaryRange") or {}
@@ -360,7 +370,26 @@ def _only_checkpoint(_jobs):   # 2026-12-28: a named-board run (HARVEST_ONLY) ra
         _p = os.path.join(OUTD, f"only_{tag}_raw.json"); json.dump(_jobs, open(_p + ".tmp", "w")); os.replace(_p + ".tmp", _p)
         json.dump(sorted(GH_READ), open(os.path.join(OUTD, f"only_{tag}_read.json"), "w")); print(f"  named boards: {len(GH_READ)} read, {len(_jobs)} postings saved", flush=True)
     except Exception as _e: print("  named-board checkpoint failed:", repr(_e)[:200], flush=True)
+LV_KEEP, _LV_FUT = [], None
+if not FROM and "lever" in ATS and os.environ.get("HARVEST_LEVER_HALF") and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED"):
+    try:
+        import glob
+        _pr = max((f for f in glob.glob(os.path.join(OUTD, "a1*_raw.json")) if time.time() - os.path.getmtime(f) < 3 * 3600), key=os.path.getmtime)
+        _hf = os.path.join(OUTD, "lever_half.json"); _h = 1 - int(json.load(open(_hf)).get("half", 1)) if os.path.exists(_hf) else 0
+        _now, _old = set(B["lever"][_h::2]), {}
+        for _x in json.load(open(_pr)):
+            if _x.get("ats") == "lever" and _x.get("board") not in _now: LV_KEEP.append(_x)
+        B["lever"] = B["lever"][_h::2]; json.dump({"half": _h, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "tag": tag}, open(_hf, "w"))
+        print(f"  lever: reading half {_h} ({len(B['lever'])} boards, 1 a second); {len(LV_KEEP)} postings of the other half from {os.path.basename(_pr)}", flush=True)
+    except ValueError: print("  lever: no raw file of the last 3 hours: reading every board (about 13 minutes)", flush=True)
+if not FROM and "lever" in ATS:   # paced, so it runs next to Ashby instead of after it
+    def _lv_all():
+        with cf.ThreadPoolExecutor(WORKERS["lever"]) as _ex: return list(_ex.map(lever, B.get("lever", [])))
+    _LV_FUT = cf.ThreadPoolExecutor(1).submit(_lv_all)
 for a in ([] if FROM else ATS):
+    if a == "lever":
+        for _res in _LV_FUT.result(): jobs.extend(_res)
+        jobs.extend(LV_KEEP); print(f"  lever: {len(LV_READ)} of {len(B.get('lever', []))} boards read", flush=True); continue
     _order = B.get(a, [])
     if a == "greenhouse" and GH_PRI: _ps = set(GH_PRI); _order = GH_PRI + [x for x in _order if x not in _ps]   # priority boards first (see GH_PRI)
     if a == "greenhouse" and GH_SKIP: _order = [x for x in _order if x not in GH_SKIP]

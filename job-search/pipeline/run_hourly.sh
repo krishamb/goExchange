@@ -3,7 +3,7 @@
 # Kept in the repository because the session's scratchpad was lost once (2026-12-28).
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
 cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
-( HARVEST_ALL=1 HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 python3 harvest.py a$T 7 ashby,lever > $H/a$T.log 2>&1; echo "exit $?" >> $H/a$T.log ) &
+( HARVEST_LEVER_HALF=1 HARVEST_ALL=1 HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 python3 harvest.py a$T 7 ashby,lever > $H/a$T.log 2>&1; echo "exit $?" >> $H/a$T.log ) &
 ( python3 feeds.py fd$T > $H/feeds_fd$T.log 2>&1; echo "exit $?" >> $H/feeds_fd$T.log ) &
 ( BI_DAYS=1 python3 builtin.py bi$T > $H/bi$T.log 2>&1; echo "exit $?" >> $H/bi$T.log ) &
 wait

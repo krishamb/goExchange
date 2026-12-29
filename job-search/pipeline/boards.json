@@ -5399,7 +5399,12 @@
 "isembard",
 "agentdynamics",
 "ayosemi",
-"ovrclk"
+"ovrclk",
+"ppro",
+"polar",
+"creem",
+"clearbank",
+"moneybox"
 ],
 "lever": [
 "1inch",
@@ -6175,7 +6180,8 @@
 "galatea-associates",
 "schmidt-entities",
 "elementsolutions",
-"servicerocket"
+"servicerocket",
+"OpenPayd"
 ],
 "ashby_hosted": [
 "evenup",

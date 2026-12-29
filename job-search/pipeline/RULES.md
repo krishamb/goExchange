@@ -2374,3 +2374,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-28 22:40Z: the applicant's current one-click page is ASHBY_AUTO_2026-12-28_2240Z_WIN.html (79 roles, merged; replaces 1819Z). rows_clickrun.py,
   rows_bi_clickrun.py and rows.py cut the "added" date by whole day now: the exact-hour cut had left 8 open roles off the 1819Z page and would have left off 12.
   smallats.py lists roles whose posting page is older than the window apart (sa_<tag>_again.json) instead of trusting Breezy's re-publish date.
+
+- 2026-12-29 ~00:42Z (Lever pace, European Lever): api.lever.co and api.eu.lever.co both publish "Crawl-delay: 1" in robots.txt. harvest.py now
+  starts Lever requests 1 s apart next to Ashby; the hourly sweep (HARVEST_LEVER_HALF=1 in run_hourly.sh) reads every second board and takes
+  the other half from the last a*_raw.json. lever_eu.py + lever_eu_boards.json read Lever's European site (80 employers, about 90 s; part of
+  run_extra.sh); the form filler does not run on jobs.eu.lever.co, so fits there are Apply Myself roles.
+- 2026-12-29 (date check): Jobicy re-dated BOLD's Greenhouse role to Dec 28; BOLD's own page says 2026-09-16. A seven-digit Greenhouse job
+  number gives the month offline: about 8,196,000 = mid-September 2026, 8,300,000 = mid-October, 8,400,000 = Nov 17-20, 8,500,000 = Dec 16-28.
+- 2026-12-29 (fintechjobs.app company pages): 123 fintech / crypto companies traced to their application systems; only European or Brazilian
+  boards were missing here (ppro, polar, creem, clearbank, moneybox, OpenPayd, copperco, etoroltd, fourthline added).
