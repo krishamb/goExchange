@@ -23,9 +23,15 @@ def save_block(key, val):   # merge-on-write: other sweeps may have written bloc
     except Exception: cur = {}
     cur[key] = val; BLOCKS[key] = val; (json.dump(cur, open(BLK + ".tmp%d" % os.getpid(), "w"), indent=1), os.replace(BLK + ".tmp%d" % os.getpid(), BLK))   # 2026-12-18: atomic (a reader never sees a half-written file)
 def paused(host): return NOW < float(BLOCKS.get(host, {}).get("until", 0))
-def pause(host, code):
-    with LOCK:
-        save_block(host, {"until": time.time() + 3600, "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+def pause(host, code, said=None):
+    ra = str((said or {}).get("retry-after") or ""); v = {"until": time.time() + max(3600, min(172800, int(ra)) if ra.isdigit() else 0), "code": code, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    if said: v["said"] = said   # 2026-12-29: what the host itself says about its limit (Retry-After, rate-limit headers, first words of the page)
+    with LOCK: save_block(host, v)
+def said_by(e):
+    d = {k.lower(): str(w)[:100] for k, w in (e.headers or {}).items() if re.search(r"retry|rate-?limit|^server$|^via$|^x-cache|^cf-|^age$", k, re.I)}
+    try: d["page"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e.read(1500).decode("utf8", "replace"))).strip()[:160]; d["page"] = re.sub(r"\b\d{1,3}(?:\.\d{1,3}){3}\b|\b[0-9a-f]{1,4}(?::[0-9a-f]{0,4}){3,7}\b", "<ip>", d["page"])
+    except Exception: pass
+    return d
 REFUSED = set()
 def get(u, t=30):
     h = urllib.parse.urlsplit(u).hostname
@@ -35,7 +41,7 @@ def get(u, t=30):
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             with LOCK:
-                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 1 h", flush=True)
+                if h not in REFUSED: REFUSED.add(h); w = said_by(e); pause(h, e.code, w); print("  REFUSED", e.code, h, "- host paused 1 h or longer | it says:", json.dumps(w)[:300], flush=True)
         elif e.code == 404:   # 2026-12-17 (ashlev lane): a wrong board token used to look like an empty board; list them per sweep
             with LOCK: NOT_FOUND.add(u)
         return None
@@ -150,7 +156,7 @@ BAY_SURE = re.compile(r"san francisco|\bsf\b|bay area|silicon valley|palo alto|m
 # 2026-12-22: STRICT5 also matches "in person in NYC, five days a week" (Parambil) and "work in-person in New York City, 5 days a week" (Blossom Health); "four to five days" stays in.
 STRICT5 = re.compile(r"(?i)\b(?:5|five)\s*(?:full\s*)?days?\s*(?:a|per|each)\s*week\s*(?:in|at|on)[- ]?(?:the |our )?(?:office|site|onsite|on-site|location|hq|headquarters)|\b(?:5|five)\s*days?\s*(?:a|per|each)\s*week\b[^.]{0,40}\b(?:office|hq|headquarters|on-?site|in[- ]person)\b|\b(?:in|at)[- ](?:the |our )?office\s*(?:5|five)\s*days|\bon-?\s?site\s*(?:5|five)\s*days|\b(?:5|five)[- ]days?[- ](?:a[- ]week[- ])?(?:in[- ]office|on-?site|in[- ]person)|\bwork daily in person|\bfully in[- ]office|\b100% (?:in[- ]office|on-?site)|\bmonday\s*(?:through|to|-|\u2013)\s*friday\s*(?:in|at)\s*(?:the |our )?office|\bin[- ]person\b[^.]{0,50}?(?<!four to )(?<!4 to )(?<!4-)(?<!4\u2013)\b(?:5|five)\s*(?:full\s*)?days?\s*(?:a|per|each|every)\s*week|\b(?:in|at)[- ](?:the |our )?office[,\s]+(?:5|five)\s*days")
 # 2026-12-29: real consulting firms (Slalom, Deloitte, Accenture, Cognizant, Capgemini, EPAM, Globant) left this list: gates.allow() lets their leadership / architect / AI titles through
-STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|infosys|wipro|\btcs\b|tata consultancy|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly", re.I)
+STAFF = re.compile(r"sourcedirect|hexaware|raydar|miratech|actionet|devaltus|infosys|wipro|\btcs\b|tata consultancy|provectus|lazer technologies|tech mahindra|ntt data|jobgether|talent solutions|staffing|recruit|robots and pencils|robotsandpencils|headhunt|storm2|huxley|harnham|albert bow|axial search|calance|search partners|true-talent|bjakcareer|lensa|jobot|cybercoders|hackajob|meet-archer|digital waffle|oho group|signify technology|futuretech|urrly|blue signal search|digivance", re.I)
 def pay_max(s):
     v = [float(a.replace(",", "")) * (1000 if k.lower() == "k" else 1) for a, k in re.findall(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kK]?)", s or "")]
     v = [x for x in v if x >= 1000]
@@ -195,7 +201,7 @@ def _gettext(u, t=30):
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             with LOCK:
-                if h not in REFUSED: REFUSED.add(h); pause(h, e.code); print("  REFUSED", e.code, h, "- host paused 1 h", flush=True)
+                if h not in REFUSED: REFUSED.add(h); w = said_by(e); pause(h, e.code, w); print("  REFUSED", e.code, h, "- host paused 1 h or longer | it says:", json.dumps(w)[:300], flush=True)
         return None
     except Exception: return None
 def _appdata(page):

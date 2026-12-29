@@ -2506,3 +2506,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 ~08:15Z: eFinancialCareers still answers "Scheduled Maintenance". Two of the 14 titles saved from its map were looked up in the
   week's Ashby file: both are postings from October and November. Its job numbers therefore show re-posts, not new openings: low value,
   one reading a week is enough once it is back, and only with a check of the employer's own posting day.
+- 2026-12-29 ~08:55Z: **Teal rebuilds its job maps once a day, between about 00:30Z and 03:30Z** (same 2,813,738 jobs in every reading from 09:26Z to
+  00:16Z, then 2,834,995 from 03:32Z on; two readings five hours apart were byte for byte the same). So read it once, at about 04:00Z (8 PM
+  Pacific, before the evening lists), always with a NEW TEAL_MAPS name (an old name reuses the saved maps and shows nothing new); leave
+  teal out of the morning run.
+- 2026-12-29 ~09:00Z Greenhouse coverage check:
+  * **Teal lists only about one Greenhouse posting in six** (distinctive titles: 7 of 42 of this week's postings read through the API were in its
+    map), so the API rounds stay the main source for Greenhouse.
+  * The rotation last read boards 1139-2183 on Dec 25-26, before the title rules learned founding, AI, CIO, digital-asset and consulting titles
+    (Dec 28-29); older raw files are gone, so those boards are worth reading again while Dec 22-24 is still in the window.
+  * $SC/gh_first.txt therefore holds 212 boards picked by hand from that part of the list (finance, crypto and AI companies first; the priority
+    list was read in full within the last day). gh_round.sh reads them before anything else and keeps the unread ones for the next round.
+  * Greenhouse's own page (docs.greenhouse.io/job-board.html) only says "Requests may be rate limited for security and traffic reasons", no number.
+    harvest.py now stores what a refusing host says (Retry-After, rate-limit headers, first words of the page; IP addresses masked) in blocks.json
+    under "said" and waits at least as long as Retry-After asks: use that instead of the 4-5 hour guess once it is known.
+- 2026-12-29: LinkedIn's daily public search (li1229a, 08:50Z): 52 cards, 7 kept, 0 usable (a recruiter without a named employer, a staffing firm, an
+  unpaid CTO post, four judged before). Both agency names are in harvest.py's STAFF list now. Next one after 08:51Z Dec 30.
