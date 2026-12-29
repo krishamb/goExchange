@@ -45,6 +45,10 @@ except Exception: seen = set()
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS", "USOK", "BAY", "US_CITY", "STAFF", "FRONTIER", "FIN", "EAST", "NOT_HERE", "NY_LEAD", "STRICT5"):
     exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
+OLD = None
+if os.environ.get("BI_RESCREEN"):
+    OLD = {"re": re}; _o = open(os.environ["BI_RESCREEN"]).read()
+    for nm in ("ENG", "LEVEL", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", _o, re.M).group(0), OLD)
 REFUSED = set()
 FLORIDA = re.compile(r"\bflorida\b|(?-i:\bFL\b)|miami|fort lauderdale|ft\.? lauderdale|boca raton|\btampa\b|\borlando\b|jacksonville, ?(fl|florida)|west palm beach|palm beach|st\.? petersburg, ?(fl|florida)|coral gables|\bdoral\b|tallahassee|sarasota|naples, ?(fl|florida)|delray beach|aventura|pompano beach|lake mary|clearwater|fort myers|boynton beach|(hollywood|sunrise|weston|plantation|jupiter|melbourne|gainesville), ?(fl|florida)", re.I)   # same as harvest.py loc_ok (2026-12-18)
 # 2026-12-22 ~05:50Z applicant: "Only NYC, SF, Nothing else" + "Fully Remote ofcourse" -> Florida is out again (remote US, SF Bay Area and New York only); set True to restore the 2026-12-17 Florida rule
@@ -55,7 +59,7 @@ def get(u):
     # 2026-12-09: Built In's city sites (www.builtinsf.com ...) are the same service: a builtin.com pause covers them too
     # 2026-12-19 builtin lane: a refusal from ANY Built In host (builtin.com / www.builtinsf.com / www.builtinnyc.com) stops them all for the rest of the run (brief: stop at the first refusal)
     if re.search(r"(^|\.)builtin[a-z]*\.com$", h or "") and (any(re.search(r"(^|\.)builtin[a-z]*\.com$", x or "") for x in REFUSED) or time.time() < float(BLOCKS.get("builtin.com", {}).get("until", 0))): return None
-    time.sleep(2)
+    time.sleep(float(os.environ.get("BI_GAP") or 2))
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r: return r.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
@@ -87,7 +91,10 @@ for base in PATHS:
 print(f"cards {len(cards)} from {len(PATHS)} listings")
 rows = []
 for c in cards.values():
-    if c["id"] in seen and not os.environ.get("BI_IGNORE_SEEN"): W("seen before"); continue
+    if c["id"] in seen and not os.environ.get("BI_IGNORE_SEEN"):
+        # 2026-12-29: BI_RESCREEN=<older harvest.py>: a card seen before is looked at again when today's title rules take a title the older ones dropped
+        _t = c["title"] or ""
+        if not (OLD and ns["ENG"].search(_t) and ns["LEVEL"].search(_t) and not ns["NO"].search(_t) and not (OLD["ENG"].search(_t) and OLD["LEVEL"].search(_t) and not OLD["NO"].search(_t))): W("seen before"); continue
     t, co = c["title"], c["company"]
     if not t or not co: W("unparsed card"); continue
     if LEAD and not LEAD.search(t): W("title (not leadership)"); continue   # left unmarked: the hourly sweep still screens it

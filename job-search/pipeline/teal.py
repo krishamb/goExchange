@@ -99,15 +99,17 @@ try:
     if os.path.exists(mp): C = json.load(open(mp))
     else:
         maps = re.findall(r"<loc>([^<]+teal-jobs-\d+\.xml)</loc>", get(f"https://{HOST}/sitemap-index.xml") or ""); C, seen, tot, S = [], set(), 0, []
+        ALLT = open(f"{OUTD}/tl_all_{DAY}.tsv", "w")   # 2026-12-29: every page of the window (date, address; the title is in the address), to look for title classes the rules miss without reading the maps again
         for n, m in enumerate(maps):
             for u, d in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)", get(m) or ""):
                 tot += 1
                 if d[:10] < CUTD: continue
+                ALLT.write(d[:10] + "\t" + u.rsplit("/", 1)[1] + "\n")
                 t = re.sub(r"_[^_]*$", "", u.rsplit("/", 1)[1]).replace("-", " ").strip()
                 if ns["ENG"].search(t) and not ns["NO"].search(t) and not OUT.search(t) and u not in seen: seen.add(u); C.append([t, u, d[:10]])
                 elif u not in seen and ns["LEVEL"].search(t) and CORE.search(t) and ns["NO"].search(t) and not NO2.search(t) and not OUT.search(t): seen.add(u); S.append([t, u, d[:10]])
             if n % 10 == 9: print(f"  maps {n + 1}/{len(maps)}: {tot} jobs, {len(C)} fit", flush=True)
-        json.dump(S, open(f"{OUTD}/tl_soft_{DAY}.json", "w")); json.dump(C, open(mp, "w")); print(f"soft-word titles: {len(S)}"); print(f"maps read: {tot} jobs, {len(C)} with a fitting title in {DAYS} days", flush=True)
+        ALLT.close(); json.dump(S, open(f"{OUTD}/tl_soft_{DAY}.json", "w")); json.dump(C, open(mp, "w")); print(f"soft-word titles: {len(S)}"); print(f"maps read: {tot} jobs, {len(C)} with a fitting title in {DAYS} days", flush=True)
     A = [c for c in C if LEADT.search(c[0])]; B = [c for c in C if not LEADT.search(c[0]) and ns["LEVEL"].search(c[0])]; Z = [c for c in C if not LEADT.search(c[0]) and not ns["LEVEL"].search(c[0])]
     todo = {"lead": A, "eng": B, "all": A + B + Z, "none": []}[WHAT]; todo = [c for c in todo if c[1] not in done]; todo.sort(key=lambda c: (not LEADT.search(c[0]), rank(c[0])))
     print(f"titles: leadership {len(A)}, leveled {len(B)}, unleveled {len(Z)} | to open now {min(len(todo), MAX)} of {len(todo)}", flush=True)

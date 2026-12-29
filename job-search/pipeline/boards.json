@@ -5410,7 +5410,10 @@
 "clearbank",
 "moneybox",
 "BillGO",
-"knot"
+"knot",
+"xe",
+"Compound Jobs",
+"boosters"
 ],
 "lever": [
 "1inch",
@@ -6190,7 +6193,9 @@
 "OpenPayd",
 "stardog",
 "cin7",
-"relayrobotics.com"
+"relayrobotics.com",
+"Allata",
+"t5datacenters-2"
 ],
 "ashby_hosted": [
 "evenup",
