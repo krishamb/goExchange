@@ -40,19 +40,24 @@ here, in the repository, and are committed after each change. Personal data neve
 - Titles: leadership first (CTO, VP / SVP Engineering, VP / Head of AI, Head of Engineering, Director / Sr Director
   of Engineering), then Senior / Staff / Principal IC engineers (software, AI/ML, platform, data, infra, backend,
   full-stack, FDE) and architects.
-- Excluded roles: sales, pre-sales, field, customer success, product management, design, security-only, SRE / DevOps,
+- Excluded roles: sales, pre-sales careers, field sales, customer success, design, security-only, SRE / DevOps,
   QA, front-end, mobile, hardware / firmware / manufacturing, research / scientist (applied, research or data scientist;
   harvest.py drops any title with "scientist" since 2026-12-01, and "data science" titles since 2026-12-02 unless the
   title is a data science platform / infrastructure / tooling role).
+  **Product management is IN** (applicant 2026-12-13: "You can apply to Product Manager, CTO, VP Product as well apart from engineering").
+  **Technical solutions architects / forward-deployed / AI architects at product companies are IN** (2026-12-29: "pre-sales, field,
+  customer-facing architect out" came only from my own Nov 28 digest; no message of the applicant's says it, he asked for "Principal AI
+  Architect ... FDE, Enterprise architect", and dozens of his earlier applications are to such roles). Pure sales / customer success stays out.
 - Excluded titles: unleveled ("Software Engineer") unless the posting shows seniority or pay (rule below), co-founder.
   **Founding titles are IN** (applicant 2026-10-19 10:40 PM PT, commit 7eeac68f: "Also include Senior Staff and Distinguished Engineer roles,
   Founding Engineer AI, Founding Engineer"), MTS too (2026-12-13). This line wrongly listed "founding, MTS" as excluded from 2026-11-28 to
   2026-12-28 (my own digest, not the applicant's words), so the sweeps dropped founding engineers for a month.
   Also any explicit junior level in the title: I / II / III / IV, L1-L4, "Engineer 2" (applicant 2026-10-16: "Do not apply to
   Senior Data Engineer II ... Apply to Level 5 and above"; tools/apply.py JUNIOR_LEVEL skips them, so screen them out first).
-- Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), consulting
-  delivery, contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
+- Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
   Settlement Miami, Morgan Stanley, Apaca).
+  Consulting firms (2026-12-29; the general exclusion was my own, the applicant asked for Accenture, Deloitte and the Big 4 himself): leadership,
+  architect and senior AI roles are IN when remote or NY / SF hybrid, full-time, pay max >= $180K and a real match. Agencies placing people stay out.
 - Frontier labs: finance-related engineering roles only.
 - Companies the applicant is interviewing with (interviewing.json) or that rejected the applicant stay blocked.
 
@@ -2402,3 +2407,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Venture boards (Getro) can list a company's team page as openings ("Head of Engineering" = the person): open the employer's page before naming a role.
   Notion career pages: the row's created_time in the page data is the posting day.
   Freshteam read 01:45Z: 3,797 openings at 191 employers, 22 senior remote/US tech titles, all stale (2019-2021) or a recruiter's (RemoteStar, India): not worth reading again.
+- 2026-12-29 (evening of Dec 28 PT), screening lessons:
+  - A role is not left out for ONE missing tool. Compare with the applicant's own statements (Skills, C#/.NET, Node.js, React, SQL/Databricks), not only
+    the resumes; apply with truthful answers, or list it and name the missing tool on the card.
+  - Job boards name ONE city of a multi-office posting ("Washington, DC" while the text offers New York and San Francisco): scratchpad
+    oneoff/cityfix.py re-reads the texts of postings filed elsewhere (27,278 read, 34 passed the rules, 1 real miss).
+  - gates.py compared links without `token=`: every Greenhouse embed/job_app link was "the same posting" after the first one. Fixed.
+  - Dates: careers.thetradedesk.com re-dates every posting; aijobs.com re-dates old requisitions; Phenom sites (careers.marsh.com): `postedDate` moves when
+    a requisition is re-published, `dateCreated` does not (one "Dec 23" role was created in August): tools phdate.py prints both, judge by `created`.
+  - Terms with "final and binding resolution through the ... dispute resolution procedure" are treated like binding arbitration (apply_workday.py
+    TERMS_NEVER): the role goes to the Apply Myself list with a note.
+  - "Have you ever worked for <company> ..." is decided by the question itself (tools/apply.py _Q_WORKED_HERE): a long note under it ("we will not be able to
+    move forward") had set off a relocation rule and answered Yes. No application was sent with it (36 saved answers checked).
+  - xtalks.com answered 403 to a job page: paused, not to be retried.

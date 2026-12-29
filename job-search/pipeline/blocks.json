@@ -1852,9 +1852,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798478264.2958562,
+  "until": 1798512525.9678943,
   "code": 429,
-  "at": "2026-12-28T16:17:44Z"
+  "at": "2026-12-29T01:48:45Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -5440,5 +5440,15 @@
   "code": 503,
   "at": "2026-12-28T18:18:50Z",
   "note": "ccsweep.py"
+ },
+ "taroko.recruitee.com": {
+  "until": 1798512379.0231185,
+  "code": 503,
+  "at": "2026-12-29T01:46:19Z",
+  "note": "ttrec.py: refused, one-hour pause"
+ },
+ "xtalks.com": {
+  "until": 1798513428.1109467,
+  "why": "403 on a job page 2026-12-29 02:07Z"
  }
 }

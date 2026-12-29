@@ -3542,8 +3542,8 @@
  "https://builtin.com/job/software-architect/13820524": {
   "company": "Newfire Global Partners",
   "title": "Software Architect",
-  "at": "2026-12-21T20:01Z",
-  "why": "hand-reviewed out 2026-12-21: software services / staffing partner (consulting)"
+  "why": "no longer on the employer's own Pinpoint list (read 2026-12-29 02:14Z)",
+  "at": "2026-12-29T02:40:00Z"
  },
  "https://jobs.ashbyhq.com/philo/412eb927-1367-4874-9e35-3ffb49e8878b": {
   "company": "Philo",
@@ -5216,8 +5216,8 @@
  "https://builtin.com/job/oliver-wyman-senior-lead-ai-engineer/13906248": {
   "company": "Oliver Wyman",
   "title": "Oliver Wyman - Senior Lead AI Engineer",
-  "at": "2026-12-24T01:53:54Z",
-  "why": "builtin lane 12-24: management consulting (client delivery), in-office"
+  "why": "requisition R_362481 was created 2026-08-17 on the employer's own site; only re-dated Dec 23",
+  "at": "2026-12-29T02:40:00Z"
  },
  "https://builtin.com/job/1814-senior-software-engineer/13918538": {
   "company": "Sigma Defense Systems LLC",
@@ -5590,18 +5590,6 @@
   "title": "Member of Technical Staff - Security Engineer",
   "at": "2026-12-24T02:20:42Z",
   "why": "ashlev lane 12-24: security engineering MTS (security-only out)"
- },
- "https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c": {
-  "company": "lovable",
-  "title": "Solutions Architect",
-  "at": "2026-12-24T02:20:42Z",
-  "why": "ashlev lane 12-24: solutions architect (customer-facing out)"
- },
- "https://jobs.ashbyhq.com/WRITER/ba0463b1-b8ea-4e81-9d74-dce23db94e35": {
-  "company": "writer",
-  "title": "Senior solutions architect (West)",
-  "at": "2026-12-24T02:20:42Z",
-  "why": "ashlev lane 12-24: solutions architect (customer-facing out)"
  },
  "https://jobs.lever.co/quantum-health/4e59215d-0c9d-49e4-8767-62dcd9af5153": {
   "company": "quantum-health",
@@ -6755,12 +6743,6 @@
   "why": "network engineering",
   "at": "2026-12-28T09:12:57Z"
  },
- "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Director-Advisory-Services-----Data-Engineering-and-Project-Delivery_R0008487": {
-  "company": "Premier Inc.",
-  "title": "Director Advisory Services Analytics Delivery and Data Engineering",
-  "why": "consulting engagements",
-  "at": "2026-12-28T09:12:57Z"
- },
  "https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Associate-Director--DSPV-Data--Technology-and-Innovation_R3668": {
   "company": "Insmed Incorporated",
   "title": "Director, DSPV Data, Technology and Innovation",
@@ -6813,12 +6795,6 @@
   "company": "team.blue Global",
   "title": "Engineering Manager",
   "why": "European team (Denmark)",
-  "at": "2026-12-28T09:12:57Z"
- },
- "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66eaa3a6d016ecdc72b610870&id=8a7883a8a1f5f44e01a20e698a3b28c9&source=&lang=en": {
-  "company": "The Lead Group",
-  "title": "Engineering Manager",
-  "why": "needs hands-on PHP / MySQL / React",
   "at": "2026-12-28T09:12:57Z"
  },
  "https://jobs.ashbyhq.com/aaru/4919a66f-314d-416b-b0ab-ec7d3dd672d0": {
@@ -6998,12 +6974,6 @@
  "https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=e05f5dd4-fdad-40d3-8b43-35d0854ea753": {
   "company": "LOGS Legal Group",
   "title": "Senior Staff Platform Engineer",
-  "why": "C# / Azure infrastructure",
-  "at": "2026-12-28T09:45:29Z"
- },
- "https://recruiting2.ultipro.com/LOG1004LOGS/JobBoard/c905e19a-a594-489f-a81b-60c63bf63919/OpportunityDetail?opportunityId=8b930bc8-9835-494f-838f-4582044c7249": {
-  "company": "LOGS Legal Group",
-  "title": "Staff Software Engineer",
   "why": "C# / Azure infrastructure",
   "at": "2026-12-28T09:45:29Z"
  },
@@ -9278,7 +9248,7 @@
  "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748383": {
   "company": "Digital Envoy",
   "title": "Forward Deployed Engineer (Solutions Architect), StillPoint Analytics",
-  "why": "asks for 5+ years in customer-facing technical roles plus PySpark, Airflow and EMR; largely pre-sales; pay not stated",
+  "why": "done 2026-12-28",
   "at": "2026-12-28T21:48Z"
  },
  "https://jobs.ashbyhq.com/axion/09aeab39-0fa0-4b43-af57-63403579ee49": {
@@ -9357,12 +9327,6 @@
   "company": "Best Version Media",
   "title": "Senior Product Manager-Digital",
   "why": "asks for 7+ years of product management and local ad-tech / field-sales launches",
-  "at": "2026-12-28T21:57:36Z"
- },
- "https://ats.rippling.com/spreedly/jobs/d4742e63-3e88-496d-9803-362545605c6c": {
-  "company": "Spreedly",
-  "title": "Staff Architect",
-  "why": "requires Ruby; not on the resume",
   "at": "2026-12-28T21:57:36Z"
  },
  "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040934": {
@@ -10760,12 +10724,6 @@
  "https://apply.workable.com/ipullrank/j/E7BFAFD71D": {
   "company": "iPullRank",
   "title": "Senior Content Architect",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
- },
- "https://boards.greenhouse.io/westmonroe4/jobs/6304172004": {
-  "company": "West Monroe",
-  "title": "Senior Applied AI Engineer/Architect - FIG",
   "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
   "at": "2026-12-28T22:24:39Z"
  },
@@ -12508,5 +12466,23 @@
   "title": "Senior Staff Software Engineer",
   "why": "defense radio networking (Forterra); posting site cannot be read",
   "at": "2026-12-29T01:37Z"
+ },
+ "https://davita.wd1.myworkdayjobs.com/DKC_External/job/01548---Texas-Remote/Sr-Director--Enterprise-Architecture--IT-_R0491296-1": {
+  "company": "DaVita",
+  "title": "Sr Director, Enterprise Architecture (IT)",
+  "why": "job closed on DaVita's own page (Workday bot, 12-28 17:27Z and 12-29 02:04Z)",
+  "at": "2026-12-29"
+ },
+ "https://careers.cencora.com/us/en/job/R2614938/AI-Architect-AI-Engineer-Generative-Agentic-AI": {
+  "company": "Cencora",
+  "title": "AI Architect/AI Engineer \u2013 Generative & Agentic AI",
+  "why": "old requisition re-dated Dec 28 by an AI job board (R2614938; Cencora's R2620485 is from Dec 3)",
+  "at": "2026-12-29"
+ },
+ "https://careers.marsh.com/global/en/job/MAMCGLOBALR362481EXTERNALENGLOBAL/Oliver-Wyman-Senior-Lead-AI-Engineer": {
+  "company": "Oliver Wyman",
+  "title": "Oliver Wyman - Senior Lead AI Engineer",
+  "why": "requisition created 2026-08-17; only re-dated Dec 23",
+  "at": "2026-12-29T02:40:00Z"
  }
 }

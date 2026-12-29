@@ -27,9 +27,19 @@ await put("info.email", P["email"]); await put("public-site-address-address-1", 
 d = pg.locator('input[type="date"][id="info.dateAvailableToStart"]')   # some employers use a one-page form without it (2026-12-29)
 if await d.count(): await d.first.fill((datetime.date.today() + datetime.timedelta(days=14)).isoformat())
 r = pg.locator('input[type="radio"][name="info.howDidYouHearAboutUs"]')
-if await r.count():
+if await r.count():   # 2026-12-29: the page draws these radios itself: a forced check is undone and a mouse click can land on the option below
+    # (it once chose "Friend or Family Member"), so the keyboard is used and the state read back. Never a referral, never the first option as a guess.
     t = await r.evaluate_all("els => els.map(e => ((e.labels && e.labels[0] && e.labels[0].innerText) || e.value || ''))")
-    await r.nth(next((i for i, x in enumerate(t) if re.search(r"(?i)web ?site|career", x)), 0)).check(force=True)
+    want = next((i for p in (r"web ?site|career", r"linked ?in", r"^\s*other|job ?board|internet|online") for i, x in enumerate(t) if re.search("(?i)" + p, x)), None)
+    now = "els => els.findIndex(e => e.checked)"
+    if want is None: out("!! how did you hear: no true option in", t)
+    else:
+        await r.nth(want).focus(); await pg.keyboard.press("Space"); await pg.wait_for_timeout(300)
+        for _ in range(len(t) + 2):
+            k = await r.evaluate_all(now)
+            if k == want: break
+            await r.nth(max(k, 0)).focus(); await pg.keyboard.press("ArrowDown" if k < want else "ArrowUp"); await pg.wait_for_timeout(300)
+        out("how did you hear ->", t[want], "ok" if await r.evaluate_all(now) == want else "!! NOT SET")
 wh = pg.locator('[name="workHistory.companyName.0"]')
 if await wh.count() and "HYPERION" in (await wh.first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
 out(await pg.evaluate("""() => ['info.firstName','info.lastName','info.dateAvailableToStart','public-site-address-city','workHistory.companyName.0','txt-workHistory-startDate-0','txt-workHistory-endDate-0'].map(n => n + ' = ' + ((document.getElementById(n) || document.getElementsByName(n)[0] || {}).value))"""))
