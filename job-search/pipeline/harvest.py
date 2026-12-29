@@ -320,7 +320,11 @@ ASHBY_HOSTED = set(B.get("ashby_hosted") or [])   # 2026-12-15: Ashby boards rea
 try: ADDED = {a: {x.lower() for x in v} for a, v in json.load(open(os.path.join(HERE, "boards_added.json"))).items()}   # boards added after the reset
 except Exception: ADDED = {}
 if os.environ.get("HARVEST_ONLY_ADDED"): B = {a: [x for x in v if x.lower() in ADDED.get(a, set())] for a, v in B.items()}
-if os.environ.get("HARVEST_ONLY"): _only = {x.strip().lower() for x in os.environ["HARVEST_ONLY"].split(",")}; B = {a: [x for x in v if x.lower() in _only] for a, v in B.items()}   # one-off re-sweep of named boards
+if os.environ.get("HARVEST_ONLY"):   # one-off re-sweep of named boards, in the order given (2026-12-29: it used to be boards.json's order, so a round cut short read the wrong boards first)
+    _only = {x.strip().lower(): i for i, x in reversed(list(enumerate(os.environ["HARVEST_ONLY"].split(",")))) if x.strip()}
+    B = {a: sorted([x for x in v if x.lower() in _only], key=lambda x: _only[x.lower()]) for a, v in B.items()}
+    if ATS == ["greenhouse"]:   # named boards that boards.json does not hold yet are read too
+        _have = {x.lower() for x in B.get("greenhouse", [])}; B["greenhouse"] = sorted(B.get("greenhouse", []) + [n for n in _only if n not in _have], key=lambda x: _only[x.lower()])
 B = {a: [x for x in v if g.norm(x) not in {g.norm(y) for y in g.NEVER_READ_BOARDS.get(a, ())}] for a, v in B.items()}   # never-read boards (RULES.md)
 GH_READ = set()
 # 2026-12-17: three sweeps in a row (h1217b/c/d) were refused (429) part-way and each re-read the same first boards, so the tail
@@ -379,10 +383,11 @@ def _gh_checkpoint(_jobs):
         save_block("gh_last", {"t": time.time()})
         print(f"  greenhouse checkpoint: {len(_rd)} boards read, {sum(1 for j in _jobs if j.get('ats') == 'greenhouse')} postings saved", flush=True)
     except Exception as _e: print("  greenhouse checkpoint failed:", repr(_e)[:200], flush=True)
+_ONLY_N = [-1]
 def _only_checkpoint(_jobs):   # 2026-12-28: a named-board run (HARVEST_ONLY) ran into its time limit after ~95 of 118 boards and kept nothing: it now saves every 10 boards too
     try:
         _p = os.path.join(OUTD, f"only_{tag}_raw.json"); json.dump(_jobs, open(_p + ".tmp", "w")); os.replace(_p + ".tmp", _p)
-        json.dump(sorted(GH_READ), open(os.path.join(OUTD, f"only_{tag}_read.json"), "w")); print(f"  named boards: {len(GH_READ)} read, {len(_jobs)} postings saved", flush=True)
+        json.dump(sorted(GH_READ), open(os.path.join(OUTD, f"only_{tag}_read.json"), "w")); (print(f"  named boards: {len(GH_READ)} read, {len(_jobs)} postings saved", flush=True) if _ONLY_N[0] != len(GH_READ) else None); _ONLY_N[0] = len(GH_READ)
     except Exception as _e: print("  named-board checkpoint failed:", repr(_e)[:200], flush=True)
 LV_KEEP, _LV_FUT = [], None
 if not FROM and "lever" in ATS and os.environ.get("HARVEST_LEVER_HALF") and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED"):

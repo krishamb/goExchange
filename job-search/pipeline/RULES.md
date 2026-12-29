@@ -2522,3 +2522,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     under "said" and waits at least as long as Retry-After asks: use that instead of the 4-5 hour guess once it is known.
 - 2026-12-29: LinkedIn's daily public search (li1229a, 08:50Z): 52 cards, 7 kept, 0 usable (a recruiter without a named employer, a staffing firm, an
   unpaid CTO post, four judged before). Both agency names are in harvest.py's STAFF list now. Next one after 08:51Z Dec 30.
+- 2026-12-29 11:52Z **Greenhouse, what it really says**: round h1229b was refused after 3 boards, 5 h 4 min after the last refusal. Its own words:
+  "Rate limit exceeded. To avoid this, include a job board API key in the Authorization header" (HTTP 429 from the origin behind CloudFront, no
+  Retry-After). Only employers have such keys, so we stay on the shared allowance for requests without a key. A longer wait does not refill it:
+  * Dec 22-26, rounds about 2 h apart: ~150 boards a round, often 200-470 (about 1,500 a day); Dec 27-29, rounds 4-5 h apart: ~65 a round (about 350 a day).
+  * So rounds start **2 h after the last refusal** again (harvest.py's own floor of 7,000 s stays), one request every 12 s, and each stops at the first refusal.
+    This replaces the 4-5 hour rule of Dec 26.
+  * HARVEST_ONLY now reads the named boards in the order given (it used boards.json's order before, so a short round read the wrong ones), and named
+    boards missing from boards.json are read too.
+- 2026-12-29: **www.timoscout.com answers 402 and its robots.txt says "Free for people and search engines. Other software needs paid access"**: not read any more.
