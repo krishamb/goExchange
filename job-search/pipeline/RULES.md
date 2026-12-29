@@ -2595,3 +2595,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     2026-09-30 answer "5 days on-site OK in the Bay Area").
   * Job title and employer for the "why" answers come from the page's own job data (schema.org) first, then a cleaned heading: "Apply", "Career Page", "Candidate Experience Site" and tag lines are cut; Oracle's title is kept from the posting page.
 - An application form can state an office rule the posting does not mention: The Ride Platform's (Workable) asks for Monday-Friday in the office: dropped. Look at the form's questions before listing a role by hand.
+- 2026-12-29 17:45Z: form filler 2026.12.29.11 (Oracle Recruiting and Jobvite, tested on saved copies of three Oracle forms with the menus re-created from Oracle's public page script, and on one live Jobvite form; nothing sent):
+  * Oracle: city (a plain "City" list may show the bare name), county, country code, "Which social media platform?" (LinkedIn), school list ("Other" when his university is not listed), the self-suggesting address box (street from Setup, else open).
+    The last box "Full Name" is the e-signature: never filled, by any bot or by the filler; the same for a name box inside a block that speaks of a signature.
+  * Jobvite: resume and cover letter go into its two hidden file boxes; the optional "visible inside LinkedIn Recruiter" box stays unticked.
+  * All bots: pay-band rules end with a match by number (__PAY__250000-325000); bars or suspensions by a financial regulator -> No; "minimum salary requirement" lists by number.

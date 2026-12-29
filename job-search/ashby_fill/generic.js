@@ -213,6 +213,7 @@ function questionOf(el) {
   return q;
 }
 function questionOf_(el) {
+  if (el.type === 'file') { const j = jvFile(el); if (j) return j; }
   let q = labelOf(el);
   if (!q || WEAK.test(q)) q = groupLabel(el) || q;
   if (!q || WEAK.test(q)) { const t = prevText(el); if (t && !WEAK.test(t)) q = t; }
@@ -252,6 +253,7 @@ function profileValue(k) {
     case 'website': return PROF.website || PROF.github || '';
     case 'city': return PROF.city || '';
     case 'state': return PROF.state || '';
+    case 'county': return PROF.county || (PROF.city === 'Santa Clara' ? 'Santa Clara' : '');
     case 'country': return PROF.country || 'United States';
     case 'location': return PROF.location || '';
     case 'company': return PROF.org || '';
@@ -263,6 +265,7 @@ function profilePrefs(k) {   // the same facts as menu answers
   if (k === 'country') return [PROF.country || 'United States', 'United States of America', 'USA', 'US', 'U.S.', 'United States (US)'];
   if (k === 'state') return [PROF.state || 'California', 'California', 'CA', 'California (CA)', 'CA - California', 'US-CA'];
   if (k === 'city') return [PROF.city || 'Santa Clara', 'Santa Clara'];
+  if (k === 'county') return [profileValue('county'), profileValue('county') + ' County'].filter(x => x && x !== ' County');
   if (k === 'phonecc') return ['United States (+1)', 'United States +1', 'United States', 'US (+1)', 'USA (+1)', '+1 (United States)', '+1 United States', 'US +1', '+1'];
   return null;
 }
@@ -279,6 +282,7 @@ const KEY_LABEL = [
   ['street', /^(street( address)?|address( line)? ?1|address line one|home address|mailing address|current address|residential address|address)$/],
   ['city', /^(city|town|city ?\/ ?town|city of residence|current city)$/],
   ['state', /^(state|province|state ?\/ ?province|state or province|region|state ?\/ ?region|state \/ province \/ region)$/],
+  ['county', /^county( of residence)?$/],
   ['zip', /^(zip|zip code|zipcode|postal code|post code|postcode|zip ?\/ ?postal code|postal ?\/ ?zip code|zip \/ postal)$/],
   ['country', /^(country|country of residence|country ?\/ ?region|current country|country \/ territory)$/],
   ['phonecc', /^(country( calling)? code|phone country( code)?|dial(ing)? code|country code \(phone\))$/],
@@ -347,7 +351,7 @@ function mask(texts, q) {   // options the applicant's rules never pick (apply.p
   return texts.map(t => {
     if (!t) return t;
     if (L.HEAR_Q.test(q) && L.HEAR_BAD.test(t)) return '';
-    if (LOC_Q.test(q) && /santa clara/i.test(t) && !/california|\bca\b|united states|\busa?\b/i.test(t)) return '';
+    if (LOC_Q.test(q) && /santa clara/i.test(t) && !/california|\bca\b|united states|\busa?\b/i.test(t) && !(/^santa clara$/i.test(t) && labelKey(q) === 'city')) return '';   // the bare name is right only in a plain "City" list
     if (RACE_LBL.test(q) && raceBad(t)) return '';
     if (CLEAR_LBL.test(q) && clearanceClaim(t)) return '';
     if (L.authBad ? L.authBad(t, q) : (AUTH_LBL.test(q) && sponsorClaim(t))) return '';   // 2026-12-18: core.js authBad also drops 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder' ... (U.S. citizen)
@@ -495,15 +499,17 @@ function comboBox(el) {   // the visible box around a combobox input (react-sele
   for (let i = 0; i < 5 && b.parentElement; i++) { b = b.parentElement; if (b.getBoundingClientRect().width >= 60) break; }
   return b;
 }
+const JOBVITE = /(^|\.)jobvite\.com$/.test(HOST);
+function jvFile(el) { return JOBVITE && /^file-input-\d+$/.test(el.id || '') ? (el.closest('#attachResume') || /-0$/.test(el.id) ? 'Resume' : 'Cover letter') : ''; }   // Jobvite: both file boxes stay hidden behind the "Select" and "Add Cover Letter" menus
 function collect(rs) {
   const out = [], seen = new Set();
   for (const el of qsa(FIELD_SEL, rs)) {
     if (seen.has(el)) continue; seen.add(el);
     const k = kindOf(el); if (!k) continue;
-    if (el.disabled || el.getAttribute('aria-disabled') === 'true' || offLimits(el)) continue;
+    if (el.disabled || el.getAttribute('aria-disabled') === 'true' || (offLimits(el) && !jvFile(el))) continue;
     if (k === 'text' && el.readOnly) continue;
     if (k === 'radio' || k === 'checkbox') { const lab = (el.labels && el.labels[0]) || el.closest('label'); if (!shown(el) && !(lab && shown(lab))) continue; }
-    else if (k === 'file') { if (!shown(el) && !shown(el.parentElement) && !(el.labels && [...el.labels].some(shown)) && !shown(el.closest('.form-group, [class*="upload" i], [class*="dropzone" i]'))) continue; }
+    else if (k === 'file') { if (!jvFile(el) && !shown(el) && !shown(el.parentElement) && !(el.labels && [...el.labels].some(shown)) && !shown(el.closest('.form-group, [class*="upload" i], [class*="dropzone" i]'))) continue; }
     else if (k === 'select') { if (!shown(el) && !(el.parentElement && shown(el.parentElement) && labelOf(el))) continue; }
     else if (k === 'combo') { if (!shown(el) && !shown(comboBox(el))) continue; }
     else if (k === 'toggle') { if (!shown(el)) continue; }
@@ -615,9 +621,18 @@ function fitText(q, v, max) {   // a field with a length limit: a shorter true a
   for (let i = 0; i < max && i < v.length; i++) if (/[.!?]/.test(v[i]) && (i + 1 === v.length || /\s/.test(v[i + 1]))) end = i;
   return end + 1 >= Math.min(60, max * 0.4) ? v.slice(0, end + 1).trim() : '';
 }
+function signatureBox(el, q) {   // a name typed as a signature (Oracle's last box "Full Name", "By typing my name below I am signing ..."): only the applicant signs
+  const l = clean(q).replace(/[*:]+$/, '').trim();
+  if (/^(e-?|electronic |digital |applicant('s)? |candidate('s)? |your )?signature\b/i.test(l)) return true;
+  if (!/^((type|enter) )?(your )?(legal )?(full )?(legal )?name\b.{0,40}$/i.test(l)) return false;
+  if (/(^|\.)oraclecloud\.com$/.test(HOST) && /full/i.test(l)) return true;
+  for (let p = el.parentElement, i = 0; p && i < 6; i++, p = p.parentElement) { const t = strip(p); if (t.length > 900) break; if (/\b(e-?)?signature\b|electronically sign|\bsigning\b|by typing (my|your) (full |legal )*name/i.test(t)) return true; }
+  return false;
+}
 async function doText(f, rep) {
   const el = f.el, q = f.q;
   if (clean(el.value)) return 'had';
+  if (signatureBox(el, q)) { rep.ask.push('Your signature: ' + q.slice(0, 70)); return 'left'; }
   const ph = clean(el.getAttribute('placeholder') || '');
   let v = DATE_PH.test(ph) ? dateFor(q, ph) : null;
   if (v == null) v = textAnswer(el, q, f.req, rep);
@@ -747,7 +762,13 @@ async function doCombo(f, rep) {
   const want = loc ? /santa clara.{0,40}(california|\bca\b|united states|usa)/i : null;
   const prefs = loc ? ['Santa Clara, California, United States', 'Santa Clara, CA, USA', 'Santa Clara, California', 'Santa Clara, CA'] : choicePrefs(el, q, rep);
   if (!prefs) return 'left';
-  const pickIn = texts => want ? texts.findIndex(t => t && want.test(t)) : bestIndex(texts, prefs);
+  if (/auto-?suggest/i.test(typeof el.className === 'string' ? el.className : '')) {   // Oracle's Address Line 1: the typed text is the answer, its list only helps
+    const v = k === 'street' ? profileValue('street') : (textAnswer(el, q, f.req, rep) || ''); if (!v) return 'left';
+    focusIt(el); setText(el, v, true); await sleep(500); L.leave(el, false); await sleep(300);
+    if (!clean(el.value)) return 'fail';
+    rep.filled.push([q, v.slice(0, 70)]); return 'filled';
+  }
+  const pickIn = texts => { if (!want) return bestIndex(texts, prefs); const n = texts.findIndex(t => t && want.test(t)); return n < 0 && k === 'city' ? texts.findIndex(t => /^santa clara$/i.test(t || '')) : n; };   // a plain city list beside State / ZIP boxes shows the name alone
   dbg('combo', q, prefs[0]);
   const before = optsBefore();
   let opts = await openList(el, before);
@@ -826,7 +847,7 @@ async function doChecks(g, rep) {
     if (NO_AI_CERT.test(both) || L.PERSONAL_CERT.test(both)) { rep.ask.push(t.slice(0, 90)); return 'left'; }
     if (/not a robot|i am (a )?human|captcha/i.test(both)) return 'left';
     if (TERMS_NEVER.test(both)) { if (g.req) rep.ask.push('Your decision (arbitration, a waiver or text messages): ' + t.slice(0, 70)); return 'left'; }
-    if (!g.req && /marketing|newsletter|future (job )?(opportunit|vacanc|roles?|positions?|openings?)|other (roles|positions|vacancies|openings|opportunities)|talent (community|pool|network)|keep me|stay in touch|text message|\bsms\b|job alerts|subscribe|promotional|similar (jobs|roles|positions)/i.test(both)) return 'left';
+    if (!g.req && /marketing|newsletter|future (job )?(opportunit|vacanc|roles?|positions?|openings?)|other (roles|positions|vacancies|openings|opportunities)|talent (community|pool|network)|keep me|stay in touch|text message|\bsms\b|job alerts|subscribe|promotional|similar (jobs|roles|positions)|visible (in|inside|on|to) linkedin|linkedin recruiter/i.test(both)) return 'left';
     if (/i understand.{0,100}((5|five) days?|fully on-?site|100% (in[- ]?office|on-?site)|every (week)?day in (the )?office)/i.test(both)) return 'left';
     if (officeAsk(both, rep)) return 'left';
     if (L.DISCLOSE.test(t) && !L.ACK.test(q)) return 'left';

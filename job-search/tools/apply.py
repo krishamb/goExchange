@@ -534,7 +534,7 @@ CHOICE_RULES=[
  (r"which state you (currently |primarily )?(reside|live)( in)?", ["California","CA"]),   # Invisible (Dec 3): "please confirm which State you currently reside in" - Santa Clara, CA
  (r"what state( or province)? do you (currently )?(live|reside) in", ["(US) California","California","CA","US-California","California (US)","United States - California"]),   # 2026-12-08 Instacart: options read "(US) California"; Santa Clara, CA
  (r"post-employment,? contractual or other restrictions|(contractual|post-employment) .{0,40}restrictions? .{0,60}prevent you from working", ["No","no"]),   # 2026-12-03 ConnectWise: the applicant has no non-compete / restrictive covenant (see the non-compete text rules)
- (r"minimum annual salary desired", ["250,000 to 260,000 USD","250,000 to 260,000 Usd","250,000 to 275,000 USD","250,000 USD+","250,000+ USD","$250,000+","240,000 to 250,000 USD","130,000 USD+","$130,000+","130,000+"]),   # 2026-12-15 Clear Street: the menu now has 10K buckets; the applicant's desired base is $250K (answers: desired salary 250000)
+ (r"minimum annual salary desired", ["250,000 to 260,000 USD","250,000 to 260,000 Usd","250,000 to 275,000 USD","250,000 USD+","250,000+ USD","$250,000+","240,000 to 250,000 USD","130,000 USD+","$130,000+","130,000+","__PAY__250000-325000"]),   # 2026-12-15 Clear Street: the menu now has 10K buckets; the applicant's desired base is $250K (answers: desired salary 250000)
  (r"to qualify for green card sponsorship", ["N/A","NA","Not applicable","Not Applicable"]),   # 2026-11-19 Prove: acknowledgement for sponsored hires; the applicant needs no sponsorship (was answered No)
  (r"in which languages (are you able to|can you|do you) (communicate|speak)", ["English"]),   # Boomi 2026-10-29: professional languages -> English only (never claim others)
  (r"would you like to opt out of (this|the) (ai |artificial intelligence )?(feature|tool|screening)", ["No", "No, I do not want to opt out", "I do not wish to opt out", "Do not opt out"]),   # MSK 2026-12-27: explicit opt-out question; applicant consents to AI screening, so No
@@ -676,7 +676,7 @@ CHOICE_RULES=[
  (r"experience designing scalable and maintainable systems", ["D. I have actively designed scalable systems or components used in production"]),   # Chief Architect / CTO
  (r"what level of experience do you have with ci/cd pipelines", ["D. Experience building, modifying, or optimizing CI/CD pipelines"]),   # CI/CD in his stack; led platform teams
  (r"how have you worked within agile/scrum teams", ["D. Actively contributed to sprint planning, retrospectives, and process improvements"]),   # engineering manager / CTO
- (r"ideal salary for your next role", ["$250,001 +","$250,001+","$250,000+","$225,001 - $250,000"]),   # Teladoc (Oct 16): inside the applicant's $200K-$300K IC / $220K-$350K leadership range
+ (r"ideal salary for your next role", ["$250,001 +","$250,001+","$250,000+","$225,001 - $250,000","__PAY__250000-325000"]),   # Teladoc (Oct 16): inside the applicant's $200K-$300K IC / $220K-$350K leadership range
  (r"current u\.?s\.? government security clearance status", ["Eligible but no active clearance","No active clearance","No clearance"]),   # Mattermost (Oct 16): US citizen who has never held a clearance - no active clearance claimed
  (r"(previously provided|currently providing|ever provided) (services|work) to .{0,60}as (a |an )?(contract|contractor|contingent)", ["No","no"]),   # Solventum (Oct 16): never a contractor there
  (r"^do you speak more than one language", ["Yes","yes"]),   # Clorox (Oct 16): English, Tamil and Hindi (see the 'other languages' rules)
@@ -737,7 +737,7 @@ CHOICE_RULES=[
  (r"do you have a ph\.?d|doctoral degree|doctorate", ["No","no"]),   # B.E. only
  (r"are you currently (directly )?employed (by|with|at) (?!hyperion)", ["No","no"]),   # Mazda (Oct 16): not employed by the hiring company (current employer is Hyperion AI)
  (r"proof of driving eligibility|driving eligibility", ["Yes","yes"]),   # same standing answer as the valid-driver's-license rule
- (r"^(what is your )?desired compensation\??\*?$", ["$200,000+","$200,000 +","$150,000+","$150,000 +","Negotiable"]),   # Protiviti (Oct 16) buckets top out at $150,000+; standing range $200K-$350K
+ (r"^(what is your )?desired compensation\??\*?$", ["$200,000+","$200,000 +","$150,000+","$150,000 +","Negotiable","__PAY__250000-325000"]),   # Protiviti (Oct 16) buckets top out at $150,000+; standing range $200K-$350K
  (r"(can|will) you (be able to )?provide (proof|verification) of (your )?ident(ity|ify)\b.{0,30}(upon|at|on) hire", ["Yes","yes"]),   # Visa (Oct 16): I-9 identity documents at hire; no ID number is entered
  (r"(can|will|could) you (be able to )?(provide|furnish|show) (proof|verification|documentation) of (your )?(e\w{0,2}ligib\w*|employment eligibility|work authori[sz]ation|(legal )?right to work)", ["Yes","yes"]),   # Clearwater Analytics (Nov 3): 'If hired, can you provide proof of eiligibility?' (sic) - US citizen, I-9 documents at hire
  (r"which best describes the scope of your (current or most recent|current|most recent) role", ["I shape technical strategy across my company or industry, well beyond my own team and department.","shape technical strategy across my company","set technical direction for larger initiatives"]),   # 2026-11-18 Netlify: CTO of Hyperion AI (company-wide technical strategy); Chief Architect at Yahoo Finance over 75+ engineers
@@ -768,7 +768,7 @@ CHOICE_RULES=[
  (r"^if you worked for .{1,40}, was it as an associate", ["I have never worked","Never","N/A","Not applicable"]),   # Nationwide (Oct 16)
  (r"recruiting operations to support the primary language", ["Fluent","Native","Advanced"]),   # Cardinal Health (Oct 16): English
  (r"centers of medicare (&|and) medicaid services.{0,300}(on-?site|vaccinat)", ["I will only work from home and will not be required","Not applicable"]),   # Ensemble (Oct 16): remote role
- (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K"]),   # Alteryx buckets: 2026-12-21 the $250K-$300K bracket first (applicant range $250K-$325K)
+ (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K","__PAY__250000-325000"]),   # Alteryx buckets: 2026-12-21 the $250K-$300K bracket first (applicant range $250K-$325K)
  (r"based out of the scout motors headquarters in charlotte", ["I do not live within 60 miles and CANNOT relocate","I do not live within 60 miles and cannot relocate"]),
  (r"based out of the scout motors location in san ramon", ["I live within 60 miles of the San Ramon"]),   # Santa Clara is ~40 miles from San Ramon
 
@@ -814,7 +814,7 @@ CHOICE_RULES=[
  (r"years of experience .{0,60}(formal )?people management|years .{0,40}direct reports", ["5+","10+","5+ years","10+ years","More than 5 years"]),   # Huron 2026-10-16: CTO / engineering leadership
  (r"years of experience .{0,40}designing solutions on microsoft azure", ["1","1 year","1-2","1-2 years"]),   # resume lists Azure among skills; no Azure-specific track record (conservative)
  (r"export control (laws|regulations).{0,60}(select|indicate) your (status|citizenship)|select your (status|citizenship status) from (one of )?the following", ["Citizen of the U.S.","U.S. Citizen","US Citizen","Citizen of the United States","United States citizen"]),   # Seekr 2026-10-16: US citizen
- (r"^what is your desired annual compensation\??\*?$", ["$250,000 - $325,000","$250,001+","$250,001 +","$250,000+","$250,000 +","Yes"]),   # 2026-12-19 Raymond James: "$220,000" (an old floor) picked the "$210,001 - $220,000" bucket; a menu without a $250K+ option is left for the applicant   # eClinical 2026-10-16: the form offers only Yes/No here
+ (r"^what is your desired annual compensation\??\*?$", ["$250,000 - $325,000","$250,001+","$250,001 +","$250,000+","$250,000 +","Yes","__PAY__250000-325000"]),   # 2026-12-19 Raymond James: "$220,000" (an old floor) picked the "$210,001 - $220,000" bucket; a menu without a $250K+ option is left for the applicant   # eClinical 2026-10-16: the form offers only Yes/No here
  (r"currently based in any of (these|the following) countries|which of (these|the following) countries are you (currently )?based in", ["United States","United States of America","USA","US"]),   # Vercel 2026-10-16
  (r"base salary for this role is \$?(\d{3}),\d{3}\s*[-–]\s*\$?(2\d\d|3\d\d),\d{3}.{0,40}(align|match|meet)", ["Yes","yes"]),   # posted band reaches the applicant's $200K+ IC range
  (NO_EXP_DOMAIN.pattern, ["0 - 1 year","0-1 year","0-1 years","0 – 1 year","Less than 1 year","< 1 year","None","0"]),   # 10-15 Guardant: no diagnostic / medical-device / pharma years on his record (truthful lowest band)
@@ -853,7 +853,7 @@ CHOICE_RULES=[
  (r"^if yes, please select the company below", ["N/A - None of the below","N/A","None of the above","Not Applicable"]),   # 10-15 Seneca Holdings follow-up   # 10-15 BigCommerce (U.S. citizen; queued roles are U.S.)
  (r"^have you represented yourself and your experience truthfully", ["Yes","yes"]),   # 10-15 Velir (answers come from his resume and standing answers)
  (r"^are you a bot\??\*?$", ["__ASK__"]),   # 10-15 Velir: an AI agent fills these forms, so the applicant answers this himself (never the filler)
- (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K"]),   # Alteryx $50K brackets: 2026-12-21 $250K-$300K first (applicant range $250K-$325K)
+ (r"annual base salary expectation in usd", ["$250K – $300K","$250K - $300K","$250K-$300K","$300K+","$200K – $250K","__PAY__250000-325000"]),   # Alteryx $50K brackets: 2026-12-21 $250K-$300K first (applicant range $250K-$325K)
  (r"hold (legal )?permanent resident status in a country outside the (us|u\.s\.|united states)", ["No","no"]),   # 10-15 Analog Devices export-control question (U.S. citizen; no foreign residency on record)
  (r"commitments to another organi[sz]ation that (might|may|could|would) affect your employment", ["No","no"]),   # 10-15 Analog Devices (no non-compete or other binding commitment)   # 10-15 Samsung Research America: CCPA notice; he is a California resident   # 10-15 Graphcore: the name entered is his full name as on the resume
  (r"which of our offices would you prefer to work from|which (office|location) would you prefer to work (from|in|out of)", ["Milpitas, California","San Francisco","Palo Alto","Mountain View","Sunnyvale","San Jose","Santa Clara","Remote","New York"]),   # 10-15 Graphcore: lives in Santa Clara (Bay Area office first)
@@ -871,7 +871,7 @@ CHOICE_RULES=[
  (r"hands-on experience with data warehousing and lakehouse architecture", ["I have designed and implemented these at enterprise scale"]),   # SupplyHouse 2026-10-29: 10+ yrs data engineering, Spark/Databricks data platforms
  (r"experience with data governance and security architecture", ["I have designed and owned governance/security frameworks"]),   # SupplyHouse 2026-10-29: owned security/compliance design for regulated systems (CTO, Hyperion AI)
  (r"owned and built systems that make agent-authored changes safe at scale", ["Yes"]),   # Antora 2026-10-29: evaluation gates and replay tests on every AI-written change (Hyperion AI)
- (r"expected compensation range (for|of) (this|the) (position|role)", ["$250,000 - $259,999","$240,000 - $249,999","$230,000 - $239,999","$220,000 - $229,999","$250,000+","$200,000+","$200,000 +","$200,000 and above"]),   # Dutchie 2026-10-29: $10K bands; a mid band inside the applicant's $220K-$350K range
+ (r"expected compensation range (for|of) (this|the) (position|role)", ["$250,000 - $259,999","$240,000 - $249,999","$230,000 - $239,999","$220,000 - $229,999","$250,000+","$200,000+","$200,000 +","$200,000 and above","__PAY__250000-325000"]),   # Dutchie 2026-10-29: $10K bands; a mid band inside the applicant's $220K-$350K range
  (r"salary range you.?re targeting|targeting for your next opportunity|salary range (are you|you are) targeting", ["__PAY__250000-325000","$300,001","$250,001 - $300,000","$250,000+","$250,000 +","$240,001 - $260,000","$240,001","$220,001 - $240,000","$220,001","$200,001 - $220,000"]),   # Torc 2026-10-30: $250,000+ top bucket; highest band inside his $220K-$350K range (OnBoard tops out at $220,001-$240,000)
  (r"paid (work )?trial|mutual trial", ["Yes","yes"]),   # applicant 2026-10-12: willing to do a paid trial
  (r"experience in the credit industry|credit industry experience", ["Yes","yes"]),   # applicant 2026-10-12: 10+ years
@@ -895,7 +895,7 @@ CHOICE_RULES=[
  (r"professional english fluency|english fluency|speak, write,? and read english", ["Yes","yes","Fluent","Native"]),   # 10-15 Kaseya
  (r"provide documentation (reflecting|of|verifying|for) (the )?(education|employment)", ["Yes","yes"]),   # 10-15 Justworks
  (r"(ethnicity|race).{0,160}how would you describe yourself", ["I don't wish to answer","I don’t wish to answer","I do not wish to answer","Decline to self-identify","Prefer not to say"]),   # 10-15 Justworks lists only Asian sub-groups (East / South / Southeast); the applicant's answer is "Asian", so no sub-group is guessed
- (r"^(?!.*\b(aligned?|within|in line|comfortable|okay|ok|acceptable|fits?|meet)\b).*compensation expectations?", ["$250,000 – $260,000","$250,000 - $260,000","$250,000 –","$250,000","$240,000 – $250,000","$220,000 – $230,000","$220,000 - $230,000","$230,000 - $260,000","$230,000 – $260,000","$200,000+","$200,000 and above"]),   # 10-15 Alarm.com; GLG (Oct 16) $230K-$260K band $10K brackets (applicant $220K-$350K: a mid-range band)
+ (r"^(?!.*\b(aligned?|within|in line|comfortable|okay|ok|acceptable|fits?|meet)\b).*compensation expectations?", ["$250,000 – $260,000","$250,000 - $260,000","$250,000 –","$250,000","$240,000 – $250,000","$220,000 – $230,000","$220,000 - $230,000","$230,000 - $260,000","$230,000 – $260,000","$200,000+","$200,000 and above","__PAY__250000-325000"]),   # 10-15 Alarm.com; GLG (Oct 16) $230K-$260K band $10K brackets (applicant $220K-$350K: a mid-range band)
  (r"(role|job) (category|family|function) (most closely )?(matches|describes|fits) your (current|most recent|recent|current or (most )?recent) (position|role|job)", ["Software Engineering & Development","Software Engineering","Engineering","Artificial Intelligence & Machine Learning"]),   # 10-15 Kaseya (CTO / principal architect: software engineering)
  (r"accept responsibility for (continued|maintaining|ongoing|continuing) work (eligibility|authori[sz]ation)", ["Yes","yes"]),   # 10-14 J.D. Power (U.S. citizen)
  (r"(directly )?owned a production (data|ml|ai|analytics)? ?(system|pipeline|platform)", ["Yes — I was directly accountable for production reliability","Yes - I was directly accountable","Yes"]),   # 10-14 TGH: resume (Yahoo Finance market-data platform, Hyperion AI data services)
@@ -916,7 +916,7 @@ CHOICE_RULES=[
  (r"comply with federal law to provide proof of (your )?(ability|eligibility)", ["Yes","yes"]),
  (r"how many years of (work |professional |relevant )?experience do you have (related|relevant) to this (position|role|job)", ["More than 5 years","More than 10 years","10+ years","5+ years","Over 5 years"]),   # Mayo: 20+ years in software / data platforms
  (r"indicate which, if any, where you are a citizen|citizen of any of the following (countries|nations)", ["None of these","None of the above","None"]),   # embargoed-country list (Cuba, Syria, North Korea, Iran, Sudan): applicant is a US citizen
- (r"desired total cash compensation", ["250,000 to 300,000","$250,000 - $300,000","250,000 - 300,000"]),   # bands: inside both stated ranges ($220-350K leadership, $200-300K IC)
+ (r"desired total cash compensation", ["250,000 to 300,000","$250,000 - $300,000","250,000 - 300,000","__PAY__250000-325000"]),   # bands: inside both stated ranges ($220-350K leadership, $200-300K IC)
  (r"work permit is required for applicants under (age )?18", ["Not Applicable - I am not under 18 years of age or I have already graduated high school","Not Applicable","N/A"]),   # Stanford: an adult applicant
  (r"(like|want|wish) to be considered for (other|alternative|alternate|additional|similar|future) (positions|roles|opportunities|openings)|consider(ed)? (me|you) for (other|alternative|similar) (positions|roles)", ["Yes","yes"]),   # Coca-Cola 2026-10-16: alternative positions -> Yes
  (r"(citizen|national|resident)s?,? (national |or |and )*(or )?(resident )?of any of the following (countries|countries/regions|regions).{0,200}(iran|cuba|north korea|syria|crimea)|export control.{0,200}(iran|cuba|north korea|syria)", ["No","no","None of these","None of the above"]),   # applicant is a US citizen (Workday 2026-10-16)
@@ -1041,9 +1041,9 @@ CHOICE_RULES=[
  (r"how would you like to receive communications\??$", ["Text Opt-Out","Email"]),   # email only (no SMS opt-in)
  (r"do you have the required education for this position", ["Yes","yes"]),   # B.E. Computer Science and Engineering
  (r"authori[sz]e .{0,40}to communicate with me via text|do not wish to receive text messages about this application", ["No","I do not want to be contacted by text message."]),   # email only, as for Nuveen (no SMS opt-in)
- (r"base pay expectation for this position", ["$220,000 - $240,000","$200,000 - $220,000"]),   # inside both stated ranges ($220-350K leadership, $200-300K IC)
- (r"minimum acceptable base salary", ["$175,000 +","$175,000+","$175,000 and above"]),   # floor is $200K: the top band
- (r"what is your base salary requirement", ["$191,000 - $200,000","$201,000 - $210,000"]),   # IC floor $200K (AudioEye bands)
+ (r"base pay expectation for this position", ["$220,000 - $240,000","$200,000 - $220,000","__PAY__250000-325000"]),   # inside both stated ranges ($220-350K leadership, $200-300K IC)
+ (r"minimum acceptable base salary", ["$175,000 +","$175,000+","$175,000 and above","__PAY__250000-325000"]),   # floor is $200K: the top band
+ (r"what is your base salary requirement", ["$191,000 - $200,000","$201,000 - $210,000","__PAY__250000-325000"]),   # IC floor $200K (AudioEye bands)
  (r"if you worked for nationwide, was it as", ["N/A","Not applicable","I have not worked for Nationwide","None of the above"]),   # never worked there
  (r"which (us )?state or province do you (currently )?live in|which state do you (currently )?(live|reside) in", ["(US) California","California","CA"]),   # Santa Clara, CA
  (r"meet the minimum (education|qualifications?)( and (years of )?experience)? required", ["Yes","yes"]),   # B.E. Computer Science + 25 years (Chamberlain Staff Engineer)
@@ -1142,7 +1142,7 @@ CHOICE_RULES=[
  (r"(posted|listed|stated|advertised) (base )?(salary|pay|compensation)( range)? .{0,30}align|align\w* with your (salary|compensation|pay) (requirements|expectations)", ["Yes","yes"]),
  (r"interested in (regular )?full[- ]time or part[- ]time|(full[- ]time|part[- ]time),? (contract|temporary)|type of employment (are you|you are) (interested|seeking|looking)", ["Regular Full-Time","Regular Full Time","Full-Time Regular","Full-Time","Full time","Regular","Permanent"]),
  (r"work (environment|model|arrangement)\(?s?\)? .{0,40}(open to|interested in|prefer)|which work (models?|arrangements?) .{0,30}open", ["100% Remote","Remote","Fully Remote","Hybrid (Combination of Office/Remote)","Hybrid"]),   # remote US anywhere; hybrid in the Bay Area / NYC
- (r"minimum (annual |base )*salary|salary desired|desired (minimum )?(annual )?salary \(in usd\)", ["300,000 to 350,000 USD","275,000 to 350,000 USD","300,000 - 350,000","$300,000 - $350,000","250,000 to 260,000 USD","250,000 to 275,000 USD","250,000 - 260,000","250,000-260,000","$250,000 - $260,000","$250,000+","250,000+ USD","250,000+","240,000 to 250,000 USD","Over $250,000","More than $250,000","220,000 to 240,000 USD","220,000 to 250,000 USD","$220,000 - $250,000","220,000 - 250,000","$220,000+","220,000+","$225,000","$220,000","200,000 to 250,000 USD","$200,000 - $250,000","200,000 - 250,000"]),
+ (r"minimum (annual |base )*salary|salary desired|desired (minimum )?(annual )?salary \(in usd\)", ["300,000 to 350,000 USD","275,000 to 350,000 USD","300,000 - 350,000","$300,000 - $350,000","250,000 to 260,000 USD","250,000 to 275,000 USD","250,000 - 260,000","250,000-260,000","$250,000 - $260,000","$250,000+","250,000+ USD","250,000+","240,000 to 250,000 USD","Over $250,000","More than $250,000","220,000 to 240,000 USD","220,000 to 250,000 USD","$220,000 - $250,000","220,000 - 250,000","$220,000+","220,000+","$225,000","$220,000","200,000 to 250,000 USD","$200,000 - $250,000","200,000 - 250,000","__PAY__250000-325000"]),
  (r"area of emphasis .{0,40}(best )?match", ["Datastore Systems Profile","Systems","Architecture","Platform"]),   # Beacon: leads design across the platform
  (r"are you a referral of (a |an )?(current |existing |potential )?(senior commercial person|scp\b|government official|senior government|merchant|third party|client|customer)", ["No","no"]),   # not referred by anyone
  (r"(engaged|involved|participat\w*) in any (outside|additional|other) (employment|activit|business)|outside (employment|activit\w*|business\w*) .{0,60}(continue|maintain|keep) .{0,30}(if|once|after) (you are )?hired", ["No","no"]),   # consistent with the outside-activities text answer ("None")
@@ -1781,7 +1781,13 @@ _A_STARTUPX=("I co-founded two companies: Motocho (2021-2022), where I built a s
 _Q_FIRED=r"^(?!.*\b(?:military|armed forces|national guard|reserves)\b).*?\b(?:have you|were you|did you)\b[^?]{0,40}\b(?:been |ever )?(?:fired|terminated|dismissed|discharged|let go|asked to (?:resign|leave)|involuntarily (?:terminated|separated))\b(?![^?]{0,30}(?:employees?|staff|someone|reports))"
 _Q_VALUES=r"\b(?:which|what|one|any|some) of (?:our |these |those |the |the following )?(?:\w+ )?(?:core |company |corporate |cultural )?values\b|\b(?:core|company|our|these) values?\b.{0,120}\b(?:speaks?|resonat\w*|relate|stands? out|identify|embod\w*|lived?|connect\w*|most to you)\b"   # which of the employer's values speaks to him is the applicant's own choice (2026-12-29: "elaborate on one of values that speaks most to you" got a leadership paragraph that names none)
 _Q_EXT=r"^(your |work |office |home |mobile |business |cell |primary )?(phone|telephone|tel\.?|contact)? ?(number)? ?(ext\b\.?|extension)( (number|no\.?|#|code))?\s*(\(.{0,40}\))?\s*[*:]?\s*$"   # 2026-12-29: a phone extension box got the whole phone number from the phone rule; there is none, so it stays empty
+# 2026-12-29 (Oracle Recruiting forms): the follow-up to "How did you hear?", where the degree is from, bars by a regulator
+_Q_SOCIAL=r"^\W*if (you (selected|chose|answered|picked) )?.{0,3}social media.{0,40}\b(which|what|specify|name)\b.{0,30}$|^\W*(please )?(specify |select |indicate |choose |if .{0,40}, )?(which|what|the|name of (the )?)\s*(social (media|network(ing)?)|online job board|job ?board|job site|job search (site|engine))( platform| site| channel| website| outlet| network)?s?( (did you|was it|have you|you) .{0,60})?\W*$"
+_Q_SCHOOL=r"^(?!.*(high school|secondary|diploma))(?:\W*(please )?(where|from (which|what)|(which|what) (school|university|college|institution|educational institution))\b.{0,60}\b(obtain|receiv|earn|attend|complet|graduat)\w*\b.{0,60}(degree|education|\?|$)|^\W*(name of )?(the )?(school|university|college|institution)( name| attended| or university)?\W*$)"
+_Q_BARRED=r"^\W*(have|are|were) you\b(?!.*(licen[cs]e|school|colleg|universit)).{0,60}\b(suspended|barred|debarred|disbarred|enjoined|censured)\b.{0,160}\b(sec|finra|pcaob|nfa|cftc|accounting oversight|securities|issuer|broker|dealer|exchange|regulat\w*|commission)\b"
 FRONT_TEXT=[
+ (_Q_SOCIAL, "LinkedIn"),
+ (_Q_SCHOOL, "University of Madras"),
  (r"^\W*(total |overall |relevant |work |professional )*(years of )?experience\W*(\(?in )?\(?(years|yrs)\)?\W*$", "25"),   # Zoho's standard field "Experience in Years"
  (_Q_EXT, ""),
  (_Q_VALUES, ""),
@@ -1834,6 +1840,10 @@ _Q_OFFICE5=(r"^(?!.*\b(?:3|4|three|four)\s*(?:-|\u2013|\u2014|to|or)\s*(?:5|five
  r"(?=.*\b(?:on[- ]?site|in[- ]?office|in[- ]?person|office|headquarters|hq)\b)"
  r".*(?:\b(?:5|five)\s*(?:full\s*)?(?:days?|x)\b|\bmon(?:day)?s?\s*(?:-|\u2013|\u2014|to|through|thru)\s*fri(?:day)?s?\b|\b(?:every|each) (?:week|work|working |business )day\b)")
 FRONT_CHOICE=[
+ (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
+ (_Q_SCHOOL, ["University of Madras","Madras University","Other","Other - Not Listed","Other (not listed)","Not Listed","School Not Listed","Other University","Other School"]),
+ (_Q_BARRED, ["No","no"]),
+ (r"^\W*(what (is|are) |please (select|indicate|enter|state|provide) )?(your )?minimum (acceptable |annual |base |total |required |desired |expected )*(salary|compensation|pay)( requirement| expectation| range)?s?\W*$", ["__PAY__250000-325000"]),
  (_Q_FIRED, ["__ASK__"]),
  (_Q_OFFICE5, ["__ASK__"]),
  (r"^\W*(salary |preferred )?currency\W*$", ["USD","US Dollar","US Dollars","United States Dollar","USD ($)","$"]),   # Zoho: a menu beside the salary box
