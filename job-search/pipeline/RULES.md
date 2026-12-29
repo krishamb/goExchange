@@ -2600,3 +2600,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     The last box "Full Name" is the e-signature: never filled, by any bot or by the filler; the same for a name box inside a block that speaks of a signature.
   * Jobvite: resume and cover letter go into its two hidden file boxes; the optional "visible inside LinkedIn Recruiter" box stays unticked.
   * All bots: pay-band rules end with a match by number (__PAY__250000-325000); bars or suspensions by a financial regulator -> No; "minimum salary requirement" lists by number.
+- 2026-12-29 18:10Z boards of companies that raised money: `pipeline/siteboards.py <companies.json> <out.json> [threads]` reads only the companies' own websites (home page and the page behind
+  their own Careers link, robots.txt respected) and notes the Ashby / Lever / Greenhouse / Gem ... boards they link to. Sources of company names with websites: aifunding.me
+  (`/api/v1/companies`, 1,652 AI companies; `/api/v1/rounds?from=&to=`), funding.alleywatch.com (funded New York companies by month, website on each company page; closes only /admin and
+  /api/), growjo.com (city lists; the industry pages time out), api.llama.fi/protocols (crypto projects; /raises needs payment). query.wikidata.org closes /sparql: not used.
+  First pass: ~1,300 companies, 38 new boards, no fresh posting that fits. Repeat monthly for new rounds only.
