@@ -2688,3 +2688,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   no employer link), but a VP of Engineering role stood there within hours of its publication. Use it for leads and as a check of coverage. partech.com: Cloudflare block, don't retry.
 - 2026-12-29 21:35Z Don't edit `run_daily.sh`, `run_hourly.sh` or `gh_round.sh` while one of them is running: bash reads a script by position, so a changed file makes it run
   half lines ("itles.py: command not found"). `et_match.py [days]` (after execthread.py and remexec.py) names the employers behind hidden listings by their titles.
+- 2026-12-29 22:48Z (own finding while testing what the filler would answer on an executive form): two groups of answers were wrong.
+  * Years of leading / managing: "How many years of leadership experience" was answered 25 in a text box and left blank in a menu; "15+ years of leadership responsibility"
+    stayed blank. Now by the dates in the resumes: leading teams 20 (team lead since 2006), managing people 15 (since 2011), managing managers 3, Director level and above 5.
+    "Do you have N+ years of ..." is Yes up to that number and left to the applicant above it.
+  * "Do you have experience in <industry / business function>" was always Yes. For fields that are in neither resume (contact center, clinical trials, insurance, retail, energy,
+    P&L, M&A, sales, budgets, FedRAMP ...) and for "N+ years" of healthcare or product management the question now stays with the applicant (__ASK__), in the bots and in the
+    filler. Unchanged: Yes to technical questions (applicant 2026-10-08) and Yes to healthcare experience without a number (applicant 2026-09-30).
+  Test: $SC/filler/edge.py (42 questions); 990 saved real questions: 4 answers changed, all as intended. Filler 2026.12.29.13.

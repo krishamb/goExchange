@@ -1660,8 +1660,10 @@ TEXT_RULES[:0]=WORKAUTH_TEXT; CHOICE_RULES[:0]=WORKAUTH_CHOICE
 # and "__PAY__low-high" the pay band that shares most with the range (band_index; ashby_fill/core.js bandIndex is the same).
 _YQ=r"^(?!.*\b\d+ ?\+? ?(?:or more |plus )?-?(?:years?|yrs?)\b)(?!.*\b(?:describe|explain|tell|share|detail|elaborate|list|salary|(?:which|what) (?:roles?|disciplines?|companies|fields?|areas?))\b)(?!.*\b(?:ai|a\.i\.|ml|llms?|machine learning|genai|generative|agentic|agents?|nlp|deep learning|rag|director|executive|c-suite|c-level|vp)\b)(?=.*\b(?:years?|yrs?|yoe)\b)(?=.*\b(?:how many|how much|number of|total|experience|yoe)\b)"
 YEARS_OF=[
- (r"\b(?:product|project|program|programme|account|risk|property|change|case|wealth|asset|supply chain|data|cloud|database) manag\w*|\bproduct own\w*", None),
- (r"\b(?:manag(?:e|er|ing|ement)|leadership|leading|led|managed|supervis\w+)\b.{0,50}\b(?:people|persons?|teams?|engineers?|engineering|staff|personnel|organi[sz]ations?|employees|developers|managers|others|reports)\b|\b(?:people|team|engineering|technical|staff) (?:manag\w+|leadership|lead)\b", 10),   # applicant: 10+ years leading engineers
+ (r"\b(?:product|project|program|programme|account|risk|property|change|case|wealth|asset|supply chain|data|cloud|database|sales|marketing|customer|operations|finance|clinical|security|design|nursing|retail) (?:manag\w*|leadership)|\bproduct own\w*|\bmanag(?:e|ing|ed) (?:\w+ ){0,2}(?:projects?|programs?|products?|accounts?|budgets?|vendors?|contractors?)\b", None),
+ (r"\bmanag\w* (?:of )?(?:other |people |engineering )?(?:managers|leaders)\b|\bmanagers?[- ]of[- ]managers?\b|\bsecond[- ]line\b|\bsenior managers\b", 3),   # JPMorgan 2014-2016 (manager of managers), Yahoo Finance 2022-2023 (directed senior managers)
+ (r"\b(?:manag(?:e|er|ing|ement|ed)|supervis\w+)\b.{0,50}\b(?:people|persons?|teams?|engineers?|engineering|staff|personnel|organi[sz]ations?|employees|developers|others|reports)\b|\b(?:people|team|engineering|technical|staff|line|personnel) manag\w+\b|\bmanagement experience\b|\bdirect reports\b", 15),   # managing teams since Barclays 2011 (resume: managed offshore engineering teams), then 12, 50+, 75+ people
+ (r"\bleadership\b|\b(?:leading|led|lead)\b.{0,50}\b(?:people|persons?|teams?|engineers?|engineering|staff|organi[sz]ations?|developers|others)\b|\b(?:people|team|engineering|technical|tech) lead\b", 20),   # Team Lead since Hold Brothers 2006
  (r"(?<![a-z0-9])(?:c\+\+|cpp)(?![a-z0-9])", 20),   # 2006 to 2026
  (r"(?<![a-z0-9])c ?#|\.net\b|\bdot ?net\b|\bc-?sharp\b", 10),   # applicant 2026-09-30: C# and .NET are his stack, 10+ years
  (r"\bpython\b", 12),   # Bank of America Merrill Lynch 2013 to 2026
@@ -1841,6 +1843,28 @@ _Q_MINYEARS=(r"^(?!.*\b(?:electrical|mechanical|civil|chemical|sales|security|da
 _Q_OFFICE5=(r"^(?!.*\b(?:3|4|three|four)\s*(?:-|\u2013|\u2014|to|or)\s*(?:5|five)\b)(?!.*open to working (?:5|five) days onsite in one of our)(?!.*\b(?:remote|remotely|hybrid)\b)"
  r"(?=.*\b(?:on[- ]?site|in[- ]?office|in[- ]?person|office|headquarters|hq)\b)"
  r".*(?:\b(?:5|five)\s*(?:full\s*)?(?:days?|x)\b|\bmon(?:day)?s?\s*(?:-|\u2013|\u2014|to|through|thru)\s*fri(?:day)?s?\b|\b(?:every|each) (?:week|work|working |business )day\b)")
+# 2026-12-29: "Do you have 15+ years of healthcare experience?", "... 7 years of product management experience?", "... experience in a contact center?" were all answered Yes by the
+# general "Do you have ... experience" rule. Yes stays for technical questions (applicant 2026-10-08) and for healthcare without a number (applicant 2026-09-30); a number of years of
+# leading or managing is compared with the dates in the resumes; an industry or a business function that is in neither resume is left to the applicant.
+_NW={1:"one",2:"two",3:"three",4:"four",5:"five",6:"six",7:"seven",8:"eight",9:"nine",10:"ten",11:"eleven",12:"twelve",13:"thirteen",14:"fourteen",15:"fifteen",16:"sixteen",17:"seventeen",18:"eighteen",19:"nineteen",20:"twenty",25:"twenty[- ]five",30:"thirty"}
+_YT_TAIL=r"\W{0,3}(?:\d{1,2}\W{0,3})?(?:or more|or greater|or above|plus)?[\s-]*(?:full |consecutive )?(?:years?|yrs?)\b"
+def _yt(n): return r"\b(?:"+"|".join([str(i) for i in range(n,0,-1)]+[_NW[i] for i in sorted(_NW,reverse=True) if i<=n])+r")\b"+_YT_TAIL   # "10+ years", "fifteen (15) years", up to n
+_YT=(r"^(?!.*\b(?:describe|explain|tell|share|detail|elaborate|list|briefly|years? of age|years? old|(?:last|past|previous|within|next|every)\b.{0,16}\byears?)\b)(?=.*\b(?:do you|have you|are you|can you|you have|you possess|you bring|minimum|at least)\b)"
+ r"(?=.*\b(?:experience|leading|led|leadership|managing|managed|management|background|working|worked|responsib\w*)\b)")
+_BIZ=(r"(?:contact[- ]cent(?:er|re)s?|call[- ]cent(?:er|re)s?|emergency (?:monitoring|response|dispatch)|clinical (?:trials?|research|operations|development)|pharma\w*|bio-?tech\w*|life[- ]sciences?|medical devices?|(?:medical|clinical|molecular|in[- ]vitro) diagnostics|diagnostics (?:industry|compan\w*|space|sector)|restaurants?|hospitality|hotels?"
+ r"|airlines?|insurance|insur-?tech|claims(?![- ]based| (?:transform\w*|mapping|provider))|underwriting|retail(?:ers?|ing)?(?! bank)|e-?commerce|real[- ]estate|prop-?tech|legal[- ]tech\w*|law firms?|legal (?:industry|services|sector|domain|operations)|ed-?tech|higher ed\w*|k-?12|education (?:industry|sector|space|technology)"
+ r"|(?:in|within) (?:the )?education|governments?|public[- ]sector|state and local|non-?profits?|automotive|aerospace|defen[cs]e(?![- ]in[- ]depth)|energy (?:industry|sector|space|efficiency|markets?|trading)|(?:in|within) (?:the )?(?:energy|utilities)|(?:electric|public|water|power|gas) utilit(?:y|ies)|utilities (?:industry|sector|space|compan\w*)|oil (?:and|&) gas|manufacturing|construction(?! of)|telecom\w*"
+ r"|logistics|supply[- ]chain|transportation|trucking|freight|video games?|gaming|ad-?tech|advertising|marketing|hr[- ]?tech|payroll|human resources|accounting|bookkeeping|taxation|tax (?:industry|software|products?|domain)|agricultur\w*|sales\b(?! ?force)|selling"
+ r"|business development|account management|customer success|p ?(?:&|and) ?l|profit and loss|m ?& ?a|mergers?|(?<!data )(?<!customer )(?<!user )acquisitions?|board of directors|(?<!latency )(?<!error )(?<!token )(?<!execution )(?<!memory )(?<!performance )budgets?"
+ r"|fedramp|hitrust|cmmc|gxp|21 cfr|fund-?rais\w*|venture capital|hvac|mechanical|electrical engineering|event planning|community management)")
+_YT_BIZ=_YT+r"(?=.*(?:"+_yt(30)+r".{0,120}?\b"+_BIZ+r"(?!\w)|\b"+_BIZ+r"(?!\w).{0,60}?"+_yt(30)+r"))"
+_YT_HEALTH=_YT+r"(?=.*(?:"+_yt(30)+r".{0,120}?\b(?:health ?care|health[- ]?tech|medical|hospital|clinical)\b))"
+_Q_BIZX=(r"^(?!.*\b(?:describe|explain|tell|share|detail|elaborate|list|briefly|clearance|officials?|cross[- ]?functional\w*|collaborat\w*|partner(?:ed|ing) with|stakeholders?)\b)(?=.*\b(?:do you (?:have|possess|bring)|have you (?:had|gained|got)|are you experienced)\b)"
+ r"(?=.*(?:\b(?:experienced?|expertise|background(?! (?:check|screen)))\b.{0,60}?\b"+_BIZ+r"(?!\w)|\b"+_BIZ+r"(?!\w)(?:[ -][\w/&-]+){0,3}[ -](?:experience|expertise|background)\b))")
+_EXEC=r"\b(?:executive|c-?suite|c-?level|cxo|director|vp|vice president|cto|cio|chief)\b"
+def _yt_subject(rx,n): return [(_YT+r"(?=.*(?:"+_yt(n)+r".{0,120}?(?:"+rx+r")|(?:"+rx+r").{0,60}?"+_yt(n)+r"))",["Yes","yes","Y","__YEARS__%d"%n]),(_YT+r"(?=.*(?:"+_yt(30)+r".{0,120}?(?:"+rx+r")|(?:"+rx+r").{0,60}?"+_yt(30)+r"))",["__ASK__"])]
+_YRX={n:rx for rx,n in YEARS_OF[1:4]}   # managing managers 3, managing people 15, leading 20
+YEARS_MIN=[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?(?:"+YEARS_OF[0][0]+r"))",["__ASK__"]),(_YT_BIZ,["__ASK__"]),(_YT_HEALTH,["__ASK__"])]+_yt_subject(_EXEC,5)+_yt_subject(_YRX[3],3)+_yt_subject(_YRX[15],15)+_yt_subject(_YRX[20],20)+[(_Q_BIZX,["__ASK__"])]
 FRONT_CHOICE=[
  (_Q_MOVEOUT, ["__ASK__"]),
  (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
@@ -1853,6 +1877,7 @@ FRONT_CHOICE=[
  (r"(available|able|willing) .{0,40}\bmon(day)?s?\s*(-|\u2013|\u2014|to|through|thru)\s*fri(day)?s?\b", ["Yes","yes"]),   # normal working days (questions about the office on those days are caught by the line above)
  (_Q_RELATED, ["No","no","None","Not applicable","N/A"]),
  (_Q_MINYEARS, ["Yes","yes","Y","True"]),
+]+YEARS_MIN+[
  (r"(hold|have) (an? |any )?(active|current|valid)[^?.]{0,30}professional licen[cs]es?\b", ["No","no"]),   # 2026-12-29 (an accounting firm's form): he holds no professional license
  (r"post[- ]employment (restriction|obligation|covenant)s?", ["No","no"]),   # same form: no non-compete, non-solicit or other post-employment restriction
  (r"(worked|work|working|employed|employee)[^?.]{0,20}\b(for |by |at )?(or )?an? client of|officer or board member of an?[^?.]{0,40}\bclient", ["__ASK__"]),   # whether a former employer is the hiring firm's client: only the applicant knows (RULES 2026-12-22, Fiserv)
