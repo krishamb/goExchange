@@ -18,7 +18,8 @@ OUTD = os.path.join(SC, "harvest"); os.makedirs(OUTD, exist_ok=True)
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7
 NOW = time.time(); CUT = ((NOW - 8 * 3600 - DAYS * 86400) // 86400) * 86400
 OLD_FEEDS = datetime.datetime(2026, 11, 28, 3, 40, tzinfo=datetime.timezone.utc).timestamp()   # the old feed lane ran hourly until the reset
-SRC = (os.environ.get("FEEDS") or "remoteok,wwr,remotive,jobicy,workingnomads,himalayas").split(",")
+SRC = (os.environ.get("FEEDS") or "wwr,remotive,jobicy,workingnomads,himalayas"   # remoteok.com left out since 2026-12-29: its robots.txt closes the site to ClaudeBot and anthropic-ai
+       ).split(",")
 MIN_GAP = {"remotive.com": 6 * 3600, "jobicy.com": 3 * 3600, "himalayas.app": 6 * 3600}   # Himalayas: 429 twice on 2026-11-27, so at most every 6 h
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}
 FORBID = re.compile(r"(^|\.)(indeed\.com|theladders\.com|a16z\.com|consider\.com|consider\.co|linkedin\.com)$", re.I)
@@ -86,10 +87,10 @@ def feed_rows(s):
             yield {"src": s, "company": co, "title": t, "page": tagv(it, "link"), "apply": "", "ts": pts(tagv(it, "pubDate")),
                    "locs": [tagv(it, "region"), tagv(it, "country")], "pay": None, "desc": tagv(it, "description")}
     elif s == "remotive":
-        b, c = get("https://remotive.com/api/remote-jobs")
-        for j in (json.loads(b).get("jobs", []) if b else []):
-            yield {"src": s, "company": j.get("company_name"), "title": j.get("title"), "page": j.get("url"), "apply": "", "ts": pts(j.get("publication_date")),
-                   "locs": [j.get("candidate_required_location") or ""], "pay": pay_max(j.get("salary") or ""), "desc": j.get("description")}
+        b, c = get("https://remotive.com/remote-jobs/feed")   # RSS: robots.txt closes /api/* (2026-12-29)
+        for it in re.findall(r"<item>(.*?)</item>", b or "", re.S):
+            yield {"src": s, "company": tagv(it, "company"), "title": tagv(it, "title"), "page": tagv(it, "link"), "apply": "", "ts": pts(tagv(it, "pubDate")),
+                   "locs": [tagv(it, "location")], "pay": None, "desc": tagv(it, "description")}
     elif s == "jobicy":
         b, c = get("https://jobicy.com/api/v2/remote-jobs?count=100&geo=usa")
         for j in (json.loads(b).get("jobs", []) if b else []):
