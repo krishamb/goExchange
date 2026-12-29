@@ -79510,7 +79510,7 @@
   "company": "Squarespace",
   "title": "Senior Director, Capacity Management and Infrastructure Cost",
   "url": "https://job-boards.greenhouse.io/squarespace/jobs/8507492",
-  "apply_url": "http://www.squarespace.com/about/careers?gh_jid=8507492",
+  "apply_url": "https://job-boards.greenhouse.io/embed/job_app?for=squarespace&token=8507492",
   "note": "Posted 2026-12-22 (greenhouse); New York City; $270,500 - $435,850. Posted 2026-12-22 (Greenhouse board squarespace, named read hfront1222b; Built In leads 1222a); new york hybrid; New York City; pay $270,500 - $435,850. Greenhouse (bot). Source: hourly 1222a + Greenhouse named read. | 2026-12-22T03:05:38Z: Squarespace's Greenhouse form carries a CAPTCHA (the bot filled the Senior Director form but the submit was held by it), so all Squarespace roles are yours to submit.",
   "id": "18eb97684d88",
   "added": "2026-12-22T03:00:43Z",
@@ -80924,7 +80924,7 @@
   "company": "Honeywell",
   "title": "Director Software Engineering",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163424",
-  "apply_url": "https://careers.honeywell.com/en/sites/Honeywell/job/163424",
+  "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163424",
   "note": "Posted 2026-12-23 (oraclecloud); NJ, United States (Built In: Hamilton, NJ; remote-eligible); $232,000 - $270,000. Honeywell Process Automation software engineering director (15+ years; distributed teams; AI-enabled workflows). Honeywell careers run on Oracle Recruiting Cloud (careers.honeywell.com -> ibqbjb.fa.ocs.oraclecloud.com, site Honeywell). No on-site requirement stated. Executive resume. Source: hourly 1223k Built In + Honeywell Oracle site. Source: hourly 1223k Built In -> Honeywell Oracle. | 2026-12-23T15:04:43Z: the Oracle bot stopped at a CAPTCHA on Honeywell's apply page (never solved by a bot): apply yourself on careers.honeywell.com (job 163424, executive resume).",
   "id": "3e130c4bee59",
   "added": "2026-12-23T15:03:33Z",
@@ -83634,6 +83634,30 @@
   "note": "Posted 2026-12-23 (pinpoint); hybrid, New York, NY (hybrid schedule); $185,000 - $195,000. Posted 2026-12-23 (posting page); New York, NY, \"Hybrid schedule; on-site days per current IT department practice\"; $185,000-195,000; leads DevOps/Platform Engineering and Internal Application Development (10 people); 10+ years platform / infrastructure, 5+ years managing Source: smallats e1229b: schedule stated as hybrid.; 2026-12-29 12:42Z: form filled completely by the bot, but Submit opens a reCAPTCHA picture challenge: the applicant finishes it (form filler works on pinpointhq.com; use the executive resume)",
   "id": "b876dd864b98",
   "added": "2026-12-29T12:35:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Subzero Labs",
+  "title": "Senior Site Reliability Engineer",
+  "url": "https://jobs.ashbyhq.com/subzero/5416f240-8ff8-4bd9-9b1a-720d7f6959f0",
+  "apply_url": "https://jobs.ashbyhq.com/subzero/5416f240-8ff8-4bd9-9b1a-720d7f6959f0/application",
+  "note": "Posted 2026-12-23 (ashby); Remote, Remote; $195K - $235K. Posted 2026-12-23 (ashby); blockchain network infrastructure: validators, secure enclaves, HSM / KMS signing, Kubernetes, Terraform; $195K - $235K Source: soft titles 1229h.",
+  "id": "8e606b476ebb",
+  "added": "2026-12-29T16:05:00Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Titan",
+  "title": "Senior DevOps Engineer",
+  "url": "https://jobs.ashbyhq.com/titan-ai/95ffd38a-e75f-4af8-bea7-69bd4285e257",
+  "apply_url": "https://jobs.ashbyhq.com/titan-ai/95ffd38a-e75f-4af8-bea7-69bd4285e257/application",
+  "note": "Posted 2026-12-23 (ashby); Remote, Remote US (New York, Atlanta, San Francisco or Miami); $180K - $210K. Posted 2026-12-23 (ashby); AI operating system for banks: Terraform, Kubernetes, Azure and GCP delivery; $180K - $210K Source: soft titles 1229h.",
+  "id": "3c587f3be9e4",
+  "added": "2026-12-29T16:05:00Z",
   "sent": []
  }
 ]

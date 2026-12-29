@@ -2579,3 +2579,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   applicant's own accounts (fields emptied in the page only, compared with the draft; nothing submitted). In the guided run the Workday cards come last because each company wants its own account.
 - 2026-12-29 14:40Z: job-boards.eu.greenhouse.io answered the first request after an hour's pause with a Cloudflare human check: no bulk reading there for a day, never past the check (single postings to verify or apply stay fine).
 - 2026-12-29: a Built In date can be a re-post: the employer's own Lever record of one "today" posting was from 2022. Look the posting up on the employer's own board before adding it.
+- 2026-12-29 16:14Z: Greenhouse round h1229d: 39 named boards (1,234 postings, 0 usable), then the shared limit (429 at 16:14:29Z). Next round 18:17Z.
+- 2026-12-29: what the title filters cost was counted on all Ashby / Lever boards: 215 senior roles this week are out only because of an excluded title word, nearly all sales, business development, customer
+  success, marketing, people. The technical rest is a handful (SRE / DevOps, research scientist, security analyst). SRE / DevOps was the agent's own exclusion, never the applicant's words: remote ones with a real
+  overlap (blockchain infrastructure, banking AI on Kubernetes / Terraform / GCP) are now added by hand from the soft lists.
+- 2026-12-29: leadership roles in other US cities (outside the applicant's NYC / SF / remote scope) would add only about a dozen real matches this week: not worth raising.
