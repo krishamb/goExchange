@@ -1810,6 +1810,9 @@ FRONT_TEXT=[
 _Q_WORKED_HERE=(r"^(?!.{0,160}\b(?:hyperion|yahoo|jp ?morgan|chase|morgan stanley|bank of america|merrill|barclays|bloomberg|cadence|ankr|motocho|mantara|hold brothers|compunnel|goldman|tradeweb|municipal credit|bea systems)\b)"
     r"\W*have you (?:ever |previously |at any time )*(?:worked|been employed) (?:for|at|by) (?!(?:an?|the|any|another|one|other|your)\b)[^?]{1,70}? as an? (?:employee|intern|contractor|consultant|temp\w*|contingent)\b")
 FRONT_CHOICE=[
+ (r"(hold|have) (an? |any )?(active|current|valid)[^?.]{0,30}professional licen[cs]es?\b", ["No","no"]),   # 2026-12-29 (an accounting firm's form): he holds no professional license
+ (r"post[- ]employment (restriction|obligation|covenant)s?", ["No","no"]),   # same form: no non-compete, non-solicit or other post-employment restriction
+ (r"(worked|work|working|employed|employee)[^?.]{0,20}\b(for |by |at )?(or )?an? client of|officer or board member of an?[^?.]{0,40}\bclient", ["__ASK__"]),   # whether a former employer is the hiring firm's client: only the applicant knows (RULES 2026-12-22, Fiserv)
  (_Q_SALES, ["__ASK__"]),
  (_Q_WORKED_HERE, ["I have never worked","Never worked","I have not worked","No","no","Never"]),
  (_Q_COMPLETE, ["Yes","yes"]),

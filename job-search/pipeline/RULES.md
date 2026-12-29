@@ -52,6 +52,9 @@ here, in the repository, and are committed after each change. Personal data neve
   and "Apply to All Open AI Architects Roles" (Dec 21), and the ledger holds 43 such titles. If he says otherwise, his word counts.
   Pure sales / customer success / pre-sales careers stay out.
 - Excluded titles: unleveled ("Software Engineer") unless the posting shows seniority or pay (rule below), co-founder.
+  **AI solution(s) engineer titles are IN** (applicant 2026-10-19 10 PM PT, commit feb5cd4e: "There are too many AI solution architect, AI
+  Architect, VP AI, AI Engineer, AI Solution Engineer, Principal AI Engineer. All different flavors of AI. Please find them and apply.").
+  harvest.py's NO list dropped every "solutions engineer" until 2026-12-29; now only the ones whose title names no AI / ML / LLM / agent work.
   **Founding titles are IN** (applicant 2026-10-19 10:40 PM PT, commit 7eeac68f: "Also include Senior Staff and Distinguished Engineer roles,
   Founding Engineer AI, Founding Engineer"), MTS too (2026-12-13). This line wrongly listed "founding, MTS" as excluded from 2026-11-28 to
   2026-12-28 (my own digest, not the applicant's words), so the sweeps dropped founding engineers for a month.
@@ -2441,3 +2444,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   index_map, workable, e8map, jobtarget, srsearch) must be read again; their saved files cannot be re-screened. Done for the solutions-architect change
   on Dec 29 UTC under the tag s1229.
 - 2026-12-29: rows_clickrun.py counts its 7 days in Pacific time, like am_cards.py.
+- 2026-12-29 ~03:55Z (screening): AI-flavoured engineer / architect titles without a level word ("AI Engineer", "Forward Deployed Engineer", "Software Engineer,
+  Managed Agents") that show no pay or years used to be dropped as unleveled. The applicant's words of 2026-10-19 ("AI Engineer ... All different flavors of AI.
+  Please find them and apply") cover them, so harvest.py (AI_TITLE) now puts them in <tag>_soft.json: read each one; list it when it is a product company, the
+  place fits and the text asks for real experience (not "1-3 years" or internships).
+- 2026-12-29 ~03:55Z (answers): "Are you aware of having worked for a client of <the hiring firm>, or been an officer / board member of a client" (accounting
+  and advisory firms, Fiserv) is the applicant's own knowledge: the bots leave it (Apply Myself). "Active professional license" and "post-employment
+  restrictions" = No.

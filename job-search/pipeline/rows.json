@@ -83417,5 +83417,53 @@
   "sent": [],
   "dropped": "title has a level number (III): applicant's rule 2026-10-16",
   "dropped_at": "2026-12-29T03:42:41Z"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Normal Computing",
+  "title": "Solutions Engineer, AI Infrastructure",
+  "url": "https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7",
+  "apply_url": "https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7/application",
+  "note": "Posted 2026-12-21 (ashby); Hybrid, Mountain View, CA (hybrid); $200K - $250K. AI inference systems, technical counterpart to sales; 6-10+ years. Applicant 2026-10-19 named AI Solution Engineer titles. Source: aise s1229.",
+  "id": "3e0c769c32ec",
+  "added": "2026-12-29T03:44:44Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Braintrust",
+  "title": "Software Engineer, Managed Agents",
+  "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da/application",
+  "note": "Posted 2026-12-22 (ashby); San Francisco / New York City / Seattle; pay not stated. Agent runtime, sandboxes, MCP server, AI gateway; expert-level TypeScript and Rust. No level in the title: applicant 2026-10-19, all flavors of AI engineer. Source: aiun s1229.",
+  "id": "b8d63960384a",
+  "added": "2026-12-29T03:46:56Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Encord",
+  "title": "Forward Deployed Software Engineer",
+  "url": "https://jobs.ashbyhq.com/encord/10efd95e-931a-4d0f-a7ed-1f034368af6a",
+  "apply_url": "https://jobs.ashbyhq.com/encord/10efd95e-931a-4d0f-a7ed-1f034368af6a/application",
+  "note": "Posted 2026-12-21 (ashby); San Francisco / New York (4 days a week in office); pay not stated. Integrates the AI data platform into customers' production environments; architecture decisions; 4+ years. In-person 4 days a week. Source: aiun s1229.",
+  "id": "69c76c5f986a",
+  "added": "2026-12-29T03:47:25Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Cherry Bekaert",
+  "title": "Director, Enterprise Apps and Data Management",
+  "url": "https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Remote---United-States/Director--Enterprise-Apps-and-Data-Management_JR101527-1",
+  "apply_url": "https://cbh.wd12.myworkdayjobs.com/CherryBekaert/job/Remote---United-States/Director--Enterprise-Apps-and-Data-Management_JR101527-1",
+  "note": "Posted 2026-12-28 (workday); Remote, Remote US; $240,000 - $275,000. 15+ years, 5+ in senior leadership; data architecture, governance, integrations, CRM / ERP (Dynamics, Workday preferred - not on the resume). Reports to firm leadership. Source: kariaa t1229. Bot 03:50Z: account created, two pages saved; stopped at 'Are you aware of having worked for a client of Cherry Bekaert / officer or board member of a client in the past 12 months' (the applicant's own knowledge). Own page: Remote US, posted Dec 28.",
+  "id": "32f43442e141",
+  "added": "2026-12-29T03:49:38Z",
+  "sent": []
  }
 ]
