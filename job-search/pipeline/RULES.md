@@ -45,9 +45,12 @@ here, in the repository, and are committed after each change. Personal data neve
   harvest.py drops any title with "scientist" since 2026-12-01, and "data science" titles since 2026-12-02 unless the
   title is a data science platform / infrastructure / tooling role).
   **Product management is IN** (applicant 2026-12-13: "You can apply to Product Manager, CTO, VP Product as well apart from engineering").
-  **Technical solutions architects / forward-deployed / AI architects at product companies are IN** (2026-12-29: "pre-sales, field,
-  customer-facing architect out" came only from my own Nov 28 digest; no message of the applicant's says it, he asked for "Principal AI
-  Architect ... FDE, Enterprise architect", and dozens of his earlier applications are to such roles). Pure sales / customer success stays out.
+  **Technical solutions architects / field CTO / forward-deployed / AI architects at product companies are IN** (decision of 2026-12-29). They were
+  excluded by queue edits of 2026-09-29/30 and by the Nov 28 digest, none of which gives a reason; the applicant's messages from before 2026-12-27 are
+  no longer readable here, so whether he once asked for it cannot be checked. What he did since points the other way: he applied to a Solutions
+  Architect role himself (Oct 14), asked for one (Nov 4), wrote "Principal AI Architect is the hottest job now. FDE , Enterprise architect" (Dec 19)
+  and "Apply to All Open AI Architects Roles" (Dec 21), and the ledger holds 43 such titles. If he says otherwise, his word counts.
+  Pure sales / customer success / pre-sales careers stay out.
 - Excluded titles: unleveled ("Software Engineer") unless the posting shows seniority or pay (rule below), co-founder.
   **Founding titles are IN** (applicant 2026-10-19 10:40 PM PT, commit 7eeac68f: "Also include Senior Staff and Distinguished Engineer roles,
   Founding Engineer AI, Founding Engineer"), MTS too (2026-12-13). This line wrongly listed "founding, MTS" as excluded from 2026-11-28 to
@@ -56,7 +59,8 @@ here, in the repository, and are committed after each change. Personal data neve
   Senior Data Engineer II ... Apply to Level 5 and above"; tools/apply.py JUNIOR_LEVEL skips them, so screen them out first).
 - Excluded employers / terms: staffing and recruiters (incl. hiring-platform listings for unnamed clients), contract / hourly, active clearance, never-apply companies (NEVER_APPLY in tools/apply.py; never Global
   Settlement Miami, Morgan Stanley, Apaca).
-  Consulting firms (2026-12-29; the general exclusion was my own, the applicant asked for Accenture, Deloitte and the Big 4 himself): leadership,
+  Consulting firms (2026-12-29; the general exclusion has no recorded reason, and on 2026-12-16 the applicant asked for "Executive Director, Managing
+  Director Roles with Bank, Accenture, Deloitte, Big 4"): leadership,
   architect and senior AI roles are IN when remote or NY / SF hybrid, full-time, pay max >= $180K and a real match. Agencies placing people stay out.
 - Frontier labs: finance-related engineering roles only.
 - Companies the applicant is interviewing with (interviewing.json) or that rejected the applicant stay blocked.
@@ -2420,3 +2424,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   - "Have you ever worked for <company> ..." is decided by the question itself (tools/apply.py _Q_WORKED_HERE): a long note under it ("we will not be able to
     move forward") had set off a relocation rule and answered Yes. No application was sent with it (36 saved answers checked).
   - xtalks.com answered 403 to a job page: paused, not to be retried.
+  - Before calling a rule "my own invention", check how far the evidence reaches: tools usersaid.py only sees messages since 2026-12-27 (the container change); older words survive only in commit messages and in this file.
