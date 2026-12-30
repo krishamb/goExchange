@@ -2949,3 +2949,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   roles. This week the listed ones hid 28 roles at 11 companies, nearly all weaker than what was listed; the case that mattered was a senior-director title (which then turned out not to exist on the employer's own site).
 - 2026-12-30 ~18:30Z TOPHEADS mixes things up now and then: a City of New York role stood under a software company, an old copy on another job site counted as a posting. For New York City's own jobs the pay and the residency
   rule are in the open data (data.cityofnewyork.us, dataset kpav-sd4t, search by business_title).
+- 2026-12-30 ~18:40Z **Coverage check with anonymous re-posts:** the Lever board "jobgether" (in the hourly sweep) re-posts other employers' jobs without naming them, about 1,300 a week. Nothing is applied to there, but the texts
+  tell which employers the searches miss: private tool jgmatch.py compares them with every posting text saved this week; what stays unmatched is looked up by its exact title. Result today: of 67 leadership / architect / senior
+  roles about 40 matched at once and the technology ones among the rest were known, closed or no fit: no employer was missing. Once a week is enough.

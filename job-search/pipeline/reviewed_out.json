@@ -17322,5 +17322,71 @@
   "title": "Director of Data Engineering",
   "why": "$150,000-160,000 (New York's open job data), below the floor",
   "at": "2026-12-30T18:27:54Z"
+ },
+ "https://jobs.lever.co/sitetracker/c47a512e-ac60-4b37-a536-e25089cd5e3f": {
+  "company": "Sitetracker",
+  "title": "Member of Technical Staff",
+  "why": "hybrid; headquarters in Austin, other office Toronto",
+  "at": "2026-12-30T18:29:21Z"
+ },
+ "https://recruiting.ultipro.com/FOR1024FRTF/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=9b9c4160-9329-4d18-8bfe-161553cdcea7": {
+  "company": "Fortegra",
+  "title": "Director, Data Engineering",
+  "why": "daily hands-on Azure Data Factory, Airflow and Snowflake work (none on the resume)",
+  "at": "2026-12-30T18:43:31Z"
+ },
+ "https://www.talent.com/view?id=651340941398845142": {
+  "company": "Gilead Sciences",
+  "title": "Director, AI Innovation in Safety Reporting and Clinical Data Visualization",
+  "why": "clinical / drug-development domain",
+  "at": "2026-12-30T18:43:31Z"
+ },
+ "https://www.linkedin.com/jobs/view/associated-director-dev-product-delivery-lead-data-and-ai-coe-at-gilead-sciences-4495151219": {
+  "company": "Gilead Sciences",
+  "title": "Associated Director, Dev Product Delivery Lead- Data and AI COE",
+  "why": "clinical / drug-development domain",
+  "at": "2026-12-30T18:43:31Z"
+ },
+ "https://www.linkedin.com/jobs/view/sr-director-it-architecture-at-gilead-sciences-4490963139": {
+  "company": "Gilead Sciences",
+  "title": "Sr Director, IT Architecture",
+  "why": "posted Dec 18 on the employer's own site (outside the 7-day window)",
+  "at": "2026-12-30T18:43:31Z"
+ },
+ "https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Sr-Director--IT-Architecture_R0056545-3": {
+  "company": "Gilead Sciences",
+  "title": "Sr Director, IT Architecture",
+  "why": "posted Dec 18 (outside the 7-day window)",
+  "at": "2026-12-30T18:43:31Z"
+ },
+ "https://www.arcee.ai/careers?gh_jid=5519424008": {
+  "company": "Arcee AI",
+  "title": "Founding FDE",
+  "why": "done 2026-12-30",
+  "at": "2026-12-30T18:58:48Z"
+ },
+ "https://job-boards.greenhouse.io/appnovation/jobs/9003744002": {
+  "company": "Appnovation Technologies",
+  "title": "Senior AWS Developer",
+  "why": "IT services agency",
+  "at": "2026-12-30T18:58:48Z"
+ },
+ "https://himalayas.app/companies/prescryptive-health/jobs/senior-software-engineer-platform-experience": {
+  "company": "Prescryptive Health",
+  "title": "Senior Software Engineer, Platform Experience",
+  "why": "posted more than 30 days ago on the employer's own site (the feed re-dates it)",
+  "at": "2026-12-30T19:00:18Z"
+ },
+ "https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36888": {
+  "company": "Wesco",
+  "title": "Senior IBM Sterling Integrator Developer",
+  "why": "IBM Sterling / EDI specialist role (not on the resume)",
+  "at": "2026-12-30T19:00:18Z"
+ },
+ "https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101": {
+  "company": "Eon",
+  "title": "Software Engineer, GTM AI Systems",
+  "why": "done 2026-12-30",
+  "at": "2026-12-30T19:02:03Z"
  }
 }
