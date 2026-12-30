@@ -59,4 +59,25 @@ try:
                 if ns["ENG"].search(t) and not ns["NO"].search(t) and not ns["NONUS"].search(t + " " + pl): print(f"  {'(first read) ' if first else 'NEW '}{co} | {t[:80]} | {pl} | posted {f('postedDate') or f('jobCreationDate')} | {u.split('/SearchJobs')[0]}/JobDetail?jobId={i}")
         print(f"{co}: {n} read, {new} not seen before", flush=True)
 except Exception as e: print(f"  by page: {type(e).__name__} {str(e)[:120]}")
+# single employers whose own careers page loads an open list of its own (2026-12-30): (id, title, place, day, link) per posting
+def _js(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=dict(UA, Accept="application/json")), timeout=45).read().decode("utf-8", "replace"))
+def deutsche():   # careers.db.com -> api-deutschebank.beesite.de, country 231 = United States, newest first
+    d = {"LanguageCode": "en", "SearchParameters": {"FirstItem": 1, "CountItem": 60, "Sort": [{"Criterion": "PublicationStartDate", "Direction": "DESC"}], "MatchedObjectDescriptor": ["PositionTitle", "PositionURI", "PositionLocation.CityName", "PublicationStartDate", "PositionID"]}, "SearchCriteria": [{"CriterionName": "PositionLocation.Country", "CriterionValue": 231}]}
+    for x in _js("https://api-deutschebank.beesite.de/search/?data=" + urllib.parse.quote(json.dumps(d)))["SearchResult"]["SearchResultItems"]:
+        m = x["MatchedObjectDescriptor"]; i = str(m.get("PositionID") or re.sub(r"\D", "", m.get("PositionURI") or "")); yield i, html.unescape(m.get("PositionTitle") or ""), ", ".join(l.get("CityName") or "" for l in m.get("PositionLocation") or []), m.get("PublicationStartDate"), f"https://careers.db.com/professionals/search-roles/#/professional/job/{i}"
+def thoughtworks():
+    for x in (lambda j: j if isinstance(j, list) else j.get("jobs") or list(j.values())[0])(_js("https://www.thoughtworks.com/rest/careersv2/jobs")): yield str(x.get("sourceSystemId")), x.get("name") or "", f"{x.get('location')}, {x.get('country')} {x.get('locationType') or ''}", "-".join(reversed(str(x.get("updatedAt") or "").split("-"))), "https://www.thoughtworks.com/careers/jobs"
+def nyulangone():   # jobs.nyulangone.org -> the older m-cloud job service, organization 1637, newest 100
+    for x in _js("https://jobsapi-internal.m-cloud.io/api/job?Organization=1637&sortfield=open_date&sortorder=descending&Limit=100&offset=1").get("queryResult") or []: yield str(x.get("ref") or x.get("id")), x.get("title") or "", f"{x.get('primary_city')}, {x.get('primary_state')}", str(x.get("open_date"))[:10], x.get("url") or ""
+if not os.environ.get("AV_TRY"):
+    for co, fn in {"Deutsche Bank": deutsche, "Thoughtworks": thoughtworks, "NYU Langone": nyulangone}.items():
+        seen = S.setdefault(co, {}); first = not seen; n = new = 0
+        try:
+            for i, t, pl, day, l in fn():
+                n += 1
+                if i in seen: continue
+                seen[i] = t; new += 1
+                if ns["ENG"].search(t) and not ns["NO"].search(t) and not ns["NONUS"].search(t + " " + pl): print(f"  {'(first read) ' if first else 'NEW '}{co} | {t[:80]} | {pl[:60]} | posted {day} | {l}")
+        except Exception as e: print(f"  {co}: {type(e).__name__} {str(e)[:100]}")
+        print(f"{co}: {n} read, {new} not seen before", flush=True)
 json.dump(S, open(SP + ".tmp", "w")); os.replace(SP + ".tmp", SP)
