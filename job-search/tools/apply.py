@@ -1788,7 +1788,15 @@ _Q_SOCIAL=r"^\W*if (you (selected|chose|answered|picked) )?.{0,3}social media.{0
 _Q_SCHOOL=r"^(?!.*(high school|secondary|diploma))(?:\W*(please )?(where|from (which|what)|(which|what) (school|university|college|institution|educational institution))\b.{0,60}\b(obtain|receiv|earn|attend|complet|graduat)\w*\b.{0,60}(degree|education|\?|$)|^\W*(name of )?(the )?(school|university|college|institution)( name| attended| or university)?\W*$)"
 _Q_BARRED=r"^\W*(have|are|were) you\b(?!.*(licen[cs]e|school|colleg|universit)).{0,60}\b(suspended|barred|debarred|disbarred|enjoined|censured)\b.{0,160}\b(sec|finra|pcaob|nfa|cftc|accounting oversight|securities|issuer|broker|dealer|exchange|regulat\w*|commission)\b"
 _Q_MOVEOUT=r"\b(?:plan|planning|intend|intending|expect|expecting) (?:to|on) (?:move|moving|relocate|relocating)\b.{0,40}\b(?:out of|from|outside|away)\b"   # Squarespace: "Do you plan to move out of the state/country in which you currently reside within the next 6-12 months?": the applicant's own plans, left to the applicant
+# 2026-12-30 (applicant: "Use common sense based upon my resume for the remaining questions"): "something that isn't on your resume" gets the languages the applicant named themselves
+# (English, Tamil and Hindi; neither resume lists them); a favorite restaurant gets a neutral line, never an invented place
+_Q_OFFRESUME=r"^(?!.*\b(?:certificat|licen[cs]e|education|employment|qualification|reference|salary|gap)).*\b(?:something|anything|one thing|a fact|what.{0,30}(?:should|would) we)\b.{0,90}\b(?:is ?n.?t|isn.?t|is not|aren.?t|not|won.?t|can.?t|wouldn.?t|doesn.?t|beyond|outside)\b[^.?!]{0,60}\b(?:resume|r\u00e9sum\u00e9|cv)\b"
+_A_OFFRESUME="My resume doesn't mention that I speak English, Tamil and Hindi. I have led engineering teams across the United States, the United Kingdom and India, so clear communication across places and cultures matters to me."
+_Q_FAVPLACE=r"favou?rite (?:local )?(?:restaurants?|places? to eat)\b"
+_A_FAVPLACE="I don't have a single favorite. I enjoy trying good local places around the San Francisco Bay Area."
 FRONT_TEXT=[
+ (_Q_OFFRESUME, _A_OFFRESUME),
+ (_Q_FAVPLACE, _A_FAVPLACE),
  (_Q_MOVEOUT, ""),
  (_Q_SOCIAL, "LinkedIn"),
  (_Q_SCHOOL, "University of Madras"),

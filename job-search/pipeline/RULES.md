@@ -2746,3 +2746,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   before the text is judged, and "this is a remote role" in the text settles it. Checked on 8,129 postings of the week: 1,156 remote flags overruled, 246 of them pass every other rule, all but one really hybrid
   elsewhere, out of scope or already judged. Check script: scratchpad oneoff/overruled.py.
 - 2026-12-30: ownpages_hosts / own_ok.json: 13 more employers' own pages list Greenhouse job numbers (read hourly). Careers pages without numbers mostly show staff quotes, not openings: no use for ranking boards.
+- 2026-12-30 ~05:20Z (applicant): "Every job is something you should apply yourself first, Use common sense based upon my resume for the remaining questions"; "All Apply myself list apply yourself, keep track of it
+  that you had applied in logs"; "Go through Apply by myself list and apply one by one". So: try every role on that list first, answer open questions from the resumes and their earlier answers, and leave a role to them
+  only when the site itself stops the bot (human check, lost password, closed to AI tools) or when it wants something only they may give (an electronic signature, consent to text messages, an NDA). A bank's
+  borderline title that is on their own list passes the New York bank rule with the queue key "applicant_ok" (apply_workday.py).
+- 2026-12-30 ~05:43Z UKG (recruiting*.ultipro.com): the account sign-up (signin-us.ultipro.com) showed no picture check this time and went through; the employer's site then answered "Too many attempts were detected
+  from this network. Please try again later." -> one hour pause, then one more try. The account is in the private site_accounts.json ("ukg").
+- 2026-12-30: Workable's form opens without a check, but pressing Submit brings up a visible Turnstile box: still the applicant's. ADP's last page is always "Yes, I agree to sign electronically".
+- 2026-12-30 filler .14: "something that isn't on your resume" -> the languages the applicant named themselves (English, Tamil, Hindi; in neither resume); favorite restaurant -> a neutral line; no stray comma when no street is saved.

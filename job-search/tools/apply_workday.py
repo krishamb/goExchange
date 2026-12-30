@@ -1568,7 +1568,7 @@ async def run_one(ctx, item, s):
         if JUNIOR_LEVEL.search(item.get("title", "") or ""):
             job.report["result"] = "NOT SUBMITTED: explicit junior level in the title (I-IV / L1-L4)"; return job.report
         _lb = location_block(item.get("company", ""), job.url, item.get("loc", ""), item.get("where", ""), item.get("title", ""))
-        if _lb:
+        if _lb and not item.get("applicant_ok"):   # 2026-12-30 (applicant: "All Apply myself list apply yourself"): a role on their own list, named by them, passes this rule
             job.report["result"] = "NOT SUBMITTED: " + _lb; return job.report
         await page.goto(job.url, wait_until="domcontentloaded", timeout=60000); await page.wait_for_timeout(4000)
         body = await text(page)
