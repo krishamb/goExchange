@@ -137,6 +137,8 @@ FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(
 ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"again": True} if j.get("again") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 _nA = sum(1 for j in rows if "ashbyhq.com" in j["url"]); _nL = len(rows) - _nA
 _pz = f"{PACE[0]//1000} to {PACE[1]//1000}"
+_nR = sum(1 for j in rows if j.get("again"))   # second tries (the first application very probably never arrived) are named as such, never counted as "never applied"
+HEAD = f"{len(rows)} open roles, {len(rows) - _nR} new and {_nR} second tries" if _nR else f"{len(rows)} live, never-applied roles"
 ASHBY_BOX = (f'<p><b>{"First the" if _nL else "The"} {_nA} Ashby role{"s" if _nA > 1 else ""}:</b> the filler fills in each form. Read it over, then press <b>Submit Application</b> yourself. The next form opens as soon as Ashby has accepted it.<br>'
              '<span class="l">Why you press it: Ashby checks that a person sends the application, and since November no application the filler sent there by itself has had an answer.</span></p>') if _nA else ""
 LEVER_BOX = (f'<p><b>{"Then the" if _nA else "The"} {_nL} Lever role{"s" if _nL > 1 else ""}:</b> the filler sends these by itself, with a pause of {_pz} seconds before each. If a captcha appears, tick it and press Submit.</p>') if _nL else ""
@@ -156,7 +158,7 @@ code{{background:var(--line);padding:1px 6px;border-radius:5px;font-size:13px}}
 .start{{display:inline-block;background:var(--go);color:#fff;font-size:17px;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none;margin:6px 0}}
 .start:hover{{filter:brightness(1.07)}}
 </style></head><body>
-<h1>Click Run (Ashby + Lever) — {len(rows)} live, never-applied roles{f" + {len(you_rows)} you finish" if you_rows else ""}</h1>
+<h1>Click Run (Ashby + Lever): {HEAD}{f" + {len(you_rows)} you finish" if you_rows else ""}</h1>
 <div id="prog"></div><div id="sum" class="l"></div>
 <div class="box"><b>First, update the form filler:</b> click the Tampermonkey icon in Chrome and choose <i>Check for userscript updates</i>. This page needs version {FILLER_V} or newer; an open application form shows the version in the filler's box. New computer? Install <a href="https://www.tampermonkey.net/" target="_blank" rel="noopener">Tampermonkey</a>, open <a href="{FILLER_URL}" target="_blank" rel="noopener">the filler</a>, press Install and fill in its Setup box once.</div>
 <div class="box"><b>One tab goes down the whole list:</b><br>
