@@ -2742,3 +2742,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 04:20Z Investors' own job pages read once: Heavybit (all Ashby / Greenhouse, now followed), Lowercarbon (2 roles), Citi Ventures (jobs.citi.com, investing roles), Village Global,
   RockawayX and Slow Ventures (no openings shown). Nothing to read daily there. SRE / DevOps titles: this week only 37 passed every other check, one of them usable, so the filter costs little.
 - 2026-12-30 Wording: the applicant never stated pronouns; notes, comments and messages say "the applicant" / they. (Pronoun questions on forms: unchanged, a plain He/Him option only; optional ones stay blank.)
+- 2026-12-30 04:57Z Teal: "Lunches provided in office", "dog-friendly office", "hybrid cloud" and "hybrid search" had overruled its remote flag (teal.py fix()): perks and technical uses of "hybrid" are taken out
+  before the text is judged, and "this is a remote role" in the text settles it. Checked on 8,129 postings of the week: 1,156 remote flags overruled, 246 of them pass every other rule, all but one really hybrid
+  elsewhere, out of scope or already judged. Check script: scratchpad oneoff/overruled.py.
+- 2026-12-30: ownpages_hosts / own_ok.json: 13 more employers' own pages list Greenhouse job numbers (read hourly). Careers pages without numbers mostly show staff quotes, not openings: no use for ranking boards.

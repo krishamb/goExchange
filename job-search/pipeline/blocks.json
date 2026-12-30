@@ -5571,5 +5571,11 @@
   "code": 403,
   "at": "2026-12-30T02:48:18Z",
   "note": "ownpages.py"
+ },
+ "www.interactivebrokers.com": {
+  "until": 1798609531.050226,
+  "code": 403,
+  "at": "2026-12-30T04:45:31Z",
+  "note": "ownpages.py"
  }
 }
