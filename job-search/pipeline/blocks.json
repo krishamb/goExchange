@@ -9,17 +9,10 @@
   "at_ts": 1798649455.1438482
  },
  "myworkdayjobs.com": {
-  "until": 1798656119.6952102,
+  "until": 1798661017.9919097,
   "code": "429",
-  "at": "2026-12-30T17:41:59Z",
-  "host": "cadence.wd1.myworkdayjobs.com",
-  "note": "wd_loop.py: 0 employers this turn",
-  "said": {
-   "cf-mitigated": "challenge",
-   "server": "cloudflare",
-   "cf-ray": "a722d6a77d6a1e95-ORD",
-   "page": "body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: 'Roboto', sans-serif; color: #333333; } .graphicsContainer { background-color: #0b77e3; } .wdayLogo, .signOutGraphic { dis"
-  }
+  "at": "2026-12-30T19:03:37Z",
+  "note": "Cloudflare human check on the fourth single search within 25 minutes; no more Workday lookups for an hour"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -74,16 +67,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798657497.8455918,
+  "until": 1798658879.9720917,
   "code": 429,
-  "at": "2026-12-30T18:59:54Z",
+  "at": "2026-12-30T19:17:59Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 035d65c907e13685da3ec5fa72be633a.cloudfront.net (CloudFront)",
+   "via": "1.1 cc3522fd2b0d65e9c815316c5f73687e.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 68 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 0 boards this round, next try after 10 min"
  },
  "www.genesys.com": {
   "until": 1796158320,

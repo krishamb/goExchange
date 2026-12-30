@@ -2952,3 +2952,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~18:40Z **Coverage check with anonymous re-posts:** the Lever board "jobgether" (in the hourly sweep) re-posts other employers' jobs without naming them, about 1,300 a week. Nothing is applied to there, but the texts
   tell which employers the searches miss: private tool jgmatch.py compares them with every posting text saved this week; what stays unmatched is looked up by its exact title. Result today: of 67 leadership / architect / senior
   roles about 40 matched at once and the technology ones among the rest were known, closed or no fit: no employer was missing. Once a week is enough.
+- 2026-12-30 ~19:15Z **Greenhouse:** every followed board that the rules leave open (1,802 of 2,288) has been read at least once since Monday; the loop then reads boards that were never followed (GH_POOL, ranked by recent
+  postings). Two of the day's bot applications came from titles the main list did not show: one said only "FDE" (now part of the title rule), one was a "soft" title ("GTM" in the name of an AI-agent engineering role with technical
+  lead duties and pay up to $300K). So the soft lines of every Greenhouse round are read as well, and the watcher wakes for them. The European Greenhouse site stays closed for sweeps after a refusal, but opening one posting there to
+  apply is fine (done today without trouble).
+- 2026-12-30 ~19:05Z **Workday:** four single searches within 25 minutes brought the Cloudflare check back: at most two lookups per hour, after the pause in blocks.json has ended.
