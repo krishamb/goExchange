@@ -42077,20 +42077,19 @@
   "sent": []
  },
  {
-  "company": "cloaked",
+  "company": "Cloaked",
   "title": "Staff Software Engineer (Full Stack & Backend)",
-  "url": "https://jobs.ashbyhq.com/cloaked/b9e36c95-6a46-40f3-ae8e-90794d627bbc",
+  "url": "https://jobs.ashbyhq.com/cloaked/43ed4f8a-3c40-4306-bb64-7c75eac7b138",
   "ats": "ashby",
-  "location": "New York, NY",
-  "workplace": "new york hybrid",
-  "pay": "$180K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus",
-  "posted": "2026-11-18",
-  "note": "Hourly sweep a1209dp (New York hybrid rule from 2026-12-09).",
+  "location": "New York, NY (hybrid)",
+  "workplace": "Hybrid",
+  "pay": "$200K - $275K",
+  "posted": "2026-12-30",
+  "note": "Posted 2026-12-30 (employer's board, a new posting of the role); New York hybrid; $200K-$275K. Consumer privacy company; technical lead, backend / full stack, Python, AI features.",
   "route": "one_click",
-  "apply_url": "https://jobs.ashbyhq.com/cloaked/b9e36c95-6a46-40f3-ae8e-90794d627bbc/application",
-  "dropped": "posted 2026-11-18, outside the 14-day window",
+  "apply_url": "https://jobs.ashbyhq.com/cloaked/43ed4f8a-3c40-4306-bb64-7c75eac7b138/application",
   "id": "5e02c726d156",
-  "added": "2026-12-10T01:55:37Z",
+  "added": "2026-12-30T20:00:44Z",
   "sent": []
  },
  {
@@ -84182,7 +84181,9 @@
   "note": "Posted 2026-12-30 (ashby); Hybrid, New York, NY (hybrid); $180K - $220K. Posted 2026-12-30 (employer's board); New York hybrid; $180K-$220K. Consumer privacy company; backend / full stack, Python, AI features. Source: hourly sweep 1230j.",
   "id": "84405d9c7a6e",
   "added": "2026-12-30T19:59:06Z",
-  "sent": []
+  "sent": [],
+  "dropped": "the Staff version of the same job is taken instead",
+  "dropped_at": "2026-12-30T20:00:34Z"
  },
  {
   "route": "one_click",
