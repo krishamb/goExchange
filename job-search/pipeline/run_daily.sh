@@ -60,6 +60,7 @@ python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-
 echo "topstartups leads and new boards: $H/ts_${T}_new.json, $H/ts_${T}_boards.json (check at the employer)"
 grep '^  + ' $H/d_re_$T.log 2>/dev/null | cut -c1-230   # remote executive roles not judged before
 grep -h '^  + ' $H/d_fw_$T.log $H/d_aij_$T.log $H/d_adpmy_$T.log 2>/dev/null | cut -c1-260   # new roles from findweb3.com, aijobs.ai and ADP My Jobs
+timeout 300 python3 repost.py 4 2>/dev/null | grep -E '^(KEPT|soft) ' | cut -c1-260   # never-sent roles from our lists that were posted anew this week under another link
 grep -hE '^(CLOSED|CHANGED)' $H/d_rw_$T.log 2>/dev/null | cut -c1-260   # sources whose robots.txt changed
 grep -h 'NEW ' $H/d_av_$T.log $H/d_sf_$T.log 2>/dev/null | cut -c1-260   # read the posting: place, pay, first day
 grep '  NEW ' $H/d_own_$T.log 2>/dev/null | cut -c1-260   # roles shown only on a company's own careers page, first seen now: read the posting (place, office days, pay)

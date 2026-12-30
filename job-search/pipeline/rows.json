@@ -70824,13 +70824,13 @@
   "dropped": "2026-12-17T15:25Z: already applied (the Greenhouse bot's own submission record; skipped on 2026-12-17)"
  },
  {
-  "route": "apply_myself",
-  "ats": "other",
+  "route": "bot_hold",
+  "ats": "greenhouse",
   "company": "BigPanda",
   "title": "Senior Software Engineer, AI SRE",
-  "url": "https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ",
-  "apply_url": "https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ",
-  "note": "Posted 2026-12-16 (gem); Remote (US; Pacific, Mountain, Central or Eastern time); $187,000 - $220,000. Posted 2026-12-16 11:07Z (Gem first_published_at, api.gem.com job board 'bigpanda'; requisition R111541; the UK twin is a separate post from 2026-09-14). 'AI SRE' is BigPanda's generative-AI product for IT operations; the role is product software engineering (LLMs, agents, RAG, knowledge graphs, vector search, workflow orchestration, APIs), not an SRE / on-call operations job. The hourly title filter drops it on the word SRE; listed for review. Built In card 13626781. Source: builtin lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Remote - USA; Gem job-board API (api.gem.com/job_board/v0/bigpanda): open, first_published 2026-12-16T11:07Z (the UK twin dates from 2026-09-14). BigPanda's ATS is Gem (office ids carried over from an old Greenhous",
+  "url": "https://job-boards.greenhouse.io/bigpanda/jobs/4739021006",
+  "apply_url": "https://job-boards.greenhouse.io/bigpanda/jobs/4739021006",
+  "note": "Posted 2026-12-16 (gem); Remote (US; Pacific, Mountain, Central or Eastern time); $187,000 - $220,000. Posted 2026-12-16 11:07Z (Gem first_published_at, api.gem.com job board 'bigpanda'; requisition R111541; the UK twin is a separate post from 2026-09-14). 'AI SRE' is BigPanda's generative-AI product for IT operations; the role is product software engineering (LLMs, agents, RAG, knowledge graphs, vector search, workflow orchestration, APIs), not an SRE / on-call operations job. The hourly title filter drops it on the word SRE; listed for review. Built In card 13626781. Source: builtin lane 20261217g. | 2026-12-21T06:14:53Z resolver lane C2 (other sites): resolved, employer date 2026-12-16; Remote - USA; Gem job-board API (api.gem.com/job_board/v0/bigpanda): open, first_published 2026-12-16T11:07Z (the UK twin dates from 2026-09-14). BigPanda's ATS is Gem (office ids carried over from an old Greenhous | 2026-12-30T16:59:59Z: the employer moved its openings to a new Greenhouse board on 2026-12-29 (4739021006); same role, base $187,000-220,000, remote in all US time zones; the bot can apply there.",
   "id": "b00257589f23",
   "added": "2026-12-17T15:16:40Z",
   "sent": [
@@ -70840,7 +70840,9 @@
    "2026-12-21T04:59:49Z",
    "2026-12-22T05:01:37Z"
   ],
-  "posted": "2026-12-16"
+  "posted": "2026-12-16",
+  "location": "Remote - US",
+  "workplace": "remote"
  },
  {
   "route": "bot_hold",

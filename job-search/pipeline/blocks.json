@@ -74,16 +74,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798649442.7848098,
+  "until": 1798650646.245741,
   "code": 429,
-  "at": "2026-12-30T16:45:42Z",
+  "at": "2026-12-30T17:05:42Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 967d316ef0e56f82086b9729cc399d36.cloudfront.net (CloudFront)",
+   "via": "1.1 6855fdf8afbd8b7dbea1a21b40c161be.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 7 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 132 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5681,5 +5681,11 @@
   "code": 403,
   "at": "2026-12-30T13:07:54Z",
   "note": "single posting request; answer 'S22 permission denied' (posting withdrawn)"
+ },
+ "loyal.com": {
+  "until": 1798653063.625538,
+  "code": 403,
+  "at": "2026-12-30T16:51:03Z",
+  "note": "ownpages.py"
  }
 }

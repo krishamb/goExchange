@@ -2926,3 +2926,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   answered after about three quiet hours, none an hour later, one after twenty quiet hours (Dec 29). So scripts get a few answers now and then at best; `wd_loop.py` tries once an hour, stops after three
   empty turns, and nothing tries to get past the check (no other agent name, no browser for bulk reading). Workday employers keep coming from DirectEmployers, JobTarget, the feeds and alert e-mails; the
   bot applies in a normal browser session and stops at a check like before.
+- 2026-12-30 ~17:20Z **Re-posted roles that were never sent** (`repost.py`, part of run_daily.sh): an employer moved all its openings from Gem to a new Greenhouse board; the sweeps hid the re-posted role as
+  "already listed" although nobody had applied and the bot could now do it (sent the same hour). The check matches this week's raw postings with never-sent rows by company + title and screens them without the
+  "already listed" gate. Most hits are the same posting with a newer date: compare the employer's own number and first date before believing the new one.
+- 2026-12-30 ~17:20Z **Greenhouse pace: 6 s between requests instead of 12** (gh_loop.py, GH_GAP). First round at 6 s: 132 boards in 15 minutes before the refusal (best round at 12 s: 34). The allowance looks
+  like something that refills with time and is shared with others, so waiting longer between requests does not help; the growing back-off stays.
+- 2026-12-30 ~17:20Z **Paradox career sites** (page source names `cdn.sites.paradox.ai`): `<host>/sitemap.xml` names `sitemap-<id>-en.xml` with every `/<title>/job/<requisition>` and a lastmod; each posting page
+  carries JSON-LD with datePosted. When a site has just moved to the platform every job carries the day of the move: look for the number's neighbours before calling a role new. sites.py reads these hosts as they are.
