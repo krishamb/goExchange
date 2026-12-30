@@ -15,3 +15,4 @@ ls -t $H/h1*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 python3 newkept.py $H/a$T.json $H/feeds_fd$T.json 2>&1 | cut -c1-300
 python3 softnew.py $H/a${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 grep -E "^(ownpages|   )" $H/own_w$T.log 2>/dev/null | cut -c1-220   # new job numbers on those pages: check the posting's own date (probe: job-boards.greenhouse.io/embed/job_app?for=<board>&token=<number>)
+python3 unjudged.py 2>&1 | cut -c1-300   # every flagged role must end up in rows.json or reviewed_out.json

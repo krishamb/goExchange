@@ -58,4 +58,9 @@ for j in seen.values():
     R.append({"ats": "rfj", "company": strip(j.get("company_name")), "title": strip(j.get("title")), "url": j["url"], "ts": ts, "locs": ["Remote - " + l for l in L], "wp": "Remote", "remote": True, "emp": "", "imp": IMP[(slug(j), j["published_at"][:10])],
               "pay": f"${int(lo):,} - ${int(hi):,}" if hi else "", "jd": strip(j.get("description"))[:9000], "board": j["url"].split("/companies/")[-1].split("/")[0] if "/companies/" in j["url"] else ""})
 json.dump(R, open(SC + f"rfj_{tag}_raw.json", "w")); json.dump(sorted(OLD | set(seen)), open(SEENF + ".tmp", "w")); os.replace(SEENF + ".tmp", SEENF); W = [x for x in R if x["ts"] >= CUT]
+src = open(os.path.join(HERE, "harvest.py")).read(); NS = {"re": re}
+for _n in ("ENG", "NO", "LEVEL", "AI_TITLE"): exec(re.search(rf"^{_n} = re\.compile\(.*\)$", src, re.M).group(0), NS)
+GH = {nn(x): x for x in _b.get("greenhouse", [])}   # early warning: these Greenhouse boards probably have a new role in our fields; put them in front of the next round (gh_first.txt)
+G1 = sorted({GH.get(nn(x["board"])) or GH.get(nn(x["company"])) for x in W if x["imp"] <= 8 and NS["ENG"].search(x["title"]) and not NS["NO"].search(x["title"]) and (NS["LEVEL"].search(x["title"]) or NS["AI_TITLE"].search(x["title"]))} - {None})
+json.dump(G1, open(SC + f"rfj_{tag}_gh.json", "w")); print(f"  + Greenhouse boards to read first: {len(G1)} {','.join(G1)[:600]}")
 print(f"remotefirstjobs.com: {calls} requests in {time.time() - t0:.0f} s, {len(R)} jobs, {len(W)} since {time.strftime('%Y-%m-%d', time.gmtime(CUT))}, employers {len({x['board'] for x in W})}, left out {dict(skipped)}; searches that did not reach back to the cut: {len(short)} {short[:12]}")

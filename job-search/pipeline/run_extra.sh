@@ -16,3 +16,4 @@ wait
 for n in small kula ttrec eu lveu oracle comeet; do echo "== $n: $(grep -v '^  ' $H/x_${n}_$T.log | tail -3 | tr '\n' ' ' | cut -c1-420)"; done
 python3 newkept.py $H/sa_$T.json $H/ku_$T.json $H/tr_$T.json $H/eu$T.json $H/lves_$T.json $H/orc_$T.json $H/cm_$T.json 2>&1 | cut -c1-300
 python3 softnew.py $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
+python3 unjudged.py 2>&1 | cut -c1-300   # every flagged role must end up in rows.json or reviewed_out.json

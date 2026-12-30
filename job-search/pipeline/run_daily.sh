@@ -11,7 +11,7 @@
 # owntitles.py: ~730 funded companies' own careers pages in a browser (roles that no job board carries; new = not there at the last run).
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (alert e-mails only), Eightfold's search service (eightfold.py, refuses quickly).
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
-[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw fw aij adpmy rfj faj tgf]"; exit 1; }
+[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw fw aij adpmy rfj faj tgf iso]"; exit 1; }
 shift; ONLY=" $* "; cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
 want() { [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $1 "* ]]; }
 run() { local n=$1; shift; want "${n%_*}" || return 0; timeout 7000 env "$@" > $H/d_${n}_$T.log 2>&1; echo "exit $?" >> $H/d_${n}_$T.log; }
@@ -47,12 +47,13 @@ run adpmy python3 adpmy.py $T 7 &        # employers' own career sites on ADP My
 run rfj  python3 remotefirst.py $T 7 &   # Remote First Jobs' free public jobs API (21,000 employers' career pages, remote roles; about 20 minutes)
 run faj  python3 fastaijobs.py $T 7 changed &   # fastaijobs.com: AI startups whose page changed since the last read (about 200 a day)
 run tgf  python3 tangerine.py $T 7 &     # tangerinefeed.net: remote roles, about 30 pages
+M=active; [ $(date +%u) = 1 ] && M=all; run iso python3 -u isolved.py $T 7 $M &   # ~7,400 mid-size employers on iSolved (2026-12-30); Mondays all of them, else the active ones
 wait
-for x in rfj faj tgf; do   # aggregators: screened offline with the usual title / place / pay / company rules; the employer's own posting and date are checked by hand
+for x in rfj faj tgf iso; do   # aggregators: screened offline with the usual title / place / pay / company rules; the employer's own posting and date are checked by hand
   [ -s $H/${x}_${T}_raw.json ] && HARVEST_FROM=$H/${x}_${T}_raw.json HARVEST_ALL=1 HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 timeout 600 python3 harvest.py ${x}s$T 7 all > $H/d_${x}s_$T.log 2>&1
 done
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
-F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T e8m_$T mc_$T rfjs$T fajs$T tgfs$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
+F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T e8m_$T mc_$T rfjs$T fajs$T tgfs$T isos$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
 python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first

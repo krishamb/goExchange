@@ -1018,10 +1018,46 @@ async def upload_resume(page, job):
     if state.startswith("attached"):
         job.ans("Resume", name)
         await page.wait_for_timeout(3000)   # the parse (GET /resume/parse) may prefill summary / work history / education
+        for _ in range(12):   # it can take longer than that: wait until the number of entries stands still
+            a = await page.locator("li.experience").count(); await page.wait_for_timeout(1000)
+            if a and a == await page.locator("li.experience").count(): break
+        try: await tidy_experience(page, job)
+        except Exception as e: job.report["errors"].append(f"work history not tidied: {type(e).__name__}")
         return True
     up = job.report.get("resume_upload_http")
     job.miss({"label": "Resume upload (not confirmed on the page" + (f"; the upload answered HTTP {up}" if up else "") + ")", "kind": "file"})
     return False
+
+# 2026-12-30: Breezy's resume parser turns every job of the resume into an entry and guesses the dates (it gave the last
+# company an end date that is wrong). Applicant 2026-12-22: "Fill up all the questions like Employment info filling only
+# hyperion AI". So one work entry is kept and written out exactly, the others are deleted, and one school entry stays.
+WORK_ENTRY = {"company_name": "Hyperion AI", "title": "CTO & Technical Co-Founder", "date_start": "2023-01-01", "date_end": "2026-06-30"}
+SCHOOL_ENTRY = {"school_name": "University of Madras", "field_of_study": "Computer Science and Engineering", "date_start": "1991-08-01", "date_end": "1995-05-31"}
+async def tidy_experience(page, job):
+    """keep one Work History entry (Hyperion AI, exact dates) and one Education entry; delete what the parser made up"""
+    out = {}
+    for name, model, want, keep_rx in (("Work History", "candidatePosition", WORK_ENTRY, r"hyperion"), ("Education", "candidateSchool", SCHOOL_ENTRY, r"madras")):
+        li = page.locator(f'li.experience:has([ng-model="{model}.{next(iter(want))}"])')
+        n = await li.count()
+        if not n: continue
+        names = [await li.nth(i).locator(f'[ng-model="{model}.{next(iter(want))}"]').input_value() for i in range(n)]
+        keep = next((i for i, v in enumerate(names) if re.search(keep_rx, v, re.I)), 0)
+        same = bool(re.search(keep_rx, names[keep], re.I))
+        for i in range(n - 1, -1, -1):
+            if i == keep: continue
+            await li.nth(i).locator("a.del-pos").click(timeout=4000)
+            for _ in range(20):
+                if await li.count() < n: break
+                await page.wait_for_timeout(100)
+            n = await li.count()
+        one = li.first
+        for k, v in want.items():
+            await one.locator(f'[ng-model="{model}.{k}"]').fill(v, timeout=4000)
+        if not same: await one.locator(f'[ng-model="{model}.summary"]').fill("", timeout=4000)   # another company's text
+        got = {k: await one.locator(f'[ng-model="{model}.{k}"]').input_value() for k in want}
+        out[name] = {"entries": await li.count(), "parsed": len(names), **got}
+        if await li.count() != 1 or got != want: job.report["errors"].append(f"{name}: the entries could not be tidied")
+    job.report["experience_tidied"] = out
 
 async def dump(page, job, tag):
     if not os.environ.get("BZ_DUMP"): return

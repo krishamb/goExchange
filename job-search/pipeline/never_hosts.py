@@ -26,6 +26,8 @@ FIXED.update({"icrunchdata.com": "robots.txt closes everything", "techjobsforgoo
 FIXED.update({h: "its terms forbid scraping / automated access (read 2026-12-30)" for h in ("www.ethereumjobboard.com", "ethereumjobboard.com", "sailonchain.com", "www.sailonchain.com", "wearedistributed.org")})
 FIXED.update({h: "its terms forbid scraping / automated tools (read 2026-12-30)" for h in ("zapply.jobs", "www.newyorktechjobs.com", "newyorktechjobs.com", "bot-jobs.com", "resumax.ai", "jobmesh.io")})
 FIXED.update({"roletrackr.com": "refuses scripts (429)", "whoishiring.us": "refuses (403)"})   # read 2026-12-30
+FIXED.update({"www.paycomonline.net": "terms (2026-12-30): paycom.com/terms-of-use forbids any automated system to extract data", "paycomonline.net": "terms (2026-12-30): see www.paycomonline.net", "www.paycom.com": "terms (2026-12-30): no automated extraction"})
+FIXED.update({"www.applicantpro.com": "robots.txt (2026-12-30): closed to ClaudeBot, Claude-Web and anthropic-ai; single postings on <employer>.applicantpro.com are open", "www.cmbinfo.com": "2026-12-30: careers page answers 403 to scripts"})
 SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping", "app.dover.com": "Dover's terms forbid robots"}   # one posting, to apply to it, is fine
 try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
 except OSError: pass
