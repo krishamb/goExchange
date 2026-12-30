@@ -2959,3 +2959,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~19:05Z **Workday:** four single searches within 25 minutes brought the Cloudflare check back: at most two lookups per hour, after the pause in blocks.json has ended.
 - 2026-12-30 ~19:20Z **European Greenhouse companies are also served by the ordinary public job-board service** (boards-api.greenhouse.io/v1/boards/<token>/jobs; 81 of them came through it in the last three days, one of them led to an
   application today). So the tokens of gh_eu_boards.json that are not followed yet go through the slow loop with the other unfollowed boards (GH_POOL), and gh_eu.py no longer reads the European web pages in bulk.
+- 2026-12-30 ~21:25Z Source idea, not used yet: **Adzuna's public job API** (api.adzuna.com). Its terms name "Personal job search" as a permitted use; a free key comes with a
+  registration, which only the applicant can do (developer.adzuna.com). The key goes in the address (app_id, app_key), not in a header, so it would have to be an environment
+  variable (ADZUNA_APP_ID / ADZUNA_APP_KEY), set by the applicant in the environment's settings. Results carry company, title, place, creation date and a link. Gain: employers on
+  Workday, iCIMS, UKG, Paycom, Dayforce that cannot be listed from here; only the Workday part could be applied to by the bot. www.adzuna.com itself stays closed (robots.txt).
+- 2026-12-30 ~20:40Z Greenhouse companies never followed: about 750 boards read (40,000 postings), not one fitting role of this week. The followed ones first, always; the others only
+  when nothing else is left to read.

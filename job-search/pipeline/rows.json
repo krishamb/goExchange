@@ -84220,5 +84220,29 @@
   "id": "6ef36686dbdd",
   "added": "2026-12-30T21:06:51Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Modern Treasury",
+  "title": "Engineering Manager",
+  "url": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a",
+  "apply_url": "https://jobs.ashbyhq.com/moderntreasury/9ef06339-8e6e-4f67-9d43-1e24e44e1c5a/application",
+  "note": "Posted 2026-12-30 (ashby); Hybrid, San Francisco (hybrid); $245K - $285K. Posted 2026-12-30 (employer's board); San Francisco hybrid; $245K-$285K. Leads the Trust team: onboarding workflows and risk platform for payments and stablecoins; 5+ years of engineering management; Rails and React stack. Source: hourly sweep 1230l.",
+  "id": "d12d3e0eb4ca",
+  "added": "2026-12-30T21:55:41Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Sieve",
+  "title": "Member of Technical Staff, Internal Platform",
+  "url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
+  "apply_url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638/application",
+  "note": "Posted 2026-12-30 (ashby); OnSite, San Francisco (on site); pay not stated. Posted 2026-12-30 (employer's board); San Francisco, in person, days not stated; pay not stated. Data lab for frontier AI: shared infrastructure, APIs, multi-cloud pipelines in Python / Go. Source: hourly sweep 1230l.",
+  "id": "68e59facdcf3",
+  "added": "2026-12-30T21:55:41Z",
+  "sent": []
  }
 ]
