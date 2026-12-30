@@ -2957,3 +2957,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   lead duties and pay up to $300K). So the soft lines of every Greenhouse round are read as well, and the watcher wakes for them. The European Greenhouse site stays closed for sweeps after a refusal, but opening one posting there to
   apply is fine (done today without trouble).
 - 2026-12-30 ~19:05Z **Workday:** four single searches within 25 minutes brought the Cloudflare check back: at most two lookups per hour, after the pause in blocks.json has ended.
+- 2026-12-30 ~19:20Z **European Greenhouse companies are also served by the ordinary public job-board service** (boards-api.greenhouse.io/v1/boards/<token>/jobs; 81 of them came through it in the last three days, one of them led to an
+  application today). So the tokens of gh_eu_boards.json that are not followed yet go through the slow loop with the other unfollowed boards (GH_POOL), and gh_eu.py no longer reads the European web pages in bulk.
