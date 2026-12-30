@@ -1,102 +1,189 @@
 {
 "1ffccareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
 },
 "800flowerscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 57
 },
 "800flowersseasonalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "Powerback": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 2
 },
 "academybankcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 46
 },
 "acadianambulance": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "acbjcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
+},
+"accesscorpcareers": {
+"last": "2026-12-30",
+"total": 57
 },
 "acmefreshexternalcareercenter": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 20
 },
 "acmerefrigeration": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "advancelocalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 20
 },
 "advantagedentalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 43
 },
 "advantestcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 351
 },
 "advicscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "afcindustries": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "afniexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 59
+},
+"agbinvestigativeservices": {
+"last": "2026-12-30",
+"total": 85
 },
 "ahfexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 146
+},
+"ahscareers": {
+"last": "2026-12-30",
+"total": 69
 },
 "aiu": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "alamogroupexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 88
 },
 "albanyjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 105
 },
 "alside": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 21
 },
 "amarrexternaljobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 61
 },
 "americanwoodmarkcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 32
 },
 "ameritasexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "amnav": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 3
 },
 "anchorharvey": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 22
 },
 "andyfrain": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 172
+},
+"apply": {
 "since": "2026-12-30"
 },
 "aptim-professional-careers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 174
 },
 "aptivcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 71
 },
 "archamenitiescareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 174
+},
+"armedforcesbankcareers": {
+"last": "2026-12-30",
+"total": 10
 },
 "asarco": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 83
 },
 "asmexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 118
 },
 "associated": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "astellas": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 72
 },
 "astemo": {
 "last": "2026-12-30",
@@ -104,284 +191,526 @@
 "total": 14
 },
 "aticareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 219
 },
 "atiexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 80
 },
 "atlanticshores": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 3
 },
 "atlascareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 84
 },
 "auduboncorporatecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 223
 },
 "audubonfieldbasecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 108
 },
 "autocountrycbgcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "awg": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 56
+},
+"babcockwilcoxcareers": {
+"last": "2026-12-30",
+"total": 99
 },
 "bakerdistributing": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 76
 },
 "bankunitedexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 73
 },
 "bayshorepointe": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 5
+},
+"bbqholdingscareers": {
+"last": "2026-12-30",
+"total": 646
+},
+"beaconbankjobs": {
+"last": "2026-12-30",
+"total": 81
 },
 "belforfranchisegroup": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "bellbank": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 59
 },
 "belletire": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 127
 },
 "bessemer": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 35
+},
+"bitcocareers": {
+"last": "2026-12-30",
+"total": 0
+},
+"biworldwide": {
+"last": "2026-12-30",
+"total": 19
 },
 "blockbyblock": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 80
 },
 "bloominsurance": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "bluskycareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 47
 },
 "boottbarnext": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1526
 },
 "boschbuildingtechnologies": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 111
+},
+"boudinexternal": {
+"last": "2026-12-30",
+"total": 135
 },
 "bphccareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 101
 },
 "bradycorp": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 173
 },
 "brcoffeejobs": {
-"since": "2026-12-30"
-},
-"brickyardhealthcare": {
-"since": "2026-12-30"
-},
-"brownandrootexternal": {
-"since": "2026-12-30"
-},
-"burgerking": {
-"since": "2026-12-30"
-},
-"capstonecareersite": {
-"since": "2026-12-30"
-},
-"carrierenterprise": {
-"since": "2026-12-30"
-},
-"cavendertoyota": {
-"since": "2026-12-30"
-},
-"cbminingextcx": {
-"since": "2026-12-30"
-},
-"cbroextcx": {
-"since": "2026-12-30"
-},
-"ccchicagocareers": {
-"since": "2026-12-30"
-},
-"cciindustrialservicesjobs": {
-"since": "2026-12-30"
-},
-"cclcareers": {
-"since": "2026-12-30"
-},
-"ccpcareers": {
-"since": "2026-12-30"
-},
-"centralbancompany": {
-"since": "2026-12-30"
-},
-"championaerospace": {
-"since": "2026-12-30"
-},
-"charterschoolsusa": {
-"since": "2026-12-30"
-},
-"childdevelopmentschoolsexternal": {
-"since": "2026-12-30"
-},
-"cjkjobs": {
-"since": "2026-12-30"
-},
-"claritevcareers": {
-"since": "2026-12-30"
-},
-"claritevprivate": {
-"since": "2026-12-30"
-},
-"climateproscx": {
-"since": "2026-12-30"
-},
-"cmpcareers": {
-"since": "2026-12-30"
-},
-"colehaanretailstores": {
-"since": "2026-12-30"
-},
-"columbiaexternalcareersite": {
-"since": "2026-12-30"
-},
-"completehealthcareerexternal": {
-"since": "2026-12-30"
-},
-"confidentialwwt": {
-"since": "2026-12-30"
-},
-"conservicecareers": {
-"since": "2026-12-30"
-},
-"constelliscareers": {
-"since": "2026-12-30"
-},
-"coushattajob": {
-"since": "2026-12-30"
-},
-"cpimpp": {
-"since": "2026-12-30"
-},
-"crenlocareers": {
-"since": "2026-12-30"
-},
-"cscexternalcareersite": {
-"since": "2026-12-30"
-},
-"csdentalext": {
-"since": "2026-12-30"
-},
-"ctu": {
-"since": "2026-12-30"
-},
-"denverwaterexternalcs": {
-"since": "2026-12-30"
-},
-"dfa": {
-"since": "2026-12-30"
-},
-"dfhextcareersite": {
-"since": "2026-12-30"
-},
-"directtravelcanada": {
-"since": "2026-12-30"
-},
-"doncastersexternalcareersite": {
-"since": "2026-12-30"
-},
-"dxlcareer": {
-"since": "2026-12-30"
-},
-"eastcoastmetal": {
-"since": "2026-12-30"
-},
-"eastersealsmidwest": {
-"since": "2026-12-30"
-},
-"eccedaff": {
-"since": "2026-12-30"
-},
-"eckerdconnects": {
-"since": "2026-12-30"
-},
-"ecsdataandaijobs": {
-"since": "2026-12-30"
-},
-"ecsfederal": {
-"since": "2026-12-30"
-},
-"ephraimmcdowell": {
-"since": "2026-12-30"
-},
-"esacareers": {
-"since": "2026-12-30"
-},
-"essex-solutions": {
-"since": "2026-12-30"
-},
-"extcsskbatteryam": {
-"since": "2026-12-30"
-},
-"externalcvrenergy": {
-"since": "2026-12-30"
-},
-"externalhaincareersite": {
-"since": "2026-12-30"
-},
-"externallincarecareers": {
-"since": "2026-12-30"
-},
-"externalpmacompanies": {
-"since": "2026-12-30"
-},
-"fabickcatcareers": {
-"since": "2026-12-30"
-},
-"fcajobs": {
-"since": "2026-12-30"
-},
-"fedex": {
 "fails": 1,
 "last": "2026-12-30",
 "off": false,
 "since": "2026-12-30",
 "total": null
 },
+"brickyardhealthcare": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 198
+},
+"brownandrootexternal": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 748
+},
+"burgerking": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1544
+},
+"capstonecareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1276
+},
+"carrierenterprise": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 126
+},
+"cavendertoyota": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
+},
+"cbminingextcx": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
+},
+"cbroextcx": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 104
+},
+"ccchicagocareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
+},
+"cciindustrialservicesjobs": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 54
+},
+"cclcareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 87
+},
+"ccpcareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 80
+},
+"centralbancompany": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"championaerospace": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 11
+},
+"charterschoolsusa": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 130
+},
+"childdevelopmentschoolsexternal": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 318
+},
+"cjkjobs": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 121
+},
+"claritevcareers": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"claritevprivate": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"climateproscx": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 65
+},
+"cmpcareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
+},
+"colehaanretailstores": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 117
+},
+"columbiaexternalcareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 53
+},
+"completehealthcareerexternal": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 33
+},
+"confidentialwwt": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 14
+},
+"conservicecareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
+},
+"constelliscareers": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"coushattajob": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 58
+},
+"cpimpp": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 12
+},
+"crenlocareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 50
+},
+"cscexternalcareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 23
+},
+"csdentalext": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 9
+},
+"ctu": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 47
+},
+"denverwaterexternalcs": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 6
+},
+"dfa": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 566
+},
+"dfhextcareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 65
+},
+"directtravelcanada": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
+},
+"doncastersexternalcareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
+},
+"dxlcareer": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 78
+},
+"eastcoastmetal": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"eastersealsmidwest": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 64
+},
+"eastmancreditunion": {
+"last": "2026-12-30",
+"total": 7
+},
+"eccedaff": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 170
+},
+"eckerdconnects": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"ecsdataandaijobs": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
+},
+"ecsfederal": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 280
+},
+"ephraimmcdowell": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 122
+},
+"esacareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 609
+},
+"essex-solutions": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 45
+},
+"everbank": {
+"last": "2026-12-30",
+"total": 3
+},
+"extcsskbatteryam": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 15
+},
+"externalcvrenergy": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 51
+},
+"externalhaincareersite": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 9
+},
+"externallincarecareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 677
+},
+"externalpmacompanies": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 25
+},
+"fabickcatcareers": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 84
+},
+"fbjobs": {
+"last": "2026-12-30",
+"total": 19
+},
+"fcajobs": {
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 918
+},
+"fedex": {
+"fails": 2,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
 "fhcexternal": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
+},
+"financialpartnerscareers": {
+"last": "2026-12-30",
+"total": 0
 },
 "fmgexternaljobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 19
 },
 "fossmaritime": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "foundationpartners": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 108
 },
 "fsafederal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
 },
 "fsbuilderresources": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 16
 },
 "fsrcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1
 },
 "ftdcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "fxiexternalsite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 57
 },
 "garelickfarms": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 48
 },
 "gatewaysupply": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 15
+},
+"gecucareers": {
+"last": "2026-12-30",
+"total": 8
 },
 "gemairedistributors": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 63
 },
 "genscocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 29
 },
 "gnc": {
 "last": "2026-12-30",
@@ -389,469 +718,829 @@
 "total": 417
 },
 "goodwillofky": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "gpaexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 21
 },
 "gratonresortcasino": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 45
 },
 "greatwestcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 37
 },
 "grinnellstudent": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 88
 },
 "guitarcenterexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1810
 },
 "haecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 155
 },
 "harborhealthcare": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 162
 },
 "hawaiiantelcomcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 13
 },
 "hccexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 110
 },
 "hdcontactcentercareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "heartland": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "heico": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 278
 },
 "hendrickson": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 191
 },
 "heritagecareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1644
 },
 "herocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 122
 },
 "hillerexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 128
 },
 "hindextcs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1
 },
 "hmsacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 113
 },
 "hodgecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 54
 },
 "holdenincjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
 },
 "houseofraefordcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 37
 },
 "hubbardbroadcasting": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 53
 },
 "huntregional": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 122
 },
 "idlogistics": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 167
 },
 "iemcareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "ihopcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 15
 },
 "illumifinexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "impeljobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "industrialnettingcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "infocisionexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "inspiracareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 34
+},
+"integronsystemscareers": {
+"last": "2026-12-30",
+"total": 6
 },
 "ipgjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 78
 },
 "jacksonhospital": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 144
 },
 "jacksonville": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "jasperproducts": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 9
 },
 "jhmremploymentcenter": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 23
 },
 "johnrayandsonscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 5
 },
 "joinaegvision": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 520
 },
 "jsmcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 391
 },
 "jt4currentopeningscx3": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 202
 },
 "justritesafetygroupcareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "kayandassociates": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 223
 },
 "kearfott": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 54
 },
 "kemps": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 48
 },
 "kendo": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 23
 },
 "kimballcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 29
 },
 "kimptonhotelsandrestaurantscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 363
 },
 "kmmboonville": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "kmmmaryville": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "kmwcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 317
 },
 "knowles": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 33
 },
 "lifewisecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 6253
 },
 "llboexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 60
 },
 "lmccareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 43
 },
 "lrsrecycles": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 60
 },
 "majorsmanagement": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 465
 },
 "marcocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 39
 },
 "maslowmedia": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 6
 },
 "matthewsintljobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 98
 },
 "maximcranecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 37
 },
 "mayfielddairyfarms": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "mcphs": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "merakeycareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 907
 },
 "mercurysystemscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 130
 },
 "metalsusacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
 },
 "metropowercareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 68
 },
 "metrowest": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "mfbfocexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 32
 },
 "michigansugar": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 19
 },
 "midcocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 26
 },
 "millermfgcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 9
+},
+"mizkancareers": {
+"last": "2026-12-30",
+"total": 16
 },
 "mohelacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 6
 },
 "morbark": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 17
 },
 "mticareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 14
 },
 "murphyusa": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "ncha": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 118
 },
 "ncpjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 137
 },
 "newegg": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 24
 },
 "nexion": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 312
 },
 "nextcareprovider": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 42
 },
 "nhbbcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
 },
 "northwoodoffice": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "npgexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 36
 },
 "nriusaexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
+},
+"ofbexternal": {
+"last": "2026-12-30",
+"total": 44
 },
 "oldcolonyymca": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 215
 },
 "optaliscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 275
 },
 "orionexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 142
 },
 "orionhiddencareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 141
 },
 "orthoindy": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
 },
 "pacificstatesmarinecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 12
 },
 "patriotexternal": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 50
 },
 "pbna": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "peachtreecareer": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "pengatehandling": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "pennengineering": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 61
 },
 "pennoniexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 167
 },
 "pennwestcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "pepboyscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "petiqman": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 10
 },
 "pipestonecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 108
 },
 "plastechcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 16
 },
 "plumberzcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1
 },
 "plymouthrock": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 61
+},
+"pomeroy": {
+"last": "2026-12-30",
+"total": 35
 },
 "prattexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 559
 },
 "primecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 737
 },
 "primesourceexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 122
 },
 "puremext": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 23
 },
 "purposecareexternalsite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 268
 },
 "quickchek": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "raymondcorpcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 137
 },
 "raymourotp": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 188
 },
 "rayusexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 274
 },
 "rcacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 120
 },
 "regalgroup": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 15
 },
 "reladynecareersplus": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
 },
 "remingtonhotelscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 440
 },
 "remingtonhotelspremiercareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "retailexternalfollett": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 85
 },
 "revecorecareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "ridenowpowersports": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 149
 },
 "rivetuscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 48
 },
 "rjwlogistics": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 59
 },
 "rkkcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 201
 },
 "rlgcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 91
 },
 "ruan": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 6
 },
 "ruralmetrofire": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 42
+},
+"safehavencs": {
+"last": "2026-12-30",
+"total": 222
 },
 "safetymanagementsystems": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 30
 },
 "salvarmycareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 858
 },
 "sappbroscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 164
 },
 "scacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 167
 },
 "schultehotelcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1
 },
 "schwans": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 440
 },
 "scoularcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 50
 },
 "sdgecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "seaboardfoodscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 59
 },
 "seasonalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "shapecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 49
 },
 "shellmobilityandconvenience": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 35
 },
 "signatureperformancecareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "simmondsprecision": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 51
 },
 "skyriver": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "skyrivermyjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 38
 },
 "slakeycareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "smcexternalcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 70
 },
 "sminternal": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "sms": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 35
 },
 "solisexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 111
 },
 "southernhealthcare": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 308
 },
 "speedqueencareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 1
+},
+"spsservicing": {
+"last": "2026-12-30",
+"total": 9
 },
 "spurwink": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "ssacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 41
 },
 "sscjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 113
+},
+"ssfcucareers": {
+"last": "2026-12-30",
+"total": 37
 },
 "stbarnabascareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 395
 },
 "steelpartnerscareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "stellantisexternalcx": {
 "last": "2026-12-30",
@@ -859,22 +1548,38 @@
 "total": 149
 },
 "stevemaddencareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "stevemaddenretailcareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "stjosephsyonkersjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 61
 },
 "superproducts": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 22
 },
 "suvetocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 155
 },
 "swisspremiumdairy": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 5
 },
 "symetraexternal": {
 "last": "2026-12-30",
@@ -882,155 +1587,281 @@
 "total": 71
 },
 "synovuscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 165
 },
 "tadedicated": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "talcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 67
 },
 "tannercareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 241
 },
 "tecometunitedstates": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 69
 },
 "temperatureequipment": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 29
 },
 "thdcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 8
 },
 "thegoodmangroupexternalcs": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "thelegalaidsociety": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 27
+},
+"ticfcareers": {
+"last": "2026-12-30",
+"total": 4
+},
+"tideworkscareers": {
+"last": "2026-12-30",
+"total": 0
 },
 "tigacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 13
 },
 "tirediscounters": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 251
 },
 "tmhcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 72
 },
 "topcarelandscape": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "toyocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 13
 },
 "toyotaboshokuamerica": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 45
 },
 "toyotaliftnw": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 4
 },
 "tpxcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 7
 },
 "trinitysolarextcs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 208
 },
 "trulitecareers1": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 113
 },
 "udmercycareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 36
 },
 "ug2": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 120
 },
 "useleccareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 82
 },
 "utzexternalcareer1": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 89
 },
 "valiantexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 299
 },
 "vallenext": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 157
 },
 "vbqcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 12
+},
+"venablebluecareers": {
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"total": null
 },
 "venablebusinessprofessionalcareers": {
-"since": "2026-12-30"
+"fails": 1,
+"last": "2026-12-30",
+"off": false,
+"since": "2026-12-30",
+"total": null
 },
 "versovacareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 72
 },
 "vnbcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 231
 },
 "volarehealth": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 180
 },
 "vslcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 192
 },
 "wabashcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 151
 },
 "walserjobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 134
 },
 "washingtonradiologyexternalcs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 27
 },
 "wasteprocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 345
 },
 "watscocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 42
 },
 "welchcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 32
 },
 "wesbancocareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 0
 },
 "westlibertyfoodscareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 36
 },
 "westrockcoffeeexternaljobs": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 146
 },
 "whitsonsculinarygroup": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 282
 },
 "wispakcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 28
 },
 "woodsheatingcareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 2
 },
 "wpbeveragescareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 15
 },
 "wsb_careers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 114
 },
 "wwtexternalcareersite": {
 "last": "2026-12-30",
 "since": "2026-12-30",
 "total": 390
 },
+"wwtsoftchoicecareersite": {
+"last": "2026-12-30",
+"total": 78
+},
 "yamahaexternalcareersite": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 62
 },
 "ymcapkccareers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 175
 },
 "youngbrothers": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 14
+},
+"youngfranklintactair": {
+"last": "2026-12-30",
+"total": 14
 },
 "zumiezhomeoffice": {
-"since": "2026-12-30"
+"last": "2026-12-30",
+"since": "2026-12-30",
+"total": 14
 }
 }

@@ -9,10 +9,10 @@
   "at_ts": 1798635322.6608179
  },
  "myworkdayjobs.com": {
-  "until": 1798614960.1338573,
+  "until": 1798639724.2097588,
   "code": 429,
-  "at": "2026-12-30T06:16:00Z",
-  "note": "single search request (duckcreek)"
+  "at": "2026-12-30T13:08:44Z",
+  "note": "single posting request"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -5673,5 +5673,11 @@
   "code": 403,
   "at": "2026-12-30T11:24:37Z",
   "note": "ownpages.py"
+ },
+ "evolent.wd1.myworkdayjobs.com": {
+  "until": 1798639674.424737,
+  "code": 403,
+  "at": "2026-12-30T13:07:54Z",
+  "note": "single posting request; answer 'S22 permission denied' (posting withdrawn)"
  }
 }

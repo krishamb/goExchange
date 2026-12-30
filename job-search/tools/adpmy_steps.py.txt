@@ -1,0 +1,74 @@
+# adpmy_steps.py.txt - functions for the page runner (repl.py / rc.sh) to complete an application on ADP "My Jobs" (myjobs.adp.com).
+# Written 2026-12-30 from a run that ended with "Application Submitted!". Put this file in front of each command:
+#   (cat tools/adpmy_steps.py.txt; echo 'await start()') | ./rc.sh <name> 90
+# Order: start() -> code("123456") -> notice() -> contact() -> source("LinkedIn" / "<Company> Career Site") -> docs(RESUME, COVER or None) -> eeo() -> ask()
+#        -> answer(...) one question at a time, the next one appears after each -> send()  (the last "Next" SUBMITS: there is no review page)
+# P holds the applicant's contact data (from the private profile); nothing personal is written in this file.
+NEXT = re.compile(r"^\s*Next\s*$")
+async def text(n=2500):
+    t = await pg.evaluate("() => document.body.innerText"); t = re.sub(r"\n\s*\n+", "\n", t).split("Teams & roles")[0]; out(t[:n]); return t
+async def cookies():   # the box at the bottom covers lists
+    await pg.evaluate("() => { const b = document.querySelector('#onetrust-close-btn-container button, #onetrust-reject-all-handler'); if (b) b.click() }"); await pg.wait_for_timeout(500)
+async def nxt(wait=6500):
+    await pg.locator("sdf-button", has_text=NEXT).first.click(); await pg.wait_for_timeout(wait)
+async def start():
+    await pg.wait_for_timeout(2500); await cookies(); await pg.locator("sdf-button", has_text="Apply").first.click(); await pg.wait_for_timeout(6500)
+    i = pg.locator("sdf-input#userEmail input, input#input").first; await i.click(); await i.press_sequentially(P["email"], delay=60); await pg.wait_for_timeout(700)
+    await pg.locator("sdf-button", has_text="Continue").first.click(); await pg.wait_for_timeout(7000); await text(600)   # now read the 6-digit code in the mailbox (from adp.com, valid 15 minutes)
+async def code(c):
+    i = pg.locator("sdf-input input, input#input").first; await i.click(); await i.press_sequentially(c, delay=90); await pg.wait_for_timeout(8000); await text(1200)
+    out([x for x in await pg.evaluate("() => [...document.querySelectorAll('a')].map(a => a.innerText.trim() + ' | ' + a.href)") if re.search(r"(?i)statement|privacy|terms", x)][:6])   # READ what the notice links before notice()
+async def notice():
+    b = pg.locator("#accept-button").first
+    if await b.count(): await b.click(); await pg.wait_for_timeout(13000)
+    c = pg.locator("sdf-checkbox").first
+    if await c.count(): await c.click(); await pg.wait_for_timeout(600); out("checked", await c.evaluate("e => e.checked")); await nxt()
+    await text(2200)
+async def pick(sel, label):   # sdf-select-simple: every option exists twice, only the copy in the opened list has a size
+    S = pg.locator(sel).first; await S.scroll_into_view_if_needed(); await pg.wait_for_timeout(300); b = await S.bounding_box()
+    W = """(s) => { const g = document.querySelector(s); const o = []; const walk = r => r.querySelectorAll('*').forEach(e => { if (e.tagName === 'SDF-SELECT-ITEM') { const b = e.getBoundingClientRect(); if (b.width) o.push([(e.innerText || e.textContent || '').trim(), b.x, b.y, b.width, b.height]) } if (e.shadowRoot) walk(e.shadowRoot) }); walk(g); if (g.shadowRoot) walk(g.shadowRoot); return o }"""
+    await pg.mouse.click(b["x"] + b["width"] / 2, b["y"] + b["height"] - 18); await pg.wait_for_timeout(1500); f = pg.locator(sel + " #select-filter-input")
+    if await f.count() and await f.is_visible(): await f.fill(label); await pg.wait_for_timeout(900)
+    v = [k for k in await pg.evaluate(W, sel) if k[0] == label]
+    if not v: out("NOT OFFERED:", label, [k[0] for k in await pg.evaluate(W, sel)][:40]); return False
+    await pg.mouse.click(v[0][1] + 40, v[0][2] + v[0][4] / 2); await pg.wait_for_timeout(1500)
+    out(sel, "->", await pg.evaluate("(s) => { const v = document.querySelector(s).value; return v && v.label }", sel)); return True
+async def contact():   # texts and automated calls stand on "No": left alone and checked
+    await cookies()
+    for lab, val in (("Address 1", P["street"]), ("^City", "Santa Clara"), ("ZIP|Postcode|Postal", P["zip"])):
+        i = pg.get_by_role("textbox", name=re.compile(lab)).first; await i.click(); await i.fill(val); await i.press("Tab"); await pg.wait_for_timeout(500); out(lab, "len", len(await i.input_value()))
+    if not await pg.evaluate("() => { const v = document.querySelector('#field_country'); return v && v.value && v.value.label }"): await pick("#field_country", "United States")
+    await pick("#field_state", "California")
+    out("texts / calls", await pg.evaluate("() => [...document.querySelectorAll('sdf-radio-button')].map(b => [b.getAttribute('value') || b.value, !!b.checked])"))
+    ph = await pg.evaluate("() => [...document.querySelectorAll('sdf-phone-number-input')].map(e => (e.value || '').length)"); out("phone length", ph)
+    await nxt(); await text(900)
+async def source(label):
+    if await pick("#field_PRIMARY_SOURCE", label): await nxt(); await text(900)
+async def upload(button, path):
+    await pg.get_by_role("button", name=re.compile(button, re.I)).first.click(); await pg.wait_for_timeout(2500)
+    async with pg.expect_file_chooser(timeout=9000) as fc: await pg.get_by_role("button", name=re.compile("Select a file", re.I)).last.click()
+    await (await fc.value).set_files(path); await pg.wait_for_timeout(3500); await pg.locator("#accept-button").last.click(); await pg.wait_for_timeout(6500)
+async def docs(resume, cover=None):
+    await upload("^upload Resume", resume)
+    if cover and await pg.get_by_role("button", name=re.compile("^upload Optional", re.I)).count(): await upload("^upload Optional", cover)
+    t = await text(700); out("resume attached", resume.split("/")[-1] in t); await nxt(); await text(1500)
+RAD = "() => [...document.querySelectorAll('sdf-radio-group')].map((g, i) => [i, (g.label || '').slice(0, 420), [...g.querySelectorAll('sdf-radio-button')].map(b => [(b.label || b.innerText || '').trim().slice(0, 120), !!b.checked])])"
+async def eeo():   # voluntary: "decline" exists for every question
+    for i, _, k in await pg.evaluate(RAD):
+        j = next((n for n, x in enumerate(k) if re.search(r"(?i)decline|do not want|don.t wish|not wish|choose not|prefer not", x[0])), None)
+        if j is None: out("no way to decline in", i, k); continue
+        await pg.locator("sdf-radio-group").nth(i).locator("sdf-radio-button").nth(j).click(); await pg.wait_for_timeout(500)
+    out([[i, [x[0] for x in k if x[1]]] for i, _, k in await pg.evaluate(RAD)])
+async def ask():
+    for q in await pg.evaluate("() => [...document.querySelectorAll('sdf-select-simple')].map((g, i) => [i, g.label, (g.value && g.value.label) || '', (g.items || []).map(x => (x.label || '').trim()).slice(0, 16)])"): out("SELECT", q)
+    for q in await pg.evaluate(RAD): out("RADIO", q)
+    out("OTHER", await pg.evaluate("() => { const r = []; const walk = n => n.querySelectorAll('*').forEach(e => { if (/^SDF-(CHECKBOX|CHECKBOX-GROUP|INPUT|TEXTAREA|MULTI.*)$/.test(e.tagName)) r.push([e.tagName, (e.label || e.getAttribute('aria-label') || e.innerText || '').slice(0, 300), String(e.value || e.checked || '').slice(0, 40)]); if (e.shadowRoot) walk(e.shadowRoot) }); walk(document); return r }"))
+async def answer(kind, i, label):   # answer("radio", 0, "No") / answer("select", 1, "Yes")
+    if kind == "radio":
+        k = (await pg.evaluate(RAD))[i][2]; n = next((n for n, x in enumerate(k) if x[0] == label), None)
+        if n is None: out("NOT OFFERED:", label, k); return
+        b = pg.locator("sdf-radio-group").nth(i).locator("sdf-radio-button").nth(n); await b.scroll_into_view_if_needed(); await b.click(); await pg.wait_for_timeout(1500)
+    else:
+        await pg.evaluate("(i) => document.querySelectorAll('sdf-select-simple').forEach((g, n) => g.setAttribute('data-n', n))", i); await pick(f'sdf-select-simple[data-n="{i}"]', label)
+    await ask()
+async def send(): await nxt(8500); await text(1500); await shot("sent")

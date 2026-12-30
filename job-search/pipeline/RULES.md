@@ -2842,7 +2842,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   adpmy_clients.json, more are picked up from the other sweeps by themselves; no robots.txt, only ADP's privacy statement; opened in a browser as a visitor sees them, three tabs). The pages show no
   posting day: numbers (reqId) come from one counter for all employers (adpmy_cal.json), lists are ordered newest posting first, so "in the window" = the number is new or the role stands above a new number.
   Settle the true day before a role is announced.
-  Applying (page runner repl.py, proven to "Application Submitted!"): posting -> `sdf-button` "Apply" -> e-mail address (`sdf-input#userEmail input`) -> Continue -> 6-digit code by mail (from adp.com, valid 15 min)
+  Applying (page runner repl.py with the functions in tools/adpmy_steps.py.txt; proven to "Application Submitted!"): posting -> `sdf-button` "Apply" -> e-mail address (`sdf-input#userEmail input`) -> Continue -> 6-digit code by mail (from adp.com, valid 15 min)
   -> `#accept-button` (the notice only links ADP's privacy statement: read, no arbitration, no text consent) -> checkbox "I agree to the above" -> Next -> contact page (role textbox "Address 1" = city-level line,
   "^City", "ZIP"; `#field_country` and `#field_state` are sdf-select-simple; the radio pairs for text messages and automated calls stand on "No": leave them) -> source -> resume ("upload Resume" -> "Select a file" with
   expect_file_chooser -> `#accept-button` = Save; same for the optional second document) -> voluntary page ("Decline to identify" exists for every question) -> preliminary questions that appear one after another -> the last
@@ -2851,3 +2851,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Same day: aijobs.ai (list pages open, /job/ closed; the terms page is an unfilled template) is read by `aijobsai.py` as a source of names. Not used: datasciencejobs.com (terms: one copy to look at),
   jobs.weekday.works (list only after sign-up), underdog.io, substack boards and towardsai (terms / robots.txt), jobtensor.com and jooble.org (403), openjobshq.com (list loads only from its closed /api/),
   kube.careers and python.org's job feed (nothing that fits).
+- 2026-12-30 ~13:25Z (own check): **executive-search firms, second look.** 24 more firms: searchfirms.py now also reads Kirby Partners (healthcare IT), CIO Partners (dates and places on the
+  page), Odgers and DRiWaterstone, one page a day each. Closed by their terms or robots.txt: Riviera, McDermott & Bull, ZRG, Scion, Bespoke, ExecSearches.com, Edison Hill's portal
+  (career-portal.cloud: robots.txt closes it to ClaudeBot; one page of it was fetched in the same command as the check, before the answer had been read; the copy was deleted.
+  **Check and fetch belong in separate commands.**). rwajobs.org republishes web3.career's feed (refuses robots): not used. No public list: SPMB, JM Search, Kingsley Gate, Stanton
+  Chase, DHR, Russell Reynolds, Parker Remick, Christian & Timbers, ON Partners, Boyden.
+- 2026-12-30 ~13:20Z: ADP My Jobs, first full read: 367 employers, 24 + 1.5 minutes, 5,900 roles, 1,905 of the week, 98.5% out by title; one corporate IT role and one bank data-governance role
+  looked at and left out. More employers turn up with a web search limited to myjobs.adp.com. A posting asked for by its address that answers 403 "S22 permission denied" on Workday has
+  been withdrawn. Web search limited to myworkdayjobs.com shows titles with "posted N days ago": good for leads; settle one with $SC/tools/wdposting.py (private tool; obeys blocks.json).

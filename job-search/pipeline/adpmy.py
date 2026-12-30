@@ -24,14 +24,14 @@ for nm in ("ENG", "LEVEL", "NO", "JUNIOR", "NONUS", "USOK", "BAY", "BAY_SURE", "
 exec(hsrc[hsrc.index("def loc_ok("):hsrc.index("STAFF = re.compile(")], NS); exec(hsrc[hsrc.index("def pay_max("):hsrc.index("def txt(")], NS)
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
 cl_ = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(s or "")))).strip()
-STOP = {"refused": 0, "why": ""}
+STOP, DONE = {"refused": 0, "why": ""}, [0]
 
 def clients():
     d = json.load(open(CL)) if os.path.exists(CL) else {}
     for f in glob.glob(os.path.join(OUTD, "*.json")):          # new employers from the other sweeps (National Labor Exchange, JobTarget ...)
         if time.time() - os.path.getmtime(f) > 3 * 86400 or os.path.getsize(f) > 90e6: continue
         for c in re.findall(r"myjobs\.adp\.com/([A-Za-z0-9_-]+)/cx", open(f, encoding="utf-8", errors="replace").read()):
-            if c not in ("apply", "public") and c not in d: d[c] = {"since": time.strftime("%F", time.gmtime())}
+            if c != "public" and c not in d: d[c] = {"since": time.strftime("%F", time.gmtime())}   # "apply" is ADP's own career site
     return d
 
 def floor_no(cut):
@@ -87,7 +87,8 @@ async def main():
             ctx = await br.new_context(user_agent=UA, viewport={"width": 1280, "height": 900})
             while not q.empty() and not STOP["refused"]:
                 c = q.get_nowait(); st = stats[c] = {}; await one(ctx, c, lo, out, st); await asyncio.sleep(0.8)
-                if len(stats) % 40 == 0: print(f"  ... {len(stats)}/{len(todo)} sites, {len(out)} roles in the window, {int(time.time() - t0)} s", flush=True)
+                DONE[0] += 1
+                if DONE[0] % 40 == 0: print(f"  ... {DONE[0]}/{len(todo)} sites, {len(out)} roles in the window, {int(time.time() - t0)} s", flush=True)
             await ctx.close()
         await asyncio.gather(*(work() for _ in range(3))); await br.close()
     if STOP["refused"]:
