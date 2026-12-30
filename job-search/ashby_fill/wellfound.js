@@ -25,7 +25,7 @@ const D0 = typeof AKF_WF_DATA !== 'undefined' ? AKF_WF_DATA : null;
 if (!D0) return;
 const S = L.S, clean = L.clean, sleep = L.sleep, R = L.R || {};
 const PANEL_ID = 'akf-wf-panel', RUN = 'wf_run', DONE = 'wf_done', LOCAL = 'wf_local', CFG = 'wf_cfg', PRIV = 'wf_private', LIST_DAYS = 5;
-const DEF = { pace: [25, 55], max: 40, dry: false, lead: false, repost: false };
+const DEF = { pace: [25, 55], max: 15, dry: false, lead: false, repost: false };
 const cfg = () => Object.assign({}, DEF, S.get(CFG, null) || {});
 const txt = el => clean((el && (el.innerText || el.textContent)) || '');
 const bodyText = () => (document.body && document.body.innerText) || '';
@@ -431,9 +431,8 @@ async function step() {
   const run = getRun();
   if (!run || !run.running || run.paused) { ui(); return; }
   if (Date.now() - (run.beat || 0) > 15 * 60000) { run.paused = 'The run was interrupted (tab closed or asleep). Press Resume to continue.'; saveRun(run); ui(); return; }
-  if ((run.sent || 0) >= run.max) return finish(run, `Stopped at the run cap (${run.max} sent). Start again later for more.`);
   const item = run.queue[run.i];
-  if (!item) return finish(run, 'Done.');
+  if (!item) return finish(run, 'Done.' + ((run.pending || []).length ? ` ${run.pending.length} more in the list below for another run.` : ''));
   ui();
   if (jobIdOf(location.pathname) !== item.id) { await sleep(1500); location.assign(item.url); return; }
   status(`Applying ${run.i + 1} / ${run.queue.length}: ${item.company} - ${item.title}`);
@@ -461,7 +460,7 @@ async function step() {
   step();
 }
 function finish(run, msg) {
-  run.running = false; run.paused = ''; run.finished = new Date().toISOString(); run.msg = msg; saveRun(run);
+  run.running = false; run.paused = ''; run.finished = new Date().toISOString(); run.msg = msg; tickTop(run); saveRun(run);
   L.notify(`Wellfound run finished: ${counts(run).sent || 0} sent`); ui(); status(msg + ' ' + countLine(run));
 }
 function counts(run) { const c = {}; for (const r of Object.values(run.results || {})) c[r.s] = (c[r.s] || 0) + 1; return c; }
@@ -478,15 +477,45 @@ function summaryText(run) {
   return lines.join('\n');
 }
 
+// ---------------- the list to read before anything is sent ----------------
+// Wellfound's help pages count applying to many jobs without checking the fit as spam (a warning, then limits or a ban), so a run only takes roles the applicant has seen here.
+function tickTop(run) {   // the first ones are ticked (the list is sorted, leadership first); what the applicant ticked or unticked stays
+  const list = run.pending || []; let n = cfg().max - list.filter(x => x.hand && x.on).length;
+  for (const x of list) if (!x.hand) x.on = n-- > 0;
+}
+const ticked = run => ((run && run.pending) || []).filter(x => x.on).length;
+const startLabel = n => `Start with ${n} ticked`;
+function reviewUi(p, run) {
+  const box = p.querySelector('#akf-wf-review'), old = box.querySelector('#akf-wf-list'), top = old ? old.scrollTop : 0;
+  const list = run && !run.running && listOk() ? (run.pending || []) : [];
+  box.textContent = ''; p.style.width = list.length ? '460px' : '330px';
+  if (!list.length) return;
+  const el = (tag, css, t) => { const e = document.createElement(tag); e.style.cssText = css; if (t) e.textContent = t; return e; };
+  box.appendChild(el('div', 'color:#fbbf24;margin:4px 0 6px', 'Read this list and untick what does not fit you. Wellfound treats applying to many jobs without checking the fit as spam and can limit an account.'));
+  const ul = el('div', 'max-height:36vh;overflow:auto;border:1px solid #334155;border-radius:8px;padding:2px 8px;margin-bottom:8px'); ul.id = 'akf-wf-list';
+  for (const x of list) {
+    const row = el('div', 'display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px solid #1e293b');
+    const lab = el('label', 'display:flex;gap:8px;flex:1;cursor:pointer'), c = el('input', 'margin-top:3px'); c.type = 'checkbox'; c.checked = !!x.on;
+    c.onchange = () => {
+      const now = getRun(), y = ((now && now.pending) || []).find(z => z.id === x.id); if (y) { y.on = c.checked; y.hand = true; saveRun(now); }
+      const b = p.querySelector('#akf-wf-start'); if (b) b.textContent = startLabel(ticked(now));
+    };
+    const d = el('div', ''); d.appendChild(el('div', 'font-weight:600', x.title)); d.appendChild(el('div', 'color:#94a3b8;font-size:12px', clean(`${x.company} \u2022 ${(x.row || '').replace(x.title, '')}`).slice(0, 150)));
+    lab.appendChild(c); lab.appendChild(d); row.appendChild(lab);
+    const a = el('a', 'color:#7dd3fc;font-size:12px;padding-top:2px', 'open'); a.href = x.url; a.target = '_blank'; a.rel = 'noopener'; row.appendChild(a); ul.appendChild(row);
+  }
+  box.appendChild(ul); ul.scrollTop = top;
+}
+
 // ---------------- panel ----------------
 function ui() {
   let p = document.getElementById(PANEL_ID);
   if (!p) {
     p = document.createElement('div'); p.id = PANEL_ID;
     p.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:2147483646;width:330px;max-height:70vh;overflow:auto;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:12px;padding:10px 12px;font:13px/1.4 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.35)';
-    p.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b>Wellfound Click Run</b><span id="akf-wf-min" style="cursor:pointer;color:#94a3b8">hide</span></div><div id="akf-wf-status" style="white-space:pre-wrap;margin:6px 0"></div><div id="akf-wf-btns" style="display:flex;flex-wrap:wrap;gap:6px"></div><details id="akf-wf-set" style="margin-top:8px"><summary style="cursor:pointer;color:#94a3b8">Settings</summary><div id="akf-wf-setbody" style="margin-top:6px"></div></details>';
+    p.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b>Wellfound Click Run</b><span id="akf-wf-min" style="cursor:pointer;color:#94a3b8">hide</span></div><div id="akf-wf-status" style="white-space:pre-wrap;margin:6px 0"></div><div id="akf-wf-review"></div><div id="akf-wf-btns" style="display:flex;flex-wrap:wrap;gap:6px"></div><details id="akf-wf-set" style="margin-top:8px"><summary style="cursor:pointer;color:#94a3b8">Settings</summary><div id="akf-wf-setbody" style="margin-top:6px"></div></details>';
     document.documentElement.appendChild(p);
-    p.querySelector('#akf-wf-min').onclick = () => { const b = p.querySelector('#akf-wf-btns'), s = p.querySelector('#akf-wf-status'), d = p.querySelector('#akf-wf-set'); const hide = b.style.display !== 'none'; for (const x of [b, s, d]) x.style.display = hide ? 'none' : ''; p.querySelector('#akf-wf-min').textContent = hide ? 'show' : 'hide'; };
+    p.querySelector('#akf-wf-min').onclick = () => { const b = p.querySelector('#akf-wf-btns'), s = p.querySelector('#akf-wf-status'), d = p.querySelector('#akf-wf-set'), v = p.querySelector('#akf-wf-review'); const hide = b.style.display !== 'none'; for (const x of [b, s, d, v]) x.style.display = hide ? 'none' : ''; p.querySelector('#akf-wf-min').textContent = hide ? 'show' : 'hide'; };
     settingsUi(p);
   }
   const run = getRun(), list = !jobIdOf(location.pathname);
@@ -503,7 +532,7 @@ function ui() {
     btns.push([ok ? 'Load a newer list' : 'Load my list', loadList, !ok]);
     if (list && ok) btns.push(['Collect this page', collectUi, true]);
     if (!ok) { /* no list of the last days: nothing to start */ }
-    else if (run && run.pending && run.pending.length) btns.push([`Start (${run.pending.length})`, startRun, true]);
+    else if (run && run.pending && run.pending.length) btns.push([startLabel(ticked(run)), startRun, true]);
     else if (q.length && run && !run.finished) btns.push([`Start (${q.length})`, startRun, true]);
     if (!ok) status(listNote());
     else if (!list && !(run && run.running)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Open a Wellfound job list (jobs home or a search), then press "Collect this page".');
@@ -513,10 +542,12 @@ function ui() {
     btns.push(['Copy summary', () => { try { navigator.clipboard.writeText(summaryText(getRun())); status('Summary copied: paste it to Claude.'); } catch (e) { status('Copy failed: use Download log.'); } }]);
     btns.push(['Download log', () => { const r = getRun(); const blob = new Blob([JSON.stringify(r, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `wellfound_run_${(r.created || '').replace(/[:.]/g, '-')}.json`; document.body.appendChild(a); a.click(); a.remove(); }]);
   }
+  reviewUi(p, run);
   const box = p.querySelector('#akf-wf-btns'); box.innerHTML = '';
   for (const [label, fn, primary] of btns) {
     const x = document.createElement('button'); x.textContent = label;
     x.style.cssText = `padding:6px 10px;border-radius:8px;border:0;cursor:pointer;font-weight:600;${primary ? 'background:#22c55e;color:#052e16' : 'background:#334155;color:#e2e8f0'}`;
+    if (fn === startRun) x.id = 'akf-wf-start';
     x.onclick = fn; box.appendChild(x);
   }
   return p;
@@ -525,7 +556,7 @@ function status(t) { const p = ui.p || document.getElementById(PANEL_ID); if (p)
 function settingsUi(p) {
   const c = cfg(), b = p.querySelector('#akf-wf-setbody');
   b.innerHTML = `<label>Seconds between applications <input id="akf-wf-p0" type="number" min="10" value="${c.pace[0]}" style="width:52px"> to <input id="akf-wf-p1" type="number" min="10" value="${c.pace[1]}" style="width:52px"></label><br>
-<label>Most applications per run <input id="akf-wf-max" type="number" min="1" value="${c.max}" style="width:60px"></label><br>
+<label>Roles ticked for you per run <input id="akf-wf-max" type="number" min="1" value="${c.max}" style="width:60px"></label><br>
 <label><input id="akf-wf-lead" type="checkbox" ${c.lead ? 'checked' : ''}> Leadership titles only (CTO / Chief Architect / Head / VP / Director)</label><br>
 <label><input id="akf-wf-repost" type="checkbox" ${c.repost ? 'checked' : ''}> Also jobs that were only re-posted in the last 7 days</label><br>
 <label><input id="akf-wf-dry" type="checkbox" ${c.dry ? 'checked' : ''}> Test mode: fill but never send</label><br>
@@ -534,7 +565,7 @@ function settingsUi(p) {
   b.querySelector('#akf-wf-save').onclick = () => {
     const n = id => parseInt(b.querySelector(id).value, 10);
     const p0 = Math.max(10, n('#akf-wf-p0') || 25), p1 = Math.max(p0, n('#akf-wf-p1') || 55);
-    S.set(CFG, { pace: [p0, p1], max: Math.max(1, n('#akf-wf-max') || 40), lead: b.querySelector('#akf-wf-lead').checked, repost: b.querySelector('#akf-wf-repost').checked, dry: b.querySelector('#akf-wf-dry').checked });
+    S.set(CFG, { pace: [p0, p1], max: Math.max(1, n('#akf-wf-max') || DEF.max), lead: b.querySelector('#akf-wf-lead').checked, repost: b.querySelector('#akf-wf-repost').checked, dry: b.querySelector('#akf-wf-dry').checked });
     status('Settings saved.');
   };
   b.querySelector('#akf-wf-clear').onclick = () => { if (confirm('Clear the Wellfound queue and run log in this browser?')) { S.set(RUN, null); ui(); status('Cleared.'); } };
@@ -546,7 +577,7 @@ async function collectUi() {
   const done = S.get(DONE, {}) || {};
   let run = getRun();
   if (run && run.finished) { const h = S.get('wf_hist', []) || []; h.push({ created: run.created, finished: run.finished, results: run.results }); S.set('wf_hist', h.slice(-10)); }
-  if (!run || run.running || run.finished) run = { created: new Date().toISOString(), queue: [], i: 0, results: {}, pending: [] };
+  if (!run || run.running || run.finished) run = { created: new Date().toISOString(), queue: [], i: 0, results: {}, pending: (run && run.finished && run.pending) || [] };   // what was not ticked last time stays
   const have = new Set(run.queue.concat(run.pending || []).map(x => x.id));
   const why = {}, keep = [], pend = run.pending || [];
   for (const x of found) {
@@ -559,18 +590,23 @@ async function collectUi() {
     keep.push(x);
   }
   run.pending = pend.concat(keep).map((x, i) => [rank(x.title), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
-  saveRun(run);
+  tickTop(run); saveRun(run);
   if (!found.length) { ui(); status('No job links found on this page. Scroll down once and press "Collect this page" again, or open one of Wellfound\'s role searches. If it stays empty, send Claude a screenshot of the page.'); return; }
   const top = Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${v} ${k}`).join('; ');
   ui();
-  status(`Found ${found.length} jobs on this page; ${keep.length} pass your rules (queue ${run.pending.length}).${top ? '\nLeft out: ' + top : ''}\nCollect another search, or press Start.`);
+  status(`Found ${found.length} jobs on this page; ${keep.length} pass your rules (list: ${run.pending.length}, ticked: ${ticked(run)}).${top ? '\nLeft out: ' + top : ''}\nYou can collect another search before you start.`);
 }
 function startRun() {
   const c = cfg(); let run = getRun();
   if (!run) return;
   if (!listOk()) { ui(); status(listNote()); return; }
-  if (run.pending && run.pending.length) { run.queue = (run.finished ? [] : run.queue.slice(run.i || 0)).concat(run.pending); run.pending = []; run.i = 0; run.finished = ''; run.msg = ''; }
-  run.running = true; run.paused = ''; run.pace = c.pace; run.max = c.max; run.dry = c.dry; run.sent = 0; run.errors = 0;
+  if (run.pending && run.pending.length) {
+    const go = run.pending.filter(x => x.on), off = run.pending.filter(x => !x.on && x.hand), left = run.finished ? [] : run.queue.slice(run.i || 0);
+    if (!go.length && !left.length) { status('Nothing is ticked. Tick the roles you want, then press Start.'); return; }
+    const done = S.get(DONE, {}) || {}; for (const x of off) done[x.id] = 'unticked'; S.set(DONE, done);   // unticked by hand: not offered again
+    run.queue = left.concat(go); run.pending = run.pending.filter(x => !x.on && !x.hand); run.i = 0; run.finished = ''; run.msg = '';
+  }
+  run.running = true; run.paused = ''; run.pace = c.pace; run.dry = c.dry; run.sent = 0; run.errors = 0;
   saveRun(run);
   try { if (navigator.locks) navigator.locks.request('akf-wf-keepalive', () => new Promise(() => {})); } catch (e) {}
   step();
