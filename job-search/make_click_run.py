@@ -59,6 +59,7 @@ for j in _ordered:
 # fills everything else and waits) and the answer written for the applicant to paste
 you_rows = [j for j in rows if j.get("you")]
 rows = [j for j in rows if not j.get("you")]
+rows.sort(key=lambda j: "jobs.lever.co" in (j.get("url") or ""))   # 2026-12-30: Ashby first (the applicant presses Submit there), then Lever, which the filler sends by itself; the order inside each part stays
 
 def appurl(u):
     if "jobs.lever.co" in (u or ""): return re.sub(r"/apply/?$", "", u.rstrip("/")) + "/apply"   # Lever: the apply form
@@ -136,9 +137,9 @@ FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(
 ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"again": True} if j.get("again") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 _nA = sum(1 for j in rows if "ashbyhq.com" in j["url"]); _nL = len(rows) - _nA
 _pz = f"{PACE[0]//1000} to {PACE[1]//1000}"
-ASHBY_BOX = (f'<p><b>Ashby ({_nA}):</b> the filler fills in each form. Read it over, then press <b>Submit Application</b> yourself. The next form opens as soon as Ashby has accepted it.<br>'
+ASHBY_BOX = (f'<p><b>{"First the" if _nL else "The"} {_nA} Ashby role{"s" if _nA > 1 else ""}:</b> the filler fills in each form. Read it over, then press <b>Submit Application</b> yourself. The next form opens as soon as Ashby has accepted it.<br>'
              '<span class="l">Why you press it: Ashby checks that a person sends the application, and since November no application the filler sent there by itself has had an answer.</span></p>') if _nA else ""
-LEVER_BOX = (f'<p><b>Lever ({_nL}):</b> the filler sends these by itself, with a pause of {_pz} seconds before each. If a captcha appears, tick it and press Submit.</p>') if _nL else ""
+LEVER_BOX = (f'<p><b>{"Then the" if _nA else "The"} {_nL} Lever role{"s" if _nL > 1 else ""}:</b> the filler sends these by itself, with a pause of {_pz} seconds before each. If a captcha appears, tick it and press Submit.</p>') if _nL else ""
 page = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Job Click Run</title><style>
 :root{{--bg:#fff;--fg:#111;--mut:#667;--line:#e5e7eb;--acc:#0a66c2;--card:#f6f8fa;--ok:#15803d;--go:#1a7f37}}
