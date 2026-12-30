@@ -2775,3 +2775,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Check with `python3 $SC/filler/wf_titles.py <user.js> <list.json>` and `wf_mock.py`.
 - 2026-12-30 ~07:05Z titles: harvest.py ENG / LEVEL now know the short forms "EVP", "CPTO", "CDAO" and "founding / principal / lead / senior / staff / group PM" (no such posting was missed in the week's
   sweeps; startups on Wellfound use them more). The filler (2026.12.30.5) knows them too, so a list made earlier still works. "CPO" alone stays out of the Wellfound run (often Chief People Officer).
+- 2026-12-30 ~07:08Z never_hosts.py now checks an address with a path against the site's own robots.txt as well (`python3 never_hosts.py https://site/path`): Claude's names first, else "*", longest rule
+  wins. Run it on the exact address before the first page of any new site; reading robots.txt by eye let one slip through (fundup.ai closes its funding list to Claude: 403, nothing read, blocked now;
+  startuphub.ai closes itself to Claude, seedtable.com has a Cloudflare check).
+- 2026-12-30 ~07:08Z funding news: www.vcbacked.co/daily/<date> (day's rounds with the news link) and runtimewire.com/fundings/weekly/<Monday> are open; Dec 17-29 held no US company worth a look.
