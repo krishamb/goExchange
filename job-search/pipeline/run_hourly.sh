@@ -12,6 +12,7 @@ wait
 # each Ashby/Lever raw is ~300 MB: keep the newest 2 per kind
 ls -t $H/a1*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 ls -t $H/h1*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
+grep -HE "^exit [1-9]|^[A-Za-z]*Error" $H/a$T.log $H/feeds_fd$T.log $H/own_w$T.log 2>/dev/null | sed "s#^.*/##; s/^/FAILED: /" | cut -c1-300   # 2026-12-30: a sweep that stops at the start must be seen at once
 python3 newkept.py $H/a$T.json $H/feeds_fd$T.json 2>&1 | cut -c1-300
 python3 softnew.py $H/a${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 grep -E "^(ownpages|   )" $H/own_w$T.log 2>/dev/null | cut -c1-220   # new job numbers on those pages: check the posting's own date (probe: job-boards.greenhouse.io/embed/job_app?for=<board>&token=<number>)

@@ -42,6 +42,10 @@ def never(h):
     except OSError: return ""
     if any("consider.com" in x for x in [n] + al): return "Consider"
     return "Getro board: " + _T if any(x.endswith(("getro.com", "monday.vc")) for x in [n] + al) else ""
+def swept(h):
+    """-> why this host may not be swept ("" = it may): never() plus the employers whose own terms forbid it (terms_no.json), with or without www."""
+    h = (urlsplit(h).netloc if "//" in h else h.split("/")[0]).split(":")[0].lower().strip("."); b = h.removeprefix("www.")
+    return never(h) or SWEEP.get(h, "") or SWEEP.get(b, "") or SWEEP.get("www." + b, "")
 def stop(*hosts):
     """first line of a reader: ends the run when one of its hosts must not be read by a script"""
     for h in hosts:

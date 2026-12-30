@@ -28,15 +28,24 @@ def learn():
         with open(hp, "a") as fh: fh.write("\n".join(add[h] for h in sorted(add)) + "\n")
     return len(add)
 if ARG == "learn": print("ownpages: employers added:", learn()); sys.exit()
+CLOSED = {urlsplit(l.strip().removeprefix("#no ")).netloc.lower() for l in open(os.path.join(HERE, "ownpages_hosts.txt")) if l.startswith("#no http")}   # refused, or not to be read
 L = list(OK.values()) if ARG == "ok" else [l.split("#")[0].strip() for l in (open(ARG[1:]).read().split("\n") if ARG[0] == "@" else ARG.split(","))]; L = [x for x in dict.fromkeys(L) if x]   # ok: only the employers whose page worked before (hourly)
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO", "NONUS"): exec(re.search(rf"^{nm} = re\.compile\(.*$", src, re.M).group(0).split("   # ")[0], ns)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
-import gzip, urllib.error, urllib.request
+import gzip, urllib.error, urllib.request, never_hosts
 class Stop(Exception): pass
+class Redir(urllib.request.HTTPRedirectHandler):
+    """2026-12-30: courtyard.io/careers only forwards to the employer's board on job-boards.greenhouse.io. Those pages are not read in bulk (Greenhouse's API limit must not be sidestepped), nor any site on the
+    never list: stop at such a redirect, before the request goes out."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        h = urlsplit(newurl).netloc.lower()
+        if h.endswith("greenhouse.io") or never_hosts.never(h): raise Stop("forwards to " + h)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+OPEN = urllib.request.build_opener(Redir)
 def get(u, robots=False):
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r: b = r.read(12_000_000); b = gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b; return b.decode("utf-8", "replace"), r.geturl()
+        with OPEN.open(urllib.request.Request(u, headers=UA), timeout=40) as r: b = r.read(12_000_000); b = gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b; return b.decode("utf-8", "replace"), r.geturl()
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 406, 429, 503):
             with LOCK:
@@ -112,6 +121,10 @@ def jobs(b):
 def one(u):
     h = urlsplit(u).netloc.lower(); B = json.load(open(BLK)); st = {"host": h}
     nm = next((x for x in reversed(h.split(".")[:-1]) if x not in ("com", "co", "www", "careers", "jobs")), h)
+    w = never_hosts.swept(h)   # 2026-12-30 15:00Z: "ok" runs take their list from own_ok.json, which still held 23 employers whose terms forbid robots (read every hour until then): checked here, for every address
+    if w or h in CLOSED:
+        with LOCK: OK.pop(h, None)
+        return st | {"why": "closed: " + str(w or "refused before (#no)")[:60]}, {}
     if g.NEVER.search(nm) or g.EXTRA_NEVER.search(nm) or g.norm(nm) in g.INTERVIEWING: return st | {"why": "never-apply / interviewing"}, {}
     if g.prior(nm)["count"] >= g.LIMIT_PER_COMPANY and g.norm(nm) not in g.NO_LIMIT and ARG == "ok": return st | {"why": "company limit"}, {}
     if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return st | {"why": "paused"}, {}
@@ -126,7 +139,10 @@ def one(u):
                 return st | {"why": "ok", "page": c, "n": len(J)}, J
             st["why"] = "no job numbers on the page" if b else "no page"
         return st, {}
-    except Stop as e: return st | {"why": str(e)}, {}
+    except Stop as e:
+        if str(e).startswith("forwards to"):
+            with LOCK: OK.pop(h, None)
+        return st | {"why": str(e)}, {}
     except Exception as e: return st | {"why": f"error {type(e).__name__}: {str(e)[:80]}"}, {}
 TOP = {"002": 8997918, "003": 8242539, "004": 6304825, "005": 4766522, "006": 4738527, "007": 5336256, "008": 5520730, "009": 4562931, "101": 5089857, "102": 5089857, "103": 5089857}   # newest numbers seen on 2026-12-29, one counter per ending
 def real(n):

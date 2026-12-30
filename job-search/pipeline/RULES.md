@@ -2887,3 +2887,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (applicant 2026-12-22: employment info "filling only hyperion AI") and one school entry, and reports them as "experience_tidied". Check that key in the dry run before sending.
 - 2026-12-30 ~14:15Z (company limit, measured on this week's 24,763 postings): with two applications per company 571 postings pass every rule, with three 692; the difference is 107 distinct roles at 53 companies, mostly large
   employers (consulting, banks, big tech). The limit stays (applicant 2026-12-24); a role that fits the applicant's current work almost word for word is named to them as an exception.
+- 2026-12-30 ~14:55Z www.startupsraised.com ("signal/raise", every funding round of 2026 with city and company website in the logo address; robots.txt open, no terms page, About page read): 1,231 companies, 440 in the
+  US, 245 of them already followed by board, 81 sites read before, 108 read now (terms first, `$SC/oneoff/yc_sites.py` with SITES_IN / SITES_OUT): one new Ashby and one new Greenhouse board. Funding lists are
+  exhausted: once a month is enough (`/months/2027-01` at the end of January).
+- 2026-12-30 ~14:47Z a word in harvest.py's NO list was refined with a look-behind and the sweep stopped at the start for 14 minutes: `_no_words` needs whole words. Never edit NO without running
+  `HARVEST_ONLY=<one board> python3 harvest.py fixtest 7 ashby` right after it; the screening scripts now print SCREEN FAILED instead of showing the last result again. Titles dropped only for "supplier" or
+  "supply chain" are on the soft list anyway.
+- 2026-12-30 ~15:02Z correction: employers' own career pages whose terms forbid automated reading were switched off at ~07:30Z in every host list, but the hourly own-pages reader takes its list from a private state
+  file (own_ok.json) that still held 23 of them (and 7 that had refused before), and went on reading those pages once an hour until 15:00Z. Fixed: `never_hosts.swept(host)` (with and without www) is asked for
+  every address in ownpages.py, closed hosts leave the state file, and a page that only forwards to job-boards.greenhouse.io or to a closed site is not followed any more. All other readers' lists were compared
+  with terms_no.json: no hit. A new reader must call `swept()` where it fetches, not where its list is built.
