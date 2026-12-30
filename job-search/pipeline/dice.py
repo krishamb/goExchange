@@ -41,6 +41,7 @@ mode. Detail-stage drops are printed for review (the rules are conservative; res
 Output: <scratchpad>/lanes/dice_<tag>.json (LANES.md rows, leadership first) and <scratchpad>/harvest/dice_<tag>_cards.json
 (every card with its screening result)."""
 import json, os, re, sys, time, html, hashlib, random, datetime, urllib.request, urllib.error, urllib.parse
+import never_hosts; never_hosts.stop("www.dice.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
 SC = os.environ.get("SC", "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad")

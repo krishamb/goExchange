@@ -1,5 +1,9 @@
 # Daily source lanes (applicant 2026-12-03)
 
+**2026-12-30: the lanes vc, builtin, dice and ventureloop are OFF, and no lane reads LinkedIn, Teal, Y Combinator or the other sites blocked in never_hosts.py: their terms forbid
+automated reading (RULES.md, entry of 2026-12-30 ~07:30Z). Before a new site: `python3 never_hosts.py <address>` and `python3 termscheck.py <host>`. This overrides the text below.**
+
+
 Applicant, 2026-12-03 ~3:30 PM PT: "Run everything on separate Thread Daily Ashby list, Greenhouse, VC Boards, Dice,
 Ventureloops, builtin, Lever" and "Also sweep and apply to fresh CTO, Head of Eng, VP, Managing Director PWC, Managing
 Director, Senior Director, Director, Director of AI, Engineering Manager, Leader, Engineering Director Roles Automatically

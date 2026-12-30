@@ -80599,7 +80599,7 @@
   "title": "Chief AI and Transformation Officer",
   "url": "https://recruiting.ultipro.com/ENV1004ERLL/JobBoard/01ddc4d3-605b-44e6-9b43-4abf0d1399b1/?q=Chief%20AI&o=postedDateDesc",
   "apply_url": "https://recruiting.ultipro.com/ENV1004ERLL/JobBoard/01ddc4d3-605b-44e6-9b43-4abf0d1399b1/?q=Chief%20AI&o=postedDateDesc",
-  "note": "Posted 2026-12-22 (employer site); location as posted; 283700-355000. Built In card 2026-12-22: hybrid in Colorado Springs, CO, or a remote option with travel; $283,700 - $355,000. Employer posting not in the saved sweeps - apply from the Built In page / Envision Radiology's careers site. Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22). | 2026-12-23: Envision Radiology's UKG board (hybrid Colorado Springs or remote, $283.7-355K); UKG needs sign-in / image CAPTCHA: search the title on the board and apply.",
+  "note": "Posted 2026-12-22 (employer site); location as posted; 283700-355000. Built In card 2026-12-22: hybrid in Colorado Springs, CO, or a remote option with travel; $283,700 - $355,000. Employer posting not in the saved sweeps - apply from the Built In page / Envision Radiology's careers site. Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22). | 2026-12-23: Envision Radiology's UKG board (hybrid Colorado Springs or remote, $283.7-355K); UKG needs sign-in / image CAPTCHA: search the title on the board and apply. | 2026-12-30: Built In removed its copy on 2026-12-23; the employer's board cannot be read from here, so it may be closed.",
   "id": "d243303efe83",
   "added": "2026-12-23T00:07:46Z",
   "sent": [],
@@ -80845,7 +80845,9 @@
   "id": "9b0271169e2d",
   "added": "2026-12-23T07:06:24Z",
   "sent": [],
-  "builtin_url": "https://builtin.com/job/principal-product-manager/13873640"
+  "builtin_url": "https://builtin.com/job/principal-product-manager/13873640",
+  "dropped": "closed: Built In says the job was removed 2026-12-23 and the employer's own board no longer lists it (2026-12-30)",
+  "dropped_at": "2026-12-30T07:19:53Z"
  },
  {
   "route": "apply_myself",

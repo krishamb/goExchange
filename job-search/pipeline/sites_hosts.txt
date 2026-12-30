@@ -9,7 +9,7 @@ careers.bv.com
 jobs.bechtel.com
 jobs.grainger.com
 jobs.advanced-energy.com
-careers.gehealthcare.com
+#no (terms forbid robots 2026-12-30) careers.gehealthcare.com
 jobs.scotiabank.com
 jobs.murata.com
 jobs.pseg.com
@@ -70,7 +70,7 @@ careers.brightstarlottery.com
 jobs.descartes.com
 careers.owenscorning.com
 careers.amerihealthcaritas.com
-www.optimumcareers.com
+#no (terms forbid robots 2026-12-30) www.optimumcareers.com
 careers.oshkoshcorp.com
 ro.careers.tsmc.com
 careers.dupont.com
@@ -114,7 +114,7 @@ careers.mvhealthsystem.org
 assaabloy.jobs2web.com
 careerstore.munichre.com
 jobs.sap.com
-jobs.citi.com
+#no (terms forbid robots 2026-12-30) jobs.citi.com
 jobs.comcast.com
 careers.blackrock.com
 www.att.jobs
@@ -125,23 +125,23 @@ www.careers.jnj.com
 jobs.bd.com
 www.jobs-ups.com
 careers.moodys.com
-www.vanguardjobs.com
+#no (terms forbid robots 2026-12-30) www.vanguardjobs.com
 careers.synopsys.com
 www.kaiserpermanentejobs.org
-careers.walmart.com
+#no (terms forbid robots 2026-12-30) careers.walmart.com
 careers.mckesson.com
 jobs.spectrum.com
 jobs.hilton.com
 jobs.prudential.com
 www.wellsfargojobs.com
-careers.travelers.com
-jobs.libertymutualgroup.com
+#no (terms forbid robots 2026-12-30) careers.travelers.com
+#no (refuses scripts (403) 2026-12-30) jobs.libertymutualgroup.com
 careers.nationwide.com
 www.allstate.jobs
 talent.lowes.com
 careers.homedepot.com
 careers.marriott.com
-careers.expediagroup.com
+#no (terms forbid robots 2026-12-30) careers.expediagroup.com
 careers.bms.com
 jobs.bms.com
 careers.abbvie.com
@@ -170,7 +170,7 @@ careers.marsh.com
 www.careers.fiserv.com
 jobs.fidelity.com
 careers.adobe.com
-jobs.ebayinc.com
+#no (refuses scripts (403) 2026-12-30) jobs.ebayinc.com
 jobs.cvshealth.com
 jobs.thecignagroup.com
 careers.elevancehealth.com
@@ -196,7 +196,7 @@ jobs.rbc.com
 jobs.bmo.com
 jobs.td.com
 careers.societegenerale.com
-www.synchronycareers.com
+#no (terms forbid robots 2026-12-30) www.synchronycareers.com
 jobs.citizensbank.com
 careers.huntington.com
 careers.massmutual.com
@@ -206,7 +206,7 @@ www.zurichna.com
 careers.allianz.com
 jobs.zs.com
 jobs.parexel.com
-jobs.bostonscientific.com
+#no (terms forbid robots 2026-12-30) jobs.bostonscientific.com
 careers.stryker.com
 jobs.baxter.com
 careers.intuitive.com
@@ -227,11 +227,11 @@ www.pgcareers.com
 careers.loreal.com
 jobs.colgate.com
 careers.jetblue.com
-careers.avisbudgetgroup.com
+#no (terms forbid robots 2026-12-30) careers.avisbudgetgroup.com
 careers.jbhunt.com
 careers.siemens-healthineers.com
 jobs.johnsoncontrols.com
-careers.corteva.com
+#no (terms forbid robots 2026-12-30) careers.corteva.com
 www.edisoncareers.com
 www.foxcareers.com
 careers.nba.com
@@ -251,7 +251,7 @@ careers.veeam.com
 careers.achieve.com
 careers.fitch.group
 jobs.dfinsolutions.com
-jobs.newyorklife.com
+#no (terms forbid robots 2026-12-30) jobs.newyorklife.com
 careers.opentext.com
 careers.circle.com
 careers.te.com
@@ -276,15 +276,15 @@ careers.astellas.com
 jobs.ea.com
 careers.activisionblizzard.com
 careers.tripadvisor.com
-jobs.coxenterprises.com
+#no (terms forbid robots 2026-12-30) jobs.coxenterprises.com
 careers.dish.com
 careers.frontier.com
 careers.nomura.com
 careers.wtwco.com
-jobs.globalpayments.com
+#no (refuses scripts (403) 2026-12-30) jobs.globalpayments.com
 careers.jackhenry.com
 careers.westernunion.com
-careers.mrcooper.com
+#no (refuses scripts (403) 2026-12-30) careers.mrcooper.com
 careers.invesco.com
 careers.franklintempleton.com
 careers.northwesternmutual.com
@@ -299,16 +299,16 @@ careers.conduent.com
 jobs.siemens.com
 careers.hitachi.com
 careers.stellantis.com
-jobs.volkswagen-group.com
+#no (terms forbid robots 2026-12-30) jobs.volkswagen-group.com
 careers.etsy.com
 careers.squareup.com
 careers.equinix.com
 careers.skyworksinc.com
-careers.ap.org
+#no (terms forbid robots 2026-12-30) careers.ap.org
 careers.nhl.com
-careers.usopen.org
+#no (refuses scripts (403) 2026-12-30) careers.usopen.org
 www.yelp.careers
-www.instacart.careers
+#no (terms forbid robots 2026-12-30) www.instacart.careers
 jobs.deluxe.com
 www.disneycareers.com
 join.disneycareers.com
@@ -324,7 +324,7 @@ careers.ascensus.com
 jobs.taylor.com
 jobs.taskus.com
 careers.churchdwight.com
-careers.wsgr.com
+#no (refuses scripts (403) 2026-12-30) careers.wsgr.com
 careers.foundationmedicine.com
 careers.rdw.com
 careers.eisneramper.com
@@ -338,9 +338,9 @@ jobs.nytimes.com
 careers.nintendo.com
 #no (robots.txt closed to Claude 2026-12-30) careers.werner.com
 careers.newrez.com
-careers.capital.com
+#no (refuses scripts (403) 2026-12-30) careers.capital.com
 jobs.churchdwight.com
-careers.coalfire.com
+#no (terms forbid robots 2026-12-30) careers.coalfire.com
 careers.4flow.com
 careers.trellix.com
 careers.global.com
@@ -356,7 +356,7 @@ careers.activision.com
 careers.zelis.com
 careers.usbank.com
 careers.cboe.com
-careers.blackbaud.com
+#no (terms forbid robots 2026-12-30) careers.blackbaud.com
 careers.evercommerce.com
 careers.amfam.com
 jobs.msd.com
@@ -377,7 +377,7 @@ careers.fourseasons.com
 jobs.freseniusmedicalcare.com
 careers.autonation.com
 careers.frostbank.com
-careers.icf.com
+#no (terms forbid robots 2026-12-30) careers.icf.com
 careers.itw.com
 jobs.newbalance.com
 careers.kainos.com
@@ -393,7 +393,7 @@ jobs.arcadis.com
 careers.teradata.com
 jobs.aligntech.com
 careers.hubinternational.com
-www.shopify.com
+#no (terms forbid robots 2026-12-30) www.shopify.com
 careers.crowe.com
 careers.bcg.com
 careers.wipfli.com

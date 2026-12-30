@@ -9,6 +9,7 @@ board is in boards.json (title match, employer publish date inside the 7-day win
 otherwise it is listed for resolving on the employer site by hand (route "resolve"). Rows -> <scratchpad>/harvest/li_<tag>.json.
 The first 401 / 403 / 406 / 429 / 503 / 999 pauses www.linkedin.com 24 h (blocks.json); the run stops at once."""
 import datetime, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import never_hosts; never_hosts.stop("www.linkedin.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"

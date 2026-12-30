@@ -6,6 +6,7 @@ HB_GAP 1.1 s apart. The hosts have no robots.txt (every unknown path answers wit
 503 pauses "careers.hibob.com" for an hour in blocks.json and ends the run. The final screen is harvest.py, offline. Output in
 <scratchpad>/harvest/: hb_<tag>_raw.json (postings in the window), hb_<tag>.json (kept rows; read them by hand). No personal data."""
 import json, os, re, subprocess, sys, time, html, urllib.request, urllib.error, datetime
+import never_hosts; never_hosts.stop("careers.hibob.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); H = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/"; BLK = os.path.join(HERE, "blocks.json")
 tag = sys.argv[1]; days = int(sys.argv[2]) if len(sys.argv) > 2 else 7; GAP = float(os.environ.get("HB_GAP", "1.1")); ONLY = [x for x in os.environ.get("HB_ONLY", "").split(",") if x]
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36", "Accept": "application/json, text/plain, */*"}

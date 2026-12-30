@@ -56,7 +56,8 @@ def robots_ok(host):   # 2026-12-28: read before anything else on a host; the lo
         if not hit[1]: return False, f"robots.txt closes {path}"
     return True, ""
 txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
-SITES = [s for s in json.load(open(os.path.join(HERE, "eightfold_sites.json"))) if not s.get("skip") and (not ONLY or s["host"] in ONLY)]
+import never_hosts   # sites whose terms forbid robots are left out (2026-12-30)
+SITES = [s for s in json.load(open(os.path.join(HERE, "eightfold_sites.json"))) if not s.get("skip") and s["host"] not in never_hosts.SWEEP and (not ONLY or s["host"] in ONLY)]
 keep, why = [], {}
 def W(k): why[k] = why.get(k, 0) + 1
 OUT = os.path.join(SC, "harvest", f"e8_{tag}.json")

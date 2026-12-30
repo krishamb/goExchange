@@ -26,16 +26,13 @@ tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; ONLY =
 PAR = int(os.environ.get("LD_PAR") or 3); GAP = float(os.environ.get("LD_GAP") or 1.0); CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400; CD = time.strftime("%Y-%m-%d", time.gmtime(CUT))
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36"}
 SITES = {  # name: (sitemap or index, sub-map regex or None, how many newest sub-maps (0 = all), job address regex, address -> (company or "", title))
+ # 2026-12-30: RemoteSource (refuses), Fairygodboss, The Muse and VentureFizz (their terms forbid automated reading) taken out
  "mtp": ("https://www.mindtheproduct.com/sitemap-jobs.xml", None, 0, r"/jobs/listing/", lambda s: ("", re.sub(r"-[0-9a-z]{6}$|-[0-9a-f]{16}$", "", s))),
- "rsource": ("https://www.remotesource.com/sitemap.xml", r"/sitemap/\d+\.xml", int(os.environ.get("LD_RS") or 3), r"/jobs/", lambda s: (lambda p: (p[1] if p[2] else "", p[0] if p[2] else s))((re.sub(r"^[\w-]{21}-", "", s).rpartition("-at-")[0], re.sub(r"^[\w-]{21}-", "", s).rpartition("-at-")[2], "-at-" in s))),
  "pjobs": ("https://productjobs.io/sitemap-jobs.xml", None, 0, r"/job/", lambda s: ("", re.sub(r"-\d+$", "", s))),
  "authentic": ("https://authenticjobs.com/job-sitemap.xml", None, 0, r"/job/", lambda s: ("", s)),
  "rwfa": ("https://www.realworkfromanywhere.com/sitemap.xml", None, 0, r"/jobs/", lambda s: ("", re.sub(r"-\d+$", "", s))),
- "fgb": ("https://fairygodboss.com/_sitemap/site_map.xml", r"/jobs_\d+\.xml", 0, r"/jobs/[^/]+/", lambda s: ("", re.sub(r"-[0-9a-f]{32}$", "", s))),
  "tjiy": ("https://thisjobisyours.com/sitemap.xml", None, 0, r"/jobs/", lambda s: (lambda p: (p[0] if p[1] else "", re.sub(r"^an?-", "", p[2] if p[1] else s)))(s.partition("-looking-for-"))),
  "jpresso": ("https://jobspresso.co/sitemap_index.xml", r"/job_listing-sitemap\d+\.xml", 1, r"/job/", lambda s: ("", s)),
- "muse": ("https://www.themuse.com/sitemap.xml", r"/sitemaps/jobs-\d+\.xml", 0, r"/jobs/[^/]+/", lambda s: ("", re.sub(r"-(?=[0-9a-f]*\d)[0-9a-f]{6}$", "", s))),
- "vfizz": ("https://venturefizz.com/sitemap.xml", r"/job_listing-sitemap\d*\.xml", 0, r"/job/", lambda s: ("", s)),
 }
 SLOW = {"vfizz": (1, 10.0), "jpresso": (1, 2.0), "muse": (1, 2.0)}   # site: (threads, seconds between pages); venturefizz.com asks for 10 s
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}

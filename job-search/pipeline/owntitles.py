@@ -34,7 +34,7 @@ async def one(b, c):
     except Exception as e: return None, type(e).__name__
     finally: await ctx.close()
 async def main():
-    C = json.load(open(H + "owntitles_pages.json")); M = json.load(open(MEM)) if os.path.exists(MEM) else {}; new, bad, first = [], {}, 0; q = asyncio.Queue(); t0 = time.time(); n = 0
+    import never_hosts; C = [c for c in json.load(open(H + "owntitles_pages.json")) if c["url"].split("/")[2].lower() not in never_hosts.SWEEP]; M = json.load(open(MEM)) if os.path.exists(MEM) else {}; new, bad, first = [], {}, 0; q = asyncio.Queue(); t0 = time.time(); n = 0
     for c in C:
         if not c.get("no"): q.put_nowait(c)
     def save():

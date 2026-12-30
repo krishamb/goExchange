@@ -7,6 +7,7 @@ rules and gates.allow, and it adds the employers' Greenhouse / Ashby / Lever boa
 board list the hourly harvest reads). Sequential, 1.5 s apart; the first 401 / 403 / 406 / 429 / 503 from a host pauses
 that host 24 h (blocks.json). Never used for the a16z (Consider) board."""
 import json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
+import never_hosts; never_hosts.stop("getro.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"

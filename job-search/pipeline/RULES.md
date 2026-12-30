@@ -2783,3 +2783,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   probe was stopped and kept no results, the pages and names are deleted, and the site is blocked in never_hosts.py. New rule: before reading more than a few pages of a new directory or data site, read
   its terms page as well as its robots.txt. runtimewire.com/fundings/weekly/<Monday> is open but thin (two or three rounds a week).
 - 2026-12-30 ~07:12Z www.remotesource.com answered 403 for the second time (06:47Z): taken out of run_hourly.sh, not read any more.
+- 2026-12-30 ~07:30Z SOURCES WHOSE TERMS FORBID AUTOMATED READING ARE OFF. After vcbacked.co I read the terms of every job site my scripts were using (termscheck.py), which I should have done before
+  the first use. These had been read by scripts for days or weeks although their terms forbid robots, scrapers or other automated access: Built In (all city sites), Teal, Dice, Y Combinator's own pages,
+  investor job boards run by Getro, The Muse, Fairygodboss, VentureFizz, aijobs.com, ExecThread, Kariaa, Remotive, Isaacson Miller, LinkedIn's public search (one request a day) and, for sweeps, HiBob and
+  Jobvite. Jobgether, web3.career, DSG and DRG refuse (403). They are blocked in never_hosts.py, every reader for them ends at once (never_hosts.stop), run_hourly / run_daily / run_extra no longer contain
+  them, and the raw copies in the scratchpad are deleted. This overrides every older line that says to sweep them (also "all Built In roles", VC boards, Dice, LinkedIn guest search).
+  What stays allowed there: their alert e-mails in Gmail, links the applicant sends or opens, and one posting on Jobvite / an employer's site opened in order to apply to it.
+  Do not look for another route into those sites (mirrors, other tools, agents, search-engine copies of whole lists).
+- Same check on about 650 employers' career sites: 63 forbid robots or systematic collection and 30 refuse scripts, all switched off ("#no" in sites_hosts.txt and ownpages_hosts.txt; terms_no.json).
+  Opening one posting there to read it or to apply is fine; sweeping is not.
+- Allowed and read: Ashby, Lever and Greenhouse public APIs, Oracle, SmartRecruiters' public job pages, Workable, JazzHR, BambooHR, Paylocity, JobScore, ADP career centers, Teamtailor, Recruitee, Breezy,
+  Pinpoint, Kula, Comeet, Gem, JobTarget, National Labor Exchange / DirectEmployers, topstartups.io, Mind the Product, ProductJobs, Authentic Jobs, Real Work From Anywhere, This Job Is Yours, Jobspresso,
+  remoteexecutivejobs.com, and the published feeds of Himalayas (its terms allow the feed), Jobicy, We Work Remotely and Working Nomads.
+- NEW SOURCE CHECKLIST, before the first script run: (1) never_hosts.py <exact address>, (2) termscheck.py <host> and read what it prints; "no terms page found" is not a yes for a data product: look for the
+  terms by hand. In the week from Dec 23 about 21 of 106 applied roles had been found first on one of the closed sites.
+- 2026-12-30 ~07:35Z Wellfound run (filler 2026.12.30.6): Wellfound's help pages count applying to many jobs without checking the fit as spam (a warning, then limits or a ban). The run now shows the
+  collected roles as a list with checkboxes (15 ticked, leadership first; setting "Roles ticked for you per run") and sends only what is ticked. Do not remove this step or raise the default.

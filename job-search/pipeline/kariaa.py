@@ -12,6 +12,7 @@ found on the employer's own board). No sign-in, no "Kariaa applies for you".
 4. Final screen: harvest.py offline (HARVEST_FROM). datePosted can be the day Kariaa first saw the posting: check the employer's own date before announcing or applying.
 Output: harvest/ka_<tag>_raw.json, harvest/ka_<tag>.json (kept rows)."""
 import collections, concurrent.futures as cf, gzip, html, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.request
+import never_hosts; never_hosts.stop("www.kariaa.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); os.environ.setdefault("GATES_NO_CAP", "1")
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = os.path.join(SC, "harvest"); BLK = os.path.join(HERE, "blocks.json"); SEEN = os.path.join(OUTD, "ka_seen.json"); MAPS = os.path.join(OUTD, "ka_maps")
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; DEPTH = {"lead": 0, "staff": 1, "all": 2, "unlev": 3}[sys.argv[3] if len(sys.argv) > 3 else "all"]

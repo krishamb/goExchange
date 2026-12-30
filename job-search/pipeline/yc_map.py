@@ -9,6 +9,7 @@ at /jobs/sitemap (~7,200 job pages, title in the address, date of the last chang
 Applying needs the applicant's own Y Combinator sign-in: rows go to Apply Myself, unless the company has an Ashby / Lever / Greenhouse board.
 The first 401 / 403 / 406 / 429 / 503 pauses www.ycombinator.com for 1 h in blocks.json and ends the run."""
 import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+import never_hosts; never_hosts.stop("www.ycombinator.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"; HOST = "www.ycombinator.com"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; MODE = sys.argv[3] if len(sys.argv) > 3 else "all"

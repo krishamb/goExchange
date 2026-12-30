@@ -5,26 +5,26 @@ https://www.abclegal.com/job-openings/job
 https://about.nextdoor.com/careers-list/
 https://www.agero.com/available-jobs
 https://www.agilityrobotics.com/about/job-post
-https://www.akunacapital.com/careers/job/6527972/
+#no https://www.akunacapital.com/careers/job/6527972/
 https://www.alixpartners.com/careers/6100751003
 https://www.alloy.com/about/jobs/detail
 #no https://amperity.com/careers
-https://artofproblemsolving.com/careers/job/8239308003
+#no https://artofproblemsolving.com/careers/job/8239308003
 https://www.asana.com/jobs/apply/8097669
-https://www.aspyr.com/career_listing/5780620004
+#no https://www.aspyr.com/career_listing/5780620004
 https://ast-science.com/company/careers/
 https://www.atlasairworldwide.com/careers/job-board/
 https://avantus.com/careers
 https://avathon.com/company/careers-job-listing/
 https://www.aweber.com/careers-application.htm
-https://bankrate.com/careers/current-openings
+#no https://bankrate.com/careers/current-openings
 https://www.betterment.com/careers/current-openings/job
 https://www.bill.com/job
 https://www.bishopfox.com/jobs
 https://bitwarden.com/careers/8238555003/
 https://block.xyz/careers/jobs/5515364008
 https://www.bluerivertechnology.com/job/
-https://www.bold.com/job-description/6863943
+#no https://www.bold.com/job-description/6863943
 https://www.brex.com/careers/8472634002
 https://www.bridgewaybentech.com/job-posting
 https://careers.airbnb.com/positions/7998356
@@ -38,19 +38,19 @@ https://careers.onepeloton.com/en/all-jobs/
 https://careers.roblox.com/jobs/7528249
 https://careers.toasttab.com/jobs
 https://careers.upstart.com/jobs
-https://careers.withwaymo.com/jobs
+#no https://careers.withwaymo.com/jobs
 https://www.cedar.com/careers/open-roles
-https://www.charliehealth.com/careers
-https://www.clever.com/about/careers
+#no https://www.charliehealth.com/careers
+#no https://www.clever.com/about/careers
 https://www.cockroachlabs.com/careers/job/
-https://www.coinbase.com/careers/positions/8144836
+#no https://www.coinbase.com/careers/positions/8144836
 https://www.collibra.com/us/en/company/careers/job-listing
-https://www.compass.com/careers
+#no https://www.compass.com/careers
 https://www.contentstack.com/company/careers/8235003003
 https://coreweave.com/careers/job
 https://www.coupang.jobs/en/jobs/
 https://cpgcre.com/careers/
-https://cribl.io/job-detail/
+#no https://cribl.io/job-detail/
 https://www.crossriver.com/greenhouse
 https://www.csdisco.com/careers-listing
 https://cypherbio.ai/jobs
@@ -67,45 +67,45 @@ https://www.epirusinc.com/open-roles
 https://www.excella.com/careers/apply/
 https://www.exiger.com/careers/
 https://www.fastly.com/about/jobs/apply
-https://www.fireblocks.com/careers/position
+#no https://www.fireblocks.com/careers/position
 https://www.five9.com/about/careers/job-detail
 https://www.fivetran.com/careers/job
 https://flatiron.com/careers/open-positions/job
-https://freestar.io/careers/
+#no https://freestar.io/careers/
 https://fundraiseup.com/careers/4748830005/
-https://getbrick.com/pages/careers-at-brick
+#no https://getbrick.com/pages/careers-at-brick
 https://gfiber.com/careers/job/
 https://www.guild.com/open-positions-at-guild
 https://www.harness.io/company/jobs/apply
-https://www.hbk.com/careers/careers-openings
+#no https://www.hbk.com/careers/careers-openings
 https://www.himarley.com/job-openings
 https://www.housecallpro.com/careers/open-positions/
 https://www.indie.inc/careers/job-opportunities/
-https://instacart.careers/job
+#no https://instacart.careers/job
 https://ionq.com/job
-https://jobs.collectivehealth.com/apply/
+#no https://jobs.collectivehealth.com/apply/
 https://jobs.dropbox.com/listing/8261911
 https://jobs.elastic.co/jobs
-https://jobs.hunterdouglas.com/division/hunterdouglas/job/8242095003
+#no https://jobs.hunterdouglas.com/division/hunterdouglas/job/8242095003
 https://www.jumptrading.com/hr/job
 https://lattice.com/job
-https://www.legalist.com/careers
-https://liftoff.io/job/8486735
-https://www.liquibase.com/company/careers
+#no https://www.legalist.com/careers
+#no https://liftoff.io/job/8486735
+#no https://www.liquibase.com/company/careers
 https://www.logicmonitor.com/career/
-https://lucidmotors.com/careers/search/5315189007
-https://mark43.com/list-job/1204856
+#no https://lucidmotors.com/careers/search/5315189007
+#no https://mark43.com/list-job/1204856
 https://metrostar.com/job-post/
 https://mindgruve.com/careers/
-https://www.mks2.com/job/6253312004
+#no https://www.mks2.com/job/6253312004
 https://www.mongodb.com/careers/job/
 https://www.monks.com/careers/5987440004/job
 https://motional.com/open-positions/
-https://myome.com/about-us/careers
-https://navan.com/careers/openings
+#no https://myome.com/about-us/careers
+#no https://navan.com/careers/openings
 https://www.netskope.com/company/careers/open-positions/
 https://www.nexhealth.com/careers/open-positions
-https://www.niche.com/about/jobs
+#no https://www.niche.com/about/jobs
 https://www.nlogic.com/openings/
 https://nuro.ai/careersitem
 #no https://nymbus.com/careers
@@ -119,14 +119,14 @@ https://paystand.com/job-listing/
 https://www.pindrop.com/careers/job-title/
 https://www.pinterestcareers.com/jobs/
 https://point.com/hiring
-https://prizepicks.com/position
-https://www.psiquantum.com/apply
+#no https://prizepicks.com/position
+#no https://www.psiquantum.com/apply
 https://www.public.io/careers
 https://pubmatic.com/job/
 https://www.qualtrics.com/careers/us/en/job/8510143
 https://www.quantifind.com/open-positions/
 https://www.refurbed.de/jobs/
-https://revolutional.com/job-openings/
+#no https://revolutional.com/job-openings/
 https://rqdclearing.com/job-detail/5374987008
 https://www.samsara.com/company/careers/roles/8141959
 https://www.seekr.com/careers/
@@ -135,28 +135,28 @@ https://www.sgh.com/careers/job-openings/view-job/8998948002
 #no https://www.simplepractice.com/careers/roles/6188158004
 https://www.skillsoft.com/about/job/apply
 https://www.smxtech.com/careers/
-https://sofi.com/careers/job/8051251003
+#no https://sofi.com/careers/job/8051251003
 https://sproutsocial.com/careers/open-positions/8148178/
 https://www.squarepoint-capital.com/open-opportunities
 https://www.stitchfix.com/careers/jobs
 https://www.stmichaelsinc.com/jobs
 https://stripe.com/jobs/search
-https://synd.io/careers/
+#no https://synd.io/careers/
 https://www.talkspace.com/careers/job
-https://tempoenergy.com/careers/open-roles/
+#no https://tempoenergy.com/careers/open-roles/
 https://thinkofus.org/who-we-are/careers/job-position
-https://www.tower-research.com/open-positions/
+#no https://www.tower-research.com/open-positions/
 https://traderepublic.com/en-de/about
 https://unconv.ai/careers/
 https://www.vectra.ai/about/jobs
 https://www.veriff.com/careers/position/8578293002
 https://www.verition.com/open-positions
 https://www.weareroku.com/jobs/8431636
-https://westmonroe.com/careers/job-details-experienced-professionals
-https://wing.com/careers/8961223002
-https://www.zipline.com/open-roles/7802961003
-https://www.zoominfo.com/careers
-https://www.revmed.com/careers-list/
+#no https://westmonroe.com/careers/job-details-experienced-professionals
+#no https://wing.com/careers/8961223002
+#no https://www.zipline.com/open-roles/7802961003
+#no https://www.zoominfo.com/careers
+#no https://www.revmed.com/careers-list/
 #no https://www.ayahealthcare.com/corporate-careers/jobs/
 #no https://seatgeek.com/jobs
 #no https://www.rubrik.com/company/careers
@@ -177,89 +177,89 @@ https://www.actively.ai/careers
 https://www.quantbot.com/careers/4519461009
 https://labs.scale.com/jobs
 https://firmus.co/careers/open-positions
-https://www.spektr.com/careers
+#no https://www.spektr.com/careers
 #no https://www.instalily.ai/careers
 https://www.enigma.com/careers
-https://archive.gatik.ai/careers/
+#no https://archive.gatik.ai/careers/
 https://www.cortex.io/careers
 https://stackblitz.com/careers
 https://www.federato.ai/careers
 https://you.com/careers
 https://arize.com/careers/
-https://numa.com/careers
+#no https://numa.com/careers
 https://imbue.com/careers
 https://pdtpartners.com/careers
 https://public.com/careers
 https://www.okx.com/en-us/join-us
 https://woox.io/careers
-https://aptoslabs.com/careers
+#no https://aptoslabs.com/careers
 https://securitize.io/careers
-https://courtyard.io/careers
+#no https://courtyard.io/careers
 https://vivvi.com/careers
-https://www.diracinc.com/careers
+#no https://www.diracinc.com/careers
 #no https://www.withcoverage.com/careers
 https://www.sixfold.ai/careers
-https://orchard.com/careers
+#no https://orchard.com/careers
 https://www.bluefishai.com/careers
 https://www.caisgroup.com/our-company/careers
 https://www.alpha-sense.com/careers/
-https://octus.com/company/careers/
+#no https://octus.com/company/careers/
 https://www.trumid.com/about-us/careers/
 #no https://coastpay.com/careers/
-https://www.brainlabsdigital.com/careers/
+#no https://www.brainlabsdigital.com/careers/
 https://www.mentimeter.com/jobs
-https://aegisventures.com/careers
-https://aevex.com/careers/
+#no https://aegisventures.com/careers
+#no https://aevex.com/careers/
 https://arrowheadpharma.com/en-us/careers/job-openings
 https://kodiak.ai/careers
 https://etechgroup.com/careers
 https://careers.welbehealth.com/us/en/search-results
 https://careers.point72.com/
-https://www.komodohealth.com/careers/
+#no https://www.komodohealth.com/careers/
 https://www.techstars.com/careers
 https://canonical.com/careers/engineering
 https://icapital.com/careers/
 https://www.imc.com/us/careers/experienced-roles/technology
-https://www.chicagotrading.com/early-careers-at-ctc/
+#no https://www.chicagotrading.com/early-careers-at-ctc/
 https://recursion.com/careers
 https://www.solo.io/company/careers
 https://www.axqcap.com/careers
 #no https://poly.ai/careers
 https://www.ladderlife.com/careers
 https://www.imc.com:443/us/careers/experienced-roles
-https://www.datarails.com/company/careers/
+#no https://www.datarails.com/company/careers/
 https://oportun.com/wp-json/ocw-greenhouse/getjobs
 https://www.tavily.com/careers/jobs
-https://www.nextinsurance.com/nextjs-api/careers/
-https://payitgov.com/careers-list
+#no https://www.nextinsurance.com/nextjs-api/careers/
+#no https://payitgov.com/careers-list
 https://www.zynga.com/jobs/
 https://www.trgscreen.com/careers
 https://careers.godaddy/jobs
 https://octane.co/o/who-we-are/careers/jobs-open
 https://veracyte.com/job-detail
 https://wellthy.com/careers/post/
-https://www.ordergroove.com/jobs/
+#no https://www.ordergroove.com/jobs/
 https://www.pubnub.com/company/careers/
-https://www.quinstreet.com/careers/
+#no https://www.quinstreet.com/careers/
 https://zwift.com/careers
-https://miro.com/careers/
+#no https://miro.com/careers/
 https://join.jfrog.com/job/
 https://posit.co/job-detail/
-https://www.unqork.com/career-details/
+#no https://www.unqork.com/career-details/
 https://siteline.com/careers-listing
-https://www.kkr.com/careers/career-opportunities/post
+#no https://www.kkr.com/careers/career-opportunities/post
 https://www.phdata.io/jobs
 https://www.knock.com:443/careers
 https://careers.fubo.tv/fubotv-job-openings/
-https://www.nanit.com/pages/careers
+#no https://www.nanit.com/pages/careers
 https://www.appsflyer.com:443/careers
 https://careers.appsflyer.com/jobs/position/8899536002
-https://careers.route.com/job-board
+#no https://careers.route.com/job-board
 https://gruve.ai/careers/
 https://www.delfina.com/careers
 https://www.salesloft.com/company/careers
 https://www.stepstonegroup.com/current-opportunities/
 https://www.xscapephotonics.com/join-us
 https://www.seekout.com/company/careers/roles
-https://www.veracode.com/career/job
+#no https://www.veracode.com/career/job
 https://www.weka.io/company/careers/

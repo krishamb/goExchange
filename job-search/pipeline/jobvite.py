@@ -13,6 +13,7 @@ sweeps; no Greenhouse request is made in that step). Survivors are bot_hold rows
 jv_<tag>_raw.json. Sequential, 8 s apart (JV_GAP), no cross-host redirects; the first 401 / 403 / 406 / 429 / 503 pauses that host
 1 h (blocks.json, atomic merge) and stops the run."""
 import datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import never_hosts; never_hosts.stop("jobs.jobvite.com")   # 2026-12-30
 import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"

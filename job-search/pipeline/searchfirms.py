@@ -5,7 +5,7 @@ here (the first run only fills harvest/searchfirms_seen.json; --all prints every
 the employer's own site. Its search numbers rise by about 25 a week (23756 on 2026-12-30)."""
 import html, json, os, re, sys, time, urllib.request
 SP = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/searchfirms_seen.json"; S = json.load(open(SP)) if os.path.exists(SP) else {}; FIRST = not S; ALL = "--all" in sys.argv
-P = {"DSG / Koya / Storbeck": "https://diversifiedsearchgroup.com/active-searches/", "Isaacson Miller": "https://www.imsearch.com/current-searches/open-searches", "DRG Talent": "https://www.drgtalent.com/our-searches/",
+P = {# 2026-12-30: DSG and DRG refuse (403), Isaacson Miller's terms forbid robots: taken out
      "Academic Search": "https://www.academicsearch.org/open-searches-public/", "Greenwood Asher": "https://www.greenwoodsearch.com/current-opportunities", "Parker": "https://www.parkersearch.com/opportunities", "Slone Partners": "https://slonepartners.com/for-candidates/active-searches/"}
 TI = re.compile(r"\bchief (?:technology|information|digital|product|data|ai|artificial|innovation|analytics|transformation)|\b(?:cto|cio|cpo|cdo)\b|\b(?:vice president|vp|svp|evp|avp|head|director|managing director)\b[^|]{0,40}\b(?:engineering|technolog|information|digital|software|product|data\b|ai\b|artificial|platform|architect|cyber|innovation)", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36", "Accept": "text/html,*/*", "Accept-Language": "en-US,en;q=0.9"}; now = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600))

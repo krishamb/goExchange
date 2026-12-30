@@ -1,5 +1,6 @@
 """web3c.py [days=7] [maxpages=25]: newest listings on web3.career (public pages, JSON-LD JobPosting), newest first."""
 import html, json, os, re, sys, time, urllib.error, urllib.request
+import never_hosts; never_hosts.stop("web3.career")   # 2026-12-30
 BLK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "blocks.json"); HOST = "web3.career"
 if time.time() < float((json.load(open(BLK)).get(HOST) or {}).get("until", 0)): print("paused:", HOST); sys.exit(0)
 def pause(code):   # 2026-12-29: a refusal pauses the host for an hour, as in the other readers

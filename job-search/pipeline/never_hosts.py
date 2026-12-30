@@ -5,18 +5,38 @@ names and for "*" (2026-12-30: fundup.ai closes one folder to Claude; I had read
 import os, re, socket, sys, time, urllib.error, urllib.request
 from urllib.parse import urlsplit
 FIXED = {"indeed.com": "Indeed: never", "simplyhired.com": "Indeed company: never", "theladders.com": "never", "ventureloop.com": "never", "glassdoor.com": "never", "jobright.ai": "never", "freehire.me": "never",
-         "metacareers.com": "never", "careers.hadrian.io": "never", "jobs.a16z.com": "Consider", "careers.celesta.vc": "Consider", "hiring.cafe": "refuses", "linkedin.com": "one guest search a day by li.py only",
+         "metacareers.com": "never", "careers.hadrian.io": "never", "jobs.a16z.com": "Consider", "careers.celesta.vc": "Consider", "hiring.cafe": "refuses", "linkedin.com": "its terms forbid scripts: alert e-mails only",
          "jobs.lever.co": "closed to Claude (use api.lever.co)", "app.trinethire.com": "closed to Claude", "ats.rippling.com": "403", "remoteok.com": "closed to Claude", "aifunding.me": "closed to Claude",
          "careers.werner.com": "closed to Claude", "npag.com": "closed to Claude", "www.ons.org": "closed to Claude", "fleetdm.com": "closed to Claude", "jobs.dayforcehcm.com": "refused", "simplify.jobs": "denied",
          "fundup.ai": "closed to Claude", "www.startuphub.ai": "closed to Claude", "seedtable.com": "Cloudflare check",
          "vcbacked.co": "its terms forbid automated reading"}
+# 2026-12-30: read with termscheck.py after vcbacked.co. Their robots.txt is open, but their terms forbid robots, scrapers or other automated reading (or the page with the terms refuses us).
+# Roles from these sites come only from their alert e-mails or from the applicant; look the posting up at the employer.
+_T = "its terms forbid automated reading"
+FIXED.update({h: _T for h in ("builtin.com", "builtinnyc.com", "builtinsf.com", "builtinla.com", "builtinaustin.com", "builtinboston.com", "builtinchicago.org", "builtincolorado.com", "builtinseattle.com",
+    "tealhq.com", "dice.com", "ycombinator.com", "workatastartup.com", "themuse.com", "fairygodboss.com", "venturefizz.com", "aijobs.com", "4dayweek.io", "governmentjobs.com", "remotive.com", "execthread.com",
+    "kariaa.com", "getro.com", "remowork.life", "imsearch.com")})
+FIXED.update({"jobgether.com": "its home page refuses (403)", "web3.career": "its terms page refuses (403)", "theorg.com": "refuses (403)", "diversifiedsearchgroup.com": "refuses (403)", "drgtalent.com": "refuses (403)"})
+del FIXED["ycombinator.com"]; FIXED.update({"www.ycombinator.com": _T, "ycombinator.com": _T}); OPEN = {"news.ycombinator.com": "Hacker News: only through its published API"}
+SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping"}   # one posting, to apply to it, is fine
+try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
+except OSError: pass
+GETRO = {"jobs.accel.com", "jobs.dcvc.com"}   # Getro boards without a Getro name in the DNS
 def never(h):
     h = (urlsplit(h).netloc if "//" in h else h.split("/")[0]).split(":")[0].lower().strip(".")
+    if h in OPEN: return ""
     for k, v in FIXED.items():
         if h == k or h.endswith("." + k): return v
+    if h in GETRO: return "Getro board: " + _T
     try: n, al, _ = socket.gethostbyname_ex(h)
     except OSError: return ""
-    return "Consider" if any("consider.com" in x for x in [n] + al) else ""
+    if any("consider.com" in x for x in [n] + al): return "Consider"
+    return "Getro board: " + _T if any(x.endswith(("getro.com", "monday.vc")) for x in [n] + al) else ""
+def stop(*hosts):
+    """first line of a reader: ends the run when one of its hosts must not be read by a script"""
+    for h in hosts:
+        w = never(h) or SWEEP.get(h, "")
+        if w: sys.exit(f"{os.path.basename(sys.argv[0])}: not run. {h}: {w} (never_hosts.py)")
 CLAUDE = ("claudebot", "claude-web", "claude-user", "claude-searchbot", "anthropic-ai")
 CACHE = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/robots_txt/"
 def robots_txt(host):

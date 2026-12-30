@@ -7,6 +7,7 @@ cards pass harvest.py's title rules and gates.allow, then the job page's JobPost
 location requirements, pay and the employer's site. Rows -> <scratchpad>/harvest/bi_<tag>.json. Seen card ids are kept
 in bi_seen.json (repo) so a row is screened once. Sequential, 2 s apart; the first refusal pauses the host 1 h (applicant 2026-12-14: "Do not pause anything")."""
 import json, os, re, sys, time, html, urllib.request, urllib.error, urllib.parse
+import never_hosts; never_hosts.stop("builtin.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"

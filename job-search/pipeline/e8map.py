@@ -37,7 +37,8 @@ txt = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or "
 def day(s):
     m = re.match(r"(20\d\d)-(\d\d)-(\d\d)", s or ""); return time.mktime((int(m[1]), int(m[2]), int(m[3]), 12, 0, 0, 0, 0, 0)) if m else 0
 SEEN = os.path.join(OUTD, "e8map_seen.json"); seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}
-SITES = [s for s in json.load(open(os.path.join(HERE, "eightfold_sites.json"))) if not s.get("skip") and (not ONLY or s["host"] in ONLY)]; raw = []
+import never_hosts   # sites whose terms forbid robots are left out (2026-12-30)
+SITES = [s for s in json.load(open(os.path.join(HERE, "eightfold_sites.json"))) if not s.get("skip") and s["host"] not in never_hosts.SWEEP and (not ONLY or s["host"] in ONLY)]; raw = []
 for s in SITES:
     if STOP: break
     host, dom, co = s["host"], s["domain"], s["company"]; ok, w = g.allow(co, "")

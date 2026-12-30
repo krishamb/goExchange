@@ -10,6 +10,7 @@ check its own careers page (siteboards.py / links) or one search on its Workday 
 Only technology leadership titles in the US-remote / Bay Area / New York / New Jersey places are opened; et_seen.json keeps what was printed before.
 Output: <scratchpad>/harvest/et_<tag>.json ([{day, title, place, pay, company, url, text}])."""
 import concurrent.futures as cf, html, json, os, re, sys, threading, time, urllib.error, urllib.request
+import never_hosts; never_hosts.stop("execthread.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); BLK = os.path.join(HERE, "blocks.json"); H = "execthread.com"
 OUTD = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest"; SEEN = os.path.join(OUTD, "et_seen.json")
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; CD = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600 - DAYS * 86400))

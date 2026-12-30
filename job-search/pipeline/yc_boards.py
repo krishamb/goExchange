@@ -23,7 +23,7 @@ API = {"ashby": "https://api.ashbyhq.com/posting-api/job-board/{}", "lever": "ht
        "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}"}
 GAP = {"ashby": 1.1, "lever": 1.1, "greenhouse": float(os.environ.get("YC_GH_GAP", "6.0"))}   # YC_GH_GAP=10 after a full Greenhouse sweep (2026-12-09 429)
 CAP = int(os.environ.get("YC_MAX_PROBES", "0"))   # 2026-12-10: stop each host after this many probes this run (0 = no cap); the rest stay for the next run
-ORDER = ["ashby", "lever", "greenhouse"]
+ORDER = [a for a in ("ashby", "lever", "greenhouse") if a in os.environ.get("YC_HOSTS", "ashby,lever,greenhouse").split(",")]   # 2026-12-30: YC_HOSTS=ashby,lever while a Greenhouse round runs
 lock = threading.RLock()   # 2026-12-14: reentrant, like harvest.py (a nested pause() under the lock must not freeze the run)
 
 def blocked(h):

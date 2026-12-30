@@ -10,6 +10,7 @@ Output: <scratchpad>/harvest/bi_resolved_<stamp>.json ([{id, company, title, bui
 Routing is a separate, reviewed step: Ashby / Lever links become one_click rows for the Click Run (submitted by the
 applicant's own Chrome filler); the rest keep their Built In row, now with the employer link."""
 import json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
+import never_hosts; never_hosts.stop("builtin.com")   # 2026-12-30
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import gates as g, rows as R
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"
