@@ -112,18 +112,32 @@ function gate(company, title, slug) {   // '' = allowed, else the reason (gates.
   if (lv !== 'other' && roles.some(r => level(r) === lv)) return `level '${lv}' already used at this company`;
   return '';
 }
-function titleWhy(t) {
+// 2026-12-30: nobody looks a title over before this run sends, so it needs a real engineering / product / technology role in it, and near misses the sweeps leave to a person are out
+const ROLE_OK = new RegExp(['\\b(?:engineers?|engineering|developers?|architects?|architecture|programmer|cto|mts|software|technologist)\\b', '\\bchief (?:technology|product|ai|data|information|digital|innovation|technical|architect)\\b',
+  '\\b(?:technical staff|tech(?:nical|nology)? lead(?:er)?)\\b', '\\bproduct (?:manager|lead|leader|director|owner|management)\\b',
+  '\\b(?:head|vp|svp|evp|vice president|director)\\b[ ,]*(?:of )?(?:the )?(?:global |applied |enterprise )?(?:software|product|technology|platforms?|infrastructure|data|ai|artificial intelligence|gen ?ai|generative ai|agentic|ml|machine learning|web3|blockchain|crypto|digital assets?|cloud)\\b',
+  '^(?:senior |sr\\.? |group )?(?:manager|lead)\\b[ ,]*(?:of )?(?:software|product|technology|platforms?|infrastructure|data|ai|ml|machine learning|web3|blockchain|crypto)\\b',
+  '\\b(?:ai|ml|gen ?ai|machine learning|platform|blockchain|web3|crypto) (?:lead|leader|director|head)\\b'].join('|'), 'i');
+const NEAR_MISS = /\b(assistant|chief of staff|data entry|annotat\w*|labell?er|editor|animator|illustrator|accountant|bookkeep\w*|polic(?:y|ies)|ux|ui|games?|gaming|unity|unreal|autonomous (?:vehicles?|driving)|self[- ]driving|robot\w*|drones?|service ?now|salesforce|sap|netsuite|clinical|general manager|interim|acting|advis[eo]r|volunteer|teacher|tutor|instructor|technician|counsel|attorney)\b|\b(?:art|medical|creative|casting|music|film|nursing|school) director\b|\bgrowth (?:lead|manager|market\w*|hacker|product manager|pm)\b|\bhead of growth\b/i;
+function payTop(x) {   // the upper figure of "$150k – $200k"
+  const m = String(x || '').match(/\$\s?([\d.,]+)\s?([kKmM])?\s*(?:to|[^\w\s$]{1,4})\s*\$?\s?([\d.,]+)\s?([kKmM])?(?!\s*%)/); if (!m) return 0;
+  const u = m[4] || m[2] || ''; return parseFloat(m[3].replace(/,/g, '')) * (/k/i.test(u) ? 1e3 : /m/i.test(u) ? 1e6 : 1);
+}
+const noLevel = t => !RX.LEVEL.test(t) && !(RX.AI_TITLE && RX.AI_TITLE.test(t));
+const payForNoLevel = (pay, where) => pay >= (RX.BAY.test(where || '') ? 180000 : 200000);   // a title without a level counts only with senior pay
+function titleWhy(t, row) {
   const c = cfg();
   if (!t) return 'no title';
-  if (RX.NO.test(t) || /\b(junior|jr|new grad\w*|intern(ship)?|apprentice\w*|trainee|co-?founder|fractional|part[- ]time|contract)\b/i.test(t)) return 'excluded role (title)';
-  if (/\bdata scien/i.test(t) && !/\b(director|head|vp|vice president|chief)\b/i.test(t)) return 'excluded role (title)';
+  const dsLead = /\bdata scien/i.test(t) && /\b(director|head|vp|vice president|chief)\b/i.test(t);   // data science leaders are in scope, data scientists are not
+  if (RX.NO.test(dsLead ? t.replace(/\bdata scien\w*/ig, 'data') : t) || NEAR_MISS.test(t) || (!dsLead && /\bdata scien/i.test(t))) return 'excluded role (title)';
+  if (/\b(junior|jr|new grad\w*|graduate|entry[- ]level|intern(ship)?|apprentice\w*|associate (?:software|product|engineer|data)|trainee|co-?founder|fractional|part[- ]time|temporary|freelance)\b|(?<!smart )\bcontract(or)?\b/i.test(t)) return 'excluded role (title)';
   if ((RX.LV_CS && RX.LV_CS.test(t)) || (RX.LV_CI && RX.LV_CI.test(t))) return 'a level I to IV title';
-  if (!RX.ENG.test(t)) return 'not an engineering / technology title';
-  if (c.lead ? !RX.LEAD.test(t) : !(RX.LEVEL.test(t) || (RX.AI_TITLE && RX.AI_TITLE.test(t)))) return c.lead ? 'not a CTO / Chief Architect / Head / VP / Director title' : 'level not in scope';
+  if (!RX.ENG.test(t) || !ROLE_OK.test(t)) return 'not an engineering / technology title';
+  if (c.lead) return RX.LEAD.test(t) ? '' : 'not a CTO / Chief Architect / Head / VP / Director title';
+  if (noLevel(t) && !(row !== undefined && payForNoLevel(payTop(row), row))) return 'no level in the title and no senior pay shown';
   return '';
 }
-
-const rank = t => RX.LEAD.test(t) ? 0 : /\b(architect|principal|distinguished|staff|fellow)\b/i.test(t) ? 1 : /\bproduct\b/i.test(t) ? 2 : 3;   // leadership first
+const rank = t => noLevel(t) ? 4 : RX.LEAD.test(t) ? 0 : /\b(architect|principal|distinguished|staff|fellow)\b/i.test(t) ? 1 : /\bproduct\b/i.test(t) ? 2 : 3;   // leadership first
 
 // ---------------- posting date: the last 7 days only, a re-posted job is an old one (applicant 2026-12-19: "Only Jobs that are 7 days old") ----------------
 const AGO = /\b(re-?)?posted\b\s*:?\s*(?:(today|just now|moments ago|yesterday)|(?:about |over |more than )?(an?|\d+)\+?\s*(min(?:ute)?|hour|day|week|month|year)s?\s*ago|(?:on )?((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(?:,? \d{4})?))/i;
@@ -269,6 +283,7 @@ function placeWhy(p) {
 function jobWhy(p) {
   if (/contract|intern|part[- ]?time|temporary|freelance/i.test(p.type || '')) return `job type: ${p.type}`;
   if (p.payMax && p.payMax < 1000) return `hourly pay (${p.pay})`;
+  if (noLevel(p.title || '') && !payForNoLevel(p.payMax || 0, p.loc || p.head)) return 'no level in the title and no senior pay stated';
   if (p.payMax && p.payMax < 180000) return `pay below the $180K floor (${p.pay})`;
   if (p.payMax && p.payMax < 250000 && /\b([se]?vp|avp|vice president)\b/i.test(p.title || '')) return `vice president pay below $250K (${p.pay})`;   // applicant 2026-12-19
   if (/\b(on behalf of|for|with) (one of )?our clients?\b[^.\n]{0,60}\b(is|are|who|looking|seeking|hiring|search)|\bour client,? (is|a|an|the)\b/i.test(p.desc)) return 'recruiter hiring for a client';
@@ -534,7 +549,7 @@ async function collectUi() {
   for (const x of found) {
     if (have.has(x.id)) continue;
     if (done[x.id]) { why['already handled in an earlier run'] = (why['already handled in an earlier run'] || 0) + 1; continue; }
-    const w = titleWhy(x.title) || (rowOld(x.row) ? `older than ${D.days || 7} days or re-posted` : '') || gate(x.company, x.title, x.slug)
+    const w = titleWhy(x.title, x.row) || (rowOld(x.row) ? `older than ${D.days || 7} days or re-posted` : '') || gate(x.company, x.title, x.slug)
       || (pend.concat(keep).filter(y => keysOf(y.company, y.slug).some(k => keysOf(x.company, x.slug).includes(k))).some(y => sameRole(y.title, x.title) || (!D.private && level(x.title) !== 'other' && level(y.title) === level(x.title))) ? 'the same role at this company is already queued' : '')
       || ((() => { const ks = keysOf(x.company, x.slug); const n = pend.concat(keep).filter(y => keysOf(y.company, y.slug).some(k => ks.includes(k))).length; const prior = Math.max(0, ...ks.map(k => D.count[k] || 0)) + [...new Set(ks.flatMap(localRoles))].length; return !ks.some(k => D.nolimit.includes(k)) && prior + n >= D.cap ? `company limit (${D.cap} roles, counting this queue)` : ''; })());
     if (w) { why[w] = (why[w] || 0) + 1; continue; }
