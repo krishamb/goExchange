@@ -5,7 +5,7 @@ allows the career section (only *qtvc= addresses are closed). Titles that pass h
 a posting's date: the list or page text, or the feed /SearchJobs/<title words>/feed/ (oldest 20 matches, <pubDate>). State: harvest/avature_seen.json. The first refusal of a site ends its part."""
 import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); SP = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/avature_seen.json"; PAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 2
-AV = {"Electronic Arts": "https://jobs.ea.com/en_US/careers", "MetLife": "https://www.metlifecareers.com/en_US/ml", "Siemens": "https://jobs.siemens.com/en_US/externaljobs", "Lenovo": "https://jobs.lenovo.com/en_US/careers"}
+AV = {"Electronic Arts": "https://jobs.ea.com/en_US/careers", "MetLife": "https://www.metlifecareers.com/en_US/ml", "Siemens": "https://jobs.siemens.com/en_US/externaljobs", "Lenovo": "https://jobs.lenovo.com/en_US/careers", "Slalom": "https://jobs.slalom.com/en_US/careersmarketplace"}
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO", "NONUS"): exec(re.search(rf"^{nm} = re\.compile\(.*$", src, re.M).group(0).split("   # ")[0], ns)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}; S = json.load(open(SP)) if os.path.exists(SP) else {}

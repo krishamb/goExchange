@@ -1169,5 +1169,12 @@
 "company": "Edward Jones",
 "fin": true,
 "added": "2026-12-29"
+},
+{
+"host": "ehzq.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"company": "Grant Thornton",
+"fin": false,
+"added": "2026-12-29"
 }
 ]

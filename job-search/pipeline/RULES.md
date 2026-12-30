@@ -2705,3 +2705,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Stellantis), avature.py (Electronic Arts, MetLife, Siemens, Lenovo: newest job numbers, prints only titles not seen before), oracle.py (+ Edward Jones),
   e8map.py (+ Liberty Mutual). careers.northwesternmutual.com and careers.regeneron.com show a human check on the job list: leave alone. Short job numbers
   (/job/633/Title, three digits) count as job pages since today.
+
+- 2026-12-30 00:38Z (gap check widened to about 640 large employers; what is new): **Shopify** runs its own careers site (sites.py reads
+  https://www.shopify.com/careers/sitemap.xml through MAPS; true first day in itemprop datePosted; form on the same page asks for a candidate NDA, GitHub
+  and X profiles -> Apply Myself; never open /careers/portal/ or /careers/search?). **Qlik** (Eightfold, careerhub.qlik.com), **Alaska Airlines**
+  (DirectEmployers), **HUB International** (Phenom), **Grant Thornton** (Oracle ehzq, CX_1), **Teradata** (gr8 People, asks 5 s; applying needs an account
+  there) are read daily now. Seven executive-search firms publish their open searches: searchfirms.py (www.dsgco.com pages: Cloudflare block, paused).
+  Thoughtworks' whole list: https://www.thoughtworks.com/rest/careersv2/jobs (US openings are rare). Sovos lists its jobs on recruit.hirebridge.com
+  (open for /v3/, no dates shown). sites.py obeys crawl delays now. Check robots.txt of every host in a step of its own before a browser run over many
+  hosts (robchk.py in the scratchpad): higher.gs.com closes everything.

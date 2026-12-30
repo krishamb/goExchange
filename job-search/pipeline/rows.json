@@ -83709,5 +83709,17 @@
   "id": "f6b46d3ca3f2",
   "added": "2026-12-29T23:57:18Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Shopify",
+  "title": "Engineering Manager - Analytics Platform",
+  "url": "https://www.shopify.com/careers/engineering-manager-analytics-platform_5d7a3394-b973-4737-81fe-fab3473bbd7e",
+  "apply_url": "https://www.shopify.com/careers/engineering-manager-analytics-platform_5d7a3394-b973-4737-81fe-fab3473bbd7e#apply",
+  "note": "Posted 2026-12-22 (other); Remote, Remote - Americas; pay not stated. Leads the team behind Shopify Analytics: real-time and batch pipelines on Flink, reporting API and the ShopifyQL query language; coaches engineers and stays hands-on. Form on Shopify's own page: candidate NDA to agree to, GitHub and X profile required. No pay stated. Source: shopify own site 1229.",
+  "id": "1262ab0dde50",
+  "added": "2026-12-30T00:32:05Z",
+  "sent": []
  }
 ]

@@ -62,6 +62,8 @@ def parts(u):
     p = [unquote(x) for x in urlsplit(html.unescape(u)).path.split("/") if x]; low = [x.lower() for x in p]
     if any(re.fullmatch(r"(fr|de|es|pt|zh|ja|ko|pl|cz|cs|it|nl|tr|ru|sv|da|fi|no|hu|ro|he|ar|th|vi|id|bg|jp|kr|cn|tw|gr|sk|hr|lt|lv)([-_][a-z]{2,4})?|[a-z]+-(fr|de|es|pt|zh|ja|ko|pl|cs|it|nl|tr|ru)", x) for x in low[:2]): return None   # other language versions of the same job
     if len(p) >= 4 and low[-1] == "job" and re.fullmatch(r"[0-9a-f]{32}", low[-2]): return unslug(p[-3]), p[-4].replace("-", " "), None    # DirectEmployers .jobs sites: /<place>/<title>/<hash>/job/
+    if len(p) >= 2 and low[-2] == "postings" and re.fullmatch(UUID, low[-1]): return "?", "", None                                    # Pinpoint on the employer's own address (jobs.aligntech.com/en/postings/<uuid>)
+    if len(p) == 2 and low[0] == "careers" and re.fullmatch(rf"[a-z0-9\-]{{4,}}_{UUID}", low[1]): return unslug(re.sub(rf"_{UUID}$", "", low[1])), "", None   # Shopify: /careers/<title>_<uuid>
     if "apply" in low: return None                                                                                                    # JazzHR etc.: jazz_map.py reads those
     k = next((i for i, x in enumerate(low) if x in ("jobdetails", "jobdetail", "job-detail", "job-details", "jobs-details", "job-opening", "job-openings", "vacancies", "vacancy", "job-offers", "career-description", "openings", "positions")), None)
     if k is not None:                                                                                                                 # /search/jobdetails/<title>/<uuid>, /vacancies/<id>-<title>, /Search/JobDetail/<id>/<title>
@@ -118,7 +120,7 @@ def page(u, b, h):
         a = l.get("address") if isinstance(l, dict) else None
         if isinstance(a, dict): c = a.get("addressCountry"); locs.append(", ".join(str(x) for x in (a.get("addressLocality"), a.get("addressRegion"), c.get("name") if isinstance(c, dict) else c) if x))
         elif isinstance(a, str): locs.append(a)
-    if not locs: locs = [x for x in (mt("streetAddress"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
+    if not locs: locs = [x for x in (mt("streetAddress"), mt("address"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
     ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1]); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
     # the date field is often only the last refresh (2026-12-28: AutoNation Dec 21 / really Dec 11, Bread Financial Dec 25 / Dec 15, Mimecast Dec 28 / 17 days ago, NBA Dec 28 / Dec 18):
     # Phenom sites keep the true posting day in "postedDate", others show the application system's "Posted 17 Days Ago" once on the page. The older one counts.
@@ -154,12 +156,13 @@ def eff(ts, u):
     if not ts: return a or 0                       # no date on the page (Seagate): the SuccessFactors / Radancy / SmartRecruiters job number tells the day
     if a and ts and a + 1.5 * 86400 < ts: return a
     return b if b and ts and b + 10 * 86400 < ts else ts
+MAPS = {"www.shopify.com": ["https://www.shopify.com/careers/sitemap.xml"]}   # 2026-12-29: employers whose main site lists hundreds of maps; only the careers one is read
 def site(h):
     st = {"map": 0, "jobs": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
     if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return h, st, "paused"
     try:
         rb = get(f"https://{h}/robots.txt", h) or ""; R = urllib.robotparser.RobotFileParser(); R.parse([l for l in rb.splitlines()]); ok = lambda u: R.can_fetch("ClaudeBot", u) and R.can_fetch("*", u) if rb else True
-        gap = max(GAP, float(R.crawl_delay("*") or 0)); maps = [m.strip() for m in re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rb)] or [f"https://{h}/sitemap.xml"]; urls, todo, done = {}, maps[:4], set()
+        gap = max(GAP, float(R.crawl_delay("*") or 0), float(R.crawl_delay("ClaudeBot") or 0)); maps = MAPS.get(h) or [m.strip() for m in re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rb)] or [f"https://{h}/sitemap.xml"]; urls, todo, done = {}, maps[:4], set()
         if gap > 15: return h, st, f"asks for {gap:.0f} s between requests"
         while todo and len(done) < 14:
             m = todo.pop(0); done.add(m); time.sleep(gap); b = get(m, h) or ""; feed(b, h)
