@@ -18,7 +18,7 @@ FIXED.update({h: _T for h in ("builtin.com", "builtinnyc.com", "builtinsf.com", 
     "kariaa.com", "getro.com", "remowork.life", "imsearch.com")})
 FIXED.update({"jobgether.com": "its home page refuses (403)", "web3.career": "its terms page refuses (403)", "theorg.com": "refuses (403)", "diversifiedsearchgroup.com": "refuses (403)", "drgtalent.com": "refuses (403)"})
 del FIXED["ycombinator.com"]; FIXED.update({"www.ycombinator.com": _T, "ycombinator.com": _T}); OPEN = {"news.ycombinator.com": "Hacker News: only through its published API"}
-SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping"}   # one posting, to apply to it, is fine
+SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping", "app.dover.com": "Dover's terms forbid robots"}   # one posting, to apply to it, is fine
 try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
 except OSError: pass
 GETRO = {"jobs.accel.com", "jobs.dcvc.com"}   # Getro boards without a Getro name in the DNS

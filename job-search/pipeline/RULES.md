@@ -2803,3 +2803,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~07:50Z board names in the applications log: about 270 entries carry an Ashby / Lever / Greenhouse board name (like "acmehq") instead of the company's name, so the
   two-per-company check could miss them under the real name. `pipeline/slugnames.py` reads the real name from the title of the public Ashby board page (one request a second, only names not
   looked up before) and links both in the private alias file; it runs on Mondays. Two entries that may be the same company are only printed. Before naming a role by its board, check both names.
+- 2026-12-30 ~07:56Z Dover (app.dover.com): its terms forbid any robot, spider or scraper, so its job pages are not swept (never_hosts.SWEEP); a single posting is opened by hand or by the applicant.
+- 2026-12-30 ~07:50Z startups without a known job board: `$SC/oneoff/yc_sites.py` reads a hiring startup's own website (terms first, then at most four pages, robots.txt respected) for the board
+  it links to. Names and addresses come from the open yc-oss dataset; Y Combinator's own pages stay closed. Most finds are boards already followed or links back to Y Combinator.

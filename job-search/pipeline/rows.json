@@ -84036,5 +84036,53 @@
   "sent": [],
   "dropped": "individual role at a New York finance firm: leadership titles only there (applicant 2026-12-12)",
   "dropped_at": "2026-12-30T06:04:25Z"
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Shasta Health",
+  "title": "Senior Software Engineer, AI Agents",
+  "url": "https://jobs.ashbyhq.com/shasta/45c2263c-d895-4ef1-b929-37c483ace12b",
+  "apply_url": "https://jobs.ashbyhq.com/shasta/45c2263c-d895-4ef1-b929-37c483ace12b/application",
+  "note": "Posted 2026-12-28T17:13:00Z (ashby); OnSite, San Francisco; $180,000 - $250,000. AI agents for outpatient practices; on site in San Francisco, no five-day wording Source: startup boards found on their own sites, sweep 1229y.",
+  "id": "6dd0087813e9",
+  "added": "2026-12-30T08:05:31Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "LATO",
+  "title": "Founding Member of Technical Staff, Engineering & Product",
+  "url": "https://jobs.ashbyhq.com/lato/cbaacf7b-5dfa-4cc3-a6d9-373c16a43481",
+  "apply_url": "https://jobs.ashbyhq.com/lato/cbaacf7b-5dfa-4cc3-a6d9-373c16a43481/application",
+  "note": "Posted 2026-12-26T12:25:00Z (ashby); Remote, United States; pay not stated. founding role, remote in the US; agents that run market research; no pay stated Source: startup boards found on their own sites, sweep 1229y.",
+  "id": "31b187b3b865",
+  "added": "2026-12-30T08:05:31Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Kaizen",
+  "title": "Member of Technical Staff, Infrastructure",
+  "url": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681/application",
+  "note": "Posted 2026-12-23T14:39:00Z (ashby); OnSite, San Francisco; $180K - $300K. runtime of a simulation platform for AI agents: concurrency, distributed execution; no five-day wording Source: startup boards found on their own sites, sweep 1229y.",
+  "id": "cc1f1d06718f",
+  "added": "2026-12-30T08:05:31Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Letter AI",
+  "title": "Full Stack Engineer",
+  "url": "https://jobs.ashbyhq.com/letterai/d0db6bca-d32a-43b1-a4f1-4972228612a7",
+  "apply_url": "https://jobs.ashbyhq.com/letterai/d0db6bca-d32a-43b1-a4f1-4972228612a7/application",
+  "note": "Posted 2026-12-28T16:48:00Z (ashby); Hybrid, San Francisco; $130,000 - $240,000. unleveled title, Bay Area, pay up to $240,000; Python, React, TypeScript, generative AI; 3+ years asked Source: startup boards found on their own sites, sweep 1229y.",
+  "id": "67b097c68865",
+  "added": "2026-12-30T08:05:31Z",
+  "sent": []
  }
 ]
