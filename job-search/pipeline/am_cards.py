@@ -40,7 +40,7 @@ for k, _ in G:
         if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"]})
 Q = Q[0] + Q[1] + Q[2] + Q[3]; QJ = json.dumps(Q).replace("</", "<\\/")
 nf = sum(1 for v in C.values() for _, _, x, _ in v if FILL.search(urlsplit(x.get("apply_url") or x["url"]).netloc))
-H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", now)}</title><style>
+H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", time.gmtime(time.time() - 8 * 3600))}</title><style>
 :root{{--bg:#f6f7f5;--card:#fff;--ink:#1c2321;--soft:#5a6662;--line:#dde2de;--acc:#0b6b57;--tag:#e3f0ec}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#141917;--card:#1c2320;--ink:#e8ece9;--soft:#a3afaa;--line:#2d3733;--acc:#6fd0b7;--tag:#1f3b34}}}}
 *{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}}
