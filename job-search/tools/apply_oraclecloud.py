@@ -661,6 +661,14 @@ async def fill_all(page, job):
                 v = None; job.report["errors"].append(f"{(f['label'] or f['block'])[:60]}: {type(e).__name__}: {str(e)[:80]}")
             tried[k] = v
         await page.wait_for_timeout(800)
+    # 2026-12-30 Fortinet: the address lists depend on each other, choosing the city emptied the ZIP code again: answer once more what was answered and is empty now
+    for _ in range(2):
+        again = [f for f in await fields(page) if f["req"] and not f["val"] and tried.get((f["label"], f["block"], f["kind"]))]
+        if not again: break
+        for f in again:
+            try: await answer_field(page, job, f)
+            except Exception as e: job.report["errors"].append(f"{(f['label'] or f['block'])[:60]} (again): {type(e).__name__}")
+        await page.wait_for_timeout(1200)
     # what is still required and empty (re-read: dependent lists may have filled themselves)
     missing = []
     for f in await fields(page):
@@ -772,8 +780,8 @@ async def required_blocks(page):
 # school and field of study, and EDU_START / EDU_END. Nothing else is entered.
 _DEG_TXT = text_for("Degree") or ""
 FIELD_OF_STUDY = _DEG_TXT.split(",", 1)[1].strip() if "," in _DEG_TXT else ""
-WORK_ENTRY = {"employer": text_for("What is your current employer?") or P.get("org") or "", "title": text_for("title of your current position") or "",
-              "start": ("January", (text_for("start year") or "").strip())}
+WORK_ENTRY = {"employer": "Hyperion AI", "title": "CTO & Technical Co-Founder",   # 2026-12-30: were the long answers to "current employer?" / "current position?"
+              "start": ("January", (text_for("start year") or "").strip()), "end": ("June", "2026")}
 SCHOOL = (choice_for("School") or [""])[0]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
@@ -798,8 +806,9 @@ def entry_value(kind, f):
     if kind == "experience":
         if re.search(r"employer|company", low): return "text", WORK_ENTRY["employer"]
         if re.search(r"job title|^title$|position", low): return "text", WORK_ENTRY["title"]
-        if re.search(r"start", low) and WORK_ENTRY["start"][1]: return "date", WORK_ENTRY["start"]
-        if re.search(r"current|present|currently work", low): return "check", True
+        if re.search(r"current|present|currently work", low): return None, None   # 2026-12-30: was ticked; Hyperion AI ended June 2026 (applicant, 2026-12-21)
+        if re.search(r"start|^from\b", low) and WORK_ENTRY["start"][1]: return "date", WORK_ENTRY["start"]
+        if re.search(r"\bend\b|^to\b|through", low): return "date", WORK_ENTRY["end"]
         if re.fullmatch(r"country", low): return "choice", ["United States", "United States of America"]
         if re.fullmatch(r"state|state/province", low): return "choice", ["California", "CA"]
         if re.fullmatch(r"city|town", low): return "text", P.get("city") or "Santa Clara"
@@ -808,6 +817,7 @@ def entry_value(kind, f):
     if re.search(r"major|field of study|area of study|discipline|specialization", low):
         return ("text", FIELD_OF_STUDY) if f["kind"] in ("text", "textarea") else ("choice", [FIELD_OF_STUDY] + (choice_for("Major") or []))
     if re.search(r"school|institution|university|college", low): return ("text", SCHOOL) if f["kind"] in ("text", "textarea") else ("choice", choice_for("School") or [])
+    if re.search(r"projected|expected|anticipated", low): return None, None   # the degree is finished
     if re.search(r"start|from", low): return "date", (EDU_START[1], EDU_START[0])
     if re.search(r"end|to\b|graduation|completion|completed", low) and f["kind"] in ("monthyear", "date", "select"): return "date", (EDU_END[1], EDU_END[0])
     if re.search(r"graduated|completed|degree (obtained|awarded)", low) and f["kind"] == "checkbox": return "check", True
@@ -819,8 +829,15 @@ async def add_profile_entry(page, job, title, kind):
     """Click 'Add Experience' / 'Add Education' in a required, empty block, fill the inline form, and save it."""
     blk = page.locator("apply-flow-block").filter(has=page.locator(".apply-flow-block__title", has_text=re.compile("^\\s*" + re.escape(title.strip()), re.I))).first
     add = blk.locator("button.apply-flow-profile-item-tile__new-tile").first
+    tl = blk.locator("button.timeline-work-add-button" if kind == "experience" else "button.timeline-education-add-button").first   # 2026-12-30 Fortinet: 'Work and Education History' timeline
+    line = not await add.count() and await tl.count() > 0
+    if line: add = tl
     if not await add.count(): return False
-    await add.scroll_into_view_if_needed(timeout=3000); await add.click(timeout=4000); await page.wait_for_timeout(2000)
+    n0 = await blk.locator(".beautiful-timeline-item:visible, [class*='timeline__item']:visible").count() if line else 0
+    await add.scroll_into_view_if_needed(timeout=3000); await add.click(timeout=4000); await page.wait_for_timeout(2500)
+    if os.environ.get("ORC_DUMP"):
+        try: open(f"{OUT}/{job.tag}_{ATS}_entry_{kind}.html", "w").write((await page.content()).replace(P["email"], "<EMAIL>"))
+        except Exception: pass
     filled = {}
     for _ in range(2):   # 'Current Job' can hide End Date: read the form twice
         for f in await fields(page):
@@ -853,10 +870,11 @@ async def add_profile_entry(page, job, title, kind):
     job.report.setdefault("entries_added", []).append({"block": title, "fields": filled})
     save = blk.get_by_role("button", name=re.compile(r"^(add|save|done)\b", re.I))
     for i in range(await save.count()):
-        b = save.nth(i)
-        if await b.is_visible() and "new-tile" not in (await b.get_attribute("class") or ""):
+        b = save.nth(i); cl = await b.get_attribute("class") or ""
+        if await b.is_visible() and "new-tile" not in cl and "timeline-add-button" not in cl:
             await b.click(timeout=4000); await page.wait_for_timeout(2500); break
-    n = await blk.locator("article.apply-flow-profile-item-tile:visible").count()
+    if line: n = max(0, await blk.locator(".beautiful-timeline-item:visible, [class*='timeline__item']:visible").count() - n0)
+    else: n = await blk.locator("article.apply-flow-profile-item-tile:visible").count()
     if not n:
         errs = await blk.evaluate(r"""(b)=>[...b.querySelectorAll('.input-row--invalid')].filter(e=>e.offsetParent).map(e=>e.innerText.replace(/\s+/g,' ').trim().slice(0,120))""")
         job.report["errors"].append(f"{title}: entry not saved ({'; '.join(errs[:4])})")
@@ -1194,7 +1212,21 @@ async def run_one(br, item):
             for blk in await required_blocks(page):
                 for it in blk.get("invalid") or []:   # a tile the site flags ('Fields to fix'), e.g. one its resume parser added: Next / Submit would refuse it
                     job.miss({"label": f"{blk['title'].strip()}: item needs fixing ({it[:100]})", "kind": "section"})
-                if not blk["req"] or blk["items"] or blk["comp"] not in ("tile-profile-items", "skill", "work-and-education-timeline", "profile-items"): continue
+                line = blk["comp"] == "work-and-education-timeline"
+                if not blk["req"] or (blk["items"] and not line) or blk["comp"] not in ("tile-profile-items", "skill", "work-and-education-timeline", "profile-items"): continue
+                if line:   # one block for both: it wants a job (left column) and a school (right column)
+                    done2 = []
+                    for kind, col in (("experience", "left"), ("education", "right")):
+                        if kind == "experience":   # an entry this bot wrote on 2026-12-30 with the long employer text: write it again
+                            old = page.locator(f".beautiful-timeline__column--{col} .beautiful-timeline-item:has-text('Hyperion AI (')").first
+                            if await old.count():
+                                await old.scroll_into_view_if_needed(timeout=3000); await old.hover(); await page.wait_for_timeout(700)
+                                await old.locator(".beautiful-timeline-item__delete-icon").first.click(timeout=4000); await page.wait_for_timeout(1500)
+                        if await page.locator(f".beautiful-timeline__column--{col} .beautiful-timeline-item").count(): done2.append(True); continue
+                        try: done2.append(await add_profile_entry(page, job, blk["title"], kind))
+                        except Exception as e: done2.append(False); job.report["errors"].append(f"{blk['title'][:40]} {kind}: adding an entry failed: {type(e).__name__}: {str(e)[:80]}")
+                    if all(done2): continue
+                    job.report["unanswered"].append({"label": f"{blk['title'].strip()} (required section: job added {done2[0]}, school added {done2[1]})", "type": "section"}); continue
                 kind = "experience" if re.search(r"experience|employment|work history", blk["title"], re.I) else "education" if re.search(r"education", blk["title"], re.I) else None
                 try:
                     if kind and await add_profile_entry(page, job, blk["title"], kind): continue

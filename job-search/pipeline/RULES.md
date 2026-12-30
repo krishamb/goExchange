@@ -2968,3 +2968,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~23:00Z startupmeridian.com/startups (news site, robots.txt allows all, no terms beyond a privacy page): one page with every funding round since October (77 in the US and
   Canada). Checked: 28 of the companies are followed by name; 14 software startups among the rest have no Ashby or Lever board. Read it once a week at most. vcnewsdaily.com
   stays closed: its terms allow normal browsing only.
+- 2026-12-30 ~23:35Z Oracle bot (tools/apply_oraclecloud.py): (1) "Work and Education History" shown as a timeline is filled now (one job, one school); (2) the ZIP code is chosen
+  again when the city list empties it; (3) the job entry is Hyperion AI, CTO & Technical Co-Founder, January 2023 - June 2026, and "Current Job" stays unticked (it was ticked until
+  today; no application sent since the move to this machine contains it). Tried four times on a real form without sending it.
