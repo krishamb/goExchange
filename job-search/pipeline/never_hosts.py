@@ -8,7 +8,7 @@ FIXED = {"indeed.com": "Indeed: never", "simplyhired.com": "Indeed company: neve
          "metacareers.com": "never", "careers.hadrian.io": "never", "jobs.a16z.com": "Consider", "careers.celesta.vc": "Consider", "hiring.cafe": "refuses", "linkedin.com": "its terms forbid scripts: alert e-mails only",
          "jobs.lever.co": "closed to Claude (use api.lever.co)", "app.trinethire.com": "closed to Claude", "ats.rippling.com": "403", "remoteok.com": "closed to Claude", "aifunding.me": "closed to Claude",
          "careers.werner.com": "closed to Claude", "npag.com": "closed to Claude", "www.ons.org": "closed to Claude", "fleetdm.com": "closed to Claude", "jobs.dayforcehcm.com": "refused", "simplify.jobs": "denied",
-         "fundup.ai": "closed to Claude", "www.startuphub.ai": "closed to Claude", "seedtable.com": "Cloudflare check",
+         "fundup.ai": "closed to Claude", "www.startuphub.ai": "closed to Claude", "seedtable.com": "Cloudflare check", "vcnewsdaily.com": "its terms allow normal browsing only (no downloading or storing)", "www.vcnewsdaily.com": "its terms allow normal browsing only (no downloading or storing)",
          "vcbacked.co": "its terms forbid automated reading"}
 # 2026-12-30: read with termscheck.py after vcbacked.co. Their robots.txt is open, but their terms forbid robots, scrapers or other automated reading (or the page with the terms refuses us).
 # Roles from these sites come only from their alert e-mails or from the applicant; look the posting up at the employer.

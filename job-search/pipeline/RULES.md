@@ -2965,3 +2965,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Workday, iCIMS, UKG, Paycom, Dayforce that cannot be listed from here; only the Workday part could be applied to by the bot. www.adzuna.com itself stays closed (robots.txt).
 - 2026-12-30 ~20:40Z Greenhouse companies never followed: about 750 boards read (40,000 postings), not one fitting role of this week. The followed ones first, always; the others only
   when nothing else is left to read.
+- 2026-12-30 ~23:00Z startupmeridian.com/startups (news site, robots.txt allows all, no terms beyond a privacy page): one page with every funding round since October (77 in the US and
+  Canada). Checked: 28 of the companies are followed by name; 14 software startups among the rest have no Ashby or Lever board. Read it once a week at most. vcnewsdaily.com
+  stays closed: its terms allow normal browsing only.
