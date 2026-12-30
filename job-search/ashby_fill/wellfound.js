@@ -431,6 +431,7 @@ async function step() {
   const run = getRun();
   if (!run || !run.running || run.paused) { ui(); return; }
   if (Date.now() - (run.beat || 0) > 15 * 60000) { run.paused = 'The run was interrupted (tab closed or asleep). Press Resume to continue.'; saveRun(run); ui(); return; }
+  if (run.max && (run.sent || 0) >= run.max) return finish(run, `Stopped at the limit of this run (${run.max} sent).`);   // a run started before 2026.12.30.6 keeps its limit
   const item = run.queue[run.i];
   if (!item) return finish(run, 'Done.' + ((run.pending || []).length ? ` ${run.pending.length} more in the list below for another run.` : ''));
   ui();
@@ -519,6 +520,7 @@ function ui() {
     settingsUi(p);
   }
   const run = getRun(), list = !jobIdOf(location.pathname);
+  if (run && !run.running && (run.pending || []).some(x => x.on === undefined)) { tickTop(run); saveRun(run); }   // collected with an older version
   const btns = [];
   if (run && run.running && !run.paused) {
     btns.push(['Pause', () => { const r = getRun(); r.paused = 'Paused. Press Resume to continue.'; saveRun(r); ui(); }]);
@@ -606,7 +608,7 @@ function startRun() {
     const done = S.get(DONE, {}) || {}; for (const x of off) done[x.id] = 'unticked'; S.set(DONE, done);   // unticked by hand: not offered again
     run.queue = left.concat(go); run.pending = run.pending.filter(x => !x.on && !x.hand); run.i = 0; run.finished = ''; run.msg = '';
   }
-  run.running = true; run.paused = ''; run.pace = c.pace; run.dry = c.dry; run.sent = 0; run.errors = 0;
+  run.running = true; run.paused = ''; run.pace = c.pace; run.max = 0; run.dry = c.dry; run.sent = 0; run.errors = 0;
   saveRun(run);
   try { if (navigator.locks) navigator.locks.request('akf-wf-keepalive', () => new Promise(() => {})); } catch (e) {}
   step();
