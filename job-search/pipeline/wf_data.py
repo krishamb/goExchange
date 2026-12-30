@@ -40,7 +40,7 @@ if PRIVATE:   # 2026-12-30: today's rules (two applications per company, 7 days,
     names = set()
     for v in json.load(open(os.path.join(g.JS, "applied_gmail.json")))["companies"].values(): names |= {n for n in [v.get("name"), v.get("company")] + list(v.get("aliases") or []) if n}
     names |= {x.get("company") for x in Q if x.get("company")}
-    RO = json.load(open(os.path.join(HERE, "reviewed_out.json"))); names |= {e.get("company") for e in RO.values() if e.get("company")}
+    RO = json.load(open(os.path.join(HERE, "reviewed_out.json"))); names |= {e.get("company") for e in RO.values() if isinstance(e, dict) and e.get("company")}
     count, roles, nope, blocked = {}, {}, {}, {}
     out_by = defaultdict(list)
     for e in RO.values():

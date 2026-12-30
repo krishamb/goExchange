@@ -40,7 +40,7 @@ def main():
         print(f"  {c}: {n} cards, {p} pages", flush=True); json.dump(list(A.values()), open(os.path.join(OUTD, f"re_{tag}_raw.json"), "w"))
         if stop: break
     seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}; W = [x for x in A.values() if x["day"] >= CD or not x["day"]]   # about one card in five has no date: shown once as "undated" (look the day up on the employer's own page)
-    RO = {(g.key(v.get("company") or ""), g.norm(v.get("title") or "")) for v in json.load(open(os.path.join(HERE, "reviewed_out.json"))).values()}; OUT, C = [], {}
+    RO = {(g.key(v.get("company") or ""), g.norm(v.get("title") or "")) for v in json.load(open(os.path.join(HERE, "reviewed_out.json"))).values() if isinstance(v, dict)}; OUT, C = [], {}
     LS = {(g.key(x.get("company") or ""), g.norm(x.get("title") or "")) for x in json.load(open(os.path.join(HERE, "rows.json")))}
     for x in sorted(W, key=lambda x: x["day"], reverse=True):
         k = (g.key(x["company"]), g.norm(x["title"])); t = x["title"]

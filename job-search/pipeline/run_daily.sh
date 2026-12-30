@@ -54,6 +54,7 @@ for x in rfj faj tgf iso; do   # aggregators: screened offline with the usual ti
   [ -s $H/${x}_${T}_raw.json ] && HARVEST_FROM=$H/${x}_${T}_raw.json HARVEST_ALL=1 HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 timeout 600 python3 harvest.py ${x}s$T 7 all > $H/d_${x}s_$T.log 2>&1
 done
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
+for f in $H/d_*_$T.log; do l=$(tail -n 1 $f); case "$l" in "exit 0") ;; exit*) echo "FAILED lane $(basename $f .log): $l | $(grep -E 'Error|error' $f | tail -1 | cut -c1-160)";; esac; done   # 2026-12-30: the remote-executive lane had crashed twice unnoticed
 F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T e8m_$T mc_$T rfjs$T fajs$T tgfs$T isos$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
 python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
