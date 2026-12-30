@@ -5,24 +5,28 @@ allows the career section (only *qtvc= addresses are closed). Titles that pass h
 a posting's date: the list or page text, or the feed /SearchJobs/<title words>/feed/ (oldest 20 matches, <pubDate>). State: harvest/avature_seen.json. The first refusal of a site ends its part."""
 import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); SP = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/avature_seen.json"; PAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 2
-AV = {"Two Sigma": "https://careers.twosigma.com/careers|OpenRoles", "Bain & Company": "https://careers.bain.com/jobs", "KPMG US": "https://uskpmgats.avature.net/careers|SearchResults", "Koch": "https://koch.avature.net/en_US/careers", "Electronic Arts": "https://jobs.ea.com/en_US/careers", "MetLife": "https://www.metlifecareers.com/en_US/ml", "Siemens": "https://jobs.siemens.com/en_US/externaljobs", "Lenovo": "https://jobs.lenovo.com/en_US/careers"}
+AV = {"Two Sigma": "https://careers.twosigma.com/careers|OpenRoles", "Bain & Company": "https://careers.bain.com/jobs", "KPMG US": "https://uskpmgats.avature.net/careers|SearchResults", "Koch": "https://koch.avature.net/en_US/careers", "Electronic Arts": "https://jobs.ea.com/en_US/careers", "MetLife": "https://www.metlifecareers.com/en_US/ml", "Siemens": "https://jobs.siemens.com/en_US/externaljobs", "Lenovo": "https://jobs.lenovo.com/en_US/careers", "Healthfirst": "https://healthfirst.avature.net/careers", "Premise Health": "https://premisehealth2.avature.net/externalcareers", "Radiology Partners": "https://radpartners.avature.net/careersmarketplace", "One Call": "https://onecall.avature.net/careers", "HelixOps AI": "https://jobs.helixops.ai/Careers", "Forvis Mazars": "https://forvis.avature.net/experiencedcareers", "Avature": "https://careers.avature.net/en_US/main", "Xerox": "https://xerox.avature.net/en_US/careers"}
+if os.environ.get("AV_TRY"): AV = dict(x.split("=", 1) for x in os.environ["AV_TRY"].split(";"))   # AV_TRY="Name=https://host/portal[|ListPage];..." reads only these
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "NO", "NONUS"): exec(re.search(rf"^{nm} = re\.compile\(.*$", src, re.M).group(0).split("   # ")[0], ns)
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36", "Accept-Language": "en-US,en;q=0.9"}; S = json.load(open(SP)) if os.path.exists(SP) else {}
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 for co, base in AV.items():
     seen = S.setdefault(co, {}); first = not seen; n = new = 0; base, _, lst = base.partition("|"); step = 10 if lst else 20   # "|OpenRoles" = a portal whose list page has another name (always 10 a page)
-    off = 0
+    off = 0; kind = "job"   # some portals list "folder" or "pipeline" records instead of "job": seen from the page's own paging links
     for pg in range(PAGES * 4):   # portals show 5 to 20 a page whatever is asked: go on from what really came, up to PAGES * 20 jobs
         if n >= PAGES * 20: break
-        u = f"{base}/{lst or 'SearchJobs'}/?jobRecordsPerPage={step}&jobSort=id&jobSortDirection=DESC&jobOffset={off}"
+        u = f"{base}/{lst or 'SearchJobs'}/?{kind}RecordsPerPage={step}&{kind}Sort=id&{kind}SortDirection=DESC&{kind}Offset={off}"
         try: b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=45).read().decode("utf-8", "replace")
         except Exception as e: print(f"  {co}: {e}"); break
+        k2 = re.search(r'href="[^"]*/(Folder|Pipeline)Detail', b)   # judged by the posting links: the page echoes the parameters it was asked with
+        if kind == "job" and k2 and "/JobDetail" not in b: kind = k2.group(1).lower(); time.sleep(1.5); continue
         A = {}
-        for m in re.finditer(r'<a[^>]+href="([^"]+/(?:JobDetail|FolderDetail)(?:/[^"]*?|\?jobId=)(\d{3,})(?:&[^"]*)?)"[^>]*>(.*?)</a>(?=(.{0,1500}))', b, re.S):
+        for m in re.finditer(r'<a[^>]+href="([^"]+/(?:JobDetail|FolderDetail|PipelineDetail)(?:/[^"]*?|\?(?:job|folder|pipeline)Id=)(\d{3,})(?:&[^"]*)?)"[^>]*>(.*?)</a>(?=(.{0,1500}))', b, re.S):
             t = strip(m.group(3))
             if t and m.group(2) not in A and not re.match(r"(?i)(apply|share|view|read)\b", t): A[m.group(2)] = (t, strip(re.sub(r"<[^>]*$", "", m.group(4).split("</article")[0]))[:90], html.unescape(m.group(1)))
         n += len(A); off += len(A)
+        if A and len(A) < step: step = len(A)   # an offset that is no multiple of the page size shows the first page again
         for i, (t, pl, l) in A.items():
             if i in seen: continue
             seen[i] = t; new += 1
@@ -32,6 +36,7 @@ for co, base in AV.items():
     print(f"{co}: {n} newest read, {new} not seen before", flush=True)
 # Slalom's newer portal fills its list by a data call of the page itself (its address is closed to robots, the page is not): open the page in a browser and read what it shows, newest 12
 try:
+    if os.environ.get("AV_TRY"): raise LookupError("skipped (AV_TRY)")
     import asyncio
     from playwright.async_api import async_playwright
     async def by_page(url):
