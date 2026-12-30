@@ -2897,3 +2897,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   file (own_ok.json) that still held 23 of them (and 7 that had refused before), and went on reading those pages once an hour until 15:00Z. Fixed: `never_hosts.swept(host)` (with and without www) is asked for
   every address in ownpages.py, closed hosts leave the state file, and a page that only forwards to job-boards.greenhouse.io or to a closed site is not followed any more. All other readers' lists were compared
   with terms_no.json: no hit. A new reader must call `swept()` where it fetches, not where its list is built.
+- 2026-12-30 ~15:12Z niche lists looked at once: jessica.tech/blog ("Tech for Good (Enough) Jobs List", every two to three weeks, robots.txt open, no terms page: non-profits, some executive roles; look at a new
+  issue by hand, posting dates are older), solid.legal ("Who is hiring: legal AI", last issue 2026-11-20), philanthropynewyork.org (closed to ClaudeBot). iSolved's first full pass: 7,319 employers, 1,948
+  postings of the week, none fitting (mostly local businesses): Mondays only.
+- 2026-12-30 ~15:20Z `pipeline/applog.py`: the applicant's own applications log as one private page (search, filters, CSV) with a compressed backup of the log, the private name lists and the working scripts
+  inside (no passwords, no contact data: files holding any are skipped). Goes out only through SendUserFile, never into the repository. AFTER A MACHINE CHANGE: ask for the newest page, then
+  `python3 pipeline/applog.py --restore <page>`; only the profile, answers, sign-ins, resumes and cover letter have to come from the applicant again. Build a fresh one with the evening lists.
