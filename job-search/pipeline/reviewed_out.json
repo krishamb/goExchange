@@ -15588,5 +15588,671 @@
   "title": "Executive Director, Digital Asset Platforms",
   "why": "posted Sep 30; on site full time in New York, $250-300K",
   "at": "2026-12-30"
+ },
+ "https://job-boards.greenhouse.io/system/jobs/6307231004": {
+  "company": "System",
+  "title": "Senior Research Engineer",
+  "why": "research role: strong background in knowledge graphs and causal inference is the core requirement",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://job-boards.greenhouse.io/revero_unlisted/jobs/5249564008": {
+  "company": "Revero",
+  "title": "Generative AI Engineer",
+  "why": "number from about Nov 7, older than the window",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.ashbyhq.com/ad-hoc/6b67d766-0acb-4e91-bd2c-9aebcc9f57a9": {
+  "company": "Ad Hoc",
+  "title": "Staff Product Manager (Library of Congress)",
+  "why": "published Dec 15, pay up to $140K",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.ashbyhq.com/ad-hoc/b33a4c74-2c5e-45c5-8115-3e494e54d0b2": {
+  "company": "Ad Hoc",
+  "title": "Staff Software Engineer, Full Stack Java (Modernization)",
+  "why": "published Dec 15, pay up to $120K",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.ashbyhq.com/ad-hoc/9c66c6ea-9264-49f6-91e1-6227e0e6131a": {
+  "company": "Ad Hoc",
+  "title": "Open Talent Network: Senior Principal Solutions Architect",
+  "why": "talent pool, published Dec 11",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.ashbyhq.com/quo/5089e2d1-e1a2-4a51-a95c-f7877cf60f7a": {
+  "company": "Quo",
+  "title": "Senior Product Manager, Mobile",
+  "why": "mobile product",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.ashbyhq.com/dropprwa/b5ad6ef3-53d3-4a5a-9806-942c71fc94cf": {
+  "company": "droppRWA",
+  "title": "AI Engineer, Deep Learning & LLM Systems",
+  "why": "only Argentina, Brazil, Philippines",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://jobs.smartrecruiters.com/EVB/744000169223009-software-engineer-platform-engineering": {
+  "company": "EVB",
+  "title": "Software Engineer, Platform Engineering",
+  "why": "listed as Contract; text of an unnamed client (recruiter)",
+  "at": "2026-12-30T13:59Z"
+ },
+ "https://remotefirstjobs.com/companies/wellmark-blue-cross-and-blue-shield/jobs/software-engineer-crm-open-to-hiring-at-the-senior-software-engineer-level-910592": {
+  "company": "Wellmark Blue Cross and Blue Shield",
+  "title": "Software Engineer - CRM (Open to hiring at the Senior Software Engineer level)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kimmel-associates/jobs/principalwaterwastewater-engineer-910580": {
+  "company": "Kimmel & Associates",
+  "title": "Principal-Water/Wastewater Engineer",
+  "why": "the employer's own posting is older (12-28) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/astra-finance/jobs/senior-platform-engineer-910499": {
+  "company": "Astra Finance",
+  "title": "Senior Platform Engineer",
+  "why": "the employer's own posting is older (12-28) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/zinier/jobs/solution-architect-us-910330": {
+  "company": "Zinier",
+  "title": "Solution Architect, US",
+  "why": "the employer's own posting is older (10-16) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/secureframe/jobs/senior-software-engineer-910327": {
+  "company": "Secureframe",
+  "title": "Senior Software Engineer",
+  "why": "the employer's own posting is older (06-15) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/zicasso/jobs/seo-ai-search-optimization-manager-910318": {
+  "company": "Zicasso",
+  "title": "SEO & AI Search Optimization Manager",
+  "why": "the employer's own posting is older (12-07) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/zicasso/jobs/senior-product-manager-growth-experimentation-910283": {
+  "company": "Zicasso",
+  "title": "Senior Product Manager, Growth Experimentation",
+  "why": "the employer's own posting is older (12-03) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/quadricio/jobs/systems-software-engineer-910234": {
+  "company": "Quadric",
+  "title": "Systems Software Engineer",
+  "why": "the employer's own posting is older (10-23) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/janea-systems/jobs/senior-software-engineer-rust-910225": {
+  "company": "Janea Systems",
+  "title": "Senior Software Engineer - Rust",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/prismic/jobs/senior-product-engineer-collaboration-910192": {
+  "company": "Prismic",
+  "title": "Senior Product Engineer, Collaboration",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/prismic/jobs/senior-product-engineer-agentic-workflows-910179": {
+  "company": "Prismic",
+  "title": "Senior Product Engineer - Agentic Workflows",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/frontify/jobs/senior-backend-engineer-media-delivery-910144": {
+  "company": "Frontify",
+  "title": "Senior Backend Engineer (Media Delivery)",
+  "why": "the employer's own posting is older (09-16) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/philo/jobs/sr-backend-software-engineer-ad-engineering-910132": {
+  "company": "Philo",
+  "title": "Sr. Backend Software Engineer (Ad Engineering)",
+  "why": "the employer's own posting is older (10-14) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/openly/jobs/regional-insurance-product-manager-remote-us-910103": {
+  "company": "Openly",
+  "title": "Regional Insurance Product Manager (Remote, US)",
+  "why": "the employer's own posting is older (10-15) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/janea-systems/jobs/senior-backend-software-engineer-future-hiring-program-europe-only-910090": {
+  "company": "Janea Systems",
+  "title": "Senior Backend Software Engineer - Future Hiring Program - Europe only",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/janea-systems/jobs/senior-software-engineer-data-engineer-910060": {
+  "company": "Janea Systems",
+  "title": "Senior Software Engineer - Data Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/inspiren/jobs/principal-product-manager-assisted-living-memory-care-910052": {
+  "company": "Inspiren",
+  "title": "Principal Product Manager, Assisted Living & Memory Care",
+  "why": "the employer's own posting is older (10-08) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/software-architect-java-mwd-910030": {
+  "company": "Sopra Steria",
+  "title": "Software Architect Java (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-fullstack-developer-mwd-909963": {
+  "company": "Sopra Steria",
+  "title": "Senior Fullstack Developer (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/tillster/jobs/senior-data-engineer-909427": {
+  "company": "Tillster",
+  "title": "Senior Data Engineer",
+  "why": "the employer's own posting is older (10-21) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/valence/jobs/staff-software-engineer-platform-909407": {
+  "company": "VALENCE HEALTHCARE",
+  "title": "Staff Software Engineer, Platform",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/verve-group/jobs/senior-machine-learning-engineer-verve-for-advertisers-vfa-909346": {
+  "company": "Verve",
+  "title": "Senior Machine Learning Engineer \u2013 Verve for Advertisers (VFA)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/valence/jobs/senior-product-engineer-909312": {
+  "company": "VALENCE HEALTHCARE",
+  "title": "Senior Product Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/valence/jobs/staff-software-engineer-applied-ai-909298": {
+  "company": "VALENCE HEALTHCARE",
+  "title": "Staff Software Engineer, Applied AI",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/tillster/jobs/senior-technical-product-manager-onpremise-solutions-kiosk-pos-selfservice-909269": {
+  "company": "Tillster",
+  "title": "Senior Technical Product Manager \u2014 On-Premise Solutions (Kiosk, POS & Self-Service)",
+  "why": "the employer's own posting is older (11-12) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/thrive/jobs/client-solutions-architect-909260": {
+  "company": "Thrive",
+  "title": "Client Solutions Architect",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-data-engineer-mwd-909031": {
+  "company": "Sopra Steria",
+  "title": "Senior Data Engineer (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-software-engineer-mainframe-mwd-909029": {
+  "company": "Sopra Steria",
+  "title": "Senior Software Engineer - Mainframe (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/senior-software-developer-java-mwd-909027": {
+  "company": "Sopra Steria",
+  "title": "Senior Software Developer Java (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/solution-architect-mwd-909025": {
+  "company": "Sopra Steria",
+  "title": "Solution Architect (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/sopra-steria/jobs/servicenow-architect-mwd-909001": {
+  "company": "Sopra Steria",
+  "title": "ServiceNow Architect (m/w/d)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/raintree-systems/jobs/data-architect-908794": {
+  "company": "Raintree Systems",
+  "title": "Data Architect",
+  "why": "the employer's own posting is older (09-10) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kontaktio/jobs/staff-product-manager-908760": {
+  "company": "Kontakt.io",
+  "title": "Staff Product Manager",
+  "why": "the employer's own posting is older (02-27) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/raintree-systems/jobs/software-architect-908721": {
+  "company": "Raintree Systems",
+  "title": "Software Architect",
+  "why": "the employer's own posting is older (09-10) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kontaktio/jobs/senior-software-engineer-908707": {
+  "company": "Kontakt.io",
+  "title": "Senior Software Engineer",
+  "why": "the employer's own posting is older (07-28) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kontaktio/jobs/product-leader-hospital-capacity-908659": {
+  "company": "Kontakt.io",
+  "title": "Product Leader, Hospital Capacity",
+  "why": "the employer's own posting is older (11-20) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/curri/jobs/staff-software-engineer-908616": {
+  "company": "Curri",
+  "title": "Staff Software Engineer",
+  "why": "the employer's own posting is older (08-20) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/hoyoverse/jobs/rl-infra-engineer-varsapura-908479": {
+  "company": "HoYoverse",
+  "title": "RL Infra Engineer - Varsapura",
+  "why": "the employer's own posting is older (10-05) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/skycell-ag/jobs/product-manager-908428": {
+  "company": "SkyCell AG",
+  "title": "Product Manager",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/curri/jobs/senior-software-engineer-908420": {
+  "company": "Curri",
+  "title": "Senior Software Engineer",
+  "why": "the employer's own posting is older (06-04) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/curri/jobs/senior-product-manager-marketplace-supply-908407": {
+  "company": "Curri",
+  "title": "Senior Product Manager, Marketplace Supply",
+  "why": "the employer's own posting is older (10-19) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/curri/jobs/director-data-ai-908405": {
+  "company": "Curri",
+  "title": "Director, Data & AI",
+  "why": "the employer's own posting is older (09-24) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/curri/jobs/vp-of-product-908397": {
+  "company": "Curri",
+  "title": "VP of Product",
+  "why": "the employer's own posting is older (10-06) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/centric-software/jobs/technical-architect-retail-planning-908350": {
+  "company": "Centric Software",
+  "title": "Technical Architect \u2013 Retail Planning",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/auror/jobs/senior-global-recognition-technology-manager-908314": {
+  "company": "Auror",
+  "title": "Senior Global Recognition Technology Manager",
+  "why": "the employer's own posting is older (11-05) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/modmed/jobs/senior-software-architect-908191": {
+  "company": "ModMed",
+  "title": "Senior Software Architect",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/modmed/jobs/engineering-manager-cloud-platform-908135": {
+  "company": "ModMed",
+  "title": "Engineering Manager, Cloud Platform",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/better-health/jobs/ai-revenue-engine-lead-908107": {
+  "company": "Better Health",
+  "title": "AI Revenue Engine Lead",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lightspeed/jobs/director-product-management-instore-selling-907907": {
+  "company": "Vend, a Lightspeed Company",
+  "title": "Director, Product Management (Instore Selling)",
+  "why": "the employer's own posting is older (01-01) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lightspeed/jobs/director-product-management-payments-907841": {
+  "company": "Vend, a Lightspeed Company",
+  "title": "Director, Product Management (Payments)",
+  "why": "the employer's own posting is older (01-01) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/eneba/jobs/backend-engineer-php-907800": {
+  "company": "Eneba",
+  "title": "Backend Engineer, PHP",
+  "why": "the employer's own posting is older (08-31) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kiddom/jobs/sr-product-manager-ai-907795": {
+  "company": "Kiddom",
+  "title": "Sr. Product Manager, AI",
+  "why": "the employer's own posting is older (06-11) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kiddom/jobs/senior-data-engineer-907772": {
+  "company": "Kiddom",
+  "title": "Senior Data Engineer",
+  "why": "the employer's own posting is older (06-11) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/nagarro/jobs/principal-engineer-907766": {
+  "company": "Nagarro",
+  "title": "Principal Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/nagarro/jobs/principal-engineer-etl-907760": {
+  "company": "Nagarro",
+  "title": "Principal Engineer, ETL",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/nagarro/jobs/staff-engineer-net-fullstack-907755": {
+  "company": "Nagarro",
+  "title": "Staff Engineer, .Net Fullstack",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/videahealth/jobs/head-of-machine-learning-907754": {
+  "company": "VideaHealth",
+  "title": "Head of Machine Learning",
+  "why": "the employer's own posting is older (11-20) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/replicant/jobs/senior-software-engineer-907661": {
+  "company": "Replicant",
+  "title": "Senior Software Engineer",
+  "why": "the employer's own posting is older (08-05) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/replicant/jobs/senior-software-engineer-agents-907642": {
+  "company": "Replicant",
+  "title": "Senior Software Engineer, Agents",
+  "why": "the employer's own posting is older (08-06) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/g2i-inc/jobs/senior-software-engineer-ai-training-907638": {
+  "company": "G2i Inc.",
+  "title": "Senior Software Engineer, AI Training",
+  "why": "the employer's own posting is older (11-22) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/g2i-inc/jobs/staff-engineer-907613": {
+  "company": "G2i Inc.",
+  "title": "Staff Engineer",
+  "why": "the employer's own posting is older (12-02) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/staff-product-manager-compliance-907596": {
+  "company": "ClickHouse Japan",
+  "title": "Staff Product Manager, Compliance",
+  "why": "the employer's own posting is older (12-22) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/g2i-inc/jobs/senior-engineer-907587": {
+  "company": "G2i Inc.",
+  "title": "Senior Engineer",
+  "why": "the employer's own posting is older (12-02) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/principal-product-manager-clickstack-907566": {
+  "company": "ClickHouse Japan",
+  "title": "Principal Product Manager - ClickStack",
+  "why": "the employer's own posting is older (12-05) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/solution-architecttexas-907561": {
+  "company": "ClickHouse Japan",
+  "title": "Solution Architect-Texas",
+  "why": "the employer's own posting is older (11-02) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/videahealth/jobs/senior-machine-learning-engineer-907530": {
+  "company": "VideaHealth",
+  "title": "Senior Machine Learning Engineer",
+  "why": "the employer's own posting is older (12-04) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/solutions-architect-pacific-northwest-907520": {
+  "company": "ClickHouse Japan",
+  "title": "Solutions Architect - Pacific Northwest",
+  "why": "the employer's own posting is older (08-31) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/langfuse-product-manager-907515": {
+  "company": "ClickHouse Japan",
+  "title": "Langfuse - Product Manager",
+  "why": "the employer's own posting is older (10-16) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/product-manager-study-lifecycle-907449": {
+  "company": "Benchling",
+  "title": "Product Manager, Study Lifecycle",
+  "why": "the employer's own posting is older (10-19) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/software-engineer-tools-and-automation-907427": {
+  "company": "Benchling",
+  "title": "Software Engineer, Tools and Automation",
+  "why": "the employer's own posting is older (09-09) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/engineering-manager-postgres-907348": {
+  "company": "ClickHouse Japan",
+  "title": "Engineering Manager, Postgres",
+  "why": "the employer's own posting is older (09-04) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/engineering-manager-clickpipes-platform-907347": {
+  "company": "ClickHouse Japan",
+  "title": "Engineering Manager - ClickPipes Platform",
+  "why": "the employer's own posting is older (12-17) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/clickhouse/jobs/product-manager-growth-907324": {
+  "company": "ClickHouse Japan",
+  "title": "Product Manager, Growth",
+  "why": "the employer's own posting is older (12-11) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/technical-solution-architect-907277": {
+  "company": "Benchling",
+  "title": "Technical Solution Architect",
+  "why": "the employer's own posting is older (09-01) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/software-engineer-full-stack-enterprise-lifecycle-high-seniority-907275": {
+  "company": "Benchling",
+  "title": "Software Engineer, Full Stack (Enterprise Lifecycle) (High Seniority)",
+  "why": "the employer's own posting is older (03-29) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/product-manager-infrastructure-907269": {
+  "company": "Benchling",
+  "title": "Product Manager, Infrastructure",
+  "why": "the employer's own posting is older (09-18) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/leader-enterprise-solutions-architect-907263": {
+  "company": "Benchling",
+  "title": "Leader, Enterprise Solutions Architect",
+  "why": "the employer's own posting is older (12-10) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/benchling/jobs/product-manager-process-execution-907256": {
+  "company": "Benchling",
+  "title": "Product Manager, Process Execution",
+  "why": "the employer's own posting is older (07-22) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/bevi/jobs/director-new-product-development-engineering-907173": {
+  "company": "Bevi",
+  "title": "Director, New Product Development Engineering",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kimaru-talent/jobs/senior-product-manager-907141": {
+  "company": "KIMARU Talent",
+  "title": "Senior Product Manager",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kimaru-talent/jobs/vice-president-data-science-907126": {
+  "company": "KIMARU Talent",
+  "title": "Vice President, Data Science",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/kimaru-talent/jobs/senior-director-of-product-907124": {
+  "company": "KIMARU Talent",
+  "title": "Senior Director of Product",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/bevi/jobs/senior-software-engineer-backend-907097": {
+  "company": "Bevi",
+  "title": "Senior Software Engineer, Backend",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/prosidian-consulting/jobs/systems-architect-its7-custom-computer-programming-services-907064": {
+  "company": "ProSidian Consulting",
+  "title": "Systems Architect (ITS7) Custom Computer Programming Services",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/prosidian-consulting/jobs/geologist-geologist-architectengineer-ae-services-907036": {
+  "company": "ProSidian Consulting",
+  "title": "Geologist - Geologist | Architect-Engineer (A-E) Services",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/lead-infrastructure-engineer-906894": {
+  "company": "Atticus",
+  "title": "Lead Infrastructure Engineer",
+  "why": "the employer's own posting is older (01-29) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/staff-software-engineer-product-906865": {
+  "company": "Atticus",
+  "title": "Staff Software Engineer - Product",
+  "why": "the employer's own posting is older (03-30) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/engineering-manager-growth-906864": {
+  "company": "Atticus",
+  "title": "Engineering Manager, Growth",
+  "why": "the employer's own posting is older (08-27) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/product-manager-906851": {
+  "company": "Atticus",
+  "title": "Product Manager",
+  "why": "the employer's own posting is older (03-06) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/senior-engineering-manager-906809": {
+  "company": "Atticus",
+  "title": "Senior Engineering Manager",
+  "why": "the employer's own posting is older (08-27) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/atticus/jobs/staff-data-engineer-906790": {
+  "company": "Atticus",
+  "title": "Staff Data Engineer",
+  "why": "the employer's own posting is older (08-27) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/flexcompute/jobs/senior-backend-software-engineer-906758": {
+  "company": "Flexcompute",
+  "title": "Senior Backend Software Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lpa-inc/jobs/civil-project-engineer-906685": {
+  "company": "LPA, Inc.",
+  "title": "Civil Project Engineer",
+  "why": "the employer's own posting is older (10-13) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lpa-inc/jobs/project-architect-civic-cultural-906663": {
+  "company": "LPA, Inc.",
+  "title": "Project Architect: Civic + Cultural",
+  "why": "the employer's own posting is older (10-13) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/wellmark-blue-cross-and-blue-shield/jobs/software-engineer-open-to-hiring-at-sr-software-engineer-905726": {
+  "company": "Wellmark Blue Cross and Blue Shield",
+  "title": "Software Engineer (Open to hiring at Sr. Software Engineer)",
+  "why": "the employer's own posting is older (12-24) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/trg-research-and-development/jobs/principal-data-engineer-905605": {
+  "company": "TRG Tech Research Group",
+  "title": "Principal Data Engineer",
+  "why": "the employer's own posting is older (12-23) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lawrence-livermore-national-laboratory/jobs/group-leader-micro-and-nano-technology-section-905566": {
+  "company": "Lawrence Livermore National Laboratory",
+  "title": "Group Leader - Micro and Nano Technology Section",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/fortanix/jobs/solutions-architect-washington-dc-area-905517": {
+  "company": "Fortanix",
+  "title": "Solutions Architect (Washington DC area)",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/celerity-consulting-group/jobs/solution-architect-905314": {
+  "company": "Celerity",
+  "title": "Solution Architect",
+  "why": "the employer's own posting is older (12-24) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/denmark-in-usa/jobs/sr-ai-solutions-engineer-905247": {
+  "company": "Denmark in USA",
+  "title": "Sr. AI Solutions Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/avery-dennison-label-and-packaging-materials/jobs/principal-software-engineer-digital-media-905087": {
+  "company": "Avery Dennison Label and Packaging Materials",
+  "title": "Principal Software Engineer - Digital Media",
+  "why": "the employer's own posting is older (12-22) or outside the rules",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/ses-corporation/jobs/senior-technology-modernization-advisor-904928": {
+  "company": "SES Corporation",
+  "title": "Senior Technology Modernization Advisor",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
+ },
+ "https://remotefirstjobs.com/companies/lawrence-livermore-national-laboratory/jobs/configuration-management-engineer-904869": {
+  "company": "Lawrence Livermore National Laboratory",
+  "title": "Configuration Management Engineer",
+  "why": "aggregator import, not found as a new posting at the employer (2026-12-30)",
+  "at": "2026-12-30T14:04Z"
  }
 }

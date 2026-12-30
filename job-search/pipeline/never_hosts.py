@@ -24,6 +24,8 @@ FIXED.update({"career-portal.cloud": "robots.txt closes it to ClaudeBot", "bespo
 FIXED.update({"rwajobs.org": "republishes the feed of web3.career, which refuses robots (403)"})   # read 2026-12-30
 FIXED.update({"icrunchdata.com": "robots.txt closes everything", "techjobsforgood.com": "its terms could not be read", "pompcryptojobs.com": "refuses (403)", "jobs.beincrypto.com": "refuses (403)"})   # read 2026-12-30
 FIXED.update({h: "its terms forbid scraping / automated access (read 2026-12-30)" for h in ("www.ethereumjobboard.com", "ethereumjobboard.com", "sailonchain.com", "www.sailonchain.com", "wearedistributed.org")})
+FIXED.update({h: "its terms forbid scraping / automated tools (read 2026-12-30)" for h in ("zapply.jobs", "www.newyorktechjobs.com", "newyorktechjobs.com", "bot-jobs.com", "resumax.ai", "jobmesh.io")})
+FIXED.update({"roletrackr.com": "refuses scripts (429)", "whoishiring.us": "refuses (403)"})   # read 2026-12-30
 SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping", "app.dover.com": "Dover's terms forbid robots"}   # one posting, to apply to it, is fine
 try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
 except OSError: pass

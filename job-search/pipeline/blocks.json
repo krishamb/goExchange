@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798638082.3931944
+  "t": 1798638338.1332617
  },
  "remotive.com_last": {
   "at_ts": 1798511703.6546426
@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798637125.0066366,
+  "until": 1798641937.993233,
   "code": 429,
-  "at": "2026-12-30T12:25:25Z",
+  "at": "2026-12-30T13:45:37Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 2e2f177affbda564f940638491c31306.cloudfront.net (CloudFront)",
+   "via": "1.1 e6caa699adb40134ff61012e33f80622.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -1650,10 +1650,9 @@
  },
  "gh_next": {
   "i": 1139,
-  "read": 20,
+  "read": 39,
   "of": 2246,
-  "at": "2026-12-30T13:41:22Z",
-  "partial": true
+  "at": "2026-12-30T13:45:38Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1823,11 +1822,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 96,
-  "read": 20,
+  "i": 115,
+  "read": 39,
   "of": 149,
-  "at": "2026-12-30T13:41:22Z",
-  "partial": true
+  "at": "2026-12-30T13:45:38Z"
  },
  "app.jobvite.com": {
   "until": 1798480129.247241,
@@ -4762,10 +4760,10 @@
   "note": "refused the d5 lane agent 20261221c (careers page https://careers.hudsonrivertrading.com/); re-recorded after a concurrent write dropped it"
  },
  "aquatic.com": {
-  "until": 1797890398.0,
+  "until": 1798641943.6153607,
   "code": 403,
-  "at": "2026-12-21T20:59:58Z",
-  "note": "refused the d5 lane agent 20261221c (careers page https://aquatic.com/careers); re-recorded after a concurrent write dropped it"
+  "at": "2026-12-30T13:45:43Z",
+  "note": "ownpages.py"
  },
  "gusto.com": {
   "until": 1797892324.565999,
