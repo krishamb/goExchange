@@ -14058,10 +14058,10 @@
   "at": "2026-12-29T22:30Z"
  },
  "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07625ee31017643bbef2e1571&id=8a78839ea2397fdc01a2bdea9e4d50cd": {
-  "company": "Adona Medical",
+  "company": "Shifamed",
   "title": "Staff Software Engineer",
-  "why": "medical device software, on site",
-  "at": "2026-12-29T22:30Z"
+  "why": "medical imaging devices, on site in Campbell",
+  "at": "2026-12-30T03:40:06Z"
  },
  "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Texas-United-States-of-America/Senior-Platform-Architect---Amazon-Connect_R36181": {
   "company": "Forethought",
@@ -14398,5 +14398,17 @@
   "title": "Head of Engineering",
   "why": "five days a week in the New York office (its careers page: 'NYC office 5 days/week'), $300-375K + up to 20% bonus; told the applicant as an exception",
   "at": "2026-12-30T03:20:51Z"
+ },
+ "https://careers.hydrosat.com/o/senior-product-manager-platform-1": {
+  "company": "Hydrosat",
+  "title": "Senior Product Manager, Platform",
+  "why": "wants 5+ years of product management, ideally in earth observation / geospatial data; pay tops out at $180K",
+  "at": "2026-12-30T03:40:06Z"
+ },
+ "https://careers.fisglobal.com/us/en/job/JR0311653": {
+  "company": "Railz (FIS)",
+  "title": "Sr Manager, Commercial Product Management",
+  "why": "FIS (company limit); commercial product role",
+  "at": "2026-12-30T03:40:06Z"
  }
 }

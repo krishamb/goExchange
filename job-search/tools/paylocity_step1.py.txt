@@ -41,6 +41,14 @@ if await r.count():   # 2026-12-29: the page draws these radios itself: a forced
             await r.nth(max(k, 0)).focus(); await pg.keyboard.press("ArrowDown" if k < want else "ArrowUp"); await pg.wait_for_timeout(300)
         out("how did you hear ->", t[want], "ok" if await r.evaluate_all(now) == want else "!! NOT SET")
 wh = pg.locator('[name="workHistory.companyName.0"]')
-if await wh.count() and "HYPERION" in (await wh.first.input_value()).upper(): await put("txt-workHistory-startDate-0", "01/2023"); await put("txt-workHistory-endDate-0", "06/2026")
+async def typed(i, v):   # 2026-12-30: on one employer's form these two date boxes stayed empty after fill(): type them and read them back
+    e = pg.locator(f'[id="{i}"], [name="{i}"]').first
+    if not await e.count(): return
+    await e.fill(v); await e.press("Tab"); await pg.wait_for_timeout(300)
+    if (await e.input_value()).strip() != v: await e.click(); await pg.keyboard.press("Control+a"); await pg.keyboard.type(v, delay=60); await pg.keyboard.press("Tab"); await pg.wait_for_timeout(300)
+    out(i, "=", await e.input_value(), "" if (await e.input_value()).strip() == v else "!! NOT SET")
+if await wh.count() and "HYPERION" in (await wh.first.input_value()).upper():
+    await typed("txt-workHistory-startDate-0", "01/2023"); await typed("txt-workHistory-endDate-0", "06/2026")
+    for n in range(2): await combo(f"workHistory.mayWeContactSupervisor.{n}", "No")   # never offer a reference, whichever number the entry carries
 out(await pg.evaluate("""() => ['info.firstName','info.lastName','info.dateAvailableToStart','public-site-address-city','workHistory.companyName.0','txt-workHistory-startDate-0','txt-workHistory-endDate-0'].map(n => n + ' = ' + ((document.getElementById(n) || document.getElementsByName(n)[0] || {}).value))"""))
 await shot("step1"); await pg.locator("#btn-submit").click(); await pg.wait_for_timeout(6000); await show(5000, 80); await shot("step2")
