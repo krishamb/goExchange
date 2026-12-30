@@ -1504,8 +1504,13 @@ async def at_review(page, job, item):
     for _ in range(30):
         await page.wait_for_timeout(1000)
         body = await text(page)
-        if re.search(r"application (was )?submitted|thank you for (applying|your application)|successfully submitted|congratulations", body, re.I):
-            job.report["submitted"] = True; job.report["result"] = body[:300]; return job.report
+        _m = re.search(r"application (was )?submitted|thank you for (applying|your application)|successfully submitted|congratulations", body, re.I)
+        if _m:
+            job.report["submitted"] = True
+            job.report["result"] = "SUBMITTED, the page says: " + re.sub(r"\s+", " ", body[max(0, _m.start() - 80):_m.end() + 220])   # 2026-12-30: the first 300 characters were only the page header, so a sent application could not be proven later
+            try: await page.screenshot(path=f"{OUT}/{job.tag}_wd_after.png")
+            except Exception: pass
+            return job.report
     job.report["errors"] = await form_errors(page)
     job.report["result"] = "NOT SUBMITTED: no confirmation after Submit"; return job.report
 
