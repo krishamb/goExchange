@@ -8,7 +8,8 @@ import datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib
 HERE = os.path.dirname(os.path.abspath(__file__)); SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; OUTD = SC + "/harvest"
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; HOST = "jobsapi-google.m-cloud.io"; BLK = os.path.join(HERE, "blocks.json"); T0 = time.time()
 CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400   # whole Pacific days, like harvest.py
-MC = {"Vanguard": "fbd5ce04-22d1-4aae-90dc-0282e45ee06f", "Travelers": "bf9637bf-a80e-40cb-a7a8-326912e9684f", "The Home Depot": "8454851f-07b7-4e4c-9b5f-00e0ffbfcb09", "Northwell Health": "12c4c7c9-29cb-4cff-a16c-4ae0d974c00a",
+# 2026-12-30: Vanguard and Travelers taken out, their career sites' terms forbid robots
+MC = {"The Home Depot": "8454851f-07b7-4e4c-9b5f-00e0ffbfcb09", "Northwell Health": "12c4c7c9-29cb-4cff-a16c-4ae0d974c00a",
       "Southern California Edison": "3f187166-f813-42e8-b28c-afdaec98d345", "Western Union": "0b870832-cfbe-4c44-8c99-caab9b570f2a", "Stellantis": "16115603-6c1b-4c45-b544-238a4e6c51b3"}
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36", "Accept": "application/json"}
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
