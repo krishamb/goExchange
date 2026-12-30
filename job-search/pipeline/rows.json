@@ -82939,7 +82939,9 @@
   "note": "Posted 2026-12-23 (workday); remote, New York (Virtual); $186,588 - $279,882. FreeWheel (Comcast) ad platform; employer date Dec 23; 'NY - Virtual'; 10+ years, 5+ leading distributed low-latency systems (Go/Java, gRPC, Kafka); ad-serving background wanted Source: NLx 2026-12-28. | needs you: Comcast's Workday site already has an account under your email (made Dec 9), and its password was lost with the old machine: use 'Forgot password' there, then apply",
   "id": "d2fff82041df",
   "added": "2026-12-28T14:04:46Z",
-  "sent": []
+  "sent": [],
+  "dropped": "posted 2026-12-22 on the employer's own page (outside the 7 days); asks for built ad-serving, SSP and DSP platforms and ad identity, none in the resumes",
+  "dropped_at": "2026-12-30T12:26:06Z"
  },
  {
   "route": "apply_myself",

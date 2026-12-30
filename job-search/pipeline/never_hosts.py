@@ -18,6 +18,7 @@ FIXED.update({h: _T for h in ("builtin.com", "builtinnyc.com", "builtinsf.com", 
     "kariaa.com", "getro.com", "remowork.life", "imsearch.com")})
 FIXED.update({"jobgether.com": "its home page refuses (403)", "web3.career": "its terms page refuses (403)", "theorg.com": "refuses (403)", "diversifiedsearchgroup.com": "refuses (403)", "drgtalent.com": "refuses (403)"})
 del FIXED["ycombinator.com"]; FIXED.update({"www.ycombinator.com": _T, "ycombinator.com": _T}); OPEN = {"news.ycombinator.com": "Hacker News: only through its published API"}
+FIXED.update({h: _T for h in ("bitcoinerjobs.com", "skipthedrive.com", "powertofly.com", "remoters.net")}); FIXED.update({"icrunchdata.com": "robots.txt closes everything", "techjobsforgood.com": "its terms could not be read", "pompcryptojobs.com": "refuses (403)", "jobs.beincrypto.com": "refuses (403)"})   # read 2026-12-30
 SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping", "app.dover.com": "Dover's terms forbid robots"}   # one posting, to apply to it, is fine
 try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
 except OSError: pass
