@@ -82171,7 +82171,9 @@
   "note": "Posted 2026-12-25 (workday); remote, Remote (US; Built In remote leadership list; 7 locations); $234K-$275K. Posted 2026-12-25 (Built In; confirm the employer date on Duck Creek's Workday site). Leads Duck Creek's Software Architecture function (P&C-insurance SaaS); $234K-$275K; ~10% travel. Executive resume. Duck Creek's Workday wants your account's email verified and the verification email never arrived on 2026-12-15, so the bot cannot apply: sign in on Duck Creek's careers site ('Resend verification'), search the title and apply. Source: builtin lane 20261226d. Source: builtin lane 20261226d. | 2026-12-28: direct link to the employer's posting added.",
   "id": "2a71222d767b",
   "added": "2026-12-26T19:05:03Z",
-  "sent": []
+  "sent": [],
+  "dropped": "closed: the employer's page answers 404 (2026-12-30)",
+  "dropped_at": "2026-12-30T06:16:00Z"
  },
  {
   "route": "apply_myself",
