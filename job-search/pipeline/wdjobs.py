@@ -22,9 +22,15 @@ SP, OP = OUTD + "/wdj_state.json", f"{OUTD}/wdj_{tag}.json"; L = lambda p, d: js
 S, HIT = L(SP, {}), L(OP, []); have = {x["url"] for x in HIT}; bad = [0]; last = [0.0]
 def save():
     for o, p in ((S, SP), (HIT, OP)): json.dump(o, open(p + ".tmp", "w")); os.replace(p + ".tmp", p)
-def pause(code, u):
-    d = json.load(open(BLK)); d[HOST] = {"until": time.time() + 3600, "code": str(code), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": urllib.parse.urlsplit(u).netloc, "note": f"wdjobs.py, job maps {GAP} s apart"}
-    json.dump(d, open(BLK + ".tmp", "w"), indent=1); os.replace(BLK + ".tmp", BLK); raise Stop(f"refused {code} by {urllib.parse.urlsplit(u).netloc}")
+def said_by(e):   # what the host itself says about its limit (Retry-After, rate-limit headers, first words of the page), IP addresses masked
+    d = {k.lower(): str(w)[:100] for k, w in (e.headers or {}).items() if re.search(r"retry|rate-?limit|^server$|^via$|^x-cache|^cf-|^x-wd", k, re.I)}
+    try: d["page"] = re.sub(r"\b\d{1,3}(?:\.\d{1,3}){3}\b|\b[0-9a-f]{1,4}(?::[0-9a-f]{0,4}){3,7}\b", "<ip>", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e.read(3000).decode("utf8", "replace"))).strip()[:200])
+    except Exception: pass
+    return d
+def pause(code, u, said=None):
+    ra = str((said or {}).get("retry-after") or ""); w = max(3600, min(172800, int(ra)) if ra.isdigit() else 0)
+    d = json.load(open(BLK)); d[HOST] = {"until": time.time() + w, "code": str(code), "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "host": urllib.parse.urlsplit(u).netloc, "note": f"wdjobs.py, job maps {GAP} s apart", "said": said or {}}
+    json.dump(d, open(BLK + ".tmp", "w"), indent=1); os.replace(BLK + ".tmp", BLK); print("  it says:", json.dumps(said or {})[:500], flush=True); raise Stop(f"refused {code} by {urllib.parse.urlsplit(u).netloc}")
 class NoRedir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a): return None   # a closed or moved site forwards to a community page: not followed
 OPN = urllib.request.build_opener(NoRedir)
@@ -35,10 +41,10 @@ def get(u):
     try:
         with OPN.open(urllib.request.Request(u, headers=UA), timeout=45) as r: b = r.read(30_000_000).decode("utf-8", "replace"); bad[0] = 0; return 200, b
     except urllib.error.HTTPError as e:
-        if e.code in (429, 503): pause(e.code, u)
+        if e.code in (429, 503): pause(e.code, u, said_by(e))
         if e.code in (401, 403, 406):
             bad[0] += 1
-            if bad[0] >= 2: pause(e.code, u)
+            if bad[0] >= 2: pause(e.code, u, said_by(e))
         return e.code, ""
     except Exception as e: return -1, str(e)[:80]
     finally: last[0] = time.time()

@@ -2922,3 +2922,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   "identity verification" OR cultureindex OR "predictive index" OR hirevue OR codility OR hackerrank OR withpersona OR "ai interviewer") -subject:"security code" -subject:"confirm your identity"` (view SUMMARY, at most 15).
   Only the applicant may do these steps: tell them the company, the role, the mail's date and subject, and whether the job is still open. Tax-credit (WOTC) and equal-opportunity surveys are voluntary: ignore them.
   This connector does not honour `category:primary`; use `-category:updates -category:promotions -category:social -category:forums` for mails written by people.
+- 2026-12-30 16:45Z **What Workday's 429 is:** its answer carries `cf-mitigated: challenge` (a Cloudflare human check with Workday's logo), no Retry-After. It is not a counter that refills: nine job-map requests were
+  answered after about three quiet hours, none an hour later, one after twenty quiet hours (Dec 29). So scripts get a few answers now and then at best; `wd_loop.py` tries once an hour, stops after three
+  empty turns, and nothing tries to get past the check (no other agent name, no browser for bulk reading). Workday employers keep coming from DirectEmployers, JobTarget, the feeds and alert e-mails; the
+  bot applies in a normal browser session and stops at a check like before.
