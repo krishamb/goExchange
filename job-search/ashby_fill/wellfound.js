@@ -4,7 +4,11 @@
  *    every job link with its company and row, and queues those that pass the applicant's rules: leadership titles
  *    (CTO / Chief Architect / Head of / VP / Director; Settings can widen it to Senior / Staff / Principal), an engineering
  *    or technology domain, no excluded role, and the company gates from the pipeline (never-apply list, rejected or
- *    interviewing companies, 3 roles per company, one role per level, never the same role twice) - wf_data.js.
+ *    interviewing companies, two roles per company, never the same role twice).
+ *  - 2026-12-30: the company list is a private file (pipeline/wf_data.py --private) that the applicant loads with "Load my list";
+ *    it stays in the filler's own storage in this browser. Nothing of it is ever put into the page, so Wellfound cannot see it.
+ *    Without a list of the last days the run does not start (the published wf_data.js is from Dec 16).
+ *  - Only jobs posted in the last 7 days; a "Reposted" job counts as old. Leadership titles go first.
  *  - "Start" opens each queued job in turn and reads the page: closed, already applied, location (remote in the US or
  *    the SF Bay Area; New York hybrid, or New York in office for leadership titles; no on-site / hybrid elsewhere,
  *    no Eastern-time-only remote), pay (stated maximum >= $180K), job
@@ -17,11 +21,11 @@ function AKF_WELLFOUND(L) {
 if (!/(^|\.)wellfound\.com$/.test(location.hostname)) return;
 let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) { IN_FRAME = true; }
 if (IN_FRAME) return;
-const D = typeof AKF_WF_DATA !== 'undefined' ? AKF_WF_DATA : null;
-if (!D) return;
+const D0 = typeof AKF_WF_DATA !== 'undefined' ? AKF_WF_DATA : null;
+if (!D0) return;
 const S = L.S, clean = L.clean, sleep = L.sleep, R = L.R || {};
-const PANEL_ID = 'akf-wf-panel', RUN = 'wf_run', DONE = 'wf_done', LOCAL = 'wf_local', CFG = 'wf_cfg';
-const DEF = { pace: [25, 55], max: 40, dry: false, lead: true };
+const PANEL_ID = 'akf-wf-panel', RUN = 'wf_run', DONE = 'wf_done', LOCAL = 'wf_local', CFG = 'wf_cfg', PRIV = 'wf_private', LIST_DAYS = 5;
+const DEF = { pace: [25, 55], max: 40, dry: false, lead: false, repost: false };
 const cfg = () => Object.assign({}, DEF, S.get(CFG, null) || {});
 const txt = el => clean((el && (el.innerText || el.textContent)) || '');
 const bodyText = () => (document.body && document.body.innerText) || '';
@@ -31,10 +35,35 @@ function visible(el) {
 const rand = (a, b) => Math.round(a + Math.random() * Math.max(0, b - a));
 
 // ---------------- rules (harvest.py / builtin.py / gates.py, exported by pipeline/wf_data.py) ----------------
-const RX = {}; for (const k of Object.keys(D.rx)) RX[k] = new RegExp(D.rx[k].src, D.rx[k].i ? 'i' : '');
-const NEVER = new RegExp(D.never, 'i');
-const SUFFIX = new RegExp(D.suffix, 'g');
-const LEVELS = D.levels.map(([n, p]) => [n, new RegExp(p, 'i')]);
+let D, RX, NEVER, SUFFIX, LEVELS;
+function useData(d) {
+  const rx = {}; for (const k of Object.keys(d.rx)) rx[k] = new RegExp(d.rx[k].src, d.rx[k].i ? 'i' : '');
+  NEVER = new RegExp(d.never, 'i'); LEVELS = d.levels.map(([n, p]) => [n, new RegExp(p, 'i')]);
+  SUFFIX = new RegExp(d.suffix.replace(/^\(\?i\)/, ''), 'gi');   // 2026-12-30: the exported pattern starts with Python's "(?i)", which browsers reject: since Dec 16 the panel had not come up at all
+  RX = rx; D = d;
+}
+const isList = d => !!(d && d.private === true && d.rx && d.count && d.roles && Date.parse(d.generated || ''));
+useData(D0);
+{ const own = S.get(PRIV, null); if (isList(own)) { try { useData(own); } catch (e) { useData(D0); } } }
+const listAge = () => D.private ? (Date.now() - Date.parse(D.generated)) / 86400000 : Infinity;   // days
+const listOk = () => listAge() <= LIST_DAYS;
+function listNote() {
+  if (!D.private) return 'First press "Load my list" and pick the file WELLFOUND_LIST from Claude. It tells the run where you have applied already, stays in this browser and is never shown to Wellfound.';
+  const day = new Date(D.generated).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  return listOk() ? `Your list is from ${day}.` : `Your list is from ${day}, too old to start with. Ask Claude for a new WELLFOUND_LIST and press "Load my list".`;
+}
+function loadList() {   // the picker is never attached to the page
+  if (typeof GM_setValue !== 'function') { status('The list can only be kept by the Tampermonkey script.'); return; }   // never in the site's own storage, which Wellfound could read
+  const i = document.createElement('input'); i.type = 'file'; i.accept = '.json,application/json';
+  i.onchange = async () => {
+    const f = i.files && i.files[0]; if (!f) return;
+    let d = null; try { d = JSON.parse(await f.text()); } catch (e) {}
+    if (!isList(d)) { status('That is not the Wellfound list. Pick the file whose name starts with WELLFOUND_LIST.'); return; }
+    try { useData(d); } catch (e) { useData(D0); status('This browser cannot read the list: ' + String(e && e.message || e).slice(0, 120)); return; }
+    S.set(PRIV, d); ui(); status(`${listNote()} ${Object.keys(D.count).length} company names loaded.` + (jobIdOf(location.pathname) ? '' : ' Now press "Collect this page".'));
+  };
+  i.click();
+}
 const dec = s => { try { return decodeURIComponent(s || ''); } catch (e) { return s || ''; } };
 const norm = s => dec(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');   // fold accents (ŌURA = Oura), as gates.norm does
 function key(s) {
@@ -51,16 +80,24 @@ function sameRole(a, b) {
   return (inter === wa.size && inter === wb.size) || inter / Math.max(1, uni) >= 0.8;
 }
 function level(t) { const s = String(t || '').toLowerCase(); for (const [n, re] of LEVELS) if (re.test(s)) return n; return 'other'; }
-function keysOf(company) { return [...new Set([norm(company), key(company)])].filter(Boolean); }
-function localRoles(k) {   // roles sent from this browser that the exported data does not know yet
-  const loc = (S.get(LOCAL, {}) || {})[k] || [];
+const slugName = s => dec(s || '').replace(/-\d{1,3}$/, '').replace(/[-_]+/g, ' ');   // "scale-ai-2" is Scale AI
+function keysOf(company, slug) { return [...new Set([norm(company), key(company)].concat(slug ? [norm(slugName(slug)), key(slugName(slug))] : []))].filter(Boolean); }
+let elseAt = 0, elseMap = {};
+function sentElsewhere() {   // sent from this browser on other sites since the list was made (one-click run, Apply Myself run)
+  if (Date.now() - elseAt < 60000) return elseMap;
+  const t0 = Date.parse(D.generated || '') || 0; elseMap = {}; elseAt = Date.now();
+  for (const e of (S.get('runlog', []) || [])) if (/^SUBMITTED/.test(e.result || '') && Date.parse(e.at || '') > t0) for (const k of keysOf(e.company)) (elseMap[k] = elseMap[k] || []).push({ t: e.title });
+  return elseMap;
+}
+function localRoles(k) {   // roles sent from this browser that the list does not know yet
+  const loc = ((S.get(LOCAL, {}) || {})[k] || []).concat(sentElsewhere()[k] || []);
   return loc.filter(e => !(D.roles[k] || []).some(r => sameRole(r, e.t))).map(e => e.t);
 }
-function gate(company, title) {   // '' = allowed, else the reason (gates.allow)
-  const blob = `${company} ${title}`;
+function gate(company, title, slug) {   // '' = allowed, else the reason (gates.allow)
+  const blob = `${company} ${slugName(slug)} ${title}`;
   if (NEVER.test(blob)) return 'never-apply list';
-  if (RX.STAFF.test(company)) return 'staffing / recruiting agency';
-  const ks = keysOf(company);
+  if (RX.STAFF.test(company) || (slug && RX.STAFF.test(slugName(slug)))) return 'staffing / recruiting agency';
+  const ks = keysOf(company, slug);
   const nolimit = ks.some(k => D.nolimit.includes(k));
   if (!nolimit) for (const k of ks) if (D.blocked[k]) return D.blocked[k];
   const mine = [...new Set(ks.flatMap(localRoles))];
@@ -69,18 +106,44 @@ function gate(company, title) {   // '' = allowed, else the reason (gates.allow)
   if (ks.some(k => (D.nope[k] || []).some(r => sameRole(title, r)))) return 'same role screened out before';
   if (nolimit) return '';
   const n = Math.max(0, ...ks.map(k => D.count[k] || 0)) + mine.length;
-  if (n >= D.cap) return `company cap (${D.cap} roles applied / listed)`;
+  if (n >= D.cap) return `company limit (${D.cap} roles applied / listed)`;
   const lv = level(title);
+  if (D.private) return lv === 'other' && roles.some(r => level(r) === 'other') ? 'one role without a level per company' : '';
   if (lv !== 'other' && roles.some(r => level(r) === lv)) return `level '${lv}' already used at this company`;
   return '';
 }
 function titleWhy(t) {
   const c = cfg();
   if (!t) return 'no title';
-  if (RX.NO.test(t)) return 'excluded role (title)';
+  if (RX.NO.test(t) || /\b(junior|jr|new grad\w*|intern(ship)?|apprentice\w*|trainee|co-?founder|fractional|part[- ]time|contract)\b/i.test(t)) return 'excluded role (title)';
+  if (/\bdata scien/i.test(t) && !/\b(director|head|vp|vice president|chief)\b/i.test(t)) return 'excluded role (title)';
+  if ((RX.LV_CS && RX.LV_CS.test(t)) || (RX.LV_CI && RX.LV_CI.test(t))) return 'a level I to IV title';
   if (!RX.ENG.test(t)) return 'not an engineering / technology title';
-  if (c.lead ? !RX.LEAD.test(t) : !RX.LEVEL.test(t)) return c.lead ? 'not a CTO / Chief Architect / Head / VP / Director title' : 'level not in scope';
+  if (c.lead ? !RX.LEAD.test(t) : !(RX.LEVEL.test(t) || (RX.AI_TITLE && RX.AI_TITLE.test(t)))) return c.lead ? 'not a CTO / Chief Architect / Head / VP / Director title' : 'level not in scope';
   return '';
+}
+
+const rank = t => RX.LEAD.test(t) ? 0 : /\b(architect|principal|distinguished|staff|fellow)\b/i.test(t) ? 1 : /\bproduct\b/i.test(t) ? 2 : 3;   // leadership first
+
+// ---------------- posting date: the last 7 days only, a re-posted job is an old one (applicant 2026-12-19: "Only Jobs that are 7 days old") ----------------
+const AGO = /\b(re-?)?posted\b\s*:?\s*(?:(today|just now|moments ago|yesterday)|(?:about |over |more than )?(an?|\d+)\+?\s*(min(?:ute)?|hour|day|week|month|year)s?\s*ago|(?:on )?((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(?:,? \d{4})?))/i;
+const UNIT = { min: 0, minute: 0, hour: 0, day: 1, week: 8, month: 31, year: 366 };   // "1 week ago" covers 7 to 13 days: too old
+function agoDays(m) {
+  if (m[2]) return /yesterday/i.test(m[2]) ? 1 : 0;
+  if (m[5]) { let d = new Date(/\d{4}/.test(m[5]) ? m[5] : `${m[5]}, ${new Date().getFullYear()}`); if (d > Date.now() + 86400000) d = new Date(d.getFullYear() - 1, d.getMonth(), d.getDate()); return isNaN(d) ? -1 : Math.floor((Date.now() - d) / 86400000); }
+  return (/^an?$/i.test(m[3]) ? 1 : +m[3]) * UNIT[m[4].toLowerCase()];
+}
+function ldDate() {   // datePosted of the page's own JobPosting record, when it has one
+  const walk = (o, n) => { if (!o || typeof o !== 'object' || n > 6) return ''; if (/JobPosting/.test(String(o['@type'])) && o.datePosted) return String(o.datePosted); for (const v of Object.values(o)) { const r = walk(v, n + 1); if (r) return r; } return ''; };
+  for (const e of document.querySelectorAll('script[type="application/ld+json"]')) { try { const r = walk(JSON.parse(e.textContent), 0); if (r) return r; } catch (x) {} }
+  return '';
+}
+function rowOld(row) { const m = String(row || '').match(AGO); return !!m && ((!!m[1] && !cfg().repost) || agoDays(m) > (D.days || 7)); }
+function ageWhy() {   // '' = new enough
+  const lim = D.days || 7, m = bodyText().slice(0, 9000).match(AGO), ld = Date.parse(ldDate()), a = m ? agoDays(m) : -1, b = ld ? Math.floor((Date.now() - ld) / 86400000) : -1;
+  if (a < 0 && b < 0) return 'no posting date shown';
+  if (Math.max(a, b) > lim) return `older than ${lim} days (${a >= b ? clean(m[0]) : 'posted ' + new Date(ld).toISOString().slice(0, 10)})`;
+  return m && m[1] && !cfg().repost ? `an older job, only re-posted (${clean(m[0])})` : '';
 }
 
 // ---------------- the job list: links, companies, rows ----------------
@@ -96,13 +159,19 @@ function jobLinks() {
   }
   return out;
 }
+const BADGE = /\s*[\u2022\u00b7|]?\s*\b(actively hiring|promoted|featured|top \d+% of responders|responds within|recently funded|growing fast|highly rated|early stage|same investor)\b.*$/i;   // labels next to the name are not part of it
+function slugOf(a) {   // "acme-ai" of the nearest /company/acme-ai link
+  let el = a.parentElement;
+  for (let i = 0; i < 12 && el && el !== document.body; i++, el = el.parentElement) for (const c of el.querySelectorAll('a[href*="/company/"]')) { const m = (c.getAttribute('href') || '').match(/\/company\/([^/?#]+)/); if (m) return m[1]; }
+  return (location.pathname.match(/\/company\/([^/?#]+)/) || [])[1] || '';
+}
 function companyOf(a) {   // the nearest ancestor holding a company link: its first line is the company name
   let el = a.parentElement;
   for (let i = 0; i < 12 && el && el !== document.body; i++, el = el.parentElement) {
     for (const c of el.querySelectorAll('a[href*="/company/"]')) {
       if (jobIdOf(c.getAttribute('href'))) continue;
       const name = (c.innerText || '').split('\n').map(clean).filter(x => x && !/^(view|see|show)\b/i.test(x))[0];
-      if (name) return name.slice(0, 80);
+      if (name && name.replace(BADGE, '')) return name.replace(BADGE, '').slice(0, 80);
       const m = (c.getAttribute('href') || '').match(/\/company\/([^/?#]+)/);
       if (m) return dec(m[1]).replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, x => x.toUpperCase());
     }
@@ -131,7 +200,7 @@ async function collectPage(onProgress) {
     for (const x of jobLinks()) {
       if (seen.has(x.id)) continue;
       const title = titleOfLink(x.a); if (!title) continue;
-      seen.set(x.id, { id: x.id, url: x.url, title, company: companyOf(x.a), row: rowOf(x.a, title) });
+      seen.set(x.id, { id: x.id, url: x.url, title, company: companyOf(x.a), slug: slugOf(x.a), row: rowOf(x.a, title) });
     }
     for (const b of document.querySelectorAll('button')) {   // "Show more" / "Load more" buttons (never links: they leave the page)
       if (b.closest('#' + PANEL_ID)) continue;
@@ -173,14 +242,19 @@ function readJob() {
   if (pm) { const v = (n, u) => parseFloat(n.replace(/,/g, '')) * (/k/i.test(u || '') ? 1000 : /m/i.test(u || '') ? 1e6 : 1); p.payMax = v(pm[3], pm[4] || pm[2]); p.pay = clean(pm[0]); }
   return p;
 }
+const HYBRID_SAID = /\bhybrid\b|\b(?:[1-4]|one|two|three|four)(?:\s*(?:-|\u2013|to|or)\s*(?:[2-5]|two|three|four|five))?\s*(?:x|\+?\s*days?)\s*(?:a|per|each|\/)?\s*week\b[^.\n]{0,60}\b(?:office|on-?site|in[- ]person)|\b(?:office|on-?site|in[- ]person)\b[^.\n]{0,60}\b(?:[1-4]|one|two|three|four)\s*(?:x|days?)\s*(?:a|per|each|\/)?\s*week\b/i;
 function placeWhy(p) {
-  const where = `${p.loc} ${p.head}`;
-  const pol = (p.pol || '').toLowerCase();
-  if (RX.BAY.test(where)) return '';
-  // 2026-12-16 (applicant: "Go for both NY and SF roles"): New York hybrid counts at any level; New York in office counts for leadership titles
-  if (/new york|\bnyc\b|brooklyn|manhattan/i.test(where) && (/hybrid/.test(pol) || (RX.NY_LEAD && RX.NY_LEAD.test(p.title || '')))) return '';
-  if (/in office|hybrid/.test(pol)) return `${p.pol} outside the Bay Area${p.loc ? ' (' + p.loc.slice(0, 60) + ')' : ''}`;
+  const where = p.loc || p.head.slice(0, 900), pol = (p.pol || '').toLowerCase(), t = p.desc || '';
   const remote = /remote/.test(pol) || (!pol && /\bremote\b/i.test(p.head));
+  if (!remote && RX.STRICT5 && RX.STRICT5.test(t)) return 'five days a week in the office';   // out everywhere (applicant)
+  if (RX.BAY.test(where)) return '';
+  // 2026-12-16 (applicant: "Go for both NY and SF roles") and 2026-12-22 ("NJ is fine as long as senior level Roles"): hybrid counts. 2026-12-23: fully on site there only from $400K
+  if (/new york|\bnyc\b|brooklyn|manhattan|new jersey|jersey city|hoboken|\bNJ\b/i.test(where) && !remote) {
+    if (/hybrid/.test(pol) || HYBRID_SAID.test(t)) return '';
+    return p.payMax >= 400000 && !/new jersey|jersey city|hoboken|\bNJ\b/i.test(where) ? '' : 'fully on site in New York / New Jersey';
+  }
+  if (/new york|\bnyc\b|brooklyn|manhattan/i.test(where) && /onsite or remote/.test(pol)) return '';
+  if (/in office|hybrid/.test(pol)) return `${p.pol} outside the Bay Area and New York${p.loc ? ' (' + p.loc.slice(0, 60) + ')' : ''}`;
   if (!remote) return 'location unclear - check it yourself';
   if (p.hires && !/united states|\bus\b|\busa\b|north america|\bamericas\b|everywhere|worldwide|anywhere|global/i.test(p.hires)) return `remote only in ${p.hires.slice(0, 60)}`;
   const tz = p.tz || '';
@@ -191,6 +265,8 @@ function jobWhy(p) {
   if (/contract|intern|part[- ]?time|temporary|freelance/i.test(p.type || '')) return `job type: ${p.type}`;
   if (p.payMax && p.payMax < 1000) return `hourly pay (${p.pay})`;
   if (p.payMax && p.payMax < 180000) return `pay below the $180K floor (${p.pay})`;
+  if (p.payMax && p.payMax < 250000 && /\b([se]?vp|avp|vice president)\b/i.test(p.title || '')) return `vice president pay below $250K (${p.pay})`;   // applicant 2026-12-19
+  if (/\b(on behalf of|for|with) (one of )?our clients?\b[^.\n]{0,60}\b(is|are|who|looking|seeking|hiring|search)|\bour client,? (is|a|an|the)\b/i.test(p.desc)) return 'recruiter hiring for a client';
   if (/security clearance|\bts\/sci\b|polygraph/i.test(p.desc)) return 'needs a security clearance';
   if (/\bunpaid\b|equity[- ]only|no (base )?salary|deferred (salary|compensation)|\b1099\b/i.test(p.desc)) return 'unpaid / equity-only / contract pay';
   return '';
@@ -263,9 +339,11 @@ async function applyHere(item, run) {   // -> {s: sent|skip|needs|already|closed
   const b0 = bodyText();
   if (CLOSED.test(b0)) return { s: 'closed', why: 'listing closed' };
   if (buttonsByText(/^applied$/i).length || /\byou applied\b|application sent/i.test(b0.slice(0, 2500))) return { s: 'already', why: 'Wellfound shows it as applied' };
+  const w0 = ageWhy(); if (w0) return { s: w0 === 'no posting date shown' ? 'needs' : 'skip', why: w0, head: w0 === 'no posting date shown' ? b0.slice(0, 700) : undefined };
   const p = readJob(); p.title = item.title;   // the list's title already passed; a page heading can be the company name
   const w1 = placeWhy(p); if (w1) return { s: 'skip', why: 'location: ' + w1 };
   const w2 = jobWhy(p); if (w2) return { s: 'skip', why: w2 };
+  if (L.noAiAsked && L.noAiAsked(b0)) return { s: 'needs', why: 'this employer asks for answers written without AI' };
   const applyEls = buttonsByText(/^apply( now)?$/i);
   const offsite = el => { try { return el.tagName === 'A' && el.href && !/(^|\.)wellfound\.com$/.test(new URL(el.href, location.href).hostname); } catch (e) { return false; } };
   const btn = applyEls.find(el => el.tagName === 'BUTTON') || applyEls.find(el => !offsite(el));
@@ -322,7 +400,7 @@ function record(run, item, res) {
   if (res.s === 'sent') {
     run.sent = (run.sent || 0) + 1;
     const loc = S.get(LOCAL, {}) || {};
-    for (const k of keysOf(item.company)) { loc[k] = (loc[k] || []).concat([{ t: item.title, at: Date.now() }]); }
+    for (const k of keysOf(item.company, item.slug)) { loc[k] = (loc[k] || []).concat([{ t: item.title, at: Date.now() }]); }
     S.set(LOCAL, loc);
   }
 }
@@ -364,7 +442,8 @@ function finish(run, msg) {
   L.notify(`Wellfound run finished: ${counts(run).sent || 0} sent`); ui(); status(msg + ' ' + countLine(run));
 }
 function counts(run) { const c = {}; for (const r of Object.values(run.results || {})) c[r.s] = (c[r.s] || 0) + 1; return c; }
-function countLine(run) { const c = counts(run); return Object.entries(c).map(([k, v]) => `${k} ${v}`).join(', ') || 'nothing processed yet'; }
+const SAY = { sent: 'sent', needs: 'need you', external: "on the company's own site", ready: 'filled, not sent', error: 'did not work', skip: 'left out', already: 'already applied', closed: 'closed' };
+function countLine(run) { const c = counts(run); return Object.keys(SAY).filter(k => c[k]).map(k => `${c[k]} ${SAY[k]}`).join(', ') || 'nothing processed yet'; }
 function summaryText(run) {
   const lines = [`Wellfound run ${run.created} (${countLine(run)})`];
   for (const s of ['sent', 'needs', 'external', 'ready', 'error', 'skip', 'already', 'closed']) {
@@ -397,12 +476,15 @@ function ui() {
     btns.push(['Resume', () => { const r = getRun(); r.paused = ''; saveRun(r); step(); }, true]);
     btns.push(['Stop', () => { const r = getRun(); r.running = false; r.paused = ''; r.msg = 'Stopped.'; saveRun(r); ui(); }]);
   } else {
-    const q = (run && !run.running && run.queue) ? run.queue.slice(run.i || 0) : [];
-    if (list) btns.push(['Collect this page', collectUi, true]);
-    if (run && run.pending && run.pending.length) btns.push([`Start (${run.pending.length})`, startRun, true]);
+    const q = (run && !run.running && run.queue) ? run.queue.slice(run.i || 0) : [], ok = listOk();
+    btns.push([ok ? 'Load a newer list' : 'Load my list', loadList, !ok]);
+    if (list && ok) btns.push(['Collect this page', collectUi, true]);
+    if (!ok) { /* no list of the last days: nothing to start */ }
+    else if (run && run.pending && run.pending.length) btns.push([`Start (${run.pending.length})`, startRun, true]);
     else if (q.length && run && !run.finished) btns.push([`Start (${q.length})`, startRun, true]);
-    if (!list && !(run && run.running)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Open a Wellfound job list (jobs home or a search), then press "Collect this page".');
-    else if (list && !(run && (run.pending || []).length)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Set your Wellfound search (CTO / VP / Head / Director, Staff / Principal / Senior engineering and product; Remote US, SF Bay Area or New York), then press "Collect this page". Collect several searches before Start if you like.');
+    if (!ok) status(listNote());
+    else if (!list && !(run && run.running)) status(run && run.msg ? run.msg + ' ' + countLine(run) : 'Open a Wellfound job list (jobs home or a search), then press "Collect this page".');
+    else if (list && !(run && (run.pending || []).length)) status(run && run.msg ? run.msg + ' ' + countLine(run) : listNote() + ' Set your Wellfound search (CTO, VP, Head of, Director, Architect, Staff, Principal, Senior or Product; Remote US, SF Bay Area or New York), then press "Collect this page". You can collect several searches before Start.');
   }
   if (run && Object.keys(run.results || {}).length) {
     btns.push(['Copy summary', () => { try { navigator.clipboard.writeText(summaryText(getRun())); status('Summary copied: paste it to Claude.'); } catch (e) { status('Copy failed: use Download log.'); } }]);
@@ -422,18 +504,20 @@ function settingsUi(p) {
   b.innerHTML = `<label>Seconds between applications <input id="akf-wf-p0" type="number" min="10" value="${c.pace[0]}" style="width:52px"> to <input id="akf-wf-p1" type="number" min="10" value="${c.pace[1]}" style="width:52px"></label><br>
 <label>Most applications per run <input id="akf-wf-max" type="number" min="1" value="${c.max}" style="width:60px"></label><br>
 <label><input id="akf-wf-lead" type="checkbox" ${c.lead ? 'checked' : ''}> Leadership titles only (CTO / Chief Architect / Head / VP / Director)</label><br>
+<label><input id="akf-wf-repost" type="checkbox" ${c.repost ? 'checked' : ''}> Also jobs that were only re-posted in the last 7 days</label><br>
 <label><input id="akf-wf-dry" type="checkbox" ${c.dry ? 'checked' : ''}> Test mode: fill but never send</label><br>
 <button id="akf-wf-save" style="margin-top:6px;padding:4px 10px;border-radius:8px;border:0;background:#334155;color:#e2e8f0;cursor:pointer">Save settings</button>
 <button id="akf-wf-clear" style="margin-top:6px;padding:4px 10px;border-radius:8px;border:0;background:#7f1d1d;color:#fee2e2;cursor:pointer">Clear queue and log</button>`;
   b.querySelector('#akf-wf-save').onclick = () => {
     const n = id => parseInt(b.querySelector(id).value, 10);
     const p0 = Math.max(10, n('#akf-wf-p0') || 25), p1 = Math.max(p0, n('#akf-wf-p1') || 55);
-    S.set(CFG, { pace: [p0, p1], max: Math.max(1, n('#akf-wf-max') || 40), lead: b.querySelector('#akf-wf-lead').checked, dry: b.querySelector('#akf-wf-dry').checked });
+    S.set(CFG, { pace: [p0, p1], max: Math.max(1, n('#akf-wf-max') || 40), lead: b.querySelector('#akf-wf-lead').checked, repost: b.querySelector('#akf-wf-repost').checked, dry: b.querySelector('#akf-wf-dry').checked });
     status('Settings saved.');
   };
   b.querySelector('#akf-wf-clear').onclick = () => { if (confirm('Clear the Wellfound queue and run log in this browser?')) { S.set(RUN, null); ui(); status('Cleared.'); } };
 }
 async function collectUi() {
+  if (!listOk()) { ui(); status(listNote()); return; }
   status('Collecting: scrolling the list ...');
   const found = await collectPage((n, r) => status(`Collecting: ${n} jobs found (scroll ${r}) ...`));
   const done = S.get(DONE, {}) || {};
@@ -445,13 +529,13 @@ async function collectUi() {
   for (const x of found) {
     if (have.has(x.id)) continue;
     if (done[x.id]) { why['already handled in an earlier run'] = (why['already handled in an earlier run'] || 0) + 1; continue; }
-    const w = titleWhy(x.title) || gate(x.company, x.title)
-      || (pend.concat(keep).filter(y => keysOf(y.company).some(k => keysOf(x.company).includes(k))).some(y => sameRole(y.title, x.title) || (level(x.title) !== 'other' && level(y.title) === level(x.title))) ? 'another role at this company in the same level is already queued' : '')
-      || ((() => { const ks = keysOf(x.company); const n = pend.concat(keep).filter(y => keysOf(y.company).some(k => ks.includes(k))).length; const prior = Math.max(0, ...ks.map(k => D.count[k] || 0)) + [...new Set(ks.flatMap(localRoles))].length; return !ks.some(k => D.nolimit.includes(k)) && prior + n >= D.cap ? `company cap (${D.cap} roles, counting this queue)` : ''; })());
+    const w = titleWhy(x.title) || (rowOld(x.row) ? `older than ${D.days || 7} days or re-posted` : '') || gate(x.company, x.title, x.slug)
+      || (pend.concat(keep).filter(y => keysOf(y.company, y.slug).some(k => keysOf(x.company, x.slug).includes(k))).some(y => sameRole(y.title, x.title) || (!D.private && level(x.title) !== 'other' && level(y.title) === level(x.title))) ? 'the same role at this company is already queued' : '')
+      || ((() => { const ks = keysOf(x.company, x.slug); const n = pend.concat(keep).filter(y => keysOf(y.company, y.slug).some(k => ks.includes(k))).length; const prior = Math.max(0, ...ks.map(k => D.count[k] || 0)) + [...new Set(ks.flatMap(localRoles))].length; return !ks.some(k => D.nolimit.includes(k)) && prior + n >= D.cap ? `company limit (${D.cap} roles, counting this queue)` : ''; })());
     if (w) { why[w] = (why[w] || 0) + 1; continue; }
     keep.push(x);
   }
-  run.pending = pend.concat(keep);
+  run.pending = pend.concat(keep).map((x, i) => [rank(x.title), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   saveRun(run);
   const top = Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${v} ${k}`).join('; ');
   ui();
@@ -460,6 +544,7 @@ async function collectUi() {
 function startRun() {
   const c = cfg(); let run = getRun();
   if (!run) return;
+  if (!listOk()) { ui(); status(listNote()); return; }
   if (run.pending && run.pending.length) { run.queue = (run.finished ? [] : run.queue.slice(run.i || 0)).concat(run.pending); run.pending = []; run.i = 0; run.finished = ''; run.msg = ''; }
   run.running = true; run.paused = ''; run.pace = c.pace; run.max = c.max; run.dry = c.dry; run.sent = 0; run.errors = 0;
   saveRun(run);
