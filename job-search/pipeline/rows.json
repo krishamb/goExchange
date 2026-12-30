@@ -2883,7 +2883,9 @@
   "note": "Posted 2026-11-20 (ashby); onsite, El Segundo, CA / Washington, D.C. / Austin, TX / San Francisco, CA; $240K \u2013 $310K.  Source: Ashby / Lever boards, posted 8-14 days ago (applicant approved a 30-day window 2026-11-30). Released 2026-12-21 (Gallatin is on the applicant's funded-21 list): San Francisco is one of its four on-site locations (Bay Area any mode); asks clearance ELIGIBILITY, not an active clearance; $240K-$310K. Source: funded21B lane.",
   "id": "f0fbd605c3f4",
   "added": "2026-11-30T21:15:15Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": true
  },
  {
@@ -65092,7 +65094,9 @@
   "note": "Posted 2026-08-31 (Ashby publishedAt 2026-08-31T18:59Z; live in the 21:32Z a1215s sweep) (ashby); San Francisco Bay Area, hybrid 3 days a week (posting: 'We're an in-person company, hybrid three days a week'; New York only by exception for someone who relocates or co-locates in SF); client-site travel up to 25%; $175,000 - $290,000 base (stated in the posting). Applicant-named list (startups funded the week of Dec 5): any open role whatever its posting date, so older than the 14-day window by design. First PM for Brain Co.'s financial-services vertical (banks, asset managers, specialty lenders, corporate finance teams): sets the roadmap, decides which deployment work becomes reusable product, owns the accuracy / human-review / control model for regulated clients; 7+ years building products, real technical depth, prototypes in design or code. Gate: ok (GATES_NO_CAP). Brain Co. ledger: one earlier application on 2026-10-05 (role not recorded); rows.json already lists AI Deployment Lead, Financial Services (sent). LinkedIn applicant count not checked. Source: funded-startups list 2026-12-15 (applicant-named list: any posting age). | Dropped: posted 2026-08-31, older than the 7-day window (applicant 2026-12-18 ~11:20 PM PT: 'Only Jobs that are 7 days old'). Released 2026-12-21 (named list ai9; was dropped for the 7-day window only; still live ~20:50Z: SF hybrid 3 days; $175K - $290K; 7+ yrs).",
   "id": "c8a3969b5826",
   "added": "2026-12-15T22:26:22Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": true
  },
  {
@@ -78104,7 +78108,9 @@
   "note": "Posted 2026-12-14 (ashby); New York City (Flatiron office 4 days a week, 1 remote day); $190K-$250K + equity. Released 2026-12-21 (applicant: \"Apply to held roles\"; held only by the 7-day rule, list fde20). HELD (applicant's call): posted 2026-12-14 (Ashby publishedAt), NYC hybrid, pay ok, gates.allow ok - but it is a customer delivery / customer success lead (owns retention and expansion, partners with Sales, customer escalation point) who directly manages forward-deployed engineers, CS and a technical lead; asks hands-on build experience (code, APIs, SQL). Left out as customer success unless the applicant wants it. Source: fde20 lane 2026-12-20 (applicant's FDE list). Source: held roles released 1221.",
   "id": "4c9387cc02bd",
   "added": "2026-12-21T20:38:35Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
  },
  {
@@ -78147,7 +78153,9 @@
   "note": "Posted 2026-01-26 (ashby); San Francisco or New York (in person only; SF counts); $160K-$275K + equity + bonus. Released 2026-12-21 (applicant: \"Apply to held roles\"; held only by the 7-day rule, list fde20). HELD: the applicant-named FDE role, posted 2026-01-26 - older than the 7-day window; asks 1+ yrs. New Ashby board 'poetic' (linked from poetic.com/careers). gates.allow ok. Source: fde20 lane 2026-12-20. Source: held roles released 1221.",
   "id": "ef93c58a0625",
   "added": "2026-12-21T20:38:35Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
  },
  {
@@ -78160,7 +78168,9 @@
   "note": "Posted 2026-05-01 (ashby); SF office / NYC office (hybrid); $153K-$200K + equity. Released 2026-12-21 (applicant: \"Apply to held roles\"; held only by the 7-day rule, list fde20). HELD: the applicant-named FDE role, posted 2026-05-01 - older than the 7-day window; asks 3+ yrs. gates.allow ok. Source: fde20 lane 2026-12-20. Source: held roles released 1221.",
   "id": "68877dd32459",
   "added": "2026-12-21T20:38:35Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
  },
  {
@@ -78173,7 +78183,9 @@
   "note": "Posted 2026-11-06 (ashby); New York City (Flatiron office 4 days a week, 1 remote day); $120K-$200K + equity. Released 2026-12-21 (applicant: \"Apply to held roles\"; held only by the 7-day rule, list fde20). HELD: the applicant-named FDE role, posted 2026-11-06 - older than the 7-day window; no years stated. gates.allow ok. Source: fde20 lane 2026-12-20. Source: held roles released 1221.",
   "id": "26eed83d0661",
   "added": "2026-12-21T20:38:35Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
  },
  {
@@ -78212,7 +78224,9 @@
   "note": "Posted 2026-11-08 (ashby); Burlingame, CA (on-site); $160,000 - $300,000 base + equity. Released 2026-12-21 (applicant: \"Apply to held roles\"; held only by the 7-day rule, list hc15b). HELD: older than 7 days (Ashby publishedAt 2026-11-08). SuperDial (AI voice agents that make insurance / payer calls for healthcare revenue-cycle teams; Series B Dec 2026): applied-AI engineers for agent orchestration, prompt / context optimization, evals and simulations, fine-tuning, real-time voice, agent infrastructure and observability; 'we care more about demonstrated ability than years'. Prior SuperDial application: Tech Lead, Software Engineering (2026-10-11). One unleveled role per company: this or the FDE below. hc15b lane (applicant's list of 15 AI healthcare startups, 2026-12-21 ~11:00 AM PT). gates.allow: ok (1 prior). Source: held roles released 1221.",
   "id": "c3f1cc53002f",
   "added": "2026-12-21T20:38:35Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": "2026-12-21: applicant 'Apply to held roles' (7-day rule lifted for this role)"
  },
  {
@@ -78754,7 +78768,9 @@
   "note": "Posted 2026-07-09 (Ashby publishedAt; live on the board read 2026-12-21 22:12Z) (ashby); San Francisco, CA (hybrid; Bay Area counts in any work mode); not stated. Named list funded21: any age. Tavus (AI humans / Conversational Video Interface; Series B: Sequoia, YC, Scale). Plain PM title: helps run and define company-wide product management and owns customer journeys from sign-up to production; no years stated. Gate ok (no prior Tavus rows or applications). Source: funded21B lane (named list, any age).",
   "id": "6f7c2649d3ce",
   "added": "2026-12-21T22:18:27Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": true
  },
  {
@@ -78858,7 +78874,9 @@
   "note": "Posted 2026-07-09 (Ashby publishedAt; live on the board read 2026-12-21 22:12Z) (ashby); San Francisco, CA (on-site; Bay Area counts in any work mode); not stated. Named list funded21: any age. Technical driver on Tavus's Conversational Video Interface (real-time multimodal Python: asyncio / multiprocessing, latency budgets; ships features end to end with Research); senior track record, no years stated. Gate ok. Source: funded21B lane (named list, any age).",
   "id": "9444130161f2",
   "added": "2026-12-21T22:18:27Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "released": true
  },
  {
@@ -79279,7 +79297,9 @@
   "note": "Posted 2026-12-22 (ashby); Palo Alto; pay not stated. Posted 2026-12-22 (hourly sweep 1221y, ashby board odysseyml); bay area; Palo Alto; pay not stated. Source: hourly 1221y. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "0f940ed2bf20",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -79291,7 +79311,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, Denver, CO / Seattle, WA / Washington, DC / San Francisco, CA / Los Angeles, CA; $155K \u2013 $190K \u2022 Offers Equity. Posted 2026-12-22 (hourly sweep 1221y, ashby board quindar); bay area; Denver, CO / Seattle, WA / Washington, DC / San Francisco, CA / Los Angeles, CA; pay $155K \u2013 $190K \u2022 Offers Equity. Source: hourly 1221y.",
   "id": "d23a3bef377e",
   "added": "2026-12-22T01:01:26Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -79554,7 +79576,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read.",
   "id": "589bab12d1ba",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -79566,7 +79590,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, Mountain View, CA; pay not stated. Posted 2026-12-22 (hourly sweep 1222a, Ashby board gmi-cloud); bay area; Mountain View, CA; pay not stated. Source: hourly 1222a + Greenhouse named read. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "9e926278c42e",
   "added": "2026-12-22T03:00:43Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -79578,7 +79604,9 @@
   "note": "Posted 2026-12-22 (ashby); Remote, San Francisco / Remote; pay not stated. hourly a1222b: distributed storage for Apple-silicon AI compute/inference platform; MTS (SF). Source: hourly 1222b.",
   "id": "dd2e8f033d4d",
   "added": "2026-12-22T04:05:17Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -79642,7 +79670,9 @@
   "note": "Posted 2026-12-22 (ashby); On-site, San Francisco; pay not stated. hourly a1222c: Rox Data Corp (AI revenue agents; $100M Series B, Nov list); SF. Source: hourly 1222c.",
   "id": "6cdc77e58bd0",
   "added": "2026-12-22T05:01:20Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -79913,7 +79943,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $260K \u2013 $300K.  Source: hourly a1222m (Ashby/Lever, 7 AM PT).",
   "id": "ae09d128e858",
   "added": "2026-12-22T15:05:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80038,7 +80070,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22). Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "b79e4c9f3d65",
   "added": "2026-12-22T17:07:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80050,7 +80084,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $275K \u2013 $325K \u2022 Offers Equity.  Source: hourly sweep 1222o (Ashby/Lever, posted 2026-12-21.22). Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "ba16b27382da",
   "added": "2026-12-22T17:07:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80112,7 +80148,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $180K \u2013 $200K \u2022 Offers Equity \u2022 Reimbursed Relocation, Free Lunch and Dinner (In NYC), Paid Technology Equipment Set Up, Health, Dental, and Vision Insurance Fully Paid.  Source: hourly sweep 1222p (Ashby/Lever, posted 2026-12-22).",
   "id": "a33f15fa2f1b",
   "added": "2026-12-22T18:08:08Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -80278,7 +80316,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222r (Ashby, posted 2026-12-22).",
   "id": "4cc7721a158a",
   "added": "2026-12-22T20:07:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80304,7 +80344,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222r (Ashby, posted 2026-12-22).",
   "id": "9a412ebabec6",
   "added": "2026-12-22T20:07:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80465,7 +80507,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $150K \u2013 $200K \u2022 Offers Equity.  Source: hourly sweep 1222t (Ashby + Built In, posted 2026-12-22).",
   "id": "71cebc099750",
   "added": "2026-12-22T22:06:53Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80544,7 +80588,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; $229K.  Source: hourly sweep 1222v (Ashby + Built In, posted 2026-12-22).",
   "id": "324365450ce5",
   "added": "2026-12-23T00:07:46Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -80597,7 +80643,9 @@
   "note": "Posted 2026-12-22 (ashby); location as posted; pay not stated.  Source: hourly sweep 1222w (Ashby + Built In, posted 2026-12-22/23).",
   "id": "af51c2eefa2c",
   "added": "2026-12-23T01:06:52Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -80742,7 +80790,9 @@
   "note": "Posted 2026-12-23 (employer site); location as posted; 160000-200000. Built In card 2026-12-23: remote USA; $160,000 - $200,000. Director of Product (procedure / perioperative portfolio, P&L) at IMO Health (clinical terminology). IMO Health's own posting not in the saved sweeps - apply from the Built In page / IMO Health's careers site. Source: 9 PM sweep 1223a (Built In, posted 2026-12-23). | 2026-12-23 resolved: IMO Health's Lever posting (created 12-22, remote US, $160-200K); auto page.",
   "id": "c16efb0a8283",
   "added": "2026-12-23T05:06:03Z",
-  "sent": [],
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ],
   "builtin_url": "https://www.builtinsf.com/job/director-product-management/13872360"
  },
  {
@@ -80880,7 +80930,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $140K \u2013 $220K.  Source: hourly 1223h.",
   "id": "c98c061584b2",
   "added": "2026-12-23T12:07:55Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80892,7 +80944,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $140K \u2013 $180K \u2022 Offers Equity.  Source: hourly 1223i.",
   "id": "7c203880c53a",
   "added": "2026-12-23T13:08:13Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80904,7 +80958,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $180K \u2013 $210K \u2022 Offers Equity.  Source: hourly 1223j.",
   "id": "7d8fd8a443d6",
   "added": "2026-12-23T14:09:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -80916,7 +80972,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; pay not stated.  Source: hourly 1223j.",
   "id": "2745d5e4a6dd",
   "added": "2026-12-23T14:09:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -81092,7 +81150,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $170K \u2013 $210K \u2022 Offers Bonus.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "52f3ebc8b97a",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81118,7 +81178,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; pay not stated.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "31994a0234d9",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81144,7 +81206,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $270K \u2013 $350K \u2022 Offers Equity.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "92e5b6c9df0d",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81156,7 +81220,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; pay not stated.  Source: hourly 1223o (Ashby/Lever): Veho VP Infra + MTS + Tech Lead, Headway Sr EM, Saviynt Sr Dir PM, Inworld PL, APFM Dir AI.",
   "id": "d1b84cf7754f",
   "added": "2026-12-23T18:34:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81357,7 +81423,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $200K \u2013 $231K \u2022 Offers Equity.  Source: hourly 1223p (Ashby/Lever): January Sr Data Systems Eng, Veeva TPM AI.",
   "id": "fec4cdc745f3",
   "added": "2026-12-23T19:40:50Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81394,7 +81462,9 @@
   "note": "Posted 2026-12-23 (Lever createdAt 2026-12-23T18:42Z, from the main session's hourly raw a1223p; no new request) (lever); Remote, United States; $260,000 - $330,000. Known Lever board 'aledade' (value-based primary care). Offline gap check of hourly raw a1223p: the hourly title rule drops 'Go-to-Market'. Newly created VP of Product Management role leading the product teams that design and ship agentic AI systems (prospect-research / outbound / inbound-triage agents, AI-ready digital front door) with engineering, analytics, marketing and sales; the posting says it is 'not a martech administration job' but a builder role. VP pay rule met (stated max $330K >= $250K). Main session: the saved text is the summary only (requirements list not in the raw; known Lever board, so not re-read here) - confirm it reads as product leadership, not a marketing role. [gate at build: ok (no cap / level rule this run, 1 prior)] Source: ashlev lane 1223.",
   "id": "90ba66c31586",
   "added": "2026-12-23T19:57:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -81430,7 +81500,9 @@
   "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T20:58Z, from the main session's hourly raw a1223o; no new request) (ashby); New York City hybrid, 2-3 days a week at 60 Madison Ave (Ashby also lists San Francisco, CA hybrid); $214K - $245K + equity + bonus. Known Ashby board (UUID slug = Spring Health). Offline gap check of hourly raw a1223o: the hourly title rule drops the word 'Quality'. Product role (care engagement and quality roadmap for the provider network and payer partners; 10+ yrs PM, reports to the VP Care Innovation), not a clinical role. [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223. Back on 2026-12-28: it was dropped only by the two-per-company limit, which has room again.",
   "id": "d5554401ef47",
   "added": "2026-12-23T19:57:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81442,7 +81514,9 @@
   "note": "Posted 2026-12-22 (Ashby publishedAt 2026-12-22T22:08Z, from hourly raw a1223o; no new request) (ashby); Hybrid: New York, San Francisco, Los Angeles or Chicago office, in person Tuesdays and Thursdays; $195,413 - $295,000 (multiple ranges). Known Ashby board 'Grindr LLC'. Offline gap check of a1223o: the hourly rule drops any title containing 'Security'. Technical PRODUCT manager (in scope): owns roadmap and delivery of an AI-enabled data-governance / privacy infrastructure platform that engineering teams adopt. Main session: confirm you read it as a product role, not a security-only role (the domain is security and privacy infrastructure). Pick the NYC or SF office. [gate at build: ok (no cap / level rule this run, 1 prior)] Source: ashlev lane 1223.",
   "id": "d4a5976d0f58",
   "added": "2026-12-23T19:57:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81454,7 +81528,9 @@
   "note": "Posted 2026-12-23 (Ashby publishedAt 2026-12-23T00:28Z, read by this lane) (ashby); United States, Remote (posting text: based in New York, San Francisco, Atlanta or Miami); $175K - $235K + equity. NEW Ashby board 'titan-ai' (not in boards.json; found in Warmada's list, confirmed on the posting API). Titan builds 'the operating system for banking': models, context and agents for banks (finance + AI). Platform / infrastructure engineering: Azure + GCP as code, Kubernetes platform with GPU node pools for model serving, Terraform, databases; on-call shared. Not an SRE / DevOps title (Titan's separate Senior DevOps Engineer posting was left out). harvest.py's own rules keep it (re-screen zzal1223_titan). [gate at build: ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 1223.",
   "id": "d2188d209e3f",
   "added": "2026-12-23T19:57:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81503,7 +81579,9 @@
   "note": "Posted 2026-12-22 (ashby); Remote, United States (periodic travel to US client sites); $150K - $200K + equity. Employer date 2026-12-22 (Ashby publishedAt 19:08Z; org 'findanomaly' is not in boards.json - its public posting API was read today, 1 posting). Anomaly Insights: AI payer-intelligence for health systems / labs (backed by Sound Ventures, RRE, Madrona, Redesign Health); builds analytics and software tools with client teams; asks 5+ years software development, SQL / Python, healthcare claims knowledge a plus. Getro (RRE board) first showed it 12-23. Anomaly: 0 applied. Source: hourly 1223q + vc lane 12-23.",
   "id": "dad7161c0cfb",
   "added": "2026-12-23T20:41:14Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -81589,7 +81667,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $170K \u2013 $220K \u2022 Offers Equity. Hourly sweep 1223r (Ashby, published 12-23). 5+ years; NYC HQ typically 4 days in office (not 5); $170-220K Source: hourly 1223r.",
   "id": "c4c22a361b4f",
   "added": "2026-12-23T21:43:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81601,7 +81681,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $160K \u2013 $200K \u2022 Offers Equity. Hourly sweep 1223r (Ashby, published 12-23). 8+ years; Los Altos on-site (no 5-day requirement stated); Ashby range $160-200K (text also says $165K salary) Source: hourly 1223r.",
   "id": "48d066720646",
   "added": "2026-12-23T21:43:58Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -81674,7 +81756,9 @@
   "note": "Posted 2026-12-24 (ashby); location as posted; pay not stated. Remote (United States among 11 countries); senior IC (hourly 1223u, published 12-24 00:29Z). Source: hourly 1223u.",
   "id": "4da0df72fa22",
   "added": "2026-12-24T00:39:54Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -81699,7 +81783,9 @@
   "note": "Posted 2026-12-23 (ashby); location as posted; $177,650 \u2013 $230,000 \u2022 Offers Equity \u2022 Multiple Ranges. Hybrid San Francisco (or Toronto); $177,650-230,000; Senior/Staff (hourly 1223u). Source: hourly 1223u.",
   "id": "c8d40b98eea4",
   "added": "2026-12-24T00:39:54Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -81763,7 +81849,9 @@
   "note": "Posted 2026-12-24 (ashby); San Francisco (on-site) or Remote (North America); $100K - $225K. Posted 2026-12-24 (Ashby). YC W25 AI training-data marketplace; owns the data-marketplace product. No years stated. Second HUD role (company limit 2). Source: hourly 1224b (HUD PM).",
   "id": "92d3b9a21be9",
   "added": "2026-12-24T04:38:01Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -82029,7 +82117,9 @@
   "note": "Posted 2026-12-23 (employer's own date: Ashby publishedAt 2026-12-23T08:16Z) (ashby); SF Bay Area (Ashby workplace type OnSite; no office-day count stated, so not a 5-days-on-site posting); not stated. NEW Ashby board 'avartha' (not in boards.json), found through Warmada's San Francisco list. Avartha: real-time AI infrastructure, from GPU kernels to the agent harness, for voice agents; spun out of Georgia Tech's Systems for AI Lab; $7M inception round led by Air Street Capital. Role: applied ML post-training. Build pipelines that turn customer calls and outcomes into training examples and evals; fine-tune LLM, speech-to-text and text-to-speech models; compare SFT, preference optimization and RL. Works with the engineers who build the training and evaluation infrastructure. No years and no pay stated. The title has no research / scientist word. Precedents routed one_click: vinci 'Member of Technical Staff - RL Post-Training' and Profound 'Member of Technical Staff, Evals and Post-Training'. harvest.py's own rules keep it (offline HARVEST_FROM screen zzal1225d_ashby1). Company has 0 prior applications. Hand-review flag: this is an ML-training specialization. Avartha's other three postings of 12-23 (Founding Frontier Engineer, Founding Developer Relations Engineer, Founding Account Executive) are out (founding / devrel / sales titles). [gate at build: ok (0 prior) | ok (no cap / level rule this run, 0 prior)] Source: ashlev lane 2026-12-25d.",
   "id": "b79ce6ac45d5",
   "added": "2026-12-25T19:14:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82053,7 +82143,9 @@
   "note": "Posted 2026-12-24 (ashby); location as posted; pay not stated.  Source: hourly 1225o.",
   "id": "d2550a08120b",
   "added": "2026-12-25T19:38:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -82153,7 +82245,9 @@
   "note": "Posted 2026-12-28 (ashby); on-site (no day count), San Francisco; $225K - $450K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28. Re-posted again 2026-12-28 17:1xZ; earlier link f0597913 is closed.",
   "id": "e92ef5440185",
   "added": "2026-12-28T07:07:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -82165,7 +82259,9 @@
   "note": "Posted 2026-12-28 (ashby); on-site (no day count), San Francisco; $200K - $375K. Enterprise AI agents; re-posted Dec 26 under a new link. Source: re-post check 12-28. Re-posted again 2026-12-28 17:1xZ; earlier link 515a1d76 is closed.",
   "id": "9a61810e44bd",
   "added": "2026-12-28T07:07:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -82177,7 +82273,9 @@
   "note": "Posted 2026-12-27 (ashby); remote, Remote (US); $150K - $200K plus $50K - $75K bonus. Agentic recruiting platform; asks for an ex-founder or ex-founding engineer. Source: re-post check 12-28.",
   "id": "e7045ebb3dc6",
   "added": "2026-12-28T07:07:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82431,7 +82529,9 @@
   "note": "Posted 2026-12-24 (ashby); Hybrid, San Francisco, CA (SF Bay Area); $130,000 - $205,000. AI-native tax company: owns the filing workflows end to end; hybrid, three days a week in San Francisco; accepts founder or early-employee experience; fintech work ahead (payment rails, managed ledger). Source: Teal index 2026-12-28. Source: Teal index a1228.",
   "id": "79d3cf56eca3",
   "added": "2026-12-28T09:28:33Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82577,7 +82677,9 @@
   "note": "Posted 2026-12-24 (ashby); On-site, San Francisco, CA (SF Bay Area); $180,000 - $230,000. Builds the systems AI agents run on for physical-goods purchasing (queues, transactional databases, retries, approvals); 5+ years; published Dec 24 on Ashby; on site in San Francisco, no strict 5-day wording. Source: Teal index 2026-12-28. Source: Teal index a1228e.",
   "id": "367f9ec470d7",
   "added": "2026-12-28T10:11:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82677,7 +82779,9 @@
   "note": "Posted 2026-12-24 (ashby); Hybrid, San Francisco, CA; $220,000 - $300,000. Builds AI agents for financial audit; audit and advisory automation company backed by Goldman Sachs Alternatives. Published 2026-12-24. San Francisco hybrid. Source: freed by the listed-role fix 12-28.",
   "id": "13ec4b9d786a",
   "added": "2026-12-28T11:49:50Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82701,7 +82805,9 @@
   "note": "Posted 2026-12-23 (ashby); Hybrid (3 days a week in the office), New York, NY; $175,000 - $220,000. Cloud-cost management software. Builds AI chat agents, workflow automation and MCP / API integrations with customers; 4+ years. Published 2026-12-23. New York hybrid, three days a week. Distinguished Architect resume. Source: unleveled re-check 12-28.",
   "id": "f57c94f6ec13",
   "added": "2026-12-28T11:53:42Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -82977,7 +83083,9 @@
   "note": "Posted 2026-12-28 (ashby); Hybrid, New York City; $150K - $210K plus equity and bonus. Posted 2026-12-28 16:51Z (ashby); New York hybrid; $150K-$210K + equity + bonus. New venture: private payments and access for a privacy-focused network; chooses the blockchain architecture; Rust, Go or Solidity; asks 2-5 years or equivalent proof. Source: hourly sweep 1228l.",
   "id": "de4aa5022bee",
   "added": "2026-12-28T17:02:23Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83039,7 +83147,9 @@
   "note": "Posted 2026-12-28 (lever); hybrid, San Francisco Bay Area (also Irvine, Austin, Denver); $250,000 - $300,000. Posted 2026-12-28. Owns all of US engineering and its move to AI agents; reports to the CTO. In the office Tuesdays and Wednesdays. Executive resume. Source: hourly 1228m.",
   "id": "60fe389b09de",
   "added": "2026-12-28T18:08:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83051,7 +83161,9 @@
   "note": "Posted 2026-12-28 (ashby); remote, Remote (US); $170,250 - $227,000. Posted 2026-12-28. Architect of a real-time data platform (Kafka, Flink, AWS) for a health-benefits company; 8-15 years. Source: hourly 1228m.",
   "id": "c9d2158023d4",
   "added": "2026-12-28T18:08:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83063,7 +83175,9 @@
   "note": "Posted 2026-12-28 (ashby); remote, Remote (US) or San Francisco; $150,000 - $240,000. Posted 2026-12-28. Python / Go backend for a workflow-documentation platform with AI agents; 5+ years. Source: hourly 1228m.",
   "id": "b3f9da22adb5",
   "added": "2026-12-28T18:08:40Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83123,7 +83237,9 @@
   "note": "Posted 2026-12-24 (ashby); OnSite, San Francisco; $160K - $210K + equity. First engineer for payments made by AI agents: ledger, purchase authority, partner payouts, reconciliation. 4+ years, money-moving software. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
   "id": "ab1b8ea6894f",
   "added": "2026-12-28T21:39:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83135,7 +83251,9 @@
   "note": "Posted 2026-12-23 (ashby); OnSite, SF Bay Area; pay not stated. Agent harness, SDKs, simulation and evaluation for real-time AI agents; about a quarter of the time with customers. $7M round led by Air Street Capital. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
   "id": "bc2d7cd4dc5c",
   "added": "2026-12-28T21:39:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83147,7 +83265,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, New York, NY; $260K - $300K. First head of production, infrastructure, security and compliance at a private-credit platform (AWS, SOC 2, SLAs); asks for a SOC 2 Type II audit owned before. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
   "id": "23960721fc1e",
   "added": "2026-12-28T21:39:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83159,7 +83279,9 @@
   "note": "Posted 2026-12-28 (ashby); Remote, Remote; $185K - $215K + equity. Builds and ships conversational-AI integrations at banks and credit unions, technical lead with the client (forward-deployed style); 5-10 years, Python / Node.js. Source: founding / soft-title re-screen 2026-12-28 21:45Z.",
   "id": "d8fa0a9899f8",
   "added": "2026-12-28T21:39:48Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83207,7 +83329,9 @@
   "note": "Posted 2026-12-28 (ashby); remote, Remote - United States; $147K \u2013 $476K. Posted 2026-12-28 (Ashby); remote US; $147K-$476K. Evals, benchmarks and post-training for legal AI agents; Hyperion's evaluation work fits. San Mateo company. Source: hourly sweep 1228r.",
   "id": "5583d7710c66",
   "added": "2026-12-28T23:21:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83219,7 +83343,9 @@
   "note": "Posted 2026-12-28 (lever); remote, Remote, US; pay not stated. Posted 2026-12-28 (Lever); remote US; pay not stated. Healthcare data platform: Python/Spark/AWS, 8+ years. Source: hourly sweep 1228r.",
   "id": "70e263e5df2e",
   "added": "2026-12-28T23:21:19Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83255,7 +83381,9 @@
   "note": "Posted 2026-12-23 (lever); remote, United States (Remote); $200,000 - $300,000. Posted 2026-12-23 (lever); remote US; $200K-$300K. Payments and tax software for governments: quality strategy, release gates, payment reconciliation, testing of AI features. Source: leadership second look 12-28 PT.",
   "id": "25ac532008ca",
   "added": "2026-12-29T01:05:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83267,7 +83395,9 @@
   "note": "Posted 2026-12-23 (ashby); Hybrid, San Francisco, CA; Seattle, WA; $155,200 - $253,000. enterprise generative AI platform; technical solutions architect Source: evening Dec 28 re-read.",
   "id": "c1f0e1d95002",
   "added": "2026-12-29T02:23:44Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83291,7 +83421,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, San Francisco; New York City; $181,000 - $246,500. AI app builder; architecture and security reviews with enterprise customers Source: evening Dec 28 re-read.",
   "id": "e1a9cb4829e1",
   "added": "2026-12-29T02:23:44Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83452,7 +83584,9 @@
   "note": "Posted 2026-12-22 (ashby); San Francisco / New York City / Seattle; pay not stated. Agent runtime, sandboxes, MCP server, AI gateway; expert-level TypeScript and Rust. No level in the title: applicant 2026-10-19, all flavors of AI engineer. Source: aiun s1229.",
   "id": "b8d63960384a",
   "added": "2026-12-29T03:46:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83500,7 +83634,9 @@
   "note": "Posted 2026-12-22 (ashby); Hybrid, San Francisco Bay Area; pay not stated. AI cloud; owns the request path of a multi-cluster inference service: gateway / proxy routing, failover, backpressure, Kubernetes service discovery. Source: wider title words 2026-12-29.",
   "id": "690eed54bbf6",
   "added": "2026-12-29T04:07:35Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83612,7 +83748,9 @@
   "note": "Posted 2026-12-29 (ashby); office; days not stated (most Redwood City roles there are hybrid), Redwood City, CA (Bay Area); pay not stated. Posted 2026-12-29 (ashby); Seller Pod: React/Vue/Angular front end plus Ruby/Java/JavaScript/Python services, REST, 5-10 years; no pay stated Source: hourly 1229d.",
   "id": "96e70efe7d48",
   "added": "2026-12-29T11:58:27Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -83648,7 +83786,9 @@
   "note": "Posted 2026-12-23 (ashby); Remote, Remote; $195K - $235K. Posted 2026-12-23 (ashby); blockchain network infrastructure: validators, secure enclaves, HSM / KMS signing, Kubernetes, Terraform; $195K - $235K Source: soft titles 1229h.",
   "id": "8e606b476ebb",
   "added": "2026-12-29T16:05:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83660,7 +83800,9 @@
   "note": "Posted 2026-12-23 (ashby); Remote, Remote US (New York, Atlanta, San Francisco or Miami); $180K - $210K. Posted 2026-12-23 (ashby); AI operating system for banks: Terraform, Kubernetes, Azure and GCP delivery; $180K - $210K Source: soft titles 1229h.",
   "id": "3c587f3be9e4",
   "added": "2026-12-29T16:05:00Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83672,7 +83814,9 @@
   "note": "Posted 2026-12-29 (ashby); Hybrid / Remote, Dublin, CA or remote US; $150,000 - $180,000 + equity. Bay Area fintech (credit scores and loan offers inside 1,700+ banks' and credit unions' apps). Owns the loan-offer products end to end, writing specs with AI agents. Asks for 5+ years of product management and financial-services product experience. Source: hourly sweep 1229l.",
   "id": "e9bc1c92ee67",
   "added": "2026-12-29T19:33:56Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83744,7 +83888,9 @@
   "note": "Posted 2026-12-29 (ashby); on-site (days not stated), San Francisco, CA; $180K - $350K + equity. For former founders who own a product area end to end: product work with engineering depth and AI. The posting says you love working in person; it names no number of days. Source: sweep 1229s.",
   "id": "a35d68db5b73",
   "added": "2026-12-30T03:00:59Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83756,7 +83902,9 @@
   "note": "Posted 2026-12-29 (ashby); Hybrid (four office days a week), New York, NY (NoHo); $150K - $250K + equity. Research platform for venture investors; Python and TypeScript, an MCP server, coding agents steered and reviewed by engineers. In office four days a week. Source: on-site rule check 1230.",
   "id": "488760fb9507",
   "added": "2026-12-30T03:07:37Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83768,7 +83916,9 @@
   "note": "Posted 2026-12-26 (other); remote, Remote; $170,000 - $210,000. Posted 2026-12-26 (first listed on an investor's job board); fully remote, asynchronous across time zones; $170,000 - $210,000 (from a web search result); open-source device management. The company's website closes itself to AI tools (robots.txt), so the posting was not read there: Apply Myself. Source: venture boards 1230.",
   "id": "43938dd657ae",
   "added": "2026-12-30T03:39:15Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "apply_myself",
@@ -83780,7 +83930,9 @@
   "note": "Posted 2026-12-23 (other); remote, Remote - United States (posting office Houston, TX); pay not stated. Posted 2026-12-23 (employer); the employer's page labels it Remote (office named: Houston, TX); no pay stated. Owns enterprise AI strategy, the shared AI platform (model gateway, MCP connectivity, evaluation, observability, guardrails) and a team of enablement and platform engineers. UKG: account sign-in and picture check -> Apply Myself. Source: AI enablement 1230.",
   "id": "c1a024f9e7ce",
   "added": "2026-12-30T03:46:18Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
@@ -83804,7 +83956,9 @@
   "note": "Posted 2026-12-29 (other); remote, Remote - United States; pay not stated. Posted 2026-12-29 (day a job board showed it; the employer's page has a human check and was not read). Remote per title; pay and any residence rule not read. Leads the enterprise AI governance program: framework, risk tiers, review of models / agents / third-party AI, monitoring and drift; 10 years in architecture preferred. Source: Teal lx1230.",
   "id": "f07d3e189e2a",
   "added": "2026-12-30T04:11:43Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "one_click",
@@ -83816,7 +83970,9 @@
   "note": "Posted 2026-12-22 (ashby); remote, Remote, United States; $165,000 - $190,000. Posted 2026-12-22 (Ashby); fully remote; $165,000 - $190,000; technical leader of the platform / reliability team of a live-sports streaming company; checks for agent-written code, GitOps, SLOs, load testing. Source: soft list.",
   "id": "7aae1c7b549a",
   "added": "2026-12-30T04:14:25Z",
-  "sent": []
+  "sent": [
+   "2026-12-30T05:11:35Z"
+  ]
  },
  {
   "route": "bot_hold",
