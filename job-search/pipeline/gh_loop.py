@@ -1,7 +1,7 @@
 """gh_loop.py <tag prefix> [minutes=100] [boards per round=150]  -> US Greenhouse boards, round after round (added 2026-12-30; replaces one round per hour).
 
 Greenhouse's public board service gives readers without an employer key one shared allowance ("Rate limit exceeded"); it is used up by others too. 22 rounds measured from Dec 28 to 30: a round got 0 to 132 boards
-and the wait before it made no difference (3 boards after five hours, 132 after one hour). So: one request every 12 s, stop at the first refusal, wait 5 minutes, then 10, 20, 40, 60 as long as a round
+and the wait before it made no difference (3 boards after five hours, 132 after one hour). So: one request every GH_GAP seconds (6; the first loop used 12), stop at the first refusal, wait 5 minutes, then 10, 20, 40, 60 as long as a round
 gets fewer than 5 boards; back to 5 minutes once a round got 5 or more. Never with an employer key, never through the board pages, embeds or site maps instead.
 Before every round the boards are ranked (private gh_when.py + gh_rank.py: chance of a fit x hours since the last read; companies at the application limit are left out).
 A Greenhouse application goes first: don't start this while the bot is sending one that was refused by the same limit."""
@@ -22,13 +22,13 @@ for c in "abcdefghijklmnopqrstuvwxyz":
     if time.time() > END - 90: break
     sh([sys.executable, SC + "/tools/gh_when.py"]); r = sh([sys.executable, SC + "/tools/gh_rank.py", N]); L = open(SC + "/gh_first.txt").read().strip(); tag = pre + c; t0 = time.time()
     if c == "a": print(r.splitlines()[0][:220], flush=True)
-    o = sh([sys.executable, "harvest.py", tag, "7", "greenhouse"], {**FL, "HARVEST_ONLY": L, "HARVEST_GH_WORKERS": "1", "HARVEST_GH_DELAY": "12"}, max(60, END - time.time() - 30)); open(f"{OUTD}/{tag}.log", "w").write(o)
+    o = sh([sys.executable, "harvest.py", tag, "7", "greenhouse"], {**FL, "HARVEST_ONLY": L, "HARVEST_GH_WORKERS": "1", "HARVEST_GH_DELAY": os.environ.get("GH_GAP") or "6"}, max(60, END - time.time() - 30)); open(f"{OUTD}/{tag}.log", "w").write(o)
     try: n = len(json.load(open(f"{OUTD}/only_{tag}_read.json")))
     except Exception: n = 0
     raw = f"{OUTD}/only_{tag}_raw.json"; refused = until() > time.time(); posts = len(json.load(open(raw))) if os.path.exists(raw) else 0; total[0] += n; total[1] += posts
     if "(time over)" in o and posts: o = sh([sys.executable, "harvest.py", tag, "7", "all"], {**FL, "HARVEST_FROM": raw})
     if refused: k = 0 if n >= 5 else min(k + 1, len(STEPS) - 1); set_until(time.time() + 60 * STEPS[k], f"gh_loop.py: {n} boards this round, next try after {STEPS[k]} min")
-    print(f"{hm(t0)} {tag}: {n} boards, {posts} postings" + (f", refused {hm()}, next try {hm(until())}" if refused else ""), flush=True)
+    print(f"{hm(t0)} {tag}: {n} boards in {time.time() - t0:.0f} s, {posts} postings" + (f", refused {hm()}, next try {hm(until())}" if refused else ""), flush=True)
     if posts and os.path.exists(f"{OUTD}/{tag}.json"):
         for l in (sh([sys.executable, "newkept.py", f"{OUTD}/{tag}.json"]) + (sh([sys.executable, "softnew.py", f"{OUTD}/{tag}_soft.json"]) if os.path.exists(f"{OUTD}/{tag}_soft.json") else "")).splitlines():
             if "NEW |" in l or (l.startswith("soft ") and not l.startswith("soft titles")): print("   ", l[:260], flush=True)
