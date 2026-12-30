@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798628980.5755002,
+  "until": 1798633474.0209727,
   "code": 429,
-  "at": "2026-12-30T10:09:40Z",
+  "at": "2026-12-30T11:24:34Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 8f93724ef811f7a9166a2e9c2ee9d444.cloudfront.net (CloudFront)",
+   "via": "1.1 08a89118354f144601110abec14dfb02.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -5666,6 +5666,12 @@
   "until": 1798616872.4708774,
   "code": 403,
   "at": "2026-12-30T06:47:52Z",
+  "note": "ownpages.py"
+ },
+ "fairlife.com": {
+  "until": 1798633477.4098566,
+  "code": 403,
+  "at": "2026-12-30T11:24:37Z",
   "note": "ownpages.py"
  }
 }
