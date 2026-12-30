@@ -2767,3 +2767,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * The company list is private: `cd pipeline && GATES_NO_CAP=1 python3 wf_data.py --private <file.json>` (0.7 s), send it as WELLFOUND_LIST_<date>.json with SendUserFile (0600). The applicant loads it with
     "Load my list" in the panel; it lives in Tampermonkey's storage, never in the page. The run does not start without a list of the last 5 days. Never rebuild or commit ashby_fill/wf_data.js.
   * Test: scratchpad filler/wf_mock.py <user.js> <list.json> (19 made-up jobs, nothing goes to the real site). The real pages were never seen from here: ask for "Copy summary" after the first run.
+- 2026-12-30 ~06:52Z UKG (recruiting*.ultipro.com): the second try got past the sign-up, but the employer's registration page keeps "Create account" switched off until a Cloudflare Turnstile check
+  passes. No UKG application can be finished from here: UKG roles go to the Apply Myself list ("Continue with Google" is the applicant's quickest way in). Do not try again.
+- 2026-12-30 ~06:57Z ownpages: seven employers' career pages refused twice (403) and are set to "#no" in ownpages_hosts.txt; three that refused for the first time get one more try after their pause.

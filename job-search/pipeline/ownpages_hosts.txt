@@ -8,7 +8,7 @@ https://www.agilityrobotics.com/about/job-post
 https://www.akunacapital.com/careers/job/6527972/
 https://www.alixpartners.com/careers/6100751003
 https://www.alloy.com/about/jobs/detail
-https://amperity.com/careers
+#no https://amperity.com/careers
 https://artofproblemsolving.com/careers/job/8239308003
 https://www.asana.com/jobs/apply/8097669
 https://www.aspyr.com/career_listing/5780620004
@@ -108,7 +108,7 @@ https://www.nexhealth.com/careers/open-positions
 https://www.niche.com/about/jobs
 https://www.nlogic.com/openings/
 https://nuro.ai/careersitem
-https://nymbus.com/careers
+#no https://nymbus.com/careers
 https://www.okta.com/company/careers/job-listing/
 https://openzeppelin.com/careers/opening/
 https://www.optiver.com/join-us/jobs/
@@ -132,7 +132,7 @@ https://www.samsara.com/company/careers/roles/8141959
 https://www.seekr.com/careers/
 https://sendbird.com/careers
 https://www.sgh.com/careers/job-openings/view-job/8998948002
-https://www.simplepractice.com/careers/roles/6188158004
+#no https://www.simplepractice.com/careers/roles/6188158004
 https://www.skillsoft.com/about/job/apply
 https://www.smxtech.com/careers/
 https://sofi.com/careers/job/8051251003
@@ -178,7 +178,7 @@ https://www.quantbot.com/careers/4519461009
 https://labs.scale.com/jobs
 https://firmus.co/careers/open-positions
 https://www.spektr.com/careers
-https://www.instalily.ai/careers
+#no https://www.instalily.ai/careers
 https://www.enigma.com/careers
 https://archive.gatik.ai/careers/
 https://www.cortex.io/careers
@@ -197,7 +197,7 @@ https://securitize.io/careers
 https://courtyard.io/careers
 https://vivvi.com/careers
 https://www.diracinc.com/careers
-https://www.withcoverage.com/careers
+#no https://www.withcoverage.com/careers
 https://www.sixfold.ai/careers
 https://orchard.com/careers
 https://www.bluefishai.com/careers
@@ -205,7 +205,7 @@ https://www.caisgroup.com/our-company/careers
 https://www.alpha-sense.com/careers/
 https://octus.com/company/careers/
 https://www.trumid.com/about-us/careers/
-https://coastpay.com/careers/
+#no https://coastpay.com/careers/
 https://www.brainlabsdigital.com/careers/
 https://www.mentimeter.com/jobs
 https://aegisventures.com/careers
@@ -224,7 +224,7 @@ https://www.chicagotrading.com/early-careers-at-ctc/
 https://recursion.com/careers
 https://www.solo.io/company/careers
 https://www.axqcap.com/careers
-https://poly.ai/careers
+#no https://poly.ai/careers
 https://www.ladderlife.com/careers
 https://www.imc.com:443/us/careers/experienced-roles
 https://www.datarails.com/company/careers/
