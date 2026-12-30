@@ -66,6 +66,7 @@ for s in todo:
     time.sleep(GAP)
 save(); print(f"topheads {tag}: {n} pages in {time.time() - t0:.0f} s, {len(known)} roles known ({new} new to us), {len(raw)} of the last {DAYS:.0f} days" + (f" | stopped: {stop}" if stop else ""))
 if raw:
-    r = subprocess.run([sys.executable, "harvest.py", "th" + tag, str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": RAW, "HARVEST_ALL": "1", "HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000"}, capture_output=True, text=True); print("\n".join(l[:400] for l in r.stdout.splitlines() if l.startswith("harvest ")) or r.stderr[-400:])
+    CLEAN = RAW.replace("_raw.json", "_clean.json"); print(subprocess.run([sys.executable, "thclean.py", RAW, CLEAN, str(DAYS)], cwd=HERE, env=os.environ, capture_output=True, text=True).stdout.strip())   # its posting days are right for about half only
+    r = subprocess.run([sys.executable, "harvest.py", "th" + tag, str(int(DAYS)), "all"], cwd=HERE, env={**os.environ, "HARVEST_FROM": CLEAN if os.path.exists(CLEAN) else RAW, "HARVEST_ALL": "1", "HARVEST_UNLEVELED": "1", "HARVEST_UNLEV_BAY": "180000"}, capture_output=True, text=True); print("\n".join(l[:400] for l in r.stdout.splitlines() if l.startswith("harvest ")) or r.stderr[-400:])
     for a in (["newkept.py", f"{H}/th{tag}.json"], ["softnew.py", f"{H}/th{tag}_soft.json"]):
         if os.path.exists(a[1]): print(subprocess.run([sys.executable, *a], cwd=HERE, env=os.environ, capture_output=True, text=True).stdout[:9000])
