@@ -2730,3 +2730,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - Consider-hosted portfolio boards can be told without opening them: their name resolves to boards.consider.com (K1, Radian Capital, Norwest: never read). LLR Partners and Elsewhere
   Partners (Getro) are in getro_boards_extra.json. Of 57 private-equity firms' own home pages only nine link to a portfolio job board.
 - New York on-site rule: one to four office days a week named in the text make a role hybrid even under an "OnSite" label (gates.OFFICE_DAYS_TXT); five days or no number stay as before.
+- 2026-12-30 ~03:45Z (title filter): "AI enablement" is no longer excluded (it was the filter's own addition of 2026-12-01, commit b643856a, not the applicant's word; on 2026-10-19 they asked for
+  all flavors of AI). Combined C-level titles ("Chief Information & Digital Officer"), "intelligent automation", "emerging technologies" and "machine intelligence" now count as technology titles.
+  Effect on Teal's week: 11 of 232,000 titles. A UKG posting's JobLocationType: 2 = "Remote" (checked against the label on the page), 0 = none given.
+- 2026-12-30 ~03:40Z (venture boards): 30 more Getro portfolio boards read daily (found through links on about 435 investors' own home pages, robots.txt checked first; 37 further ones are hosted by
+  Consider and are never read). 42 employers were not followed before.
