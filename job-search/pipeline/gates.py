@@ -295,7 +295,12 @@ HYB_REM_TXT = re.compile(r"\bhybrid\b(?!\s+(?:retrieval|search|cloud|model|model
 # 2026-12-29: the employer's own words outweigh a career site's bare "Onsite" label ("Workplace type: Onsite" above "Hybrid schedule; on-site days per current IT department practice");
 # "this is not a hybrid role" does not count. Of 379 New York / New Jersey roles labelled on-site in one week, two were dropped wrongly by the label.
 HYB_STATED_TXT = re.compile(r"\bhybrid (?:work(?:ing|place)?\s*)?(?:schedule|arrangement|role|position|opportunity|basis|policy|set-?up|office)\b|\bhybrid work(?:ing)? (?:model|environment|week)\b|\b(?:role|position|job|schedule|workplace(?: type)?|location(?: type)?|work (?:type|mode|model|arrangement|location|style))\s*(?:is|:)\s*(?:an? )?hybrid\b", re.I)
+# 2026-12-30: one to four office days a week named in the text ("in office four days a week") also make a role hybrid, whatever the label says: the applicant's words are "strictly 5 days" and "FULLY ONSITE"
+_ND = r"(?:one|two|three|four|[1-4])(?:\s*(?:-|\u2013|to|or)\s*(?:two|three|four|[2-4]))?\+?\s*(?:full |set |anchor )?days?"
+_NW = r"\s*(?:/|a\b|per\b|each\b|every\b)\s*week"
+OFFICE_DAYS_TXT = re.compile(r"\b(?:in[- ](?:the |our )?(?:office|person)|on[- ]?site|in the office)\b[^.;!?]{0,40}\b" + _ND + _NW + r"|\b" + _ND + r"(?:" + _NW + r"\b[^.;!?]{0,30}\b(?:in[- ](?:the |our )?(?:\w+ ){0,2}(?:office|person)\b|on[- ]?site\b|from (?:the|our) (?:\w+ ){0,2}office\b)|\s*(?:in|at|from) (?:the |our )?(?:\w+ ){0,3}office\b)", re.I)
 def hybrid_stated(text):
+    if OFFICE_DAYS_TXT.search(text or ""): return True
     return any(not re.search(r"\b(?:not|no|never|non)\b[^.;]{0,30}$|\bnon-$|n't\b[^.;]{0,30}$", text[max(0, m.start() - 45):m.start()], re.I) for m in HYB_STATED_TXT.finditer(text or ""))
 
 def onsite_out(title, loc="", wp="", text="", pay_max=None):

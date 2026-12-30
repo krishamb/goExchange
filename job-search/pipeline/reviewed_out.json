@@ -6837,7 +6837,7 @@
   "company": "eSimplicity",
   "title": "Lead Integration Engineer",
   "why": "federal contractor",
-  "at": "2026-12-28T09:45:29Z"
+  "at": "2026-12-30T03:08:24Z"
  },
  "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751347": {
   "company": "eSimplicity",
@@ -6849,7 +6849,7 @@
   "company": "eSimplicity",
   "title": "Lead Platform Engineer",
   "why": "federal contractor",
-  "at": "2026-12-28T09:45:29Z"
+  "at": "2026-12-30T03:08:24Z"
  },
  "https://apply.workable.com/devpro/j/AB183B53FF": {
   "company": "Dev.Pro",
@@ -14386,5 +14386,11 @@
   "title": "Sr AI Engineer",
   "why": "posted 2026-11-20",
   "at": "2026-12-30T03:00:59Z"
+ },
+ "https://simeio.applytojob.com/apply/m2eVWpPOnH/Lead-Architect-IAM-Cloud-AI": {
+  "company": "Simeio",
+  "title": "Lead Architect - IAM, Cloud & AI",
+  "why": "needs deep identity governance (Saviynt, Entra) and Java Spring Boot",
+  "at": "2026-12-30T03:08:24Z"
  }
 }
