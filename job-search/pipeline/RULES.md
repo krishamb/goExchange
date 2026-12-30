@@ -2833,8 +2833,21 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   LastRound AI, https://datahub.io/lastroundai-hiring-data/lastroundai-hiring-data/ats-directory and its study https://lastroundai.com/blog/salary-transparency-study-2026). It is the source of the Greenhouse leads probed on
   December 12-13 (gh_directory_leads_20261211.json). Today its Ashby and Lever parts were compared with boards.json: 1,046 Ashby boards were not followed (333 are gone, 712 were added to the hourly sweep; none had a fitting
   role this week) and 1,421 Lever boards (read once today, the working ones are added). A look at its newer edition, should one appear, is worth ten minutes a month: `HARVEST_BOARDS=<file> python3 harvest.py <tag> 7 ashby`.
-- 2026-12-30 ~12:50Z: **small boards looked at for the first time.** Used from now on: findweb3.com (`findweb3.py <tag> 7`, crypto / Web3, nine list pages a day; dates are the employers' own; LEAD source: open the employer's posting).
+- 2026-12-30 ~12:30Z: **small boards looked at for the first time.** Used from now on: findweb3.com (`findweb3.py <tag> 7`, crypto / Web3, nine list pages a day; dates are the employers' own; LEAD source: open the employer's posting).
   Closed (in never_hosts.py): bitcoinerjobs.com, skipthedrive.com, powertofly.com, remoters.net (terms), icrunchdata.com (robots.txt), techjobsforgood.com (terms not readable), pompcryptojobs.com and jobs.beincrypto.com (403).
   Not worth it: remote3.co (hidden company names, stale), justremote.co (almost empty), blockace.io, datajobs.com, bitcoinjobs.com (dead), degencryptojobs.com (the same data as This Job Is Yours), myweb3jobs.com (asks for 60 s between
   pages, the same roles as findweb3.com). New York City's open job data (data.cityofnewyork.us, kpav-sd4t) holds the same postings as the City's SmartRecruiters board, which is read already.
 - 2026-12-30: titles with "Consultant" are on the soft list (`*_soft.json`): look at them by hand for architecture / AI roles at consulting firms with New York or San Francisco hybrid or remote work and pay of at least $180K.
+- 2026-12-30 ~12:55Z: **ADP "My Jobs" career sites (myjobs.adp.com/<client>/cx/...) are a new source and can be applied to without a person.** Reader: `adpmy.py <tag> 7` (340 employers in
+  adpmy_clients.json, more are picked up from the other sweeps by themselves; no robots.txt, only ADP's privacy statement; opened in a browser as a visitor sees them, three tabs). The pages show no
+  posting day: numbers (reqId) come from one counter for all employers (adpmy_cal.json), lists are ordered newest posting first, so "in the window" = the number is new or the role stands above a new number.
+  Settle the true day before a role is announced.
+  Applying (page runner repl.py, proven to "Application Submitted!"): posting -> `sdf-button` "Apply" -> e-mail address (`sdf-input#userEmail input`) -> Continue -> 6-digit code by mail (from adp.com, valid 15 min)
+  -> `#accept-button` (the notice only links ADP's privacy statement: read, no arbitration, no text consent) -> checkbox "I agree to the above" -> Next -> contact page (role textbox "Address 1" = city-level line,
+  "^City", "ZIP"; `#field_country` and `#field_state` are sdf-select-simple; the radio pairs for text messages and automated calls stand on "No": leave them) -> source -> resume ("upload Resume" -> "Select a file" with
+  expect_file_chooser -> `#accept-button` = Save; same for the optional second document) -> voluntary page ("Decline to identify" exists for every question) -> preliminary questions that appear one after another -> the last
+  "Next" SUBMITS, there is no review page. sdf-select-simple: click the lower half of its box with the mouse, then the visible `SDF-SELECT-ITEM` (each option exists twice, the light-DOM copy is hidden). The cookie box at
+  the bottom covers lists: close it first. ADP's own openings: https://jobs.adp.com/sitemap.xml (robots.txt allows all; JSON-less pages, day shown as "Date:").
+- Same day: aijobs.ai (list pages open, /job/ closed; the terms page is an unfilled template) is read by `aijobsai.py` as a source of names. Not used: datasciencejobs.com (terms: one copy to look at),
+  jobs.weekday.works (list only after sign-up), underdog.io, substack boards and towardsai (terms / robots.txt), jobtensor.com and jooble.org (403), openjobshq.com (list loads only from its closed /api/),
+  kube.careers and python.org's job feed (nothing that fits).
