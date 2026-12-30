@@ -96,6 +96,7 @@ try:
             if rid0 in dup or u in have or not g.allow(co, ti)[0]: continue
             dup.add(rid0); have.add(u); st["hits"] += 1; HIT.append({"company": co, "title": ti, "place": pl, "url": u, "how": how, "at": round(time.time())}); print(f"  + {how} | {co[:28]} | {ti[:80]} | {pl[:40]} | {u}", flush=True)
         s["ids"] = sorted(set(ids)); s["n"] = len(U)
-        if st["employers"] % 10 == 0: save(); print(f"  ... {st}", flush=True)
+        save()   # after every employer: a stopped run loses nothing
+        if st["employers"] % 10 == 0: print(f"  ... {st}", flush=True)
 except Stop as e: stop = str(e)
 save(); print(f"wdjobs {tag}: {stop} | {st} | not read yet {sum(1 for z in T if not S.get(z[2], {}).get('at'))}")

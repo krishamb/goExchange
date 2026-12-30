@@ -16,6 +16,7 @@ todo = [h for h in H if num(h["url"]) not in have and h["url"] not in raw and g.
 txt = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip(); n = 0; stop = "done"
 PAY = re.compile(r"\$\s?(\d{2,3}(?:,\d{3})+|\d{2,3}[kK])(?:\.\d+)?\s*(?:-|–|—|to|and)\s*\$?\s?(\d{2,3}(?:,\d{3})+|\d{2,3}[kK])")
 print(f"wdsettle {tag}: {len(H)} found, {len(todo)} to read, {min(MAX, len(todo))} now", flush=True)
+if not todo: sys.exit(0)
 for i, h in enumerate(todo[:MAX]):
     if i: time.sleep(GAP)
     if left() > 0: stop = "paused by another tool"; break
