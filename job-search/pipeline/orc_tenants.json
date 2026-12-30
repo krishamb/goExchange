@@ -1162,5 +1162,12 @@
 "fin": false,
 "added": "2026-12-28",
 "skip": "low value: no US technology role seen (2026-12-28)"
+},
+{
+"host": "edwardjones-iaynqy.fa.ocs.oraclecloud.com",
+"site": "CX_1001",
+"company": "Edward Jones",
+"fin": true,
+"added": "2026-12-29"
 }
 ]

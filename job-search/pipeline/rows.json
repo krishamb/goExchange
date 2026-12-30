@@ -83697,5 +83697,17 @@
   "id": "e383919dec08",
   "added": "2026-12-29T21:03:43Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "National Hockey League",
+  "title": "Principal Engineer",
+  "url": "https://careers.nhl.com/us/en/job/633/Principal-Engineer",
+  "apply_url": "https://careers.nhl.com/us/en/job/633/Principal-Engineer",
+  "note": "Posted 2026-12-24 (other); hybrid, New York, NY (Hudson Yards, hybrid work schedule); $200,000 - $225,000. Posted 2026-12-24 (employer page, created date); hands-on AI and data platform lead: agentic workflows, RAG, evaluation, streaming; application system SuccessFactors; asks for a cover letter with salary expectations; Snowflake and Airflow are not on the resume Source: career site gap check 2026-12-29.",
+  "id": "f6b46d3ca3f2",
+  "added": "2026-12-29T23:57:18Z",
+  "sent": []
  }
 ]

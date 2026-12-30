@@ -2699,3 +2699,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 22:50Z: www.efinancialcareers.com answers with a "Human Verification" page since today (after its maintenance): paused 30 days, efc.py stays off, no other route.
   remexec.py also covers the categories executive-nonprofit, -finance, -operations and -healthcare (read once: 1,094 roles, 168 of the week, nothing new); the daily step keeps the
   five technology categories.
+
+- 2026-12-30 00:10Z (own check): **career sites whose page map holds no job pages.** sites.py now counts the job pages in each map ("jobs") and prints the blind
+  spots at the end. Their lists load another way: mcloud.py (shared m-cloud job service, no key: Vanguard, Travelers, Home Depot, Northwell, SCE, Western Union,
+  Stellantis), avature.py (Electronic Arts, MetLife, Siemens, Lenovo: newest job numbers, prints only titles not seen before), oracle.py (+ Edward Jones),
+  e8map.py (+ Liberty Mutual). careers.northwesternmutual.com and careers.regeneron.com show a human check on the job list: leave alone. Short job numbers
+  (/job/633/Title, three digits) count as job pages since today.

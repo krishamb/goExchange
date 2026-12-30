@@ -14140,5 +14140,35 @@
   "title": "Director of Cloud Architecture & Platform Engineering (Remote)",
   "why": "no longer on its own careers page",
   "at": "2026-12-29T22:53Z"
+ },
+ "https://careers.nhl.com/us/en/job/632/Senior-Data-Engineer": {
+  "company": "National Hockey League",
+  "title": "Senior Data Engineer",
+  "why": "$160-180K, rests on expert Snowflake + Airflow/Astronomer (not on the resume); the Principal role there is listed",
+  "at": "2026-12-29T23:57:19Z"
+ },
+ "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Director-Agentic-Data-Solutions/216932": {
+  "company": "Electronic Arts",
+  "title": "Technical Director - Agentic Data Solutions",
+  "why": "posted 2026-12-07 (employer feed); needs hands-on game or game-engine development",
+  "at": "2026-12-29T23:57:19Z"
+ },
+ "https://jobs.ea.com/en_US/careers/JobDetail/Senior-Software-Engineer-Agentic-Data-Solutions/216877": {
+  "company": "Electronic Arts",
+  "title": "Senior Software Engineer - Agentic Data Solutions",
+  "why": "posted 2026-12-03 (employer feed); needs game-engine fluency",
+  "at": "2026-12-29T23:57:19Z"
+ },
+ "https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Director-Social/216975": {
+  "company": "Electronic Arts",
+  "title": "Principal Technical Director - Social",
+  "why": "older than 7 days by the employer feed (number between 216962 = Dec 8 and later)",
+  "at": "2026-12-29T23:57:19Z"
+ },
+ "https://jobs.ashbyhq.com/sieve/80a46099-0d60-4d55-b799-6f64508a553f": {
+  "company": "Sieve",
+  "title": "Forward Deployed Engineer, Product",
+  "why": "all roles there: five days a week in the San Francisco office",
+  "at": "2026-12-30T00:06:04Z"
  }
 }

@@ -6,7 +6,7 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798576454.4104276
+  "at_ts": 1798587581.863409
  },
  "myworkdayjobs.com": {
   "until": 1798549904.6060944,
@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798587344.175344,
+  "until": 1798591138.5271106,
   "code": 429,
-  "at": "2026-12-29T22:35:44Z",
+  "at": "2026-12-29T23:38:58Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 e28efd1a65ea5d8d42e5dac75c735524.cloudfront.net (CloudFront)",
+   "via": "1.1 104f7d1a12d40915c0e67c1bf2d1de4a.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -1720,9 +1720,9 @@
   "note": "yc lane 20261218d: 429 on https://dripos.com/careers (one-hour pause)"
  },
  "jobs.globalpayments.com": {
-  "until": 1798574663.8814886,
+  "until": 1798591233.2582283,
   "code": 403,
-  "at": "2026-12-29T19:04:23Z",
+  "at": "2026-12-29T23:40:33Z",
   "note": "sites.py"
  },
  "www.citadelsecurities.com": {
@@ -5327,9 +5327,9 @@
   "note": "sites.py"
  },
  "careers.tripadvisor.com": {
-  "until": 1798495257.3477812,
+  "until": 1798591231.5711155,
   "code": 429,
-  "at": "2026-12-28T21:00:57Z",
+  "at": "2026-12-29T23:40:31Z",
   "note": "sites.py"
  },
  "careers.lyten.com": {

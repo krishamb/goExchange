@@ -301,5 +301,11 @@
   "host": "jobs.whirlpool.com",
   "domain": "whirlpool.com",
   "company": "Whirlpool"
+ },
+ {
+  "host": "searchjobs.libertymutualgroup.com",
+  "domain": "libertymutual.com",
+  "company": "Liberty Mutual",
+  "added": "2026-12-29"
  }
 ]

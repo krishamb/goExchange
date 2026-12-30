@@ -87,7 +87,7 @@ def parts(u):
         if len(r) == 2 and re.fullmatch(r"\d{6,}", r[1]):                                                                          # SuccessFactors: /job/<Place-Title-ST-ZIP>/<id>/ (some sites cut the state to four letters: "Cali", "Texa")
             t = r[0]; us = bool(re.search(rf"-({ST2}|{ST4}|New)(-\d{{5}}(-\d{{4}})?)?$", t)) or (None if re.search(r"(?i)remote|virtual|home", t) or not re.search(r"-(\d{2}|[A-Z]{1,4}|[A-Z][a-z]{2,3})-([0-9A-Z]{3,7}(-[0-9A-Z]{3})?)$|-\d{4,6}$", t) else False)
             return t.replace("-", " "), "", us
-        if len(r) >= 2 and len(r[0]) > 3: return r[1].replace("-", " "), "", None                                                    # Phenom: /us/en/job/<id>/<Title>
+        if len(r) >= 2 and (len(r[0]) > 3 or r[0].isdigit()): return r[1].replace("-", " "), "", None                                                    # Phenom: /us/en/job/<id>/<Title>
     return None
 def ago(t):
     """'Posted 3 days ago' / 'Posted today' in the page's text -> that day (0 when absent)"""
@@ -155,7 +155,7 @@ def eff(ts, u):
     if a and ts and a + 1.5 * 86400 < ts: return a
     return b if b and ts and b + 10 * 86400 < ts else ts
 def site(h):
-    st = {"map": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
+    st = {"map": 0, "jobs": 0, "titles": 0, "opened": 0, "old": 0, "undated": 0, "kept": 0}; B = json.load(open(BLK)); why = "ok"
     if time.time() < float((B.get(h) or {}).get("until", 0) or 0): return h, st, "paused"
     try:
         rb = get(f"https://{h}/robots.txt", h) or ""; R = urllib.robotparser.RobotFileParser(); R.parse([l for l in rb.splitlines()]); ok = lambda u: R.can_fetch("ClaudeBot", u) and R.can_fetch("*", u) if rb else True
@@ -170,6 +170,7 @@ def site(h):
         L = []; NT = []; st["map"] = len(urls)
         for u in urls:
             f = FEED.get(h, {}).get(u); k = (f[0], f[1], True) if f else parts(u)
+            st["jobs"] += bool(k)   # 2026-12-29: a site with a map but 0 job pages is a silent gap (its list is loaded another way)
             if not k or u in raw or (u in seen and seen[u] < CUT) or (u in seen and seen[u] == 0): continue
             t, pl, us = k
             if t == "?":                                                                                                              # the address carries no title: opened only where the site has few such jobs
@@ -197,14 +198,15 @@ def site(h):
     except Stop as e: why = str(e)
     except Exception as e: why = f"error {type(e).__name__}: {str(e)[:80]}"
     OPEN.pop(h, None); save(); return h, st, why
-OPEN = {}
+OPEN = {}; BLIND = []
 HP = f"{OUTD}/sites_hosts_read.json"; HREAD = json.load(open(HP)) if os.path.exists(HP) else {}; HNEW = {}   # host -> [start of its last complete read, mode]
 def beat():
     while True: time.sleep(60); print(f"  ... {time.strftime('%H:%M:%SZ', time.gmtime())} {len(raw)} postings kept | reading: " + ", ".join(f"{h} {a}/{b}" for h, (a, b) in sorted(OPEN.items(), key=lambda t: -t[1][1])[:9]), flush=True); save()
 threading.Thread(target=beat, daemon=True).start()
 with cf.ThreadPoolExecutor(int(os.environ.get('SITES_PAR') or 40)) as ex:
     for f in cf.as_completed([ex.submit(site, h) for h in HOSTS]):
-        h, st, why = f.result(); print(f"{time.strftime('%H:%M:%SZ', time.gmtime())} {h}: {why} | {st}", flush=True)
+        h, st, why = f.result(); print(f"{time.strftime('%H:%M:%SZ', time.gmtime())} {h}: {why} | {st}", flush=True); BLIND += [h] if why == "ok" and not st["jobs"] else []
+print(f"sites whose map holds no job pages ({len(BLIND)}; their lists load another way, see mcloud.py, avature.py, oracle.py, e8map.py): " + " ".join(sorted(BLIND)))
 W = r"(?i)(?:posted (?:date|on)|date posted|posting date|opening date)\s*:?\s*(\d{4}-\d\d-\d\d|[A-Z][a-z]+ \d{1,2},? \d{4}|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}-[A-Z][a-z]{2}-\d{4})"
 for u, x in raw.items():   # a first-posted date written in the text wins over the page's own (refreshed) date
     m = re.search(W, x["jd"]); t = when(m.group(1).replace("-", " ") if re.match(r"\d{1,2}-", m.group(1)) else m.group(1)) if m else 0; x["ts"] = min(eff(x["ts"], u), t or 9e9); seen[u] = x["ts"]
