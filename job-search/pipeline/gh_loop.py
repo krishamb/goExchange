@@ -31,6 +31,6 @@ for c in "abcdefghijklmnopqrstuvwxyz":
     print(f"{hm(t0)} {tag}: {n} boards, {posts} postings" + (f", refused {hm()}, next try {hm(until())}" if refused else ""), flush=True)
     if posts and os.path.exists(f"{OUTD}/{tag}.json"):
         for l in (sh([sys.executable, "newkept.py", f"{OUTD}/{tag}.json"]) + (sh([sys.executable, "softnew.py", f"{OUTD}/{tag}_soft.json"]) if os.path.exists(f"{OUTD}/{tag}_soft.json") else "")).splitlines():
-            if "NEW" in l or l.startswith("soft 1"): print("   ", l[:260], flush=True)
+            if "NEW |" in l or (l.startswith("soft ") and not l.startswith("soft titles")): print("   ", l[:260], flush=True)
     elif posts: print("    SCREEN FAILED:", o[-300:].replace("\n", " "), flush=True)
 print(f"gh_loop {pre}: {total[0]} boards, {total[1]} postings, ended {hm()}")
