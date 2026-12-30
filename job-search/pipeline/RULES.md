@@ -2773,3 +2773,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~06:58Z Wellfound runner (filler 2026.12.30.4): nobody reads a title before this run sends, so its title filter is stricter than the sweeps': ROLE_OK (a real engineering / product /
   technology role in the title), NEAR_MISS (assistants, art directors, editors, annotators, games, vehicles, interim ... out), titles without a level only with senior pay ($180K Bay, $200K elsewhere).
   Check with `python3 $SC/filler/wf_titles.py <user.js> <list.json>` and `wf_mock.py`.
+- 2026-12-30 ~07:05Z titles: harvest.py ENG / LEVEL now know the short forms "EVP", "CPTO", "CDAO" and "founding / principal / lead / senior / staff / group PM" (no such posting was missed in the week's
+  sweeps; startups on Wellfound use them more). The filler (2026.12.30.5) knows them too, so a list made earlier still works. "CPO" alone stays out of the Wellfound run (often Chief People Officer).
