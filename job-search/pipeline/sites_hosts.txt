@@ -336,7 +336,7 @@ careers.ancestry.com
 careers.clinisys.com
 jobs.nytimes.com
 careers.nintendo.com
-careers.werner.com
+#no (robots.txt closed to Claude 2026-12-30) careers.werner.com
 careers.newrez.com
 careers.capital.com
 jobs.churchdwight.com

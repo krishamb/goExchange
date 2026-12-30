@@ -2723,3 +2723,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   policy read first (no arbitration), password kept in the private site_accounts.json. avature.py reads such portals daily (KPMG US, Koch, UCSF, Slalom and others added); portals show
   5 to 20 jobs a page whatever is asked, so the offset goes by what came. KPMG US: job pages carry the true datePosted; numbers 140675-140835 = Dec 22-24.
 - A Greenhouse form that ends on /confirmation with a CloudFront error page may still have gone through: look for the confirmation mail before anything else, never press Submit twice.
+- 2026-12-30 ~03:25Z: jobs.lever.co's robots.txt closes the site to ClaudeBot, Claude-Web and anthropic-ai (its content signals: search yes, ai-train no). Never open its pages from here
+  (postings, /apply pages); api.lever.co, api.eu.lever.co and jobs.eu.lever.co stay open (1 s) and are all the readers use. The applicant's own browser with the form filler is not affected.
+  aifunding.me and careers.werner.com are closed to Claude as well: not read any more. New: robotwatch.py asks every source for robots.txt once a week (Mondays in run_daily.sh) and
+  prints sites that closed themselves to Claude's names and every change of rules.
+- Consider-hosted portfolio boards can be told without opening them: their name resolves to boards.consider.com (K1, Radian Capital, Norwest: never read). LLR Partners and Elsewhere
+  Partners (Getro) are in getro_boards_extra.json. Of 57 private-equity firms' own home pages only nine link to a portfolio job board.
+- New York on-site rule: one to four office days a week named in the text make a role hybrid even under an "OnSite" label (gates.OFFICE_DAYS_TXT); five days or no number stay as before.
