@@ -38,6 +38,7 @@ run own  python3 owntitles.py $T 6 &
 run re   python3 remexec.py $T 7 &
 run mc   GATES_NO_CAP=1 python3 mcloud.py $T 7 &      # Home Depot, Northwell ... (own career sites that load their list from the m-cloud service)
 [ "$(date -u +%u)" = 1 ] && run rw   python3 robotwatch.py &       # Mondays: has a source closed itself to Claude in robots.txt?
+[ "$(date -u +%u)" = 1 ] && run sn   GATES_NO_CAP=1 python3 slugnames.py &   # Mondays: applications logged under an Ashby board name get the company's real name (private link file)
 run av   python3 avature.py 2 &       # Avature career portals (Two Sigma, Electronic Arts, MetLife, Slalom ...): new technology titles
 run sf   python3 searchfirms.py &     # executive-search firms' public lists
 wait

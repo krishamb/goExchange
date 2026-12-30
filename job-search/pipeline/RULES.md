@@ -2800,3 +2800,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   terms by hand. In the week from Dec 23 about 21 of 106 applied roles had been found first on one of the closed sites.
 - 2026-12-30 ~07:35Z Wellfound run (filler 2026.12.30.7): Wellfound's help pages count applying to many jobs without checking the fit as spam (a warning, then limits or a ban). The run now shows the
   collected roles as a list with checkboxes (15 ticked, leadership first; setting "Roles ticked for you per run") and sends only what is ticked. Do not remove this step or raise the default.
+- 2026-12-30 ~07:50Z board names in the applications log: about 270 entries carry an Ashby / Lever / Greenhouse board name (like "acmehq") instead of the company's name, so the
+  two-per-company check could miss them under the real name. `pipeline/slugnames.py` reads the real name from the title of the public Ashby board page (one request a second, only names not
+  looked up before) and links both in the private alias file; it runs on Mondays. Two entries that may be the same company are only printed. Before naming a role by its board, check both names.
