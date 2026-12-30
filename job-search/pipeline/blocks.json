@@ -1,6 +1,6 @@
 {
  "gh_last": {
-  "t": 1798603584.3331513
+  "t": 1798625380.6306083
  },
  "remotive.com_last": {
   "at_ts": 1798511703.6546426
@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798624041.9695077,
+  "until": 1798628980.5755002,
   "code": 429,
-  "at": "2026-12-30T08:47:21Z",
+  "at": "2026-12-30T10:09:40Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 cc3522fd2b0d65e9c815316c5f73687e.cloudfront.net (CloudFront)",
+   "via": "1.1 8f93724ef811f7a9166a2e9c2ee9d444.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -1650,9 +1650,9 @@
  },
  "gh_next": {
   "i": 1139,
-  "read": 5,
-  "of": 2226,
-  "at": "2026-12-30T04:06:24Z"
+  "read": 2,
+  "of": 2245,
+  "at": "2026-12-30T10:09:40Z"
  },
  "vizient.wd1.myworkdayjobs.com": {
   "until": 1797550384.8228357,
@@ -1822,10 +1822,10 @@
   "note": "refused the leadership lane 20261219g (probe_ph.py)"
  },
  "gh_pri_next": {
-  "i": 74,
-  "read": 5,
+  "i": 76,
+  "read": 2,
   "of": 149,
-  "at": "2026-12-30T04:06:24Z"
+  "at": "2026-12-30T10:09:40Z"
  },
  "app.jobvite.com": {
   "until": 1798480129.247241,
