@@ -2917,3 +2917,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   after a refusal, then 10, 20, 40, 60 while rounds get fewer than 5 boards. Reason: 22 rounds from Dec 28 to 30 got 0 to 132 boards and the length of the wait before them made no difference (3 boards after five
   hours, 132 after one hour): the allowance is shared with other readers. Start it as a tracked command (it ends by itself); results and new roles are in harvest/gh_loop_<prefix>.console. gh_round.sh stays for
   a single round.
+- 2026-12-30 16:20Z **Steps after an application (new daily mail check):** some employers only consider an application after one more step (identity check, short survey, "10-second check"); their mails arrive as ordinary
+  updates and were overlooked. Once a day search Gmail: `newer_than:3d (subject:"action required" OR subject:"action requested" OR subject:assessment OR subject:"complete your application" OR "verify your application" OR
+  "identity verification" OR cultureindex OR "predictive index" OR hirevue OR codility OR hackerrank OR withpersona OR "ai interviewer") -subject:"security code" -subject:"confirm your identity"` (view SUMMARY, at most 15).
+  Only the applicant may do these steps: tell them the company, the role, the mail's date and subject, and whether the job is still open. Tax-credit (WOTC) and equal-opportunity surveys are voluntary: ignore them.
+  This connector does not honour `category:primary`; use `-category:updates -category:promotions -category:social -category:forums` for mails written by people.
