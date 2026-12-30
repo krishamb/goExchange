@@ -17,6 +17,7 @@ def titles(t):
     L = [re.sub(r"\s+", " ", x).strip() for x in t.split("\n")]; L = [x for x in L if x]; out = {}
     for i, x in enumerate(L):
         x = re.split(r"\s[|·•→]\s|\s{2,}", x)[0].strip(" →»›+-")
+        x = re.sub(r"(?i)\s*(learn more|apply( now| here)?|view( job| role| details)?|read more)$", "", x); x = re.sub(r"(?<=[a-z)\]])(Remote|Hybrid|On-?site)\b.*$", "", x).strip(" -–")   # place glued to the title ("…(Customer Facing)Remote - USALearn more")
         if 6 < len(x) < 95 and ENG.search(x) and LEVEL.search(x) and not NO.search(x) and not PEOPLE.search(x): out.setdefault(key(x), [x, " / ".join(L[i + 1:i + 4])[:140]])
     return out
 async def one(b, c):

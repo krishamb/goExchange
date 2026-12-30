@@ -852,7 +852,7 @@
 "ats": "teamtailor",
 "site": "jobs.crimsoneducation.org",
 "company": "Crimson Education",
-"us_jobs": 32,
+"us_jobs": 31,
 "robots_at": "2026-12-28"
 },
 {
@@ -881,7 +881,7 @@
 "ats": "teamtailor",
 "site": "empower.na.teamtailor.com",
 "company": "Empower",
-"us_jobs": 21,
+"us_jobs": 22,
 "robots_at": "2026-12-28"
 },
 {
@@ -2556,5 +2556,12 @@
 "company": "Zignal Labs",
 "us_jobs": 0,
 "robots_at": "2026-12-28"
+},
+{
+"ats": "teamtailor",
+"site": "careers.linuxfoundation.org",
+"company": "Linux Foundation",
+"us_jobs": 1,
+"robots_at": "2026-12-30"
 }
 ]

@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798591138.5271106,
+  "until": 1798594966.5401125,
   "code": 429,
-  "at": "2026-12-29T23:38:58Z",
+  "at": "2026-12-30T00:42:46Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 104f7d1a12d40915c0e67c1bf2d1de4a.cloudfront.net (CloudFront)",
+   "via": "1.1 8f93724ef811f7a9166a2e9c2ee9d444.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -1857,9 +1857,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798563543.0027883,
+  "until": 1798595435.220081,
   "code": 429,
-  "at": "2026-12-29T15:59:03Z"
+  "at": "2026-12-30T00:50:35Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -5560,5 +5560,16 @@
   "code": 403,
   "at": "2026-12-30T00:09:37Z",
   "note": "Cloudflare block page on /search/ pages: do not read; the list page diversifiedsearchgroup.com/active-searches/ is open"
+ },
+ "basispathinc.recruitee.com": {
+  "until": 1798595219.2025325,
+  "code": 429,
+  "at": "2026-12-30T00:46:59Z",
+  "note": "ttrec.py: refused, one-hour pause"
+ },
+ "careers.kula.ai": {
+  "until": 1798596218.4830554,
+  "code": 503,
+  "at": "2026-12-30T01:03:38Z"
  }
 }
