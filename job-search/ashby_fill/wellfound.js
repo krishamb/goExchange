@@ -114,7 +114,8 @@ function gate(company, title, slug) {   // '' = allowed, else the reason (gates.
 }
 // 2026-12-30: nobody looks a title over before this run sends, so it needs a real engineering / product / technology role in it, and near misses the sweeps leave to a person are out
 const ROLE_OK = new RegExp(['\\b(?:engineers?|engineering|developers?|architects?|architecture|programmer|cto|mts|software|technologist)\\b', '\\bchief (?:technology|product|ai|data|information|digital|innovation|technical|architect)\\b',
-  '\\b(?:technical staff|tech(?:nical|nology)? lead(?:er)?)\\b', '\\bproduct (?:manager|lead|leader|director|owner|management)\\b',
+  '\\b(?:technical staff|tech(?:nical|nology)? lead(?:er)?)\\b', '\\b(?:cio|cpto|cdao|caio)\\b', '\\b(?:founding|principal|lead|senior|sr\\.?|staff|group|technical|ai) pms?\\b', '\\bteam lead\\b[ ,(-]*(?:platform|engineering|software|data|ai|back-?end|infrastructure)\\b',
+  '(?:c\\+\\+|\\bback-?end|\\bfull-?stack|\\bapi|\\bdata|\\bsoftware|\\binfrastructure|\\bprotocol|\\bpayments|\\bcloud) (?:team )?lead\\b', '\\bproduct (?:manager|lead|leader|director|owner|management)\\b',
   '\\b(?:head|vp|svp|evp|vice president|director)\\b[ ,]*(?:of )?(?:the )?(?:global |applied |enterprise )?(?:software|product|technology|platforms?|infrastructure|data|ai|artificial intelligence|gen ?ai|generative ai|agentic|ml|machine learning|web3|blockchain|crypto|digital assets?|cloud)\\b',
   '^(?:senior |sr\\.? |group )?(?:manager|lead)\\b[ ,]*(?:of )?(?:software|product|technology|platforms?|infrastructure|data|ai|ml|machine learning|web3|blockchain|crypto)\\b',
   '\\b(?:ai|ml|gen ?ai|machine learning|platform|blockchain|web3|crypto) (?:lead|leader|director|head)\\b'].join('|'), 'i');
@@ -123,7 +124,9 @@ function payTop(x) {   // the upper figure of "$150k – $200k"
   const m = String(x || '').match(/\$\s?([\d.,]+)\s?([kKmM])?\s*(?:to|[^\w\s$]{1,4})\s*\$?\s?([\d.,]+)\s?([kKmM])?(?!\s*%)/); if (!m) return 0;
   const u = m[4] || m[2] || ''; return parseFloat(m[3].replace(/,/g, '')) * (/k/i.test(u) ? 1e3 : /m/i.test(u) ? 1e6 : 1);
 }
-const noLevel = t => !RX.LEVEL.test(t) && !(RX.AI_TITLE && RX.AI_TITLE.test(t));
+const SHORT = /\b(?:cpto|cdao|caio)\b|\b(?:founding|principal|lead|senior|sr\.?|staff|group) pms?\b/i;   // short forms that lists made before 2026-12-30 07:05Z don't know yet
+const isLead = t => RX.LEAD.test(t) || /\b(?:evp|cpto|cdao|caio|cio)\b/i.test(t);
+const noLevel = t => !RX.LEVEL.test(t) && !/\b(?:evp|cpto|cdao)\b/i.test(t) && !(RX.AI_TITLE && RX.AI_TITLE.test(t));
 const payForNoLevel = (pay, where) => pay >= (RX.BAY.test(where || '') ? 180000 : 200000);   // a title without a level counts only with senior pay
 function titleWhy(t, row) {
   const c = cfg();
@@ -132,12 +135,12 @@ function titleWhy(t, row) {
   if (RX.NO.test(dsLead ? t.replace(/\bdata scien\w*/ig, 'data') : t) || NEAR_MISS.test(t) || (!dsLead && /\bdata scien/i.test(t))) return 'excluded role (title)';
   if (/\b(junior|jr|new grad\w*|graduate|entry[- ]level|intern(ship)?|apprentice\w*|associate (?:software|product|engineer|data)|trainee|co-?founder|fractional|part[- ]time|temporary|freelance)\b|(?<!smart )\bcontract(or)?\b/i.test(t)) return 'excluded role (title)';
   if ((RX.LV_CS && RX.LV_CS.test(t)) || (RX.LV_CI && RX.LV_CI.test(t))) return 'a level I to IV title';
-  if (!RX.ENG.test(t) || !ROLE_OK.test(t)) return 'not an engineering / technology title';
-  if (c.lead) return RX.LEAD.test(t) ? '' : 'not a CTO / Chief Architect / Head / VP / Director title';
+  if (!(RX.ENG.test(t) || SHORT.test(t)) || !ROLE_OK.test(t)) return 'not an engineering / technology title';
+  if (c.lead) return isLead(t) ? '' : 'not a CTO / Chief Architect / Head / VP / Director title';
   if (noLevel(t) && !(row !== undefined && payForNoLevel(payTop(row), row))) return 'no level in the title and no senior pay shown';
   return '';
 }
-const rank = t => noLevel(t) ? 4 : RX.LEAD.test(t) ? 0 : /\b(architect|principal|distinguished|staff|fellow)\b/i.test(t) ? 1 : /\bproduct\b/i.test(t) ? 2 : 3;   // leadership first
+const rank = t => noLevel(t) ? 4 : isLead(t) ? 0 : /\b(architect|principal|distinguished|staff|fellow)\b/i.test(t) ? 1 : /\bproduct\b/i.test(t) ? 2 : 3;   // leadership first
 
 // ---------------- posting date: the last 7 days only, a re-posted job is an old one (applicant 2026-12-19: "Only Jobs that are 7 days old") ----------------
 const AGO = /\b(re-?)?posted\b\s*:?\s*(?:(today|just now|moments ago|yesterday)|(?:about |over |more than )?(an?|\d+)\+?\s*(min(?:ute)?|hour|day|week|month|year)s?\s*ago|(?:on )?((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(?:,? \d{4})?))/i;
