@@ -8,9 +8,10 @@
  * - v.12: a run page can carry per-job answers written ahead of time for each posting (item.a, keyed by Ashby's field
  *   path); they are tried first, the rules are the fallback, and the run log says why any question stayed unanswered.
  * - Fill mode: fills and stops; the applicant reviews and clicks Submit.
- * - Batch mode (userscript only): the applicant confirms a category once; each form is submitted only when every
- *   required question was answered by the rules and no captcha challenge is shown. Anything else is left for the
- *   applicant. A spam rejection is recorded and never retried; two in a row stop the batch.
+ * - Batch mode (userscript only): the applicant confirms the list once. Ashby (since 2026-12-30): each form is filled and saved,
+ *   the applicant reads it over and presses Submit Application, and the next job opens once Ashby has accepted it. Lever: a form
+ *   is submitted only when every required question was answered by the rules and no captcha challenge is shown. Anything else is
+ *   left for the applicant. A spam rejection is recorded and never retried; two in a row stop the batch.
  * - v.21: every other ATS (SmartRecruiters, iCIMS, Workable, BambooHR, Greenhouse, Jobvite, Oracle ...) is filled by generic.js
  *   (AKF_GENERIC, called at the end of this file with these helpers): fill only, the applicant reviews and submits.
  * Requires AKF_RULES (rules.js). Optional: GM_getValue/GM_setValue (Tampermonkey), window.__AKF (bookmarklet setup). */
@@ -21,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-30.7';
+const VERSION = '2026-12-30.8';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -859,6 +860,32 @@ async function fillForm(opts = {}) {
 const OK_RX = /thank you for (applying|your application|submitting|your interest)|thanks for applying|application (has been |was |is )?(successfully )?(submitted|received|sent|complete)|we('ve| have) received your application|successfully submitted|you're all set/i;
 const onThanks = () => SITE === 'lever' && /\/thanks\/?$/.test(location.pathname);
 const SPAM_RX = /submission (is )?(currently )?unavailable|unable to submit|possible spam|flagged as (possible )?spam|pause (your )?(browser extensions|ad ?blockers)|different (network )?connection|unusual activity|could not verify|verify (that )?you are (a )?human/i;
+// 2026-12-30: Ashby says in a box of its own what became of an application: accepted (an employer can write its own words there,
+// "Your application is in!"), failed ("We couldn't submit your application": its spam check, or an error) or blocked (the
+// employer's application limit, which may well begin "Thank you for your interest"). The box decides, never words that any of the
+// three may contain. While the form still stands there, nothing was accepted.
+const CAPTCHA_FAIL_RX = /problem verifying this submission with captcha/i, UPDATING_RX = /we're updating your (?:application|forms?)\b[\s\S]{0,60}?try again/i;
+function ashbyBox() {
+  if (SITE !== 'ashby') return null;
+  const box = k => [...document.querySelectorAll('.ashby-application-form-' + k + '-container')].find(e => visible(e) && clean(e.innerText));
+  const say = e => clean(e.innerText).replace(/^success\s+/i, '').split(/\s*try these steps/i)[0].slice(0, 220);
+  let e;
+  if ((e = box('blocked-application'))) return { status: 'limit', why: say(e) };
+  if ((e = box('failure'))) return { status: /flagged|spam|try these steps|captcha/i.test(e.innerText) ? 'blocked' : 'refused', why: say(e) };
+  if ((e = box('success'))) return { status: 'submitted', why: say(e) };
+  return null;
+}
+const okWords = () => ((document.body.innerText || '').match(new RegExp(OK_RX.source, 'gi')) || []).map(x => x.toLowerCase());
+const pageBefore = () => ({ ok: new Set(okWords()), spam: SPAM_RX.test(document.body.innerText || '') });
+function resultNow(before) {   // -> what the page says about the submission by now; null while it says nothing (before: pageBefore() taken ahead of the click)
+  const b = ashbyBox(); if (b) return b;
+  const body = document.body.innerText || '';
+  if (SITE === 'ashby' && CAPTCHA_FAIL_RX.test(body)) return { status: 'blocked', why: 'Ashby could not run its CAPTCHA check: pause the ad blocker / privacy extensions for jobs.ashbyhq.com' };
+  if (onThanks()) return { status: 'submitted', why: 'thank-you page' };
+  if (SITE !== 'ashby' || !entries().length) { const w = okWords().find(x => !before.ok.has(x)); if (w) return { status: 'submitted', why: w }; }
+  if (!before.spam && SPAM_RX.test(body)) return { status: 'blocked', why: (body.match(SPAM_RX) || [''])[0] };
+  return null;
+}
 function captchaChallenge() {
   return [...document.querySelectorAll('iframe[src*="recaptcha"][src*="bframe"], iframe[src*="hcaptcha"], iframe[title*="challenge" i]')].some(f => { const r = f.getBoundingClientRect(); return r.width > 50 && r.height > 50 && getComputedStyle(f).visibility !== 'hidden'; });
 }
@@ -922,22 +949,17 @@ async function submitForm() {
   if (!btn) return { status: 'error', why: 'no Submit button on the form' };
   const rep2 = { filled: [], ask: [], tech: [], options: {}, missing: [], notes: [], office: [], human: [] };
   const notSaved = await ensureSaved(rep2);
-  const before = document.body.innerText || '';
-  const OKG = new RegExp(OK_RX.source, 'gi');
-  const okBefore = new Set((before.match(OKG) || []).map(x => x.toLowerCase()));
-  const spamBefore = SPAM_RX.test(before);
+  const before = pageBefore();
   btn.scrollIntoView({ block: 'center' }); await sleep(400);
   STEP = 'clicked Submit, waiting for the confirmation';
   btn.click();
-  let t0 = Date.now(), errSince = 0, retried = false;
+  let t0 = Date.now(), errSince = 0, retried = false, again = 0;
   while (Date.now() - t0 < 90000) {   // never leave before Ashby answers: the confirmation, a block, a captcha, or real field errors
     await sleep(700); progress();
     const secs = Math.round((Date.now() - t0) / 1000);
     status(`Submitted the form - waiting for the confirmation... ${secs} s`);
-    const body = document.body.innerText || '';
-    const fresh = (body.match(OKG) || []).filter(x => !okBefore.has(x.toLowerCase()));
-    if (fresh.length) return { status: 'submitted', why: fresh[0], confirmSecs: secs };
-    if (!spamBefore && SPAM_RX.test(body)) return { status: 'blocked', why: (body.match(SPAM_RX) || [''])[0], confirmSecs: secs };
+    const r = resultNow(before); if (r) return Object.assign({ confirmSecs: secs }, r);
+    if (SITE === 'ashby' && again < 5 && Date.now() - t0 > 5000 * (again + 1) && UPDATING_RX.test(document.body.innerText || '')) { again++; btn.click(); continue; }   // Ashby was still uploading: it asks to press Submit again
     if (captchaChallenge()) return { status: 'captcha', why: 'a captcha challenge appeared', confirmSecs: secs };
     const busy = !document.contains(btn) || btn.disabled || btn.getAttribute('aria-busy') === 'true' || /submitting|loading|sending/i.test((btn.innerText || '') + ' ' + (btn.className || ''));
     const bad = entries().filter(e => [...e.querySelectorAll('[class*="error" i], [aria-invalid="true"]')].some(x => visible(x) && (x.getAttribute('aria-invalid') === 'true' || clean(x.innerText))));
@@ -1089,13 +1111,35 @@ function logSaid(rep, item) {
   } catch (x) {}
 }
 function logRun(e) { try { const L = S.get(LOG_KEY, []) || []; L.push(Object.assign({ at: new Date().toISOString() }, e)); if (L.length > 4000) L.splice(0, L.length - 4000); S.set(LOG_KEY, L); } catch (x) {} }
-const LOG_LABEL = { submitted: 'SUBMITTED (confirmation seen)', unconfirmed: 'CLICKED SUBMIT - NO CONFIRMATION', needs: 'NOT SUBMITTED - needs an answer', blocked: 'BLOCKED by Ashby (spam / unavailable)', captcha: 'CAPTCHA - not submitted', closed: 'CLOSED / no form', skipped: 'SKIPPED - already submitted earlier', stuck: 'STUCK - moved on', error: 'ERROR', unknown: 'UNKNOWN' };
+const LOG_LABEL = { submitted: 'SUBMITTED (confirmation seen)', unconfirmed: 'CLICKED SUBMIT - NO CONFIRMATION', needs: 'NOT SUBMITTED - needs an answer', blocked: 'BLOCKED by Ashby (spam / unavailable)', refused: 'REFUSED by the page (error)', limit: "NOT ACCEPTED - the employer's application limit", captcha: 'CAPTCHA - not submitted', closed: 'CLOSED / no form', skipped: 'SKIPPED - already submitted earlier', stuck: 'STUCK - moved on', error: 'ERROR', unknown: 'UNKNOWN' };
 function logCSV() {
   const L = S.get(LOG_KEY, []) || []; const cols = ['at', 'run', 'n', 'company', 'title', 'result', 'detail', 'answered', 'fill_s', 'confirm_s', 'url'];
   const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
   const A = (S.get(SAID_KEY, []) || []).map(e => ({ at: e.at, company: e.c, title: e.t, url: e.u, result: 'WRITTEN ANSWERS', detail: e.a.map(([x, y]) => `Q: ${x} | A: ${y}`).join(' || ') }));
   return [cols.join(',')].concat(L.concat(A).map(e => cols.map(c => q(e[c])).join(','))).join('\n');
 }
+function resultsText() {   // 2026-12-30: what became of every application sent from this browser, short enough to paste into a chat (no contact data)
+  const L = S.get(LOG_KEY, []) || [], site = u => /lever\.co/.test(u || '') ? 'Lever' : /ashbyhq\.com/.test(u || '') ? 'Ashby' : 'other site', day = {}, why = {};
+  const plain = x => clean(String(x == null ? '' : x)).replace(/[\w.+-]+@[\w.-]+/g, '<email>');
+  for (const e of L) {
+    const k = String(e.at || '').slice(0, 10) + ' ' + site(e.url), d = day[k] = day[k] || {}; d[e.result] = (d[e.result] || 0) + 1;
+    if (e.detail && !/^NOT SUBMITTED/.test(e.result || '')) { const w = `${site(e.url)}, ${e.result}: ${plain(e.detail).slice(0, 110)}`; why[w] = (why[w] || 0) + 1; }
+  }
+  const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+  return [`Application results in this browser (filler ${VERSION}, ${L.length} entries${L.length ? ', first ' + String(L[0].at || '').slice(0, 10) : ''})`]
+    .concat(Object.keys(day).sort().map(k => `${k}: ` + top(day[k]).map(([r, n]) => `${n} ${r}`).join(' | ')))
+    .concat(['', 'What the pages said, most frequent first:']).concat(top(why).slice(0, 25).map(([w, n]) => `${n}x ${w}`))
+    .concat(['', 'Newest 40 jobs:']).concat(L.slice(-40).map(e => `${String(e.at || '').slice(5, 16)} ${plain(e.company)} - ${plain(e.title).slice(0, 50)}: ${e.result}${e.detail ? ' (' + plain(e.detail).slice(0, 70) + ')' : ''}`))
+    .concat(['', 'Every job since November, by result (first 8 characters of its id):']).concat(Object.entries(L.filter(e => String(e.at || '') >= '2026-11').reduce((o, e) => { const m = String(e.url || '').match(/\/([0-9a-f]{8})-[0-9a-f-]{27}/i); if (m) (o[e.result] = o[e.result] || new Set()).add(m[1].toLowerCase()); return o; }, {})).map(([r, x]) => `${r}: ${[...x].join(' ')}`)).join('\n');
+}
+async function copyResults() {
+  const t = resultsText();
+  try { await navigator.clipboard.writeText(t); status('Results copied. Paste them into the chat with Claude.'); }
+  catch (e) {   // the browser refused the clipboard: show them, selected, to copy by hand
+    const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'width:100%;height:140px;color:#0f172a;font-size:11px'; status('Press Ctrl+C to copy the results, then paste them into the chat with Claude:'); ui().querySelector('#akf-status').appendChild(a); a.focus(); a.select();
+  }
+}
+const LOG_BTNS = () => [['Copy results for Claude', copyResults], ['Run log', showLog], ['Download log', downloadLog]];
 function downloadLog() {
   try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([logCSV()], { type: 'text/csv' })); a.download = `ashby_run_log_${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.csv`; document.body.appendChild(a); a.click(); a.remove(); }
   catch (e) { alert('Could not download the log: ' + e); }
@@ -1212,15 +1256,16 @@ async function batchStep(q) {
     return true;
   };
   status(`Batch "${q.name}": ${q.i + 1} of ${q.items.length}\n${item.c} - ${item.t}\nFilling...`);
-  buttons([['Stop batch', () => { q.stopped = 'by you'; S.set(Q_KEY, q); status('Batch stopped.'); buttons([['Run log', showLog], ['Download log', downloadLog]]); }], ['Run log', showLog], ['Download log', downloadLog]]);
-  if (doneMap()[item.id]) {   // this browser already submitted this exact job (an earlier batch / the other window)
+  buttons([['Stop batch', () => { q.stopped = 'by you'; S.set(Q_KEY, q); status('Batch stopped.'); buttons(LOG_BTNS()); }], ...LOG_BTNS()]);
+  if (doneMap()[item.id] && !item.again) {   // (item.again: the page lists it once more because it never arrived) this browser already submitted this exact job (an earlier batch / the other window)
     report(q, item, { status: 'skipped', why: 'already submitted earlier from this browser', answered: 0 });
     S.set(Q_KEY, q); await sleep(1500); advance(q); return true;   // nothing was sent, so no long wait
   }
   if (!await acquireLock(q)) return true;
   keepAlive();
-  if (onThanks() || (OK_RX.test(document.body.innerText || '') && !entries().length)) {   // the confirmation page of the job just submitted
-    report(q, item, { status: 'submitted', why: (document.body.innerText.match(OK_RX) || ['confirmation page'])[0], answered: -1 }); markDone(item.id);
+  const said0 = ashbyBox();
+  if ((said0 && said0.status === 'submitted') || onThanks() || (SITE === 'lever' && OK_RX.test(document.body.innerText || '') && !entries().length)) {   // the confirmation page of the job just submitted
+    report(q, item, { status: 'submitted', why: (said0 && said0.why) || (document.body.innerText.match(OK_RX) || ['confirmation page'])[0], answered: -1 }); markDone(item.id);
     q.blocks = 0; S.set(Q_KEY, q); await gap(`Submitted ${item.c}`); advance(q); return true;
   }
   heartbeat();
@@ -1249,7 +1294,11 @@ async function batchStep(q) {
   }
   let res;
   if (q.stopped) return true;
+  // 2026-12-30: none of the Ashby applications a run pressed Submit on since November brought an e-mail; the one the applicant sent
+  // by hand did, within a minute. Ashby checks that a person is there, and rightly so: the applicant reads each form and presses Submit.
+  const yours = SITE === 'ashby' && q.auto && !q.autoAshby;
   if (/job (is )?no longer|not found|no longer accepting/i.test(document.body.innerText) && !entries().length) res = { status: 'closed', why: 'posting closed' };
+  else if (yours) { await ensureSaved(rep); res = { status: 'yours', why: '' }; }
   else if (q.auto && rep.ready && captchaChallenge()) res = { status: 'captcha', why: 'tick the captcha, then click Submit application' };
   else if (q.auto && rep.ready) {
     const since = Date.now() - (S.get('lastSubmitAt', 0) || 0);   // shared by every tab and window: never two submissions closer than the spacing
@@ -1261,34 +1310,49 @@ async function batchStep(q) {
   else res = { status: 'needs', why: (rep.missing.concat(rep.ask).concat(rep.human.map(x => 'for you (bots asked not to answer): ' + x)).concat(rep.office.map(x => 'office days: ' + x)).map(x => x.slice(0, 60)).join('; ') + (rep.notes.length ? ' || ' + rep.notes.filter(n => n !== 'second pass').slice(0, 3).join(' | ') : '')).replace(/^ \|\| /, '') || 'not auto-submitted' };
   logSaid(rep, item);
   res.answered = rep.filled.length; res.fillSecs = Math.round((Date.now() - tFill) / 1000) - (res.confirmSecs || 0);
-  if (res.status === 'captcha' || !q.auto) {   // the applicant reviews and clicks Submit; the next job opens after the site confirms
-    status(summary(rep) + (res.status === 'captcha' ? `\n\n${res.why}` : '') + `\n\nWhen you click Submit and the site confirms, the next job opens by itself.${q.auto ? ' (Moves on by itself after 3 minutes.)' : ''}`);
-    if (res.status === 'captcha') { notify(`Captcha for ${item.c} - ${item.t}: tick it and click Submit`); banner('Captcha: tick it, then click Submit application', false); }
-    let skipped = false;
-    buttons([['Skip this job', () => { skipped = true; }], ['Stop batch', () => { q.stopped = 'by you'; S.set(Q_KEY, q); skipped = true; }]]);
+  if (res.status === 'captcha' || res.status === 'yours' || !q.auto) {   // the applicant reads the form and clicks Submit; the next job opens after the site confirms
+    const forYou = rep.missing.concat(rep.ask, rep.human, rep.office), cap = res.status === 'captcha', before = pageBefore();
+    const ask = cap ? 'Captcha: tick it, then click Submit application' : forYou.length ? `${forYou.length} answer${forYou.length > 1 ? 's are' : ' is'} for you (${forYou.map(x => x.slice(0, 50)).join('; ').slice(0, 160)}). Then press Submit Application` : `${item.c}: filled. Read it over, then press Submit Application`;
+    const tell = more => status(`Batch "${q.name}": ${q.i + 1} of ${q.items.length}\n${item.c} - ${item.t}\n\n${more || ''}${summary(rep)}${cap ? '\n\n' + res.why : ''}\n\nWhen the site has accepted it, the next job opens by itself.${cap && q.auto ? ' (Moves on by itself after 3 minutes.)' : ''}`);
+    tell(); banner(ask, !cap && !forYou.length, 3600000);
+    if (cap) notify(`Captcha for ${item.c} - ${item.t}: tick it and click Submit`); else if (document.hidden) notify(`${item.c} - ${item.t} is filled: read it over and press Submit Application`);
+    try { const e = entries().find(x => isRequired(x) && !answered(x)) || findSubmit(); if (e) e.scrollIntoView({ block: 'center' }); } catch (e) {}
+    let skipped = false, no = null, shown = false; const refused = [];
+    buttons([['Skip this job', () => { skipped = true; }], ['Stop batch', () => { q.stopped = 'by you'; S.set(Q_KEY, q); skipped = true; }], ...LOG_BTNS()]);
     const t0 = Date.now(); waitingForYou = true;
-    while (!skipped && Date.now() - t0 < (q.auto ? CAPTCHA_WAIT : 30 * 60000)) {
+    while (!skipped && Date.now() - t0 < (cap && q.auto ? CAPTCHA_WAIT : 60 * 60000)) {
       heartbeat();
-      await sleep(1000);
-      const body = document.body.innerText || '';
-      if (OK_RX.test(body)) { res = { status: 'submitted', why: (body.match(OK_RX) || [''])[0], by: 'you', answered: rep.filled.length }; break; }
-      if (SPAM_RX.test(body)) { res = { status: 'blocked', why: (body.match(SPAM_RX) || [''])[0], by: 'you', answered: rep.filled.length }; break; }
+      await sleep(700);
+      const r = resultNow(before);
+      if (!r) { shown = false; continue; }
+      if (r.status === 'submitted' || r.status === 'limit') { no = null; res = Object.assign({ by: 'you' }, r); if (refused.length) res.why = `${r.why.slice(0, 120)} [press ${refused.length + 1}; refused before: ${refused.join(' / ').slice(0, 160)}]`; break; }
+      no = Object.assign({ by: 'you' }, r);   // refused: the form is still there, so another try is the applicant's choice
+      if (!shown) { shown = true; refused.push(r.why.slice(0, 80)); tell(`The page answered: "${r.why.slice(0, 160)}"\nPress Submit again, or "Skip this job".\n\n`); banner(`${item.c} was not accepted. Press Submit again, or "Skip this job" in the filler's box`, false, 3600000); }
     }
     waitingForYou = false; progress();
-    if (skipped && res.status !== 'submitted') res = { status: 'skipped', why: 'skipped by you', answered: rep.filled.length };
+    try { const el = document.getElementById('akf-banner'); if (el) el.remove(); } catch (e) {}
+    if (no) res = no;
+    else if (skipped && !/submitted|limit/.test(res.status)) res = { status: 'skipped', why: 'skipped by you' };
+    else if (res.status === 'yours') { res = { status: 'needs', why: 'nobody pressed Submit for an hour' }; q.stopped = 'nobody pressed Submit for an hour'; }
+    res.answered = rep.filled.length;
   }
   report(q, item, res);
   if (res.status === 'submitted') markDone(item.id);
   q.blocks = res.status === 'blocked' ? (q.blocks || 0) + 1 : 0;
   if (res.status === 'blocked') q.paceMul = Math.min(4, (q.paceMul || 1) * 2);   // Ashby pushed back: slow down for the rest of the run
-  if (q.blocks >= 3) q.stopped = "Ashby rejected three submissions in a row (submission unavailable / spam check): wait an hour, then press Start again";
+  if (yours && q.blocks >= 2 && !q.stopped) q.stopped = 'Ashby refused two applications in a row, even with your own click. Press "Copy results for Claude" and paste them into the chat';
+  if (q.blocks >= 3 && !q.stopped) q.stopped = "Ashby rejected three submissions in a row (submission unavailable / spam check): wait an hour, then press Start again";
   S.set(Q_KEY, q);
+  if (yours) {   // the applicant is at the screen: no countdown between jobs
+    banner({ submitted: `✓ Accepted: ${item.c}`, limit: `${item.c}: not accepted, the employer limits applications` }[res.status] || `${item.c}: not sent (${res.status})`, res.status === 'submitted', 2500);
+    await sleep(q.stopped ? 300 : 2200); advance(q); return true;
+  }
   if (res.status === 'blocked' && !q.stopped) {   // back off before the next job instead of hammering
     const ms = BLOCK_WAIT[0] + Math.floor(Math.random() * (BLOCK_WAIT[1] - BLOCK_WAIT[0]));
     const t0 = Date.now();
     while (Date.now() - t0 < ms && !S.get(Q_KEY, q).stopped) { heartbeat(); status(`Ashby blocked that submission ("${(res.why || '').slice(0, 60)}"). Waiting ${Math.ceil((ms - (Date.now() - t0)) / 1000)} s before the next job...`); await sleep(1000); }
   }
-  if (res.status !== 'blocked') await gap(res.status === 'submitted' ? `✓ Submitted ${item.c} (confirmation seen)` : res.status === 'unconfirmed' ? `⚠ ${item.c}: clicked Submit, no confirmation (logged)` : res.status === 'needs' ? `Not submitted: ${item.c} needs an answer (logged)` : `Not submitted (${res.status}): ${item.c}`);
+  if (res.status !== 'blocked') await gap(res.status === 'submitted' ? `✓ Submitted ${item.c} (confirmation seen)` : res.status === 'limit' ? `${item.c}: not accepted, the employer limits applications` : res.status === 'unconfirmed' ? `⚠ ${item.c}: clicked Submit, no confirmation (logged)` : res.status === 'needs' ? `Not submitted: ${item.c} needs an answer (logged)` : `Not submitted (${res.status}): ${item.c}`);
   await sleep(800);
   advance(q);
   return true;
@@ -1300,7 +1364,7 @@ function advance(q) {
   q.i += 1;
   // 2026-12-28: jobs this browser already submitted (from an earlier page) are passed over at once, without opening them
   const sent = doneMap(); q.results = q.results || {};
-  for (; q.i < q.items.length && sent[q.items[q.i].id]; q.i++) {
+  for (; q.i < q.items.length && sent[q.items[q.i].id] && !q.items[q.i].again; q.i++) {
     const x = q.items[q.i]; if (q.results[x.id]) continue;
     q.results[x.id] = { t: x.t, c: x.c, u: x.u, at: Date.now(), status: 'skipped', why: 'already submitted earlier from this browser', answered: 0 };
     try { if (W.opener) W.opener.postMessage({ akf: 'result', id: x.id, res: q.results[x.id] }, '*'); } catch (e) {}
@@ -1316,18 +1380,18 @@ function finish(q) {
   releaseLock();
   const r = Object.values(q.results || {});
   const by = s => r.filter(x => x.status === s);
-  const lines = [`Batch "${q.name}" ${q.stopped ? 'stopped: ' + q.stopped : 'finished'}.`, `Submitted (confirmation seen): ${by('submitted').length}`, `Clicked Submit, no confirmation: ${by('unconfirmed').length}`, `Need you (missing answers / captcha): ${by('needs').length + by('captcha').length}`, `Stuck / errors: ${by('stuck').length + by('unknown').length + by('error').length}`, `Skipped (already submitted earlier): ${by('skipped').length}`, `Blocked by Ashby: ${by('blocked').length}`, `Closed: ${by('closed').length}`];
+  const lines = [`Batch "${q.name}" ${q.stopped ? 'stopped: ' + q.stopped : 'finished'}.`, `Accepted (the site confirmed it): ${by('submitted').length}`, `Clicked Submit, no answer from the site: ${by('unconfirmed').length}`, `Not accepted, the employer limits applications: ${by('limit').length}`, `Need you (missing answers / captcha): ${by('needs').length + by('captcha').length}`, `Stuck / errors: ${by('stuck').length + by('unknown').length + by('error').length}`, `Skipped (already submitted earlier): ${by('skipped').length}`, `Refused by the site: ${by('blocked').length + by('refused').length}`, `Closed: ${by('closed').length}`];
   const left = q.items.slice(q.i + (q.stopped ? 1 : 0)).filter(x => !(q.results || {})[x.id]).map(x => ({ c: x.c, t: x.t, u: x.u, status: 'not started' }));
-  const todo = r.filter(x => /needs|captcha|unknown|blocked|unconfirmed|stuck|error/.test(x.status)).concat(q.stopped ? left : []);
+  const todo = r.filter(x => /needs|captcha|unknown|blocked|refused|unconfirmed|stuck|error/.test(x.status)).concat(q.stopped ? left : []);
   status(lines.join('\n') + (todo.length ? '\n\nOpen these to finish (the form fills itself):\n' : ''));
   const st = ui().querySelector('#akf-status');
   for (const x of todo) { const a = document.createElement('a'); a.href = x.u.replace(/\/$/, '') + '/application'; a.target = '_blank'; a.textContent = `• ${x.c} - ${x.t} (${x.status}${x.why ? ': ' + x.why.slice(0, 50) : ''})`; a.style.cssText = 'display:block;color:#93c5fd'; st.appendChild(a); }
-  buttons([['Download log', downloadLog, true], ['Run log', showLog], ['Clear batch', () => { S.set(Q_KEY, null); status('Cleared.'); buttons([['Run log', showLog], ['Download log', downloadLog]]); }]]);
+  buttons([['Copy results for Claude', copyResults, true], ['Run log', showLog], ['Download log', downloadLog], ['Clear batch', () => { S.set(Q_KEY, null); status('Cleared.'); buttons(LOG_BTNS()); }]]);
   q.done = true; S.set(Q_KEY, q);
   try { if (W.opener) W.opener.postMessage({ akf: 'done', results: q.results }, '*'); } catch (e) {}
 }
 function readHashQueue() {
-  const m = location.hash.match(/akf=([A-Za-z0-9_\-]+)/);
+  const m = location.hash.match(/akf2?=([A-Za-z0-9_\-]+)/);   // akf2 (pages since 2026-12-30): a filler older than .8 does not know it, so it cannot run such a list
   if (!m) return null;
   history.replaceState(null, '', location.pathname + location.search);
   try {
@@ -1336,7 +1400,7 @@ function readHashQueue() {
     const items = (d.items || []).filter(x => x && /^https:\/\/jobs\.(ashbyhq\.com|lever\.co)\/[^/]+\/[0-9a-f-]{36}/i.test(x.u)).map(x => Object.assign(x, { id: x.u.match(/([0-9a-f-]{36})/i)[1].toLowerCase() }));
     if (!items.length) return null;
     const pace = Array.isArray(d.pace) && d.pace.length === 2 ? d.pace.map(Number).map(x => Math.max(1000, Math.min(300000, x || 0))) : null;
-    return { name: String(d.name || 'batch').slice(0, 60), auto: !!d.auto, pace, items, i: 0, results: {} };
+    return { name: String(d.name || 'batch').slice(0, 60), auto: !!d.auto, autoAshby: d.autoAshby === true, pace, items, i: 0, results: {} };
   } catch (e) { return null; }
 }
 
@@ -1359,9 +1423,20 @@ async function run(opts = {}) {
   if (rep.ready) banner('✓ Form filled — review and click Submit Application', true);
   else banner('Form filled; some items need you (see the panel)', false);
   status(summary(rep));
-  buttons([['Fill again', () => run({ manual: true })]]);
+  buttons([['Fill again', () => run({ manual: true })], ...LOG_BTNS()]);
   window.__AKF_LAST = rep;
+  if (SITE === 'ashby') watchSingle(rep);
   return rep;
+}
+async function watchSingle(rep) {   // an Ashby job opened on its own: what Ashby answers to the applicant's click goes into the same log
+  if (watchSingle.on) return; watchSingle.on = true; const id = curJobId(), before = pageBefore(); let last = '';
+  for (const t0 = Date.now(); Date.now() - t0 < 2 * 3600000 && curJobId() === id; await sleep(1000)) {
+    const r = resultNow(before); if (!r) { last = ''; continue; }
+    if (r.status === last) continue; last = r.status;
+    logRun({ run: 'single job', n: 1, company: JOB.company || '', title: JOB.title || '', url: location.href.split(/[?#]/)[0], result: LOG_LABEL[r.status] || r.status, detail: r.why, answered: rep.filled.length });
+    if (r.status === 'submitted') { markDone(id); banner('✓ Accepted by Ashby', true); status('✓ Accepted by Ashby: ' + r.why); buttons(LOG_BTNS()); break; }
+  }
+  watchSingle.on = false;
 }
 async function boot() {
   if (!/(^|\.)jobs\.(ashbyhq\.com|lever\.co)$/.test(location.hostname)) { alert('Open an Ashby or Lever application page first.'); return; }
@@ -1369,12 +1444,15 @@ async function boot() {
   if (await biLanding()) return;   // the Built In Click Run's second tab: this posting becomes a one-job auto batch
   const hq = readHashQueue();
   if (hq) {
+    try { if (W.opener) W.opener.postMessage({ akf: 'started', v: VERSION, n: hq.items.length }, '*'); } catch (e) {}
     const n = hq.items.length;
     const pz = (hq.pace || [PACE_MIN, PACE_MAX]).map(x => Math.round(x / 1000)).join('-');
-    const sentN = hq.items.filter(x => doneMap()[x.id]).length;
-    const ok = (hq.auto && n === 1) ? true : confirm(`Filler v${VERSION} - after every application it counts down a random ${pz} s before opening the next one.\n\n${hq.auto ? 'AUTO-SUBMIT' : 'Fill'} ${n} application${n > 1 ? 's' : ''} for "${hq.name}"?\n${sentN ? `${sentN} of them were already sent from this browser and are skipped.\n` : ''}\n` +
+    const sentN = hq.items.filter(x => doneMap()[x.id] && !x.again).length;
+    const nA = hq.autoAshby ? 0 : hq.items.filter(x => /ashbyhq\.com/.test(x.u)).length;
+    const how = !hq.auto ? `Fill ${n} application${n > 1 ? 's' : ''}` : [nA ? `${nA} on Ashby: each form is filled for you. Read it over and press "Submit Application" yourself; the next one then opens by itself.` : '', n - nA ? `${n - nA} ${nA ? 'on Lever' : 'applications'}: sent by the filler, with a random ${pz} s pause before each.` : ''].filter(Boolean).join('\n');
+    const ok = (hq.auto && n === 1) ? true : confirm(`Filler v${VERSION} - start "${hq.name}"?\n\n${how}\n${sentN ? `${sentN} of them were already sent from this browser and are skipped.\n` : ''}\n` +
       hq.items.slice(0, 20).map(x => `• ${x.c} - ${x.t}`).join('\n') + (n > 20 ? `\n...and ${n - 20} more` : '') +
-      (hq.auto ? '\n\nEach form is submitted only if every required question is answered by your rules; anything else is left for you.' : ''));
+      (hq.auto && n - nA ? '\n\nThe filler sends a form only if every required question is answered by your rules; anything else is left for you.' : ''));
     if (ok) S.set(Q_KEY, hq);
   }
   const q = S.get(Q_KEY, null);
@@ -1384,7 +1462,9 @@ async function boot() {
       await sleep(1200);
       const body = document.body.innerText || '';
       const item = q.items[q.i]; let res;
-      if (OK_RX.test(body)) res = { status: 'submitted', why: (body.match(OK_RX) || [''])[0], answered: -1 };
+      const box = ashbyBox();
+      if (box) res = Object.assign({ answered: -1 }, box);
+      else if (OK_RX.test(body) && (SITE === 'lever' || !entries().length) && !(SITE === 'ashby' && curJobId())) res = { status: 'submitted', why: (body.match(OK_RX) || [''])[0], answered: -1 };
       else if (SPAM_RX.test(body)) res = { status: 'blocked', why: (body.match(SPAM_RX) || [''])[0], answered: -1 };
       else res = { status: 'unknown', why: 'left the application page before a confirmation was seen', answered: -1 };
       report(q, item, res);
@@ -1398,9 +1478,9 @@ async function boot() {
   if (q && q.done) { ui(); finish(q); }
   const auto = S.get('autofill', HAS_GM);
   if (curJobId() && (auto || window.__AKF) && (SITE === 'ashby' || /\/apply\/?$/.test(location.pathname))) { await sleep(1500); return run({ manual: true, submit: !!(window.__AKF && window.__AKF.auto) }); }
-  ui(); status('Open an application, then click Fill.'); buttons([['Fill this application', () => run({ manual: true }), true], ['Run log', showLog], ['Download log', downloadLog]]);
+  ui(); status('Open an application, then click Fill.'); buttons([['Fill this application', () => run({ manual: true }), true], ...LOG_BTNS()]);
 }
-window.__AKF_LOADED = { run, fillForm, submitForm, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
+window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };

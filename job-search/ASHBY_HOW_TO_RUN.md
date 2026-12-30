@@ -43,3 +43,10 @@ applications. Confirmation emails go to [profile:email_alt].
 - "Already running": a run is in progress; use `bash ~/ashby.sh status`.
 - An older full run (`run.sh`) is also going: stop it with `pkill -f "apply.py batch"`, then start again.
 - Jobs listed as not submitted with "unanswered" questions need a human answer; open the link and apply by hand.
+
+## The one-click page (since filler 2026.12.30.8)
+
+- On Ashby the filler fills each form; you read it over and press **Submit Application**. The next form opens once Ashby has
+  accepted the application. Applications the filler sent there by itself got no answer at all from November on.
+- Lever forms are still sent by the filler.
+- At the end press **Copy results for Claude** in the filler's box and paste them into the chat.
