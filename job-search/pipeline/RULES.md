@@ -2945,3 +2945,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~18:00Z **One page for new roles and second tries** (make_click_run.py): roles whose first one-click application very probably never arrived carry `"again": true`, stand under their own heading ("Second try ...
   Tick a role to leave it out") and are counted apart in the headline; the words "never applied" are used only for a page without them. Kept short on purpose (20 of the best matches of the last 7 days, each checked open
   on its own board, at most 2 per company), because Ashby shows employers when many applications come from one device. rows.json gets the "sent" time for the new roles only.
+- 2026-12-30 ~18:30Z **Limit of 2 per company and listed roles** (gates.py): roles that are only listed (never sent) still take a place, but a director-or-above role is no longer held back by listed engineer or product
+  roles. This week the listed ones hid 28 roles at 11 companies, nearly all weaker than what was listed; the case that mattered was a senior-director title (which then turned out not to exist on the employer's own site).
+- 2026-12-30 ~18:30Z TOPHEADS mixes things up now and then: a City of New York role stood under a software company, an old copy on another job site counted as a posting. For New York City's own jobs the pay and the residency
+  rule are in the open data (data.cityofnewyork.us, dataset kpav-sd4t, search by business_title).

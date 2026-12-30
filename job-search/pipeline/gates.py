@@ -152,6 +152,7 @@ def queued():
 def add_queued(company, title, url, note=""):
     q = queued(); q.append({"company": company, "title": title, "url": url, "note": note}); json.dump(q, open(QUEUED, "w"), indent=0)
 
+TOP = re.compile(r"(?i)\b(chief|cto|cio|cdo|caio|cpo|vp|svp|evp|vice president|head of|(senior |sr\.? |executive |managing )?director)\b")
 LEVELS = [("exec", r"\b(chief|cto|cio|cdo|caio|vp|svp|evp|vice president|head of|president)\b"),
           ("director", r"\b(director|sr\.? director|senior director)\b"),
           ("manager", r"\b(manager|mgr|management|engineering lead|team lead|tech lead manager)\b"),   # 2026-12-10: "Mgr," titles (NetApp)
@@ -393,6 +394,9 @@ def allow(company, title, url="", extra=(), strict=False):
     # 2026-12-24 (dice lane): the applicant's 2-per-company limit (2026-12-24 "Do not keep applying to same companies over and over
     # again") applies in BOTH modes; before this it was checked only under GATES_NO_CAP and the default mode still used CAP = 3
     _live0 = [x for x in q if id(x) not in _run_ids and not x.get("dropped") and still_listed(x)]
+    # 2026-12-30: roles that are only listed (never sent) take a place, but a director-or-above role does not lose its place to a listed engineer or product role (Intuitive: "Senior Director, Enterprise AI" was
+    # held back by two listed staff roles with nothing applied). Applications (_n0) count as before.
+    if TOP.search(title or ""): _live0 = [x for x in _live0 if TOP.search(x.get("title") or "")]
     # 2026-12-29: p["count"] only. It already counts clearly different roles (_distinct); the raw list also holds spelling variants and scraps of rejection
     # notes ("role recorded from the rejection email"), which had put 45 employers with one application at the limit of two.
     _n0 = int(p["count"] or 0)
