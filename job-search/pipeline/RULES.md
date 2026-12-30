@@ -2761,7 +2761,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30: checked again and unchanged: at financial firms in New York / New Jersey (banks, asset managers, exchanges) only leadership titles count, from the applicant's words of 2026-12-12
   ("fintech, finance, Tech finance Companies. Target Director, Executive, Managing Director, VP level Senior Roles only, NY Hybrid only"). A note written here at 06:00Z that limited this to
   investment banks was wrong and is removed.
-- 2026-12-30 ~06:30Z **Wellfound runner (filler 2026.12.30.2).** Its panel had not come up at all since the data update of Dec 16 (the exported name pattern began with Python's "(?i)", which browsers
+- 2026-12-30 ~06:30Z **Wellfound runner (filler 2026.12.30.3).** Its panel had not come up at all since the data update of Dec 16 (the exported name pattern began with Python's "(?i)", which browsers
   reject). Fixed, and brought up to today's rules: two applications per company, last 7 days only (a "Reposted" job counts as old unless the applicant ticks the setting), no I-IV titles, $250K floor for vice
   presidents, five office days out, New York / New Jersey hybrid in, no-AI employers left to the applicant, leadership first, all in-scope levels (setting "Leadership titles only" is off).
   * The company list is private: `cd pipeline && GATES_NO_CAP=1 python3 wf_data.py --private <file.json>` (0.7 s), send it as WELLFOUND_LIST_<date>.json with SendUserFile (0600). The applicant loads it with
