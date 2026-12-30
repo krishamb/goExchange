@@ -2714,3 +2714,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Thoughtworks' whole list: https://www.thoughtworks.com/rest/careersv2/jobs (US openings are rare). Sovos lists its jobs on recruit.hirebridge.com
   (open for /v3/, no dates shown). sites.py obeys crawl delays now. Check robots.txt of every host in a step of its own before a browser run over many
   hosts (robchk.py in the scratchpad): higher.gs.com closes everything.
+- 2026-12-30 ~02:05Z: place of work. Job boards (Teal above all) name only ONE place of a posting with several offices and sometimes file remote roles under the company's
+  city, so a leadership role is never left out for its place before the employer's own page was read (three Vice President roles listed in Boston also had New York).
+  New: placecheck.py asks the employers' own open data (Workable, Lever, Ashby, Oracle, BambooHR, Breezy, SmartRecruiters, Paylocity ...) for every senior technology role
+  filed in another city; it runs at the end of placefix.sh. On Ashby "isRemote" only counts when the workplace type does not say Hybrid / OnSite.
+- 2026-12-30: Avature career portals can be completed with the page runner (account, resume, employer's questions, voluntary page; no human check met so far): file through the page's own
+  "From Device" button after declining cookies, all parsed work rows replaced by the one real row, guessed skills cleared, e-mail set to the profile's, text messages No, privacy
+  policy read first (no arbitration), password kept in the private site_accounts.json. avature.py reads such portals daily (KPMG US, Koch, UCSF, Slalom and others added); portals show
+  5 to 20 jobs a page whatever is asked, so the offset goes by what came. KPMG US: job pages carry the true datePosted; numbers 140675-140835 = Dec 22-24.
+- A Greenhouse form that ends on /confirmation with a CloudFront error page may still have gone through: look for the confirmation mail before anything else, never press Submit twice.

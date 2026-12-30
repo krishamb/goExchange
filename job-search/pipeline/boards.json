@@ -2207,7 +2207,10 @@
 "joblogic",
 "nasuni",
 "radarfirst",
-"stage"
+"stage",
+"phdata",
+"ideo",
+"voxel51"
 ],
 "ashby": [
 "0g",
@@ -6404,7 +6407,8 @@
 "Sprinto",
 "imentor",
 "penumbrainc",
-"kaiko"
+"kaiko",
+"portagepointpartners"
 ],
 "ashby_hosted": [
 "evenup",

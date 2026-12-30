@@ -67,13 +67,13 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798594966.5401125,
+  "until": 1798598850.3216925,
   "code": 429,
-  "at": "2026-12-30T00:42:46Z",
+  "at": "2026-12-30T01:47:30Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 8f93724ef811f7a9166a2e9c2ee9d444.cloudfront.net (CloudFront)",
+   "via": "1.1 f50b4e1ac41b111e153344442e2c91c0.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   }
  },
@@ -845,12 +845,6 @@
   "at": "2026-12-14T04:21:01Z",
   "note": "resolve lane 1 20261214b (employer posting lookup): 403 on https://careers.leidos.com/search-jobs/Lead%20Full%20Stack%20Software%20Developer",
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
- },
- "job-boards.greenhouse.io": {
-  "until": 1798556749.7535107,
-  "code": 429,
-  "at": "2026-12-29T14:05:49Z",
-  "why": "one posting page answered 429 at the open-check"
  },
  "jobs.workable.com": {
   "until": 1798451266,
@@ -5170,9 +5164,9 @@
   "note": "refused even robots.txt on 2026-12-28; not a usable source"
  },
  "data.commoncrawl.org": {
-  "until": 1798499347.9545288,
+  "until": 1798598802.9075358,
   "code": 403,
-  "at": "2026-12-28T22:09:07Z"
+  "at": "2026-12-30T01:46:42Z"
  },
  "job-boards.eu.greenhouse.io": {
   "until": 1798641729.6361628,
