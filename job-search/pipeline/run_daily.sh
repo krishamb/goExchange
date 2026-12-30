@@ -11,7 +11,7 @@
 # owntitles.py: ~730 funded companies' own careers pages in a browser (roles that no job board carries; new = not there at the last run).
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (alert e-mails only), Eightfold's search service (eightfold.py, refuses quickly).
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
-[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw]"; exit 1; }
+[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw fw aij adpmy]"; exit 1; }
 shift; ONLY=" $* "; cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
 want() { [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $1 "* ]]; }
 run() { local n=$1; shift; want "${n%_*}" || return 0; timeout 7000 env "$@" > $H/d_${n}_$T.log 2>&1; echo "exit $?" >> $H/d_${n}_$T.log; }
@@ -41,6 +41,9 @@ run mc   GATES_NO_CAP=1 python3 mcloud.py $T 7 &      # Home Depot, Northwell ..
 [ "$(date -u +%u)" = 1 ] && run sn   GATES_NO_CAP=1 python3 slugnames.py &   # Mondays: applications logged under an Ashby board name get the company's real name (private link file)
 run av   python3 avature.py 2 &       # Avature career portals (Two Sigma, Electronic Arts, MetLife, Slalom ...): new technology titles
 run sf   python3 searchfirms.py &     # executive-search firms' public lists
+run fw   python3 findweb3.py $T 7 &      # findweb3.com: crypto roles, nine list pages
+run aij  python3 aijobsai.py $T &        # aijobs.ai: names of hiring AI companies (leads without employer links)
+run adpmy python3 adpmy.py $T 7 &        # employers' own career sites on ADP My Jobs (about 25 minutes, in a browser; the bot can apply there by itself)
 wait
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
 F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T e8m_$T mc_$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
@@ -49,6 +52,7 @@ python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first
 echo "topstartups leads and new boards: $H/ts_${T}_new.json, $H/ts_${T}_boards.json (check at the employer)"
 grep '^  + ' $H/d_re_$T.log 2>/dev/null | cut -c1-230   # remote executive roles not judged before
+grep -h '^  + ' $H/d_fw_$T.log $H/d_aij_$T.log $H/d_adpmy_$T.log 2>/dev/null | cut -c1-260   # new roles from findweb3.com, aijobs.ai and ADP My Jobs
 grep -hE '^(CLOSED|CHANGED)' $H/d_rw_$T.log 2>/dev/null | cut -c1-260   # sources whose robots.txt changed
 grep -h 'NEW ' $H/d_av_$T.log $H/d_sf_$T.log 2>/dev/null | cut -c1-260   # read the posting: place, pay, first day
 grep '  NEW ' $H/d_own_$T.log 2>/dev/null | cut -c1-260   # roles shown only on a company's own careers page, first seen now: read the posting (place, office days, pay)

@@ -2859,3 +2859,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~13:20Z: ADP My Jobs, first full read: 367 employers, 24 + 1.5 minutes, 5,900 roles, 1,905 of the week, 98.5% out by title; one corporate IT role and one bank data-governance role
   looked at and left out. More employers turn up with a web search limited to myjobs.adp.com. A posting asked for by its address that answers 403 "S22 permission denied" on Workday has
   been withdrawn. Web search limited to myworkdayjobs.com shows titles with "posted N days ago": good for leads; settle one with $SC/tools/wdposting.py (private tool; obeys blocks.json).
+- 2026-12-30 ~13:35Z: hiring systems never looked at before, tried through web search: ClearCompany (apply.clearcompany.com/<company>, robots.txt closes only /internal/; the page loads its list
+  itself; no posting dates; small employers, a "Remote (US)" label can hide "must be local to <city>"), UKG Ready (saashr.com), ApplicantPro / isolvedhire.com, Cornerstone (csod.com), Paycom,
+  Zoho, Freshteam, Personio, join.com: mostly old or closed postings, nothing usable. Of 30 companies that a web search over greenhouse.io and ashbyhq.com named, 29 were already on the
+  board lists: finding companies is as good as saturated; new roles come only from new postings.
+- 2026-12-30 ~13:45Z: www.usaremotejobs.app and www.remoteitjobs.app re-read for postings dated since Dec 28 (no terms page, only a privacy policy; robots.txt open): 67 fitting titles, 0 new
+  roles for the lists. Their "datePosted" is the day they imported the posting, not the employer's day (two "Dec 30" roles were created at the employer on Jul 30): always check the source.
+  www.remoteanywherejob.com: robots.txt open, but every page incl. its terms (/en/term) answers 502: not read. careers.intandem.com (Pinpoint) is closed to ClaudeBot; its front page was
+  fetched once through a redirect from the company's other site before that was known (copy deleted). Before following a company's "careers" link, check where the redirect ends.
