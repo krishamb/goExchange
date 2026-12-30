@@ -1289,7 +1289,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   based upon my gmail, upto the Ashby file attached ... 10 Agents"):
   * The attached ASHBY_AUTO_2026-12-18_0000Z page (20 roles) is recorded in applied_gmail.json as applied on 2026-12-17 (PT).
   * ashfresh lane: 25 roles + 4 others -> ASHBY_FRESH_2026-12-18_0725Z (29; leadership first). 65 live roles from earlier pages
-    whose run status is unknown (Ashby leaves no Gmail confirmation) -> ASHBY_EARLIER_PAGES_2026-12-18_0725Z; the filler's
+    whose run status is unknown (no Ashby confirmation in Gmail: a warning sign, see 2026-12-30) -> ASHBY_EARLIER_PAGES_2026-12-18_0725Z; the filler's
     per-browser done map skips any role it already submitted, so that page is safe to run.
   * Indeed: the applicant re-applied to Sanctuary Computer Head of Technology (2026-12-18 07:13Z) -> ledger.
   * vc1: Databricks Staff PM Serverless Workspaces -> GH bot after the stretch (last Databricks slot; check its Greenhouse date);
@@ -2806,3 +2806,19 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~07:56Z Dover (app.dover.com): its terms forbid any robot, spider or scraper, so its job pages are not swept (never_hosts.SWEEP); a single posting is opened by hand or by the applicant.
 - 2026-12-30 ~07:50Z startups without a known job board: `$SC/oneoff/yc_sites.py` reads a hiring startup's own website (terms first, then at most four pages, robots.txt respected) for the board
   it links to. Names and addresses come from the open yc-oss dataset; Y Combinator's own pages stay closed. Most finds are boards already followed or links back to Y Combinator.
+- 2026-12-30 ~09:25Z (own finding, not yet answered by the applicant): **applications the filler sent on Ashby by itself have very
+  probably not reached the employers.** Since November no e-mail of any kind (confirmation, rejection, interview) has come in for
+  the one-click runs of Nov 3 and Nov 23 and the December runs (about 520 Ashby roles in December), while Lever roles from the
+  same page and browser are confirmed almost every time and an Ashby application the applicant sent by hand in November was
+  confirmed within a minute. The earlier notes "Ashby leaves no Gmail confirmation" are WRONG: in October Ashby's confirmations
+  came in by the hundred. Not proven yet: what Ashby answered (the filler's log in the applicant's browser would show it), and the
+  Spam folder, which the Gmail connector never shows.
+  **Rules from now on:** (1) a one-click Ashby role counts as applied only when the filler reports "SUBMITTED" with Ashby's own
+  success box, or a confirmation e-mail arrives; the applicant's "I ran the list" is not enough to log or count it.
+  (2) Filler 2026.12.30.8: on Ashby the filler fills the form, the applicant reads it and presses Submit Application; Lever stays
+  automatic. Ashby's own result box decides (success / failure / the employer's application limit), not words in the text.
+  (3) Never try to look human to Ashby's check: no simulated activity, no score or device tricks (LOCAL_RUNBOOK.md: "Never try to
+  bypass CAPTCHAs or spam filters"). (4) New pages carry #akf2= (fillers older than .8 ignore it), show each job's result, and the
+  filler's box has "Copy results for Claude": per day and site counts, what the pages said, and every job since November by the
+  first 8 characters of its id. (5) When those results arrive: correct the ledger, count again, and offer roles that never
+  arrived and are still open once more ("again": true in the queue makes the filler ignore its own "already sent" mark).
