@@ -2758,5 +2758,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   that was not renewed stays with the applicant); 10+ years in executive leadership -> Yes (count "10"); 15+ years developing and executing technology / digital-transformation strategy -> Yes.
   Above those numbers, or when the question names an industry that is in neither resume (associations, insurance ...), the applicant decides. "N+ years as a CTO" is Yes up to 3; as a CIO/CPO/COO
   it is left to the applicant; director level stays 5.
-- 2026-12-30: the New York leadership-only rule is for INVESTMENT BANKS (IB_CO). Asset managers, exchanges and other financial firms in New York follow the normal rules (hybrid, senior and above, pay).
-  Hand reviews of Dec 23-28 had left a few out as "New York finance firm, not a leadership title"; re-read on Dec 30: one fitted, the others were outside the window or had other reasons.
+- 2026-12-30: checked again and unchanged: at financial firms in New York / New Jersey (banks, asset managers, exchanges) only leadership titles count, from the applicant's words of 2026-12-12
+  ("fintech, finance, Tech finance Companies. Target Director, Executive, Managing Director, VP level Senior Roles only, NY Hybrid only"). A note written here at 06:00Z that limited this to
+  investment banks was wrong and is removed.
