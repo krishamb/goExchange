@@ -133,7 +133,7 @@ async def apply_one(ctx, item):
         if NEVER_APPLY.search(f'{item.get("company","")} {item.get("title","")}'):
             report["result"] = "NOT SUBMITTED: do-not-apply company"; return report
         _rj = REJ.hit(REJ.load(JOBS_DIR), item.get("company", ""))
-        if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected him
+        if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected the applicant
             report["result"] = f"NOT SUBMITTED: {_rj} rejected the applicant before (never apply again)"; return report
         if MIN_LEVEL_BELOW.search(item.get("title", "") or ""):
             report["result"] = "NOT SUBMITTED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above)"; return report

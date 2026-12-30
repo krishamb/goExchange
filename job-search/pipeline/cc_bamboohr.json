@@ -5379,5 +5379,11 @@
 "acclaro": {"name":"Acclaro","tier":"core"},
 "high5games": {"name":"High 5 Games","tier":"core"},
 "prentkeromich": {"name":"PRC-Saltillo","tier":"core"},
-"peekvision": {"name":"Peek Vision Ltd","tier":"core"}
+"peekvision": {"name":"Peek Vision Ltd","tier":"core"},
+"peake": {"name":"PEAKE","tier":"core"},
+"ermco": {"name":"ERMCO","tier":"core"},
+"trimarkassoc": {"name":"Trimark Associates","tier":"core"},
+"lhw": {"name":"The Leading Hotels of the World","tier":"core"},
+"cortina": {"name":"Cortina Solutions","tier":"core"},
+"storyconstruction": {"name":"Story Construction","tier":"core"}
 }

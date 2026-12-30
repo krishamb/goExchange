@@ -1013,7 +1013,7 @@ async def run_one(br, item):
         _ov = set(item.get("override") or [])
         if _ov: print(f"[{job.tag}] override {sorted(_ov)}: {item.get('override_reason', '')}", file=sys.stderr, flush=True)
         _rj = REJ.hit(REJ.load(JOBS_DIR), item.get("company", ""), job.url)
-        if _rj and "rejected" not in _ov:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected him
+        if _rj and "rejected" not in _ov:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected the applicant
             job.report["result"] = f"NOT SUBMITTED: {_rj} rejected the applicant before (never apply again)"; return job.report
         if MIN_LEVEL_BELOW.search(item.get("title", "") or ""):
             job.report["result"] = "NOT SUBMITTED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above)"; return job.report

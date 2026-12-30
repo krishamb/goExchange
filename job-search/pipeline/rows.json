@@ -83805,5 +83805,17 @@
   "id": "f07d3e189e2a",
   "added": "2026-12-30T04:11:43Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "FloSports",
+  "title": "Staff Site Reliability Engineer",
+  "url": "https://jobs.ashbyhq.com/flosports/7d8c01e2-8b07-44eb-813d-4a3caa2326b7",
+  "apply_url": "https://jobs.ashbyhq.com/flosports/7d8c01e2-8b07-44eb-813d-4a3caa2326b7",
+  "note": "Posted 2026-12-22 (ashby); remote, Remote, United States; $165,000 - $190,000. Posted 2026-12-22 (Ashby); fully remote; $165,000 - $190,000; technical leader of the platform / reliability team of a live-sports streaming company; checks for agent-written code, GitOps, SLOs, load testing. Source: soft list.",
+  "id": "7aae1c7b549a",
+  "added": "2026-12-30T04:14:25Z",
+  "sent": []
  }
 ]

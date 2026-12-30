@@ -175,7 +175,7 @@ ACK = re.compile(r"i (have read|acknowledge|agree|understand|consent|certify|con
 # applicant knows and the rules do not
 EMPLOYER_REL = re.compile(r"(current|previous|past|your) employer.{0,90}\b(a |an )?(reseller|partner|customer|client|vendor|supplier|distributor|competitor|relationship|business with)\b|\b(reseller|distributor|supplier|vendor) of\b|personnel .{0,90}(on ?site|at your employer|your employer)|interact with .{0,80}personnel|provides? (services|products) to your employer|"
                           r"\bwork(s|ing)? with (a |an |any |one of )?.{0,40}\b(clients?|customers?|channel partners?|partners?|resellers?|vendors?|suppliers?)\b", re.I)
-# the applicant's own completion of a step outside this form ('Did you complete our Values Assessment Questionnaire?'): only he knows
+# the applicant's own completion of a step outside this form ('Did you complete our Values Assessment Questionnaire?'): only the applicant knows
 OWN_STEP_Q = re.compile(r"\b(did|have) you (already )?(complete|completed|finish|finished|take|taken|submit|submitted|fill(ed)? out)\b.{0,60}\b(assessment|questionnaire|survey|test|quiz|challenge|exercise|form|application on)\b", re.I)
 CONSENT_Q = re.compile(r"\b(consent|permission|i agree|agree to|acknowledge|i understand)\b|grant(ing)? .{0,40}permission|"
                        r"(keep|retain|store|hold) (on to )?your (application|information|data|resume|profile|details)|reach out (to you )?(about|if|when|for) .{0,40}(roles?|positions?|opportunit)|"

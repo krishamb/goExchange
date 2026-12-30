@@ -159,7 +159,7 @@ function coverText(company, title, desc) {
   const cat = category(title, desc); company = company || 'your team';
   return `Dear ${company} Hiring Team,\n\nI am applying for the ${title} role. I bring the combination this position needs: the ability to design the architecture, build the critical software and lead engineering through delivery. Across 25+ years in financial technology, distributed systems and, most recently, agentic AI and open-model inference, I have worked where performance, correctness and trust are non-negotiable.\n\n${R.PARA[cat] || R.PARA.platform}\n\nI still write critical-path Python, Rust, C++ and Go, I use agentic engineering practices daily, and I measure what I build. I am based in Santa Clara, CA, fully authorized to work in the United States with no sponsorship required, open to remote, hybrid or relocation, and available to start immediately.\n\nI would welcome the chance to discuss how I can contribute to ${company}.\n\nSincerely,\nAmbarish Krishnamurthy\n${P.email} | ${P.phone} | ${P.linkedin}`;
 }
-// an option that says he lives or is based somewhere he is not (he lives in Santa Clara, California): never picked (apply.py place_claim)
+// an option that says the applicant lives or is based somewhere they are not (they live in Santa Clara, California): never picked (apply.py place_claim)
 const LIVE_IN = /\b(?:i(?:['’]m| am| have been)?|am|are|is) (?:currently |already |now )?(?:live|living|reside|residing|based|located)\b.{0,25}?\b(?:in|near|within|around|to)\b(.{2,60})/i;
 const HOME_PLACE = /san francisco|bay area|\bsf\b|silicon valley|santa clara|san jose|palo alto|mountain view|sunnyvale|california|\bca\b|\busa?\b|\bu\.s\.?|united states|america|pacific|west coast|\bpst\b|remote|commut|one of (these|the)\b|\b(this|the) (area|city|location|region|office|country|state)\b/i;
 function placeClaim(t) {
@@ -457,7 +457,7 @@ function numberFrom(q, v) {   // a number-only box takes no words (2026-12-29: "
   const s = clean(String(v == null ? '' : v)), n = s.replace(/[$,\s]/g, '').replace(/(usd|\+)$/i, '');
   if (/^-?\d+(\.\d+)?$/.test(n)) return n;
   const pay = s.match(/^(?:usd|us)?\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d{5,7})\b/i); if (pay) return pay[1].replace(/,/g, '');
-  if (/notice period|how soon|when (can|could) you (start|join)|availab\w* to start/i.test(q)) { if (/\bdays?\b/i.test(q)) return '14'; if (/\bweeks?\b/i.test(q)) return '2'; }   // he can start within two weeks
+  if (/notice period|how soon|when (can|could) you (start|join)|availab\w* to start/i.test(q)) { if (/\bdays?\b/i.test(q)) return '14'; if (/\bweeks?\b/i.test(q)) return '2'; }   // the applicant can start within two weeks
   const yrs = /\byears?\b|\byrs\b/i.test(q) && s.match(/^(?:about |around |over |more than |approximately )?(\d{1,2})\s*\+?\s*(?:years?|yrs)\b/i); if (yrs) return yrs[1];
   const ppl = /\b(team|people|reports|engineers|headcount|size|managed)\b/i.test(q) && s.match(/^(?:about |around |over |more than |up to |approximately )?(\d{1,3})\s*\+?\s*(?:engineers|people|reports|developers|members)?\b/i); if (ppl) return ppl[1];
   return '';

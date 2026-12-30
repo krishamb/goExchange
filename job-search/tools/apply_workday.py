@@ -375,17 +375,17 @@ DIS_BAD = re.compile(r"^\s*yes\b|^\s*i have a disability", re.I)
 DIS_EXCEPT = re.compile(r"are you able to (meet|perform|fulfil|comply)|can you (meet|perform) (this|these|the)|able to meet (this|these|the) requirements?|agree (not to|to not) (use|utilize|leverage|employ) (any )?(artificial intelligence|\bai\b|generative ai|ai tools)", re.I)   # Snap (Oct 16): "Other than for reasons related to your religion, a disability, or a medical condition, are you able to meet this [4-day in-office] requirement?" is not disability self-ID; Expedia (2026-10-26): an AI interview pledge whose fine print says "you may request a disability accommodation" is not disability self-ID either
 HEAR_NOT = re.compile(r"residen(cy|t)|program\b|academy|scholarship|community|network\b|club\b|challenge|contest|competition|\bdays?\b|\bweek\b|udacity|coursera|bootcamp|student|intern(ship)?\b|alumni|campus|universit|college|school|event|conference|\bfair\b|expo\b|summit|meetup|webinar|hackathon|ignite|associat|society|diversity|women|veteran|military|referr|employee|recruit|agency|headhunter|linkedin|social|facebook|twitter|instagram|youtube|tiktok|weibo|wechat|xing|glassdoor|indeed|monster|\bdice\b|ziprecruiter|handshake|kaggle|newspaper|magazine|radio|television|\btv\b|billboard|\bprint\b|e-?mail|text message|\bsms\b|word of mouth|friend|colleague|family", re.I)
 AI_Q = re.compile(r"ai policy|use of ai|ai assistance|ai tools? (in|during)|without (the use of )?ai|ai agent|are you an ai|(did|have) you use(d)? (any )?ai", re.I)
-AI_PLEDGE = re.compile(r"agree (not to|to not) use (artificial intelligence|\bai\b|generative ai)|agree (not to|to not) (utilize|leverage|employ) (any )?(artificial intelligence|\bai\b|generative ai|ai tools).{0,60}(interviews?|assessments?)|not (to )?use (artificial intelligence|\bai\b|generative ai|ai tools) (during|in|for) (your |the |any )?(interviews?|assessments?|skills? test)|complete all interviews( and assessments)? through my own independent work", re.I)   # 10-09 applicant: Yes, he agrees not to use AI in interviews (apply.py rule answers it)
+AI_PLEDGE = re.compile(r"agree (not to|to not) use (artificial intelligence|\bai\b|generative ai)|agree (not to|to not) (utilize|leverage|employ) (any )?(artificial intelligence|\bai\b|generative ai|ai tools).{0,60}(interviews?|assessments?)|not (to )?use (artificial intelligence|\bai\b|generative ai|ai tools) (during|in|for) (your |the |any )?(interviews?|assessments?|skills? test)|complete all interviews( and assessments)? through my own independent work", re.I)   # 10-09 applicant: Yes, the applicant agrees not to use AI in interviews (apply.py rule answers it)
 AI_EXP = re.compile(r"experience building or implementing ai-assisted analytics|experience (designing|building|developing|deploying|with|in)\b[^?]{0,40}\bai agents?|ai agents? (development )?experience", re.I)   # a factual experience question (resume: Hyperion AI agentic platform), not an AI-use declaration
 AI_CONSENT = re.compile(r"hiredscore|ai-assisted review|harness the power of artificial intelligence|consent to the use of ai on this (job )?application|we analy[sz]e your application|ai-powered talent matching|(ai|artificial intelligence|automated) tools? to (help with the initial screening|review your application|assess how your|assist in reviewing applications)|initial screening of resumes|in the application screening process|transcri|note-?tak|summar(y|ies) of (your|the) interview|record(ing)? (of )?(your|the) interview|interview (notes|recordings?)|consent to the use of (ai|artificial intelligence)( tools)? (for|in|to) (evaluat|review|assess|screen)|tools to assist in the evaluation of (job )?applications|uses ai-based tools in the recruitment|consent to the use of (ai|artificial intelligence) in the (recruitment|hiring|application) process|retain\w* and us\w* my application data .{0,160}ai-powered|i consent to [\w&.' -]{1,40} using (these |its |our |the )?(ai|artificial intelligence|automated)( tools)? to (screen|review|evaluat|assess)|(consent|authori[sz]\w*|permission)\b.{0,120}\binterview|\binterview\w*\b.{0,160}\b(consent|authori[sz]\w*|permission)", re.I)   # the company's own AI note-taker: a consent the rules answer   # applicant 2026-10-30: 'I consent to AI Interviews, no problem' (AI note-taking / transcription / AI-led interviews)
-# details of a former job at this company (after "previously worked here? Yes"): his old work email, employee ID or manager
-# are not in the profile, and the generic e-mail / name rules must never answer them with his personal details
+# details of a former job at this company (after "previously worked here? Yes"): the applicant's old work email, employee ID or manager
+# are not in the profile, and the generic e-mail / name rules must never answer them with the applicant's personal details
 FORMER_JOB_Q = re.compile(r"\b(work|company|business|corporate|employee|office|former|previous|prior)\b.{0,20}\be-?mail|\be-?mail\b.{0,40}\b(while|when)\b|\bwas your\b.{0,30}\b(e-?mail|employee|id|manager|supervisor)|(former|previous|prior) (employee|worker) (id|number)|employee (id|number)", re.I)
 # 'Is your work authorization based on your status as a spouse of an H-1B ...?': the applicant is a US citizen, so a
-# generic 'work authorization -> Yes' rule must never claim a visa-based status (Snap); such a Yes is left for him
+# generic 'work authorization -> Yes' rule must never claim a visa-based status (Snap); such a Yes is left for the applicant
 VISA_STATUS_Q = re.compile(r"\b(based on|because of|by virtue of|derived from|depend\w* on|through|status as)\b.{0,60}\b(spouse|dependent|h-?1b|h-?4|l-?1|l-?2|e-?[1-3]|f-?1|j-?1|opt|cpt|ead|tn|visa|asylum|refugee|daca|tps)\b", re.I)
 # 'Do you currently live within commutable distance to the office ...?' names no place, so the rules' 'lives somewhere
-# else -> No' answer does not apply (PayPal San Jose, Snap Palo Alto: he lives in Santa Clara): left for the applicant
+# else -> No' answer does not apply (PayPal San Jose, Snap Palo Alto: the applicant lives in Santa Clara): left for the applicant
 COMMUTE_Q = re.compile(r"^(?!.*\b(can meet|able to meet|meet these requirements|willing to relocate|intend to relocate|or relocate|able to relocate|open to relocat\w*|relocation|acknowledge)\b).*\b(live|living|reside|residing|located|based)\b.{0,30}\b(within|in|near|to)\b.{0,50}\b(commut\w*|the office|office location|the location|this location|job location|advertised|listed|(the|our|designated|nearest|assigned|aligned)\b.{0,40}\b(office|hub|site|location))", re.I)
 def usable(texts, label):
     """Option texts with the ones the applicant must never pick blanked out: referral / recruiter / event / university /
@@ -441,7 +441,7 @@ def company_tokens(company, url=""):
     if len(t) >= 4: toks.add(t)
     return {x for x in toks if len(x) >= 3}
 SITE = re.compile(r"\.com\b|\.co\b|web ?site|\bcareers?\b( (site|page|portal|web ?site|home ?page))?\s*$|\bcareers? (site|page|portal|web ?site)\b|\bjobs? (site|page|portal)\b|\bsite\b|\bportal\b|\bweb\b|\bhome ?page\b", re.I)
-LINKEDIN_SRC = re.compile(r"\blinked ?in\b", re.I)   # the applicant's real source (his answer, 2026-10-07): LinkedIn, never a LinkedIn recruiter / InMail
+LINKEDIN_SRC = re.compile(r"\blinked ?in\b", re.I)   # the applicant's real source (the applicant's answer, 2026-10-07): LinkedIn, never a LinkedIn recruiter / InMail
 SOURCE_SITE = "linkedin"   # per job (run_one): 'indeed' / 'dice' for roles found on Indeed / Dice, else 'linkedin'
 def hear_score(t, toks, cat=""):
     """The real source first: LinkedIn (or Indeed for Indeed-found roles) 120; a generic job-board item 60; a generic
@@ -480,7 +480,7 @@ def _old_hear_score(t, toks, cat=""):
     if toks and any(k in norm(tl) for k in toks) and web: return 100 if (not cat or webcat) else 85   # 85: e.g. 'Talent Community > Cohesity Careers'
     if re.search(r"(company|corporate|employer|organi[sz]ation)('?s)? ?(career|careers|jobs?|web ?site|site|page|portal)|careers? ?(web ?site|site|page|portal|section)|^careers?$", tl): return 90
     if re.search(r"\b(jobs?|careers?) (page|section|site|board)\b.{0,30}\b(your|our|the company.?s|company) (web ?site|site)|\b(your|our|the company.?s) (careers? |jobs? )?(web ?site|site|page)\b", tl): return 90   # 'Jobs page on your website'
-    if re.search(r"^(the )?(web ?site|internet|online|web|internet search|online search|web search)$", tl): return 60   # never a named search engine (Google/Bing): not where he found it
+    if re.search(r"^(the )?(web ?site|internet|online|web|internet search|online search|web search)$", tl): return 60   # never a named search engine (Google/Bing): not where the applicant found it
     if re.search(r"^(online )?(job board|job boards|job posting|job postings|job post site|job site|job search site)$", tl): return 40
     if re.search(r"^other\b|not listed", tl) and (not cat or re.search(r"other|web|site|internet|online", cat, re.I)): return 20
     return 0
@@ -1027,7 +1027,7 @@ async def fill_field(page, job, f):
         return keep(t) if await set_check(cb, True) else None
     if kind in ("text", "textarea") and TYPED_SIGN_Q.search(key or ""):
         # 2026-12-18 ModMed: "*** BY TYPING MY FULL NAME BELOW, I hereby acknowledge ..." is a typed-name e-signature: the
-        # applicant signs it himself (RULES.md: never sign e-signatures). A value left by an earlier draft is cleared.
+        # applicant signs it themselves (RULES.md: never sign e-signatures). A value left by an earlier draft is cleared.
         if cur:
             try: await fill(page, box.locator("textarea, input").first, "")
             except Exception: pass
@@ -1551,17 +1551,17 @@ async def run_one(ctx, item, s):
     _bayj = item.get("where") in ("bay", "bay-hybrid", "bay-onsite") or bool(re.search(r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland|fremont|cupertino|milpitas|foster city|burlingame|emeryville|berkeley(?! heights)|pleasanton|san ramon", item.get("loc", "") or "", re.I))
     if not _nyla and not _bayj:   # 2026-12-26 applicant: "Open for relocating, Hybrid or Remote" -> willing to relocate (was: relocates only for NYC / LA hybrid roles) (Coca-Cola 2026-10-16: generic "willing to relocate?" had answered Yes)
         G["JOB_CHOICE_RULES"].append((r"^(?!.*\b(able to|can|could) work (in|from|at) the location (listed|for this role|in (this|the) (job )?posting)).*relocat(?!ion (assistance|package|support|reimbursement))", ["Yes", "yes", "Yes, I am willing to relocate.", "Yes, I am willing to relocate", "I am willing to relocate"]))   # Exol 10-26: "able to work from the location listed ..., or willing to relocate?" on a remote role is Yes (CHOICE_RULES), not a relocation No
-    elif _nyla and not _bayj:   # an NYC / LA hybrid role he would relocate for (T-Mobile 10-16 options: Local / Statewide / Nationwide / Anywhere / Not interested)
+    elif _nyla and not _bayj:   # an NYC / LA hybrid role the applicant would relocate for (T-Mobile 10-16 options: Local / Statewide / Nationwide / Anywhere / Not interested)
         G["JOB_CHOICE_RULES"].append((r"^are you interested in relocating\??( if so,? where\??)?$", ["Nationwide", "Yes"]))
         # 2026-12-22 (Fiserv NJ): "Are you currently within commuting distance ...? If you are not ..., are you willing to relocate?"
-        # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - he relocates to NYC
+        # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - the applicant relocates to NYC
         G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,200}(willing to relocate|\bor relocate\b)|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))   # 2026-12-25 (Scholastic NYC): "willing to work remotely within a reasonable commutable distance of the New York, NY office ... or relocate at your own expense?" had answered No
     G["JOB_TEXT_RULES"] = []
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report
         _rj = REJ.hit(REJ.load(JOBS_DIR), item.get("company", ""), job.url)
-        if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected him
+        if _rj:   # applicant 2026-10-02 / 10-05: never apply again to a company that rejected the applicant
             job.report["result"] = f"NOT SUBMITTED: {_rj} rejected the applicant before (never apply again)"; return job.report
         if MIN_LEVEL_BELOW.search(item.get("title", "") or "") and not str(item.get("level_rule") or "").startswith("relaxed"):   # relaxed rows: applicant 2026-10-27
             job.report["result"] = "NOT SUBMITTED: below the applicant's minimum level (Staff / Architect / Lead / Manager / Director / VP and above)"; return job.report

@@ -47,9 +47,9 @@ here, in the repository, and are committed after each change. Personal data neve
   **Product management is IN** (applicant 2026-12-13: "You can apply to Product Manager, CTO, VP Product as well apart from engineering").
   **Technical solutions architects / field CTO / forward-deployed / AI architects at product companies are IN** (decision of 2026-12-29). They were
   excluded by queue edits of 2026-09-29/30 and by the Nov 28 digest, none of which gives a reason; the applicant's messages from before 2026-12-27 are
-  no longer readable here, so whether he once asked for it cannot be checked. What he did since points the other way: he applied to a Solutions
-  Architect role himself (Oct 14), asked for one (Nov 4), wrote "Principal AI Architect is the hottest job now. FDE , Enterprise architect" (Dec 19)
-  and "Apply to All Open AI Architects Roles" (Dec 21), and the ledger holds 43 such titles. If he says otherwise, his word counts.
+  no longer readable here, so whether the applicant once asked for it cannot be checked. What the applicant did since points the other way: the applicant applied to a Solutions
+  Architect role themselves (Oct 14), asked for one (Nov 4), wrote "Principal AI Architect is the hottest job now. FDE , Enterprise architect" (Dec 19)
+  and "Apply to All Open AI Architects Roles" (Dec 21), and the ledger holds 43 such titles. If the applicant says otherwise, the applicant's word counts.
   Pure sales / customer success / pre-sales careers stay out.
 - Excluded titles: unleveled ("Software Engineer") unless the posting shows seniority or pay (rule below), co-founder.
   **AI solution(s) engineer titles are IN** (applicant 2026-10-19 10 PM PT, commit feb5cd4e: "There are too many AI solution architect, AI
@@ -1387,8 +1387,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (v2026.12.19.1, sent to the applicant) now answer: U.S. citizen, authorized Yes, sponsorship No.
 - 2026-12-19 ~12:50 AM PT (bot fix, Raymond James Workday forms): the shared option filter (tools/apply.py mask_hear, used by the
   Greenhouse, Workday, Oracle and Jobvite bots) now never picks (1) an in-progress / incomplete / expected degree ("Bachelor's - In
-  Progress" had been picked; his bachelor's is complete), (2) an option claiming he lives within commuting distance of an office the
-  question places outside the Bay Area, or (3) an option claiming he will relocate anywhere but New York City. Negated options
+  Progress" had been picked; the applicant's bachelor's is complete), (2) an option claiming the applicant lives within commuting distance of an office the
+  question places outside the Bay Area, or (3) an option claiming the applicant will relocate anywhere but New York City. Negated options
   ("No, I do not ...") stay usable. The "desired annual compensation" menu rule no longer prefers "$220,000" (an old floor): a pay menu
   without a $250K+ option is left for the applicant. No earlier submitted report had an in-progress degree. Raymond James x2
   (St. Petersburg FL hybrid) went to Apply Myself (on-site commitment + pay menu below the floor).
@@ -1412,7 +1412,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ("Describe ... Please briefly address: ...") and typed the city into three short-answer questions: it now skips labels with
   essay words (describe / explain / tell us / share / briefly / example / how / why) or 100+ characters. (2) An inverted
   certification ("By selecting Yes, I certify that I am not excluded ... sanctioned from participation in any federal or state
-  healthcare program") matched the OFAC "sanction" rule and got "No": a new CHOICE rule answers Yes (he is not excluded or
+  healthcare program") matched the OFAC "sanction" rule and got "No": a new CHOICE rule answers Yes (the applicant is not excluded or
   convicted, as the exclusion and catch-all rules already state), and the OFAC rule now skips healthcare-program labels.
   No earlier submitted report had either problem. Stanford Sr AI Architect -> Apply Myself (essays). Clearwater Sr SDE
   (NY hybrid, fintech SaaS) submitted -> Saturday 4.
@@ -1564,7 +1564,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   GitHub's careers site (github.careers) redirects to a "careers site unavailable" page. LESSON: api.ashbyhq.com answers 401 to every
   path outside the posting API (robots.txt included), so a 401 on such a path is not a refusal: the lane's 1-hour pause on it was
   removed at 04:19Z. A Workday 429 at ~04:10Z (first Red Hat search) paused Workday to 05:13Z.
-- 2026-12-21 ~05:30Z (applicant): "Hyperion AI has already ended on June 2026, So you don't need to worry" (answering whether he
+- 2026-12-21 ~05:30Z (applicant): "Hyperion AI has already ended on June 2026, So you don't need to worry" (answering whether the applicant
   would keep an outside business / board seat / second job if hired) and "Read both attached resumes" (the Distinguished
   Architect AI and Executive AI Leader "Updated" PDFs: byte-identical to the 12-17 uploads the bots already use as
   f/Ambarish_Krishnamurthy_Resume.pdf (IC / architect) and f/Ambarish_Krishnamurthy_Executive_Resume.pdf (leadership)).
@@ -1727,7 +1727,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     reset or change a password.
   * Ashby / Lever still only through the applicant's Chrome auto page (Ashby marks cloud submissions as spam): one Start
     press runs the whole queue.
-  * New Jersey senior roles count as NYC-area in the bots' relocation answers (apply.py _nyla / apply_workday.py _nyla; he
+  * New Jersey senior roles count as NYC-area in the bots' relocation answers (apply.py _nyla / apply_workday.py _nyla; the applicant
     relocates to NYC and commutes); "Berkeley Heights" no longer reads as Berkeley, CA. Workday "commuting distance ... willing to
     relocate?" -> "Yes, I am willing to relocate." for NY / NJ roles.
   * STRICT5 (harvest.py) also matches "in person in NYC, five days a week" and "work in-person in New York City, 5 days a week";
@@ -2340,7 +2340,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     resumes do not show. "__ASK__" does the same for choice questions (other professions, micro-frontends, "one of the above
     states").
   - TECH_DEFAULT (the trading-systems paragraph) only where NO_TECH does not match and TECH_WORK + TECH_ASKS both do.
-  - place_claim(): an option saying he lives or is based outside the Bay Area, lives locally, or needs relocation support is
+  - place_claim(): an option saying the applicant lives or is based outside the Bay Area, lives locally, or needs relocation support is
     never picked; "willing to relocate" options are.
   - Test tools live in the scratchpad (filler/corpus.js, filler/whichx.js, filler/lever_try.py).
 - 2026-12-28 ~20:10Z (filler 2026.12.28.8, tools/apply.py FRONT_TEXT / FRONT_CHOICE / YEARS_OF, num_band / band_index): "How many years of
@@ -2430,14 +2430,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     move forward") had set off a relocation rule and answered Yes. No application was sent with it (36 saved answers checked).
   - xtalks.com answered 403 to a job page: paused, not to be retried.
   - Before calling a rule "my own invention", check how far the evidence reaches: tools usersaid.py only sees messages since 2026-12-27 (the container change); older words survive only in commit messages and in this file.
-- 2026-12-29, saved answers (tools/apply.py, tools/cover.py): only facts that stand in the two current resumes or that the applicant stated himself.
+- 2026-12-29, saved answers (tools/apply.py, tools/cover.py): only facts that stand in the two current resumes or that the applicant stated themselves.
   No figures, incidents, customer stories or preferences beyond them. A question that asks for a particular story with none on file stays with the
   applicant (rule value "" or "__ASK__"). `tools/list_long_answers.py` lists every long answer for a check against the resumes; do that after each
   resume change. Which employer a fact belongs to: Intel SGX exchange design = Ankr; Go/FastAPI services, Azure Functions gateways, smart order router =
   Motocho; Jenkins and Puppet = Barclays Capital; Pinecone/RedisVector, MCP servers, evaluation scorecard = Hyperion AI (ended June 2026, past tense);
   OpenAI/LangChain research assistants, Vertex AI work, OpenTelemetry/Prometheus/Grafana, TensorFlow/TFX = Yahoo Finance; journals and replay engines =
   JPMorgan Chase; PostgreSQL, Temporal/Kafka, tokenized deposits, stablecoins, Fireblocks custody = the current client. vLLM: integration analysis at
-  Hyperion AI; his own daily use of it may be mentioned. Pay bands always through "__PAY__250000-325000".
+  Hyperion AI; the applicant's own daily use of it may be mentioned. Pay bands always through "__PAY__250000-325000".
 - 2026-12-29: solutions-architect and customer-facing questions: sales figures (quota, deal size), co-selling, partner programs and "what did you build
   with our product" are the applicant's to answer.
 - 2026-12-29: whenever harvest.py's title words change, sources that filter titles before saving (teal, kariaa, sites, desites, dejobs, jazz_map, yc_map,
@@ -2453,14 +2453,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   restrictions" = No.
 - 2026-12-29 ~04:00Z (title words): harvest.py's ENG / LEVEL let through what the applicant asked for by name and what had been dropped before any other check:
   CIO / CDO / CAIO, "Head of Digital Assets", "Blockchain Lead", "Head of Web3 / Crypto / Tokenization", "C++ Lead", "VP Eng", "Head of Tech", "GenAI Lead",
-  "Application Development", "MTS - ...", "Senior Director, Products" (his words: "CTO, CIO, Head of Eng, Senior Director ..."; "Focus on applying Digital Asset,
+  "Application Development", "MTS - ...", "Senior Director, Products" (the applicant's words: "CTO, CIO, Head of Eng, Senior Director ..."; "Focus on applying Digital Asset,
   Web3, Crypto, Blockchain lead roles"; "C++ Manager"). Sales, marketing and compliance titles with the same words stay out. When these words change, read
   the sources again that filter titles before saving (Teal, Kariaa, career sites, DirectEmployers, dejobs, JazzHR, YC, Index, Workable, Eightfold maps, JobTarget,
   SmartRecruiters, Oracle, Built In, feeds, Dice, LinkedIn, Getro).
 - 2026-12-29 ~04:00Z (rejections): a rejection stored without a role name does not block anything, so gates.py now says "CHECK GMAIL: an earlier rejection has no role
-  name on file". Look the old role up before applying (his rule: not the same role again, other roles are fine).
-- 2026-12-29 ~04:15Z (applicant's own facts): "Have you ever been terminated from / dismissed from / asked to leave a job?" had a saved "No" that nobody ever got from him.
-  It is left to him now in every bot and in the filler (__ASK__), together with "10+ years in executive leadership" (the resumes show Director level from 2021).
+  name on file". Look the old role up before applying (the applicant's rule: not the same role again, other roles are fine).
+- 2026-12-29 ~04:15Z (applicant's own facts): "Have you ever been terminated from / dismissed from / asked to leave a job?" had a saved "No" that nobody ever got from the applicant.
+  It is left to the applicant now in every bot and in the filler (__ASK__), together with "10+ years in executive leadership" (the resumes show Director level from 2021).
 - 2026-12-29 ~04:20Z (ADP Workforce Now, guest form; no robots.txt; nothing to solve): Apply = #recruitment_jobDescription_apply; name / email / phone = #guestFirstName, #guestLastName,
   #guestEmail, #login_view_phone; Continue = #recruitment_login_recaptcha; sdf-radio-button[value="EMAIL"], Send = #recruitment_login_guestLogin; code field #oneTimePassWord,
   Verify = #recruitment_login_verifyOTP (the code mail comes from SecurityServices_NoReply within seconds). Then: second input[type=tel] is empty and required; country first
@@ -2481,7 +2481,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-29 ~05:55Z: `./placefix.sh` (offline, ~2 min; run after Teal / Kariaa / career-site reads) re-reads the texts of postings filed under another place: cityfix.py (text offers San Francisco / New York) and remotefix.py (text says the job can be done remotely in the US). First full pass: 32,898 + 21,691 postings, 99 passed the rules, 1 worth a look (a data and AI program lead, remote beyond 50 miles of two offices), and its job number showed a first posting in September. "Remote option for candidates more than 100 miles away" at one cable company applies only to postings that also list a virtual place.
 
 - 2026-12-29 ~05:55Z: second look at roles left out only for a skill, for being at a consulting firm, or as "customer-facing":
-  skills the applicant has confirmed himself (C#/.NET, Azure, TypeScript/JS, Node.js, React, Spark/Databricks, SQL) are not a
+  skills the applicant has confirmed themselves (C#/.NET, Azure, TypeScript/JS, Node.js, React, Spark/Databricks, SQL) are not a
   reason to leave a role out. Two came back that way (remote C#/.NET architect role on UKG; New York hybrid backend principal on
   Workable). A UKG posting page carries PostedDate in CandidateOpportunityDetail(...). argano.com answers 403 (address blocked):
   not read. Jobgether offer ids start with the discovery time in hex seconds (first 8 digits), not the posting day.
@@ -2566,7 +2566,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     forms fill completely with filler 2026.12.29.7. Fixed there and in the bots: a question about a student / temporary visa status (F-1, J-1, CPT, OPT, H-1B) is No (U.S. citizen;
     it got Yes from the "work authorization" rule; no application sent so far had it); a heading over a whole section of a form is not the question of its fields
     (Pinpoint: the profile link landed in the address boxes); a field with a length limit gets a shorter true answer, never a cut-off one; relatives at the company: No;
-    which of the employer's values speaks to him: left to the applicant. The street address stays his (Setup in the filler has an optional field for it).
+    which of the employer's values speaks to the applicant: left to the applicant. The street address stays the applicant's (Setup in the filler has an optional field for it).
   * SmartRecruiters opens a DataDome check at once in this machine's browser: only in the applicant's own browser. Embrace (Zoho) ends with an image code, JazzHR forms with
     the "I'm not a robot" box, Workable with a check on Submit: Apply Myself stays right for all of them.
   * job-boards.eu.greenhouse.io refused (Cloudflare) again at 13:40Z after ~50 pages at 7 s: at most ~45 boards per go, then an hour's pause (126 of the new boards left in $SC/probe/eu_left.txt).
@@ -2591,12 +2591,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Zoho Recruit (.com, .eu, .in): first name, phone, currency, years of experience, expected salary and highest qualification had stayed blank unreported: labels are read from cx-prop-label, "-None-" counts as empty, the asterisk is
     looked for on the row, number boxes get a plain number.
   * Number-only boxes everywhere (also Ashby): "$250,000 - $325,000" cannot be typed there and left the box empty, so the automatic run skipped the job. Now 250000; years, team size and notice period (days / weeks) likewise.
-  * A question whether he can be in the office five days a week (or "Monday-Friday") is left to him in the filler and in every bot: such roles are out in New York and San Francisco (applicant 2026-12-22; replaces the
+  * A question whether the applicant can be in the office five days a week (or "Monday-Friday") is left to the applicant in the filler and in every bot: such roles are out in New York and San Francisco (applicant 2026-12-22; replaces the
     2026-09-30 answer "5 days on-site OK in the Bay Area").
   * Job title and employer for the "why" answers come from the page's own job data (schema.org) first, then a cleaned heading: "Apply", "Career Page", "Candidate Experience Site" and tag lines are cut; Oracle's title is kept from the posting page.
 - An application form can state an office rule the posting does not mention: The Ride Platform's (Workable) asks for Monday-Friday in the office: dropped. Look at the form's questions before listing a role by hand.
 - 2026-12-29 17:45Z: form filler 2026.12.29.11 (Oracle Recruiting and Jobvite, tested on saved copies of three Oracle forms with the menus re-created from Oracle's public page script, and on one live Jobvite form; nothing sent):
-  * Oracle: city (a plain "City" list may show the bare name), county, country code, "Which social media platform?" (LinkedIn), school list ("Other" when his university is not listed), the self-suggesting address box (street from Setup, else open).
+  * Oracle: city (a plain "City" list may show the bare name), county, country code, "Which social media platform?" (LinkedIn), school list ("Other" when the applicant's university is not listed), the self-suggesting address box (street from Setup, else open).
     The last box "Full Name" is the e-signature: never filled, by any bot or by the filler; the same for a name box inside a block that speaks of a signature.
   * Jobvite: resume and cover letter go into its two hidden file boxes; the optional "visible inside LinkedIn Recruiter" box stays unticked.
   * All bots: pay-band rules end with a match by number (__PAY__250000-325000); bars or suspensions by a financial regulator -> No; "minimum salary requirement" lists by number.
@@ -2606,7 +2606,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   /api/), growjo.com (city lists; the industry pages time out), api.llama.fi/protocols (crypto projects; /raises needs payment). query.wikidata.org closes /sparql: not used.
   First pass: ~1,300 companies, 38 new boards, no fresh posting that fits. Repeat monthly for new rounds only.
 - 2026-12-29 18:16Z form filler 2026.12.29.12: a "Where do you currently live?" menu that lists states, regions or countries (not towns) now gets California / United States instead of staying
-  open; "Do you plan to move out of the state / country ..." is the applicant's own plan and is left to him (bots: __ASK__).
+  open; "Do you plan to move out of the state / country ..." is the applicant's own plan and is left to the applicant (bots: __ASK__).
 - 2026-12-29 18:30Z second pass, funded companies: 2,359 companies' own websites read (aifunding.me, funding.alleywatch.com for two years of New York rounds, growjo.com, api.llama.fi). About 85
   boards added (66 Ashby, 13 Lever, 23 Greenhouse names in the private first list, 10 Breezy, 1 HiBob, 2 Gem); 0 fresh fitting postings on them: the followed boards cover the hiring companies, the
   week is thin. Six venture boards added from published lists (docs.google.com, venturecapitalcareers.com, nycstartups.beehiiv.com, Duke's career hub): careers.banktechventures.com,
@@ -2739,3 +2739,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (`never(host)`: Consider by DNS, Indeed, Ladders, VentureLoop, Glassdoor, hosts closed to Claude ...) now sits in robotwatch.py, robchk.py and the browser tools, so a blocked
   host is skipped by itself. app.trinethire.com closes itself to ClaudeBot / anthropic-ai: not read. www.paradigm.xyz/careers is Paradigm's own page (2,105 portfolio jobs with
   company, title, place, age and direct link; plain HTML): all US employers on it are followed already; read it once a week with probe/gap/paradigm parsing.
+- 2026-12-30 04:20Z Investors' own job pages read once: Heavybit (all Ashby / Greenhouse, now followed), Lowercarbon (2 roles), Citi Ventures (jobs.citi.com, investing roles), Village Global,
+  RockawayX and Slow Ventures (no openings shown). Nothing to read daily there. SRE / DevOps titles: this week only 37 passed every other check, one of them usable, so the filter costs little.
+- 2026-12-30 Wording: the applicant never stated pronouns; notes, comments and messages say "the applicant" / they. (Pronoun questions on forms: unchanged, a plain He/Him option only; optional ones stay blank.)
