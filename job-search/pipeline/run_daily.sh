@@ -47,7 +47,7 @@ run adpmy python3 adpmy.py $T 7 &        # employers' own career sites on ADP My
 run rfj  python3 remotefirst.py $T 7 &   # Remote First Jobs' free public jobs API (21,000 employers' career pages, remote roles; about 20 minutes)
 run faj  python3 fastaijobs.py $T 7 changed &   # fastaijobs.com: AI startups whose page changed since the last read (about 200 a day)
 run tgf  python3 tangerine.py $T 7 &     # tangerinefeed.net: remote roles, about 30 pages
-M=active; [ $(date +%u) = 1 ] && M=all; run iso python3 -u isolved.py $T 7 $M &   # ~7,400 mid-size employers on iSolved (2026-12-30); Mondays all of them, else the active ones
+[ $(date +%u) = 1 ] && { run iso python3 -u isolved.py $T 7 all & }   # ~7,400 employers on iSolved, mostly local businesses (first pass 2026-12-30: almost no technology roles): Mondays only
 wait
 for x in rfj faj tgf iso; do   # aggregators: screened offline with the usual title / place / pay / company rules; the employer's own posting and date are checked by hand
   [ -s $H/${x}_${T}_raw.json ] && HARVEST_FROM=$H/${x}_${T}_raw.json HARVEST_ALL=1 HARVEST_UNLEVELED=1 HARVEST_UNLEV_BAY=180000 timeout 600 python3 harvest.py ${x}s$T 7 all > $H/d_${x}s_$T.log 2>&1

@@ -5385,5 +5385,7 @@
 "trimarkassoc": {"name":"Trimark Associates","tier":"core"},
 "lhw": {"name":"The Leading Hotels of the World","tier":"core"},
 "cortina": {"name":"Cortina Solutions","tier":"core"},
-"storyconstruction": {"name":"Story Construction","tier":"core"}
+"storyconstruction": {"name":"Story Construction","tier":"core"},
+"butlr": {"name":"butlr","tier":"core"},
+"voliroar": {"name":"voliroar","tier":"core"}
 }

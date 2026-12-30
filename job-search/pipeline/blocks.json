@@ -5169,16 +5169,10 @@
   "at": "2026-12-30T01:46:42Z"
  },
  "job-boards.eu.greenhouse.io": {
-  "until": 1798641729.6361628,
+  "until": 1798728190.091314,
   "code": 403,
-  "at": "2026-12-29T14:40:45Z",
-  "said": {
-   "content-type": "text/html; charset=UTF-8",
-   "cf-mitigated": "challenge",
-   "server": "cloudflare",
-   "body": "Just a moment... (Cloudflare challenge)"
-  },
-  "note": "Cloudflare human check for automated readers (2026-12-29 14:40Z): no bulk reading for a day, never past the check"
+  "at": "2026-12-30T14:43:10Z",
+  "note": "refuses at the second page: once a day at most"
  },
  "www.hatz.ai": {
   "until": 1798457613.6710753,
