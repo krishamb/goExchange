@@ -8,7 +8,8 @@ FIXED = {"indeed.com": "Indeed: never", "simplyhired.com": "Indeed company: neve
          "metacareers.com": "never", "careers.hadrian.io": "never", "jobs.a16z.com": "Consider", "careers.celesta.vc": "Consider", "hiring.cafe": "refuses", "linkedin.com": "one guest search a day by li.py only",
          "jobs.lever.co": "closed to Claude (use api.lever.co)", "app.trinethire.com": "closed to Claude", "ats.rippling.com": "403", "remoteok.com": "closed to Claude", "aifunding.me": "closed to Claude",
          "careers.werner.com": "closed to Claude", "npag.com": "closed to Claude", "www.ons.org": "closed to Claude", "fleetdm.com": "closed to Claude", "jobs.dayforcehcm.com": "refused", "simplify.jobs": "denied",
-         "fundup.ai": "closed to Claude", "www.startuphub.ai": "closed to Claude", "seedtable.com": "Cloudflare check"}
+         "fundup.ai": "closed to Claude", "www.startuphub.ai": "closed to Claude", "seedtable.com": "Cloudflare check",
+         "vcbacked.co": "its terms forbid automated reading"}
 def never(h):
     h = (urlsplit(h).netloc if "//" in h else h.split("/")[0]).split(":")[0].lower().strip(".")
     for k, v in FIXED.items():

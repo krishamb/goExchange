@@ -2778,4 +2778,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~07:08Z never_hosts.py now checks an address with a path against the site's own robots.txt as well (`python3 never_hosts.py https://site/path`): Claude's names first, else "*", longest rule
   wins. Run it on the exact address before the first page of any new site; reading robots.txt by eye let one slip through (fundup.ai closes its funding list to Claude: 403, nothing read, blocked now;
   startuphub.ai closes itself to Claude, seedtable.com has a Cloudflare check).
-- 2026-12-30 ~07:08Z funding news: www.vcbacked.co/daily/<date> (day's rounds with the news link) and runtimewire.com/fundings/weekly/<Monday> are open; Dec 17-29 held no US company worth a look.
+- 2026-12-30 ~07:12Z www.vcbacked.co (startup directory by city, "AI 1000" lists, daily funding digest): its robots.txt is open, but its terms forbid automated reading and extraction beyond paid
+  exports. I read the terms too late: a script had already loaded 24 of its pages, and for about two minutes a probe had asked Ashby's and Lever's public feeds about company names from its lists. The
+  probe was stopped and kept no results, the pages and names are deleted, and the site is blocked in never_hosts.py. New rule: before reading more than a few pages of a new directory or data site, read
+  its terms page as well as its robots.txt. runtimewire.com/fundings/weekly/<Monday> is open but thin (two or three rounds a week).
