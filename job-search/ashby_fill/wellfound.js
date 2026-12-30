@@ -138,9 +138,14 @@ function ldDate() {   // datePosted of the page's own JobPosting record, when it
   for (const e of document.querySelectorAll('script[type="application/ld+json"]')) { try { const r = walk(JSON.parse(e.textContent), 0); if (r) return r; } catch (x) {} }
   return '';
 }
+function pageDate(id) {   // the page's own data block: when this listing went live
+  const e = document.getElementById('__NEXT_DATA__'); if (!e || !id) return 0;
+  const walk = (o, n) => { if (!o || typeof o !== 'object' || n > 9) return 0; const t = o.liveStartAt || o.live_start_at || o.postedAt; if (t && String(o.id) === id) return isNaN(+t) ? Date.parse(t) || 0 : +t * (+t < 1e11 ? 1000 : 1); for (const v of Object.values(o)) { const r = walk(v, n + 1); if (r) return r; } return 0; };
+  try { return walk(JSON.parse(e.textContent), 0); } catch (x) { return 0; }
+}
 function rowOld(row) { const m = String(row || '').match(AGO); return !!m && ((!!m[1] && !cfg().repost) || agoDays(m) > (D.days || 7)); }
 function ageWhy() {   // '' = new enough
-  const lim = D.days || 7, m = bodyText().slice(0, 9000).match(AGO), ld = Date.parse(ldDate()), a = m ? agoDays(m) : -1, b = ld ? Math.floor((Date.now() - ld) / 86400000) : -1;
+  const lim = D.days || 7, m = bodyText().slice(0, 9000).match(AGO), ld = Math.min(...[Date.parse(ldDate()), pageDate(jobIdOf(location.pathname))].filter(x => x > 0)), a = m ? agoDays(m) : -1, b = isFinite(ld) ? Math.floor((Date.now() - ld) / 86400000) : -1;
   if (a < 0 && b < 0) return 'no posting date shown';
   if (Math.max(a, b) > lim) return `older than ${lim} days (${a >= b ? clean(m[0]) : 'posted ' + new Date(ld).toISOString().slice(0, 10)})`;
   return m && m[1] && !cfg().repost ? `an older job, only re-posted (${clean(m[0])})` : '';
@@ -154,8 +159,8 @@ function jobLinks() {
     if (a.closest('#' + PANEL_ID)) continue;
     let u; try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { continue; }
     if (!/(^|\.)wellfound\.com$/.test(u.hostname)) continue;
-    const id = jobIdOf(u.pathname); if (!id) continue;
-    out.push({ id, a, url: u.origin + u.pathname });
+    const sl = u.searchParams.get('job_listing_slug') || '', id = jobIdOf(u.pathname) || (sl.match(/^\d{4,}/) || [])[0]; if (!id) continue;   // the signed-in list can open a job as "?job_listing_slug=123-title"
+    out.push({ id, a, url: jobIdOf(u.pathname) ? u.origin + u.pathname : `${u.origin}/jobs/${sl}` });
   }
   return out;
 }
@@ -537,6 +542,7 @@ async function collectUi() {
   }
   run.pending = pend.concat(keep).map((x, i) => [rank(x.title), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   saveRun(run);
+  if (!found.length) { ui(); status('No job links found on this page. Scroll down once and press "Collect this page" again, or open one of Wellfound\'s role searches. If it stays empty, send Claude a screenshot of the page.'); return; }
   const top = Object.entries(why).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, v]) => `${v} ${k}`).join('; ');
   ui();
   status(`Found ${found.length} jobs on this page; ${keep.length} pass your rules (queue ${run.pending.length}).${top ? '\nLeft out: ' + top : ''}\nCollect another search, or press Start.`);
