@@ -17604,5 +17604,77 @@
   "title": "Staff Software Engineer, Voice AI",
   "why": "asks for hands-on voice AI in production (speech-to-text, text-to-speech, telephony), not on the resume; the Senior Software Engineer role is taken instead",
   "at": "2026-12-30T19:59:06Z"
+ },
+ "https://careers.elevancehealth.com/cx-ai-interventions-lead-digital-reporting-lead/job/D3A1A1DB261D0DDA5D6D8298C65AF37E": {
+  "company": "Elevance Health",
+  "title": "CX AI Interventions Lead (Digital Reporting Lead)",
+  "why": "digital reporting / customer-experience analytics, not engineering",
+  "at": "2026-12-30T20:08:55Z"
+ },
+ "https://jobs.workable.com/view/3wwzeEoQHUwn71rPfou9VC/hybrid-lead-product-manager%2C-customer-platform-(ui-%26-api)-in-new-york-at-predoc": {
+  "company": "Predoc",
+  "title": "Lead Product Manager, Customer Platform (UI & API)",
+  "why": "asks for 7+ years of product management",
+  "at": "2026-12-30T20:33:30Z"
+ },
+ "https://jobs.workable.com/view/r1wK4saJRHCoZ79GtrG6i1/hybrid-senior-product-manager%2C-workflow-automation-in-new-york-at-predoc": {
+  "company": "Predoc",
+  "title": "Senior Product Manager, Workflow Automation",
+  "why": "asks for products built for clinical operations; pay up to $195K, product manager level",
+  "at": "2026-12-30T20:33:30Z"
+ },
+ "https://jobs.ashbyhq.com/eightsleep/e23f8002-ffc8-49b6-b44e-2f14f27b6159": {
+  "company": "Eight Sleep",
+  "title": "Data Engineer",
+  "why": "unleveled data engineer; wants mastery of dbt and Snowflake, neither on the resume",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobs.ashbyhq.com/rollstack/74986998-5f43-4ef4-a5bf-9ab3bddc1f94": {
+  "company": "Rollstack",
+  "title": "Product Manager, US/Canada east",
+  "why": "asks for 4+ years as product manager at a data company or in BI reporting",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e": {
+  "company": "Liquid AI",
+  "title": "Member of Technical Staff - Distributed ML Systems & Algorithms",
+  "why": "training-algorithm research; the Compute Infrastructure role is taken instead",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobs.ashbyhq.com/SoLo%20Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2": {
+  "company": "SoLo Funds",
+  "title": "Senior Infrastructure and Security Engineer",
+  "why": "security role: 3+ years focused on security",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobs.ashbyhq.com/SoLo Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2": {
+  "company": "SoLo Funds",
+  "title": "Senior Infrastructure and Security Engineer",
+  "why": "security role: 3+ years focused on security",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobicy.com/jobs/173530-enterprise-solutions-architect-2": {
+  "company": "Navan",
+  "title": "Enterprise Solutions Architect",
+  "why": "company limit",
+  "at": "2026-12-30T21:06:51Z"
+ },
+ "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169428629-regional-architect": {
+  "company": "Check Point Software Technologies",
+  "title": "Regional Architect",
+  "why": "network-security pre-sales, needs Check Point products, 40-50% travel",
+  "at": "2026-12-30T21:07:08Z"
+ },
+ "https://remotefirstjobs.com/companies/trupanion/jobs/manager-crm-product-management-910841": {
+  "company": "Trupanion",
+  "title": "Manager, CRM Product Management",
+  "why": "Seattle office three days a week, Appian / CRM",
+  "at": "2026-12-30T21:07:08Z"
+ },
+ "https://remotefirstjobs.com/companies/wrs-health/jobs/ai-engineer-910939": {
+  "company": "WRS Health",
+  "title": "AI Engineer",
+  "why": "unleveled prompt-engineering role, no pay stated",
+  "at": "2026-12-30T21:07:08Z"
  }
 }

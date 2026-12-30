@@ -84196,5 +84196,29 @@
   "id": "0ab049f98dab",
   "added": "2026-12-30T19:59:06Z",
   "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Resend",
+  "title": "Backend Engineer, Trust and Safety",
+  "url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119",
+  "apply_url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119/application",
+  "note": "Posted 2026-12-30 (ashby); Remote, Remote (Americas); $165,000 - $220,000. Posted 2026-12-30 (employer's board); fully remote, Americas; $165K-$220K. Technical lead of the Trust & Safety squad (email API used by 6 million developers): real-time enforcement within a few milliseconds, queues, distributed systems; 8+ years. Source: hourly sweep 1230k.",
+  "id": "40ee9a3e687c",
+  "added": "2026-12-30T21:06:51Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Liquid AI",
+  "title": "Member of Technical Staff - Compute Infrastructure & Security",
+  "url": "https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738/application",
+  "note": "Posted 2026-12-30 (ashby); Hybrid, San Francisco (hybrid); pay not stated. Posted 2026-12-30 (employer's board); San Francisco hybrid; pay not stated. GPU fleet, large sandbox platform, isolation; Kubernetes, Linux, Python plus C++ / Go / Rust. Source: hourly sweep 1230k.",
+  "id": "6ef36686dbdd",
+  "added": "2026-12-30T21:06:51Z",
+  "sent": []
  }
 ]
