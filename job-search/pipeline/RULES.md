@@ -2913,3 +2913,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   service in bulk). Measured: nine single requests in eight minutes were answered, the tenth got 429, so the allowance is about one request a minute: WDJ_GAP=75. Order: private wdrank.py (871 employers open under
   the rules, 242 with fitting titles seen before). From the second read of an employer on, a posting is new when its number was not in the last map. Settle a hit with one read of its posting (private wdposting.py).
   An application by the Workday bot goes first: don't start or continue the maps while one is waiting. Postman's manager roles (New York): five office days, out.
+- 2026-12-30 ~15:40Z (Greenhouse, replaces "next round one hour after a refusal"): `gh_loop.py <tag prefix> [minutes] [boards]` reads round after round, one request every 12 s, with a growing back-off: 5 minutes
+  after a refusal, then 10, 20, 40, 60 while rounds get fewer than 5 boards. Reason: 22 rounds from Dec 28 to 30 got 0 to 132 boards and the length of the wait before them made no difference (3 boards after five
+  hours, 132 after one hour): the allowance is shared with other readers. Start it as a tracked command (it ends by itself); results and new roles are in harvest/gh_loop_<prefix>.console. gh_round.sh stays for
+  a single round.
