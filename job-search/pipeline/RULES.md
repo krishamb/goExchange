@@ -2933,3 +2933,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   like something that refills with time and is shared with others, so waiting longer between requests does not help; the growing back-off stays.
 - 2026-12-30 ~17:20Z **Paradox career sites** (page source names `cdn.sites.paradox.ai`): `<host>/sitemap.xml` names `sitemap-<id>-en.xml` with every `/<title>/job/<requisition>` and a lastmod; each posting page
   carries JSON-LD with datePosted. When a site has just moved to the platform every job carries the day of the move: look for the number's neighbours before calling a role new. sites.py reads these hosts as they are.
+- 2026-12-30 ~17:50Z **Counting what sits in Spam** (Gmail connector): Spam can't be opened from here, but a search with `in:spam` answers with the number of messages held back ("omittedContent ... SPAM", also
+  resultCountEstimate). Works with words, subject: and from: (checked with control searches). THREAD_VIEW_IDS_ONLY keeps it short. Uses: (1) a code or confirmation that never came; (2) every day
+  `in:spam newer_than:2d interview -unsubscribe` and `in:spam newer_than:2d (recruiter OR "hiring manager" OR "phone screen") -unsubscribe`: when the count is above zero, give the applicant the exact search to type
+  (only they can look). An empty answer {} means none. This also closed the open point about one-click applications on Ashby: no mail from that system sits in Spam.
+- 2026-12-30 ~17:45Z **topheads.py: director-and-above roles from TOPHEADS' public company pages** (~4,800 employers; title, place, posting day, posted pay, link to the employer's posting). robots.txt invites AI readers
+  by name, the terms (read in full in a browser, the plain page shows only the section titles) say nothing against it. One page at a time, 1 s apart. Links often go to other job sites (adzuna, whatjobs, indeed): those are
+  never opened, the employer's own posting is looked up instead. Country-only places ("US", "United States") count as "maybe remote". The site offers members a connector for assistants: only if the applicant signs up.
+- 2026-12-30 ~17:42Z **Workday job maps: refused at 16:33, 16:44 and 17:41Z (human check each time)**: no more tries on the same day; one try the next morning at most.

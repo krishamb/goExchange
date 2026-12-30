@@ -11,7 +11,7 @@
 # owntitles.py: ~730 funded companies' own careers pages in a browser (roles that no job board carries; new = not there at the last run).
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (alert e-mails only), Eightfold's search service (eightfold.py, refuses quickly).
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
-[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw fw aij adpmy rfj faj tgf iso]"; exit 1; }
+[ -n "$T" ] || { echo "usage: run_daily.sh <tag> [only: dj jt wk cc orc site jazz jb ap srs gem ts ld de e8 own re mc av sf rw fw aij adpmy rfj faj tgf iso th]"; exit 1; }
 shift; ONLY=" $* "; cd "$(dirname "$0")" || exit 1; export GATES_NO_CAP=1
 want() { [ "$ONLY" = "  " ] || [[ "$ONLY" == *" $1 "* ]]; }
 run() { local n=$1; shift; want "${n%_*}" || return 0; timeout 7000 env "$@" > $H/d_${n}_$T.log 2>&1; echo "exit $?" >> $H/d_${n}_$T.log; }
@@ -47,6 +47,7 @@ run adpmy python3 adpmy.py $T 7 &        # employers' own career sites on ADP My
 run rfj  python3 remotefirst.py $T 7 &   # Remote First Jobs' free public jobs API (21,000 employers' career pages, remote roles; about 20 minutes)
 run faj  python3 fastaijobs.py $T 7 changed &   # fastaijobs.com: AI startups whose page changed since the last read (about 200 a day)
 run tgf  python3 tangerine.py $T 7 &     # tangerinefeed.net: remote roles, about 30 pages
+run th   python3 topheads.py $T 7 110 &   # topheads.ai: director-and-above roles on ~4,200 company pages (about two hours; pages read in the last 20 hours are skipped)
 [ $(date +%u) = 1 ] && { run iso python3 -u isolved.py $T 7 all & }   # ~7,400 employers on iSolved, mostly local businesses (first pass 2026-12-30: almost no technology roles): Mondays only
 wait
 for x in rfj faj tgf iso; do   # aggregators: screened offline with the usual title / place / pay / company rules; the employer's own posting and date are checked by hand
@@ -59,6 +60,7 @@ python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first
 echo "topstartups leads and new boards: $H/ts_${T}_new.json, $H/ts_${T}_boards.json (check at the employer)"
 grep '^  + ' $H/d_re_$T.log 2>/dev/null | cut -c1-230   # remote executive roles not judged before
+grep -hE 'NEW |^soft [0-9-]' $H/d_th_$T.log 2>/dev/null | cut -c1-260   # TOPHEADS: look up the employer's own posting first
 grep -h '^  + ' $H/d_fw_$T.log $H/d_aij_$T.log $H/d_adpmy_$T.log 2>/dev/null | cut -c1-260   # new roles from findweb3.com, aijobs.ai and ADP My Jobs
 timeout 300 python3 repost.py 4 2>/dev/null | grep -E '^(KEPT|soft) ' | cut -c1-260   # never-sent roles from our lists that were posted anew this week under another link
 grep -hE '^(CLOSED|CHANGED)' $H/d_rw_$T.log 2>/dev/null | cut -c1-260   # sources whose robots.txt changed
