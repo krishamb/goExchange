@@ -2936,8 +2936,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~17:50Z **Counting what sits in Spam** (Gmail connector): Spam can't be opened from here, but a search with `in:spam` answers with the number of messages held back ("omittedContent ... SPAM", also
   resultCountEstimate). Works with words, subject: and from: (checked with control searches). THREAD_VIEW_IDS_ONLY keeps it short. Uses: (1) a code or confirmation that never came; (2) every day
   `in:spam newer_than:2d interview -unsubscribe` and `in:spam newer_than:2d (recruiter OR "hiring manager" OR "phone screen") -unsubscribe`: when the count is above zero, give the applicant the exact search to type
-  (only they can look). An empty answer {} means none. This also closed the open point about one-click applications on Ashby: no mail from that system sits in Spam.
+  (only they can look). **A count above zero is real; an empty answer {} is not proof of "none"**: the tool's own description says spam is usually removed before the search runs and then not counted. For
+  one-click applications on Ashby the count was empty while control searches gave counts: a hint that no mail from that system sits in Spam, not more; the applicant's own look still settles it.
 - 2026-12-30 ~17:45Z **topheads.py: director-and-above roles from TOPHEADS' public company pages** (~4,800 employers; title, place, posting day, posted pay, link to the employer's posting). robots.txt invites AI readers
   by name, the terms (read in full in a browser, the plain page shows only the section titles) say nothing against it. One page at a time, 1 s apart. Links often go to other job sites (adzuna, whatjobs, indeed): those are
   never opened, the employer's own posting is looked up instead. Country-only places ("US", "United States") count as "maybe remote". The site offers members a connector for assistants: only if the applicant signs up.
 - 2026-12-30 ~17:42Z **Workday job maps: refused at 16:33, 16:44 and 17:41Z (human check each time)**: no more tries on the same day; one try the next morning at most.
+- 2026-12-30 ~18:00Z **One page for new roles and second tries** (make_click_run.py): roles whose first one-click application very probably never arrived carry `"again": true`, stand under their own heading ("Second try ...
+  Tick a role to leave it out") and are counted apart in the headline; the words "never applied" are used only for a page without them. Kept short on purpose (20 of the best matches of the last 7 days, each checked open
+  on its own board, at most 2 per company), because Ashby shows employers when many applications come from one device. rows.json gets the "sent" time for the new roles only.
