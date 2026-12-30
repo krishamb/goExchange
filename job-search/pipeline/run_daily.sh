@@ -60,5 +60,6 @@ python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first
 echo "Teal titles with only soft words: $H/tl_soft_$(date -u +%Y%m%d)_$T.json; web3.career rows: $H/web3c.json; topstartups leads and new boards: $H/ts_${T}_new.json, $H/ts_${T}_boards.json (check at the employer); ExecThread: $H/d_et_$T.log"
 grep '^  + ' $H/d_re_$T.log 2>/dev/null | cut -c1-230   # remote executive roles not judged before
+grep -hE '^(CLOSED|CHANGED)' $H/d_rw_$T.log 2>/dev/null | cut -c1-260   # sources whose robots.txt changed
 grep -h 'NEW ' $H/d_av_$T.log $H/d_sf_$T.log 2>/dev/null | cut -c1-260   # read the posting: place, pay, first day
 grep '  NEW ' $H/d_own_$T.log 2>/dev/null | cut -c1-260   # roles shown only on a company's own careers page, first seen now: read the posting (place, office days, pay)

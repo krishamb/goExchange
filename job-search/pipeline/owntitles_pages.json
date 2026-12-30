@@ -112,7 +112,8 @@
 {
 "name": "Stendr",
 "url": "https://careers.stendr.com/",
-"loc": "?"
+"loc": "?",
+"no": true
 },
 {
 "name": "Era",
@@ -497,7 +498,8 @@
 {
 "name": "Greenjets",
 "url": "https://careers.greenjets.com/",
-"loc": "?"
+"loc": "?",
+"no": true
 },
 {
 "name": "Natural",
@@ -1087,7 +1089,8 @@
 {
 "name": "Fly Media",
 "url": "https://careers.flymedia.ai/",
-"loc": "Miami, United States"
+"loc": "Miami, United States",
+"no": true
 },
 {
 "name": "Vuon",
@@ -1527,7 +1530,8 @@
 {
 "name": "Unigen Corporation",
 "url": "https://unigen.com/careers/",
-"loc": ""
+"loc": "",
+"no": true
 },
 {
 "name": "Fundraise Up",
@@ -1737,7 +1741,8 @@
 {
 "name": "deepip",
 "url": "https://careers.deepip.ai/",
-"loc": "New York"
+"loc": "New York",
+"no": true
 },
 {
 "name": "coverforce",
@@ -1952,7 +1957,8 @@
 {
 "name": "supersocial",
 "url": "https://www.supersocialinc.com/careers",
-"loc": "New York"
+"loc": "New York",
+"no": true
 },
 {
 "name": "happy-medium",
@@ -2927,7 +2933,8 @@
 {
 "name": "fgi-finance",
 "url": "https://www.fgiww.com/join-our-team/",
-"loc": "New York"
+"loc": "New York",
+"no": true
 },
 {
 "name": "elastics",
@@ -3607,7 +3614,8 @@
 {
 "name": "SyncSwap",
 "url": "https://syncswap.xyz/careers",
-"loc": ""
+"loc": "",
+"no": true
 },
 {
 "name": "Deri V4",
