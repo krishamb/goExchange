@@ -23,7 +23,7 @@ FIXED.update({h: "terms forbid automated reading" for h in ("execsearches.com", 
 FIXED.update({"career-portal.cloud": "robots.txt closes it to ClaudeBot", "bespokepartners.com": "robots.txt closes it"})   # read 2026-12-30
 FIXED.update({"rwajobs.org": "republishes the feed of web3.career, which refuses robots (403)"})   # read 2026-12-30
 FIXED.update({"icrunchdata.com": "robots.txt closes everything", "techjobsforgood.com": "its terms could not be read", "pompcryptojobs.com": "refuses (403)", "jobs.beincrypto.com": "refuses (403)"})   # read 2026-12-30
-FIXED.update({h: "its terms forbid scraping / automated access (read 2026-12-30)" for h in ("www.ethereumjobboard.com", "ethereumjobboard.com", "sailonchain.com", "www.sailonchain.com", "wearedistributed.org")})
+FIXED.update({h: "its terms forbid scraping / automated access (read 2026-12-30)" for h in ("www.ai-governance-jobs.com", "ai-governance-jobs.com", "www.ethereumjobboard.com", "ethereumjobboard.com", "sailonchain.com", "www.sailonchain.com", "wearedistributed.org")})
 FIXED.update({h: "its terms forbid scraping / automated tools (read 2026-12-30)" for h in ("zapply.jobs", "www.newyorktechjobs.com", "newyorktechjobs.com", "bot-jobs.com", "resumax.ai", "jobmesh.io")})
 FIXED.update({"roletrackr.com": "refuses scripts (429)", "whoishiring.us": "refuses (403)"})   # read 2026-12-30
 FIXED.update({"www.paycomonline.net": "terms (2026-12-30): paycom.com/terms-of-use forbids any automated system to extract data", "paycomonline.net": "terms (2026-12-30): see www.paycomonline.net", "www.paycom.com": "terms (2026-12-30): no automated extraction"})

@@ -9,10 +9,11 @@
   "at_ts": 1798635322.6608179
  },
  "myworkdayjobs.com": {
-  "until": 1798643347.9168198,
-  "code": 429,
-  "at": "2026-12-30T14:09:07Z",
-  "note": "single posting request"
+  "until": 1798648329.749185,
+  "code": "429",
+  "at": "2026-12-30T15:32:09Z",
+  "host": "creditacceptance.wd5.myworkdayjobs.com",
+  "note": "wdjobs.py, job maps 10.0 s apart"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,

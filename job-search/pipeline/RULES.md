@@ -2903,3 +2903,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-30 ~15:20Z `pipeline/applog.py`: the applicant's own applications log as one private page (search, filters, CSV) with a compressed backup of the log, the private name lists and the working scripts
   inside (no passwords, no contact data: files holding any are skipped). Goes out only through SendUserFile, never into the repository. AFTER A MACHINE CHANGE: ask for the newest page, then
   `python3 pipeline/applog.py --restore <page>`; only the profile, answers, sign-ins, resumes and cover letter have to come from the applicant again. Build a fresh one with the evening lists.
+  Same day: www.ai-governance-jobs.com's terms forbid automated tools and collection (closed); wyatt.partners/jobs (data / AI leadership at private-equity funds, New York and London) is open but thin: its newest
+  US search was posted 2026-10-01, the page source carries the day (article:published_time): once a month; considinesearch.com lists law-firm staff jobs behind a form: not worth a reader.
+- 2026-12-30 ~15:30Z (Greenhouse, correction): an earlier note said a full rotation takes about two days. It does not: since Monday only about 835 of the 2,288 followed boards were read (Greenhouse answers 4 to 130
+  board reads per hour), so a new posting on the other open boards (about 1,050) went unseen. The private round script now ranks the boards before every round (gh_rank.py): chance of a fit (roles that fitted
+  there before, my earlier ranking, fresh postings of that board in other lists) times the hours since its last read; boards at the company limit stay out. Per-board read times: harvest/gh_read_at.json.
+- 2026-12-30 ~15:35Z (Workday, replaces "scripted reads are OFF" for ONE kind of read): every Workday career site names a job map for crawlers in its robots.txt (<site>/siteMap.xml): one request returns all open
+  postings, newest first, with title, place and requisition number in the address. New reader `wdjobs.py <tag>` (robots.txt first, honest agent name, one reader, stops and pauses at the first refusal, no search
+  service in bulk). Measured: nine single requests in eight minutes were answered, the tenth got 429, so the allowance is about one request a minute: WDJ_GAP=75. Order: private wdrank.py (871 employers open under
+  the rules, 242 with fitting titles seen before). From the second read of an employer on, a posting is new when its number was not in the last map. Settle a hit with one read of its posting (private wdposting.py).
+  An application by the Workday bot goes first: don't start or continue the maps while one is waiting. Postman's manager roles (New York): five office days, out.
