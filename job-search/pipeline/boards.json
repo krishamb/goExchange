@@ -5640,7 +5640,10 @@
 "grounded",
 "cuttable",
 "grow-inc",
-"kronus"
+"kronus",
+"reo-dev",
+"localstack",
+"strix"
 ],
 "lever": [
 "1inch",
@@ -6453,7 +6456,8 @@
 "insify",
 "blinq",
 "cxnpl",
-"deputy"
+"deputy",
+"arbitrumfoundation"
 ],
 "ashby_hosted": [
 "evenup",

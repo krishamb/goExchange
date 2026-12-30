@@ -2735,3 +2735,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Effect on Teal's week: 11 of 232,000 titles. A UKG posting's JobLocationType: 2 = "Remote" (checked against the label on the page), 0 = none given.
 - 2026-12-30 ~03:40Z (venture boards): 30 more Getro portfolio boards read daily (found through links on about 435 investors' own home pages, robots.txt checked first; 37 further ones are hosted by
   Consider and are never read). 42 employers were not followed before.
+- 2026-12-30 04:09Z jobs.anthemis.com is a Consider board on the firm's own address; opened twice before the DNS test was run (nothing from it was used). New `never_hosts.py`
+  (`never(host)`: Consider by DNS, Indeed, Ladders, VentureLoop, Glassdoor, hosts closed to Claude ...) now sits in robotwatch.py, robchk.py and the browser tools, so a blocked
+  host is skipped by itself. app.trinethire.com closes itself to ClaudeBot / anthropic-ai: not read. www.paradigm.xyz/careers is Paradigm's own page (2,105 portfolio jobs with
+  company, title, place, age and direct link; plain HTML): all US employers on it are followed already; read it once a week with probe/gap/paradigm parsing.

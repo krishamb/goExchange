@@ -5,6 +5,7 @@ group (or "*") closes the whole site, and the crawl delay. Prints every host tha
 A host listed as CLOSED must not be read any more (take it out of the readers); a 401 / 403 on robots.txt itself is printed too."""
 import json, os, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from never_hosts import never
 SP = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/robots_seen.json"; HERE = os.path.dirname(os.path.abspath(__file__))
 CORE = """api.ashbyhq.com jobs.ashbyhq.com api.lever.co jobs.eu.lever.co api.eu.lever.co job-boards.greenhouse.io recruiting.paylocity.com workforcenow.adp.com jobs.smartrecruiters.com
 api.gem.com jobs.gem.com jobs.workable.com apply.workable.com app.jobvite.com jobs.jobvite.com app.jazz.co www.tealhq.com builtin.com www.builtinsf.com www.builtinnyc.com www.themuse.com himalayas.app
@@ -40,6 +41,9 @@ def one(h):
 if __name__ == "__main__":
     H = sys.argv[1:] or list(dict.fromkeys(CORE + [l.split("#")[0].strip() for l in open(os.path.join(HERE, "sites_hosts.txt")) if l.strip() and not l.startswith("#")]))
     old = json.load(open(SP)) if os.path.exists(SP) else {}; n = {"closed": 0, "changed": 0}
+    with ThreadPoolExecutor(12) as ex: NV = {h: w for h, w in zip(H, ex.map(never, H)) if w}
+    for h, w in NV.items(): print("NEVER  ", h, w)   # Consider boards and the other hosts no tool may open: not even robots.txt is asked
+    H = [h for h in H if h not in NV]
     with ThreadPoolExecutor(12) as ex: R = dict(ex.map(one, H))
     for h, v in R.items():
         ru = v["rules"]; bad = [k for k in NAMES if ru.get(k, "").startswith(("CLOSED", "closed except"))] or (["*"] if ru.get("*", "").startswith("CLOSED") and not any(k in ru for k in NAMES) else [])

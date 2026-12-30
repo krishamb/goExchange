@@ -83781,5 +83781,29 @@
   "id": "c1a024f9e7ce",
   "added": "2026-12-30T03:46:18Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "Tia",
+  "title": "Director, Data",
+  "url": "https://job-boards.greenhouse.io/tia/jobs/8244950003",
+  "apply_url": "https://job-boards.greenhouse.io/tia/jobs/8244950003",
+  "note": "Posted 2026-12-29 (greenhouse); remote, Remote - United States; $172,647 - $223,800. Posted 2026-12-29 (employer); remote, residence in one of 22 states incl. California; $172,647 - $223,800 + bonus + equity; leads the data organization (platform, governance, data / analytics engineers, AI/ML foundation) at a women's health company. Source: Built In 1229t.",
+  "id": "9a055cb297f2",
+  "added": "2026-12-30T04:00:05Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "CareFirst",
+  "title": "AI Governance Principal (Remote)",
+  "url": "https://carefirstcareers.ttcportals.com/jobs/18601836",
+  "apply_url": "https://carefirstcareers.ttcportals.com/jobs/18601836",
+  "note": "Posted 2026-12-29 (other); remote, Remote - United States; pay not stated. Posted 2026-12-29 (day a job board showed it; the employer's page has a human check and was not read). Remote per title; pay and any residence rule not read. Leads the enterprise AI governance program: framework, risk tiers, review of models / agents / third-party AI, monitoring and drift; 10 years in architecture preferred. Source: Teal lx1230.",
+  "id": "f07d3e189e2a",
+  "added": "2026-12-30T04:11:43Z",
+  "sent": []
  }
 ]

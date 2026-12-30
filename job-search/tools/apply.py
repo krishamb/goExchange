@@ -2721,7 +2721,7 @@ async def run():
                 summary.append(r); print(json.dumps(r),flush=True); continue
             ctx=await b.new_context(user_agent=UA,viewport={"width":1280,"height":(860 if ASSIST else 2000)},locale="en-US",timezone_id="America/Los_Angeles")
             ctx.set_default_timeout(8000)
-            CUR_JOB["src"]=job.get("src"); CUR_JOB["where"]=job.get("where"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume"))
+            CUR_JOB["src"]=job.get("src"); CUR_JOB["where"]=job.get("where"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume")); CUR_JOB["no_cover"]=bool(job.get("no_cover"))
             r=await run_one(ctx,job["ats"],job["url"],job["tag"],(job.get("answers") or {}),job.get("company"),job.get("title"))
             if not r.get("submitted") and any(("uploadFile" in (e or "")) or ("Resume/CV is required" in (e or "")) for e in (r.get("errors") or [])):
                 # Greenhouse's uploader sometimes fails to initialise: load the whole form again once
@@ -2915,6 +2915,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                     comp=company or re.sub(r"[-_]"," ",url.split("/")[3]).title()
                     cl_text=cover.text(comp,ptitle,pdesc,P,pitch=CUR_JOB.get("pitch")); cl_pdf=cover.pdf(f"{OUT}/{tag}_cover.pdf",cl_text); report["cover_category"]=cover.category(ptitle,pdesc); report["cover_source"]="tailored" if CUR_JOB.get("pitch") else "generated"
                 except Exception as e: report["cover_err"]=str(e)[:100]; cl_pdf=P.get("cover_letter")
+            if CUR_JOB.get("no_cover"): cl_text=""; cl_pdf=None; report["cover_source"]="none"   # 2026-12-30: the letter on file speaks to AI-platform roles; leave an optional letter out where it does not fit
             # resume upload first (autofill may follow), then the cover letter
             async def file_labels():
                 fl=page.locator('input[type="file"]'); out=[]
@@ -2945,7 +2946,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
             for _ in range(25):
                 if not await page.locator('text=/Analyzing resume|Uploading|Parsing/i').count(): break
                 await page.wait_for_timeout(1000)
-            cl_file=cl_pdf or P.get("cover_letter")
+            cl_file=cl_pdf or (None if CUR_JOB.get("no_cover") else P.get("cover_letter"))
             if cl_file and os.path.exists(cl_file):
                 files,labs=await file_labels()   # re-query: the form re-renders after the resume is parsed
                 ci=next((i for i,l in enumerate(labs) if re.search(r"cover",l)),None)
