@@ -2754,3 +2754,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   from this network. Please try again later." -> one hour pause, then one more try. The account is in the private site_accounts.json ("ukg").
 - 2026-12-30: Workable's form opens without a check, but pressing Submit brings up a visible Turnstile box: still the applicant's. ADP's last page is always "Yes, I agree to sign electronically".
 - 2026-12-30 filler .14: "something that isn't on your resume" -> the languages the applicant named themselves (English, Tamil, Hindi; in neither resume); favorite restaurant -> a neutral line; no stray comma when no street is saved.
+- 2026-12-30 ~06:00Z (applicant's own answers, now in the form rules, filler 2026.12.30.1): never terminated from or asked to leave a job -> "No" (a question that also asks about layoffs or a contract
+  that was not renewed stays with the applicant); 10+ years in executive leadership -> Yes (count "10"); 15+ years developing and executing technology / digital-transformation strategy -> Yes.
+  Above those numbers, or when the question names an industry that is in neither resume (associations, insurance ...), the applicant decides. "N+ years as a CTO" is Yes up to 3; as a CIO/CPO/COO
+  it is left to the applicant; director level stays 5.
+- 2026-12-30: the New York leadership-only rule is for INVESTMENT BANKS (IB_CO). Asset managers, exchanges and other financial firms in New York follow the normal rules (hybrid, senior and above, pay).
+  Hand reviews of Dec 23-28 had left a few out as "New York finance firm, not a leadership title"; re-read on Dec 30: one fitted, the others were outside the window or had other reasons.

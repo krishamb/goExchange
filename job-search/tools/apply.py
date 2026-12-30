@@ -74,7 +74,7 @@ first,last=P["name"].split(" ",1)
 # label regex -> value ; order matters
 TEXT_RULES=[
   (r"(something|anything|project|tool|app|product|thing) (that )?you(.?ve| have)? (built|made|created|shipped) (with|using) (claude|cursor|copilot|ai\b|an ai|coding agent)", "At Hyperion AI I built our benchmarking and agent-evaluation platform with Claude Code as a daily tool: parallel reviews of the platform's subsystems, generating its test and replay harnesses, debugging, and code analysis, with every AI-written change going through the same evaluation gates and code review as hand-written code. That let a very small team build and keep correct a 121-measure scorecard with 13 comparability checks. I also run open-weight models (Qwen, gpt-oss, Llama) through llama.cpp and vLLM for agent work, and use RAG for research."),
-  (r"ever been (dismissed|discharged|terminated|let go|fired|asked (to (resign|leave)|not to return))", ""),   # 2026-12-29: left to the applicant; the "No" of 2026-09-29 was never traced to anything the applicant said
+  (r"^(?!.*\b(?:laid[- ]off|lay-?offs?|not (?:been )?renewed|non-?renewal|eliminated)\b).*ever been (dismissed|discharged|terminated|let go|fired|asked (to (resign|leave)|not to return))", "No"),   # applicant 2026-12-30: "were you ever terminated from a job or asked to leave one? No"
   (r"^if (you are |you.?re )?part[- ]time", ""),
   (r"(what|which) date would you|(commence|begin|start) (your )?employment|when would you be able to (start|begin|commence|join)", "I can start immediately - within two weeks of an offer at most."),
   (r"^(?!.*\b(this|the|your|our) (application|interview|assessment|exercise)\b).*(which|what) ai (coding |development |engineering |developer |programming )?(tools?|assistants?|agents?)\b.{0,60}\byou (use|used|using|rely)", "I use Claude Code daily for code analysis, debugging, test generation and parallel subsystem reviews, and I have led teams in adopting GitHub Copilot, Cursor and CodeRabbit. The delivery pipeline around the tool matters more to me than the tool itself: I design pipelines where agent-written code goes through automated pull-request reviews, security analysis, regression tests and quality gates before it is merged."),
@@ -489,7 +489,7 @@ CHOICE_RULES=[
   (r"^(choose|select|pick) (your )?salary period|^(salary|pay) (period|frequency)", ["Annual","Annually","Yearly","Per year","Year"]),
   (r"^gross or net", ["gross","Gross"]),
   (r"^(do|have) you .{0,40}(demonstrated|proven|prior|previous|strong|direct|extensive)?.{0,20}(technical|engineering|people|team) leadership\b", ["Yes","yes"]),
-  (r"ever been (dismissed|discharged|terminated|let go|fired|asked to (resign|leave))\b.{0,80}(employ\w*|job|position|work|role)", ["__ASK__"]),   # 2026-12-29: the applicant's own fact, not on file
+  (r"^(?!.*\b(?:laid[- ]off|lay-?offs?|not (?:been )?renewed|non-?renewal|eliminated)\b).*ever been (dismissed|discharged|terminated|let go|fired|asked to (resign|leave))\b.{0,80}(employ\w*|job|position|work|role)", ["No","no","Never"]),   # applicant 2026-12-30: No
   (r"(contiguous |continental )?u\.?s\.? time[- ]?zones?|(overlap|align|work) (with|within|in|during) .{0,30}(pacific|eastern|central|mountain|\bpst\b|\best\b|\bet\b|\bpt\b) (standard |business )?(time|hours|working)", ["Yes, I will be working within","Yes","yes"]),
   (r"\bpolygraph\b", ["No","no","None"]),
   (r"^i declare that\b", ["Yes","yes","I agree","I declare"]),
@@ -1450,7 +1450,7 @@ CHOICE_RULES=[
  (r"on-?call", ["Yes","yes"]),
  (r"heard of .{0,30} before applying|heard of us before", ["Yes","yes"]),
  (r"contact your .{0,30}employers?", ["Yes","yes"]),
- (r"ever been fired|asked to (resign|leave)|terminated from (a|any) (job|position|previous)", ["__ASK__"]),   # 2026-12-29: the applicant's own fact, not on file
+ (r"^(?!.*\b(?:laid[- ]off|lay-?offs?|not (?:been )?renewed|non-?renewal|eliminated)\b).*(ever been fired|asked to (resign|leave)|terminated from (a|any) (job|position|previous))", ["No","no","Never"]),   # applicant 2026-12-30: No
  (r"essential functions of (this|the) job|with or without reasonable accom", ["Yes","yes"]),
  (r"authori[sz]ed to be employed", ["Yes","yes"]),
  (r"rate .{0,40}position in ai|compared to other tech companies", ["Excellent","4 - Among the leaders in the industry","Among the leaders in the industry","4"]),   # applicant: "Excellent"
@@ -1778,8 +1778,9 @@ _Q_STARTUPX=r"^(?!.*\b(?:how many|years|comfortable|excited|why)\b)(?=.*\b(?:des
 _A_STARTUPX=("I co-founded two companies: Motocho (2021-2022), where I built a smart order routing platform for crypto trading and scaled the engineering team to 35, and Hyperion AI (2023-2026), an agentic AI and "
  "digital-asset platform with a 15+ founding team. In both I set the architecture, hired, stayed in the critical code and worked with partners, so open questions, a fast pace and wide ownership are familiar "
  "ground.")
-# 2026-12-29: "Have you ever been terminated from or asked to leave a position?" had a saved "No" (2026-09-29, written by the assistant). Nothing the applicant said and nothing
-# in the resumes supports it either way, and such forms end with a signed statement: the applicant answers it themselves. ("Have you had to let someone go?" is another question.)
+# "Have you ever been terminated from or asked to leave a position?": No (the applicant's own answer of 2026-12-30). ("Have you had to let someone go?" is another question; layoffs and
+# contracts that were not renewed are not covered by that answer and stay with the applicant.)
+_Q_LAIDOFF=r"^(?!.*\b(?:military|employees?|staff|someone|reports)\b).*?\b(?:have you|were you|did you)\b[^?]{0,60}\b(?:laid[- ]off|lay-?offs?|not (?:been )?renewed|non-?renewal|position (?:was )?eliminated)\b"
 _Q_FIRED=r"^(?!.*\b(?:military|armed forces|national guard|reserves)\b).*?\b(?:have you|were you|did you)\b[^?]{0,40}\b(?:been |ever )?(?:fired|terminated|dismissed|discharged|let go|asked to (?:resign|leave)|involuntarily (?:terminated|separated))\b(?![^?]{0,30}(?:employees?|staff|someone|reports))"
 _Q_VALUES=r"\b(?:which|what|one|any|some) of (?:our |these |those |the |the following )?(?:\w+ )?(?:core |company |corporate |cultural )?values\b|\b(?:core|company|our|these) values?\b.{0,120}\b(?:speaks?|resonat\w*|relate|stands? out|identify|embod\w*|lived?|connect\w*|most to you)\b"   # which of the employer's values speaks to the applicant is the applicant's own choice (2026-12-29: "elaborate on one of values that speaks most to you" got a leadership paragraph that names none)
 _Q_EXT=r"^(your |work |office |home |mobile |business |cell |primary )?(phone|telephone|tel\.?|contact)? ?(number)? ?(ext\b\.?|extension)( (number|no\.?|#|code))?\s*(\(.{0,40}\))?\s*[*:]?\s*$"   # 2026-12-29: a phone extension box got the whole phone number from the phone rule; there is none, so it stays empty
@@ -1803,7 +1804,9 @@ FRONT_TEXT=[
  (r"^\W*(total |overall |relevant |work |professional )*(years of )?experience\W*(\(?in )?\(?(years|yrs)\)?\W*$", "25"),   # Zoho's standard field "Experience in Years"
  (_Q_EXT, ""),
  (_Q_VALUES, ""),
- (_Q_FIRED, ""),
+ (r"^(?=.*\b(?:how many|number of|total)\b)(?=.*\byears?\b)(?!.*\b(?:describe|explain|director|vp|vice president)\b)(?=.*\b(?:(?:executive|senior)(?:[- ]level)?(?: \w+)? leadership|executive[- ](?:level )?(?:leader|management|role|position|capacity|experience)s?)\b)", "10"),   # applicant 2026-12-30
+ (_Q_LAIDOFF, ""),
+ (_Q_FIRED, "No"),
  (_Q_SALES, ""),
  (_Q_VENDORBUILD, ""),
  (_Q_POC, _A_POC),
@@ -1861,7 +1864,7 @@ _YT=(r"^(?!.*\b(?:describe|explain|tell|share|detail|elaborate|list|briefly|year
  r"(?=.*\b(?:experience|leading|led|leadership|managing|managed|management|background|working|worked|responsib\w*)\b)")
 _BIZ=(r"(?:contact[- ]cent(?:er|re)s?|call[- ]cent(?:er|re)s?|emergency (?:monitoring|response|dispatch)|clinical (?:trials?|research|operations|development)|pharma\w*|bio-?tech\w*|life[- ]sciences?|medical devices?|(?:medical|clinical|molecular|in[- ]vitro) diagnostics|diagnostics (?:industry|compan\w*|space|sector)|restaurants?|hospitality|hotels?"
  r"|airlines?|insurance|insur-?tech|claims(?![- ]based| (?:transform\w*|mapping|provider))|underwriting|retail(?:ers?|ing)?(?! bank)|e-?commerce|real[- ]estate|prop-?tech|legal[- ]tech\w*|law firms?|legal (?:industry|services|sector|domain|operations)|ed-?tech|higher ed\w*|k-?12|education (?:industry|sector|space|technology)"
- r"|(?:in|within) (?:the )?education|governments?|public[- ]sector|state and local|non-?profits?|automotive|aerospace|defen[cs]e(?![- ]in[- ]depth)|energy (?:industry|sector|space|efficiency|markets?|trading)|(?:in|within) (?:the )?(?:energy|utilities)|(?:electric|public|water|power|gas) utilit(?:y|ies)|utilities (?:industry|sector|space|compan\w*)|oil (?:and|&) gas|manufacturing|construction(?! of)|telecom\w*"
+ r"|(?:in|within) (?:the )?education|governments?|public[- ]sector|state and local|non-?profits?|(?:trade|professional|medical|membership|member[- ]based) associations?|(?:in|within|for|of|with) associations\b|membership organi[sz]ations?|automotive|aerospace|defen[cs]e(?![- ]in[- ]depth)|energy (?:industry|sector|space|efficiency|markets?|trading)|(?:in|within) (?:the )?(?:energy|utilities)|(?:electric|public|water|power|gas) utilit(?:y|ies)|utilities (?:industry|sector|space|compan\w*)|oil (?:and|&) gas|manufacturing|construction(?! of)|telecom\w*"
  r"|logistics|supply[- ]chain|transportation|trucking|freight|video games?|gaming|ad-?tech|advertising|marketing|hr[- ]?tech|payroll|human resources|accounting|bookkeeping|taxation|tax (?:industry|software|products?|domain)|agricultur\w*|sales\b(?! ?force)|selling"
  r"|business development|account management|customer success|p ?(?:&|and) ?l|profit and loss|m ?& ?a|mergers?|(?<!data )(?<!customer )(?<!user )acquisitions?|board of directors|(?<!latency )(?<!error )(?<!token )(?<!execution )(?<!memory )(?<!performance )budgets?"
  r"|fedramp|hitrust|cmmc|gxp|21 cfr|fund-?rais\w*|venture capital|hvac|mechanical|electrical engineering|event planning|community management)")
@@ -1871,15 +1874,20 @@ _Q_BIZX=(r"^(?!.*\b(?:describe|explain|tell|share|detail|elaborate|list|briefly|
  r"(?=.*(?:\b(?:experienced?|expertise|background(?! (?:check|screen)))\b.{0,60}?\b"+_BIZ+r"(?!\w)|\b"+_BIZ+r"(?!\w)(?:[ -][\w/&-]+){0,3}[ -](?:experience|expertise|background)\b))")
 _EXEC=r"\b(?:executive|c-?suite|c-?level|cxo|director|vp|vice president|cto|cio|chief)\b"
 def _yt_subject(rx,n): return [(_YT+r"(?=.*(?:"+_yt(n)+r".{0,120}?(?:"+rx+r")|(?:"+rx+r").{0,60}?"+_yt(n)+r"))",["Yes","yes","Y","__YEARS__%d"%n]),(_YT+r"(?=.*(?:"+_yt(30)+r".{0,120}?(?:"+rx+r")|(?:"+rx+r").{0,60}?"+_yt(30)+r"))",["__ASK__"])]
+_EXECL=r"\b(?:executive|senior)(?:[- ]level)?(?: \w+)? leadership\b|\bexecutive[- ](?:level )?(?:leader|management|role|position|capacity|experience)s?\b|\bleadership (?:role|position|experience|capacity)s? at (?:the |an? )?executive\b"   # applicant 2026-12-30: "10+ years in executive leadership? yes"
+_STRAT=r"\b(?:technology|digital|it|information technology|enterprise|transformation|ai|architecture)(?: (?:and|&|or) \w+| ?/ ?\w+)?(?:[- ]transformation)? (?:strateg\w*|roadmaps?)\b|\bdigital[- ]transformations?\b|\bstrateg\w* (?:for|of) (?:enterprise )?(?:technology|digital|it)\b"   # applicant 2026-12-30: "15+ years in technology strategy? yes"
+_CTOONLY=r"^(?!.*\b(?:executive|c-?suite|c-?level|cxo|director|vp|vice president|head of|leadership|equivalent|similar)\b)"
 _YRX={n:rx for rx,n in YEARS_OF[1:4]}   # managing managers 3, managing people 15, leading 20
-YEARS_MIN=[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?(?:"+YEARS_OF[0][0]+r"))",["__ASK__"]),(_YT_BIZ,["__ASK__"]),(_YT_HEALTH,["__ASK__"])]+_yt_subject(_EXEC,5)+_yt_subject(_YRX[3],3)+_yt_subject(_YRX[15],15)+_yt_subject(_YRX[20],20)+[(_Q_BIZX,["__ASK__"])]
+YEARS_MIN=[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?(?:"+YEARS_OF[0][0]+r"))",["__ASK__"]),(_YT_BIZ,["__ASK__"]),(_YT_HEALTH,["__ASK__"])]+_yt_subject(_STRAT,15)+_yt_subject(_EXECL,10)+[(_CTOONLY+_rx[1:],_an) for _rx,_an in _yt_subject(r"\b(?:cto|chief technology officer)\b",3)+[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?\b(?:cio|chief information officer|cpo|coo|cfo|ciso|chief (?:product|operating|data|security|ai) officer)\b)",["__ASK__"])]]+_yt_subject(_EXEC,5)+_yt_subject(_YRX[3],3)+_yt_subject(_YRX[15],15)+_yt_subject(_YRX[20],20)+[(_Q_BIZX,["__ASK__"])]
 FRONT_CHOICE=[
  (_Q_MOVEOUT, ["__ASK__"]),
  (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
  (_Q_SCHOOL, ["University of Madras","Madras University","Other","Other - Not Listed","Other (not listed)","Not Listed","School Not Listed","Other University","Other School"]),
  (_Q_BARRED, ["No","no"]),
  (r"^\W*(what (is|are) |please (select|indicate|enter|state|provide) )?(your )?minimum (acceptable |annual |base |total |required |desired |expected )*(salary|compensation|pay)( requirement| expectation| range)?s?\W*$", ["__PAY__250000-325000"]),
- (_Q_FIRED, ["__ASK__"]),
+ (r"^(?=.*\b(?:how many|number of|total)\b)(?=.*\byears?\b)(?!.*\b(?:describe|explain|director|vp|vice president)\b)(?=.*\b(?:(?:executive|senior)(?:[- ]level)?(?: \w+)? leadership|executive[- ](?:level )?(?:leader|management|role|position|capacity|experience)s?)\b)", ["__YEARS__10","10+ years","10+","10 years","10"]),   # applicant 2026-12-30
+ (_Q_LAIDOFF, ["__ASK__"]),
+ (_Q_FIRED, ["No","no","Never","No, I have not","Not applicable","N/A"]),
  (_Q_OFFICE5, ["__ASK__"]),
  (r"^\W*(salary |preferred )?currency\W*$", ["USD","US Dollar","US Dollars","United States Dollar","USD ($)","$"]),   # Zoho: a menu beside the salary box
  (r"(available|able|willing) .{0,40}\bmon(day)?s?\s*(-|\u2013|\u2014|to|through|thru)\s*fri(day)?s?\b", ["Yes","yes"]),   # normal working days (questions about the office on those days are caught by the line above)

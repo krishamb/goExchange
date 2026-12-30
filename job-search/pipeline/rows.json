@@ -80791,7 +80791,8 @@
   "id": "c16efb0a8283",
   "added": "2026-12-23T05:06:03Z",
   "sent": [
-   "2026-12-30T05:11:35Z"
+   "2026-12-30T05:11:35Z",
+   "2026-12-30T05:47:17Z"
   ],
   "builtin_url": "https://www.builtinsf.com/job/director-product-management/13872360"
  },
@@ -81463,7 +81464,8 @@
   "id": "90ba66c31586",
   "added": "2026-12-23T19:57:56Z",
   "sent": [
-   "2026-12-30T05:11:35Z"
+   "2026-12-30T05:11:35Z",
+   "2026-12-30T05:47:17Z"
   ]
  },
  {
@@ -83148,7 +83150,8 @@
   "id": "60fe389b09de",
   "added": "2026-12-28T18:08:40Z",
   "sent": [
-   "2026-12-30T05:11:35Z"
+   "2026-12-30T05:11:35Z",
+   "2026-12-30T05:47:17Z"
   ]
  },
  {
@@ -83344,7 +83347,8 @@
   "id": "70e263e5df2e",
   "added": "2026-12-28T23:21:19Z",
   "sent": [
-   "2026-12-30T05:11:35Z"
+   "2026-12-30T05:11:35Z",
+   "2026-12-30T05:47:17Z"
   ]
  },
  {
@@ -83382,7 +83386,8 @@
   "id": "25ac532008ca",
   "added": "2026-12-29T01:05:18Z",
   "sent": [
-   "2026-12-30T05:11:35Z"
+   "2026-12-30T05:11:35Z",
+   "2026-12-30T05:47:17Z"
   ]
  },
  {
@@ -83984,6 +83989,46 @@
   "note": "Posted 2026-12-29 (greenhouse); Remote, Remote - US (all US time zones); $170,000 - $200,000. Posted 2026-12-29 (greenhouse); remote, all four US time zones; $170,000-200,000 + bonus + equity. Post-sales technical architecture for an AI operations platform: integrations in Python, daily use of AI coding tools. Source: greenhouse 1229 evening.",
   "id": "e13e20fc4d72",
   "added": "2026-12-30T04:51:09Z",
+  "sent": []
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "Teleport",
+  "title": "Senior Field Engineer",
+  "url": "https://jobs.ashbyhq.com/goteleport/317e01b3-fe64-4885-ba81-33ef988c21ab",
+  "apply_url": "https://jobs.ashbyhq.com/goteleport/317e01b3-fe64-4885-ba81-33ef988c21ab/application",
+  "note": "Posted 2026-12-22 (ashby); remote, United States (Remote); $173.7K - $235K + equity. Posted 2026-12-22 (Ashby); remote US; $173.7K - $235K + equity. Customer solutions: designs and deploys identity and access for Kubernetes / cloud infrastructure at large customers; 8+ years in customer-facing technical roles or solution architecture, Linux, Kubernetes, SSO / RBAC. Distinguished Architect resume. Source: evening re-read 1230.",
+  "id": "2a08b1a332b8",
+  "added": "2026-12-30T05:46:27Z",
+  "sent": [
+   "2026-12-30T05:47:17Z"
+  ]
+ },
+ {
+  "route": "one_click",
+  "ats": "ashby",
+  "company": "SavvyMoney",
+  "title": "(AI-Driven) Product Manager, Automated Marketing (Dublin, CA or USA Remote)",
+  "url": "https://jobs.ashbyhq.com/savvymoney/8061facf-5230-491e-96fc-40a0f6c19562",
+  "apply_url": "https://jobs.ashbyhq.com/savvymoney/8061facf-5230-491e-96fc-40a0f6c19562/application",
+  "note": "Posted 2026-12-29 (ashby); remote, Dublin, CA or US remote; $150K - $180K. Posted 2026-12-29 (Ashby); Dublin, CA or US remote; $150K - $180K. Fintech (credit score and lending offers for 1,700 banks and credit unions); owns the automated-marketing products, delivery runs through AI agents; 5+ years of product management in financial services. Source: evening re-read 1230.",
+  "id": "90e5b0c44144",
+  "added": "2026-12-30T05:46:27Z",
+  "sent": [
+   "2026-12-30T05:47:17Z"
+  ]
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "T. Rowe Price",
+  "title": "Senior AI Software Engineer, T. Rowe Price Labs (NYC)",
+  "url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/New-York-NY/Senior-AI-Software-Engineer---T-Rowe-Price-Labs--NYC-_85044",
+  "apply_url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/New-York-NY/Senior-AI-Software-Engineer---T-Rowe-Price-Labs--NYC-_85044",
+  "note": "Posted 2026-12-23 (workday); Hybrid, New York, NY (hybrid, up to three days a week from home); $151,000 - $258,000. Hands-on AI engineering at an asset manager: production AI agents, evaluation, tool integration. New York City office, up to three days a week from home. Source: re-read 2026-12-30.",
+  "id": "96bbaf80dd6b",
+  "added": "2026-12-30T05:56:15Z",
   "sent": []
  }
 ]

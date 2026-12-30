@@ -6191,12 +6191,6 @@
   "at": "2026-12-28T06:58:44Z",
   "why": "clinical, New Jersey"
  },
- "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/New-York-NY/Senior-AI-Software-Engineer---T-Rowe-Price-Labs--NYC-_85044": {
-  "company": "T. Rowe Price",
-  "title": "Senior AI Software Engineer \u2014 T. Rowe Price Labs (NYC)",
-  "at": "2026-12-28T06:58:44Z",
-  "why": "IC role at a financial firm outside the Bay Area"
- },
  "https://insightful.breezy.hr/p/5a818f3e2b2a-product-lead-head-of-human-data-rlhf": {
   "company": "Insightful",
   "title": "Product Lead, Head of Human Data/RLHF",
@@ -7317,18 +7311,6 @@
   "company": "TransCore",
   "title": "Sr Software Engineer",
   "why": "Union NJ, tolling systems",
-  "at": "2026-12-28T10:02:05Z"
- },
- "https://troweprice.gr8people.com/jobs/22376": {
-  "company": "T. Rowe Price",
-  "title": "Senior AI Software Engineer \u00e2\u20ac\u201d T. Rowe Price Labs (NYC)",
-  "why": "New York finance firm, non-leadership title",
-  "at": "2026-12-28T10:02:05Z"
- },
- "https://troweprice.wd5.myworkdayjobs.com/troweprice/job/new-york-ny/senior-ai-software-engineer---t-rowe-price-labs--nyc-_85044": {
-  "company": "T. Rowe Price",
-  "title": "Senior AI Software Engineer \u2014 T. Rowe Price Labs (NYC)",
-  "why": "New York finance firm, non-leadership title",
   "at": "2026-12-28T10:02:05Z"
  },
  "https://jobs.workable.com/view/pS6WkWB89MgtKVR39VeU5p/senior-software-engineer-(full-stack)-in-san-francisco-at-becoming": {
@@ -15346,5 +15328,11 @@
   "title": "Principal Technical Director, Veterans Affairs",
   "why": "see job-boards.greenhouse.io/rise8/jobs/5338784007",
   "at": "2026-12-30T05:09:54Z"
+ },
+ "https://troweprice.gr8people.com/jobs/22376": {
+  "company": "T. Rowe Price",
+  "title": "Senior AI Software Engineer, T. Rowe Price Labs (NYC)",
+  "why": "copy of the Workday posting that is on the list",
+  "at": "2026-12-30T05:57:00Z"
  }
 }
