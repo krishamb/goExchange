@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-30.8';
+const VERSION = '2026-12-30.9';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -363,11 +363,24 @@ function resumeFor(title) {
   const exec = /\b(CTO|Chief (Technology|AI|Executive|Product|Information)|VP|SVP|EVP|Vice President|Head of|Director|Manager|TLM)\b/i.test(title || '') && !/\bArchitect/i.test(title || '');
   return (exec && S.get('resume_exec')) || S.get('resume_main') || S.get('resume_exec');
 }
+// Ashby's own file box (names from its page script, 2026-12-30): one "file-item" with the file's name, and a delete button that appears only when the upload
+// and the save are both done. Pages without these names are judged by their words, compared with the words shown BEFORE the upload: most Ashby forms carry the
+// fixed heading "Autofill from resume", and reading that as "still busy" had cost 30 seconds on every job since October 8.
+const FILE_BOX = '.ashby-application-form-input-file';
+function uploadState(box) {   // 'none' | 'running' | 'done'; null: this page does not use the names
+  if (SITE !== 'ashby' || !box || !box.querySelector(FILE_BOX)) return null;
+  const it = box.querySelector(FILE_BOX + '-item'); return !it ? 'none' : it.querySelector(FILE_BOX + '-item-delete') ? 'done' : 'running';
+}
+const wordCount = (el, rx) => ((el && el.innerText || '').match(rx) || []).length;
+const BUSY_RX = /uploading|parsing|analyzing|autofill(?:ing)? from/ig, UPFAIL_RX = /failed to upload/ig;
 function hasResume(input) {   // the file input holds a file, or its entry shows an uploaded file name
   const box = input && (input.closest('.ashby-application-form-field-entry') || input.parentElement);
+  const up = uploadState(box); if (up) return up === 'done';
   return !!(input && ((input.files && input.files.length) || (box && /\.(pdf|docx?)\b/i.test(box.innerText || '') && !/uploading|parsing|analyzing/i.test(box.innerText || ''))));
 }
 async function attach(input, f, entry) {
+  const mine = () => entry && document.contains(entry) ? entry : (input.closest('.ashby-application-form-field-entry') || input.parentElement);
+  const busy0 = wordCount(mine(), BUSY_RX), fail0 = wordCount(document.body, UPFAIL_RX);
   const dt = new DataTransfer(); dt.items.add(b64ToFile(f));
   input.files = dt.files;
   input.dispatchEvent(new Event('change', { bubbles: true }));
@@ -378,7 +391,14 @@ async function attach(input, f, entry) {
     return !!ok || (!!(input.files && input.files.length) && !/error|fail|too large/i.test(box ? box.innerText : ''));
   }
   const box = entry || input.closest('.ashby-application-form-field-entry') || input.parentElement;
-  return !!(await waitFor(() => { const b = (document.contains(box) ? box : (input.closest('.ashby-application-form-field-entry') || document.querySelector('[data-field-path="_systemfield_resume"]'))); return b && b.innerText.includes(f.name) && !/uploading|parsing|analyzing/i.test(b.innerText); }, 45000, 400));
+  const res = await waitFor(() => {
+    const b = (document.contains(box) ? box : (input.closest('.ashby-application-form-field-entry') || document.querySelector('[data-field-path="_systemfield_resume"]')));
+    if (!b || !b.innerText.includes(f.name)) return null;
+    const up = uploadState(b); if (up ? up !== 'done' : wordCount(b, BUSY_RX) > busy0) return null;
+    return wordCount(document.body, UPFAIL_RX) > fail0 ? 'failed' : 'ok';   // Ashby keeps showing the name of a file that did not upload, next to a notice
+  }, 45000, 250);
+  if (res === 'failed') await sleep(2000);   // the next try comes after a moment
+  return res === 'ok';
 }
 
 // ---------------- answering one question ----------------
@@ -818,10 +838,11 @@ async function fillForm(opts = {}) {
   const rin = resumeInput() || await waitFor(resumeInput, 6000, 300);
   const rf = resumeFor(info.title);
   if (rin && rf) {   // a real resume can take a while (upload, then Ashby reads it and re-draws the form): wait, and try again if it did not take
+    const busy0 = wordCount(document.body, BUSY_RX);
     let ok = hasResume(rin);
     for (let a = 0; a < 3 && !ok; a++) { STEP = 'attaching the resume' + (a ? ` (try ${a + 1})` : ''); ok = await attach(resumeInput() || rin, rf); }
     rep.resume = ok ? rf.name : 'FAILED'; if (!ok) rep.notes.push('resume upload not confirmed');
-    await waitFor(() => !/uploading|parsing|analyzing|autofill(ing)? from/i.test(document.body.innerText || ''), 30000, 500);   // let Ashby finish reading it before answering
+    await waitFor(() => wordCount(document.body, BUSY_RX) <= busy0, 30000, 300);   // let the page finish reading it before answering
   } else if (rin) { rep.resume = 'NOT SET UP'; rep.notes.push('no resume saved yet: open the panel and choose your resume once'); }
   // 2) every question, twice (answers can reveal follow-up questions)
   const done = new Set();
@@ -1242,8 +1263,10 @@ async function batchStep(q) {
   // ONE random wait per job, whatever happens to it: before Submit when it is submitted, before moving on otherwise
   const [pMin, pMax] = (Array.isArray(q.pace) && q.pace.length === 2 && q.pace[1] >= q.pace[0]) ? q.pace : [PACE_MIN, PACE_MAX];   // pacing chosen by the run page
   const paceMs = q.auto ? Math.round((pMin + Math.random() * (pMax - pMin)) * (q.paceMul || 1)) : 0;
+  const yours = SITE === 'ashby' && q.auto && !q.autoAshby;   // the applicant presses Submit (reason: further down)
   const gap = async (why) => {   // the SPACER: a visible countdown after every job, before the next application opens
     if (!(paceMs > 0) || S.get(Q_KEY, q).stopped) return true;
+    if (yours) { banner(why, true, 2000); await sleep(1500); return true; }   // the applicant is at the screen and nothing was sent here
     const t0 = Date.now(), pz = [pMin, pMax].map(x => Math.round(x / 1000)).join('-');
     while (Date.now() - t0 < paceMs) {
       if (S.get(Q_KEY, q).stopped) return false;
@@ -1296,7 +1319,6 @@ async function batchStep(q) {
   if (q.stopped) return true;
   // 2026-12-30: none of the Ashby applications a run pressed Submit on since November brought an e-mail; the one the applicant sent
   // by hand did, within a minute. Ashby checks that a person is there, and rightly so: the applicant reads each form and presses Submit.
-  const yours = SITE === 'ashby' && q.auto && !q.autoAshby;
   if (/job (is )?no longer|not found|no longer accepting/i.test(document.body.innerText) && !entries().length) res = { status: 'closed', why: 'posting closed' };
   else if (yours) { await ensureSaved(rep); res = { status: 'yours', why: '' }; }
   else if (q.auto && rep.ready && captchaChallenge()) res = { status: 'captcha', why: 'tick the captcha, then click Submit application' };

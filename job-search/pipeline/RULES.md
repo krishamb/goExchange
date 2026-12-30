@@ -2822,3 +2822,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   filler's box has "Copy results for Claude": per day and site counts, what the pages said, and every job since November by the
   first 8 characters of its id. (5) When those results arrive: correct the ledger, count again, and offer roles that never
   arrived and are still open once more ("again": true in the queue makes the filler ignore its own "already sent" mark).
+- 2026-12-30 ~11:45Z: **Filler 2026.12.30.9: about 5 seconds per Ashby form instead of 33.** Since October 8 the filler waited 30 seconds on every Ashby form whose page shows the fixed heading
+  "Autofill from resume" (it took that heading for a running upload). It now waits for Ashby's own sign that the upload is finished (the delete button beside the file, `ashby-application-form-input-file-item-delete`),
+  tries again when Ashby says a file "failed to upload", and shows no countdown after a closed posting in an Ashby run. Test: run3.py with run3_page.html (a copy of Ashby's upload field), old and new side by side.
+  When a wait is tied to words on the page, compare with the words that were there before.
+- 2026-12-30: Ashby's guide for employers (https://www.ashbyhq.com/blog/recruiting/candidate-fraud, Dec 14) names "many applications from one device or address" and "a LinkedIn URL that leads nowhere" as things to watch
+  at the application stage. So on Ashby a short list of well-chosen roles is better than a long one: at most two per company, best matches first, no filler roles.
+- 2026-12-30: the resumes show another email address than the forms (private profile: `email` / `email_alt`). Mail sent to the one on the resume is not visible in the connected mailbox: remind the applicant to look there too.
