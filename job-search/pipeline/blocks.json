@@ -67,16 +67,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798659280.3953793,
+  "until": 1798659936.1474345,
   "code": 429,
-  "at": "2026-12-30T19:29:39Z",
+  "at": "2026-12-30T19:40:34Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 104f7d1a12d40915c0e67c1bf2d1de4a.cloudfront.net (CloudFront)",
+   "via": "1.1 07cd926cacea30be011995815cfac2ca.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 27 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 105 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5680,5 +5680,11 @@
   "code": 403,
   "at": "2026-12-30T16:51:03Z",
   "note": "ownpages.py"
+ },
+ "www.wellsfargojobs.com": {
+  "until": 1798664351.3524582,
+  "code": 429,
+  "at": "2026-12-30T19:59:11Z",
+  "note": "sites.py"
  }
 }
