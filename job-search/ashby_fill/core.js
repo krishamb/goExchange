@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.1';
+const VERSION = '2026-12-31.2';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -102,8 +102,10 @@ const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
 const STACK_TRUE = rx(R.STACK_TRUE, 'i'), ENV_TRUE = rx(R.ENV_TRUE, 'i'), OPTION_TRUE = rx(R.OPTION_TRUE, 'i');
 const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
 const JOB = { why: '', textRules: [], choiceRules: [], bay: false };
+// 2026-12-31: special hyphens ("non\u2011compete"), special spaces and invisible characters, as tools/apply.py _PLAIN: the rules only know "-" and " "
+const plain = s => (s || '').replace(/[\u2010-\u2013\u2212\uFE63\uFF0D]/g, '-').replace(/[\u00A0\u2002\u2003\u2007\u2009\u202F]/g, ' ').replace(/[\u00AD\u200B-\u200D\u2060\uFEFF]/g, '');
 function pick(label, kind) {
-  const l = (label || '').toLowerCase();
+  label = plain(label); const l = label.toLowerCase();
   const rules = kind === 'text' ? JOB.textRules.concat(AUTH_TEXT, TEXT) : JOB.choiceRules.concat(AUTH_CHOICE, CHOICE);
   for (const [re, upper, v] of rules) {
     if (re.test(l) || (upper && re.test(label))) {
@@ -133,7 +135,7 @@ function statusClaim(t) {
 const authBad = (t, q) => !!t && ((AUTH_LBL.test(q || '') && sponsorClaim(t)) || (STATUS_LBL.test(q || '') && statusClaim(t)));
 const authMask = (texts, q) => texts.map(t => authBad(t, q) ? '' : t);
 function techAnswer(label) {
-  let l = (label || '').toLowerCase();
+  let l = plain(label).toLowerCase();
   if (PERSONAL_Q.test(l) || !TECH_Q.test(l)) return null;
   if (NO_TECH.test(l)) return null;   // other fields, tastes, ratings: left to the applicant
   if (/^\s*if (yes|so|applicable|other)\b/.test(l)) {

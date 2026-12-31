@@ -1928,8 +1928,9 @@ TECH_WORK=re.compile(r"\b(architect\w*|distributed|back-?end|software|codebase|c
 TECH_ASKS=re.compile(r"\b(describe|explain|tell (us|me)|walk (us|me)|share|example|give|how (would|do|did|have) you|what (was|were) the|what (is|was) (the|your|a) (most|biggest|hardest|toughest|largest)|proud)\b",re.I)
 TECH_DEFAULT="At JPMorgan Chase I architected multi-asset execution paths where being wrong costs money directly: sub-250-microsecond paths designed for the 100K-500K TPS range. As Chief Architect at Yahoo Finance I led a platform serving about 40M daily users through its bare-metal-to-AWS migration, directing 75+ engineers and partners. As CTO and co-founder of Hyperion AI I built an agentic AI platform with correctness gates and replayable traces, and today I architect digital-asset systems for a banking client. In each case I start from the requirements and failure modes, choose the simplest architecture that meets them, and make it measurable."
 NOT_MINE=re.compile(r"salesforce|\bsap\b|servicenow|camunda|snowflake|angular|\bphp\b|\bruby\b|rails|kotlin|swift\b|\bios\b|android|unity|unreal|mainframe|cobol|guidewire|pega|workday (integration|studio)",re.I)
+_PLAIN={**{c:"-" for c in (0x2010,0x2011,0x2012,0x2013,0x2212,0xFE63,0xFF0D)},**{c:" " for c in (0xA0,0x2002,0x2003,0x2007,0x2009,0x202F)},**{c:None for c in (0xAD,0x200B,0x200C,0x200D,0x2060,0xFEFF)}}
 def tech_answer(label):
-    l=(label or "").lower()
+    label=(label or "").translate(_PLAIN); l=label.lower()
     if PERSONAL_Q.search(l) or not TECH_Q.search(l): return None
     for _p,_v in TEXT_RULES:   # a rule that says "leave it to the applicant" is final
         if re.search(_p,l) or (re.search(r"[A-Z]",_p) and re.search(_p,label or "")):
@@ -1948,7 +1949,9 @@ def tech_answer(label):
     return ans   # applicant (2026-10-08): Yes to all technical questions - no 'rather than X' disclaimer
 JOB_CHOICE_RULES=[]; JOB_TEXT_RULES=[]   # set per application in run_one (e.g. "have you applied here before", from our own records)
 def pick(label,rules):
-    l=label.lower()
+    # 2026-12-31: a form wrote "non\u2011compete" with the non-breaking hyphen; no rule knew it and a general consent rule answered Yes to "do you have agreements that restrict you". Every
+    # special hyphen counts as "-" and every special space as " ", and invisible characters are dropped, before the rules look at a question.
+    label=(label or "").translate(_PLAIN); l=label.lower()
     if rules is CHOICE_RULES: rules=JOB_CHOICE_RULES+rules
     elif rules is TEXT_RULES: rules=JOB_TEXT_RULES+rules
     for pat,val in rules:
