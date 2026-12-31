@@ -3040,6 +3040,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
     stopped and limited to two); never show the listing key; the salary "is_estimated" is ZipRecruiter's guess and is not used. ZipRecruiter's interface can also apply, but only for a job seeker who signed in: the
     applicant's decision, not used.
   A refusal pauses the interface for an hour; a passing gateway error (500 / 502 / 504) is tried again at most three times.
-  Their "posted" day is the day on that site: 14 of the first 57 kept ZipRecruiter roles were months old at the employer. `mjmatch.py` compares every find with the employers' own postings of the week (own_index.json).
+  Their "posted" day is the day on that site: 14 of the first 57 kept ZipRecruiter roles had been posted by the employer before the 7-day window (some by months, some by days). `mjmatch.py` compares every find with the employers' own postings of the week (own_index.json).
   First result: 493 + ~600 postings of the week, one new role that fits; the rest was already judged, over the company limit, old, or from staffing firms. Indeed has such an interface too, but only with the applicant's sign-in.
 - 2026-12-31: www.corporatetools.com's terms forbid robots (read after its job list had been opened once in the same command: check first, fetch in a SECOND command). It is in terms_no.json now.
+- 2026-12-31 ~11:45Z OPEN JOB INDEXES (`openidx.py`, daily lane `oi`; one posting in full: `tools/oijob.py`). Independent job search engines, found through the official registry (registry.modelcontextprotocol.io), that read employers' own
+  hiring systems and publish a search interface for AI assistants, free and without an account. They matter because they also show Workday, SmartRecruiters and ADP postings, which refuse or are closed to my own readers.
+  57 were checked: robots.txt for the exact interface path, then the terms. Used: newopenjob.com, Rezifi, Destava, Resume Booster (its robots.txt says AI agents must use the connector), Six Figure Work, RemoShift, Workable's own, Himalayas.
+  Left out: those whose robots.txt closes the interface to Claude or to all (findmyremote.ai, handolin.com, agentcareer.org, jobcheckpoint.com, neuralroles.com, theyond.com, veritahire.com, www.metaintro.com, findyourrolefirst.click,
+  mcp.steadyscrape.dev), those that want a key or money, and two that are too busy (oceanofjobs.com, jobseveryhour.com).
+  findmyremote.ai: I made one tools listing and one test search before I saw that its robots.txt closes /api/, where its interface lives (I had checked the path /mcp, not /api/mcp). Always check the EXACT address that will be called.
+  Rules: only targeted searches with the applicant's own criteria, a few pages each, 1.5 s apart per source; the first refusal ends that source for the run; show RemoShift / Six Figure Work results only with their link.
+  Postings that live on a site of the never list (Y Combinator, Built In, Rippling ...) are dropped here too: an index is no detour into a site whose terms keep my readers out.
+  Dates: newopenjob.com, Resume Booster, Destava ("first seen") and Rezifi carry the employer's day; RemoShift's day is its own import day (two roles "of this week" were from September and October). Settle the true day before applying.
+  Workday tenants use odd legal names ("SFDC", "Sam's", "1 DexCom"): link them in the private alias file, otherwise the company limit does not see them.

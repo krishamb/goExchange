@@ -79,7 +79,7 @@ def ZJOBS(d):
     for j in d.get("results") or []:
         w = j.get("salary") or {}; a, b = w.get("min_annual"), w.get("max_annual"); jt = j.get("job_type") or ""; rem = bool(j.get("is_remote")) or "emote" in jt; l = j.get("location") or ""
         out.append(dict(ats="zip", board="zip", company=j.get("company") or "", title=txt(j.get("title")), url="https://www.ziprecruiter.com/#" + j["listing_key"], apply_url=j.get("job_redirect_url") or "", ts=time.time() - float(j.get("days_ago") or 0) * 86400, locs=["Remote, " + l if rem else l],
-                        remote=rem, wp="Remote" if rem else "Hybrid" if "ybrid" in jt else "", emp="", pay=f"${a:,} - ${b:,}" if a and b and not w.get("is_estimated") else "", jd=""))   # an estimated salary is ZipRecruiter's guess, not the employer's range
+                        zip_apply=not j.get("is_external"), remote=rem, wp="Remote" if rem else "Hybrid" if "ybrid" in jt else "", emp="", pay=f"${a:,} - ${b:,}" if a and b and not w.get("is_estimated") else "", jd=""))   # an estimated salary is ZipRecruiter's guess, not the employer's range
     return out
 ZPAGES = 2   # ZipRecruiter's documentation: "up to five results per call with pagination via offset (0-5)" = two pages; more titles instead of deeper paging
 def zipr(c):

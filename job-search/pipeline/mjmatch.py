@@ -8,7 +8,7 @@ import collections, gc, glob, json, os, re, sys, time
 os.environ.setdefault("GATES_NO_CAP", "1"); HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import gates as g
 H = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/"; IDX = H + "own_index.json"
 DAYS = 7; _pt = time.time() - 8 * 3600; CUT = float(os.environ.get("CUT") or (int(_pt // 86400) - DAYS) * 86400 + 8 * 3600)   # start of the Pacific day seven days ago
-SKIP = ("mj_", "mjt", "ni_", "ld_", "dj_", "rfj_", "tgf_", "faj", "jts_", "jt_", "th_", "re_", "tl", "weekall", "audit")   # job sites and lists, not employers' own boards
+SKIP = ("oi_", "mj_", "mjt", "ni_", "ld_", "dj_", "rfj_", "tgf_", "faj", "jts_", "jt_", "th_", "re_", "tl", "weekall", "audit")   # job sites and lists, not employers' own boards
 AGENCY = re.compile(r"(?i)\b(staffing|recruit\w*|talent|divihn|inoptra|marquam|nic info|protos it|purple drive|redrouthu|relanto|scelint|tekleaders|winwire|hr pundits|gtech|gac solutions|enxra|american unit|avancer|coforge|arch systems|"
                     r"stellar (it|services)|datamatics|photon|fusion global|smallarc|techwave|confiz|itbms|enexus|scalable systems|ibotix|zion cloud|jubilant|kumospace|morgan pinnacle|genius business|deepsync|f/k/a)\b")
 STOP = set("inc llc ltd corp corporation co company the group holdings technologies technology labs lab ai io hq careers usa us international global services solutions systems software health na lp llp plc of and".split())
