@@ -3154,3 +3154,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   mask_hear, exported to the filler (outBad). Before, "United States" also matched "Outside the United States" when that option stood first.
   269 saved bot files checked: no such answer was ever given. (c) "Current location", "Location" and "Please select your current location" now fall back to
   region and country. Lesson: after a change of the rules repeat a dry run on a real posting and compare its "unanswered" list with the last one.
+- 2026-12-31 23:38Z: **tags of the new year**: sweep tags carry month and day (1231r, from January 1 0101a). The clean-up of the hourly raw files
+  (about 480 MB each) and four readers looked for "a1*" / "h1*" and would have missed the January files: disk full within a day or two and every Lever board
+  read each hour. Patterns are now a[0-9]* / h[0-9]*. Readers of dates without a year (findweb3.py, wellfound.js) already step back a year.
