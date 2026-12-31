@@ -11,7 +11,7 @@ reads the form over and presses Submit Application, and the next job opens once 
 by the filler when every required question is answered. The run tab reports what each site answered back to this page
 (postMessage to the opener), so a row is only ticked when its application really arrived. Nothing is spoofed or disguised.
 """
-import json, re, os, glob, time, base64, html as H
+import json, re, os, sys, glob, time, base64, html as H
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRIV = os.path.expanduser(os.environ.get("JOBS_DIR", "~/jobs-private"))
@@ -75,11 +75,19 @@ AUTOFILL_PHONE = os.environ.get("AKF_PHONE") or _me.get("phone", "")
 AUTOFILL_ZIP = os.environ.get("AKF_ZIP") or str(_me.get("zip", "") or "")
 ME = {k: v for k, v in (("email", AUTOFILL_EMAIL), ("phone", AUTOFILL_PHONE), ("zip", AUTOFILL_ZIP)) if v}
 
+def earlier(j):
+    """Earlier applications at this employer, from the applications log: the filler answers "have you applied here before?" with it. {} (unknown: the applicant answers) without the log."""
+    try:
+        if os.path.join(HERE, "pipeline") not in sys.path: sys.path.insert(0, os.path.join(HERE, "pipeline"))
+        import gates
+        return gates.facts(j.get("company") or "", j.get("title") or "", bool(j.get("again")))
+    except Exception: return {}
+
 def akf_hash(items, auto):
     """URL-safe base64 of the queue, matching the userscript's decoder (no '=' padding, which
     its hash regex would truncate). Pad the JSON so the byte length is a multiple of 3."""
     payload = {"name": "Ashby queue", "auto": auto, "pad": "", "pace": PACE, "me": ME,
-               "items": [dict({"u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {})) for j in items]}   # a: per-job answers (filler v.12+)
+               "items": [dict({"u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {}), **earlier(j)) for j in items]}   # a: per-job answers (filler v.12+)
     js = json.dumps(payload, ensure_ascii=False)
     extra = (3 - (len(js.encode("utf-8")) % 3)) % 3
     if extra:
@@ -134,7 +142,7 @@ tr = "\n".join(_hdr(j, rows[i-1] if i else None) +
 us_path = os.path.join(HERE, "ashby_fill", "ashby_fill.user.js")
 _us = open(us_path, encoding="utf-8").read(6000)   # the published filler's own header: its version and the address Tampermonkey installs it from
 FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(r"@downloadURL\s+(\S+)", _us).group(1)
-ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
+ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {}), **earlier(j)) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 _nA = sum(1 for j in rows if "ashbyhq.com" in j["url"]); _nL = len(rows) - _nA
 _pz = f"{PACE[0]//1000} to {PACE[1]//1000}"
 _nR = sum(1 for j in rows if j.get("again"))   # second tries (the first application very probably never arrived) are named as such, never counted as "never applied"
@@ -190,7 +198,7 @@ const t=[[n.submitted,'accepted'],[(n.blocked||0)+(n.refused||0)+(n.limit||0),'n
 let took=0;function awaitFiller(){{took=0;const w=document.getElementById('old');w.style.display='none';setTimeout(()=>{{if(!took)w.style.display='block'}},15000);}}
 addEventListener('message',e=>{{const d=e.data;if(d&&d.akf==='started'&&/^https:\\/\\/jobs\\.(ashbyhq\\.com|lever\\.co)$/.test(e.origin)){{took=1;document.getElementById('old').style.display='none';return;}}if(!/^https:\\/\\/jobs\\.(ashbyhq\\.com|lever\\.co)$/.test(e.origin)||!d||d.akf!=='result'||!d.res)return;const it=ITEMS.find(x=>x.u.toLowerCase().includes(String(d.id).toLowerCase()));if(!it)return;const s=String(d.res.status||''),w=String(d.res.why||'').slice(0,160);RES[it.k]={{s:s,w:w}};try{{localStorage.setItem(RK,JSON.stringify(RES))}}catch(x){{}}if(/^(submitted|limit|closed)$/.test(s)||(s==='skipped'&&/already submitted/.test(w)))mark(it.k);paintRes();}});
 const ME={json.dumps(ME)};const PACE={json.dumps(PACE)};
-function akfHash(items){{let pad='';for(;;){{const js=JSON.stringify({{name:'Ashby queue',auto:true,pad:pad,pace:PACE,me:ME,items:items.map(x=>({{u:x.u,t:x.t,c:x.c,a:x.a,w:x.w,w2:x.w2,again:x.again}}))}});const b=btoa(unescape(encodeURIComponent(js)));if(!b.includes('='))return b.replace(/\\+/g,'-').replace(/\\//g,'_');pad+=' ';}}}}
+function akfHash(items){{let pad='';for(;;){{const js=JSON.stringify({{name:'Ashby queue',auto:true,pad:pad,pace:PACE,me:ME,items:items.map(({{k,...x}})=>x)}});const b=btoa(unescape(encodeURIComponent(js)));if(!b.includes('='))return b.replace(/\\+/g,'-').replace(/\\//g,'_');pad+=' ';}}}}
 // applicant 2026-12-13 ("one Ashby file that ... keeps going till the whole list is done"): a row's link starts the run at that row
 // and keeps going down the list to the end (rows ticked done are left out); the plain href stays the one-job link
 const IDX={{}};ITEMS.forEach((x,i)=>IDX[x.k]=i);

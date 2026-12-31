@@ -113,6 +113,23 @@ def _load_iv():
     except Exception: over = set()
     return {f(n) for e in d.get("companies", []) if e.get("company") not in over for n in [e.get("company")] + list(e.get("aliases") or []) for f in (norm, key) if n and f(n)}
 INTERVIEWING = _load_iv()
+def talked(company):
+    """An interview process ran or runs with this employer (interviewing.json, also the ones that have ended): "have you interviewed here before?" is then the applicant's to answer."""
+    global _TALKED
+    if _TALKED is None:
+        try: _TALKED = {f(n) for e in json.load(open(os.path.join(JS, "interviewing.json"))).get("companies", []) for n in [e.get("company")] + list(e.get("aliases") or []) for f in (norm, key) if n and f(n)}
+        except Exception: _TALKED = set()
+    return bool(company) and (norm(company) in _TALKED or key(company) in _TALKED)
+_TALKED = None
+def facts(company, title="", again=False):
+    """What the run pages tell the filler about one job, so that "have you applied / interviewed here before?" gets a true answer: p = earlier titles, pd = day of the latest application,
+    iv = an interview process ran there, s = this same role was applied to before."""
+    x = prior(company); p = [t for t in x["roles"] if not _NOT_A_ROLE.search(t)] or (["another role"] if x["count"] else [])
+    d = {"p": [t[:70] for t in p[-3:]]}
+    if p and x["last"]: d["pd"] = x["last"][:10]
+    if talked(company): d["iv"] = True
+    if again or (title and any(same_role(title, t) for t in p)): d["s"] = True
+    return d
 
 def _never():
     src = open(os.path.join(JS, "tools", "apply.py")).read()
@@ -201,7 +218,7 @@ def prior(company):
             if v.get("roles") or not int(v.get("count") or 0): continue
             for d in sorted({_day(d) for d in (v.get("dates") or [])} - {None}):
                 if not any(o and abs(o - d) <= 2 for o in days): extra += 1; days.append(d)
-    return {"entries": len(hits), "roles": roles, "rejected_roles": rej, "unnamed_rejection": unnamed,
+    return {"entries": len(hits), "last": max([str(d) for v in hits for d in (v.get("dates") or []) if _day(d)] or [""]), "roles": roles, "rejected_roles": rej, "unnamed_rejection": unnamed,
             "count": max([v.get("count") or 0 for v in hits] + [_distinct(tuple(roles)) + extra])}
 
 def _day(d):

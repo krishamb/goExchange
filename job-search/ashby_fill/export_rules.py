@@ -20,6 +20,7 @@ _i = src.index("\n# ---- 2026-12-28: years of experience per technology or field
 for name in ("_LEN_S=", "_LEN_W=", "_SENT_END=", "_SENT_ABBR=", "PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q=", "_NOMOVE=", "COMMUTE_CLAIM=", "RELOC_CLAIM=", "CLAIM_NEG=", "BAY_LBL=", "NY_LBL=", "NAME_WORDS=", "NAME_TAIL=", "NAME_PAST=", "NAME_BEFORE=", "NAME_AFTER=", "NAME_VERB="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
 i = src.index("\nSTACK_TRUE=(") + 1; exec(src[i:src.index("\n", src.index("\nTICK_Q=", i) + 1)], g)   # "select all that apply" (2026-12-31)
+i = src.index("\nPRIOR_WHO=") + 1; exec(src[i:src.index("\ndef prior_rules(", i)], g)   # "have you applied / interviewed here before?" (2026-12-31)
 i = src.index("WHY_BY_CAT={"); exec(src[i:src.index("\n}\n", i) + 3], g)
 sys.path.insert(0, TOOLS); import cover
 g["CATS"], g["PARA"] = cover.CATS, cover.PARA
@@ -45,6 +46,7 @@ out = {
     "NOT_MINE": [jsre(g["NOT_MINE"]), flags(g["NOT_MINE"])],
     "TECH_BANK": [[jsre(p), v] for p, v in g["TECH_BANK"]], "TECH_DEFAULT": g["TECH_DEFAULT"], "NO_TECH": [jsre(g["NO_TECH"]), flags(g["NO_TECH"])], "TECH_WORK": [jsre(g["TECH_WORK"]), flags(g["TECH_WORK"])], "TECH_ASKS": [jsre(g["TECH_ASKS"]), flags(g["TECH_ASKS"])],
     "STACK_TRUE": jsre(g["STACK_TRUE"]), "STACK_FALSE": jsre(g["STACK_FALSE"]), "TICKS": [[jsre(a), jsre(b), jsre(c), jsre(d), how] for a, b, c, d, how in g["TICKS"]], "TICK_NEG": jsre(g["TICK_NEG"]), "TICK_SKIP": jsre(g["TICK_SKIP"]), "TICK_Q": jsre(g["TICK_Q"]), "LEN_S": jsre(g["_LEN_S"]), "LEN_W": jsre(g["_LEN_W"]), "SENT_END": jsre(g["_SENT_END"]), "SENT_ABBR": jsre(g["_SENT_ABBR"]), "TICK_LEAVE": jsre(g["TICK_LEAVE"]), "TICK_FEW": jsre(g["TICK_FEW"]), "TICK_BEST": jsre(g["TICK_BEST"]), "TICK_ORDER": [jsre(x) for x in g["TICK_ORDER"]], "NOTPROD": jsre(g["_NOTPROD"]), "PRODQ": jsre(g["_PRODQ"]), "ENV_TRUE": jsre(g["ENV_TRUE"]), "OPTION_TRUE": jsre(g["OPTION_TRUE"]),
+    **{k: jsre(g[k]) for k in ("PRIOR_APP", "PRIOR_SAME", "PRIOR_IV", "PRIOR_FIRST", "PRIOR_FOLLOW")}, "PRIOR_SPANS": [[d, jsre(r"(?=.*" + s + r")" + g["PRIOR_APP"])] for d, s in g["PRIOR_SPANS"]],
     "NEVER_APPLY": jsre(g["NEVER_APPLY"]), "HEAR_BAD": jsre(g["HEAR_BAD"]), "HEAR_Q": jsre(g["HEAR_Q"]),
     "PLACE_BAY": [[jsre(p), v] for p, v in g["PLACE_BAY"]], "PLACE_NY": [[jsre(p), v] for p, v in g["PLACE_NY"]], "YEARS_OF": [[jsre(p), n] for p, n in g["YEARS_OF"]], "OTHERP": jsre(g["_OTHERP"]), "NOMOVE": jsre(g["_NOMOVE"]),
     **{k: jsre(g[k]) for k in ("COMMUTE_CLAIM", "RELOC_CLAIM", "CLAIM_NEG", "BAY_LBL", "NY_LBL")},

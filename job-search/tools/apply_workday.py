@@ -93,6 +93,17 @@ exec(_seg("NEVER_APPLY=", "\n"), G)
 exec(_seg("JUNIOR_LEVEL=", "\n"), G); JUNIOR_LEVEL = G["JUNIOR_LEVEL"]
 exec(_seg("MIN_LEVEL_BELOW=", "\n"), G); MIN_LEVEL_BELOW = G["MIN_LEVEL_BELOW"]   # applicant 2026-10-17: minimum level Staff / Architect / Lead / Manager / Director / VP   # applicant 2026-10-16: explicit I-IV / L1-L4 levels are junior
 exec(_seg("NJ_LOC=", "\n    return None\n") + "\n    return None\n", G)   # applicant: no NJ hybrid/on-site roles, no investment-bank roles on site in New York
+# "have you applied / interviewed here before?": from the applications log, as in the other bots (2026-12-31; both bots always said No)
+try:
+    G.update({"OUT": OUT, "JOBS_DIR": JOBS_DIR, "HERE_REPO": os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))})
+    exec(_seg("GENERIC_TOKENS=", "\n# companies the applicant never wants"), G)
+    exec(_seg("BOARD_ALIAS=", "\ndef applied_elsewhere"), G)
+    exec(_seg("APPLIED_BY_APPLICANT=", "\n"), G)
+    exec(_seg("def prior_company_apps(", "\nasync def run("), G)
+    prior_rules = G["prior_rules"]
+except Exception as _e:
+    prior_rules = None
+    print(f"note: the earlier-application rules could not be loaded ({type(_e).__name__})", file=sys.stderr)
 location_block = G["location_block"]
 TEXT_RULES, CHOICE_RULES, pick, best_index, _match, mask_hear, NEVER_APPLY, tech_answer = (G[k] for k in ("TEXT_RULES", "CHOICE_RULES", "pick", "best_index", "_match", "mask_hear", "NEVER_APPLY", "tech_answer"))
 HEAR_Q, HEAR_BAD, EDU_START, EDU_END = G["HEAR_Q"], G["HEAR_BAD"], G["EDU_START"], G["EDU_END"]
@@ -1572,6 +1583,11 @@ async def run_one(ctx, item, s):
         # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - the applicant relocates to NYC
         G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,200}(willing to relocate|\bor relocate\b)|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))   # 2026-12-25 (Scholastic NYC): "willing to work remotely within a reasonable commutable distance of the New York, NY office ... or relocate at your own expense?" had answered No
     G["JOB_TEXT_RULES"] = []
+    if prior_rules:
+        try:
+            _pc, _pt, _prior = prior_rules(item.get("tag"), item.get("company"), item.get("title"))
+            G["JOB_CHOICE_RULES"] = list(_pc) + G["JOB_CHOICE_RULES"]; G["JOB_TEXT_RULES"] = list(_pt)
+        except Exception: pass
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
     try:

@@ -4,7 +4,7 @@ Leadership first, then architects and staff, product, senior engineers; inside a
 Output: $SC/APPLY_MYSELF_<date>_<time>Z.html (0600). No contact details in it."""
 import html, json, os, re, sys, time
 from urllib.parse import urlsplit
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import rows as R
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import rows as R, gates
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; DAYS = float(sys.argv[1]) if len(sys.argv) > 1 else 7
 SKIP = set(filter(None, os.environ.get("AM_SKIP", "").split(",")))   # row ids left off (e.g. a role the bot is trying right now)
 VER = re.search(r"const VERSION = '([^']+)'", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ashby_fill", "core.js")).read()).group(1).replace("-", ".")   # the published filler
@@ -37,7 +37,7 @@ Q = [[], [], [], []]
 for k, _ in G:
     for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"])):
         u = x.get("apply_url") or x["url"]; h_ = urlsplit(u).netloc.lower(); i = 0 if RUN1.search(h_) else 1 if RUN2.search(h_) else 2 if RUN3.search(h_) else 3 if RUN4.search(h_) else None
-        if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"]})
+        if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"], **gates.facts(x["company"], x["title"])})
 Q = Q[0] + Q[1] + Q[2] + Q[3]; QJ = json.dumps(Q).replace("</", "<\\/")
 nf = sum(1 for v in C.values() for _, _, x, _ in v if FILL.search(urlsplit(x.get("apply_url") or x["url"]).netloc))
 H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", time.gmtime(time.time() - 8 * 3600))}</title><style>

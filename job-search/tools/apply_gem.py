@@ -70,9 +70,9 @@ async def run_one(br, item):
     job = K.Job(item); R = job.report; rp = f"{OUT}/{job.tag}_{ATS}_report.json"; ctx = None; st = {"refused": None, "sent": None, "blocked": []}; Q = {}
     G["JOB_CHOICE_RULES"] = [(K.COMMUTE_Q.pattern, ["Yes", "yes"] if K.BAY_RE.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]; G["JOB_TEXT_RULES"] = []
     if K.prior_company_apps:
-        try: prior = K.prior_company_apps(job.tag, item.get("company"))
-        except Exception: prior = []
-        G["JOB_CHOICE_RULES"].insert(0, (K.PRIOR_Q, ["Yes", "yes"] if prior else ["No", "no", "No, I have not", "I have not applied"])); G["JOB_TEXT_RULES"] = [(K.PRIOR_FOLLOWUP, ("Yes: " + "; ".join(prior[:3]) + " (2026)") if prior else "N/A")]
+        try: _pc, _pt, prior = K.prior_rules(job.tag, item.get("company"), item.get("title"))
+        except Exception: _pc, _pt, prior = [], [], []
+        G["JOB_CHOICE_RULES"] = list(_pc) + G["JOB_CHOICE_RULES"]; G["JOB_TEXT_RULES"] = list(_pt)
     def stop(m): R["result"] = m; return R
     try:
         host = urlsplit(job.url).hostname or ""; m = re.match(r"https://jobs\.gem\.com/([^/?#]+)/([^/?#]+)", job.url)

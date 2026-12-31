@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.8';
+const VERSION = '2026-12-31.9';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -946,21 +946,26 @@ function setPlace(text, known) {   // "I live nearby" is true for the Bay Area o
   const w = known || text;
   JOB.bay = BAY_RX.test(w); JOB.ny = !JOB.bay && NY_RX.test(w);
 }
-function setJobRules(prior) {   // per-job rules: 'applied here before' (the run page's records) and relocation for a non-local candidate (uses JOB.bay)
-  JOB.choiceRules = compile((JOB.bay ? R.PLACE_BAY : JOB.ny ? R.PLACE_NY : []).concat([
-    ["(previously|ever|already|recently) applied|applied (for|to) (another|other|a different|any other|an?other|any) (role|position|job|opening)|applied (to|with|at) .{0,40}(before|previously|in the (past|last)|within the (past|last))|participated in (a|any) (hiring|recruiting|interview) process|interviewed (with|at) .{0,40}(before|previously|in the (past|last))", prior.length ? ['Yes', 'yes'] : ['No', 'no', 'No, I have not', 'I have not applied']],
+// Per-job rules: earlier applications and interviews at this employer, as the run page knows them from the applications log (item.p = earlier titles, pd = day of the latest one, iv = an
+// interview process ran there, s = this same role), and relocation for a non-local candidate (JOB.bay). On a page opened without a run page nothing is known: the applicant answers.
+function setJobRules(o = {}) {
+  const p = o.prior, known = Array.isArray(p), has = known && p.length > 0, ask = ['__ASK__'], yes = ['Yes', 'yes'], no = ['No', 'no', 'No, I have not', 'I have not applied', 'Never'];
+  const c = [[R.PRIOR_IV, !known || o.talked ? ask : no], [R.PRIOR_FIRST, !known ? ask : has ? no : yes], [R.PRIOR_SAME, !known ? ask : o.same ? yes : no]];
+  const at = has ? Date.parse(String(o.last || '') + 'T12:00:00') : NaN;
+  if (at) for (const [d, rx] of R.PRIOR_SPANS) if (d < Math.floor((Date.now() - at) / 864e5)) c.push([rx, no]);   // "in the last 30 days" when the latest one is older
+  c.push([R.PRIOR_APP, !known ? ask : has ? yes : no]);
+  JOB.choiceRules = compile((JOB.bay ? R.PLACE_BAY : JOB.ny ? R.PLACE_NY : []).concat(c, [
     ['if you are not (a )?local( candidate)?,? (do|would) you (require|need) relocation|not (a )?local candidate.{0,40}relocation', JOB.bay ? ['No', 'no', 'N/A'] : ['Yes', 'yes']],
   ]));
-  JOB.textRules = compile([["^if (yes|so).{0,80}\\bappl(ied|y|ication)|(which|what) (role|position)s? did you (previously )?apply|when did you (previously )?apply", prior.length ? 'Yes: ' + prior.slice(0, 3).join('; ') + ' (2026)' : 'N/A']]);
+  JOB.textRules = compile([[R.PRIOR_FOLLOW, !known ? '__ASK__' : has ? 'Yes: ' + p.slice(0, 3).join('; ') + (at ? ` (latest application ${o.last.slice(0, 7)})` : ' (2026)') : 'N/A']]);
 }
-const jobOpts = item => item ? { prior: item.p || [], answers: item.a, company: item.c, why: item.w, why2: item.w2, loc: item.l } : {};   // what a run page says about one job
+const jobOpts = item => item ? { prior: item.p, last: item.pd, talked: item.iv, same: item.s, answers: item.a, company: item.c, why: item.w, why2: item.w2, loc: item.l } : {};   // what a run page says about one job
 async function fillForm(opts = {}) {
   const rep = { filled: [], ask: [], tech: [], options: {}, missing: [], resume: null, notes: [], office: [], human: [] };
   const info = jobInfo(); Object.assign(JOB, info);
   setPlace(info.desc.slice(0, 1500), [opts.loc, ldPlace()].filter(Boolean).join('; '));
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(info.desc.slice(0, 1500)) && /hybrid/i.test(info.desc));   // Bay Area on-site / hybrid and NY hybrid are fine (applicant's rules)
-  const prior = (opts.prior || []).filter(Boolean);
-  setJobRules(prior);
+  setJobRules(opts);
   JOB.listed = opts.company || '';
   JOB.own = !!opts.why;   // texts written ahead of time for this very posting (item.w / item.w2 of a run page)
   JOB.why = opts.why || whyFor(info.company || opts.company, info.title, info.desc); JOB.why2 = opts.why2 || (JOB.own ? '' : sub(R.WHY_US)); JOB.whyFor = new Map();
@@ -1573,7 +1578,7 @@ async function run(opts = {}) {
   if (!HAS_GM && !opts.manual && !S.get('autofill', false)) { status('Click "Fill this application".'); buttons([['Fill this application', () => run({ manual: true }), true]]); return; }
   status('Filling...'); buttons([]);
   const qq = S.get(Q_KEY, null); const mine = qq && qq.items && qq.items.find(x => x.id === curJobId());   // per-job answers of this posting, if a run page sent them
-  const rep = await fillForm(Object.assign(jobOpts(mine), { prior: opts.prior || [] })); logSaid(rep);
+  const rep = await fillForm(jobOpts(mine)); logSaid(rep);
   // apply on its own when asked to and the form is complete (bookmarklet single-job auto-submit)
   if (opts.submit && rep.ready && !captchaChallenge()) {
     banner('Submitting your application…', true);

@@ -102,12 +102,10 @@ try:
     exec(_seg("BOARD_ALIAS=", "\ndef applied_elsewhere"), G)
     exec(_seg("APPLIED_BY_APPLICANT=", "\n"), G)
     exec(_seg("def prior_company_apps(", "\nasync def run("), G)
-    PRIOR_Q = re.search(r'\n\s*_PAT=r"(.+?)"\n', _src).group(1) + r"|have you (ever |previously )?applied\b.{0,60}\b(before|previously|in the past)"
-    PRIOR_FOLLOWUP = re.search(r'JOB_TEXT_RULES=\[\(r"(.+?)", \("Yes: "', _src).group(1)
-    re.compile(PRIOR_Q); re.compile(PRIOR_FOLLOWUP)
+    prior_rules = G["prior_rules"]
     prior_company_apps = G["prior_company_apps"]
 except Exception as _e:
-    prior_company_apps = PRIOR_Q = PRIOR_FOLLOWUP = None
+    prior_company_apps = prior_rules = None
     print(f"[jz] note: apply.py's prior-application helper could not be loaded ({type(_e).__name__}); 'applied before' uses the generic rule", file=sys.stderr)
 
 # ---- questions the shared tables phrase differently (the Jobvite filler's set). Each line restates an applicant answer
@@ -1056,10 +1054,9 @@ async def run_one(br, item):
     G["JOB_CHOICE_RULES"] = [(COMMUTE_Q.pattern, ["Yes", "yes"] if BAY_RE.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]
     G["JOB_TEXT_RULES"] = []
     if prior_company_apps:
-        try: prior = prior_company_apps(job.tag, item.get("company"))
-        except Exception: prior = []
-        G["JOB_CHOICE_RULES"].insert(0, (PRIOR_Q, ["Yes", "yes"] if prior else ["No", "no", "No, I have not", "I have not applied"]))
-        G["JOB_TEXT_RULES"] = [(PRIOR_FOLLOWUP, ("Yes: " + "; ".join(prior[:3]) + " (2026)") if prior else "N/A")]
+        try: _pc, _pt, prior = prior_rules(job.tag, item.get("company"), item.get("title"))   # earlier applications: from the applications log and this machine's reports
+        except Exception: _pc, _pt, prior = [], [], []
+        G["JOB_CHOICE_RULES"] = list(_pc) + G["JOB_CHOICE_RULES"]; G["JOB_TEXT_RULES"] = list(_pt)
         if prior: job.report["prior_company_apps"] = prior[:5]
     ctx = page = None
     blocked, dialogs = [], []

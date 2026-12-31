@@ -1500,7 +1500,7 @@ CHOICE_RULES=[
  (r"^(what is )?(your )?(current )?work (status|authori[sz]ation status)\??\*?\s*$", ["US Citizen","U.S. Citizen","United States Citizen","US Citizen / Permanent Resident","U.S. Citizen or Permanent Resident","Authorized to work in the US","Authorized to work in the U.S."]),   # Lever "Work Status" (Oct 23): US citizen, never "Decline To Self Identify"
  (r"select your (current )?location|your current location|which (hub|location|city|metro) (are you|is closest|do you)|where (are|do) you (currently )?(based|live|located|reside)", ["San Francisco Bay Area","SF Bay Area","Bay Area","San Francisco","San Jose","Santa Clara","Bay Area, CA","California","US - CA","US-CA","US – CA","US — CA","USA - CA","US - California","USA - California","United States - California","US (California)","Remote, United States","Remote - United States","Remote (US)","US Remote","United States","United States of America","USA","U.S.A.","U.S.","US - Other","US-Other","US – Other","USA - Other","United States - Other","Other US state","Other (US)","Remote","Outside of","Outside the","Other location","Elsewhere","Other","None of the above"]),
  (r"sponsor", ["No","no"]),
- (r"interviewed .*before|applied .*before|previously (applied|interviewed)", ["No","no"]),
+ (r"interviewed (?:with|at|for|here|by)\b.*before|\bapplied (?:to|for|with|at|here)\b.*\bbefore|previously (?:applied (?:to|for|with|at|here)\b|interviewed)", ["No","no"]),   # fallback only: the log answers first (prior_rules)
  (r"(based|located) in (nyc|new york)( city)?\b.{0,120}(which|what) (best )?describes your (current )?situation", ["I am open to relocating to NYC.","open to relocating","willing to relocate"]),   # Cloaked 10-21: local / open to relocating / not open; the applicant will move to NYC (relocation text rule)
  (r"in[- ]person|open to working|come into the office|days? (a|per) week|times (a|per) week|commit to being in|being in (one of )?(these|our|the) offices?|days (from|in|at) (one of )?our office|office hub", ["Yes","yes"]),
  (r"understand that .{0,40}(may )?use ai|company may use ai|we (may )?use ai|ai tools to assist in the (application|interview)", ["Yes","I understand","I acknowledge","Acknowledge"]),
@@ -2969,7 +2969,48 @@ def prior_company_apps(tag,company=None,days=183):
             out.append(tt)
     for k,n in APPLIED_BY_APPLICANT.items():
         if k in ks: out.append("another role (applied directly)")
+    lp=prior_log(company)["roles"]; got={re.sub(r"[^a-z0-9]","",x.lower()) for x in out}   # reports only cover this machine; the log covers the whole search (2026-12-31)
+    out+=[x for x in lp if re.sub(r"[^a-z0-9]","",x.lower()) not in got]
     return sorted(set(x for x in out if x))   # applicant (2026-09-30): applied to the WelbeHealth Director role themselves; with our Engineering Manager application, stop at WelbeHealth
+def prior_log(company):
+    """What the applications log knows about this employer: earlier role titles, the day of the latest application, and whether an interview process ran there."""
+    r={"roles":[],"last":"","talked":False}
+    if not company: return r
+    try:
+        import sys as _s
+        p=os.path.join(HERE_REPO,"job-search","pipeline")
+        if p not in _s.path: _s.path.insert(0,p)
+        import gates as _G
+        x=_G.prior(company); r["last"]=x.get("last") or ""; r["talked"]=_G.talked(company)
+        r["roles"]=[t for t in x.get("roles") or [] if not _G._NOT_A_ROLE.search(t)] or (["another role"] if x.get("count") else [])
+    except Exception: pass
+    return r
+# "Have you applied here before?", "... in the last 6 months?", "first time applying?", "interviewed with us?" (2026-12-31): one set of patterns for all bots and the filler. An earlier
+# application is not an interview (NYT 10-16 got 'previously interviewed: Yes' from our application records); where an interview process ran the applicant answers.
+PRIOR_WHO=r"(?:applied|submitted an? (?:job )?application)"
+PRIOR_APP=r"^(?!.*\b(?:visas?|green cards?|patents?|grants?|loans?|licen[cs]es?|certificat\w*|clearances?|permits?|benefits)\b).*(?:\b"+PRIOR_WHO+r" (?:to|for|with|at|here|before|previously|through (?:us|our)|in the (?:past|last))\b(?! (?:solve|production|real|build|improve|help|address)\b)|\bparticipated in (?:a|any|our) (?:\w+ )?(?:hiring|recruit\w*|application) process)"
+PRIOR_SAME=r"\b"+PRIOR_WHO+r" (?:to|for) (?:this|the same|the above) (?:exact |same |particular |specific )?(?:role|position|job|opening|posting|requisition|vacancy)\b"
+PRIOR_IV=r"^(?!.*\bappl(?:ied|y|ications?)\b).*(?:\binterviewed (?:with|at|for|here|by)\b|\bparticipated in (?:a|an|any|our) (?:\w+ )?interview|\b(?:worked|spoken|talked|corresponded|communicated|been in (?:touch|contact)|been contacted by) (?:with |by )?.{0,30}\b(?:our|the company'?s?|a|any) (?:\w+ )?(?:recruit\w*|talent (?:team|acquisition|partner)\w*|hiring (?:team|manager)s?)\b)"
+PRIOR_FIRST=r"\bfirst (?:time|application)\b.{0,40}\b(?:appl\w+|with us|to us|here)\b|\bapplying\b.{0,60}\bfor the first time\b"
+PRIOR_FOLLOW=r"^if (?:yes|so).{0,80}\bappl(?:ied|y|ication)|(?:which|what) (?:role|position)s? did you (?:previously )?apply|when did you (?:previously )?apply"
+_PR_LAST=r"(?:past|last|previous|within|prior)\b.{0,16}?\b"
+PRIOR_SPANS=[(d,_PR_LAST+r"(?:"+w+r")\b") for d,w in ((7,"7 days|week|one week|1 week"),(14,"14 days|two weeks|2 weeks"),(30,"30 days|thirty days|month|one month|1 month|4 weeks|four weeks"),(45,"45 days"),(60,"60 days|sixty days|2 months|two months"),
+ (90,"90 days|ninety days|3 months|three months|quarter"),(120,"120 days|4 months|four months"),(180,"180 days|6 months|six months"))]
+def prior_rules(tag,company=None,title=None):
+    """(choice rules, text rules, earlier titles) for the questions about earlier applications and interviews at this employer."""
+    pr=prior_company_apps(tag,company); lg=prior_log(company); yes=["Yes","yes"]; no=["No","no","No, I have not","I have not applied","Never"]
+    same=False
+    try:
+        import gates as _G
+        same=bool(title) and any(_G.same_role(title,x) for x in pr)
+    except Exception: pass
+    c=[(PRIOR_IV,["__ASK__"] if lg["talked"] else no),(PRIOR_FIRST,no if pr else yes),(PRIOR_SAME,yes if same else no)]
+    m=re.match(r"(\d{4})-(\d\d)-(\d\d)",lg["last"]); ago=None
+    if pr and m:
+        ago=int((time.time()-time.mktime((int(m.group(1)),int(m.group(2)),int(m.group(3)),12,0,0,0,0,-1)))/86400)
+        c+=[(r"(?=.*"+s+r")"+PRIOR_APP,no) for d,s in PRIOR_SPANS if d<ago]
+    c.append((PRIOR_APP,yes if pr else no))
+    return c,[(PRIOR_FOLLOW,("Yes: "+"; ".join(pr[:3])+(f" (latest application {lg['last'][:7]})" if m else " (2026)")) if pr else "N/A")],pr
 async def run():
     async with async_playwright() as p:
         launch_kw=dict(headless=not HEADED,args=["--no-sandbox","--ignore-certificate-errors"])
@@ -3166,13 +3207,11 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                     except Exception: pass
             # "have you applied to us before / for another role?": answered from our own submitted applications to this company
             global JOB_CHOICE_RULES, JOB_TEXT_RULES
-            try: _prior=prior_company_apps(tag,company)
-            except Exception: _prior=[]
-            _PAT=r"(previously|ever|already|recently) applied|applied (for|to) (another|other|a different|any other|an?other|any) (role|position|job|opening)|applied (to|with|at) .{0,40}(before|previously|in the (past|last)|within the (past|last))|applied .{0,30}within the (past|last) \\d+|participated in (a|any) (hiring|recruiting) process"
+            try: _prc,_prt,_prior=prior_rules(tag,company,job.get("title"))
+            except Exception: _prc,_prt,_prior=[],[],[]
             # an earlier application is not an interview (NYT 10-16 got 'previously interviewed: Yes' from our application records);
             # no interview is on record (Gmail), so interview questions are No
-            JOB_CHOICE_RULES=[(r"participated in (a|any|an) interview( process)?|(previously |ever )?interviewed (with|at|for) .{0,60}(before|previously|in the (past|last)|within the (past|last))|have you (ever )?(previously )?interviewed (with|at|for)",["No","no","No, I have not"])]
-            JOB_CHOICE_RULES.append((_PAT,["Yes","yes"] if _prior else ["No","no","No, I have not","I have not applied"]))
+            JOB_CHOICE_RULES=list(_prc)
             # "have you ever worked with/for/at <this company> (before / in the past)?" is a former-employer question: never worked
             # for the hiring company unless it is on the resume (Ping Identity 10-16 and Figma 09-29 got the generic experience 'Yes')
             _co=re.sub(r"[,(].*$","",(company or "")).strip().lower()
@@ -3202,7 +3241,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
             _hyb = r"^(?!.*\b([4-5]|four|five)\s*(x|days?)\b)(?=.*\b(in.?office|hybrid|in.?person|on.?site)\b)(?=.*\b(%s)\b).*\b(okay|ok|comfortable|fine|able|willing|agree)\b"
             if _nyla: JOB_CHOICE_RULES.append((_hyb % r"nyc|new york|manhattan|los angeles|new jersey|jersey city|hoboken", ["Yes","yes"]))
             if _bay: JOB_CHOICE_RULES.append((_hyb % r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland", ["Yes","yes"]))
-            JOB_TEXT_RULES=[(r"^if (yes|so).{0,80}\bappl(ied|y|ication)|(which|what) (role|position)s? did you (previously )?apply|when did you (previously )?apply", ("Yes: "+"; ".join(_prior[:3])+" (2026)") if _prior else "N/A")]
+            JOB_TEXT_RULES=list(_prt)
             if _prior: report["prior_company_apps"]=_prior[:5]
             global JOB_WHY, JOB_CO
             JOB_CO=CUR_JOB.get("company") or (re.sub(r"[-_]+"," ",company).title() if company else "")

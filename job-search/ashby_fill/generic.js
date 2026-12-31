@@ -452,7 +452,8 @@ function setupJob() {
   const head = document.title + ' ' + info.desc.slice(0, 4000);
   L.setPlace(head, L.ldPlace());
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid/i.test(info.desc));
-  L.setJobRules([]);   // the same per-job rules as an Ashby form with no earlier application on record
+  const run = window.__AKF_AMRUN && window.__AKF_AMRUN.state(), it = run && run.items && run.items[run.i];   // the guided Apply Myself run knows the earlier applications at this employer
+  L.setJobRules(it && Array.isArray(it.p) ? { prior: it.p, last: it.pd, talked: it.iv, same: it.s } : {});
   JOB.why = info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : '';
   JOB.plan = {};
 }

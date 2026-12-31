@@ -108,12 +108,10 @@ try:
     exec(_seg("BOARD_ALIAS=", "\ndef applied_elsewhere"), G)
     exec(_seg("APPLIED_BY_APPLICANT=", "\n"), G)
     exec(_seg("def prior_company_apps(", "\nasync def run("), G)
-    PRIOR_Q = re.search(r'\n\s*_PAT=r"(.+?)"\n', _src).group(1) + r"|have you (ever |previously )?applied\b.{0,60}\b(before|previously|in the past)"
-    PRIOR_FOLLOWUP = re.search(r'JOB_TEXT_RULES=\[\(r"(.+?)", \("Yes: "', _src).group(1)
-    re.compile(PRIOR_Q); re.compile(PRIOR_FOLLOWUP)
+    prior_rules = G["prior_rules"]
     prior_company_apps = G["prior_company_apps"]
 except Exception as _e:
-    prior_company_apps = PRIOR_Q = PRIOR_FOLLOWUP = None
+    prior_company_apps = prior_rules = None
     print(f"[{ATS}] note: apply.py's prior-application helper could not be loaded ({type(_e).__name__}); 'applied before' uses the generic rule", file=sys.stderr)
 
 # ---- questions the shared tables phrase differently (as apply_jobvite.py's JV_CHOICE_RULES). Each line restates an applicant answer that apply.py already
@@ -1325,10 +1323,9 @@ async def run_one(br, item):
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
     if prior_company_apps:
-        try: prior = prior_company_apps(job.tag, item.get("company"))
-        except Exception: prior = []
-        G["JOB_CHOICE_RULES"].insert(0, (PRIOR_Q, ["Yes", "yes"] if prior else ["No", "no", "No, I have not", "I have not applied"]))
-        G["JOB_TEXT_RULES"] = [(PRIOR_FOLLOWUP, ("Yes: " + "; ".join(prior[:3]) + " (2026)") if prior else "N/A")]
+        try: _pc, _pt, prior = prior_rules(job.tag, item.get("company"), item.get("title"))   # earlier applications: from the applications log and this machine's reports
+        except Exception: _pc, _pt, prior = [], [], []
+        G["JOB_CHOICE_RULES"] = list(_pc) + G["JOB_CHOICE_RULES"]; G["JOB_TEXT_RULES"] = list(_pt)
         if prior: job.report["prior_company_apps"] = prior[:5]
     ctx = page = None
     st = {"blocked": [], "refused": None, "submit_status": None, "submit_sent": False, "t_click": None, "click_reqs": [], "console": []}
