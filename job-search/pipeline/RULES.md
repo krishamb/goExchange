@@ -3030,3 +3030,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Not to be read: idealist.org, terra.do, theblock.co, commongoodcareers.org / koyapartners.com (terms forbid robots); hedgefundcareers.com, pythonjobshq.com, bluesteps.com (403); jobs.prudential.com answers scripts with a
   human check. Looked at, nothing to gain: NTEN (9 roles), GitJobs (CNCF's board, empty), ChiefJobs (mostly abroad, no dates), climatetechlist.com (its employers are already covered), remotepython.com, mlconf.com,
   fintechweekly.com. ctojobs.com is for sale. No job page (404): Tech:NYC, NY Tech Alliance, Blockworks, Digital Chamber, US Digital Response, Tech Talent Project, FinTech Sandbox.
+- 2026-12-31 ~10:30Z: dejobs.py (National Labor Exchange) searches 24 phrases more ("vp of engineering", "head of technology", "chief information officer", "senior engineering manager", "lead architect" ...). A test of 40
+  extra phrases over the last 7 days brought 508 more postings, 110 fitting titles, 8 kept, one not seen before (a staffing firm): the other lanes had them already. PSEG's Principal IT Enterprise Architect takes only its own staff.
