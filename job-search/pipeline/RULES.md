@@ -3006,3 +3006,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-31 ~07:55Z: the companies named in the applicant's pasted lists were compared with all sources (the transcript still holds 384 of the names; most messages are quoted with the middle cut
   out). 257 were covered by name, 13 more under another board name. Checked on their own careers pages: 39 US ones. Added: Alice and MIND (comeet_boards.json), Noma Security (owntitles_pages.json),
   Bold Penguin (cc_paylocity.json). The rest is abroad, a venture fund, outside the field, on a closed system (Rippling, YC) or shows no openings. Nothing fitting of this week.
+- 2026-12-31 ~08:15Z: employers on Ashby can cap how often one person may apply ("application limits": counted by email address; an application over the cap is blocked, and the applicant may still see
+  the normal thank-you text; https://docs.ashbyhq.com/application-limits). Where the employer shows the cap, it stands on the posting page (applicationLimitCalloutHtml). `python3 ashlimits.py <file with
+  posting urls> <out.json>` reads one page per employer; the page builder calls it and leaves out new roles at employers whose cap is already used up. On the current page 1 of 30 employers shows one.
+  OpenAI: "Candidates may not apply more than 5 times in any 180 day span." So no OpenAI roles on pages or lists for now, also not under the Dec 20 exception for architect / staff roles, until the
+  applicant decides otherwise (told 2026-12-31). Never get past a cap with another email address or another route.
