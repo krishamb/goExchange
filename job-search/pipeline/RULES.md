@@ -3082,3 +3082,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Fixed in tools/apply.py (whole words; contact rules only for short field labels). New answers from the two resumes: technical debt, code reviews, DORA metrics, API design,
   architecture decisions, clearing / settlement / OMS; travel percentage 25%; P&L ownership stays with the applicant (in neither resume). Tests: $SC/filler/mock_two.py <user.js>
   <questions.json> prints every answer; parity2.py compares filler and bots; $SC/oneoff/regress3.py old against new. After any change of a rule run all three (about a minute).
+- 2026-12-31 ~16:20Z (own test, Yes/No answers): 120 tricky Yes/No questions ($SC/oneoff/yn2.json, $SC/filler/mock_yn.py <user.js> <questions.json>). Wrong before: "led a team of 200+
+  engineers" Yes (largest team is 75+, larger numbers are now No) and "worked with our founders" Yes (now No). Left open before although on file, now answered: driver's license Yes,
+  reliable transportation Yes, certifications / licenses No, contract / part-time / contract-to-hire No (full-time only), on call Yes, occasional weekends or evenings Yes, start within
+  weeks Yes, directorships / board seats No, founded a company Yes, other foreign languages No, considered for other roles Yes. To the applicant: P&L, budgets, a pay range that ends
+  below $180K.
