@@ -19524,5 +19524,65 @@
   "title": "Manager, Product Management",
   "why": "published Dec 23 2:20 PM PT, before the 7-day window",
   "at": "2026-12-31T18:11:31Z"
+ },
+ "https://jobs.ashbyhq.com/Opal/306e5398-e939-4c02-a865-13421b3c9702": {
+  "company": "Opal Security",
+  "title": "Chief Product Officer",
+  "why": "not on the company's board any more (Dec 31)",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://jobs.ashbyhq.com/Profound/5c42e9e3-01c6-41ea-8d13-99a487716f37": {
+  "company": "Profound",
+  "title": "Member of Technical Staff, Engineering Manager",
+  "why": "not on the company's board any more (Dec 31)",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://jobs.ashbyhq.com/adaptivesecurity/b1baddce-520e-4347-b412-2126179b961a": {
+  "company": "Adaptive Security",
+  "title": "Product Manager",
+  "why": "not on the company's board any more (Dec 31)",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://dejobs.org/new-york/senior-transmission-line-engineer-northeast-remote/01B1EABC97314711A7B604CBFE357E0": {
+  "company": "WSP USA",
+  "title": "Senior Transmission Line Engineer (Northeast) - Remote",
+  "why": "power lines",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://dejobs.org/new-york/sr-manager-software-engineering-7254/41A14CED438F49DDA4D2679C03D535B8/job/": {
+  "company": "Comcast",
+  "title": "Sr. Manager, Software Engineering-7254",
+  "why": "labor-certification notice",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://dejobs.org/menlo-park/ptc-windchill-software-engineer/18F3A6408E1745059730F3D9FC43EAE8/job/": {
+  "company": "ManpowerGroup",
+  "title": "PTC Windchill Software Engineer",
+  "why": "staffing firm",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://remoteexecutivejobs.com/#nyl-gcp-lead": {
+  "company": "New York Life",
+  "title": "Corporate Vice President - Google Cloud Lead Engineer (GCP)",
+  "why": "undated; vice-president title below the $250K line in earlier postings of this employer",
+  "at": "2026-12-31T18:15:20Z"
+ },
+ "https://jobs.workable.com/view/tBW2xHDsvUeETMu4YEnVDi/software-engineer-in-san-francisco-at-talentpluto": {
+  "company": "talentpluto",
+  "title": "Software Engineer",
+  "why": "recruiter for a client; 1-7 years, fully in person",
+  "at": "2026-12-31T18:26:42Z"
+ },
+ "https://jobs.workable.com/view/eY6eRcjv7WUVwzKNNeHNFR/remote-product-manager-in-united-states-at-covalent-netw": {
+  "company": "Covalent Networks",
+  "title": "Product Manager",
+  "why": "plain Product Manager title, 3-5 years, no pay stated: below the level rule",
+  "at": "2026-12-31T18:26:42Z"
+ },
+ "https://myjobs.adp.com/asmexternalcareersite/cx/job-details?reqId=5001245836906": {
+  "company": "ASM Research",
+  "title": "FLEX Qualys Solution Architect",
+  "why": "security tool specialist",
+  "at": "2026-12-31T18:26:42Z"
  }
 }
