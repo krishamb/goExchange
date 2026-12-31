@@ -388,7 +388,7 @@ TEXT_RULES=[
  (r"^(twitter|x)( ?/ ?(x|twitter))?( account| handle| profile| url)?\??$", "N/A"),
  (r"(know|related to) anyone .{0,40}(works|working) (at|for)|relatives? (who )?work(s)? (at|for)", "No."),
  (r"signed a non-?compete|non-?compete agreement", "No. I have no non-compete agreement that would restrict me from working for your company."),
- (r"size of the (engineering )?(organi[sz]ation|org|team) (for which|that|you)|(largest|biggest) (engineering )?(organi[sz]ation|org|team) you('ve| have) (led|managed)|how (large|big) (an? |of an? )?(engineering )?(organi[sz]ation|org|team) have you (led|managed)", "75+ engineers, senior managers and partners at Yahoo Finance; before that a 50+ organization at JPMorgan Chase across the U.S., U.K. and India. At Hyperion AI (2023-2026) I led a founding team of 15+, and today I lead 8 engineers for a banking and finance client."),
+ (r"size of the (engineering )?(organi[sz]ation|org|team) (for which|that|you)|(largest|biggest) (engineering )?(organi[sz]ation|org|team) you('ve| have) (led|managed)|\b(?:largest|biggest|max(?:imum)?)\b(?!.*\b(?:sold|customers?|clients?|deals?|partners?)\b).{0,20}\b(?:team|organi[sz]ation|org|group|headcount)\b|how (large|big) (an? |of an? )?(engineering )?(organi[sz]ation|org|team) have you (led|managed)", "75+ engineers, senior managers and partners at Yahoo Finance; before that a 50+ organization at JPMorgan Chase across the U.S., U.K. and India. At Hyperion AI (2023-2026) I led a founding team of 15+, and today I lead 8 engineers for a banking and finance client."),
  (r"do you have direct reports|how many direct reports|number of direct reports", "Yes. In my current engagement for a banking and finance client I lead 8 engineers; as CTO of Hyperion AI (2023-2026) I led a founding team of 15+; at Yahoo Finance I directed 75+ engineers, managers and partners, and at JPMorgan Chase a 50+ organization across the U.S., U.K. and India."),
  (r"relocate to (singapore|hong ?kong|london|europe|india|asia|canada|toronto|dubai)", "No. I am based in the San Francisco Bay Area and am looking for roles in the US: the Bay Area, New York, or remote."),
  (r"^if you (don.?t|do not) (already |currently )?live in (the )?(?!.*(san francisco|bay area|new york|nyc|san jose|santa clara|palo alto|sunnyvale|mountain view|oakland|los angeles))[^?]{0,80}\bareas?,? (are you )?(willing|open) to (self[- ])?relocate",
@@ -1854,6 +1854,8 @@ _SPOKEN=r"^(?!.*\b(?:programming|coding|software|code|script\w*|tech\w*|develop\
 _Q_FOREIGN=_SPOKEN+r".*(?:\bforeign languages?\b|\blanguages?\b.{0,30}\b(?:other than|besides|in addition to) english\b)"
 _Q_SPOKEN=_SPOKEN+r"(?:.*(?:\blanguages?\b.{0,20}\b(?:fluent|fluently|fluency|speak|spoken|converse|native)\b|\b(?:fluent|fluency|speak|native)\b.{0,30}\blanguages?\b)|\W*languages?(?: spoken| proficiency)?\W*$)"
 TALK_TEXT=[(_Q_OTHERS,"__ASK__"),(_Q_BOUND,"No. I have no non-compete, non-solicitation or other obligation to a current or former employer that would restrict this work."),(_Q_FOREIGN,"Tamil, Hindi"),(_Q_SPOKEN,"English (fluent), Tamil, Hindi"),(r"^if part[- ]time\b","N/A (full-time)"),(_Q_TALK,"Weekdays, flexible during business hours (Pacific Time)"),(_Q_DAYS,"Monday to Friday, full-time"),
+ (_WA_HOME.replace("[^?]","[^?]")+r".*\bhow many days\b.{0,60}\b(?:office|on-?site|in[- ]person)\b","3-4 days a week"),   # as in the lists of choices; five days is the applicant's decision
+ (r"^(?!.*\b(?:reimburs\w*|this job|the role|does|percentage number)\b).*(?:\btravel\w* (?:percent\w*|%)|\bpercent(?:age)?\b.{0,40}\btravel|\bhow (?:much|often)\b.{0,40}\btravel\b)","Up to 25%"),
  (_Q_PREV1,"Yahoo Finance (Senior Director / Distinguished Architect, 2022-2023)"),
  (_Q_PREVN,"Hyperion AI (2023-2026), Yahoo Finance (2022-2023), Motocho (2021-2022), Cadence Design Systems (2019-2021), Ankr (2018-2019), Morgan Stanley (2017-2018), JPMorgan Chase (2014-2016)")]
 _Q_ZERO=r"^(?!.*\b(?:how many|years|scale of|rate)\b)"+_VERB+r".*\b(?:(?:0|zero)[- ]?(?:to|-)[- ]?(?:1|one)|from (?:scratch|zero|the ground up))\b"
@@ -2239,6 +2241,12 @@ async def is_edu_date(h):
 async def is_required(h):
     return await h.evaluate("(el)=>el.required||el.getAttribute('aria-required')==='true'||/\\*|✱|required/i.test((el.closest('label,fieldset,div')||{}).innerText||'')")
 async def fill_text(page,h,val):
+    try:   # a number-only box takes the leading figure ("$250,000 - $325,000" -> 250000); an answer without one stays out (2026-12-31)
+        if (await h.get_attribute("type") or "")=="number" and not re.fullmatch(r"-?\d+(?:\.\d+)?",str(val).strip()):
+            m=re.match(r"(?:up to |about |around |over |more than |at least )?\$?\s?(\d{1,3}(?:,\d{3})+|\d+)",str(val).strip(),re.I)
+            if not m: return False
+            val=m.group(1).replace(",","")
+    except Exception: pass
     try:
         await h.scroll_into_view_if_needed(timeout=3000)
         await h.click(timeout=3000); await h.fill(val)

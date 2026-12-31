@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.11';
+const VERSION = '2026-12-31.12';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -602,7 +602,8 @@ function numberFrom(q, v) {   // a number-only box takes no words (2026-12-29: "
   if (/^-?\d+(\.\d+)?$/.test(n)) return n;
   const pay = s.match(/^(?:usd|us)?\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d{5,7})\b/i); if (pay) return pay[1].replace(/,/g, '');
   if (/notice period|how soon|when (can|could) you (start|join)|availab\w* to start/i.test(q)) { if (/\bdays?\b/i.test(q)) return '14'; if (/\bweeks?\b/i.test(q)) return '2'; }   // the applicant can start within two weeks
-  if (/percent|%/i.test(q)) { const pc = s.match(/^(?:up to |about |around )?(\d{1,3})\s*%/i); if (pc) return pc[1]; }   // "25%" in a number-only box
+  if (/\bdays\b/i.test(q) && /\b(office|on-?site|in[- ]person)\b/i.test(q)) { const d = s.match(/^\d\s*-\s*(\d)\b/); if (d) return d[1]; }   // "3-4 days a week" in a number-only box
+  if (/percent|%|\btravel/i.test(q)) { const pc = s.match(/^(?:up to |about |around )?(\d{1,3})\s*%/i); if (pc) return pc[1]; }   // "25%" in a number-only box
   const yrs = /\byears?\b|\byrs\b/i.test(q) && s.match(/^(?:about |around |over |more than |approximately )?(\d{1,2})\s*\+?\s*(?:years?|yrs)\b/i); if (yrs) return yrs[1];
   const ppl = /\b(team|people|reports|engineers|headcount|size|managed)\b/i.test(q) && s.match(/^(?:about |around |over |more than |up to |approximately )?(\d{1,3})\s*\+?\s*(?:engineers|people|reports|developers|members)?\b/i); if (ppl) return ppl[1];
   return '';
