@@ -74,8 +74,7 @@
 {
 "ats": "breezy",
 "slug": "aimpoint-digital",
-"company": "Aimpoint Digital",
-"skip": "consulting firm"
+"company": "Aimpoint Digital"
 },
 {
 "ats": "breezy",
@@ -140,8 +139,7 @@
 {
 "ats": "breezy",
 "slug": "aprime-technology",
-"company": "APrime Technology",
-"skip": "consulting firm"
+"company": "APrime Technology"
 },
 {
 "ats": "breezy",
@@ -278,8 +276,7 @@
 {
 "ats": "breezy",
 "slug": "bendyworks",
-"company": "Bendyworks",
-"skip": "consulting firm"
+"company": "Bendyworks"
 },
 {
 "ats": "breezy",
@@ -339,8 +336,7 @@
 {
 "ats": "breezy",
 "slug": "blue-orange-digital",
-"company": "Blue Orange Digital",
-"skip": "consulting firm"
+"company": "Blue Orange Digital"
 },
 {
 "ats": "breezy",
@@ -477,8 +473,7 @@
 {
 "ats": "breezy",
 "slug": "collectiv",
-"company": "Collectiv",
-"skip": "consulting firm"
+"company": "Collectiv"
 },
 {
 "ats": "breezy",
@@ -617,14 +612,12 @@
 {
 "ats": "breezy",
 "slug": "datalere",
-"company": "Datalere",
-"skip": "consulting firm"
+"company": "Datalere"
 },
 {
 "ats": "breezy",
 "slug": "datamaxis",
-"company": "Datamaxis",
-"skip": "consulting firm"
+"company": "Datamaxis"
 },
 {
 "ats": "breezy",
@@ -1020,8 +1013,7 @@
 {
 "ats": "breezy",
 "slug": "inorg-global",
-"company": "Avyka",
-"skip": "consulting firm"
+"company": "Avyka"
 },
 {
 "ats": "breezy",
@@ -1079,8 +1071,7 @@
 {
 "ats": "breezy",
 "slug": "jbs-solutions",
-"company": "JBS",
-"skip": "consulting firm"
+"company": "JBS"
 },
 {
 "ats": "breezy",
@@ -1105,8 +1096,7 @@
 {
 "ats": "breezy",
 "slug": "kastech-canada-inc",
-"company": "Kastech",
-"skip": "consulting firm"
+"company": "Kastech"
 },
 {
 "ats": "breezy",
@@ -1208,8 +1198,7 @@
 {
 "ats": "breezy",
 "slug": "loginsoft-consulting-llc",
-"company": "Loginsoft Consulting",
-"skip": "consulting firm"
+"company": "Loginsoft Consulting"
 },
 {
 "ats": "breezy",
@@ -1265,8 +1254,7 @@
 {
 "ats": "breezy",
 "slug": "marlabs",
-"company": "Marlabs",
-"skip": "consulting firm"
+"company": "Marlabs"
 },
 {
 "ats": "breezy",
@@ -1328,8 +1316,7 @@
 {
 "ats": "breezy",
 "slug": "moser-consulting",
-"company": "Moser Consulting",
-"skip": "consulting firm"
+"company": "Moser Consulting"
 },
 {
 "ats": "breezy",
@@ -1386,8 +1373,7 @@
 {
 "ats": "breezy",
 "slug": "next-generation-inc",
-"company": "Next Generation",
-"skip": "consulting firm"
+"company": "Next Generation"
 },
 {
 "ats": "breezy",
@@ -1413,8 +1399,7 @@
 {
 "ats": "breezy",
 "slug": "norima-consulting",
-"company": "Norima Consulting",
-"skip": "consulting firm"
+"company": "Norima Consulting"
 },
 {
 "ats": "breezy",
@@ -1434,8 +1419,7 @@
 {
 "ats": "breezy",
 "slug": "nucleusteq",
-"company": "NucleusTeq",
-"skip": "consulting firm"
+"company": "NucleusTeq"
 },
 {
 "ats": "breezy",
@@ -1460,8 +1444,7 @@
 {
 "ats": "breezy",
 "slug": "ontrac-solutions-llc",
-"company": "Ontrac Solutions",
-"skip": "consulting firm"
+"company": "Ontrac Solutions"
 },
 {
 "ats": "breezy",
@@ -1511,8 +1494,7 @@
 {
 "ats": "breezy",
 "slug": "p3adaptive",
-"company": "P3 Adaptive",
-"skip": "consulting firm"
+"company": "P3 Adaptive"
 },
 {
 "ats": "breezy",
@@ -1537,8 +1519,7 @@
 {
 "ats": "breezy",
 "slug": "pelotech",
-"company": "Pelotech",
-"skip": "consulting firm"
+"company": "Pelotech"
 },
 {
 "ats": "breezy",
@@ -1719,8 +1700,7 @@
 {
 "ats": "breezy",
 "slug": "resultstack",
-"company": "ResultStack",
-"skip": "consulting firm"
+"company": "ResultStack"
 },
 {
 "ats": "breezy",
@@ -1786,8 +1766,7 @@
 {
 "ats": "breezy",
 "slug": "savas-labs",
-"company": "Savas Labs",
-"skip": "consulting firm"
+"company": "Savas Labs"
 },
 {
 "ats": "breezy",
@@ -1852,8 +1831,7 @@
 {
 "ats": "breezy",
 "slug": "serverless-guru-llc",
-"company": "Serverless Guru",
-"skip": "consulting firm"
+"company": "Serverless Guru"
 },
 {
 "ats": "breezy",
@@ -1934,8 +1912,7 @@
 {
 "ats": "breezy",
 "slug": "soliant-consulting",
-"company": "Soliant Consulting",
-"skip": "consulting firm"
+"company": "Soliant Consulting"
 },
 {
 "ats": "breezy",
@@ -2091,8 +2068,7 @@
 {
 "ats": "breezy",
 "slug": "test-yantra-eu-2",
-"company": "TestYantra Software Solutions",
-"skip": "consulting firm"
+"company": "TestYantra Software Solutions"
 },
 {
 "ats": "breezy",
@@ -2340,8 +2316,7 @@
 {
 "ats": "breezy",
 "slug": "waylin-partners-llc",
-"company": "Waylin Partners",
-"skip": "consulting firm"
+"company": "Waylin Partners"
 },
 {
 "ats": "breezy",
@@ -2504,8 +2479,7 @@
 {
 "ats": "pinpoint",
 "slug": "anthesisgroup",
-"company": "Anthesis Group",
-"skip": "consulting firm"
+"company": "Anthesis Group"
 },
 {
 "ats": "pinpoint",
@@ -2606,8 +2580,7 @@
 {
 "ats": "pinpoint",
 "slug": "bluesentry",
-"company": "BSC Analytics",
-"skip": "consulting firm"
+"company": "BSC Analytics"
 },
 {
 "ats": "pinpoint",
@@ -2803,8 +2776,7 @@
 {
 "ats": "pinpoint",
 "slug": "emergn",
-"company": "Emergn",
-"skip": "consulting firm"
+"company": "Emergn"
 },
 {
 "ats": "pinpoint",
@@ -3088,8 +3060,7 @@
 {
 "ats": "pinpoint",
 "slug": "migso-pcubed",
-"company": "MIGSO-PCUBED",
-"skip": "consulting firm"
+"company": "MIGSO-PCUBED"
 },
 {
 "ats": "pinpoint",
@@ -3252,8 +3223,7 @@
 {
 "ats": "pinpoint",
 "slug": "qellus",
-"company": "Qellus",
-"skip": "consulting firm"
+"company": "Qellus"
 },
 {
 "ats": "pinpoint",
@@ -3428,8 +3398,7 @@
 {
 "ats": "pinpoint",
 "slug": "telesolvconsulting",
-"company": "Telesolv Consulting",
-"skip": "consulting firm"
+"company": "Telesolv Consulting"
 },
 {
 "ats": "pinpoint",
@@ -3482,8 +3451,7 @@
 {
 "ats": "pinpoint",
 "slug": "thoughtlogic",
-"company": "ThoughtLogic",
-"skip": "consulting firm"
+"company": "ThoughtLogic"
 },
 {
 "ats": "pinpoint",

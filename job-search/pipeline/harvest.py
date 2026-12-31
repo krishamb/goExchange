@@ -367,7 +367,10 @@ if "greenhouse" in B and B["greenhouse"] and not os.environ.get("HARVEST_ONLY") 
         print(f"  greenhouse: {len(GH_PRI)} priority boards first (from {GH_PRI_I} of {len(GH_PRI_ALL)} in gh_priority.json)", flush=True)
 FN = {"ashby": ashby, "lever": lever, "greenhouse": greenhouse}; WORKERS = {"ashby": 8, "lever": 8, "greenhouse": int(os.environ.get("HARVEST_GH_WORKERS") or 4)}   # 2026-12-05: HARVEST_GH_WORKERS=2 after the 12-04 429 (a form check right after a 4-worker sweep)
 jobs, why = [], {}
-def W(k): why[k] = why.get(k, 0) + 1
+DROPS = [] if os.environ.get("HARVEST_DROPS") else None   # 2026-12-31: HARVEST_DROPS=1 (with HARVEST_FROM) writes <tag>_drops.json = [[reason, posting], ...], to check the rules' mistakes by eye
+def W(k):
+    why[k] = why.get(k, 0) + 1
+    if DROPS is not None: DROPS.append((k, j))
 # 2026-12-20: the 8:45 PM PT stretch (h1220a) read ~125 boards in 23 minutes and lost them all when the container
 # restarted, because results, gh_next, gh_pri_next and gh_last were only written at the end. Every 10 Greenhouse boards
 # the sweep now saves the jobs read so far to harvest/<tag>_raw_partial.json and moves gh_next / gh_pri_next / gh_last
@@ -442,6 +445,23 @@ if not FROM:
     except OSError: pass
 if NOT_FOUND and not FROM:   # 2026-12-17: boards whose API answered 404 (wrong or retired token), for boards.json clean-up
     json.dump(sorted(NOT_FOUND), open(os.path.join(OUTD, f"{tag}_404.json"), "w"), indent=1); print(f"  404 boards: {len(NOT_FOUND)} (harvest/{tag}_404.json)", flush=True)
+# 2026-12-31: Lever's createdAt is the day a draft was made, not the day it went public: 8% of the postings that first appeared after 2026-12-28 carried an older createdAt and
+# were dropped as "older than window". lever_first.json remembers when each posting was first seen (0 = already there when its board was first read); one that appears later on a known
+# board, from a draft at most 75 days old, is dated by its first appearance ("created" keeps the draft's day). Older drafts are re-opened roles and stay old.
+if not FROM and any(j["ats"] == "lever" for j in jobs):
+    LF_P = os.path.join(OUTD, "lever_first.json")
+    try: LF = json.load(open(LF_P))
+    except (OSError, ValueError): LF = {"boards": {}, "ids": {}}
+    _new = {j["board"] for j in jobs if j["ats"] == "lever" and j["board"] not in LF["boards"]}; _n = 0
+    for j in jobs:
+        if j["ats"] != "lever": continue
+        _id = j["url"].split("?")[0].rstrip("/").rsplit("/", 1)[-1]
+        if _id not in LF["ids"]: LF["ids"][_id] = 0 if j["board"] in _new else int(NOW)
+        _fs = LF["ids"][_id]
+        if _fs >= CUT and j.get("ts") and j["ts"] < CUT and _fs - j["ts"] <= 75 * 86400: j["created"], j["ts"] = j["ts"], _fs; _n += 1
+    for _b in _new: LF["boards"][_b] = int(NOW)
+    json.dump(LF, open(LF_P + ".tmp", "w")); os.replace(LF_P + ".tmp", LF_P)
+    print(f"  lever: {len(LF['ids'])} postings remembered, {len(_new)} new boards, {_n} published this week from an older draft", flush=True)
 if FROM: jobs = json.load(open(FROM))
 else: json.dump(jobs, open(os.path.join(OUTD, (f"only_{tag}_raw.json" if (os.environ.get("HARVEST_ONLY") or os.environ.get("HARVEST_ONLY_ADDED")) else f"{tag}_raw.json")), "w"))   # 2026-12-10: a partial (named-board) sweep must not shadow rows.posted()'s newest a*_raw.json / h*_raw.json lookup
 # 2026-11-28: the old scratchpad pipeline (lost in the reset) had already screened every Ashby / Lever posting published
@@ -527,6 +547,7 @@ for j in jobs:
     keep.append(j)
 keep.sort(key=lambda j: -j["ts"])
 out = os.path.join(OUTD, f"{tag}.json"); json.dump(keep, open(out, "w"), indent=0)
+if DROPS is not None: json.dump(DROPS, open(os.path.join(OUTD, f"{tag}_drops.json"), "w"))
 print(f"harvest {tag}: ats {ATS} | boards { {a: len(B.get(a, [])) for a in ATS} } | postings {len(jobs)} | kept {len(keep)} | refused {sorted(REFUSED)} | dropped {dict(sorted(why.items(), key=lambda x: -x[1]))}")
 SOFT.sort(key=lambda j: -j["ts"]); json.dump(SOFT, open(os.path.join(OUTD, f"{tag}_soft.json"), "w"), indent=0)
 for j in keep: print(f"  {j['posted_iso']} | {j['ats']:10} | {j['company'][:24]:24} | {j['title'][:60]:60} | {' / '.join(x for x in j['locs'] if x)[:40]:40} | {j['pay'][:28]:28} | {j['url']}")

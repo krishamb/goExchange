@@ -2987,3 +2987,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Offline check to run once a day after the full pass: `$SC/oneoff/consult.py` (leadership titles at consulting firms in all raw files, whatever the title rule said).
 - careers.epam.com (robots.txt read 2026-12-31): job pages and the sitemap (lastmod per vacancy; page JSON-LD has datePosted and the country) are open, /en/application and /api
   are closed to bots, so EPAM roles go on the Apply Myself list. www.epam.com's robots.txt answers 403: not read.
+- 2026-12-31 07:00Z (me): roles that recruiters re-list without naming the employer (the excluded recruiter board "True Talent": 186 ads this week, Jobgether: about 1,200) were matched to
+  the employers' own postings by pay range and text (`$SC/tools/rematch.py`, offline, two minutes). Where the employer could be named (nine cases checked), its own posting was one to
+  eight months old. So these boards are no source of new roles; no more searching for the employers behind them unless the employer's own posting is dated this week.
+- apply.workable.com answers 429 at once when an account name does not exist: never guess account names there. A loop over guessed names must stop at the first 429 (mine sent two more).
+- smallats_boards.json: 32 boards had "skip": "consulting firm" (set by me on 2026-12-28); removed, read once (0 roles of this week fit). Leadership and architect roles at consulting
+  firms are in scope, so a whole board is never skipped for that reason again.
+- 2026-12-31 07:10Z (me): Lever's createdAt is the day a DRAFT was made. Of the postings that first appeared on 272 boards after 2026-12-28, 8% had a createdAt before the window and were
+  dropped as old (18 postings, none in scope). harvest.py now remembers when each Lever posting was first seen (harvest/lever_first.json, baseline 2026-12-31 07:06Z: 828 boards,
+  28,915 postings) and dates a later arrival by its first appearance when its draft is at most 75 days old ("created" keeps the draft's day). Say so when announcing such a role.
+  Ashby has the same effect in 2% (re-listed old roles): left as it is.
+- 2026-12-31 07:00Z (me): audit of the week's drops by rule (`HARVEST_DROPS=1` with HARVEST_FROM writes <tag>_drops.json; `$SC/oneoff/dropaudit.py "<reason>" "<title>"`): not full-time (61),
+  five office days (27), outside the US (672), other cities (1,123), pay floor (180), never-apply list (67): no wrong drop among leadership, architect, senior and AI titles.

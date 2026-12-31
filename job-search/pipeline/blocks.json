@@ -49,10 +49,8 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798446059,
-  "code": 429,
-  "at": "2026-12-28T07:20:59Z",
-  "note": "Jobgether batch A agent: 429 on its only request; one-hour pause"
+  "until": 1798703211.3310807,
+  "why": "429 'too many requests for resources that do not exist' after guessed account names, 2026-12-31 06:46Z: no guessed names here again"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -67,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798698532.2692509,
+  "until": 1798700863.5053344,
   "code": 429,
-  "at": "2026-12-31T06:23:48Z",
+  "at": "2026-12-31T07:02:37Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 e6caa699adb40134ff61012e33f80622.cloudfront.net (CloudFront)",
+   "via": "1.1 07cd926cacea30be011995815cfac2ca.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 69 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 115 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
