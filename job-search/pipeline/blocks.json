@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798723662.1703796,
+  "until": 1798724218.292014,
   "code": 429,
-  "at": "2026-12-31T13:22:39Z",
+  "at": "2026-12-31T13:31:54Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 ffbd777569c58648ad8a370f0c8e718a.cloudfront.net (CloudFront)",
+   "via": "1.1 61024cb1b2d83ee4296c4d98c5a90c96.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 57 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 58 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,

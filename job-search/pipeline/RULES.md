@@ -3065,3 +3065,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   closes the other /api/ paths; the website itself stays unread. 15 searches a day (category x level, United States). Its "posted_at" is the day it
   first saw a job, not the employer's day (a role of Nov 12 came as Dec 29; an old, re-listed one too): never announce a role from there without the
   employer's own day. app.vcbacked.co/api/mcp needs a paid key: not used.
+
+- 2026-12-31 ~13:40Z: **"verification" in harvest.py's exclusion list** now means chip and hardware verification only (identity, income and background
+  verification products had been dropped without a trace; none fitted this week). Audit of all hard words over 599 raw files of the week: no other wrong drop.
+  The National Labor Exchange's dates are its own import days: an exchange date of Dec 28 stood for Dec 15 on the employer's page. "Expert" as a level
+  word is used by PG&E and defense contractors only; no rule for it.
