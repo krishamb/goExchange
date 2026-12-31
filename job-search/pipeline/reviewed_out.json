@@ -15494,10 +15494,10 @@
   "at": "2026-12-30"
  },
  "https://myjobs.adp.com/jsmcareers/cx/job-details?reqId=5001244956206": {
-  "company": "JSM",
+  "company": "Jacent",
   "title": "IT Infrastructure Manager",
   "why": "corporate IT",
-  "at": "2026-12-30"
+  "at": "2026-12-31T02:33:33Z"
  },
  "https://everestre.wd5.myworkdayjobs.com/en-US/careers/job/Group-Head-of-AI_R7324": {
   "company": "Everest",
@@ -17946,5 +17946,47 @@
   "title": "VP, Technology - AI",
   "why": "posted 2026-11-20; 15+ years of AI/ML systems asked; company limit",
   "at": "2026-12-31T00:53:16Z"
+ },
+ "https://job-boards.greenhouse.io/consilio/jobs/4552783009": {
+  "company": "Consilio",
+  "title": "VP of Product Strategy & Operations",
+  "why": "10+ years of product operations and program management asked",
+  "at": "2026-12-31T02:03:49Z"
+ },
+ "https://skanai.keka.com/careers/jobdetails/84034": {
+  "company": "Skan AI",
+  "title": "Lead FDE",
+  "why": "undated on the employer's page, requisition number from earlier in the year; post-sales consulting lead, consulting-firm background asked",
+  "at": "2026-12-31T02:15:38Z"
+ },
+ "https://skanai.keka.com/careers/jobdetails/84028": {
+  "company": "Skan AI",
+  "title": "Senior FDE",
+  "why": "undated on the employer's page, requisition number from earlier in the year; post-sales consulting",
+  "at": "2026-12-31T02:15:38Z"
+ },
+ "https://skanai.keka.com/careers/jobdetails/99651": {
+  "company": "Skan AI",
+  "title": "Software Engineer, Agent Platform",
+  "why": "2-5 years asked",
+  "at": "2026-12-31T02:15:38Z"
+ },
+ "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619832": {
+  "company": "SAIC",
+  "title": "Solutions Architect Principal",
+  "why": "SQL Server / Azure SQL database internals are the core of the role",
+  "at": "2026-12-31T02:31:25Z"
+ },
+ "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009555": {
+  "company": "hdhl",
+  "title": "Project Architect",
+  "why": "building architecture",
+  "at": "2026-12-31T02:31:25Z"
+ },
+ "https://myjobs.adp.com/apply/cx/job-details?reqId=5001245047406": {
+  "company": "ADP",
+  "title": "Director of Infrastructure Engineering",
+  "why": "network security, internet edge and application delivery: deep network engineering asked",
+  "at": "2026-12-31T02:33:33Z"
  }
 }
