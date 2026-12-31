@@ -5387,5 +5387,7 @@
 "cortina": {"name":"Cortina Solutions","tier":"core"},
 "storyconstruction": {"name":"Story Construction","tier":"core"},
 "butlr": {"name":"butlr","tier":"core"},
-"voliroar": {"name":"voliroar","tier":"core"}
+"voliroar": {"name":"voliroar","tier":"core"},
+"cexio": {"name":"cexio","tier":"core"},
+"lido": {"name":"lido","tier":"core"}
 }

@@ -3017,3 +3017,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   shows the posting day) and New York Genome Center (owntitles_pages.json). jobs.njtransit.com and Balyasny's application site refuse (never_hosts.py). Nothing fitting of this week: SJSU
   "Senior Director of Integrations, Data, and Analytics" is of Dec 18, the Genome Center's Principal Software Engineer of Oct 16.
 - termscheck.py takes many hosts in ONE call; several copies at once overwrite each other's state file.
+- 2026-12-31 ~10:00Z: 41 niche job boards looked at for the first time. New daily sources: **hashtagweb3.com** (crypto / fintech, 1,786 roles of 216 companies in one public file with the employers' own dates;
+  its terms allow agents: use an honest agent name and name "Source: Hashtag Web3 (https://hashtagweb3.com)" where its data is shown) and the **Health Tech Nerds** Slack jobs (jobs.healthtechnerds.com)
+  through niche.py (lane `ni`), **startupjobs.nyc** (New York startups, ~1,900 roles) through boards_ld.py. startupjobs.nyc and LinkedIn re-date old postings: check the employer's board.
+  Not read: remote100k.com and HERC (terms forbid robots), startup.jobs, dynamitejobs.com, ethglobal.com, vpjobs.com, Product Hunt (refuse), F6S and TechFetch (robots.txt). Too small or undated:
+  defi.jobs, openquant.co, cppjobs.dev, rustjobs.com, golangprojects.com; talent.superteam.fun (Solana start-ups) is covered by Hashtag Web3. Nothing new that fits this week.
+- 2026-12-31 ~10:15Z: 75 followed boards answer 404. 67 are Ashby boards; their public pages are gone too (only Medsender's page still lists roles -> ashby_hosted). Most came from directories and were dead when added.
+  Credit Genie now hires as Monyo (board `monyocorp`). `<tag>_404.json` of each sweep names them: a board that disappears may only have been renamed, look at the company's own site.
