@@ -3011,3 +3011,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   posting urls> <out.json>` reads one page per employer; the page builder calls it and leaves out new roles at employers whose cap is already used up. On the current page 1 of 30 employers shows one.
   OpenAI: "Candidates may not apply more than 5 times in any 180 day span." So no OpenAI roles on pages or lists for now, also not under the Dec 20 exception for architect / staff roles, until the
   applicant decides otherwise (told 2026-12-31). Never get past a cap with another email address or another route.
+- 2026-12-31 ~09:45Z: 101 universities, hospitals, museums, national labs, foundations, insurers and trading firms of the Bay Area, New York and New Jersey compared with the sources. 22 close their site to
+  robots or refuse; the terms of 16 more forbid automated reading (now in terms_no.json); most others were already read (Stanford, Blue Shield of California, Chubb, Atlantic Health on Oracle; CZI, Arc
+  Institute, Five Rings on Greenhouse; Old Mission on Ashby; NYU Langone, NYPL). New daily sources: New York Power Authority (sites_hosts.txt), San Jose State University (its PageUp list
+  shows the posting day) and New York Genome Center (owntitles_pages.json). jobs.njtransit.com and Balyasny's application site refuse (never_hosts.py). Nothing fitting of this week: SJSU
+  "Senior Director of Integrations, Data, and Analytics" is of Dec 18, the Genome Center's Principal Software Engineer of Oct 16.
+- termscheck.py takes many hosts in ONE call; several copies at once overwrite each other's state file.

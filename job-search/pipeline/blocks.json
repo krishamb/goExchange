@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798704172.4513767,
+  "until": 1798708792.9301784,
   "code": 429,
-  "at": "2026-12-31T07:57:51Z",
+  "at": "2026-12-31T09:14:48Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 216cc93d387142758c190b0491dc538c.cloudfront.net (CloudFront)",
+   "via": "1.1 104f7d1a12d40915c0e67c1bf2d1de4a.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 27 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 309 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5695,6 +5695,12 @@
   "until": 1798677611.5795262,
   "code": 403,
   "at": "2026-12-30T23:40:11Z",
+  "note": "sites.py"
+ },
+ "jobs.njtransit.com": {
+  "until": 1798713589.8370242,
+  "code": 403,
+  "at": "2026-12-31T09:39:49Z",
   "note": "sites.py"
  }
 }
