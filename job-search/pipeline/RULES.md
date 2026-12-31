@@ -3024,3 +3024,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   defi.jobs, openquant.co, cppjobs.dev, rustjobs.com, golangprojects.com; talent.superteam.fun (Solana start-ups) is covered by Hashtag Web3. Nothing new that fits this week.
 - 2026-12-31 ~10:15Z: 75 followed boards answer 404. 67 are Ashby boards; their public pages are gone too (only Medsender's page still lists roles -> ashby_hosted). Most came from directories and were dead when added.
   Credit Genie now hires as Monyo (board `monyocorp`). `<tag>_404.json` of each sweep names them: a board that disappears may only have been renamed, look at the company's own site.
+- 2026-12-31 ~10:30Z: 50 more community, association and finance job boards looked at. New daily source: **wallstreetcareers.com** (~6,000 roles at banks, asset managers, exchanges and fintechs, many of them
+  on Workday; robots.txt open with a 1 s delay, terms without a clause on robots) through boards_ld.py (`wsc`). Its dates are refresh dates (one role "of Dec 24" was first published in March): settle the first day
+  at the employer. Read for this week: 1,369 refreshed roles, 121 technology titles opened, one lead worth checking.
+  Not to be read: idealist.org, terra.do, theblock.co, commongoodcareers.org / koyapartners.com (terms forbid robots); hedgefundcareers.com, pythonjobshq.com, bluesteps.com (403); jobs.prudential.com answers scripts with a
+  human check. Looked at, nothing to gain: NTEN (9 roles), GitJobs (CNCF's board, empty), ChiefJobs (mostly abroad, no dates), climatetechlist.com (its employers are already covered), remotepython.com, mlconf.com,
+  fintechweekly.com. ctojobs.com is for sale. No job page (404): Tech:NYC, NY Tech Alliance, Blockworks, Digital Chamber, US Digital Response, Tech Talent Project, FinTech Sandbox.

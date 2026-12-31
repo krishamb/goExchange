@@ -10,6 +10,8 @@ Sites (robots.txt read 2026-12-28):
   tjiy       thisjobisyours.com          ~2,900 startup roles; closes /api/; direct link; datePosted from the employer's own board (added 2026-12-28)
   jpresso    jobspresso.co               ~100 remote roles a week; closes /*?; no direct link
   snyc       startupjobs.nyc             ~1,900 roles of 396 New York startups, newest first in the map; robots.txt open, terms (/startup-jobs/legal) without a clause on robots; direct link (added 2026-12-31)
+  wsc        www.wallstreetcareers.com   ~6,000 roles at banks, asset managers, exchanges and fintechs (many on Workday); robots.txt open with a 1 s delay (closes /rss/), terms without a clause on
+             robots; datePosted is the last refresh, not the first day: settle the true day at the employer (added 2026-12-31)
   muse       www.themuse.com             ~112,000 roles of large employers (23 maps of 5,000); closes /apply/, /jobs/*/*/apply, /hiring/*?*&; lastmod is the last refresh, the page's datePosted the
              first day; no direct link (find the posting on the employer's site); 2 s (added 2026-12-29; its old public API sits behind a browser check: not used)
   vfizz      venturefizz.com             ~1,500 roles of Boston / New York / remote startups; ClaudeBot allowed by name, 10 s; direct link; datePosted is the original day
@@ -34,9 +36,10 @@ SITES = {  # name: (sitemap or index, sub-map regex or None, how many newest sub
  "rwfa": ("https://www.realworkfromanywhere.com/sitemap.xml", None, 0, r"/jobs/", lambda s: ("", re.sub(r"-\d+$", "", s))),
  "tjiy": ("https://thisjobisyours.com/sitemap.xml", None, 0, r"/jobs/", lambda s: (lambda p: (p[0] if p[1] else "", re.sub(r"^an?-", "", p[2] if p[1] else s)))(s.partition("-looking-for-"))),
  "snyc": ("https://startupjobs.nyc/sitemap.xml", None, 0, r"startupjobs\.nyc/jobs/", lambda s: ("", s)),
+ "wsc": ("https://www.wallstreetcareers.com/sitemap.xml", r"/sitemap-jobs-\d+\.xml", 0, r"wallstreetcareers\.com/jobs/\d+-", lambda s: ("", re.sub(r"^\d+-", "", s))),
  "jpresso": ("https://jobspresso.co/sitemap_index.xml", r"/job_listing-sitemap\d+\.xml", 1, r"/job/", lambda s: ("", s)),
 }
-SLOW = {"vfizz": (1, 10.0), "jpresso": (1, 2.0), "muse": (1, 2.0)}   # site: (threads, seconds between pages); venturefizz.com asks for 10 s
+SLOW = {"vfizz": (1, 10.0), "jpresso": (1, 2.0), "wsc": (1, 1.2), "muse": (1, 2.0)}   # site: (threads, seconds between pages); venturefizz.com asks for 10 s
 src = open(os.path.join(HERE, "harvest.py")).read(); ns = {"re": re}
 for nm in ("ENG", "LEVEL", "NO"): exec(re.search(rf"^{nm} = re\.compile\(.*\)$", src, re.M).group(0), ns)
 seen = json.load(open(SEEN)) if os.path.exists(SEEN) else {}; LOCK = threading.Lock(); STOP = {}

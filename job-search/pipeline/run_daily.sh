@@ -8,7 +8,7 @@
 # Taken out 2026-12-30, their terms forbid automated reading or they refuse (never_hosts.py): Teal, Y Combinator, Dice, Getro boards, The Muse, Fairygodboss, VentureFizz, aijobs.com,
 # ExecThread, Kariaa, HiBob, Jobgether, web3.career, RemoteSource, eFinancialCareers.
 # remexec.py: remoteexecutivejobs.com, ~2,600 remote director / VP / chief roles, list pages only (leads: open the employer's own posting).
-# niche.py (2026-12-31): Hashtag Web3's public job file and the Health Tech Nerds Slack jobs. boards_ld.py also reads startupjobs.nyc since 2026-12-31.
+# niche.py (2026-12-31): Hashtag Web3's public job file and the Health Tech Nerds Slack jobs. boards_ld.py also reads startupjobs.nyc since 2026-12-31.  Finance roles: wallstreetcareers.com (site wsc).
 # owntitles.py: ~730 funded companies' own careers pages in a browser (roles that no job board carries; new = not there at the last run).
 # Not run here: Workday (wdmap.py / workday.py, shared 429 limit), US Greenhouse (rounds 4 h apart), LinkedIn (alert e-mails only), Eightfold's search service (eightfold.py, refuses quickly).
 T=$1; SC=${SC:-/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad}; H=$SC/harvest; mkdir -p "$H"
