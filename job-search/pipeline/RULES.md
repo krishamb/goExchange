@@ -3076,3 +3076,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   answer "have you ever worked for / are you a former ... employee" with Yes and the resume's dates for them (some wordings got No before). Test tools (private): namehit2.py, pastemp.py, regress.py, parity.py.
 - Same change: "Why do you want to work at ...?" no longer gets one stock paragraph. The one-click page can carry two texts written for the posting (queue keys `why` and `why2`; page keys `w` and `w2`), the
   Greenhouse bot takes `why` from the batch item; without them the text by kind of role is used, and a second such question on a form gets the other text. Facts only from the two resumes and the posting.
+- 2026-12-31 ~16:10Z (own test, answer rules): a made-up form of 110 questions with double-meaning words showed rules firing on part-words or on the wrong sense: "mobile apps" got the
+  phone number, "email systems" the email address, "what problem would you address first" the city, "a major technical challenge" the degree, "currently working on" the former-employer
+  No; in the paragraph table (TECH_BANK) "trust" matched Rust, "define" DeFi, "felt" ELT, "slow" SLO, "key challenges" keys, "prevent" events, "go about" Go, "react to feedback" React.
+  Fixed in tools/apply.py (whole words; contact rules only for short field labels). New answers from the two resumes: technical debt, code reviews, DORA metrics, API design,
+  architecture decisions, clearing / settlement / OMS; travel percentage 25%; P&L ownership stays with the applicant (in neither resume). Tests: $SC/filler/mock_two.py <user.js>
+  <questions.json> prints every answer; parity2.py compares filler and bots; $SC/oneoff/regress3.py old against new. After any change of a rule run all three (about a minute).
