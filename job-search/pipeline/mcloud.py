@@ -10,7 +10,8 @@ tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; HOST =
 CUT = ((T0 - 8 * 3600 - DAYS * 86400) // 86400) * 86400   # whole Pacific days, like harvest.py
 # 2026-12-30: Vanguard and Travelers taken out, their career sites' terms forbid robots
 MC = {"The Home Depot": "8454851f-07b7-4e4c-9b5f-00e0ffbfcb09", "Northwell Health": "12c4c7c9-29cb-4cff-a16c-4ae0d974c00a",
-      "Southern California Edison": "3f187166-f813-42e8-b28c-afdaec98d345", "Western Union": "0b870832-cfbe-4c44-8c99-caab9b570f2a", "Stellantis": "16115603-6c1b-4c45-b544-238a4e6c51b3"}
+      "Southern California Edison": "3f187166-f813-42e8-b28c-afdaec98d345", "Western Union": "0b870832-cfbe-4c44-8c99-caab9b570f2a", "Stellantis": "16115603-6c1b-4c45-b544-238a4e6c51b3",
+      "Point B": "d93dc72e-c873-4787-93c1-ee61a1ae8002"}
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/130.0 Safari/537.36", "Accept": "application/json"}
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 if time.time() < float((json.load(open(BLK)).get(HOST) or {}).get("until", 0) or 0): sys.exit(HOST + " is paused")

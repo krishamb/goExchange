@@ -2999,3 +2999,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Ashby has the same effect in 2% (re-listed old roles): left as it is.
 - 2026-12-31 07:00Z (me): audit of the week's drops by rule (`HARVEST_DROPS=1` with HARVEST_FROM writes <tag>_drops.json; `$SC/oneoff/dropaudit.py "<reason>" "<title>"`): not full-time (61),
   five office days (27), outside the US (672), other cities (1,123), pay floor (180), never-apply list (67): no wrong drop among leadership, architect, senior and AI titles.
+- 2026-12-31 ~07:30Z: consulting and IT firms no source covered (33 looked at, robots.txt and terms read first; list in the scratchpad, probe/gap/consult_in.txt). Now read daily: Point B
+  (mcloud.py), Plante Moran and Publicis Sapient (sites_hosts.txt; Publicis Sapient's job pages carry their posting day, newest one Dec 10), Grid Dynamics and Sia (owntitles_pages.json: no dates
+  on their pages, so a role counts from the day it first appears). Already covered: Crowe, Chartis, Bounteous, Concord. Workday-only: Huron, Kearney, Exadel. Evergreen, undated lists: Thoughtworks.
+  Refused or closed: GlobalLogic, Encora, BearingPoint, GFT. No openings shown on the page itself: Credera, Synechron, Lab49, Delta Capita, ZS, Launch, Iris. None of them had a fitting role of this week.
