@@ -19,7 +19,7 @@ if __name__ == "__main__":
                 if slots(rows, x) < 1: print("no free slot:", x["company"], "|", x["title"]); continue
                 x["note"] = (x.get("note") or "") + f" Back on {time.strftime('%Y-%m-%d', time.gmtime())}: it was dropped only by the two-per-company limit, which has room again."; x.pop("dropped", None); x.pop("dropped_at", None); print("revived", x["id"], x["company"], "|", x["title"], "|", x["route"])
         R.save(rows); sys.exit(0)
-    raws = sorted((p for p in glob.glob(SC + "/harvest/a1*_raw.json") if "teal" not in p), key=os.path.getmtime); live = set()
+    raws = sorted((p for p in glob.glob(SC + "/harvest/a[0-9]*_raw.json") if "teal" not in p), key=os.path.getmtime); live = set()
     if raws: live = {x["url"].split("?")[0].rstrip("/").lower() for x in json.load(open(raws[-1]))}
     for x in sorted(rows, key=lambda x: (R.rank(x["title"]), g.key(x["company"]))):
         d = R.posted(x)[0]

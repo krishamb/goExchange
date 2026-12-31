@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); H = "/tmp/claude-0/-home-user
 A = json.load(open(os.path.join(HERE, "cc_adp.json"))); B = json.load(open(os.path.join(HERE, "cc_bamboohr.json")))
 have = {k.split("|")[0].lower() for k in A}; low = {k.lower() for k in B}; na, nb = {}, {}
 for f in glob.glob(H + "*_raw.json"):
-    if re.search(r"/(a1|h1|win_|x1228|jv_|cc_|fw_)", f): continue
+    if re.search(r"/(a[01]|h[01]|win_|x1228|jv_|cc_|fw_)", f): continue
     try: T = json.load(open(f))
     except Exception: continue
     for x in T if isinstance(T, list) else []:

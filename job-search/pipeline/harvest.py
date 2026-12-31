@@ -407,7 +407,7 @@ LV_KEEP, _LV_FUT = [], None
 if not FROM and "lever" in ATS and os.environ.get("HARVEST_LEVER_HALF") and not os.environ.get("HARVEST_ONLY") and not os.environ.get("HARVEST_ONLY_ADDED"):
     try:
         import glob
-        _pr = max((f for f in glob.glob(os.path.join(OUTD, "a1*_raw.json")) if time.time() - os.path.getmtime(f) < 3 * 3600), key=os.path.getmtime)
+        _pr = max((f for f in glob.glob(os.path.join(OUTD, "a[0-9]*_raw.json")) if time.time() - os.path.getmtime(f) < 3 * 3600), key=os.path.getmtime)
         _hf = os.path.join(OUTD, "lever_half.json"); _h = 1 - int(json.load(open(_hf)).get("half", 1)) if os.path.exists(_hf) else 0
         _now, _old = set(B["lever"][_h::2]), {}
         for _x in json.load(open(_pr)):

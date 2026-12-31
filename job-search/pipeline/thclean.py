@@ -9,7 +9,7 @@ H = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/sc
 D = json.load(open(sys.argv[1])); DAYS = float(sys.argv[3]) if len(sys.argv) > 3 else 7; CUT = ((time.time() - 8 * 3600 - DAYS * 86400) // 86400) * 86400 + 8 * 3600; c = collections.Counter(); out = []
 want = {m[1] for x in D if (m := ID.search(x["url"]))}; own = {}
 if want:
-    for f in sorted(glob.glob(H + "/a1[0-9]*_raw.json"), key=os.path.getmtime, reverse=True)[:2]:
+    for f in sorted(glob.glob(H + "/a[0-9]*_raw.json"), key=os.path.getmtime, reverse=True)[:2]:
         try: S = json.load(open(f))
         except (OSError, ValueError): continue
         for x in S:
