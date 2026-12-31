@@ -17,7 +17,7 @@ exec(src[src.index("first,last="):src.index("\n", src.index("first,last="))], g)
 exec(src[src.index("TEXT_RULES=["):src.index("\n]\n", src.index("CHOICE_RULES=[")) + 3], g)
 _i = src.index("\n_WA_F="); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", _i) + 1)], g)   # the work-authorization tables, put in front (2026-12-18)
 _i = src.index("\n# ---- 2026-12-28: years of experience per technology or field"); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[len(WORKAUTH_TEXT):", _i) + 1)], g)   # years per subject and the open questions of 2026-12-28
-for name in ("_LEN_S=", "_LEN_W=", "_SENT_END=", "_SENT_ABBR=", "PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q=", "_NOMOVE=", "COMMUTE_CLAIM=", "RELOC_CLAIM=", "CLAIM_NEG=", "BAY_LBL=", "NY_LBL=", "NAME_WORDS=", "NAME_TAIL=", "NAME_PAST=", "NAME_BEFORE=", "NAME_AFTER=", "NAME_VERB="):
+for name in ("_LEN_S=", "_LEN_W=", "_SENT_END=", "_SENT_ABBR=", "PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q=", "_NOMOVE=", "COMMUTE_CLAIM=", "RELOC_CLAIM=", "CLAIM_NEG=", "BAY_LBL=", "NY_LBL=", "OUT_US=", "OUT_Q=", "NOW_Q=", "AWAY=", "HERE=", "NAME_WORDS=", "NAME_TAIL=", "NAME_PAST=", "NAME_BEFORE=", "NAME_AFTER=", "NAME_VERB="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
 i = src.index("\nSTACK_TRUE=(") + 1; exec(src[i:src.index("\n", src.index("\nTICK_Q=", i) + 1)], g)   # "select all that apply" (2026-12-31)
 i = src.index("\nPRIOR_WHO=") + 1; exec(src[i:src.index("\ndef prior_rules(", i)], g)   # "have you applied / interviewed here before?" (2026-12-31)
@@ -57,7 +57,7 @@ out = {
     **{k: jsre(g[k]) for k in ("PRIOR_APP", "PRIOR_SAME", "PRIOR_IV", "PRIOR_FIRST", "PRIOR_FOLLOW")}, "PRIOR_SPANS": [[d, jsre(r"(?=.*" + s + r")" + g["PRIOR_APP"])] for d, s in g["PRIOR_SPANS"]],
     "NEVER_APPLY": jsre(g["NEVER_APPLY"]), "HEAR_BAD": jsre(g["HEAR_BAD"]), "HEAR_Q": jsre(g["HEAR_Q"]),
     "PLACE_BAY": [[jsre(p), v] for p, v in g["PLACE_BAY"]], "PLACE_NY": [[jsre(p), v] for p, v in g["PLACE_NY"]], "YEARS_OF": [[jsre(p), n] for p, n in g["YEARS_OF"]], "OTHERP": jsre(g["_OTHERP"]), "NOMOVE": jsre(g["_NOMOVE"]),
-    **{k: jsre(g[k]) for k in ("COMMUTE_CLAIM", "RELOC_CLAIM", "CLAIM_NEG", "BAY_LBL", "NY_LBL")},
+    **{k: jsre(g[k]) for k in ("COMMUTE_CLAIM", "RELOC_CLAIM", "CLAIM_NEG", "BAY_LBL", "NY_LBL", "OUT_US", "OUT_Q", "NOW_Q", "AWAY", "HERE")},
     **{k: jsre(g[k]) for k in ("NAME_WORDS", "NAME_TAIL", "NAME_PAST", "NAME_BEFORE", "NAME_AFTER", "NAME_VERB")},
     "WHY_BY_CAT": g["WHY_BY_CAT"], "CATS": [[c, jsre(p)] for c, p in g["CATS"]], "PARA": g["PARA"],
     "WHY_US": ans.get("why_us", ""),

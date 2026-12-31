@@ -481,6 +481,8 @@ TEXT_RULES=[
  (r"^(?!.*\b(application|apply|applying|interview|policy|certify|attest|are you an?)\b).*\b(experience|built|build|building|developed|deployed|deploying|designed|shipped|worked|used)\b.{0,80}\b(ai agents?|agentic|multi-agent|agent (systems?|workflows?|platforms?)|ai tools? in production)\b", "At Hyperion AI, as CTO and Technical Co-Founder, I built our agentic platform: MCP clients and servers (3 servers, 9 tools), a multi-agent plan-validate-dispatch-observe-replan loop, open-weight model serving (Qwen, Llama 3.3-70B, gpt-oss) through llama.cpp, and a reproducible 121-measure benchmarking scorecard informed by MLPerf Inference and BFCL, with correctness gates and replayable traces. Before that, at Yahoo Finance, I architected RAG-based research assistants on top of the Finance platform."),
 ]
 NO_EXP_DOMAIN=re.compile(r"(years?|how long).{0,90}\b(ai|a\.i\.|ai/ml|ml|machine learning|llms?|large language models?|genai|gen ai|generative( ai)?|agentic|ai agents?|agents|rag|retrieval[- ]augmented|deep learning|nlp|mlops|llmops|model (training|serving|deployment)|prompt engineering)\b|years? of (professional )?experience (do you have )?(working )?in (the )?(diagnostic|medical device|pharma|pharmaceutical|biotech|life sciences?|clinical|healthcare|health care|hospital)|(diagnostic|medical device|pharma|pharmaceutical|biotech|life sciences?|clinical|hospital) industry experience",re.I)   # industries with no years on the applicant's record: never the highest band
+_REGION=["San Francisco Bay Area","SF Bay Area","Bay Area","United States","United States of America","USA","U.S.A.","U.S.","US"]   # behind the city, for a menu of regions or countries (no plain "California": it would take a nearby office such as "Sunnyvale, California")
+_HOME=["San Francisco Bay Area","SF Bay Area","Bay Area","San Francisco","San Jose","Santa Clara","Bay Area, CA","California","US - CA","US-CA","USA - CA","US - California","USA - California","United States - California","US (California)","United States","United States of America","USA","U.S.A.","U.S.","US"]
 CHOICE_RULES=[
  (r"^(?:have|do|did|are|were) you\b.{0,80}(?:\bp ?(?:&|and) ?l\b|profit and loss|(?<!latency )(?<!error )(?<!token )(?<!performance )(?<!execution )(?<!memory )\bbudgets?\b)", ["__ASK__"]),   # 2026-12-31: P&L ownership is in neither resume; the general "Have you been ..." rule said Yes
  # 2026-12-31: a made-up form of 100 Yes/No questions ($SC/oneoff/yn.json): two wrong answers and a dozen facts on file that were left open
@@ -746,7 +748,7 @@ CHOICE_RULES=[
  (r"^(?!.*(hyperion|yahoo|morgan|chase|bank of america|merrill|barclays|bloomberg|cadence|ankr)).*have you (ever )?(been|worked as) (a|an) .{0,60}\bemployee\??$", ["No","no"]),   # AB InBev (Oct 16): never worked there (former employers excluded)
  (r"apply to this job as a person with disabilit", ["No","no","I prefer not to disclose","Prefer not to disclose"]),   # AB InBev (Oct 16): no disability; the menu lists only disabilities or a decline
  (r"(of those years|how many (years )?(have been )?spent).{0,40}leading (teams|people|engineers)|years .{0,30}spent leading teams", ["10+ years","10+","More than 10 years"]),   # Ooma (Oct 16): 10+ years leading engineers
- (r"^current location:?\s*\*?$", ["Santa Clara, California","Santa Clara, CA","Santa Clara","Other"]),   # Ooma (Oct 16): Santa Clara is not in the office list -> Other (never a nearby office or a Remote option for another country)
+ (r"^current location:?\s*\*?$", ["Santa Clara, California","Santa Clara, CA","Santa Clara"]+_REGION+["Other"]),   # Ooma (Oct 16): Santa Clara is not in the office list -> Other (never a nearby office or a Remote option for another country)
  (r"have you worked with ai coding agents\s*\??$", ["Regularly define scope and direct AI agents to write most of the code, then review their output and own the hard problems myself","Yes","yes"]),   # CAST AI (Oct 16): Claude Code is a daily tool (reviewed AI-usage answer)
  (r"how actively do you use ai coding agents|agentic development tools in your (daily )?workflow", ["Regularly, as part of my normal workflow","Regularly"]),   # same reviewed answer: a daily tool
  (r"what type of contract do you prefer|(preferred|prefer) (type of )?(employment )?contract", ["Direct employment contract","Direct employment","Full-time employment","Permanent"]),   # full-time only
@@ -1497,9 +1499,9 @@ CHOICE_RULES=[
  (r"credentialed|been a (client|patient|provider|therapist|customer) of|used our (product|service|platform) as a", ["No","no"]),   # never a provider/client of the hiring company
  (r"immediate family|relatives? (who )?(work|employed)|family members? (who )?(work|employed)|debarred|excluded by the OIG|convicted|felony|criminal|non-?compete|conflict of interest|restrictive covenant", ["No","no"]),   # compliance questions: none apply
  (r"are you ready|ready to (take|do|complete|go through|participate)|actively involved in product development|technical (portion|assessment|interview|screen|take-?home|challenge)|hands[- ]on (coding|technical)|comfortable (writing|with) code|still (write|writing) code|willing to (code|write code)", ["Yes","yes"]),   # hands-on leader: yes to technical interviews
- (r"^location( \(city\))?$|^(current |your |home )?location$|^city$", ["Santa Clara, California, United States","Santa Clara, CA","California, United States","United States","Santa Clara, California","Santa Clara County, California"]),   # applicant (2026-10-04): take whatever the place picker offers - city first, else California/United States (some pickers only suggest regions)
+ (r"^location( \(city\))?$|^(current |your |home )?location$|^city$", ["Santa Clara, California, United States","Santa Clara, CA","California, United States","United States","Santa Clara, California","Santa Clara County, California"]+_REGION),   # applicant (2026-10-04): take whatever the place picker offers - city first, else California/United States (some pickers only suggest regions)
  (r"^(what is )?(your )?(current )?work (status|authori[sz]ation status)\??\*?\s*$", ["US Citizen","U.S. Citizen","United States Citizen","US Citizen / Permanent Resident","U.S. Citizen or Permanent Resident","Authorized to work in the US","Authorized to work in the U.S."]),   # Lever "Work Status" (Oct 23): US citizen, never "Decline To Self Identify"
- (r"select your (current )?location|your current location|which (hub|location|city|metro) (are you|is closest|do you)|where (are|do) you (currently )?(based|live|located|reside)", ["San Francisco Bay Area","SF Bay Area","Bay Area","San Francisco","San Jose","Santa Clara","Bay Area, CA","California","US - CA","US-CA","US – CA","US — CA","USA - CA","US - California","USA - California","United States - California","US (California)","Remote, United States","Remote - United States","Remote (US)","US Remote","United States","United States of America","USA","U.S.A.","U.S.","US - Other","US-Other","US – Other","USA - Other","United States - Other","Other US state","Other (US)","Remote","Outside of","Outside the","Other location","Elsewhere","Other","None of the above"]),
+ (r"select your (current )?location|your current location|which (hub|location|city|metro) (are you|is closest|do you)|where (are|do) you (currently )?(based|live|located|reside)", ["San Francisco Bay Area","SF Bay Area","Bay Area","San Francisco","San Jose","Santa Clara","Bay Area, CA","California","US - CA","US-CA","US – CA","US — CA","USA - CA","US - California","USA - California","United States - California","US (California)","Remote, United States","Remote - United States","Remote (US)","US Remote","United States","United States of America","USA","U.S.A.","U.S.","US","North America","Northern America","Americas","AMER","US - Other","US-Other","US – Other","USA - Other","United States - Other","Other US state","Other (US)","Remote","Outside of","Outside the","Other location","Elsewhere","Other","None of the above"]),
  (r"sponsor", ["No","no"]),
  (r"interviewed (?:with|at|for|here|by)\b.*before|\bapplied (?:to|for|with|at|here)\b.*\bbefore|previously (?:applied (?:to|for|with|at|here)\b|interviewed)", ["No","no"]),   # fallback only: the log answers first (prior_rules)
  (r"(based|located) in (nyc|new york)( city)?\b.{0,120}(which|what) (best )?describes your (current )?situation", ["I am open to relocating to NYC.","open to relocating","willing to relocate"]),   # Cloaked 10-21: local / open to relocating / not open; the applicant will move to NYC (relocation text rule)
@@ -1595,7 +1597,7 @@ CHOICE_RULES=[
  (r"date of birth|year (you were )?born", ["I don't wish to say","Prefer not to say","I don't wish to answer","Prefer not to answer","Decline to self-identify","Decline","Prefer not to disclose"]),   # exact birth date is never given: decline (age bands are handled by the age rule above)
  (r"visa", ["No","no"]),
  (r"sanction|embargo|belarus|\bcuba\b|\biran\b|north korea|\bsyria\b|\brussia\b|following countries or regions|restricted (countr|region)", ["No","no"]),
- (r"country", ["United States","United States of America","USA"]),
+ (r"country", ["United States","United States of America","USA","U.S.","US"]),
  (r"^(?!.*\b(race|racial|ethn\w*|ethin\w*|gender|veteran|disab\w*|pronoun\w*)\b).*(\bstates?\b(?! of (the )?(art|mind))|province)", ["California","CA","Another State in the US","Another state","Other US","Other"]),
  (r"experience with|familiar|proficien|(how many|number of|total|minimum of|at least) (\w+ )?years|years (of|in|with|working|leading|managing|building|hands)|years'? experience|how much (\w+ ){0,4}experience", ["25+ years","25+","20+ years","20+","More than 20 years","20 or more","15+ years","15+","15 +","16+","More than 15 years","15 or more","Over 15","15-20 years","15-20","13+","12+","11+","10+ years","10+","10 or more years","7 or more years","7+ years or more","More than 10 years","10 or more","Over 10","8+ years","8+","8 +","7+","6+","7+ years","6+ years","5+ years","5+","More than 5 years","5 or more","5-10 years","5 - 10 years","Expert","Yes","More than 13 years","More than 12 years","More than 10 years","10+ years","10+","10+ years","10+","8+ years","7+ years","5+ years","5+","4+ years","4+","3+ years","3+"]),
  (r"^(?!.*\b(part[- ]time|contract|temporary|intern)\b).*(interested in|looking for|seeking|open to|want|available for) .{0,20}full[- ]?time", ["Yes","Yes, full-time","Full-time","Full time"]),   # 2026-12-28
@@ -2032,8 +2034,8 @@ _NOPLACE=r"(?!.*(?:"+_BAYP+r"|"+_NYP+r"|"+_CITYP+r"|"+_WA_F+r"))"   # the questi
 _OTHERP=_CITYP+r"|"+_WA_F
 _NEARQ=r"^"+_NOPLACE+r"(?!.*\b(?:relocat\w*|if you|willing to|open to|plan\w*|able to|authori[sz]\w*|sponsor\w*|visa)\b)(?=.*\b(?:are|do|is) (?:you|your)\b)(?=.*(?:\bcommut\w* (?:distance|range|proximity)\b|\bwithin (?:a |an |\d+)[^?]{0,30}\b(?:commute|miles?|minutes?|hours?)\b|\b(?:are you|currently) (?:a )?local\b|\blocal to (?:the|our|this)\b|\b(?:live|living|reside|residing|based|located)\b[^?]{0,20}\b(?:near|nearby|close to|in the (?:same )?(?:area|city|metro|region))\b))"
 _Q_WHEREQ=r"^"+_NOPLACE+r"(?=.*\b(?:describes?|indicate|select)\b.{0,30}\b(?:your|you)\b.{0,30}\b(?:location|relocation|proximity|commute|living situation)\b)"
-PLACE_BAY=[[r"^"+_NOPLACE+r"if (?:you are |you're |you do |you don't )?(?:not )?\b.{0,60}\b(?:local|liv\w+|locat\w+|resid\w+|based|near)\b.{0,80}\b(?:relocat\w*|mov(?:e|ing))\b",["N/A","Not applicable","I already live","Already local","I am local","No","no"]],[_NEARQ,_A_LOCAL],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_LOCAL],[_Q_WHEREQ,_A_LOCAL[:-2]]]   # the role's office is in the Bay Area and the question names no place (the filler gets the same two lists)
-PLACE_NY=[[_NEARQ,_A_MOVE+["No","no"]],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_MOVE+["Yes","yes"]],[_Q_WHEREQ,_A_MOVE]]   # ... in New York
+PLACE_BAY=[[r"^"+_NOPLACE+r"if (?:you are |you're |you do |you don't )?(?:not )?\b.{0,60}\b(?:local|liv\w+|locat\w+|resid\w+|based|near)\b.{0,80}\b(?:relocat\w*|mov(?:e|ing))\b",["N/A","Not applicable","I already live","Already local","I am local","No","no"]],[_NEARQ,_A_LOCAL],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_LOCAL],[_Q_WHEREQ,_A_LOCAL[:-2]+_HOME]]   # the role's office is in the Bay Area and the question names no place (the filler gets the same two lists)
+PLACE_NY=[[_NEARQ,_A_MOVE+["No","no"]],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_MOVE+["Yes","yes"]],[_Q_WHEREQ,_A_MOVE+_HOME]]   # ... in New York
 _SKILLP=r"(?:python|golang|rust|c\+\+|java|sql|kubernetes|docker|aws|gcp|linux|kafka|postgres\w*|terraform|system design|distributed systems|micro-?services|llms?|solidity|blockchain|algorithms)(?![\w+-])"
 FRONT_MC=[
  (_Q_HOMEORMOVE, _A_LOCAL),
@@ -2499,7 +2501,10 @@ async def body_text(page):
             await page.wait_for_timeout(2500)
 OPT_SEL='[role="option"]:visible:not(.iti__country), [class*="select__option"]:visible, [class*="Select__option"]:visible'
 async def visible_options(page):
-    o=page.locator(OPT_SEL); n=await o.count(); t=[]
+    o=page.locator(OPT_SEL)   # 2026-12-31: all options in one call; it read 60, so 'United States' in a list of 200 countries was never seen
+    try: return o,[(x or "").strip() for x in await o.evaluate_all("els=>els.slice(0,900).map(e=>e.innerText||'')")]
+    except Exception: pass
+    n=await o.count(); t=[]
     for i in range(min(n,60)):
         try: t.append((await o.nth(i).inner_text()).strip())
         except Exception: t.append("")
@@ -2619,6 +2624,11 @@ RELOC_CLAIM=re.compile(r"\b(willing|open|able|plan(ning)?|happy|ready|prepared)\
 NY_LBL=re.compile(r"new york|\bnyc\b|manhattan|brooklyn",re.I)
 CLAIM_NEG=re.compile(r"^\s*no\b|\bnot\b|\bunable\b|\bcannot\b|\bcan'?t\b|\bdon'?t\b|\bwould not\b|\bwon'?t\b",re.I)   # a negated option ('No, I do not live nearby') is never a claim
 JOB_IN_BAY=False; JOB_IN_NY=False   # set per job (set_place): the role's office is in the Bay Area, so 'I live within commuting distance' is true; in New York, so 'I would relocate' is
+OUT_US=re.compile(r"\b(?:outside(?: of)?|not (?:currently )?(?:in|within|inside|based|living|located|residing|a resident)|beyond)\b[^,;:]{0,25}(?<!\w)(?:u\.?s\.?(?:a\.?)?(?!\w)|united states|north america|america\b|california|bay area|san francisco|santa clara|the country)|(?<!\w)non[- ]?(?:u\.?s\.?(?:a\.?)?(?!\w)|united states|american)",re.I)   # an option that places the applicant outside the United States, California or the Bay Area: never true today
+OUT_Q=re.compile(r"^(?!.*\b(?:degree|schools?|universit\w*|college|educat\w*|stud(?:y|ied)|graduat\w*|born|birth|worked|ever)\b)(?=.*(?:location|\bcity\b|\bcountry\b|\bstate\b|\bregion\b|\bwhere\b|\b(?:based|live|living|located|locat\w+|resid\w+)\b))",re.I)   # ... for a question about where the applicant is now (the degree is from outside the United States)
+NOW_Q=re.compile(r"^(?!.*\b(?:prefer\w*|interest\w*|appl(?:y|ying|ied)|would|willing|relocat\w*|open to|want|like to|desired|offices?|hubs?|closest|nearest|degree|schools?|universit\w*|college|educat\w*|stud(?:y|ied)|graduat\w*|born|birth|worked|ever)\b)(?=.*(?:\bcurrent(?:ly)?\b.{0,25}\b(?:location|locat\w+|city|state|country|region|area|resid\w+|based|live|living)\b|\b(?:where|which|what)\b.{0,40}\b(?:you|your)\b.{0,25}\b(?:live|living|based|located|resid\w+|location)\b|\b(?:country|state|city|place|region) of residence\b|^\W*(?:your |home |candidate |current )?(?:location|country|state|region|city)\W*$))",re.I)   # where the applicant is now
+AWAY=re.compile(_NYP+r"|"+_OTHERP+r"|\b(?:alabama|alaska|arizona|arkansas|connecticut|delaware|hawaii|idaho|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new mexico|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|utah|vermont|west virginia|wisconsin|wyoming|east(?:ern)?|mid-?west(?:ern)?|north-?east(?:ern)?|south-?east(?:ern)?|central|mountain|mid-?atlantic|new england)\b",re.I)   # another state, city, region or country ...
+HERE=re.compile(_BAYP+r"|\bcalifornia\b|\bca\b|\bwest(?:ern)?(?: coast)?\b|\bpacific\b|\bremote\b|\banywhere\b|\bother\b|\banother\b|\belsewhere\b|\bre?locat\w*\b.{0,20}\bto\b|\bwilling\b|\bopen to\b|\bmov(?:e|ing)\b",re.I)   # ... unless the option also names home, or is about moving
 def mask_hear(texts,label):
     """'How did you hear about us?': never pick an option that claims a referral, an event, a recruiter or LinkedIn.
     Location questions: never a 'Santa Clara' outside the US (Santa Clara, Villa Clara, Cuba)."""
@@ -2630,6 +2640,8 @@ def mask_hear(texts,label):
         if t in wrong: t=""
         if t and HEAR_Q.search(label or "") and HEAR_BAD.search(t): t=""
         elif t and LOC_Q.search(label or "") and re.search(r"santa clara",t,re.I) and not re.search(r"california|\bca\b|united states|\busa?\b",t,re.I): t=""
+        elif t and AWAY.search(t) and NOW_Q.search(label or "") and not HERE.search(t) and not CLAIM_NEG.search(t): t=""   # 2026-12-31: 'US - Texas' begins with 'US' and stood before 'US - Other'
+        elif t and OUT_US.search(t) and OUT_Q.search(label or ""): t=""   # 2026-12-31: 'Outside the United States' holds the words 'United States' and was picked when it stood first
         elif t and RACE_LBL.search(label or "") and race_bad(t): t=""
         elif t and CLEAR_LBL.search(label or "") and clearance_claim(t): t=""
         elif t and AUTH_LBL.search(label or "") and sponsor_claim(t): t=""
@@ -2675,7 +2687,8 @@ async def choose_react_select(page,control,options_pref,label):
             await dismiss_menu(page,inp)
         except Exception: pass
     try:
-        for pref in (options_pref[:4] if has_inp and not _tok else []):   # type-to-filter needs a real inner input
+        _typed=options_pref[:4]+[p for p in options_pref[4:] if p=="United States" and LOC_Q.search(label or "")]   # 2026-12-31: a country list under "Where are you currently located?"
+        for pref in (_typed if has_inp and not _tok else []):   # type-to-filter needs a real inner input
             await inp.scroll_into_view_if_needed(timeout=3000); await open_menu(control,inp)
             await inp.press("Control+A"); await inp.press("Backspace"); await page.wait_for_timeout(200)
             await inp.type(pref[:30],delay=25); await page.wait_for_timeout(900)

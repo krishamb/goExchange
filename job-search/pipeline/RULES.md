@@ -3147,3 +3147,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   relevant board missing was an Ashby one whose name has nothing to do with the employer (Alembic = "teera", all roles months old; added).
   The rest are staffing, defense, hospitality or health-care boards. Taleo, Cornerstone, BrassRing and PageUp postings appear in none of the ten
   indexes, and the web search does not list their pages: employers there are only seen through the National Labor Exchange.
+- 2026-12-31 22:58Z: **location menus** (bots and filler .18). (a) The Greenhouse bot read only the first 60 options of a menu, so
+  "United States" in a list of 200 countries was never found under "Where are you currently located?" (the question stayed open); it now reads
+  all options in one call. (b) An option that places the applicant somewhere else ("Outside the United States", "US - Texas", "United States -
+  East Coast", "NYC metro") is never picked for a question about where the applicant is now: patterns OUT_US / OUT_Q / NOW_Q / AWAY / HERE next to
+  mask_hear, exported to the filler (outBad). Before, "United States" also matched "Outside the United States" when that option stood first.
+  269 saved bot files checked: no such answer was ever given. (c) "Current location", "Location" and "Please select your current location" now fall back to
+  region and country. Lesson: after a change of the rules repeat a dry run on a real posting and compare its "unanswered" list with the last one.
