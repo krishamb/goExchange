@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.3';
+const VERSION = '2026-12-31.4';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -445,7 +445,7 @@ const AI_TEXT = /ai policy|use of ai|ai assistance|ai tools? (in|during)|without
 // "Tell us about your experience building AI agents" asks about the applicant's work, not about how this form was filled in, so the
 // normal rules answer it (2026-12-28: "ai agent" / "use of ai" alone had sent every such question to "For you" and stopped the run).
 // Anything that names this application, an interview, a policy, a certification or "are you an AI agent" stays with AI_TEXT.
-const AI_WORK = /\b(?:experiences?|buil[dt]|building|develop(?:ed|ing)?|design(?:ed|ing)?|shipp?(?:ed|ing)?|deploy(?:ed|ing|ment)?|work(?:ed|ing)? (?:with|on)|led|scal(?:ed|ing)|architect(?:ed|ing)?|projects?|production|evaluat(?:e|ed|ing)|orchestrat\w*|workflows?|day[- ]to[- ]day|daily|coding|engineering)\b/i;
+const AI_WORK = /\b(?:experiences?|buil[dt]|building|develop(?:ed|ing)?|design(?:ed|ing)?|shipp?(?:ed|ing)?|deploy(?:ed|ing|ment)?|work(?:ed|ing)? (?:with|on)|led|scal(?:ed|ing)|architect(?:ed|ing)?|projects?|production|evaluat(?:e|ed|ing)|orchestrat\w*|workflows?|day[- ]to[- ]day|daily|coding|engineering|(?:in|at) (?:your )?(?:current |last |daily )?(?:work|job|role|team))\b/i;
 const AI_FORM = /\b(?:applications?|apply|applying|applicants?|submission|submit(?:ted|ting)?|submitting|this form|interviews?|assessments?|take[- ]home|hiring|recruit\w*|polic(?:y|ies)|certif\w*|attest\w*|confirm|acknowledge|agree|on (?:my|your) behalf|respond yes|instructions?|cover letter|resume|answers?|responses?)\b|\b(?:are|if) you(?:['’]re| are)? (?:an?|any) (?:ai|llm|bot|automated)\b/i;
 const AI_USE = { test: q => AI_TEXT.test(q) && !(AI_WORK.test(q) && !AI_FORM.test(q)) };
 const AI_YES = /^Yes\. I used AI tools/;   // the applicant's own AI-use disclosure (TEXT_RULES); nothing else answers an AI question
@@ -462,7 +462,7 @@ function normQ(q) {
   return s.replace(/\btell me\b/ig, 'tell us').trim();
 }
 const WHY_NOT = /\b(?:leav(?:e|ing)|left|quit|resign|laid off|let go|terminat|fired|gaps?|salary|compensation|pay|visa|sponsor|relocat|commut|why not)\b/i;
-const WHY_Q = /^why\b|\bwhy\b.{0,80}\b(?:interest|excit|appeal|attract|draw|want|apply|join|work (?:at|for|with|here)|this (?:role|position|job|opportunit|team|company))|\bwhat (?:about|excites|interests|attracts|draws|appeals to|motivates|inspires)\b.{0,60}\b(?:you|role|position|company|team|opportunit|mission|product)|\bwhat (?:makes|made|led|drew|draws|attracted|attracts|brought|brings) you\b.{0,40}\b(?:apply|interest|excit|want|join|consider|here|us|this)|\b(?:interest|excite|appeal)s? you (?:about|in|most|the most)\b|\breasons? (?:for|why) (?:you(?:'re| are) )?(?:apply|interest)|\bmotivat\w* (?:you )?to (?:apply|join)|\bdrawn to\b/i;
+const WHY_Q = /^why\b|\bwhy\b.{0,80}\b(?:interest|excit|appeal|attract|draw|want|apply|join|work (?:at|for|with|here)|this (?:role|position|job|opportunit|team|company))|\bwhat (?:about|excites|interests|attracts|draws|appeals to|motivates|inspires)\b.{0,60}\b(?:you|role|position|company|team|opportunit|mission|product)|\bwhat (?:makes|made|led|drew|draws|attracted|attracts|brought|brings|prompted|inspired|convinced|motivated) you\b.{0,40}\b(?:apply|interest|excit|want|join|consider|here|us|this)|\b(?:interest|excite|appeal)s? you (?:about|in|most|the most)\b|\breasons? (?:for|why) (?:you(?:'re| are) )?(?:apply|interest)|\bmotivat\w* (?:you )?to (?:apply|join)|\bdrawn to\b/i;
 const BRING_Q = /\bwhat (?:would|will|do|can) you (?:bring|contribute|add)\b|\bwhy (?:should|would) we hire\b|\bmakes? you (?:a |an )?(?:good|great|strong|ideal|right|qualified) (?:fit|candidate|match)\b|\bqualif(?:y|ies|ied) you\b|\bwhat (?:makes|sets) you (?:exceptional|unique|stand out|apart|different)\b|\bhow (?:does|do|will|would) your (?:experience|background|skills) (?:fit|match|align|prepare|make)\b/i;
 // 2026-12-29: employers that ask for application answers written without AI ("Please don't use AI to answer any of the questions as part of your application"): every written answer
 // is then left to the applicant. The same tests as pipeline/gates.py no_ai_asked; company statements ("we don't use AI to review applications") do not count.
@@ -519,6 +519,7 @@ function numberFrom(q, v) {   // a number-only box takes no words (2026-12-29: "
   if (/^-?\d+(\.\d+)?$/.test(n)) return n;
   const pay = s.match(/^(?:usd|us)?\s*\$?\s?(\d{1,3}(?:,\d{3})+|\d{5,7})\b/i); if (pay) return pay[1].replace(/,/g, '');
   if (/notice period|how soon|when (can|could) you (start|join)|availab\w* to start/i.test(q)) { if (/\bdays?\b/i.test(q)) return '14'; if (/\bweeks?\b/i.test(q)) return '2'; }   // the applicant can start within two weeks
+  if (/percent|%/i.test(q)) { const pc = s.match(/^(?:up to |about |around )?(\d{1,3})\s*%/i); if (pc) return pc[1]; }   // "25%" in a number-only box
   const yrs = /\byears?\b|\byrs\b/i.test(q) && s.match(/^(?:about |around |over |more than |approximately )?(\d{1,2})\s*\+?\s*(?:years?|yrs)\b/i); if (yrs) return yrs[1];
   const ppl = /\b(team|people|reports|engineers|headcount|size|managed)\b/i.test(q) && s.match(/^(?:about |around |over |more than |up to |approximately )?(\d{1,3})\s*\+?\s*(?:engineers|people|reports|developers|members)?\b/i); if (ppl) return ppl[1];
   return '';
