@@ -2977,3 +2977,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   employer's own page (never follow the mail's links), then the usual checks. Daily mail search: `from:notify-noreply@google.com subject:job newer_than:1d`.
 - 2026-12-31 03:20Z (me): offline check `$SC/oneoff/nyonsite.py` (this week's New York roles dropped only for the bare "on-site" label): 119 dropped, 22 pass the title rules,
   and only two employers outside the never-apply list matter; so the $400K floor for on-site New York roles costs about one role a week.
+- 2026-12-31 06:15Z (me): offline checks of what my own title rules cost this week (all raw files of Dec 23-31): program managers incl. TPM: 75 postings, 26 pass place / pay / company,
+  none of them a role for this applicant (hardware, biotech, federal, part-time); pre-sales / solutions engineers without AI in the title: 184 postings, about 6 at product
+  companies that would pass (scripts `$SC/oneoff/tpm.py`, `presales.py`). Both rules stay.
+- 2026-12-31 06:35Z (me): harvest.py's ENG now also takes leadership titles with a bare "Digital" (Director / Head / VP / Senior Manager / Partner / Principal, Digital ...),
+  except marketing, media, commerce, sales, design and similar. A fitting consulting role had only shown up in the list of dropped Greenhouse titles.
