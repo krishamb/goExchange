@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.5';
+const VERSION = '2026-12-31.6';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -101,7 +101,7 @@ const NO_TECH = rx(...R.NO_TECH), TECH_WORK = rx(...R.TECH_WORK), TECH_ASKS = rx
 const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
 const STACK_TRUE = rx(R.STACK_TRUE, 'i'), ENV_TRUE = rx(R.ENV_TRUE, 'i'), OPTION_TRUE = rx(R.OPTION_TRUE, 'i');
 const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
-const JOB = { why: '', why2: '', whyFor: new Map(), listed: '', textRules: [], choiceRules: [], bay: false };
+const JOB = { why: '', why2: '', whyFor: new Map(), listed: '', textRules: [], choiceRules: [], bay: false, ny: false };
 // 2026-12-31: special hyphens ("non\u2011compete"), special spaces and invisible characters, as tools/apply.py _PLAIN: the rules only know "-" and " "
 const plain = s => (s || '').replace(/[\u2010-\u2013\u2212\uFE63\uFF0D]/g, '-').replace(/[\u00A0\u2002\u2003\u2007\u2009\u202F]/g, ' ').replace(/[\u00AD\u200B-\u200D\u2060\uFEFF]/g, '');
 // 2026-12-31: the employer's own name is no topic. Tested with the names of 7,300 followed boards: a name like Zip drew the zip code, Superpower a blank, Citizen the citizenship (about 130
@@ -170,7 +170,31 @@ function statusClaim(t) {
   return /\bgreen card|\bpermanent resident|\blawful permanent|\b(refugee|asylee|asylum)\b|\bvisa holder|\b(on|hold\w*|have|with) (a |an )?(valid )?(work |employment |temporary |student |dependent )?visas?\b|\bwork visa\b|\btemporary\b|\bead\b|employment authori[sz]ation (card|document)|\b(tps|daca)\b/.test(s);
 }
 const authBad = (t, q) => !!t && ((AUTH_LBL.test(q || '') && sponsorClaim(t)) || (STATUS_LBL.test(q || '') && statusClaim(t)));
-const authMask = (texts, q) => texts.map(t => authBad(t, q) ? '' : t);
+// 2026-12-31 (apply.py mask_hear, the same tests): never "Yes, I am local" for an office outside the Bay Area, never "I would relocate" for a place other than New York
+const COMMUTE_CLAIM = rx(R.COMMUTE_CLAIM, 'i'), RELOC_CLAIM = rx(R.RELOC_CLAIM, 'i'), CLAIM_NEG = rx(R.CLAIM_NEG, 'i'), BAY_LBL = rx(R.BAY_LBL, 'i'), NY_LBL = rx(R.NY_LBL, 'i'), OTHERP = rx(R.OTHERP, 'i'), NOMOVE = rx(R.NOMOVE, 'i');
+function placeBad(t, q) {
+  if (!t || CLAIM_NEG.test(t)) return false;
+  const l = q || '', bay = BAY_LBL.test(l) || BAY_LBL.test(t), ny = NY_LBL.test(l) || NY_LBL.test(t);
+  if (COMMUTE_CLAIM.test(t)) return !bay && (!JOB.bay || NY_LBL.test(l) || OTHERP.test(l));
+  return RELOC_CLAIM.test(t) && !ny && !BAY_LBL.test(l) && OTHERP.test(l + ' ' + t);
+}
+const YEARS_OF = R.YEARS_OF.map(([p, n]) => [rx(p), n]);
+function yearsKnown(q) {   // years the applicant has in the subject this question names, null when they are not on file
+  const l = (q || '').toLowerCase();
+  if (/\b(?:ai|ml|llms?|machine learning|gen-?ai|generative|agentic|rag)\b/.test(l)) return 3;
+  const y = YEARS_OF.find(([re]) => re.test(l)); return y ? y[1] : null;
+}
+function yesBands(texts, q) {   // 'Yes, 5+ years' / 'Yes, 1-4 years' / 'No': the options whose band does not hold the years on file
+  const yb = texts.filter(t => t && /^\s*yes\b.*\d/i.test(t)).map(t => [t, numBand(t)]).filter(x => x[1]);
+  if (yb.length < 2 || !yb.some(([t]) => /\b(?:years?|yrs?)\b/i.test(t))) return new Set();
+  const n = yearsKnown(q); return new Set(yb.filter(([, b]) => n === null || !(b[0] <= n + 0.5 && n + 0.5 <= b[1])).map(x => x[0]));
+}
+const authMask = (texts, q) => { const wrong = yesBands(texts, q); return texts.map(t => authBad(t, q) || placeBad(t, q) || wrong.has(t) ? '' : t); };
+const EXP_Q = /^(?:do|have|are) you\b.{0,80}\b(?:experienced?|worked|expertise|background|proficien\w*|familiar\w*|used|hands-on)\b/i;
+function yearsPref(q, texts) {   // "Do you have experience with C++?" over a list of ranges (None / 1-5 years / 10+ years): the band of the years on file
+  if (!EXP_Q.test(q) || texts.filter(t => t && numBand(t)).length < 2) return null;
+  const n = yearsKnown(q); return n ? ['__YEARS__' + n] : null;
+}
 function techAnswer(label) {
   let l = plain(label).toLowerCase();
   if (PERSONAL_Q.test(l) || !TECH_Q.test(l)) return null;
@@ -213,6 +237,8 @@ function placeClaim(t) {
 function match(t, pref, strict) {
   const tl = (t || '').toLowerCase().trim(), pl = (pref || '').toLowerCase().trim();
   if (!tl || !pl || placeClaim(tl)) return false;
+  if ((pl === 'hybrid' || pl === 'remote') && /^no\b/.test(tl)) return false;   // 'No, I can only work hybrid' is a refusal, not the answer 'Hybrid'
+  if (pl.includes('relocat') && NOMOVE.test(tl) && !NOMOVE.test(pl)) return false;   // 2026-12-31: 'I am not local and not willing to relocate' holds the words 'willing to relocate'
   if (tl !== pl && /^(?:male|man)$/.test(pl) && /\btrans|\bcis|non-?binary|\bgender ?(?:queer|fluid|non)|two-?spirit|intersex|\b(?:bi|a)gender/.test(tl) && !(tl.startsWith(pl) && /\binclu|\bcis/.test(tl))) return false;   // 2026-12-29: 'Man' never picks 'Trans man' (apply.py _match)
   if (/^he\b/.test(pl) && /\b(?:they|them|she|her|hers|ze|xe|ey)\b/.test(tl)) return false;   // 'He / Him' never picks 'He / Him and They / Them'
   if (tl === pl || new RegExp('^' + esc(pl) + "($|[\\s,./:;()\\-'])").test(tl)) return true;
@@ -665,8 +691,8 @@ async function answerRadio(e, q, rep) {
   const opts = radios.map(labelOf);
   const p1 = pick(q, 'choice') || pick(q + ' ' + descOf(e), 'choice'), p2 = pick(opts.join(' '), 'choice');
   if (p1 && p1[0] === '__ASK__') { rep.ask.push(q); return false; }
-  const cands = [p1, p2 && p2[0] !== '__ASK__' ? p2 : null].filter(Boolean);
   let texts = authMask(opts.slice(), q);
+  const cands = [p1, p1 && /^yes$/i.test(p1[0]) ? yearsPref(q, texts) : null, p2 && p2[0] !== '__ASK__' ? p2 : null].filter(Boolean);
   if (HEAR_Q.test(q)) texts = texts.map(t => HEAR_BAD.test(t) ? '' : t);
   let i = -1;
   for (const prefs of cands) { i = bestIndex(texts, prefs.filter(p => typeof p === 'string')); if (i >= 0) break; }
@@ -849,18 +875,28 @@ async function answerEntry(e, rep) {   // one question: this job's own answer fi
     else { const sel = e.querySelector('select'); if (sel) await answerSelect(e, q, sel, rep); }
   } catch (err) { rep.notes.push(q.slice(0, 50) + ': ' + (err && err.message || err)); }
 }
+const BAY_RX = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley(?! Heights)|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward/, NY_RX = /New York|\bNYC\b|Manhattan|Brooklyn|New Jersey|Jersey City|Hoboken/;
+function ldPlace() {   // the office as the page's own JobPosting data names it
+  const out = [];
+  for (const s of document.querySelectorAll('script[type="application/ld+json"]')) { try { for (const x of [].concat(JSON.parse(s.textContent))) { if (!x) continue; for (const l of [].concat(x.jobLocation || [])) { const a = (l && l.address) || {}; out.push([l && l.name, a.addressLocality, a.addressRegion].filter(y => typeof y === 'string').join(', ')); } } } catch (_) { /* not JSON */ } }
+  return out.filter(Boolean).join('; ');
+}
+function setPlace(text, known) {   // "I live nearby" is true for the Bay Area only, "I would relocate" for New York only; known = our list's or the page's own place
+  const w = known || text;
+  JOB.bay = BAY_RX.test(w); JOB.ny = !JOB.bay && NY_RX.test(w);
+}
 function setJobRules(prior) {   // per-job rules: 'applied here before' (the run page's records) and relocation for a non-local candidate (uses JOB.bay)
-  JOB.choiceRules = compile([
+  JOB.choiceRules = compile((JOB.bay ? R.PLACE_BAY : JOB.ny ? R.PLACE_NY : []).concat([
     ["(previously|ever|already|recently) applied|applied (for|to) (another|other|a different|any other|an?other|any) (role|position|job|opening)|applied (to|with|at) .{0,40}(before|previously|in the (past|last)|within the (past|last))|participated in (a|any) (hiring|recruiting|interview) process|interviewed (with|at) .{0,40}(before|previously|in the (past|last))", prior.length ? ['Yes', 'yes'] : ['No', 'no', 'No, I have not', 'I have not applied']],
     ['if you are not (a )?local( candidate)?,? (do|would) you (require|need) relocation|not (a )?local candidate.{0,40}relocation', JOB.bay ? ['No', 'no', 'N/A'] : ['Yes', 'yes']],
-  ]);
+  ]));
   JOB.textRules = compile([["^if (yes|so).{0,80}\\bappl(ied|y|ication)|(which|what) (role|position)s? did you (previously )?apply|when did you (previously )?apply", prior.length ? 'Yes: ' + prior.slice(0, 3).join('; ') + ' (2026)' : 'N/A']]);
 }
-const jobOpts = item => item ? { prior: item.p || [], answers: item.a, company: item.c, why: item.w, why2: item.w2 } : {};   // what a run page says about one job
+const jobOpts = item => item ? { prior: item.p || [], answers: item.a, company: item.c, why: item.w, why2: item.w2, loc: item.l } : {};   // what a run page says about one job
 async function fillForm(opts = {}) {
   const rep = { filled: [], ask: [], tech: [], options: {}, missing: [], resume: null, notes: [], office: [], human: [] };
   const info = jobInfo(); Object.assign(JOB, info);
-  JOB.bay = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward/.test(info.desc.slice(0, 1500));
+  setPlace(info.desc.slice(0, 1500), [opts.loc, ldPlace()].filter(Boolean).join('; '));
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(info.desc.slice(0, 1500)) && /hybrid/i.test(info.desc));   // Bay Area on-site / hybrid and NY hybrid are fine (applicant's rules)
   const prior = (opts.prior || []).filter(Boolean);
   setJobRules(prior);
@@ -1549,7 +1585,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

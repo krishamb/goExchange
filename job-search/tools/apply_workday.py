@@ -1547,7 +1547,6 @@ async def run_one(ctx, item, s):
     # a radius question that names a Bay Area place answers itself (Etsy: 'within a 60 miles radius of ... San Francisco, CA'):
     # Santa Clara is ~45 miles from San Francisco, so Yes for 45+ miles, ahead of the generic near-the-office rule below
     G["JOB_CHOICE_RULES"] = [(r"live within an? (4[5-9]|[5-9]\d|1\d\d)[ -]?miles?( radius)? of .{0,160}(san francisco|bay area|san jose|palo alto|mountain view|santa clara|sunnyvale)", ["Yes", "yes"])]
-    G["JOB_IN_BAY"] = item.get("where") in ("bay", "bay-hybrid", "bay-onsite") or bool(re.search(r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland|foster city|cupertino|milpitas|fremont|emeryville", str(item.get("loc") or "") + " " + str(item.get("url") or ""), re.I))   # 2026-12-26 Shipt (San Francisco): the office is in the Bay Area, so the commuting-distance statement is true
     _co = re.sub(r"[,(].*$", "", str(item.get("company") or "")).strip().lower()   # former-employer question naming the hiring company (Ping Identity, Figma): No unless on the resume
     if len(_co) >= 3 and not re.search(r"yahoo|jp ?morgan|chase|morgan stanley|bloomberg|cadence|ankr|bank of america|merrill|barclays|mantara|hold brothers|compunnel|motocho|hyperion|goldman|bea systems", _co):
         G["JOB_CHOICE_RULES"] += [(r"(have you|did you|were you) (ever )?(previously )?(worked|been employed|been engaged) (with|for|at|in|by) .{0,40}" + re.escape(_co) + r"(?!\w|'s|’s|\s+(products?|platforms?|tools?|apis?|sdks?|software|solutions?|services?|technolog\w*)\b)", ["No", "no", "No, I have not", "Not Applicable", "N/A"])]   # Home Depot 2026-10-30: Current Associate / Former Associate / Not Applicable
@@ -1567,6 +1566,7 @@ async def run_one(ctx, item, s):
         G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,200}(willing to relocate|\bor relocate\b)|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))   # 2026-12-25 (Scholastic NYC): "willing to work remotely within a reasonable commutable distance of the New York, NY office ... or relocate at your own expense?" had answered No
     G["JOB_TEXT_RULES"] = []
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
+    G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report

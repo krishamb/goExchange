@@ -79,7 +79,7 @@ def akf_hash(items, auto):
     """URL-safe base64 of the queue, matching the userscript's decoder (no '=' padding, which
     its hash regex would truncate). Pad the JSON so the byte length is a multiple of 3."""
     payload = {"name": "Ashby queue", "auto": auto, "pad": "", "pace": PACE, "me": ME,
-               "items": [dict({"u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"again": True} if j.get("again") else {})) for j in items]}   # a: per-job answers (filler v.12+)
+               "items": [dict({"u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {})) for j in items]}   # a: per-job answers (filler v.12+)
     js = json.dumps(payload, ensure_ascii=False)
     extra = (3 - (len(js.encode("utf-8")) % 3)) % 3
     if extra:
@@ -134,7 +134,7 @@ tr = "\n".join(_hdr(j, rows[i-1] if i else None) +
 us_path = os.path.join(HERE, "ashby_fill", "ashby_fill.user.js")
 _us = open(us_path, encoding="utf-8").read(6000)   # the published filler's own header: its version and the address Tampermonkey installs it from
 FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(r"@downloadURL\s+(\S+)", _us).group(1)
-ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"again": True} if j.get("again") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
+ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {})) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 _nA = sum(1 for j in rows if "ashbyhq.com" in j["url"]); _nL = len(rows) - _nA
 _pz = f"{PACE[0]//1000} to {PACE[1]//1000}"
 _nR = sum(1 for j in rows if j.get("again"))   # second tries (the first application very probably never arrived) are named as such, never counted as "never applied"

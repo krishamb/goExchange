@@ -256,6 +256,9 @@ def rules_value(label, table, q=None):
     protecting ...'): the next matching rule answers instead."""
     rules = (G["JOB_CHOICE_RULES"] + CHOICE_RULES) if table == "choice" else (G["JOB_TEXT_RULES"] + TEXT_RULES)
     label = (label or "").translate(G["_PLAIN"]); qq = (q or label or "").translate(G["_PLAIN"])   # special hyphens and spaces, as in apply.py (2026-12-31)
+    if table == "choice":
+        pv = G["place_prefs"](label)
+        if pv: return pv
     i = G["best_rule"](label, rules, lambda pat: bool(EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq)))
     if i < 0: return None
     val = rules[i][1]
@@ -1178,6 +1181,7 @@ async def run_one(br, item):
     G["JOB_CHOICE_RULES"] = [(COMMUTE_Q.pattern, ["Yes", "yes"] if BAY_RE.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]
     G["JOB_TEXT_RULES"] = []
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
+    G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
     if prior_company_apps:
         try: prior = prior_company_apps(job.tag, item.get("company"))
         except Exception: prior = []

@@ -341,7 +341,7 @@ function sponsorClaim(t) {   // apply.py sponsor_claim: an option saying the app
   return /\b(h-?1b?|f-?1|opt|stem opt|cpt|tn|l-?1|e-?3|j-?1|o-?1|h-?4)\b/.test(s) && !/citizen|green card|permanent/.test(s);
 }
 function mask(texts, q) {   // options the applicant's rules never pick (apply.py mask_hear and friends)
-  return texts.map(t => {
+  return L.authMask(texts, q).map(t => {
     if (!t) return t;
     if (L.HEAR_Q.test(q) && L.HEAR_BAD.test(t)) return '';
     if (LOC_Q.test(q) && /santa clara/i.test(t) && !/california|\bca\b|united states|\busa?\b/i.test(t) && !(/^santa clara$/i.test(t) && labelKey(q) === 'city')) return '';   // the bare name is right only in a plain "City" list
@@ -450,7 +450,7 @@ function setupJob() {
   const info = jobInfo();
   JOB.company = info.company; JOB.title = info.title; JOB.desc = info.desc; JOB.noAi = L.noAiAsked(L.postingText());
   const head = document.title + ' ' + info.desc.slice(0, 4000);
-  JOB.bay = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward/.test(head);
+  L.setPlace(head, L.ldPlace());
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid/i.test(info.desc));
   L.setJobRules([]);   // the same per-job rules as an Ashby form with no earlier application on record
   JOB.why = info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : '';

@@ -504,8 +504,7 @@ CHOICE_RULES=[
   (r"^(?=.*\b(do|have|are|did) you\b)(?=.*(\bhvac\b|\bboilers?\b|\bchillers?\b|central plant|mechanical (engineering|construction|systems?|contract)|construction (management|projects?)|commercial (and/or|and|or) industrial projects|utility modernization|energy efficiency|civil engineering|\bplumbing\b|\bweld(ing|er)\b|\bnursing\b|patient care|\bclassroom\b|teaching experience|(sales|selling) (experience|roles?|cycles?|quota|career)|\bexecuting .{0,20}\bsales\b|experience (in|with) (\w+ )?(sales|selling)\b|carr(y|ied|ying) a quota|(acquiring|growing) (and growing )?clients|sold into|paid media|marketing campaigns?|event planning|\bhospitality\b|real estate (industry|experience)|fundrais\w*|\bwarehouse\b|\bforklift\b|\bculinary\b))", "__ASK__"),   # another profession: never a blanket Yes
   (r"micro-?front-?ends?|module federation|single-spa", "__ASK__"),   # not in either resume, and every "Yes" option names a tool
   (r"^(?!.*\b(ca|california)\b)(?:will|do|are|can|could|would) you\b.{0,60}\b(living|live|reside|residing|located|based) in (one of |any of )?the (above|following|listed)|^(?!.*\b(ca|california)\b)(?:will|do|are|can|could|would) you\b.{0,60}\b(one|any) of the (above|above[- ]listed|listed|following)( listed)? (states|locations|countries|cities)", "__ASK__"),   # the list is in another question or in the page's text
-  (r"^(?=.*\b(live|living|based (?:in|near|at|out of|within|around|locally)|located|reside|residing|commut\w*)\b)(?=.*\b(willing|open|able|plan\w*|prepared)\b.{0,20}\b(relocat\w*|mov(?:e|ing)\b(?! (?:forward|ahead|on|along|through|your|this|the|to the next|to next)\b))\b)", ["Yes","yes","I am willing to relocate","I'm willing to relocate","but I am willing to relocate","but willing to relocate","and willing to relocate","willing to relocate to","open to relocating","open to relocation"]),   # relocation is fine with the applicant; options that claim another home are never picked (place_claim)
-  (r"(exercise|presentation|case study|take[- ]home|coding (test|challenge)|technical (assessment|interview)).{0,240}\b(comfortable|willing|okay|ok|able|open to|agree)\b", ["Yes","yes"]),
+   (r"(exercise|presentation|case study|take[- ]home|coding (test|challenge)|technical (assessment|interview)).{0,240}\b(comfortable|willing|okay|ok|able|open to|agree)\b", ["Yes","yes"]),
   (r"highest (scope|level of (responsibility|leadership|seniority))|(scope|level) .{0,40}held in your career", ["Director of Engineering (hands-on)","Director of Engineering","Senior Director","VP","Vice President","Director","Executive","C-level","Head of"]),
   (r"^(?=.*(san francisco|bay area|san jose|santa clara|palo alto|mountain view|sunnyvale|menlo park|redwood city))(?=.*\b(hybrid|in[- ]?(the )?office|on-?site)\b)(?=.*(which (of the following|statement|option)|best describes|describes your))", ["I currently live within commuting distance","I live within commuting distance","I am within commuting distance","I am local","I currently live","I live in the","Yes, I live","Yes, I am local","Yes","yes"]),   # Restaurant365: 2 days a week at one of several offices, the Bay Area among them
   # ---- 2026-12-28 guard rules from 555 real questions on 90 public Lever forms (first match wins)
@@ -875,7 +874,7 @@ CHOICE_RULES=[
  (r"to the best of your knowledge,? are you related to or a close associate of someone", ["No","no"]),
  (r"if you do not currently live in the area for this position,? are you willing to relocate", ["Yes","yes"]),   # 10-15 Acrisure: the applicant relocates for the right role (and lives near its San Jose office)
  (r"track and report certain payments and transfers of value provided to certain health ?care professionals", ["C","(C) None of the above","None of the above"]),   # 10-15 Abbott: not a physician / licensed prescriber   # 10-15 MUFG (no known relationship to its customers' staff)
- (r"which generation applies to you|(what is your|select your) (age range|generation)|^age range\W*$", ["Prefer not to answer","I prefer not to answer","Decline to answer","Decline to self-identify","I don't wish to answer","18 and over","18 years of age and over","18 years or older","18 or older"]),   # 10-15 Rocket: an age / birth-year proxy is never given (no DOB rule); Gap (10-16): an eligibility list (Under 16 / 16-17 / 18 and over) has no decline, so "18 and over"
+ (r"which generation applies to you|(what is your|select your) (age range|generation)|^age range\W*$", ["Prefer not to answer","I prefer not to answer","Decline to answer","Decline to self-identify","I don't wish to answer","Prefer not to say","I prefer not to say","I'd rather not say","Prefer not to disclose","Rather not say","18 and over","18 years of age and over","18 years or older","18 or older","50-59","50 - 59","50 to 59","50-54","45-54","45 - 54","50+","50 or older","40+","40 or older","40 and over"]),   # 10-15 Rocket: an age / birth-year proxy is never given (no DOB rule); Gap (10-16): an eligibility list (Under 16 / 16-17 / 18 and over) has no decline, so "18 and over"
  (r"potential reasons were important to your decision to apply", ["Opportunity for career advancement","Company reputation"]),   # 10-15 Disney (never "Friends/Family work at Disney" or "Park admission")
  (r"which of the following locations (would )?you (would )?be willing to relocate to", ["Westlake Village, California","Los Angeles, California","New York, New York","New York, NY"]),   # 10-15 Deckers: the applicant relocates only for LA- or NYC-area roles (not "anywhere")
  (r"^overall\W*$", ["Fluent","Fluent (C1)","Full Professional Proficiency","Advanced","Expert","Proficient","Native"]),   # 10-15 HP Workday "Languages" section: Overall proficiency for English (Fluent (C1) per the English rule)
@@ -1512,7 +1511,7 @@ CHOICE_RULES=[
  (r"^\s*department\s*[:?]?\s*$|which department|department (are you|of interest|you are applying)|preferred department|department\b.{0,20}(applying|interest)", ["Engineering","Software Engineering","Software","Technology","R&D","Research and Development","Product & Engineering","Engineering & Product","Tech","Data"]),   # department picker: the applicant applies to software engineering roles
  (r"common access card|\bcac\b", ["No, I have never","No, I do not","No","Never","I have never"]),   # no CAC
  (r"security clearance|active clearance|hold (an? )?(active )?clearance|clearance (level|status)", ["None","No clearance","I do not have","I do not currently","Not applicable","N/A","No","None of the above"]),   # applicant holds no clearance (menu may lack a plain No)
- (r"^\s*office\s*[:?]?\s*$|^(preferred |home |primary |which |select (an? |your )?)?office( location)?\s*[:?]?\s*$|office (would you|do you) (prefer|want|like)|which (of our )?offices?", ["Palo Alto","San Francisco","Bay Area","Menlo Park","Mountain View","Sunnyvale","San Jose","Redwood City","Santa Clara","Remote","Remote - US","US Remote"]),   # office picker: Bay Area office, else Remote
+ (r"^\s*office\s*[:?]?\s*$|^(preferred |home |primary |which |select (an? |your )?)?office( location)?\s*[:?]?\s*$|office (would you|do you) (prefer|want|like)|which (of our )?offices?", ["Palo Alto","San Francisco","Bay Area","Menlo Park","Mountain View","Sunnyvale","San Jose","Redwood City","Santa Clara","Remote","Remote - US","US Remote","New York","New York City","NYC","New York, NY"]),   # office picker: Bay Area office, else Remote
  (r"(what |which )?region (do you|are you|you).{0,30}(reside|based|located|live|work)|your region|region of residence|^\s*region\s*[:?]?\s*$", ["North America","NA","United States","US","USA","Americas","AMER"]),   # region picker
  (r"production experience with|years? of production experience|experience (shipping|building) production", ["I have 2 or more years","I have 2 or more","2 or more years","2+ years","More than 2 years","Yes"]),   # 25+ years of production software experience
  (r"authored technical plans|technical (design )?(plans|specs|documents) for|independently (authored|led|designed|owned)|written (technical|design) (plans|docs)|driven .{0,40}(initiatives|projects) spanning", ["Yes","yes"]),   # has authored cross-team technical plans
@@ -1567,13 +1566,13 @@ CHOICE_RULES=[
  (r"(directly |previously |ever )?managed (a |an )?(team|engineers|people|direct reports|software)|people manag|managed (software|ml|ai) engineers|have you (been|served as) (a |an )?(engineering |people )?manager", ["Yes","yes"]),
  (r"(willing|able|open|available)[^.?]*travel|travel (twice|once|up to|\d+ ?%|a quarter|per (month|quarter|year))|travel requirement", ["Yes","yes"]),
  (r"export control|u\.?s\.? person|\bITAR\b|\bEAR\b(?! about)|\(EAR\)", ["U.S. Citizen","US Citizen","U.S. citizen or national","I am a U.S. person","Yes","A"]),   # US citizen: option A on lettered export-control lists
- (r"veteran|military|armed forces", ["I do not identify as a protected veteran","do not identify as a protected veteran","I am not a veteran","Not a Veteran","Not a veteran","I am not a protected veteran","I AM NOT A VETERAN","No military service","I have not served","No","Decline To Self Identify","I don't wish to answer","I do not wish to self-identify","Prefer not to say"]),
+ (r"veteran|military|armed forces", ["I do not identify as a protected veteran","do not identify as a protected veteran","I am not a veteran","Not a Veteran","Not a veteran","I am not a protected veteran","I AM NOT A VETERAN","No military service","I have not served","I have not been part of","Never served","I have never served","No military connection","No","Decline To Self Identify","I don't wish to answer","I do not wish to self-identify","Prefer not to say"]),
  (r"disabilit", ["No, I do not have a disability","No, I don't have a disability","No","I do not have a disability","I don't wish to answer"]),
  (r"18\+|18 (years|or older)|age of 18|over 18|at least 18", ["Yes","yes"]),
  (r"subject to (any )?(employment (agreement|restriction|contract|covenant)|non-?compete|restrictive|post)|post-?employment restriction|restrictive covenant|non-?solicit|bound by (a|any) (non-?compete|agreement)", ["No","no","None"]),
  (r"\bsms\b|whatsapp|text message|receive (communications|updates|marketing|alerts)|marketing communications|newsletter|opt.in|stay up to date|keep me (updated|informed)|job alerts|similar jobs|careers content", ["No","no"]),
  (r"background check|drug|non-?compete|agreement|acknowledge|certify|consent|privacy|terms|policy|subscribe|agree|gdpr|disclosure|notice",["Yes","I agree","I acknowledge","I consent","Consent","Confirmed","Confirm","I have read","Acknowledge","Agree","Accept","yes"]),
- (r"how did you (first |initially )?(hear|learn|find out)|how did you find (this|the|our) (position|role|job|opportunity|posting)|heard? about|learn about|find out about|source", ["LinkedIn Job Posting","LinkedIn Job Post","LinkedIn Jobs","LinkedIn Job Board","LinkedIn","Linkedin","Social Media - LinkedIn","LinkedIn (job posting)","Job Board","Job Boards","Online Job Board","Job board","Job Posting","Job Post Site","Online job posting","Social Media","Social Network","Other","Other/Not Listed"]),   # the real source (applicant, 2026-10-07): LinkedIn; else a generic job board / social / Other - never the company website
+ (r"how did you (first |initially )?(hear|learn|find out)|how did you find (?:out )?about|how did you find (this|the|our) (position|role|job|opportunity|posting)|heard? about|learn about|find out about|source", ["LinkedIn Job Posting","LinkedIn Job Post","LinkedIn Jobs","LinkedIn Job Board","LinkedIn","Linkedin","Social Media - LinkedIn","LinkedIn (job posting)","Job Board","Job Boards","Online Job Board","Job board","Job Posting","Job Post Site","Online job posting","Social Media","Social Network","Other","Other/Not Listed"]),   # the real source (applicant, 2026-10-07): LinkedIn; else a generic job board / social / Other - never the company website
  (r"(undergrad\w*|bachelor\w*|degree).{0,80}(us|u\.s\.|united states|american) (university|college|school|institution)", ["No","no"]),   # degree is from the University of Madras (India)
  (r"^(?!.*\b(family|relatives?|relationship|conflicts?|commitments?|currently (enrolled|attending)|current(ly)? (a )?student|are you (a )?student|parents?|scholars?|teachers?|teaching|faculty|employees?|worked|work for|alum(na|nus|ni)?|partner|sponsor|volunteer)\b).*(school|university|college)", ["University of Madras","Other","School Not Listed","Other Institution","Madras University","Other School","Not Listed"]),   # never a partial match on some other university's name
  (r"discipline|major|field of study", ["Computer Science","Computer Engineering","Engineering","Other"]),
@@ -1612,7 +1611,7 @@ CHOICE_RULES=[
 # A question about another country only (Canada, UK, EU ...) is not about the US: not authorized there / would need a visa there
 # (the rules below); sanctioned-country lists (Cuba, Iran ...) keep their own rules. Patterns stay lower case: pick() also
 # tries a pattern with capitals on the original label, which would get around the lower-case guards.
-_WA_F=r"\b(germany|deutschland|uk|u\.k|united kingdom|(?<!new )england|britain|scotland|wales|ireland|canada|canadian|india|israel|netherlands|france|spain|poland|portugal|singapore|australia|new zealand|japan|korea|china|hong kong|taiwan|brazil|(?<!new )mexico|argentina|colombia|switzerland|sweden|norway|denmark|finland|austria|belgium|italy|czechia|czech republic|romania|ukraine|eu|e\.u|european union|europe|emea|apac|latam|uae|united arab emirates|saudi arabia|south africa|philippines|vietnam|indonesia|malaysia|thailand|costa rica)\b"
+_WA_F=r"\b(germany|deutschland|uk|u\.k|united kingdom|(?<!new )england|britain|scotland|wales|ireland|canada|canadian|india|israel|netherlands|france|spain|poland|portugal|singapore|australia|new zealand|japan|korea|china|hong kong|taiwan|brazil|(?<!new )mexico|argentina|colombia|switzerland|sweden|norway|denmark|finland|austria|belgium|italy|czechia|czech republic|romania|ukraine|eu|e\.u|european union|europe|emea|apac|latam|uae|united arab emirates|saudi arabia|south africa|philippines|vietnam|indonesia|malaysia|thailand|costa rica|london(?!, (?:ky|oh|on\b))|toronto|vancouver(?!, wa)|montreal|berlin|munich|paris(?!, tx)|amsterdam|barcelona|sydney|melbourne(?!, fl)|bengaluru|bangalore|hyderabad|mumbai|pune|tel aviv|warsaw|krakow|lisbon|zurich)\b"
 _WA_US=r"(united states|\bu\.\s?s\b|\busa\b|(?<!latin )(?<!south )(?<!central )\bamerica|\b(the|in|within|across|throughout) us\b|\bus[- ](citizen|person|national|based|work|employ|passport|soil|location|government|compan))"
 _WA_HOME=r"(?!(?=[^?]*"+_WA_F+r")(?![^?]*"+_WA_US+r"))"   # the main ask is not about another country only
 _WA_NOSANC=r"(?!.*(cuba|\biran\b|north korea|syria|crimea|donetsk|luhansk|(sanctioned|embargoed|restricted) (countr|region|nation)|following (countries|nations|regions)|countries (listed|below|above)|(citizen|national|resident)s? of (any|one) of (the|these)))"
@@ -1680,6 +1679,7 @@ WORKAUTH_CHOICE=[
   ["No","no","N","False","Not applicable","N/A","None","No, I am a U.S. citizen","Permanent"]),   # temporary / expiring / visa-based status, holding a visa, authorization in several countries: No (DISCO, Genesys)
  (r"^"+_WA_NOSANC+r"(?![^?]*\b(temporary|expir\w*|time[- ]limited)\b)([^?]*\b(authori[sz]ation|eligibility|right|status|permission) to work\b[^?]{0,60}\bpermanent|[^?]*\bpermanent(ly)? (authori[sz]ed|work authori[sz]ation|right to work|work rights|work status))",
   ["Yes","yes","Y","Permanent","Yes, I am permanently authorized","Yes I am permanently authorized (US Citizen, Green Card Holder)","I have permanent work rights"]),
+ (r"^"+_WA_HOME+_WA_NOSANC+r"(?![^?]*\b(?:not|sponsor\w*)\b)[^?]*\b(?:visa|immigration|work) (?:status|type|category)\b[^?]{0,30}\b(?:are|is) "+_WA_SUBJ+r"\b[^?]{0,40}\b(?:authori[sz]ed|eligible|entitled|permitted|allowed|legally able) to (?:legally |lawfully )?work\b", _WA_YES_AUTH+_WA_CITIZEN),   # 2026-12-31: "Visa status - Are you authorized to work in the US?" took the status menu's No
  (r"^"+_WA_HOME+_WA_NOSANC+_WA_STATUSOK+r"(?!\s*(are|do|does|did|can|could|will|would|is|have|has|shall|if)\b)([^?]*\b(visa|immigration) (status|type|category|classification)\b|\s*current visa\s*\??\s*$)",
   _WA_CITIZEN+["N/A - U.S. Citizen","Not applicable","N/A","None","No","no"]),   # "Visa status" / "Current visa status" menus
  (r"^"+_WA_HOME+_WA_NOSANC+_WA_STATUSOK+r"(?!\s*(are|do|does|did|can|could|will|would|is|have|has|shall|if)\b)([^?]*\b((work|citizenship|residency|legal|u\.?\s?s\.?) (authori[sz]ation )?|employment authori[sz]ation )(status|type|category|classification)\b|[^?]*\bwork authori[sz]ation\b|[^?]*\b(employment|work) eligibility\b|[^?]*\bbasis of your (right|eligibility|authori[sz]ation) to work|[^?]*\bbest describes? (your )?(current )?(work|employment|immigration|citizenship|visa|legal|residency)|[^?]*\b(right|authori[sz]ation|eligibility) to work in the (u\.?\s?s|united states)\b[^?]{0,40}\b(describe|select|which|status)|\s*(what is |please (select|state|enter|indicate) |select |state )?(your )?(current )?(country of )?citizenship\s*\??\s*$)",
@@ -1953,6 +1953,43 @@ _STRAT=r"\b(?:technology|digital|it|information technology|enterprise|transforma
 _CTOONLY=r"^(?!.*\b(?:executive|c-?suite|c-?level|cxo|director|vp|vice president|head of|leadership|equivalent|similar)\b)"
 _YRX={n:rx for rx,n in YEARS_OF[1:4]}   # managing managers 3, managing people 15, leading 20
 YEARS_MIN=[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?(?:"+YEARS_OF[0][0]+r"))",["__ASK__"]),(_YT_BIZ,["__ASK__"]),(_YT_HEALTH,["__ASK__"])]+_yt_subject(_STRAT,15)+_yt_subject(_EXECL,10)+[(_CTOONLY+_rx[1:],_an) for _rx,_an in _yt_subject(r"\b(?:cto|chief technology officer)\b",3)+[(_YT+r"(?=.*"+_yt(30)+r".{0,120}?\b(?:cio|chief information officer|cpo|coo|cfo|ciso|chief (?:product|operating|data|security|ai) officer)\b)",["__ASK__"])]]+_yt_subject(_EXEC,5)+_yt_subject(_YRX[3],3)+_yt_subject(_YRX[15],15)+_yt_subject(_YRX[20],20)+[(_Q_BIZX,["__ASK__"])]
+# ---- 2026-12-31: 338 real multiple-choice questions answered on a made-up page. A place the applicant does not live in is never claimed ("Yes, I am local" for New York was), a place near home is.
+_BAYP=r"(?:san francisco|bay area|\bsf\b|silicon valley|south bay|(?:the|sf) peninsula|san jos[e\u00e9]|santa clara|palo alto|mountain view|sunnyvale|menlo park|redwood (?:city|shores)|san mateo|cupertino|milpitas|fremont|oakland|berkeley(?! heights)|emeryville|foster city|burlingame|los gatos|pleasanton|san ramon|walnut creek|hayward|san carlos)"
+_NYP=r"\b(?:new york|nyc|manhattan|brooklyn|tri-?state|new jersey|jersey city|hoboken)\b"
+_CITYP=r"\b(?:charlotte|nashville|dallas|fort worth|plano|austin|houston|san antonio|denver|boulder|chicago|boston|cambridge|seattle|bellevue|redmond|atlanta|salt lake|lehi|phoenix|scottsdale|tempe|raleigh|durham|pittsburgh|philadelphia|washington|arlington|reston|mclean|herndon|columbus|detroit|ann arbor|minneapolis|st\.? louis|kansas city|miami|tampa|orlando|jacksonville|portland|san diego|irvine|los angeles|santa monica|orange county|sacramento|charleston|richmond|indianapolis|cincinnati|cleveland|baltimore|princeton|stamford|hartford|providence|milwaukee|omaha|louisville|memphis|new orleans|oklahoma city|tulsa|boise|las vegas|texas|florida|virginia|colorado|illinois|massachusetts|georgia)\b"
+_LIVEP=r"\b(?:live|living|local|based (?:in|near|at|out of|within|around|locally)|located|reside|residing|commut\w*)\b"
+_MOVEP=r"\b(?:willing|open|able|plan\w*|prepared)\b.{0,20}\b(?:relocat\w*|mov(?:e|ing)\b(?! (?:forward|ahead|on|along|through|your|this|the|to the next|to next)\b))"
+_A_LOCAL=["Yes, I am local","Yes, I'm local","Yes, I am already local","Yes, I live in","Yes, I currently live","Yes, I am based in","Yes, I'm based in","Yes, I am currently based","Yes, I am located in","Yes, I'm located in","Yes, I am currently located","Yes, I reside","Yes, local","I am local","I'm local","I am already local","Already local","I live within commuting distance","I currently live within commuting distance","I am within commuting distance","I live within","I currently live in","I live in","I already live in","I am based in","I'm based in","I am currently based in","I am located in","I am currently located in","I reside in","Currently live","Currently based","Currently located","Local","No relocation needed","Yes","yes"]
+_A_MOVE=["Yes, I am willing to relocate","Yes, I'm willing to relocate","Yes, willing to relocate","I am willing to relocate","I'm willing to relocate","No, but I am willing to relocate","No, but I'm willing to relocate","No, but willing to relocate","but I am willing to relocate","but willing to relocate","and willing to relocate","willing to relocate","I would relocate","would relocate","will relocate","open to relocating","open to relocation","open to relocate","able to relocate","plan to relocate","planning to relocate"]
+_Q_HOMEORMOVE=r"^(?=.*"+_BAYP+r")(?=.*"+_LIVEP+r")(?=.*"+_MOVEP+r")"
+_Q_LIVEORMOVE=r"^(?=.*"+_LIVEP+r")(?=.*"+_MOVEP+r")"
+_Q_LIVENY=r"^(?!.*"+_BAYP+r")(?!.*\b(?:relocat\w*|willing|able to|open to|if you|authori[sz]\w*|sponsor\w*|visa)\b)(?=.*\b(?:are|do|is) (?:you|your)\b).*\b(?:live|living|based|located|reside|residing|local to)\b[^?.(]{0,30}"+_NYP
+_NOPLACE=r"(?!.*(?:"+_BAYP+r"|"+_NYP+r"|"+_CITYP+r"|"+_WA_F+r"))"   # the question names no place itself
+_OTHERP=_CITYP+r"|"+_WA_F
+_NEARQ=r"^"+_NOPLACE+r"(?!.*\b(?:relocat\w*|if you|willing to|open to|plan\w*|able to|authori[sz]\w*|sponsor\w*|visa)\b)(?=.*\b(?:are|do|is) (?:you|your)\b)(?=.*(?:\bcommut\w* (?:distance|range|proximity)\b|\bwithin (?:a |an |\d+)[^?]{0,30}\b(?:commute|miles?|minutes?|hours?)\b|\b(?:are you|currently) (?:a )?local\b|\blocal to (?:the|our|this)\b|\b(?:live|living|reside|residing|based|located)\b[^?]{0,20}\b(?:near|nearby|close to|in the (?:same )?(?:area|city|metro|region))\b))"
+_Q_WHEREQ=r"^"+_NOPLACE+r"(?=.*\b(?:describes?|indicate|select)\b.{0,30}\b(?:your|you)\b.{0,30}\b(?:location|relocation|proximity|commute|living situation)\b)"
+PLACE_BAY=[[r"^"+_NOPLACE+r"if (?:you are |you're |you do |you don't )?(?:not )?\b.{0,60}\b(?:local|liv\w+|locat\w+|resid\w+|based|near)\b.{0,80}\b(?:relocat\w*|mov(?:e|ing))\b",["N/A","Not applicable","I already live","Already local","I am local","No","no"]],[_NEARQ,_A_LOCAL],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_LOCAL],[_Q_WHEREQ,_A_LOCAL[:-2]]]   # the role's office is in the Bay Area and the question names no place (the filler gets the same two lists)
+PLACE_NY=[[_NEARQ,_A_MOVE+["No","no"]],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_MOVE+["Yes","yes"]],[_Q_WHEREQ,_A_MOVE]]   # ... in New York
+_SKILLP=r"(?:python|golang|rust|c\+\+|java|sql|kubernetes|docker|aws|gcp|linux|kafka|postgres\w*|terraform|system design|distributed systems|micro-?services|llms?|solidity|blockchain|algorithms)(?![\w+-])"
+FRONT_MC=[
+ (_Q_HOMEORMOVE, _A_LOCAL),
+ (_Q_LIVEORMOVE, _A_MOVE+["Yes","yes"]),
+ (_NEARQ, ["__ASK__"]),   # the place of this job is not known: whether the applicant lives nearby is theirs to say (the two lists above answer it for the Bay Area and New York)
+ (_Q_LIVENY, ["I'm not in NYC yet, but I'm able and willing to relocate","Not yet, but willing to relocate"]+_A_MOVE+["No","no"]),
+ (r"\btravel\w*\b[^?.;]{0,50}\b(?:3[1-9]|[4-9]\d|100) ?(?:%|percent)(?! (?:remote|covered|reimburs\w*|paid|on-?site))|\b(?:3[1-9]|[4-9]\d|100) ?(?:%|percent)(?! (?:remote|covered|reimburs\w*|paid|on-?site))[^?.;,]{0,30}\btravel|\btravel\w*\b[^?.;]{0,40}\b(?:half|majority|most) of (?:the|your) time", ["No","no"]),   # applicant 2026-09-30: up to 25%, more is No ("willing to travel" further down answered Yes first)
+ (r"\btravel\w*\b[^?.]{0,20}\b(?:extensively|constantly)\b|\b(?:extensive|constant|heavy)\b[^?.]{0,20}\btravel", ["__ASK__"]),
+ (r"\b(?:contact|call|reach out to|speak (?:with|to))\b[^?]{0,30}\b(?:current|present)\b[^?]{0,15}\bemployers?\b", ["No","no","Not at this time"]),   # the current work is for a client: nobody is to be called there; former employers stay Yes
+ (r"^(?!.*\b(?:direct(?:ly)?|describe|explain|tell)\b)(?=.*\b(?:largest|biggest|max(?:imum)?)\b)(?=.*\b(?:teams?|organi[sz]ations?|orgs?|headcount|number of (?:people|engineers|reports))\b)(?=.*\b(?:led|lead|managed?|managing|run|overseen|responsible)\b)", ["__YEARS__75","75+","50+","50 or more","More than 50"]),   # Yahoo Finance: 75+ engineers, senior managers and partners
+ (r"^(?!.*\b(?:our|we|years?|describe|explain|tell)\b)(?=.*\b(?:largest|highest|biggest|max(?:imum)?|how many|what scale|scale of|number of)\b)(?=.*\b(?:users|dau|mau|daily actives?|monthly actives?)\b)", ["10M+","10M-100M","10M - 100M","10-100M","10 million+","More than 10 million","Over 10 million","10,000,000+","100M+","More than 100 million","1M+","1 million+","More than 1 million","Over 1 million","1,000,000+","Millions"]),   # Yahoo Finance: about 40M daily, 150M monthly
+ (r"^(?!.*\bhow many\b)(?=.*(?:\brate\b|\bproficien\w*|\bskill level|\blevel of (?:expertise|proficiency|skill|experience)|\bexpertise level|\bhow (?:strong|skilled|proficient|experienced) are you)\b.{0,50}(?<![\w])"+_SKILLP+r"|.*(?<![\w])"+_SKILLP+r".{0,30}\b(?:proficiency|skill level|expertise level|experience level)\b)", ["Advanced","Expert","Highly proficient","Very proficient","Proficient","Very strong","Strong","Extensive","8","4","5","Yes","yes"]),
+ (r"\bhow comfortable are you\b.{0,50}\b(?:ambigu\w*|uncertain\w*|fast[- ]paced|start-?ups?|early[- ]stage|many hats|autonom\w*|remote(?:ly)?|distributed teams?|hands[- ]on|writing code|coding|ai (?:coding )?tools|cross-functional\w*|python|c\+\+|java|sql|kubernetes|aws|gcp|cloud|distributed systems|llms?)(?![\w+-])", ["Very comfortable","Extremely comfortable","Completely comfortable","Highly comfortable","Fully comfortable","9","5","Comfortable","Yes","yes"]),
+ (r"^(?!.*\b(?:describe|explain|tell|how)\b)which\b.{0,40}\b(?:ai|llms?|gen-?ai|ai coding|coding)\b.{0,30}\b(?:tools?|assistants?|agents?)\b", ["__MULTI__","Claude Code","Claude","Cursor","GitHub Copilot","Github Copilot","Copilot","ChatGPT","GPT","Perplexity","CodeRabbit"]),
+ (r"\b(?:which|what)\b.{0,30}\bcloud\b.{0,60}\b(?:most|strongest|deepest|prefer\w*)\b", ["AWS","Amazon Web Services","Amazon Web Services (AWS)","AWS (Amazon Web Services)","Primarily AWS"]),   # Yahoo Finance on AWS
+ (r"^(?!.*\b(?:describe|explain|tell|how)\b)which\b.{0,30}\b(?:databases?|data ?stores?|dbms|rdbms)\b", ["__MULTI__","PostgreSQL","Postgres","Cassandra","Apache Cassandra","MariaDB","Redis","Pinecone","Sybase"]),
+ (_WA_HOME.replace("[^?]","[^?]")+r".*\bhow many days\b.{0,60}\b(?:office|on-?site|in[- ]person)\b", ["3-4","3 - 4","3 to 4","3-4 days","Up to 4","Up to 4 days","3+","3+ days","3 or more","3 days","3","Three","4","4 days","2-3","2 - 3","2-3 days"]),   # hybrid, up to four days
+ (r"\b(?:size|type|kind)s? of (?:compan\w*|organi[sz]ations?|employers?)\b.{0,40}\b(?:most(?:ly)?|primarily|majority|typically|predominantly)\b", ["Enterprise","Large enterprise","Large","Fortune 500","10,000+","10000+","10,001+","5,000+","5000+","5,001+","1,000+","1000+","1001+","1,001+","More than 1,000","Public company"]),
+ (r"\b(?:ic|individual contributor)\b.{0,40}\b(?:or|vs\.?|versus)\b.{0,20}\b(?:management|manager|managerial|leadership|people)\b|\b(?:management|manager|managerial|leadership)\b.{0,20}\b(?:or|vs\.?|versus)\b.{0,25}\b(?:ic|individual contributor)\b", ["Either","Both","Open to both","Open to either","I am open to both","I'm open to both","No preference"]),
+]
 FRONT_CHOICE=[
  (_Q_MOVEOUT, ["__ASK__"]),
  (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
@@ -1963,6 +2000,7 @@ FRONT_CHOICE=[
  (_Q_LAIDOFF, ["__ASK__"]),
  (_Q_FIRED, ["No","no","Never","No, I have not","Not applicable","N/A"]),
  (_Q_OFFICE5, ["__ASK__"]),
+]+FRONT_MC+[
  (r"^\W*(salary |preferred )?currency\W*$", ["USD","US Dollar","US Dollars","United States Dollar","USD ($)","$"]),   # Zoho: a menu beside the salary box
  (r"(available|able|willing) .{0,40}\bmon(day)?s?\s*(-|\u2013|\u2014|to|through|thru)\s*fri(day)?s?\b", ["Yes","yes"]),   # normal working days (questions about the office on those days are caught by the line above)
  (_Q_RELATED, ["No","no","None","Not applicable","N/A"]),
@@ -2015,13 +2053,31 @@ def pick(label,rules):
     # 2026-12-31: a form wrote "non\u2011compete" with the non-breaking hyphen; no rule knew it and a general consent rule answered Yes to "do you have agreements that restrict you". Every
     # special hyphen counts as "-" and every special space as " ", and invisible characters are dropped, before the rules look at a question.
     label=(label or "").translate(_PLAIN)
-    if rules is CHOICE_RULES: rules=JOB_CHOICE_RULES+rules
+    if rules is CHOICE_RULES:
+        pv=place_prefs(label)
+        if pv: return pv
+        rules=JOB_CHOICE_RULES+rules
     elif rules is TEXT_RULES: rules=JOB_TEXT_RULES+rules
     i=best_rule(label,rules)
     if i<0: return None
     val=rules[i][1]
     if isinstance(val,str) and (val=="\x00WHY_US\x00" or (ANS.get("why_us") and val==ANS["why_us"])): return JOB_WHY or ANS.get("why_us") or None   # company- and role-specific "why us"; 2026-12-04: only the why-us rules (sentinel) - with no answers.json every empty rule value (zip, name pronunciation) used to equal (ANS.get("why_us") or "\x00WHY_US\x00") and got this paragraph
     return val
+def place_prefs(label):
+    """The answer that depends on where this job's office is, for a question that names no place ("Do you live within commuting distance of our office?"); None for every other question."""
+    for p,v in (PLACE_BAY if JOB_IN_BAY else PLACE_NY if JOB_IN_NY else []):
+        if _rx(p).search((label or "").lower()): return v
+    return None
+def set_place(where="",loc="",text=""):
+    """Every bot says before a form where the job's office is: "I live nearby" is true for the Bay Area only, "I would relocate" for New York only."""
+    global JOB_IN_BAY,JOB_IN_NY
+    w=" ".join(str(x or "") for x in (where,loc)); w=w if w.strip() else (text or "")[:1500]
+    JOB_IN_BAY=bool(re.search(r"\bbay\b|\bsf\b",w,re.I) or BAY_LBL.search(w)); JOB_IN_NY=not JOB_IN_BAY and bool(NY_LBL.search(w) or re.search(r"\b(?:ny|nj)\b|new jersey|jersey city|hoboken",w,re.I))
+def years_known(q):
+    """Years the applicant has in the subject this question names, None when they are not on file."""
+    l=(q or "").lower()
+    if re.search(r"\b(?:ai|ml|llms?|machine learning|gen-?ai|generative|agentic|rag)\b",l): return 3
+    return next((n for rx,n in YEARS_OF if _rx(rx).search(l)),None)
 def best_rule(label,rules,skip=None):
     """Index of the rule that answers this question, or -1: the first one that knows it. The employer's own name in the question does not count, unless the rule was written for this
     very employer. skip(pattern) passes a rule over (the smaller bots use it)."""
@@ -2229,12 +2285,15 @@ async def visible_options(page):
         try: t.append((await o.nth(i).inner_text()).strip())
         except Exception: t.append("")
     return o,t
+_NOMOVE=re.compile(r"\b(?:not|never|cannot|unable|no longer|(?:don|won|can|wouldn|couldn)['\u2019]?t)\b(?:(?!\b(?:but|however|though|yet)\b)[^,.;]){0,40}\brelocat",re.I)
 def _match(t,pref,strict=False,_ASIAN_SUB=re.compile(r"\b(east|southeast|south-east|central|west|western|eastern)\s+asian\b",re.I),_OURS=re.compile(r"\bsouth asian\b|\basian indian\b|\bindian\b(?! or alaska)",re.I)):
     """Option text t satisfies preference pref: equal, or pref is a leading/whole-word phrase of t ('Male' never matches 'Female'). strict: equal/leading only.
     An 'Asian' preference never picks an option naming another Asian subgroup ('East Asian', 'Asian - Southeast Asian', 'Middle Eastern/North African And Central Asian')
     unless it also names South Asian / Indian: applicant is Asian (Indian) / South Asian."""
     tl,pl=t.lower().strip(),pref.lower().strip()
     if not tl or not pl: return False
+    if "relocat" in pl and _NOMOVE.search(tl) and not _NOMOVE.search(pl): return False   # 2026-12-31: 'I am not local and not willing to relocate' holds the words 'willing to relocate'
+    if pl in ("hybrid","remote") and re.match(r"no\b",tl): return False   # 2026-12-31: 'No, I can only work hybrid' is a refusal, not the answer 'Hybrid'
     if place_claim(tl): return False   # 2026-12-28: 'Yes, I live in or near Warsaw', 'Yes, I am based in Paris', 'I live locally to the studio'
     _sg=_ASIAN_SUB.search(tl)
     if _sg and "asian" in pl and _sg.group(1).lower() not in pl and not _OURS.search(tl): return False
@@ -2296,7 +2355,7 @@ async def open_menu(control,inp):
         try: await control.click(timeout=3000)
         except Exception: await inp.focus()
 HEAR_Q=re.compile(r"heard? about|learn about|find out about|how did you (first |initially )?(hear|learn|find)|\bsource\b|\breferred\b",re.I)   # \b: "preferred ..." questions are not source questions
-HEAR_BAD=re.compile(r"recruit|employee|referr|refer(ral|red)|event|fair|conference|meetup|friend|colleague|agency|university|campus|blog|podcast|hosted|inmail",re.I)   # LinkedIn IS the source (applicant, 2026-10-07); a LinkedIn recruiter / InMail is not
+HEAR_BAD=re.compile(r"recruit|employee|referr|refer(ral|red)|event|fair|conference|meetup|friend|colleague|agency|universit(?:y|ies)|college|school|alumni|campus|blog|podcast|hosted|inmail",re.I)   # LinkedIn IS the source (applicant, 2026-10-07); a LinkedIn recruiter / InMail is not
 LOC_Q=re.compile(r"location|city|where .{0,20}(based|live|located|reside)|residence",re.I)
 RACE_LBL=re.compile(r"\brace\b|\braces\b|racial|\bethn|\bethin",re.I)   # also misspelt labels ('State your Race/ Ethincity', Howden Oct 16)
 CLEAR_LBL=re.compile(r"clearance|polygraph|\bsecret\b|\bts/sci\b",re.I)
@@ -2335,17 +2394,21 @@ def race_bad(t):
     return bool(re.search(r"american indian|alaska|\bblack\b|african|hawaiian|pacific islander|\bwhite\b|caucasian|two or more|multi.?racial|\bmixed\b|middle eastern|north african|hispanic|latin[aoxe]|\bother\b",s))
 DEG_LBL=re.compile(r"\bdegree\b|\beducation\b|highest level",re.I)
 DEG_BAD=re.compile(r"in[- ]?progress|pursuing|incomplete|not (yet )?(complete|completed|finished)|currently enrolled|\bexpected\b|some college|no degree|unfinished|\battending\b",re.I)   # 2026-12-19 Raymond James: 'Bachelor's - In Progress' was picked (the applicant's B.E. was completed in 1995)
-COMMUTE_CLAIM=re.compile(r"\b(live|living|reside|residing|located|based)\b.{0,40}\b(commut\w*|nearby|near|local|close to|within \d+ ?(mi|miles|km|minutes))\b|\bcommutable distance\b|\blocal (candidate|resident)\b",re.I)
+COMMUTE_CLAIM=re.compile(r"\b(live|living|reside|residing|located|based)\b.{0,40}\b(commut\w*|nearby|near|local|close to|within \d+ ?(mi|miles|km|minutes))\b|\bcommutable distance\b|\blocal (candidate|resident)\b|\b(?:i am|i['\u2019]m|am|already|currently) (?:already |currently |a )?local\b|^\W*(?:yes\W+)?local\b",re.I)
 BAY_LBL=re.compile(r"bay area|san francisco|\bsf\b|santa clara|san jos[e\u00e9]|sunnyvale|mountain view|palo alto|menlo park|redwood (city|shores)|san mateo|cupertino|milpitas|fremont|oakland|foster city|burlingame|campbell|los gatos|emeryville|berkeley|hayward|pleasanton|san carlos|belmont|san bruno|brisbane",re.I)   # the applicant lives in the South Bay
-RELOC_CLAIM=re.compile(r"\b(willing|open|able|plan(ning)?|happy|ready|prepared)\b.{0,20}\breloca\w*|\bwill relocate\b|\brelocating\b",re.I)
+RELOC_CLAIM=re.compile(r"\b(willing|open|able|plan(ning)?|happy|ready|prepared)\b.{0,20}\breloca\w*|\b(?:will|would|can) relocate\b|\brelocating\b",re.I)
 NY_LBL=re.compile(r"new york|\bnyc\b|manhattan|brooklyn",re.I)
 CLAIM_NEG=re.compile(r"^\s*no\b|\bnot\b|\bunable\b|\bcannot\b|\bcan'?t\b|\bdon'?t\b|\bwould not\b|\bwon'?t\b",re.I)   # a negated option ('No, I do not live nearby') is never a claim
-JOB_IN_BAY=False   # set per job by the Workday bot: the role's office is in the Bay Area, so 'I live within commuting distance' is true
+JOB_IN_BAY=False; JOB_IN_NY=False   # set per job (set_place): the role's office is in the Bay Area, so 'I live within commuting distance' is true; in New York, so 'I would relocate' is
 def mask_hear(texts,label):
     """'How did you hear about us?': never pick an option that claims a referral, an event, a recruiter or LinkedIn.
     Location questions: never a 'Santa Clara' outside the US (Santa Clara, Villa Clara, Cuba)."""
+    yb=[(t,b) for t,b in ((t,num_band(t)) for t in texts if t and re.match(r"\s*yes\b.*\d",t,re.I)) if b]   # 2026-12-31: 'Yes, 5+ years' / 'Yes, 1-4 years' / 'No': only the band that holds the years on file, none when they are not
+    n=years_known(label) if len(yb)>1 and any(re.search(r"\b(?:years?|yrs?)\b",t,re.I) for t,b in yb) else -1
+    wrong={t for t,b in yb if n is None or not b[0]<=n+0.5<=b[1]} if n!=-1 else ()
     out=[]
     for t in texts:
+        if t in wrong: t=""
         if t and HEAR_Q.search(label or "") and HEAR_BAD.search(t): t=""
         elif t and LOC_Q.search(label or "") and re.search(r"santa clara",t,re.I) and not re.search(r"california|\bca\b|united states|\busa?\b",t,re.I): t=""
         elif t and RACE_LBL.search(label or "") and race_bad(t): t=""
@@ -2353,8 +2416,8 @@ def mask_hear(texts,label):
         elif t and AUTH_LBL.search(label or "") and sponsor_claim(t): t=""
         elif t and STATUS_LBL.search(label or "") and status_claim(t): t=""   # 2026-12-18: never 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder' ... (U.S. citizen)
         elif t and DEG_LBL.search(label or "") and DEG_BAD.search(t): t=""   # 2026-12-19: never an in-progress / incomplete degree (the applicant's bachelor's is complete)
-        elif t and COMMUTE_CLAIM.search(t) and not CLAIM_NEG.search(t) and not BAY_LBL.search(label or "") and not JOB_IN_BAY: t=""   # 2026-12-19 Raymond James (St. Petersburg FL): never claim to live within commuting distance of an office outside the Bay Area
-        elif t and RELOC_CLAIM.search(t) and not CLAIM_NEG.search(t) and not NY_LBL.search(label or ""): t=""   # the applicant would relocate to New York City only (never claim it for another place)
+        elif t and COMMUTE_CLAIM.search(t) and not CLAIM_NEG.search(t) and not BAY_LBL.search(label or "") and not BAY_LBL.search(t) and (not JOB_IN_BAY or NY_LBL.search(label or "") or re.search(_OTHERP,(label or "").lower())): t=""   # 2026-12-19 Raymond James (St. Petersburg FL): never claim to live within commuting distance of an office outside the Bay Area
+        elif t and RELOC_CLAIM.search(t) and not CLAIM_NEG.search(t) and not NY_LBL.search(label or "") and not NY_LBL.search(t) and not BAY_LBL.search(label or "") and re.search(_OTHERP,((label or "")+" "+t).lower()): t=""   # the applicant would relocate to New York City only (never claim it for another place)
         out.append(t)
     return out
 PREF_ALIASES={"united states":["United States of America","USA","U.S.","US"],"united states of america":["United States","USA","US"],"united kingdom":["UK","Great Britain"]}   # fallback only: menus that abbreviate the answer
@@ -3020,6 +3083,8 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
             _wh=str((CUR_JOB or {}).get("where") or "").lower()
             if _wh in ("bay","bay area","sf","san francisco"): _bay=True
             if "new york" in _wh or "new jersey" in _wh or _wh in ("nyc","ny","nj"): _nyla=True
+            global JOB_IN_BAY, JOB_IN_NY
+            JOB_IN_BAY=_bay; JOB_IN_NY=_nyla and not _bay
             if not _bay and not _nyla: JOB_CHOICE_RULES.append((r"^(are you |would you be )?(willing|open|able) to relocate|willing(ness)? to relocate|open to relocation", ["No","no"]))   # applicant relocates only for NYC / LA hybrid roles
             if _bay or _nyla: JOB_CHOICE_RULES.append((r"(able|willing) to work (in|from|at) the office location (specified|listed|in the job)|able to work in the (office|location) (specified|listed)", ["Yes","yes"]))
             # 2026-12-17 SoFi: "Are you currently located within, or planning to relocate to be within, a reasonable commute of any of this job's

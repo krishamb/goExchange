@@ -1023,6 +1023,7 @@ async def run_one(br, item):
     G["JOB_CHOICE_RULES"] = [(COMMUTE_Q.pattern, ["Yes", "yes"] if BAY.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]
     G["JOB_TEXT_RULES"] = []
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
+    G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
     ctx = page = None
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
