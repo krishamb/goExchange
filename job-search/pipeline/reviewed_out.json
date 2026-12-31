@@ -19366,13 +19366,13 @@
  "https://4dayweek.io/job/director-ai-product-management-at-reveleer-e41c053c": {
   "company": "Reveleer",
   "title": "Director, AI Product Management",
-  "why": "clinical quality product role",
+  "why": "old posting (employer's own day 2026-11-18), $160,000-180,000",
   "at": "2026-12-31T13:16:00Z"
  },
  "https://4dayweek.io/job/senior-product-manager-clinical-intelligence-at-reveleer-219f4117": {
   "company": "Reveleer",
   "title": "Senior Product Manager - Clinical Intelligence",
-  "why": "clinical quality product role",
+  "why": "old posting (employer's own day 2026-12-01), pay max $160,000",
   "at": "2026-12-31T13:16:00Z"
  },
  "https://4dayweek.io/job/senior-forward-deployment-engineer-at-wowza-7fdb5fcb": {
@@ -19402,13 +19402,13 @@
  "https://4dayweek.io/job/senior-web-developer-and-technical-seo-lead-at-cloudbolt-28039762": {
   "company": "CloudBolt",
   "title": "Senior Web Developer & Technical SEO Lead",
-  "why": "master's degree and time-series forecasting required",
+  "why": "web development / SEO",
   "at": "2026-12-31T13:16:00Z"
  },
  "https://4dayweek.io/job/senior-product-manager-clinical-quality-at-reveleer-ce2f904c": {
   "company": "Reveleer",
   "title": "Senior Product Manager, Clinical Quality",
-  "why": "clinical quality product role",
+  "why": "employer's own day 2026-12-21, pay max $160,000",
   "at": "2026-12-31T13:16:00Z"
  },
  "https://4dayweek.io/job/site-reliability-engineering-manager-at-shippo-9ce5d325": {
@@ -19428,5 +19428,11 @@
   "title": "Senior Platform Engineer \u2014 Kubernetes, DevOps, & Cloud Infra (US)",
   "why": "3-7 years DevOps role",
   "at": "2026-12-31T13:16:00Z"
+ },
+ "https://startup.jobs/senior-forward-deployed-solution-engineer-spectro-cloud-11388155": {
+  "company": "Spectro Cloud",
+  "title": "Senior Forward Deployed Solution Engineer",
+  "why": "on Rippling since a move of the job site; the employer's posting day can't be seen",
+  "at": "2026-12-31T13:21:00Z"
  }
 }
