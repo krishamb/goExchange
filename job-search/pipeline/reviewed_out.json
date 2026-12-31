@@ -19474,8 +19474,8 @@
  "https://job-boards.greenhouse.io/counterpart/jobs/4765213005": {
   "company": "Counterpart",
   "title": "Production Risk Engineer - MedMal",
-  "why": "insurance risk engineering, no software role",
-  "at": "2026-12-31"
+  "why": "insurance risk engineering",
+  "at": "2026-12-31T19:22:16Z"
  },
  "https://outsystems.wd503.myworkdayjobs.com/en-US/OutSystems/job/US---San-Francisco-Bay-Area/Principal-Data-Migration-Engineer_R1866": {
   "company": "OutSystems",
@@ -19590,5 +19590,41 @@
   "title": "Senior Software Engineer - LLM & AI Research",
   "why": "Austin, in the office only",
   "at": "2026-12-31T18:50:47Z"
+ },
+ "https://job-boards.greenhouse.io/iconiq/jobs/8516947": {
+  "company": "ICONIQ",
+  "title": "AI Product Manager",
+  "why": "company limit",
+  "at": "2026-12-31T19:22:16Z"
+ },
+ "https://job-boards.greenhouse.io/comfrt/jobs/4573489009": {
+  "company": "Comfrt",
+  "title": "Director of Global Production",
+  "why": "clothing production",
+  "at": "2026-12-31T19:22:16Z"
+ },
+ "https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521519008": {
+  "company": "LIGHTFEATHER IO LLC",
+  "title": "Senior ServiceNow Developer - Public Trust Clearance",
+  "why": "ServiceNow, federal public trust",
+  "at": "2026-12-31T19:22:16Z"
+ },
+ "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000692": {
+  "company": "Con Edison",
+  "title": "Sr Specialist - Central Engineering, Maximo Center of Excellence",
+  "why": "Maximo asset-management specialist",
+  "at": "2026-12-31T19:22:29Z"
+ },
+ "https://jobs.lever.co/rosaiclabs/2cf58db6-d8a7-4ccb-af51-92c6abdc4a95": {
+  "company": "Rosaic Labs",
+  "title": "Platforms - ME Simulation CAE Engineer",
+  "why": "hardware simulation",
+  "at": "2026-12-31T19:30:26Z"
+ },
+ "https://jobs.lever.co/rosaiclabs/648423aa-da52-4e47-ad5f-54a113069e26": {
+  "company": "Rosaic Labs",
+  "title": "Platforms - SI / PI Engineer",
+  "why": "hardware signal integrity",
+  "at": "2026-12-31T19:30:26Z"
  }
 }
