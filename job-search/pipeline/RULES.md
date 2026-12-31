@@ -3139,3 +3139,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   component around the control or the text beside it (mock_spl.py in the scratchpad: 4 of 12 questions answered before, 12 of 12 now),
   keeps one-per-component radios together and never touches a search box inside a page header. The place from the Apply Myself
   list reaches the form page, so "three days in San Mateo" is answered.
+- 2026-12-31 22:37Z: the 1,683 Ashby and Lever boards of the open ATS Company Directory that are not followed (no US engineering role
+  on 2026-12-30) were read once more: 33,274 postings, 3,580 of this week, one kept and out (8+ years of product management). Repeat
+  once a week: `HARVEST_BOARDS=<{"ashby":[...],"lever":[...]}> python3 harvest.py <tag> 7 ashby,lever`, about 23 minutes, never beside
+  the hourly sweep (same hosts).
