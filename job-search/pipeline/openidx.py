@@ -8,6 +8,9 @@ Found in the official registry (registry.modelcontextprotocol.io). Why they matt
   sf   https://sixfigurework.com/mcp   Six Figure Work US roles with an employer-published base of $100K or more   (cite its addresses when results are shown)
   rs   https://remoshift.com/mcp       RemoShift       remote roles, 25 a call, no paging                           (link to detail_url and credit remoshift.com when results are shown)
   wk   https://jobs.workable.com/mcp   Workable        its own official interface, cursor                          (use its links exactly as returned)
+  sj   https://api.startup.jobs/mcp    startup.jobs    startup roles, words in the title, country, published_after, 50 a page, no key ("Free, no account needed"; free tier = last 14 days). The website itself refuses
+                                       scripts and stays closed; this address is what it publishes for AI assistants (https://startup.jobs/mcp). No employer link in the rows: find the posting on the employer's own board.
+  fd   https://4dayweek.io/api/mcp     4dayweek.io     employers with shorter or flexible weeks, 25 a page; its robots.txt opens exactly this address (the website stays closed). Its rows link to its own page, not to the employer, and its day is the day it first saw the job (one of Nov 12 came as Dec 29): find the employer's own day first
   hm   https://mcp.himalayas.app/mcp   Himalayas       remote roles, 20 a page, answers as textOnly targeted searches with the applicant's own criteria, OI_GAP s apart (1.5), a few pages each: never page through a whole catalogue. The first 401 / 402 / 403 / 406 / 429 / 503 ends that source for the run and pauses its host 1 h.
 Rows are screened offline by harvest.py; then mjmatch.py says which ones the employers' own boards already showed me. Read the employer's own posting before listing or applying.
 Output: <scratchpad>/harvest/oi_<tag>_raw.json, oi_<tag>.json (kept)."""
@@ -15,7 +18,7 @@ import concurrent.futures as cf, datetime, html, json, os, re, subprocess, sys, 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import never_hosts as N; OUTD = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/"; BLK = os.path.join(HERE, "blocks.json")
 tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; GAP = float(os.environ.get("OI_GAP") or 1.5); PAGES = int(os.environ.get("OI_PAGES") or 3)
 URL = {"oj": "https://newopenjob.com/mcp", "rz": "https://api.rezifi.com/mcp", "ds": "https://destava.com/mcp", "rb": "https://bwhdazbotpblihdxcmho.supabase.co/functions/v1/agent-mcp",
-       "sf": "https://sixfigurework.com/mcp", "rs": "https://remoshift.com/mcp", "wk": "https://jobs.workable.com/mcp", "hm": "https://mcp.himalayas.app/mcp"}
+       "sf": "https://sixfigurework.com/mcp", "rs": "https://remoshift.com/mcp", "wk": "https://jobs.workable.com/mcp", "hm": "https://mcp.himalayas.app/mcp", "sj": "https://api.startup.jobs/mcp", "fd": "https://4dayweek.io/api/mcp"}
 WHICH = sys.argv[3].split(",") if len(sys.argv) > 3 else list(URL)
 LEAD = ["director of engineering", "director software engineering", "senior director engineering", "vp engineering", "head of engineering", "chief technology officer", "chief information officer", "chief architect", "director data", "director AI", "head of AI",
         "director architecture", "director platform", "director product management", "vp technology", "senior engineering manager", "engineering manager", "senior manager software engineering", "digital assets"]
@@ -27,6 +30,8 @@ MORE = ["director technology", "technology director", "executive director techno
         "senior software engineer C++", "low latency", "trading systems", "tokenization", "web3", "crypto", "senior backend engineer", "senior platform engineer", "senior AI engineer", "senior data engineer", "senior product manager AI", "technical product manager", "senior manager engineering", "manager software development", "manager data engineering"]
 if os.environ.get("OI_MORE"): LEAD, IC = MORE, []      # the second half of the phrases (once a day is enough; the first half finds most)
 if os.environ.get("OI_PHR"): LEAD, IC = os.environ["OI_PHR"].split("|"), []
+SJQ = ["director", "vice president", "vp", "head of", "chief", "cto", "engineering manager", "engineering lead", "architect", "principal", "distinguished", "staff engineer", "staff software", "lead engineer", "lead software", "tech lead", "technical lead", "forward deployed", "member of technical staff",
+       "founding", "senior software engineer", "senior backend", "senior full stack", "senior machine learning", "senior ai", "senior data engineer", "senior platform", "ai engineer", "applied ai", "blockchain", "crypto", "payments", "trading", "c++", "rust", "product manager", "software engineering manager"]
 class Stop(Exception): pass
 txt = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(h or "")))).strip()
 def ts(s):
@@ -138,12 +143,32 @@ def hm(c, put):
                 g = lambda rx: (re.search(rx, b) or [None, ""])[1].strip(); day = g(r"Posted (\d{4}-\d\d-\d\d)"); old += ts(day) < time.time() - (DAYS + 1) * 86400; pay = [int(x.replace(",", "")) for x in re.findall(r"\$?(\d{2,3},\d{3})", g(r"\U0001F4B5([^\n]*)"))]
                 put(row("hm", g(r"\U0001F3E2 ([^\n]+)"), g(r"\U0001F680 \*\*(.+?)\*\*"), g(r"(https://himalayas\.app/companies/[^\s?]+/jobs/[^\s?]+)"), day, g(r"\n[^\n]*\u2022 ([^\n]*)\n\U0001F4C5") or "United States", True, "", money(pay[0], pay[-1]) if pay else "", ""))
             if old or len(B) < 10: break
+def sj(c, put):
+    for q in (LEAD + IC if os.environ.get("OI_PHR") else [] if os.environ.get("OI_MORE") else SJQ):
+        cur = None
+        for _ in range(max(PAGES, 6)):
+            d = c.search(q=q, country="US", posted_after=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - (DAYS + 1) * 86400)), limit=50, cursor=cur)
+            for j in d.get("jobs") or []:
+                if j.get("employment_type") not in (None, "full-time"): continue
+                L = j.get("location") or {}; w = j.get("workplace_type") or ""; n = [int(x.replace(",", "")) for x in re.findall(r"\d{2,3},\d{3}", str(j.get("salary") or ""))]; co = j.get("company") or {}
+                put(dict(row("sj", co.get("name"), j.get("title"), (j.get("url") or "").split("?")[0], j.get("published_at") or "", ", ".join(x for x in (L.get("city"), L.get("state"), L.get("country_code")) if x), w == "remote", w.capitalize(), money(n[0], n[-1]) if n else "", ""),
+                         site=(co.get("website_url") or ""), own_day=str(j.get("published_at") or "")[11:19] == "00:00:00"))   # published_at at midnight = the employer's own day; any other time = the minute startup.jobs read it (Y Combinator startups mostly): no posting day
+            cur = d.get("next_cursor")
+            if not (d.get("has_more") and cur): break
+def fd(c, put):
+    for q in ([dict(query=x) for x in LEAD + IC] if os.environ.get("OI_PHR") else [] if os.environ.get("OI_MORE") else [dict(category=a, level=l) for a in ("engineering", "product", "data", "devops") for l in ("senior", "lead", "executive")]):
+        for p in range(1, max(PAGES, 4) + 1):
+            d = c.search(country="United States", posted_after_days=max(1, int(DAYS)), limit=25, page=p, **q)
+            for j in d.get("jobs") or []:
+                y = j.get("salary") or {}; k = 2080 if y.get("period") == "hour" else 1; w = j.get("work_arrangement") or ""; L = "; ".join(", ".join(x for x in (l.get("city"), l.get("state"), l.get("country")) if x) for l in j.get("locations") or [])
+                put(row("fd", j.get("company"), j.get("title"), j.get("url") or "", j.get("posted_at") or "", L, w == "remote", w.capitalize(), money((y.get("lower") or 0) * k, (y.get("upper") or 0) * k), ""))
+            if not d.get("has_more"): break
 def one(s):
     out = {}; host = URL[s].split("/")[2]; why = "ok"; c = None
     if time.time() < float((json.load(open(BLK)).get(host) or {}).get("until", 0) or 0): return s, out, "paused", 0
     def put(x):
         h = x["url"].split("/")[2] if x["url"].count("/") > 2 else ""
-        if h != "jobs.lever.co" and N.never(h): return   # a site whose terms or refusal keep my own readers out stays out here too: no detour (Lever's own API is open)
+        if h != "jobs.lever.co" and s not in ("sj", "fd") and N.never(h): return   # a site whose terms or refusal keep my own readers out stays out here too: no detour (Lever's own API is open)
         if x["url"] and x["title"] and x["ts"] > time.time() - (DAYS + 1) * 86400: out.setdefault(x["url"], x)
         if len(out) % 50 == 0: json.dump(list(out.values()), open(OUTD + f"oi_{tag}_{s}_part.json", "w"))
     try: c = Client(URL[s]); globals()[s](c, put)

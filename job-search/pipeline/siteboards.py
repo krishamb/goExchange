@@ -5,7 +5,8 @@ job boards they link to or embed: [{"name","web",...}] -> [{"name","web","found"
 own site when its home page (often drawn by a script) shows no link. Resumes: companies already in <out.json> are skipped."""
 import sys, json, re, os, time, html, threading, urllib.request, urllib.error, urllib.robotparser, concurrent.futures as cf
 from urllib.parse import urljoin, urlsplit, unquote
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import never_hosts as N
+UA = "Mozilla/5.0 (X11; Linux x86_64) Claude-User"
 PAT = [("ashby", r"(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com/posting-api/job-board)/([\w.%-]+)"), ("lever", r"(?:jobs(?:\.eu)?\.lever\.co|api(?:\.eu)?\.lever\.co/v0/postings)/([\w.%-]+)"),
        ("greenhouse", r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?!embed)([\w-]+)"), ("greenhouse", r"greenhouse\.io/embed/job_(?:board|app)(?:/js)?\?(?:[^\"'\s]*?&(?:amp;)?)?for=([\w-]+)"),
        ("greenhouse", r"boards-api\.greenhouse\.io/v1/boards/([\w-]+)"), ("workable", r"apply\.workable\.com/(?!api)([\w-]+)"), ("rippling", r"ats\.rippling\.com/(?:[a-z]{2}(?:-[A-Z]{2})?/)?([\w-]+)"),
@@ -16,6 +17,7 @@ PAT = [("ashby", r"(?:jobs\.ashbyhq\.com|api\.ashbyhq\.com/posting-api/job-board
 SKIP = {"embed", "js", "api", "www", "app", "static", "assets", "careers", "jobs", "support", "help", "status", "images", "cdn", "marketing", "v1", "widget", "blog", "docs", "en", "resources", "info", "go", "hire"}
 LINK = re.compile(r"""<a\b[^>]*href=["']([^"'#]+)["'][^>]*>(.*?)</a>""", re.I | re.S)
 def get(u, t=14):
+    if N.swept(urlsplit(u).netloc.lower().split(":")[0]): raise ValueError("terms forbid scripted reading or the site refuses it")   # 2026-12-31: checked at every address, also after a careers link leads elsewhere
     q = urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
     end, buf = time.time() + 25, b""
     with urllib.request.urlopen(q, timeout=t) as r:

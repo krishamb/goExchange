@@ -26,6 +26,7 @@ FIXED.update({"remote100k.com": "terms forbid data mining, robots and similar to
 FIXED.update({"dynamitejobs.com": "refuses or closes scripts", "ethglobal.com": "refuses or closes scripts", "www.producthunt.com": "refuses or closes scripts", "www.vpjobs.com": "refuses or closes scripts", "www.fintechjobs.com": "refuses (403)", "scalajobs.com": "refuses (429)",
               "www.f6s.com": "robots.txt closes it", "www.techfetch.com": "robots.txt closes it", "jobs.prudential.com": "answers scripts with an Imperva human check", "jobs.pgim.com": "answers scripts with an Imperva human check"})   # seen 2026-12-31
 # Dice and ZipRecruiter: their websites stay closed. Open are only the interfaces they publish for AI assistants, mcp.dice.com/mcp and api.ziprecruiter.com/mcp, under their own rules (mcpjobs.py; RULES.md, 2026-12-31).
+# startup.jobs: the same: the website refuses scripts and stays closed; api.startup.jobs/mcp is what it publishes for AI assistants (openidx.py, source sj); 4dayweek.io/api/mcp likewise (source fd).
 FIXED.update({"jobs.njtransit.com": "refuses (403, Cloudflare check)", "bambusdev.my.site.com": "asks for a reCAPTCHA"})   # seen 2026-12-31
 FIXED.update({"rwajobs.org": "republishes the feed of web3.career, which refuses robots (403)"})   # read 2026-12-30
 FIXED.update({"icrunchdata.com": "robots.txt closes everything", "techjobsforgood.com": "its terms could not be read", "pompcryptojobs.com": "refuses (403)", "jobs.beincrypto.com": "refuses (403)"})   # read 2026-12-30

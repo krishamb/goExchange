@@ -3053,3 +3053,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   Postings that live on a site of the never list (Y Combinator, Built In, Rippling ...) are dropped here too: an index is no detour into a site whose terms keep my readers out.
   Dates: newopenjob.com, Resume Booster, Destava ("first seen") and Rezifi carry the employer's day; RemoShift's day is its own import day (two roles "of this week" were from September and October). Settle the true day before applying.
   Workday tenants use odd legal names ("SFDC", "Sam's", "1 DexCom"): link them in the private alias file, otherwise the company limit does not see them.
+- 2026-12-31 ~13:00Z **startup.jobs through its own interface for AI assistants** (`https://api.startup.jobs/mcp`, "Free, no account needed", last 14 days, words matched against titles, country and day filters, 50 a page): ninth source of openidx.py (`sj`),
+  part of the daily `oi` lane. The website itself refuses scripts and stays closed. Its first run showed 949 US startup postings of the week and about 20 employers no other source had. **Days:** `published_at` at exactly 00:00 is the employer's own day; any
+  other time is the minute startup.jobs read the posting (most of those are Y Combinator startups that hire only through YC's site): no posting day, so by the 7-day rule they stay off the lists unless the applicant asks for undated startups.
+  The rows carry the company's website: `siteboards.py` (now with never_hosts.swept at every address and an honest agent name) turns unknown companies into followed boards.
+- 2026-12-31 **Special hyphens in questions:** "non‑compete" typed with U+2011 passed every rule and a general consent rule ticked "Yes" on "do you have agreements that restrict you". Fixed in tools/apply.py `_PLAIN` (all form bots) and
+  ashby_fill/core.js `plain()` (filler 2026.12.31.2). Forms filled before that date may hold a wrong "Yes" there; the right answer is No.
+- 2026-12-31 Workday bot: hearings about a professional license -> No (none held); pay asked as a menu of ranges -> the range inside the posted pay.
+
+- 2026-12-31 ~13:15Z: tenth index for assistants: 4dayweek.io/api/mcp (source `fd` in openidx.py). Its robots.txt opens exactly that address and
+  closes the other /api/ paths; the website itself stays unread. 15 searches a day (category x level, United States). Its "posted_at" is the day it
+  first saw a job, not the employer's day (a role of Nov 12 came as Dec 29; an old, re-listed one too): never announce a role from there without the
+  employer's own day. app.vcbacked.co/api/mcp needs a paid key: not used.
