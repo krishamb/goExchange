@@ -3119,3 +3119,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-31 20:57Z when Workday has refused the look-up of a posting, that same posting is not read through an open job index instead (the permission
   check denied it as unauthorized access). Wait for the pause to end; the application bot reads the posting's day and pay itself and stops when the listed pay is
   under the line for that title.
+- 2026-12-31 21:26Z: a single page is opened by hand only with `python3 ../tools/getpage.py <address> <file> [sweep]` (from pipeline/). It
+  checks the do-not-read list, the host's robots.txt and the pauses before the one request, and pauses the host for an hour
+  after a refusal. Reason: at 21:25Z one page of Jobgether, a listed site, was opened with a bare curl (it answered 403, nothing
+  was read, not repeated). Agents use the same helper.

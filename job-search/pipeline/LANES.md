@@ -62,3 +62,4 @@ roles a lane finds go to the bot; Ashby / Lever roles go to the one-click file; 
   submission needs the applicant's Workday file, so those rows are apply_myself until it is provided).
 - agentcos (one-off, 2026-12-03): the applicant's list of 35 AI-agent companies; find each employer's own ATS board
   (boards.json first, then slug probes), list every open role, screen, route by ATS.
+- One page by hand: `python3 ../tools/getpage.py <address> <file> [sweep]` from pipeline/, never a bare curl (it checks the do-not-read list, robots.txt and the pauses first).
