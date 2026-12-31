@@ -2020,6 +2020,12 @@ FRONT_MC=[
 ]
 FRONT_CHOICE=[
  (_Q_MOVEOUT, ["__ASK__"]),
+ # 2026-12-31: working conditions beyond a normal week, unpaid trials and recording an interview are the applicant's to decide (a six-day week and "996" got a Yes)
+ (r"\b(?:6|six|7|seven)[- ]days?\b.{0,30}\b(?:week|in[- ]person|on-?site|office)\b|\b9-?9-?6\b|\b[5-9]\d ?(?:\+|(?:-|\u2013|to) ?\d\d)? ?hours?\b.{0,20}\bweek|\bunpaid (?:\w+ )?trial|^(?:will|do|would|may|can|did) you (?:\w+ ){0,2}(?:record|transcribe)\b.{0,60}\binterviews?\b", ["__ASK__"]),
+ (r"\b(?:work[- ]?trials?|trial (?:week|day|project|work))\b|^(?:are|would|will|can) you\b.{0,40}\btake-?home\b", ["Yes","yes"]),
+ (r"\bworked\b.{0,40}\b(?:compan(?:y|ies)|start-?ups?|organi[sz]ations?|teams?)\b.{0,30}\b(?:(?:fewer|less|smaller) than|under|below|more than|over|at least|larger than) ?\d", ["Yes","yes"]),   # founding teams of 15+ up to global banks
+ (r"\b(?:keep|retain|hold|store)\b.{0,30}\b(?:application|resume|cv|profile|details|information|data)\b.{0,20}\bon file\b", ["Yes","yes"]),
+ (r"^(?:do|are) you\b.{0,30}\b(?:write (?:\w+ )?code|writing (?:\w+ )?code|coding|code (?:daily|every day|regularly)|hands[- ]on (?:with (?:the )?(?:code\w*|coding|programming|engineering|development)|technically)|still hands[- ]on)\b.{0,60}$", ["Yes","yes"]),
  (r"^are you (?:\w+ )?available (?:for|to)\b.{0,50}\b(?:interviews?|calls?|chat|conversation|meeting|meet|speak|talk|connect|phone screen)\b|^are you (?:\w+ )?available (?:to work |for )?(?:a )?full[- ]?time\b(?!.*\bpart[- ]time)", ["Yes","yes"]),
  (_Q_SOCIAL, ["LinkedIn","Linkedin","LinkedIn Jobs","LinkedIn Job Posting","LinkedIn.com"]),
  (_Q_SCHOOL, ["University of Madras","Madras University","Other","Other - Not Listed","Other (not listed)","Not Listed","School Not Listed","Other University","Other School"]),
