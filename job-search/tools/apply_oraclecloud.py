@@ -248,6 +248,7 @@ FIELDS_JS = r"""()=>{
 ROW = lambda i: f'[data-orc="{i}"]'
 
 async def fill_text(page, loc, val):
+    if re.search(r"__[A-Z]{3,}__", str(val)): return False   # an internal token of the rules is never typed into a form (2026-12-31)
     try:
         await loc.scroll_into_view_if_needed(timeout=3000)
         await loc.click(timeout=3000)
@@ -383,7 +384,7 @@ async def answer_field(page, job, f):
     if kind in ("readonly",): return keep(cur) if cur else ""
     # AI-use / "I personally completed this application" certifications: always the applicant's (never ticked or typed)
     _has_ov = any(k and k.lower() in q.lower() for k in (job.item.get("answers") or {}))
-    if (AI_CERT.search(q) and not AI_CONSENT.search(q)) or AI_CERT_STRONG.search(q) or (EMPLOYER_REL.search(q) and not _has_ov):   # employer-relationship questions: the applicant's own answer (queue override) is used when given
+    if (AI_CERT.search(q) and not AI_CONSENT.search(q)) or AI_CERT_STRONG.search(q) or ((EMPLOYER_REL.search(q) or (kind in ("text", "textarea") and re.search(G["_Q_OTHERS"], q, re.I))) and not _has_ov):   # employer-relationship questions: the applicant's own answer (queue override) is used when given
         job.report.setdefault("left_for_applicant", []).append(key[:200])
         if cur:   # a value from an earlier run or the site's draft: never vouched for by the filler
             job.miss(f, why=f"left for the applicant; the form already shows {cur[:80]!r} (from a draft or earlier run): check it")
@@ -631,6 +632,8 @@ async def answer_field(page, job, f):
         if kind == "date": return keep(cur) if cur else None
         numeric = bool(re.match(r"number\||[^|]*\|(numeric|decimal)\|", f.get("itype") or "")) or bool(re.search(r"numeric|number only|numbers only|digits only|whole number", q, re.I))
         v = text_for(label) or (text_for(q) if q != label else None)
+        if v == "__ASK__":   # the applicant's own answer; the marker itself is never typed (2026-12-31)
+            job.report.setdefault("left_for_applicant", []).append(key[:200]); return keep(cur) if cur else None
         if v is None:
             c = choice_for(label) or choice_for(q)
             if c and c != ["__ASK__"] and isinstance(c[0], str) and re.fullmatch(r"(yes|no|none|n/a)", c[0].strip(), re.I): v = c[0]

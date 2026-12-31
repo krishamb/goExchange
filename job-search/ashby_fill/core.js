@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.16';
+const VERSION = '2026-12-31.17';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -655,8 +655,9 @@ async function answerText(e, q, input, rep) {
   const cur = input.value || '';
   let v = null;
   const nm = input.name || '';
+  const others = ruleFor(q, 'text') === '__ASK__';   // "your reference's email": an e-mail box, but not the applicant's
   if (path === '_systemfield_name' || (SITE === 'lever' && nm === 'name')) v = P.name;
-  else if (path === '_systemfield_email' || input.type === 'email' || (SITE === 'lever' && nm === 'email')) v = P.email;
+  else if (path === '_systemfield_email' || (input.type === 'email' && !others) || (SITE === 'lever' && nm === 'email')) v = P.email;
   else if (SITE === 'lever' && nm === 'phone') v = P.phone;
   else if (SITE === 'lever' && nm === 'org') v = P.org;
   else if (SITE === 'lever' && /^urls\[linked/i.test(nm)) v = P.linkedin;

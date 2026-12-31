@@ -661,6 +661,8 @@ def decide(job, f):
     # ---- a per-item "answers" override from the queue file ({"label substring": answer}): the applicant's own answer
     # (never used for the human checks, AI-use certifications and e-signatures above)
     ov = next((v for k, v in (job.item.get("answers") or {}).items() if k and k.lower() in q.lower()), None)
+    if ov is None and kind not in ("checkbox", "radio", "select", "mselect") and re.search(G["_Q_OTHERS"], q, re.I):   # a reference, a manager, an emergency contact: until 2026-12-31 the applicant's own number went in
+        return {"act": "leave", "why": "contact details of another person: not on file"} if f.get("req") else {"act": "skip"}
     if ov is None and EMPLOYER_REL.search(q):
         return {"act": "leave", "why": "about your current work's business with the hiring company: only you know it (an \"answers\" override can give it)"}
     if ov is not None:
@@ -791,6 +793,7 @@ def decide(job, f):
     if kind in ("text", "textarea", "number"):
         numeric = kind == "number" or bool(re.search(r"numeric|number only|numbers only|digits only|whole number", q, re.I))
         v = text_for(label, q) or (text_for(q, q) if q != label else None)
+        if v == "__ASK__": return {"act": "keep"} if cur else ({"act": "leave", "why": "the rules leave this to you"} if f.get("req") else {"act": "skip"})   # the marker itself is never an answer (2026-12-31)
         if isinstance(v, str) and "\x00" in v:   # apply.py's 'why us' sentinel: a company-specific essay the bot never writes
             return {"act": "leave", "why": "an essay / 'why this company' question: the applicant's own words (never written by the bot)"} if f.get("req") else {"act": "skip"}
         if v is None:
@@ -810,6 +813,7 @@ def decide(job, f):
 
 async def fill_text(page, loc, val):
     """fill() only (never typing, never Enter: Enter in an input could send the form)."""
+    if re.search(r"__[A-Z]{3,}__", str(val)): return False   # an internal token of the rules is never typed into a form (2026-12-31)
     try:
         await loc.scroll_into_view_if_needed(timeout=3000)
         await loc.fill("")

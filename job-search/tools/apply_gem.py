@@ -55,6 +55,7 @@ def kind_of(u, q):
     return "text"
 
 async def set_text(page, i, v):
+    if re.search(r"__[A-Z]{3,}__", str(v)): return ""   # an internal token of the rules is never typed into a form (2026-12-31)
     e = page.locator(f'[data-gx="{i}"]').first; await e.scroll_into_view_if_needed(timeout=5000); await e.fill(v); await page.wait_for_timeout(random.uniform(150, 400)); return await e.input_value()
 
 async def combo(page, i, want=None):

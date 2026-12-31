@@ -1849,7 +1849,7 @@ _Q_PREVN=_NOPREV+r".*\b(?:previous|prior|former|past|last (?:two|three|2|3)) (?:
 # contact details of somebody else (a reference, a supervisor, an earlier employer, a school) are never the applicant's own: phone and e-mail were filled in there until 2026-12-31
 _OTHERS=r"(?:references?|referees?|supervisors?|managers?|emergency contacts?|recruiters?|spouses?|parents?|guardians?|relatives?|schools?|universit(?:y|ies)|colleges?|employers?|compan(?:y|ies)|agenc(?:y|ies)|colleagues?|referrers?|referrals?|hr)"
 _CONT=r"(?:e-?mails?|phones?|telephones?|mobiles?|cell|numbers?|address(?:es)?|contact (?:info\w*|details?))"
-_Q_OTHERS=r"^(?=.{0,90}$).*(?:\b"+_OTHERS+r"(?:['\u2019]s|s?['\u2019])? (?:contact )?(?:work |mobile |cell |direct |business )?"+_CONT+r"\b|\b(?:e-?mail|phone|telephone|mobile|contact|address)(?: numbers?| address(?:es)?| info\w*| details?)? (?:of|for) (?:your |the |a |an |this |last |previous |prior |former )*(?:\w+ )?"+_OTHERS+r"\b)"
+_Q_OTHERS=r"^(?=.{0,90}$).*(?:\b"+_OTHERS+r"(?:['\u2019]s|s?['\u2019])?(?: ?(?:#|no\.? ?|number )?\d{1,2})?(?: ?[-\u2013:,|])? (?:contact )?(?:work |mobile |cell |direct |business )?"+_CONT+r"\b|\b(?:e-?mail|phone|telephone|mobile|contact|address)(?: numbers?| address(?:es)?| info\w*| details?)? (?:of|for) (?:your |the |a |an |this |last |previous |prior |former )*(?:\w+ )?"+_OTHERS+r"\b)"
 _Q_BOUND=r"^(?!.*\b(?:nda|non-?disclosure|confidential\w*)\b).*(?:\b(?:bound|subject|party|restricted|limited)\b.{0,12}\b(?:by|to)\b.{0,60}\b(?:agreements?|covenants?|obligations?|contracts?|non-?competes?)\b|\bnon-?(?:competes?|solicit\w*)\b|\brestrictive covenants?\b|\b(?:agreements?|obligations?|commitments?|covenants?)\b.{0,40}\b(?:restrict|limit|prevent|prohibit|interfere)\w*\b)"
 _SPOKEN=r"^(?!.*\b(?:programming|coding|software|code|script\w*|tech\w*|develop\w*|engineer\w*|frameworks?|back-?end|query|translat\w*|locali[sz]\w*|models?|nlp)\b)"
 _Q_FOREIGN=_SPOKEN+r".*(?:\bforeign languages?\b|\blanguages?\b.{0,30}\b(?:other than|besides|in addition to) english\b)"
@@ -2319,6 +2319,7 @@ async def is_required(h):
     return await h.evaluate("(el)=>el.required||el.getAttribute('aria-required')==='true'||/\\*|✱|required/i.test((el.closest('label,fieldset,div')||{}).innerText||'')")
 PAY_TEXT_JS="""()=>{const b=document.body.cloneNode(true); b.querySelectorAll('form,select,fieldset,textarea,script,style,[role="listbox"],[role="radiogroup"]').forEach(x=>x.remove()); return b.textContent.slice(0,80000);}"""
 async def fill_text(page,h,val):
+    if re.search(r"__[A-Z]{3,}__", str(val)): return False   # an internal token of the rules is never typed into a form (2026-12-31)
     try:   # a number-only box takes the leading figure ("$250,000 - $325,000" -> 250000); an answer without one stays out (2026-12-31)
         if (await h.get_attribute("type") or "")=="number" and not re.fullmatch(r"-?\d+(?:\.\d+)?",str(val).strip()):
             m=re.match(r"(?:up to |about |around |over |more than |at least )?\$?\s?(\d{1,3}(?:,\d{3})+|\d+)",str(val).strip(),re.I)
@@ -3479,6 +3480,9 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                     if re.search(r"cover letter",lab,re.I) and cl_text: val=cl_text
                     if ats=="lever" and re.search(r"^location$",name): val=P["location"]
                     if val is None and (await h.get_attribute("placeholder") or ""): val=pick(await h.get_attribute("placeholder"),TEXT_RULES)
+                    if val=="__ASK__":   # the applicant's own answer (hobbies, contact details of other people): named for them, never typed (2026-12-31)
+                        if not (await h.input_value()).strip() and await is_required(h): report["unanswered"].append({"type":"text","label":key[:160],"name":name,"note":"the rules leave this to the applicant"})
+                        continue
                     if val is None and not (await h.input_value()).strip():
                         # applicant: fill every technical question, optional ones included (never a link field or an "if yes" follow-up that is optional)
                         _req=await is_required(h)

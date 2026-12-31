@@ -3127,3 +3127,15 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   the day its number was given out. These sites refresh the date on the page: two San Jose / San Francisco roles dated
   December 26 and 27 carried numbers from about October 30. Batch reasons such as "place, level, field ... don't fit" must
   name the real one, so that a second look does not start from nothing.
+- 2026-12-31 21:43Z (filler .16 / .17 and all bots): **a text rule with the value "__ASK__" was typed into the box as text.** Such rules came in
+  with filler .9 to .15 (17:42Z to 21:38Z the same day; hobbies, favourites, contact details of other people, follow-ups about
+  earlier applications). 251 saved bot forms hold no marker and nobody else's contact field with the applicant's data; of 1,501
+  real Lever questions on file one would have been hit. Now: the box stays empty, the question is named for the applicant, and no
+  function that types text accepts a token of the form __WORD__ (filler: core.js, generic.js, wellfound.js; every bot's
+  fill_text). Contact details of another person win over every shortcut for the applicant's own phone and e-mail ("Reference 1
+  phone number" included). **A new answer rule is finished only when a mock form in the browser shows what lands in the box**, not
+  when the rule table gives the right value.
+- 2026-12-31 21:43Z: forms built from web components (SmartRecruiters spl-*, ADP sdf-*): the filler now reads the question from the
+  component around the control or the text beside it (mock_spl.py in the scratchpad: 4 of 12 questions answered before, 12 of 12 now),
+  keeps one-per-component radios together and never touches a search box inside a page header. The place from the Apply Myself
+  list reaches the form page, so "three days in San Mateo" is answered.

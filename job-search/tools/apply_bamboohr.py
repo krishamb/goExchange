@@ -742,6 +742,8 @@ def decide(job, f):
     # ---- a per-item "answers" override from the queue file ({"label substring": answer}): the applicant's own answer
     # (never used for the human checks and AI-use certifications above)
     ov = next((v for k, v in (job.item.get("answers") or {}).items() if k and k.lower() in q.lower()), None)
+    if ov is None and kind not in ("checkbox", "radio", "select", "mselect") and re.search(G["_Q_OTHERS"], q, re.I):   # a reference, a manager, an emergency contact: until 2026-12-31 the applicant's own number went in
+        return {"act": "leave", "why": "contact details of another person: not on file"} if f.get("req") else {"act": "skip"}
     if ov is None and EMPLOYER_REL.search(q):
         return {"act": "leave", "why": "about your current work's business with the hiring company: only you know it (an \"answers\" override can give it)"}
     if ov is not None:
@@ -863,6 +865,7 @@ def decide(job, f):
     if kind in ("text", "textarea", "number", "tel"):
         numeric = kind == "number" or bool(re.search(r"numeric|number only|numbers only|digits only|whole number", q, re.I))
         v = text_for(label, q) or (text_for(q, q) if q != label else None)
+        if v == "__ASK__": return {"act": "keep"} if cur else ({"act": "leave", "why": "the rules leave this to you"} if f.get("req") else {"act": "skip"})   # the marker itself is never an answer (2026-12-31)
         if v is None:
             c = choice_for(label, q) or (choice_for(q, q) if q != label else None)
             if c and c != ["__ASK__"] and isinstance(c[0], str) and re.fullmatch(r"(yes|no|none|n/a)", c[0].strip(), re.I): v = c[0]
@@ -883,6 +886,7 @@ def form_loc(page, css):
 
 async def fill_text(page, loc, val):
     """fill() only (never typing, never Enter: Enter in an input sends the form)."""
+    if re.search(r"__[A-Z]{3,}__", str(val)): return False   # an internal token of the rules is never typed into a form (2026-12-31)
     try:
         await loc.scroll_into_view_if_needed(timeout=3000)
         await loc.fill("")

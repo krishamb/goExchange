@@ -206,6 +206,7 @@ async def click_button(page, auto_id=None, name=None, timeout=8000):
             try: await loc.first.dispatch_event("click"); return True
             except Exception: return False
 async def fill(page, loc, val):
+    if re.search(r"__[A-Z]{3,}__", str(val)): return False   # an internal token of the rules is never typed into a form (2026-12-31)
     try:
         await loc.scroll_into_view_if_needed(timeout=3000); await loc.click(timeout=3000)
         await loc.fill(""); await loc.type(val, delay=15); await loc.press("Tab"); return True
@@ -1057,6 +1058,8 @@ async def fill_field(page, job, f):
         return None
     if kind in ("text", "textarea"):
         v = text_for(key)
+        if v == "__ASK__":   # the applicant's own answer; the marker itself is never typed (2026-12-31)
+            job.report.setdefault("left_for_applicant", []).append(key[:200]); return keep(cur) if cur else None
         if re.search(r"twitter|facebook|instagram|tiktok|\bx\.com\b|^x( profile| account| url)?\b", low) or re.search(r"twitter|facebook", fid, re.I):
             # URL-only social fields: never 'N/A' (Workday rejects it as an invalid URL); leave empty, and clear a non-URL value
             if cur and not re.match(r"https?://", cur): await fill(page, box.locator("textarea, input").first, ""); job.report.setdefault("cleared", []).append(key[:120])
