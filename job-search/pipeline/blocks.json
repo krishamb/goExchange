@@ -6,7 +6,7 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798664290.186902
+  "at_ts": 1798677752.9793766
  },
  "myworkdayjobs.com": {
   "until": 1798661017.9919097,
@@ -67,16 +67,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798674235.4826427,
+  "until": 1798678671.7305074,
   "code": 429,
-  "at": "2026-12-30T23:38:52Z",
+  "at": "2026-12-31T00:47:51Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 9da4589c267404097dbc8c9fb9625a7e.cloudfront.net (CloudFront)",
+   "via": "1.1 d34197793a8ae5292373777ba90b2ece.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 356 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 0 boards this round, next try after 10 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5685,6 +5685,18 @@
   "until": 1798664351.3524582,
   "code": 429,
   "at": "2026-12-30T19:59:11Z",
+  "note": "sites.py"
+ },
+ "jobs.taylor.com": {
+  "until": 1798677611.4509337,
+  "code": 403,
+  "at": "2026-12-30T23:40:11Z",
+  "note": "sites.py"
+ },
+ "jobs.taskus.com": {
+  "until": 1798677611.5795262,
+  "code": 403,
+  "at": "2026-12-30T23:40:11Z",
   "note": "sites.py"
  }
 }

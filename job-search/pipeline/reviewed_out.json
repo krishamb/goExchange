@@ -16612,8 +16612,8 @@
  "https://jobs.smartrecruiters.com/AECOM2/744000169260199-underground-transmission-engineer-u-s-remote": {
   "company": "AECOM",
   "title": "Underground Transmission Engineer - U.S. Remote",
-  "why": "looked at 2026-12-30: place, level, field or requirements don't fit",
-  "at": "2026-12-30T14:23:24Z"
+  "why": "power transmission engineering",
+  "at": "2026-12-31T00:20:45Z"
  },
  "https://www.kariaa.com/jobs/director-enterprise-apps-and-data-management-6d33c20d-ec99-5326-827b-b7131e84d627": {
   "company": "cbh",
@@ -17886,5 +17886,65 @@
   "title": "Head of Product, Industry Solutions (Magnus)",
   "why": "10+ years of product management with a team of product managers and supply-chain knowledge: neither on file",
   "at": "2026-12-30T23:35:45Z"
+ },
+ "https://jobs.ashbyhq.com/inco/a80babeb-d5d9-4c55-b8ed-7e3bbffe5948": {
+  "company": "inco",
+  "title": "Member of Technical Staff, IT & Security",
+  "why": "corporate IT and security",
+  "at": "2026-12-31T00:02:52Z"
+ },
+ "https://zendrop.bamboohr.com/careers/54": {
+  "company": "Zendrop",
+  "title": "Product Manager",
+  "why": "growth and funnel product work, 3+ years asked, no pay stated; strong preference for West Palm Beach",
+  "at": "2026-12-31T00:20:45Z"
+ },
+ "https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development": {
+  "company": "Bosch Group",
+  "title": "Director, Autonomous Driving Technology & AI Development",
+  "why": "driver-assistance systems (autonomous driving is out)",
+  "at": "2026-12-31T00:20:45Z"
+ },
+ "https://jobs.smartrecruiters.com/BEUMERGroup1/744000169267388-director-systems-solutions-logistic-systems-material-handling-": {
+  "company": "BEUMER Group",
+  "title": "Director, Systems & Solutions, Logistic Systems  (Material Handling)",
+  "why": "material handling",
+  "at": "2026-12-31T00:20:45Z"
+ },
+ "https://jobs.smartrecruiters.com/AECOM2/744000169259558-sr-transmission-engineer-u-s-remote": {
+  "company": "AECOM",
+  "title": "Sr. Transmission Engineer - U.S  Remote",
+  "why": "power transmission engineering",
+  "at": "2026-12-31T00:20:45Z"
+ },
+ "https://jobs.gem.com/motion/am9icG9zdDqFXacdNzY9exkIMvrwmCjo": {
+  "company": "Motion",
+  "title": "Senior Site Reliability Engineer",
+  "why": "Azure infrastructure and operations",
+  "at": "2026-12-31T00:21:01Z"
+ },
+ "https://jobs.ashbyhq.com/Moxie/37b4d347-b124-407e-9c4c-1ab75a4d9eb3": {
+  "company": "Moxie",
+  "title": "Staff Product Manager",
+  "why": "10+ years of product management and managing product managers asked",
+  "at": "2026-12-31T00:51:25Z"
+ },
+ "https://jobicy.com/jobs/173568-senior-software-engineer-2": {
+  "company": "Cyware",
+  "title": "Senior Software Engineer",
+  "why": "first posted in 2020 on the employer's own board; the feed re-dates it",
+  "at": "2026-12-31T00:51:25Z"
+ },
+ "https://jobs.ashbyhq.com/pebl/f1ec1660-0449-4f2f-82e7-af443244299d": {
+  "company": "pebl",
+  "title": "AI Architect, Marketing & Growth Transformation",
+  "why": "marketing systems: hands-on Salesforce, account-based marketing and paid-media integrations required",
+  "at": "2026-12-31T00:51:25Z"
+ },
+ "https://jobs.intuit.com/job/mountain-view/vp-technology-ai/27595/103567228288": {
+  "company": "Intuit",
+  "title": "VP, Technology - AI",
+  "why": "posted 2026-11-20; 15+ years of AI/ML systems asked; company limit",
+  "at": "2026-12-31T00:53:16Z"
  }
 }
