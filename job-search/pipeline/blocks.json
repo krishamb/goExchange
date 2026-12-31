@@ -9,9 +9,9 @@
   "at_ts": 1798723081.0298808
  },
  "myworkdayjobs.com": {
-  "until": 1798725825.5638497,
+  "until": 1798729477.8187733,
   "code": 429,
-  "at": "2026-12-31T13:03:45Z",
+  "at": "2026-12-31T14:04:37Z",
   "note": "single look-up"
  },
  "www.linkedin.com": {
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798704014.870669
+  "at_ts": 1798726472.3740482
  },
  "li_last": {
   "t": 1798534246.2874696
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798724218.292014,
+  "until": 1798731751.3397667,
   "code": 429,
-  "at": "2026-12-31T13:31:54Z",
+  "at": "2026-12-31T15:37:30Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 61024cb1b2d83ee4296c4d98c5a90c96.cloudfront.net (CloudFront)",
+   "via": "1.1 4c36a8abe082df3ad5bff039eb4fde9c.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 58 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 22 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1850,9 +1850,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798675360.4909213,
+  "until": 1798728520.4386806,
   "code": 429,
-  "at": "2026-12-30T23:02:40Z"
+  "at": "2026-12-31T13:48:40Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,

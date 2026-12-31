@@ -255,12 +255,11 @@ def rules_value(label, table, q=None):
     before' rule is passed over where it answers a different question ('experience in your current or former jobs
     protecting ...'): the next matching rule answers instead."""
     rules = (G["JOB_CHOICE_RULES"] + CHOICE_RULES) if table == "choice" else (G["JOB_TEXT_RULES"] + TEXT_RULES)
-    l = (label or "").lower(); qq = q or label or ""
-    for pat, val in rules:
-        if re.search(pat, l) or (re.search(r"[A-Z]", pat) and re.search(pat, label)):
-            if EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq): continue
-            return val
-    return None
+    label = (label or "").translate(G["_PLAIN"]); qq = (q or label or "").translate(G["_PLAIN"])   # special hyphens and spaces, as in apply.py (2026-12-31)
+    i = G["best_rule"](label, rules, lambda pat: bool(EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq)))
+    if i < 0: return None
+    val = rules[i][1]
+    return G["JOB_WHY"] or val if isinstance(val, str) and (val == "\x00WHY_US\x00" or val == G["ANS"].get("why_us")) else val
 def choice_for(label, q=None):
     v = rules_value(label, "choice", q)
     if v is None:
@@ -1178,6 +1177,7 @@ async def run_one(br, item):
     job = Job(item); rp = f"{OUT}/{job.tag}_{ATS}_report.json"
     G["JOB_CHOICE_RULES"] = [(COMMUTE_Q.pattern, ["Yes", "yes"] if BAY_RE.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]
     G["JOB_TEXT_RULES"] = []
+    G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     if prior_company_apps:
         try: prior = prior_company_apps(job.tag, item.get("company"))
         except Exception: prior = []

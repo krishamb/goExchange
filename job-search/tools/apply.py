@@ -73,6 +73,18 @@ else:
 first,last=P["name"].split(" ",1)
 # label regex -> value ; order matters
 TEXT_RULES=[
+ # 2026-12-31: former employers of the applicant (dates as in both resumes). "Are you a former ... employee?" got No, and every text version of the question got "No"
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:yahoo))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:yahoo)|(?:yahoo)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Yahoo Finance, April 2022 to August 2023"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:jp ?morgan))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:jp ?morgan)|(?:jp ?morgan)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: JPMorgan Chase, 2014-2016"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:morgan stanley))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:morgan stanley)|(?:morgan stanley)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Morgan Stanley, 2017-2018"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:bloomberg))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:bloomberg)|(?:bloomberg)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Bloomberg LP, 2003-2006"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics)))|(?:\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics)))[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Cadence Design Systems, 2019-2021"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:\bankr\b))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:\bankr\b)|(?:\bankr\b)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Ankr, 2018-2019"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:bank of america|merrill lynch))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:bank of america|merrill lynch)|(?:bank of america|merrill lynch)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Bank of America Merrill Lynch, 2013-2014"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:barclays))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:barclays)|(?:barclays)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Barclays Capital, 2011-2013"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:mantara))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:mantara)|(?:mantara)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Mantara, 2008-2011"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:hold brothers))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:hold brothers)|(?:hold brothers)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Hold Brothers, 2006-2008"),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:motocho))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:motocho)|(?:motocho)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", "Yes: Motocho, 2021-2022"),
   (r"(something|anything|project|tool|app|product|thing) (that )?you(.?ve| have)? (built|made|created|shipped) (with|using) (claude|cursor|copilot|ai\b|an ai|coding agent)", "At Hyperion AI I built our benchmarking and agent-evaluation platform with Claude Code as a daily tool: parallel reviews of the platform's subsystems, generating its test and replay harnesses, debugging, and code analysis, with every AI-written change going through the same evaluation gates and code review as hand-written code. That let a very small team build and keep correct a 121-measure scorecard with 13 comparability checks. I also run open-weight models (Qwen, gpt-oss, Llama) through llama.cpp and vLLM for agent work, and use RAG for research."),
   (r"^(?!.*\b(?:laid[- ]off|lay-?offs?|not (?:been )?renewed|non-?renewal|eliminated)\b).*ever been (dismissed|discharged|terminated|let go|fired|asked (to (resign|leave)|not to return))", "No"),   # applicant 2026-12-30: "were you ever terminated from a job or asked to leave one? No"
   (r"^if (you are |you.?re )?part[- ]time", ""),
@@ -91,7 +103,7 @@ TEXT_RULES=[
   (r"^(?!.*(commut|our offices?|the office|this (location|area|office|region)|san francisco|bay area|silicon valley|california|united states|\bu\.s\.|\busa\b|the us\b|relocat|pacific|america))(do|are) you\b.{0,30}\b(live|living|based|located|reside|residing)\b.{0,14}\b(in|near|within|around|out of)\b", "No. I live in Santa Clara, California, in the San Francisco Bay Area."),
   # ---- 2026-12-28 guard rules from 555 real questions on 90 public Lever forms. First match wins; "" = leave it to the applicant (every program reports it as unanswered)
   (r"snack", "Whatever is on the table: the ideas come from the problem, not the snack. Outside of work I read widely and tinker with open-weight models on my own hardware."),
-  (r"\bfavou?rite\b.{0,40}\b(restaurant|food|dish|meal|cuisine|drink|coffee|place|city|book|movie|film|show|song|band|music|podcast|sports?|team|game|animal|colou?r|holiday|brand|emoji|quote)\b|most exciting thing.{0,40}(read|watched|seen|learned|heard)|what do you notice first|have you ever (bought|purchased)|pick a brand|(one|which) of (our|the) .{0,30}core values?|racial (equity|justice)|anti-racis|(equity|diversity),? (and|&) inclusion|\bdei\b|spirit animal|superpower|guilty pleasure|\bjoke\b|riddle|haiku|\bpoem\b|two truths|desert island|something about (you|yourself) that (is not|isn.?t|we (won.?t|can.?t|wouldn.?t|would not))|(isn.?t|not) (captured|reflected|shown|obvious) (on|in|by) your resume", ""),
+  (r"\bfavou?rite\b.{0,40}\b(restaurant|food|dish|meal|cuisine|drink|coffee|place|city|book|movie|film|show|song|band|music|podcast|sports?|team|game|animal|colou?r|holiday|brand|emoji|quote)\b|most exciting thing.{0,40}(read|watched|seen|learned|heard)|what do you notice first|have you ever (bought|purchased)|pick a brand|(one|which) of (our|the) .{0,30}core values?|racial (equity|justice)|anti-racis|(equity|diversity),? (and|&) inclusion|\bdei\b|spirit animal|\b(?:your|an?|one|any|which|what)\s+(?:(?:biggest|greatest|personal|professional|engineering|hidden|secret|own|real|unique|technical|product|leadership|work)\s+){0,2}super ?powers?\b|guilty pleasure|\bjoke\b|riddle|haiku|\bpoem\b|two truths|desert island|something about (you|yourself) that (is not|isn.?t|we (won.?t|can.?t|wouldn.?t|would not))|(isn.?t|not) (captured|reflected|shown|obvious) (on|in|by) your resume", ""),
   (r"\bhobb(y|ies)\b|fun fact|\bfor fun\b|outside of work|(free|spare) time|personal interests", "Outside of work I read widely and tinker with open-weight models on my own hardware."),
   (r"\bage (range|bracket|group)\b|what is your age|select your age|how old are you", ""),
   (r"employment record|list all (your )?(employment|work|job) (experience|history)", ""),
@@ -285,7 +297,7 @@ TEXT_RULES=[
  (r"preferred mobile phone number for contact|what is your (preferred )?mobile (phone )?number", "({}) {}-{}".format(*[re.sub(r"\D", "", P["phone"])[-10:][i:j] for i, j in ((0, 3), (3, 6), (6, 10))])),   # 10-15 Elevance asks for (xxx) xxx-xxxx in a long label (the short-label phone rule below does not apply)
  (r"best phone number to (contact|reach) you", P["phone"]),   # Kohl's 2026-10-29 long phone label (the short-label phone rule below does not apply)
  (r"preferred name", first),(r"^(?=.{0,70}$).*e-?mail", P["email"]),(r"^(?=.{0,70}$).*(phone(?!tic)|mobile|contact number)|^tel\b|^telephone", P["phone"]),   # 10-14: short field labels only (Alt's long essay question mentions the "mobile app")
- (r"zip|postal|post ?code", P.get("zip","")),
+ (r"\bzip\b|zip.?code|postal|post ?code", P.get("zip","")),
  (r"(what|which) (types?|kinds?) of (roles?|positions?|jobs?) (are|would) you (be )?interested in|roles? (are you|you are) (most )?interested in", "Engineering leadership and senior technical roles in AI/ML: CTO, VP / Head / Director of Engineering or AI, Engineering Manager for AI teams, and Principal / Staff / Distinguished Engineer or AI Architect roles building LLM, data-platform and distributed systems."),
  (r"(list|describe|what are) your (relevant )?(technical )?skills( and competencies)?|relevant technical skills|technical competencies", "AI/ML and LLM systems (RAG, agentic workflows, evaluation, inference optimization); Python, Go, Rust and C++; distributed and low-latency streaming systems (Kafka); cloud and infrastructure (AWS, Kubernetes, Terraform); data platforms (Spark, PostgreSQL, vector databases); and leading engineering organizations as CTO and co-founder of Hyperion AI and at Yahoo (75+ engineers) and JPMorgan (50+ engineers)."),
  (r"country( of residence| you (live|reside) in)?$|^country\b|which country|country of residence", "United States"),
@@ -416,7 +428,7 @@ TEXT_RULES=[
  (r"authori[sz]ed to (lawfully )?work in the (united states|us|u\.s\.)|work authori[sz]ation status", "Yes. I am a US citizen and need no sponsorship."),
  (r"^middle (name|initial)|middle name", "N/A"),
  (r"(served|serve|service|served in|been in) (in )?(the )?(military|armed forces|u\.?s\.? military)|military (service|experience|background)", "No, I have not served in the military."),
- (r"snack|favou?rite (food|coffee|drink|song|movie|book|meal)|fun fact|hobby|hobbies|for fun|outside of work|guilty pleasure|spirit animal|superpower", "Whatever is on the table: the ideas come from the problem, not the snack. Outside of work I read widely and tinker with open-weight models on my own hardware."),
+ (r"snack|favou?rite (food|coffee|drink|song|movie|book|meal)|fun fact|hobby|hobbies|for fun|outside of work|guilty pleasure|spirit animal|(?:your|an?|one|any|which|what)\s+(?:\w+\s+)?super ?powers?\b", "Whatever is on the table: the ideas come from the problem, not the snack. Outside of work I read widely and tinker with open-weight models on my own hardware."),
  (r"able to travel|willing to travel|travel (for|requirements?|expectations?)|percentage of travel|% travel|days of travel|involve .{0,40}travel|travel (each|per|a) (month|week|quarter)|comfortable with .{0,20}travel", "Yes, I am comfortable with that and can travel as needed for the role."),
  (r"timeline for (starting|a new)|when (can|could|would) you (be able to )?(start|join)|how soon (can|could) you", "I can start right away - within two weeks of an offer at most."),
  (r"located near our offices?|(relocate|willing to relocate) or commute|able to commute|commut(e|ing) to (our|the) office", "Yes. I am based in Santa Clara, CA (SF Bay Area) and can commute to the office; open to relocating for the right role."),
@@ -468,6 +480,10 @@ TEXT_RULES=[
 ]
 NO_EXP_DOMAIN=re.compile(r"(years?|how long).{0,90}\b(ai|a\.i\.|ai/ml|ml|machine learning|llms?|large language models?|genai|gen ai|generative( ai)?|agentic|ai agents?|agents|rag|retrieval[- ]augmented|deep learning|nlp|mlops|llmops|model (training|serving|deployment)|prompt engineering)\b|years? of (professional )?experience (do you have )?(working )?in (the )?(diagnostic|medical device|pharma|pharmaceutical|biotech|life sciences?|clinical|healthcare|health care|hospital)|(diagnostic|medical device|pharma|pharmaceutical|biotech|life sciences?|clinical|hospital) industry experience",re.I)   # industries with no years on the applicant's record: never the highest band
 CHOICE_RULES=[
+ # 2026-12-31: former employers of the applicant: Yes to "have you ever ..." and "are you a former ... employee", No to "are you currently employed by ..."
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion)|(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", ["Former employee","Former Employee","Former","Yes, former employee","Yes - former employee","I am a former employee","Previously employed","Past employee","Yes","yes"]),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion))[\s\S]*\b(?:currently|presently|current|present)\b[\s\S]*\b(?:work(?:ing)?|employed|employee)\b", ["No","no"]),
+ (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*goldman)(?=[\s\S]*\b(?:contractor|consultant|contingent|any capacity|non-?employee)\b)(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b", ["Yes","yes"]),   # a client through Compunnel Consulting Group, 1999-2000
   (r"^(?=.*\b(do|have|are|did) you\b)(?=.*(\bhvac\b|\bboilers?\b|\bchillers?\b|central plant|mechanical (engineering|construction|systems?|contract)|construction (management|projects?)|commercial (and/or|and|or) industrial projects|utility modernization|energy efficiency|civil engineering|\bplumbing\b|\bweld(ing|er)\b|\bnursing\b|patient care|\bclassroom\b|teaching experience|(sales|selling) (experience|roles?|cycles?|quota|career)|\bexecuting .{0,20}\bsales\b|experience (in|with) (\w+ )?(sales|selling)\b|carr(y|ied|ying) a quota|(acquiring|growing) (and growing )?clients|sold into|paid media|marketing campaigns?|event planning|\bhospitality\b|real estate (industry|experience)|fundrais\w*|\bwarehouse\b|\bforklift\b|\bculinary\b))", "__ASK__"),   # another profession: never a blanket Yes
   (r"micro-?front-?ends?|module federation|single-spa", "__ASK__"),   # not in either resume, and every "Yes" option names a tool
   (r"^(?!.*\b(ca|california)\b)(?:will|do|are|can|could|would) you\b.{0,60}\b(living|live|reside|residing|located|based) in (one of |any of )?the (above|following|listed)|^(?!.*\b(ca|california)\b)(?:will|do|are|can|could|would) you\b.{0,60}\b(one|any) of the (above|above[- ]listed|listed|following)( listed)? (states|locations|countries|cities)", "__ASK__"),   # the list is in another question or in the page's text
@@ -1952,16 +1968,64 @@ JOB_CHOICE_RULES=[]; JOB_TEXT_RULES=[]   # set per application in run_one (e.g. 
 def pick(label,rules):
     # 2026-12-31: a form wrote "non\u2011compete" with the non-breaking hyphen; no rule knew it and a general consent rule answered Yes to "do you have agreements that restrict you". Every
     # special hyphen counts as "-" and every special space as " ", and invisible characters are dropped, before the rules look at a question.
-    label=(label or "").translate(_PLAIN); l=label.lower()
+    label=(label or "").translate(_PLAIN)
     if rules is CHOICE_RULES: rules=JOB_CHOICE_RULES+rules
     elif rules is TEXT_RULES: rules=JOB_TEXT_RULES+rules
-    for pat,val in rules:
-        # lowercase alternatives match the lowercased label; CAPITALISED acronyms (EAR, ITAR, EST, FINRA) match only where the
-        # original label has them in capitals, so 'EAR' never matches 'hear' / 'year' / 'learn'
-        if re.search(pat,l) or (re.search(r"[A-Z]",pat) and re.search(pat,label)):
-            if isinstance(val,str) and (val=="\x00WHY_US\x00" or (ANS.get("why_us") and val==ANS["why_us"])): return JOB_WHY or ANS.get("why_us") or None   # company- and role-specific "why us"; 2026-12-04: only the why-us rules (sentinel) - with no answers.json every empty rule value (zip, name pronunciation) used to equal (ANS.get("why_us") or "\x00WHY_US\x00") and got this paragraph
-            return val
-    return None
+    i=best_rule(label,rules)
+    if i<0: return None
+    val=rules[i][1]
+    if isinstance(val,str) and (val=="\x00WHY_US\x00" or (ANS.get("why_us") and val==ANS["why_us"])): return JOB_WHY or ANS.get("why_us") or None   # company- and role-specific "why us"; 2026-12-04: only the why-us rules (sentinel) - with no answers.json every empty rule value (zip, name pronunciation) used to equal (ANS.get("why_us") or "\x00WHY_US\x00") and got this paragraph
+    return val
+def best_rule(label,rules,skip=None):
+    """Index of the rule that answers this question, or -1: the first one that knows it. The employer's own name in the question does not count, unless the rule was written for this
+    very employer. skip(pattern) passes a rule over (the smaller bots use it)."""
+    i=_first(label,rules,skip); bare=neutral(label)
+    if bare!=label:
+        j=_first(bare,rules,skip)
+        if j!=i and not (i>=0 and _named(rules[i][0])): i=j
+    return i
+_RXC={}
+def _rx(p):
+    if p not in _RXC: _RXC[p]=re.compile(p)   # Python's own cache holds 512 patterns: with 1,700 rules every question compiled them all again
+    return _RXC[p]
+def _first(label,rules,skip=None):
+    """Index of the first rule that knows this question, or -1. Lowercase alternatives match the lowercased label; CAPITALISED acronyms (EAR, ITAR, EST, FINRA)
+    match only where the original label has them in capitals, so 'EAR' never matches 'hear' / 'year' / 'learn'."""
+    l=label.lower()
+    for i,(pat,_) in enumerate(rules):
+        if (_rx(pat).search(l) or (_rx(r"[A-Z]").search(pat) and _rx(pat).search(label))) and not (skip and skip(pat)): return i
+    return -1
+# 2026-12-31: the employer's own name is no topic. Tested with the names of 7,300 followed boards and 19 usual questions: a name like Zip drew the zip code, Superpower a blank, Citizen the
+# citizenship, a "... Mobile" the phone number (about 130 names). neutral() puts a name in its place that no rule knows. (ashby_fill/core.js has the same; keep both alike.)
+JOB_CO=""   # the employer of the form being filled, as its page or our list names it
+NAME_WORDS=r"zip|superpower|source|citizen|unit|remote|company|within|aligned|numeric|pep|visa|field|mobile|phone|policy|state|education|school|resource|suite|snack|join|agree|current|public|level|man|rwa|shift"   # employers whose name is an ordinary word some rule uses in its ordinary sense
+NAME_TAIL=r"(?i)[\s,]+(?:inc|llc|ltd|limited|corp|corporation|gmbh|pbc|plc|co|holdings?|group|labs?|technologies|technology|health|security|ai|capital|software|systems|solutions)\.?$"
+NAME_PAST=r"(?i)yahoo|jp ?morgan|\bchase\b|morgan stanley|bloomberg|\bcadence\b(?!\s+(?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill|barclays|mantara|hold brothers|compunnel|motocho|hyperion|goldman|tradeweb|municipal credit|bea systems"   # former employers and clients: here the name decides ("have you worked for ... before?" is a Yes)
+NAME_BEFORE=r"(?i)\b(?:at|with|for|by|join|joining|joined|about|to|from|why|of|on|in|into|using|use|used|like|choose|chose|choosing|does|do|did|is|are|was|were|has|had|have|can|could|may|should|would|will|shall|must|if|that|and|former|current|previous|any|other|the|which|what|how|where|when|as|than|towards?|behind|inside|through|across|requires?|needs?|expect|want|let|allow|authorize|permit|give|contact|leave|left|know|knew|follow|love|consider|considering|represent|tell|help|helping|support|supporting)\s+[\"'\u201c\u2018(]?$"
+NAME_AFTER=r"(?i)\s*(?:/|code\b|status\b|sponsor|work\b|working\b|positions?\b|roles?\b|jobs?\b|number|card|holder|or (?!any|its|one\b|an?\b|another|our|other|the\b)|address|date|level|title|salary|compensation|employer|employment|company\b|location|phone|field\b|based|only\b|first\b|policy\b)"
+NAME_VERB=r"(?i)\s+(?:is|has|was|builds?|helps?|values|operates|offers|requires?|may|will|uses|believes|wants|and its|processes|collects|does|can|cannot|provides|asks|participates|recruiters?)\b"
+def own_names(co):
+    """The ways a form writes this employer's name, longest first: 'Citizen Health, Inc.' -> Citizen Health, Inc. / Citizen Health / Citizen."""
+    out=[]; n=re.sub(r"%20|_+"," ",co or "").strip()
+    while len(n)>1 and n not in out:
+        out.append(n); n=re.sub(NAME_TAIL,"",n).strip(" ,")
+    return out+[x for x in (re.sub(r"(?i)\.(?:ai|com|io|co|xyz|app|dev)$","",y) for y in out) if len(x)>1 and x not in out]
+def neutral(label):
+    """The question with the employer's own name replaced by one no rule knows ('Why Zip?' -> 'Why Acmera?'). A name of one word only where the sentence uses it as a name:
+    'Zip code', 'Remote or hybrid' and 'current salary' stay as they are."""
+    if not JOB_CO or re.search(NAME_PAST,JOB_CO): return label
+    for n in own_names(JOB_CO):
+        one=not re.search(r"\s",n); out=""; at=0
+        for m in re.finditer(r"(?<![\w.\-])"+re.escape(n)+r"(?![\w\-])",label):
+            b,a=label[:m.start()],label[m.end():]
+            if one and (re.match(NAME_AFTER,a) or not (re.search(NAME_BEFORE,b) or (re.search(r"(?:^|[.?!:;\n])\s*$",b) and re.match(NAME_VERB,a)) or re.match(r"['\u2019]s\b",a))): continue
+            out+=label[at:m.start()]+"Acmera"; at=m.end()
+        label=out+label[at:]
+    return label
+def _named(pat):
+    """Was this rule written for this very employer? (its name stands in the pattern and is not an ordinary word)"""
+    p=re.sub(r"\\(.)",r"\1",pat).lower()
+    return any(len(n)>2 and re.search(r"(?<![a-z0-9])"+re.escape(n.lower())+r"(?![a-z0-9])",p) and not re.fullmatch(NAME_WORDS,n.lower()) and not re.search(NAME_PAST,n) for n in own_names(JOB_CO))
 JOB_WHY=""
 WHY_BY_CAT={
  "fintech":"it sits where I have spent most of my career: financial systems where correctness, latency and trust matter. I have built trading and market-infrastructure systems at JPMorgan Chase, Morgan Stanley and Bloomberg, and digital-asset systems at Hyperion AI, and this role lets me apply that directly while building modern, AI-enabled platforms",
@@ -2922,10 +2986,12 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
             if _bay: JOB_CHOICE_RULES.append((_hyb % r"san francisco|bay area|palo alto|menlo park|mountain view|sunnyvale|san jose|santa clara|redwood city|san mateo|oakland", ["Yes","yes"]))
             JOB_TEXT_RULES=[(r"^if (yes|so).{0,80}\bappl(ied|y|ication)|(which|what) (role|position)s? did you (previously )?apply|when did you (previously )?apply", ("Yes: "+"; ".join(_prior[:3])+" (2026)") if _prior else "N/A")]
             if _prior: report["prior_company_apps"]=_prior[:5]
-            global JOB_WHY
+            global JOB_WHY, JOB_CO
+            JOB_CO=CUR_JOB.get("company") or (re.sub(r"[-_]+"," ",company).title() if company else "")
             try:
                 _ptitle=await page.title(); _m2=re.search(r"\bat ([^|\-–]+?)\s*$",_ptitle or "")
                 _co=(_m2.group(1).strip() if _m2 else None) or (re.sub(r"[-_]+"," ",company).title() if company else None)
+                JOB_CO=_co or JOB_CO
                 _body=await page.evaluate("()=>document.body.innerText.slice(0,6000)")
                 JOB_WHY=CUR_JOB.get("why") or why_for(_co, jtitle or re.sub(r"\s*[|@\-–].*$","",_ptitle or ""), _body)
             except Exception: JOB_WHY=""
@@ -3036,9 +3102,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         mw=re.search(r"why (are )?you(\'re| are)? ?(are )?(interested|excited)( in| about)? (working at|working for|joining|to join|to work at|to work for) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$|why (do )?you want to (work at|join) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$",re.sub(r"^in \d-\d sentences,? (describe |explain )?","",lab.strip(),flags=re.I),re.I)
                         if mw:
                             co=(mw.group(7) or mw.group(10) or "").strip()   # group 10 = company in "why do you want to work at X" (group 11 does not exist)
-                            val=(f"{co}'s mission and the scope of this role sit where my experience is strongest: building and leading platforms where performance, correctness and trust matter. "
-                                 f"As CTO and co-founder of Hyperion AI I built an agentic AI platform end to end, and as Chief Architect at Yahoo Finance I led 75+ engineers on a platform serving about 40M daily users. "
-                                 f"I want to bring that mix of hands-on architecture and engineering leadership to {co}'s products and team.")
+                            val=JOB_WHY or why_for(co, jtitle or "this role", "")   # 2026-12-31: this job's own text; it used to be one stock paragraph ("X's mission and the scope of this role ...") for every company
                     if val is None: val=pick(key,TEXT_RULES)
                     if val=="Company careers page" and "wellfound" in (ats or "").lower(): val="Wellfound"   # applying through Wellfound: say so
                     if re.search(r"cover letter",lab,re.I) and cl_text: val=cl_text

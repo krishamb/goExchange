@@ -1566,6 +1566,7 @@ async def run_one(ctx, item, s):
         # options 'Yes, I am willing to relocate.' / 'No, ...' / 'Not applicable, I am within commuting distance.' - the applicant relocates to NYC
         G["JOB_CHOICE_RULES"].append((r"(commut\w*.{0,200}(willing to relocate|\bor relocate\b)|(are you|would you be) (willing|open) to relocate)", ["Yes, I am willing to relocate.", "Yes, I am willing to relocate", "Yes"]))   # 2026-12-25 (Scholastic NYC): "willing to work remotely within a reasonable commutable distance of the New York, NY office ... or relocate at your own expense?" had answered No
     G["JOB_TEXT_RULES"] = []
+    G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report

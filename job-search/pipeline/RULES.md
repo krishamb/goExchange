@@ -3070,3 +3070,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   verification products had been dropped without a trace; none fitted this week). Audit of all hard words over 599 raw files of the week: no other wrong drop.
   The National Labor Exchange's dates are its own import days: an exchange date of Dec 28 stood for Dec 15 on the employer's page. "Expert" as a level
   word is used by PG&E and defense contractors only; no rule for it.
+- 2026-12-31 ~15:40Z (own finding, filler 2026.12.31.3 and tools/apply.py): **the employer's own name must not decide which answer rule fits.** Names of 7,300 followed boards were put into 19 usual
+  questions: about 130 names pulled a wrong rule (Zip -> zip code, Superpower -> blank, Citizen -> citizenship, "... Resources" -> LinkedIn as the source). `neutral()` / `own_names()` / `_named()` in
+  tools/apply.py and the same functions in ashby_fill/core.js replace the name before the rules look; the bots set `JOB_CO` per job. Former employers keep their name (`NAME_PAST`), and new first rules
+  answer "have you ever worked for / are you a former ... employee" with Yes and the resume's dates for them (some wordings got No before). Test tools (private): namehit2.py, pastemp.py, regress.py, parity.py.
+- Same change: "Why do you want to work at ...?" no longer gets one stock paragraph. The one-click page can carry two texts written for the posting (queue keys `why` and `why2`; page keys `w` and `w2`), the
+  Greenhouse bot takes `why` from the batch item; without them the text by kind of role is used, and a second such question on a form gets the other text. Facts only from the two resumes and the posting.

@@ -1022,6 +1022,7 @@ async def run_one(br, item):
     host = urlparse(job.url).hostname or "x"; sp = os.path.join(STATE_DIR, host + ".json")
     G["JOB_CHOICE_RULES"] = [(COMMUTE_Q.pattern, ["Yes", "yes"] if BAY.search(str(item.get("where") or "") + " " + str(item.get("loc") or "")) else ["No", "no"])]
     G["JOB_TEXT_RULES"] = []
+    G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     ctx = page = None
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
