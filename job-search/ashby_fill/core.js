@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.6';
+const VERSION = '2026-12-31.7';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -281,6 +281,44 @@ function bestIndex(texts, prefs) {
     for (const strict of [true, false]) { i = texts.findIndex(t => t && match(t, pv, strict)); if (i >= 0) return i; }
   }
   return -1;
+}
+
+// "Select all that apply" (tools/apply.py tick_set, the same tests): the indexes of the options that are true for the applicant; [] = none is known: leave the question open;
+// null = another kind of question (source, race, one answer): the caller goes on as before
+const TICKS = (R.TICKS || []).map(t => [rx(t[0], 'i'), t[1] ? rx(t[1], 'i') : null, rx(t[2], 'i'), t[3] ? rx(t[3], 'i') : null, t[4]]);
+const TICK_NEG = rx(R.TICK_NEG, 'i'), TICK_SKIP = rx(R.TICK_SKIP, 'i'), TICK_Q = rx(R.TICK_Q, 'i'), NOTPROD = rx(R.NOTPROD, 'i'), PRODQ = rx(R.PRODQ, 'i'), TICK_LEAVE = rx(R.TICK_LEAVE, 'i'), TICK_FEW = rx(R.TICK_FEW, 'i'), TICK_BEST = rx(R.TICK_BEST, 'i'), TICK_ORDER = (R.TICK_ORDER || []).map(p => rx(p, 'i')), STACK_FALSE = rx(R.STACK_FALSE, 'i');
+function tickSet(q, opts) {
+  const ql = plain(q || '').toLowerCase(), O = opts.map(o => plain(o || '').toLowerCase().trim());
+  if (O.length < 2 || TICK_SKIP.test(ql) || O.filter(Boolean).every(o => /^(?:yes|no)\b/.test(o))) return null;
+  if (TICK_LEAVE.test(ql)) return [];
+  const few = ql.match(TICK_FEW), n = few ? Math.max(...few.slice(1).filter(Boolean).map(x => ({ two: 2, three: 3, four: 4, five: 5 })[x] || +x)) : 0;
+  if (n === 1) return null;
+  const cut = ks => {   // "select up to 3": the strongest first
+    if (!n || ks.length <= n) return ks;
+    const rank = k => { const r = TICK_ORDER.findIndex(p => p.test(O[k])); return r < 0 ? 99 : r; };
+    return [...ks].sort((a, b) => rank(a) - rank(b) || a - b).slice(0, n).sort((a, b) => a - b);
+  };
+  const prod = PRODQ.test(ql);
+  const trueOnes = (tt, tf) => O.map((o, i) => i).filter(i => O[i] && tt.test(O[i]) && !(tf && tf.test(O[i])) && (!TICK_NEG.test(O[i]) || O[i].includes('all of the above')) && !(prod && NOTPROD.test(O[i])));
+  const w = pick(q, 'choice');
+  if (Array.isArray(w) && w[0] === '__MULTI__') {
+    const ks = [];
+    for (const p of w.slice(1)) { const k = bestIndex(opts, [String(p)]); if (k >= 0 && !ks.includes(k)) ks.push(k); }
+    return cut(ks);
+  }
+  if (Array.isArray(w) && w[0] === '__ASK__') return [];   // a rule that leaves the question to the applicant is final
+  for (const [tq, to, tt, tf, how] of TICKS) {
+    if (!tq.test(ql) || (to && O.filter(o => to.test(o)).length < 2)) continue;
+    if (how === 'none') { const k = O.findIndex(o => /^(?:none|no\b|n\/?a\b|not applicable|i (?:do not|don'?t) (?:have|hold))/.test(o)); return k >= 0 ? [k] : []; }
+    const ks = trueOnes(tt, tf);
+    if (how === 'all' && O.some((o, i) => o && !ks.includes(i) && !(tf && tf.test(o)))) return [];
+    return cut(ks);
+  }
+  if (!TICK_Q.test(ql)) return null;
+  let ks = trueOnes(STACK_TRUE, STACK_FALSE);
+  if (/\blanguages?\b/.test(ql) && /\bexperts?\b|\bexpertise\b|\bstrongest\b|\bprimary\b|\bbest\b|\bdeep\w*\b/.test(ql)) { const best = ks.filter(k => TICK_BEST.test(O[k])); if (best.length) ks = best; }
+  if (!ks.length && /\benvironments?\b|\bbest describes?\b|\bcompan\w+|\borgani[sz]ation|\bcultures?\b|\bsettings?\b/.test(ql)) ks = trueOnes(ENV_TRUE, STACK_FALSE);
+  return ks.length ? cut(ks) : null;
 }
 
 // ---------------- DOM helpers ----------------
@@ -721,10 +759,12 @@ async function answerCheckboxes(e, q, rep) {
   const isSrc = HEAR_Q.test(q);
   let members = boxes.map((b, i) => [b, labs[i]]);
   if (isSrc) members = members.filter(m => !HEAR_BAD.test(m[1])) || members;
-  if (/select all that apply|check all that apply|environments|best describes?|which (of the following )?(technolog|tools|languages|frameworks|services|platforms|types of|kinds of|practices|people-leadership|leadership)/i.test(q) && !/hear|learn|source|ethnic|race|gender|disab|veteran|pronoun|sanction|citizenship|countr/i.test(q)) {
+  let ks = isSrc ? null : tickSet(q, members.map(m => m[1])); if (!ks && !isSrc && descOf(e)) ks = tickSet(q + ' ' + descOf(e), members.map(m => m[1]));
+  if (ks) {   // "select all that apply": every option that is true for the applicant, nothing else
     const ticked = [];
-    for (const [b, l] of members) if ((ENV_TRUE.test(l) || STACK_TRUE.test(l)) && !/none of the above|not applicable|n\/a|prefer not|^other\b/i.test(l)) { if (await check(b)) ticked.push(l.slice(0, 30)); }
+    for (const k of ks) if (await check(members[k][0])) ticked.push(members[k][1].slice(0, 30));
     if (ticked.length) { rep.filled.push([q, ticked.join(', ')]); return true; }
+    rep.options[q] = labs.slice(0, 12); return false;
   }
   let want = pick(q, 'choice') || pick(q + ' ' + descOf(e), 'choice') || (isSrc ? ['LinkedIn', 'Company Website', 'Careers page', 'Job Board', 'Other'] : null);
   if (want && want[0] === '__ASK__') { rep.ask.push(q); return false; }
@@ -1585,7 +1625,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

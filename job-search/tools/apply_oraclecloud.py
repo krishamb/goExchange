@@ -516,6 +516,11 @@ async def answer_field(page, job, f):
             if await set_checkbox(page, row, 0, True): return keep("checked: " + t[:80])
         return None
     # ---- choice questions (pills / select / radio / checkbox group)
+    if kind == "checkbox" and f.get("multi"):   # 2026-12-31: 'select all that apply': every option that is true for the applicant (tools/apply.py tick_set)
+        ks = G["tick_set"](q, f.get("opts") or [])
+        if ks is not None:
+            done = [f["opts"][k] for k in ks if await set_checkbox(page, row, k, True)]
+            return keep("; ".join(done)) if done else None
     if kind in ("pills", "select", "radio", "checkbox", "nselect"):
         prefs = choice_for(q) if not choice_for(label) else choice_for(label)
         ack = [o for o in (f.get("opts") or []) if ACK_OPT.search(o) and not NEG_OPT.search(o)]

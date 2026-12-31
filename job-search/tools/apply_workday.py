@@ -988,6 +988,13 @@ async def fill_field(page, job, f):
             if want.search(t or "") and not re.search(r"night|overnight|weekend|saturday|sunday|graveyard|third|3rd|second|2nd|evening|swing", t or "", re.I):
                 if await set_check(cbs.nth(i), True): ticked.append(t)
         return keep("; ".join(ticked)) if ticked else None
+    if kind == "checkbox" and f["nbox"] > 1:   # 2026-12-31: 'select all that apply': every option that is true for the applicant (tools/apply.py tick_set)
+        cbs = box.locator('input[type="checkbox"]'); texts = [await input_label(cbs.nth(i)) for i in range(await cbs.count())]
+        ks = G["tick_set"](key, texts)
+        if ks:
+            for i in range(len(texts)): await set_check(cbs.nth(i), i in ks)
+            done = [texts[i] for i in ks if await cbs.nth(i).is_checked()]
+            return keep("; ".join(done)) if done else None
     if kind in ("listbox", "radio", "prompt") or (kind == "checkbox" and f["nbox"] > 1):
         prefs = prefs_for(key)
         if prefs == ["__ASK__"]: return None

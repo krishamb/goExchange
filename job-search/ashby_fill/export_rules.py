@@ -17,8 +17,9 @@ exec(src[src.index("first,last="):src.index("\n", src.index("first,last="))], g)
 exec(src[src.index("TEXT_RULES=["):src.index("\n]\n", src.index("CHOICE_RULES=[")) + 3], g)
 _i = src.index("\n_WA_F="); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[:0]=WORKAUTH_TEXT", _i) + 1)], g)   # the work-authorization tables, put in front (2026-12-18)
 _i = src.index("\n# ---- 2026-12-28: years of experience per technology or field"); exec(src[_i:src.index("\n", src.index("\nTEXT_RULES[len(WORKAUTH_TEXT):", _i) + 1)], g)   # years per subject and the open questions of 2026-12-28
-for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "STACK_TRUE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q=", "_NOMOVE=", "COMMUTE_CLAIM=", "RELOC_CLAIM=", "CLAIM_NEG=", "BAY_LBL=", "NY_LBL=", "NAME_WORDS=", "NAME_TAIL=", "NAME_PAST=", "NAME_BEFORE=", "NAME_AFTER=", "NAME_VERB="):
+for name in ("PERSONAL_Q=", "TECH_Q=", "TECH_BANK=", "TECH_DEFAULT=", "NO_TECH=", "TECH_WORK=", "TECH_ASKS=", "NOT_MINE=", "ENV_TRUE=", "OPTION_TRUE=", "NEVER_APPLY=", "HEAR_BAD=", "HEAR_Q=", "_NOMOVE=", "COMMUTE_CLAIM=", "RELOC_CLAIM=", "CLAIM_NEG=", "BAY_LBL=", "NY_LBL=", "NAME_WORDS=", "NAME_TAIL=", "NAME_PAST=", "NAME_BEFORE=", "NAME_AFTER=", "NAME_VERB="):
     i = src.index("\n" + name) + 1; exec(src[i:src.index("\n", i)], g)
+i = src.index("\nSTACK_TRUE=(") + 1; exec(src[i:src.index("\n", src.index("\nTICK_Q=", i) + 1)], g)   # "select all that apply" (2026-12-31)
 i = src.index("WHY_BY_CAT={"); exec(src[i:src.index("\n}\n", i) + 3], g)
 sys.path.insert(0, TOOLS); import cover
 g["CATS"], g["PARA"] = cover.CATS, cover.PARA
@@ -43,7 +44,7 @@ out = {
     "PERSONAL_Q": [jsre(g["PERSONAL_Q"]), flags(g["PERSONAL_Q"])], "TECH_Q": [jsre(g["TECH_Q"]), flags(g["TECH_Q"])],
     "NOT_MINE": [jsre(g["NOT_MINE"]), flags(g["NOT_MINE"])],
     "TECH_BANK": [[jsre(p), v] for p, v in g["TECH_BANK"]], "TECH_DEFAULT": g["TECH_DEFAULT"], "NO_TECH": [jsre(g["NO_TECH"]), flags(g["NO_TECH"])], "TECH_WORK": [jsre(g["TECH_WORK"]), flags(g["TECH_WORK"])], "TECH_ASKS": [jsre(g["TECH_ASKS"]), flags(g["TECH_ASKS"])],
-    "STACK_TRUE": jsre(g["STACK_TRUE"]), "ENV_TRUE": jsre(g["ENV_TRUE"]), "OPTION_TRUE": jsre(g["OPTION_TRUE"]),
+    "STACK_TRUE": jsre(g["STACK_TRUE"]), "STACK_FALSE": jsre(g["STACK_FALSE"]), "TICKS": [[jsre(a), jsre(b), jsre(c), jsre(d), how] for a, b, c, d, how in g["TICKS"]], "TICK_NEG": jsre(g["TICK_NEG"]), "TICK_SKIP": jsre(g["TICK_SKIP"]), "TICK_Q": jsre(g["TICK_Q"]), "TICK_LEAVE": jsre(g["TICK_LEAVE"]), "TICK_FEW": jsre(g["TICK_FEW"]), "TICK_BEST": jsre(g["TICK_BEST"]), "TICK_ORDER": [jsre(x) for x in g["TICK_ORDER"]], "NOTPROD": jsre(g["_NOTPROD"]), "PRODQ": jsre(g["_PRODQ"]), "ENV_TRUE": jsre(g["ENV_TRUE"]), "OPTION_TRUE": jsre(g["OPTION_TRUE"]),
     "NEVER_APPLY": jsre(g["NEVER_APPLY"]), "HEAR_BAD": jsre(g["HEAR_BAD"]), "HEAR_Q": jsre(g["HEAR_Q"]),
     "PLACE_BAY": [[jsre(p), v] for p, v in g["PLACE_BAY"]], "PLACE_NY": [[jsre(p), v] for p, v in g["PLACE_NY"]], "YEARS_OF": [[jsre(p), n] for p, n in g["YEARS_OF"]], "OTHERP": jsre(g["_OTHERP"]), "NOMOVE": jsre(g["_NOMOVE"]),
     **{k: jsre(g[k]) for k in ("COMMUTE_CLAIM", "RELOC_CLAIM", "CLAIM_NEG", "BAY_LBL", "NY_LBL")},

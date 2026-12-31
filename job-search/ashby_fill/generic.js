@@ -864,16 +864,12 @@ async function doChecks(g, rep) {
   if (isSrc) members = members.filter(m => !L.HEAR_BAD.test(m[1]));
   const raw = pickRule(q, 'choice');
   if (Array.isArray(raw) && raw[0] === '__ASK__') { rep.ask.push(q); return 'left'; }
-  if (Array.isArray(raw) && raw[0] === '__MULTI__') {   // a rule listing every option true for the applicant: tick each one it names
+  const ks = isSrc ? null : L.tickSet(q, members.map(m => m[1]));
+  if (ks) {   // "select all that apply": every option that is true for the applicant, nothing else
     const ticked = [];
-    for (const pv of raw.slice(1)) { const i = bestIndex(members.map(m => m[1]), [pv]); if (i >= 0 && !ticked.includes(members[i][1]) && await tick(members[i][0])) ticked.push(members[i][1]); }
+    for (const k of ks) if (await tick(members[k][0])) ticked.push(members[k][1].slice(0, 30));
     if (ticked.length) { rep.filled.push([q, ticked.join(', ').slice(0, 70)]); return 'filled'; }
     rep.options[q] = labs.slice(0, 12); return 'left';
-  }
-  if (/select all that apply|check all that apply|environments|best describes?|which (of the following )?(technolog|tools|languages|frameworks|services|platforms|types of|kinds of|practices|people-leadership|leadership)/i.test(q) && !/hear|learn|source|ethnic|race|gender|disab|veteran|pronoun|sanction|citizenship|countr/i.test(q)) {
-    const ticked = [];
-    for (const [b, l] of members) if ((L.ENV_TRUE.test(l) || L.STACK_TRUE.test(l)) && !/none of the above|not applicable|n\/a|prefer not|^other\b/i.test(l)) { if (await tick(b)) ticked.push(l.slice(0, 30)); }
-    if (ticked.length) { rep.filled.push([q, ticked.join(', ').slice(0, 70)]); return 'filled'; }
   }
   let want = choicePrefs(boxes[0], q, { ask: [] }) || (isSrc ? ['LinkedIn', 'Job Board', 'Online Job Board', 'Social Media', 'Company Website', 'Careers page', 'Other'] : null);
   if (!want) { rep.options[q] = labs.slice(0, 12); return 'left'; }

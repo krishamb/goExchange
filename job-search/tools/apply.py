@@ -1572,7 +1572,7 @@ CHOICE_RULES=[
  (r"subject to (any )?(employment (agreement|restriction|contract|covenant)|non-?compete|restrictive|post)|post-?employment restriction|restrictive covenant|non-?solicit|bound by (a|any) (non-?compete|agreement)", ["No","no","None"]),
  (r"\bsms\b|whatsapp|text message|receive (communications|updates|marketing|alerts)|marketing communications|newsletter|opt.in|stay up to date|keep me (updated|informed)|job alerts|similar jobs|careers content", ["No","no"]),
  (r"background check|drug|non-?compete|agreement|acknowledge|certify|consent|privacy|terms|policy|subscribe|agree|gdpr|disclosure|notice",["Yes","I agree","I acknowledge","I consent","Consent","Confirmed","Confirm","I have read","Acknowledge","Agree","Accept","yes"]),
- (r"how did you (first |initially )?(hear|learn|find out)|how did you find (?:out )?about|how did you find (this|the|our) (position|role|job|opportunity|posting)|heard? about|learn about|find out about|source", ["LinkedIn Job Posting","LinkedIn Job Post","LinkedIn Jobs","LinkedIn Job Board","LinkedIn","Linkedin","Social Media - LinkedIn","LinkedIn (job posting)","Job Board","Job Boards","Online Job Board","Job board","Job Posting","Job Post Site","Online job posting","Social Media","Social Network","Other","Other/Not Listed"]),   # the real source (applicant, 2026-10-07): LinkedIn; else a generic job board / social / Other - never the company website
+ (r"how did you (first |initially )?(hear|learn|find out)|how did you find (?:out )?about|how did you find (this|the|our) (position|role|job|opportunity|posting)|heard? about|learn about|find out about|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))|_source", ["LinkedIn Job Posting","LinkedIn Job Post","LinkedIn Jobs","LinkedIn Job Board","LinkedIn","Linkedin","Social Media - LinkedIn","LinkedIn (job posting)","Job Board","Job Boards","Online Job Board","Job board","Job Posting","Job Post Site","Online job posting","Social Media","Social Network","Other","Other/Not Listed"]),   # the real source (applicant, 2026-10-07): LinkedIn; else a generic job board / social / Other - never the company website
  (r"(undergrad\w*|bachelor\w*|degree).{0,80}(us|u\.s\.|united states|american) (university|college|school|institution)", ["No","no"]),   # degree is from the University of Madras (India)
  (r"^(?!.*\b(family|relatives?|relationship|conflicts?|commitments?|currently (enrolled|attending)|current(ly)? (a )?student|are you (a )?student|parents?|scholars?|teachers?|teaching|faculty|employees?|worked|work for|alum(na|nus|ni)?|partner|sponsor|volunteer)\b).*(school|university|college)", ["University of Madras","Other","School Not Listed","Other Institution","Madras University","Other School","Not Listed"]),   # never a partial match on some other university's name
  (r"discipline|major|field of study", ["Computer Science","Computer Engineering","Engineering","Other"]),
@@ -2254,7 +2254,81 @@ CUR_JOB={"src":None}   # set per job by the batch: where the role was found ('in
 # work environments the applicant has managed in (startups Hyperion AI/Motocho/Ankr, product companies Yahoo Finance/Bloomberg, banks JPMC/Morgan Stanley/Barclays, Cadence)
 ENV_TRUE=r"internal or external audit controls|audit controls|\bsoc ?2\b|\bsox\b|sarbanes|vendor negotiation|budget ownership|healthcare or benefits|healthcare|health ?tech|backend systems powering|consumer apps|start-?up|scale-?up|product-led|ambiguous|evolving|roadmap|enterprise|established processes|remote|distributed|hybrid|cross-functional|global|regulated|fintech|financ|b2b|saas|platform|\bai\b|\bml\b|cloud|high-growth|fast-moving|early-stage|growth-stage|public company|series [a-f]"
 # option statements that are true for the applicant (Santa Clara, CA; hybrid in SF Bay Area fine; open to relocation elsewhere)
-STACK_TRUE=r"c\+\+|\brust\b|tokio|\bgo\b|golang|c#|\.net|dotnet|asp\.net|python|scripting|\bbash\b|shell|powershell|solidity|smart contract|typescript|javascript|\bjs\b|node|react|\bjava\b|\bsql\b|postgres|mysql|redis|kafka|kubernetes|\bk8s\b|\baks\b|docker|terraform|\baws\b|amazon web services|\bgcp\b|google cloud|azure (functions|app services?|storage|devops|key vault|kubernetes|sql|cosmos|api management|service bus|event hubs?|blob|monitor)|lambda|\bs3\b|\bec2\b|microservices|\brest\b|grpc|graphql|ci/cd|github actions|jenkins|\bgit\b|linux|\bllms?\b|machine learning|pytorch|tensorflow|vector|\brag\b|openai|langchain|vllm|spark|databricks|airflow|unit test|integration test|end-to-end|\be2e\b|regression|performance test|load test|contract test|api test|automated test|hiring|recruit|mentor|coach|performance (review|management)|career (growth|development)|team building|managing managers|budget|roadmap|stakeholder|cross-functional|one-on-one|1:1|feedback|org(anizational)? design|onboarding|distributed systems|event-driven|observability|monitoring|security|devsecops"   # the applicant's stack and leadership practice
+STACK_TRUE=(r"c\+\+|\brust\b|\btokio\b|\bgo\b(?!-)|\bgolang\b|\bc#|\.net\b|\bdotnet\b|\bpython\b|\bscripting\b|\bbash\b|\bshell\b|\bperl\b|\bsolidity\b|\bsmart contracts?\b|\btypescript\b|\bjavascript\b|\bnode(?:\.?js)?\b|\breact\b(?! native)|\bjava\b|\bsql\b(?! server)|\bpostgres\w*|\bmariadb\b|\bcassandra\b|\bredis\b|\bsybase\b|\bpinecone\b"
+ r"|\bkafka\b(?! streams)|\bredpanda\b|\btemporal\b|\bflink\b|\bspark\b|\bdatabricks\b|\btibco\b|\bwebsockets?\b|\bkubernetes\b(?! operators?)|\bk8s\b|\bdocker\b|\bterraform\b|\bjenkins\b|\bpuppet\b|\baws\b|\bamazon web services\b|\bgcp\b|\bgoogle cloud\b|\bazure\b(?! devops)|\blambda\b|\bvertex\b|\bopen ?telemetry\b|\botel\b|\bprometheus\b|\bgrafana\b"
+ r"|\bmicro-?services\b|\brest(?:ful)?\b(?= ?api|$|[ ,/)]+(?:grpc|api))|\bgrpc\b|\bfast ?api\b|\bproto(?:col )?buf\w*|\boauth\w*|\boidc\b|\bci/cd\b|\bgit\b|\blinux\b|\bllms?\b|\blarge language models?\b|\bmachine learning\b|\bpytorch\b|\btensorflow\b|\btfx\b|\bhugging ?face\b|\bllama\b|\bllama\.cpp|\bqwen\b|\bonnx\b|\bvllm\b|\brag\b|\bretrieval[- ]augmented\b|\bopenai\b(?! agents)|\banthropic\b|\bclaude\b|\blangchain\b|\blang ?graph\b|\bcrew ?ai\b|\bauto ?gen\b|\bopenclaw\b|\bmodel context protocol\b|\bmcp\b|\bfine-?tun\w*|\bquantization\b"
+ r"|\bethereum\b|\bevm\b|\bsolana\b|\bhyperledger\b|\bbesu\b|\bzksync\b|\bhyperliquid\b|\bcanton\b|\bdaml\b|\bfireblocks\b|\bstable ?coins?\b|\btokeni[sz]\w+|\bdefi\b|\bwallets?\b|\bcustody\b|\bmpc\b|\bhsm\b|\bsgx\b|\bplaid\b|\bkyc\b|\baml\b|\boms\b|\border management\b|\bems\b|\bexecution management\b|\bmarket data\b|\bsmart order rout\w*|\border books?\b|\brisk\b|\bsettlement\b|\bclearing\b|\breconciliation\b|\bfix protocol\b|\bfix engine\b|\bkdb\b|\blow[- ]latency\b|\bhigh[- ]frequency\b"
+ r"|\bunit test\w*|\bintegration test\w*|\bend-to-end test\w*|\be2e\b|\bregression\b|\bperformance test\w*|\bload test\w*|\bapi test\w*|\bautomated test\w*|\btdd\b|\bdistributed systems?\b|\bevent[- ]driven\b|\bobservability\b|\bmonitoring\b"
+ r"|\bhir(?:ed|ing|e) (?:and \w+ )?(?:\w+ )?(?:engineers?|managers?|teams?|talent|people|developers?)\b|\bhiring\b|\brecruiting\b|\bmentor\w*|\bcoach\w*|\bperformance (?:reviews?|management)\b|\bmanaging performance\b|\bcareer (?:growth|development)\b|\bteam[- ]building\b|\bbuil(?:t|d|ding) (?:and \w+ )?(?:a |an |the )?(?:engineering )?teams?\b|\bmanag(?:ed|ing) (?:other )?(?:managers|engineers|people|teams?)\b|\bled (?:a |an |the |multiple |several |cross-functional |distributed |global )*(?:engineering )?teams?\b|\b(?:co-?)?found(?:ed|ing) (?:a |my own |an )?(?:company|start-?up|business)\b|\broadmaps?\b|\bstakeholders?\b|\bcross-functional\b|\bone-on-ones?\b|\b1:1s?\b|\bfeedback\b|\borg(?:ani[sz]ational)? design\b|\bonboarding\b|\barchitecture (?:reviews?|decisions?)\b|\bcode reviews?\b|\bsystems? design\b"
+ r"|\brecommend(?:er|ation) (?:systems?|models?|engines?)\b|\bai agents?\b|\bllm agents?\b|^agents\b|\bagentic\b|\bmulti-?agent\b|\bagent (?:orchestration|frameworks?|systems?|platforms?)\b|\b(?:model|llm|agent|ai) evals?(?:uations?)?\b|^evals?(?:uations?)?\b|\bfraud detection\b|\bdrift detection\b|\btrading (?:systems?|platforms?|infrastructure)\b|\bmanag(?:ed|ing) (?:a team of |up to |over )?(?:[1-9]|[1-6]\d|7[0-5])\+? (?:\w+ )?(?:engineers|people|reports|developers)\b")   # 2026-12-31: only what stands in one of the two resumes or was confirmed by the applicant (C#/.NET, Azure, TypeScript/JS, Node.js, React, Spark/Databricks, SQL, Solidity); before, my own list also ticked Airflow, MySQL, GraphQL, pgvector, GitHub Actions
+STACK_FALSE=r"react native|next\.?js|nuxt|angular|vue|openai agents|aws certif|certified|certification|p ?& ?l\b|profit|budget|fund-?rais|venture|raised|board\b|m ?& ?a\b|acqui|\bipo\b|lay-?off|laid off|terminat|patent|publi(?:shed|cation)|\bphd\b|clearance|mobile|\bios\b|android|firmware|\bsales\b|quota"
+TICK_NEG=r"^\s*(?:none\b|no\b|not\b|n/?a\b|neither\b|other\b|prefer not|decline|i (?:do not|don'?t|have not|haven'?t|am not|never|cannot|can'?t)\b|i'?m not\b|never\b)|\bnone of\b|\bnot applicable\b|\b(?:don'?t|do not|haven'?t|have not|never)\b|\bno (?:experience|preference)\b"
+_NOTPROD=r"\banthropic\b|\bclaude\b(?! code)|\blang ?graph\b|\bcrew ?ai\b|\bauto ?gen\b|\bopenclaw\b|\bvllm\b|\bonnx\b|\bhyperledger\b|\bbesu\b|\bzksync\b|\bcanton\b|\bdaml\b|\bvertex\b"   # evaluated or integrated in proofs of concept, not run in production
+_PRODQ=r"\b(?:production|productioni[sz]ed|deployed|shipped|at scale|live systems?)\b"
+_COUNTRYO=r"^(?:the )?(?:united states|u\.?s\.?a?\.?|canada|united kingdom|u\.?k\.?|european union|e\.?u\.?|india|australia|germany|france|singapore|mexico|brazil|israel|japan)\b"
+_USO=r"^(?:the )?(?:united states|u\.?s\.?a?\.?)(?![a-z])(?!.*\b(?:outside|not|except)\b)"
+# [question, options that must be there (two or more), true options, options never true, how]: closed = tick what is known, the rest is not true; none = the true answer is "none"; all = only when every option is decided
+TICKS=[
+ [r"\bregulations?\b.{0,40}\b(?:work\w*|experience\w*|familiar)\b|\b(?:compliance|regulat\w+|governance|security|privacy|audit)\b.{0,50}\b(?:frameworks?|standards?|regulations?|requirements?|regimes?|programs?|polic\w+|certifications?)\b.{0,60}\b(?:work\w*|experience\w*|familiar|implement\w*|support\w*|led|used)\b","",r"\bsoc ?-?2\b|\biso\b.{0,8}27001|\bnist\b|\bgdpr\b|\bccpa\b|\bkyc\b|\baml\b","","closed"],
+ [r"\bcertified\b|\b(?:which|what|list|select|hold|have|any|current|professional)\b.{0,60}\b(?:certifications?|certificates?|licen[cs]es?|designations?|accreditations?)\b|^(?:professional )?(?:certifications?|licen[cs]es?)\b","","(?!)","","none"],
+ [r"\b(?:languages?)\b",r"^(?:english|spanish|french|german|mandarin|chinese|hindi|tamil|portuguese|japanese|korean|italian|arabic|russian|dutch|hebrew|polish)\b",r"^(?:english|tamil|hindi)\b",r"\b(?:basic|beginner|elementary|limited|conversational|not)\b","closed"],
+ [r"\b(?:authori[sz]\w*|legally|eligible|right|permit\w*)\b.{0,40}\bwork\b|\bwork (?:authori[sz]ation|permit|visa|rights?)\b",_COUNTRYO,_USO,"","closed"],
+ [r"\b(?:current\w*|presently|now|where do you) (?:live|liv\w+|located|based|resid\w+)\b|\bwhere (?:are|do) you (?:located|based|live|reside)\b","",_BAYP+r"|\bcalifornia\b|\bwest coast\b|\bpacific\b|"+_USO,_OTHERP,"closed"],
+ [r"\b(?:offices?|locations?|cit(?:y|ies)|hubs?|sites?|places?|where|regions?)\b.{0,90}\b(?:work|based|prefer\w*|open|interest\w*|commut\w*|willing|able|available|relocat\w*|appl\w*|consider\w*)\b|\b(?:preferred|desired) (?:work )?(?:offices?|locations?|cit)","",_BAYP+r"|"+_NYP+r"|^(?:fully |100% )?remote\b(?!.{0,4}(?:canada|uk\b|emea|europe|latam|india|apac))|\bremote\b.{0,12}\b(?:us|usa|u\.s\.|united states)\b",_OTHERP+r"|\bcanada\b|\bemea\b|\beurope\b|\blatam\b|\bapac\b|\bindia\b|\bnew jersey\b","closed"],
+ [r"\b(?:work(?:ing)?|office|location) (?:arrangements?|models?|modes?|styles?|set-?ups?|environments?|preferences?)\b|\b(?:remote|hybrid)\b.{0,20}\b(?:hybrid|on-?site|in-?office)\b","",r"\bremote\b|\bhybrid\b",r"\b(?:5|five) days\b|\bfull[- ]?time (?:on-?site|in[- ]office)\b","closed"],
+ [r"\b(?:employment|engagement|contract)\b.{0,12}\btypes?\b|\btypes? of (?:employment|engagement|contract|opportunit\w+|work|roles?|positions?|jobs?)\b|\b(?:employment|work|job) (?:status|preferences?)\b",r"\bfull[- ]?time\b|\bpart[- ]?time\b|\bcontract\w*|\bintern\w*|\btemporary\b|\bpermanent\b",r"\bfull[- ]?time\b|\bpermanent\b|^w-?2\b|\bdirect hire\b|\bsalaried\b",r"\bpart[- ]?time\b|\bcontract\w*|\bintern\w*|\btemporary\b|\bfractional\b","closed"],
+ [r"\b(?:roles?|positions?|tracks?|levels?|job functions?|career paths?)\b.{0,60}\b(?:interest\w*|open to|looking for|consider\w*|prefer\w*|excit\w*|appeal\w*)\b|\b(?:interest\w*|open to|looking for|consider\w*|prefer\w*|excit\w*)\b.{0,60}\b(?:roles?|positions?|tracks?|job functions?|career paths?)\b","",r"\bindividual contributors?\b|\bic\b|\btech(?:nical)? leads?\b|\bstaff\b|\bprincipal\b|\bdistinguished\b|\barchitect\w*|\bengineering manag\w*|\bpeople manag\w*|^manag(?:er|ement)\b|\bdirectors?\b|\bhead of\b|\bvps?\b|\bvice president\b|\bcto\b|\bexecutives?\b|\bleadership\b|\bfounding\b|\bback-?end\b|\bplatform\b|\binfrastructure\b|\bdistributed systems?\b|\bai\b|\bmachine learning\b|\bagents?\b|\bdata (?:engineering|platform|infrastructure)\b|\bfull[- ]?stack\b|\bsoftware engineer\w*|^engineering\b|\bproduct (?:manag\w*|engineer\w*)|\bforward[- ]deployed\b|\bblockchain\b|\bcrypto\b",r"\bcontract\b|\bpart[- ]?time\b|\bintern\w*|\bfractional\b|\bsales\b|\bmarketing\b|\bdesign(?:er)?\b|\bsupport\b|\brecruit\w*|\bsecurity\b|\bmobile\b|\bios\b|\bandroid\b|\bfront-?end\b|\bhardware\b|\brobot\w*|\bembedded\b|\bfirmware\b|\bqa\b|\bresearch scien\w*|\bdata scien\w*|\blegal\b|\bfinance\b|\boperations\b|\bcustomer\b","closed"],
+ [r"\b(?:titles?|roles?|positions?)\b.{0,30}\b(?:held|had|been)\b","",r"\bcto\b|\bchief technology\b|\bdirector\b|\barchitect\b|\btech(?:nical)? lead\b|\bteam lead\b|\bfounder\b","","closed"],
+ [r"\b(?:teams?|functions?|disciplines?)\b.{0,40}\b(?:led|managed|lead|overseen|built|run)\b|\b(?:led|managed|overseen)\b.{0,40}\b(?:teams?|functions?|disciplines?)\b",r"\bback-?end\b|\bfront-?end\b|\bplatform\b|\binfrastructure\b|\bsre\b|\bdata\b|\bmobile\b|\bdesign\b|\bproduct\b|\bdevops\b|\bqa\b|\bmachine learning\b|\bml\b",r"\bback-?end\b|\bplatform\b|\binfrastructure\b|\bcloud\b|\bsre\b|\bsite reliability\b|\bmachine learning\b|\bml\b|\bai\b|\bblockchain\b|\bsmart contracts?\b|\bmobile\b|\bsoftware engineering\b|^engineering\b",r"\bdata (?:scien\w*|analyst\w*)|\bdesign\b|\bproduct (?:design|management)\b|\bsecurity\b|\bhardware\b","closed"],
+ [r"\b(?:industr(?:y|ies)|sectors?|verticals?|domains?)\b","",r"\bfinanc\w*|\bfin-?tech\b|\bbank\w*|\bcapital markets?\b|\btrading\b|\bhedge funds?\b|\basset management\b|\bwealth\b|\binvest(?:ment|ing)s?\b|\blending\b|\bcredit\b|\bcrypto\w*|\bweb ?3\b|\bblockchain\b|\bdigital assets?\b|\bdefi\b|\bhealth\w*|\bartificial intelligence\b|\bai\b|\bsaas\b|\bsoftware\b|\btechnology\b|\btech\b|\bstart-?ups?\b",r"\bgovernment\b|\bpublic sector\b|\bdefen[cs]e\b|\bed-?tech\b|\binsur\w*|\bbio-?tech\b|\blife sciences?\b|\bagri\w*|\bprop-?tech\b|\bclimate\b","closed"],
+ [r"\b(?:stages?|sizes?|types?|kinds?)\b.{0,30}\b(?:compan\w*|start-?ups?|organi[sz]ations?|business\w*)\b|\b(?:compan\w*|start-?ups?|organi[sz]ations?)\b.{0,12}\b(?:stages?|sizes?|types?)\b","",r"\bearly\b|\bseed\b|\bstart-?ups?\b|\bfounding\b|\bpublic(?:ly)?\b|\benterprise\b|\blarge\b|\bfortune\b|\ball of the above\b",r"\bpublic sector\b|\bgovernment\b","closed"],
+ [r"\bpayments?\b.{0,30}\b(?:rails?|methods?|networks?|systems?|types?)\b","",r"\bstable ?coins?\b|\btokeni[sz]ed\b|\bblockchain\b|\bcrypto\w*|\bon-?chain\b","","closed"],
+ [r"\bagents?\b.{0,40}\b(?:frameworks?|sdks?|librar\w+|orchestrat\w+|tool-?kits?)\b","",r"\blangchain\b|\blang ?graph\b|\bcrew ?ai\b|\bauto ?gen\b|\bopenclaw\b|\bcustom\b|\bin-?house\b|\b(?:my|our) own\b|\bhome-?grown\b|\bmodel context protocol\b|\bmcp\b","","closed"],
+ [r"\b(?:llms?|models?)\b.{0,30}\b(?:providers?|vendors?|apis?|famil\w+)\b|\bwhich (?:\w+ )?(?:llms?|(?:foundation |language )?models?)\b","",r"\bopen ?ai\b|\bgpt\b|\banthropic\b|\bclaude\b|\bllama\b|\bqwen\b|\bopen[- ](?:source|weights?)\b|\bself-?hosted\b|\blocal models?\b|\bhugging ?face\b|\bvertex\b","","closed"],
+ [r"\bvector\b.{0,20}\b(?:databases?|dbs?|stores?|search)\b","",r"\bpinecone\b|\bredis\b","","closed"],
+ [r"\bconfirm\b|\b(?:check|select|tick) (?:all|each)\b.{0,40}\b(?:true|statements?)\b|\bdo you meet\b|\bstatements?\b.{0,30}\b(?:true|apply|applies)\b|\b(?:minimum|basic) (?:requirements?|qualifications?)\b",r"^\s*(?:i\b|i'm\b|i've\b|i’m\b|yes\b|over\b|at least\b|able\b|must\b|authori[sz]ed\b)",r"\b(?:at least|over|older than|or) (?:the age of )?18\b|\b18 (?:years|or older)|\b(?:authori[sz]ed|eligible|right) to work in the (?:united states|u\.?s)|\bu\.?s\.? citizen\b|\b(?:based|live|living|located|reside|residing) in the (?:united states|u\.?s)|\bpacific (?:time|hours|business)|\bbachelor'?s?\b|\bwithout (?:visa )?sponsorship\b|\bstart (?:immediately|right away|within (?:\d+|two|three|four) (?:business )?(?:days|weeks))\b|\breliable transportation\b|\bdriver'?s licen[cs]e\b",r"\b(?:require|need|will need)\b.{0,30}\bsponsor\w*|\bvisa holder\b|\bnon-?u\.?s\b","all"],
+]
+TICK_SKIP=r"\b(?:native|first) language\b|\bmother tongue\b|\bhear\b|\bheard\b|\blearn(?:ed)? (?:about|of)\b|\bfind (?:out|us)\b|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))|\breferr\w*|\bethnic\w*|\brace\b|\bracial\b|\bgender\b|\bsexual\b|\borientation\b|\bdisab\w*|\bveteran\w*|\bmilitary\b|\bpronouns?\b|\bsanction\w*|\bcitizenship\b|\bidentify as\b|\bfaith\b|\breligio\w*|\bwhere have you seen\b"
+TICK_LEAVE=r"\b(?:prepar|complet|writ|fill|draft|assist|creat|submit)\w*\b.{0,40}\b(?:applications?|resume|cv|cover letter|answers?|responses?)\b|\b(?:never|not) (?:yet )?(?:used|worked|had|tried)\b|\bhaven'?t\b|\bleast\b(?! \d)|\bunfamiliar\b|\b(?:like|want|wish|hope|hoping|interested|eager|excited|plan\w*|looking) (?:to|in) (?:\w+ )?(?:learn|gain|develop|grow|improv)\w*|\bcontribut\w*|\bmaintain(?:er|ed)\b|\bopen[- ]source projects?\b|\bour (?:own )?(?:products?|platform|services?|solutions?|tools?|apps?)\b|\b(?:products?|services?) of ours\b|\bideal\b|\bmotivat\w*|\bmatters? (?:most |more )?to you\b|\bbenefits\b|\bperks\b"   # not a list of what the applicant knows or has done: theirs to answer
+TICK_FEW=r"\b(?:up to|at most|maximum(?: of)?|max\.?(?: of)?|no more than|top|choose|select|pick)\s+(?:your )?(?:top )?(\d|two|three|four|five)\b(?:\s*(?:-|to)\s*(\d))?"
+TICK_ORDER=[r"\bc\+\+",r"\bpython\b",r"\bgo\b|\bgolang\b",r"\brust\b",r"\bjava\b",r"\bdistributed systems?\b|\blow[- ]latency\b",r"\bagent\w*",r"\bllms?\b",r"\brag\b",r"\bkubernetes\b",r"\bkafka\b",r"\baws\b",r"\bpostgres\w*"]   # strongest first, for "select up to 3"
+TICK_BEST=r"\bc\+\+|\bpython\b|\bgo\b|\bgolang\b|\brust\b|\bjava\b"   # languages for "expert", "strongest"
+TICK_Q=r"\bselect all\b|\bcheck all\b|\ball that apply\b|\btick all\b|\bchoose all\b|\bmultiple (?:choice|selections?)\b|\benvironments\b|\bbest describes?\b|\bwhich (?:of (?:the following|these) )?(?:\w+ ){0,3}(?:technolog\w*|tools?|languages?|frameworks?|services|platforms?|types of|kinds of|practices|people-leadership|leadership|systems?|skills?|areas|databases?|librar\w+)\b|\bwhich of (?:the following|these)\b"
+def tick_set(q,opts):
+    """'Select all that apply': the indexes of the options that are true for the applicant; [] = none is known, leave the question open; None = another kind of question (source, race, one answer): the caller goes on as before."""
+    ql=(q or "").translate(_PLAIN).lower(); O=[(o or "").translate(_PLAIN).lower().strip() for o in opts]
+    if len(O)<2 or re.search(TICK_SKIP,ql) or all(re.match(r"(?:yes|no)\b",o) for o in O if o): return None
+    if re.search(TICK_LEAVE,ql): return []
+    few=re.search(TICK_FEW,ql); n=0
+    if few: n=max(int({"two":2,"three":3,"four":4,"five":5}.get(x,x)) for x in few.groups() if x)
+    if n==1: return None
+    def cut(ks):   # "select up to 3": the strongest first
+        if not n or len(ks)<=n: return ks
+        rank=lambda k: next((r for r,p in enumerate(TICK_ORDER) if re.search(p,O[k])),99)
+        return sorted(sorted(ks,key=lambda k:(rank(k),k))[:n])
+    prod=bool(re.search(_PRODQ,ql))
+    def true_ones(tt,tf): return [i for i,o in enumerate(O) if o and re.search(tt,o) and not (tf and re.search(tf,o)) and (not re.search(TICK_NEG,o) or "all of the above" in o) and not (prod and re.search(_NOTPROD,o))]
+    w=pick(q,CHOICE_RULES)
+    if w and w[0]=="__MULTI__":
+        ks=[]
+        for p in w[1:]:
+            k=best_index(opts,str(p))
+            if k is not None and k not in ks: ks.append(k)
+        return cut(ks)
+    if w and w[0]=="__ASK__": return []   # a rule that leaves the question to the applicant is final
+    for tq,to,tt,tf,how in TICKS:
+        if not re.search(tq,ql) or (to and sum(bool(re.search(to,o)) for o in O)<2): continue
+        if how=="none":
+            k=next((i for i,o in enumerate(O) if re.match(r"(?:none|no\b|n/?a\b|not applicable|i (?:do not|don'?t) (?:have|hold))",o)),None)
+            return [k] if k is not None else []
+        ks=true_ones(tt,tf)
+        if how=="all" and any(i not in ks and not (tf and re.search(tf,o)) for i,o in enumerate(O) if o): return []
+        return cut(ks)
+    if not re.search(TICK_Q,ql): return None
+    ks=true_ones(STACK_TRUE,STACK_FALSE)
+    if re.search(r"\blanguages?\b",ql) and re.search(r"\bexperts?\b|\bexpertise\b|\bstrongest\b|\bprimary\b|\bbest\b|\bdeep\w*\b",ql): ks=[k for k in ks if re.search(TICK_BEST,O[k])] or ks
+    if not ks and re.search(r"\benvironments?\b|\bbest describes?\b|\bcompan\w+|\borgani[sz]ation|\bcultures?\b|\bsettings?\b",ql): ks=true_ones(ENV_TRUE,STACK_FALSE)
+    return cut(ks) or None
 OPTION_TRUE=r"(currently )?(live|based|located|reside) in (the )?(sf |san francisco |greater )?bay area|santa clara|(live|based|located|reside) in (the )?(san francisco|silicon valley|california)|comfortable with a hybrid position commuting to the (san francisco|sf) office"
 async def dismiss_menu(page,inp=None):
     """Close an open dropdown/autocomplete menu. Blur first: on Wellfound the Escape key closes the whole apply modal."""
@@ -2354,7 +2428,7 @@ async def open_menu(control,inp):
     except Exception:
         try: await control.click(timeout=3000)
         except Exception: await inp.focus()
-HEAR_Q=re.compile(r"heard? about|learn about|find out about|how did you (first |initially )?(hear|learn|find)|\bsource\b|\breferred\b",re.I)   # \b: "preferred ..." questions are not source questions
+HEAR_Q=re.compile(r"heard? about|learn about|find out about|how did you (first |initially )?(hear|learn|find)|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))|\breferred\b",re.I)   # \b: "preferred ..." questions are not source questions
 HEAR_BAD=re.compile(r"recruit|employee|referr|refer(ral|red)|event|fair|conference|meetup|friend|colleague|agency|universit(?:y|ies)|college|school|alumni|campus|blog|podcast|hosted|inmail",re.I)   # LinkedIn IS the source (applicant, 2026-10-07); a LinkedIn recruiter / InMail is not
 LOC_Q=re.compile(r"location|city|where .{0,20}(based|live|located|reside)|residence",re.I)
 RACE_LBL=re.compile(r"\brace\b|\braces\b|racial|\bethn|\bethin",re.I)   # also misspelt labels ('State your Race/ Ethincity', Howden Oct 16)
@@ -3308,7 +3382,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         if pref and pref[0]=="__MULTI__": pref=pref[1:]   # multi-select rule used on a single-choice menu: its options in order
                         if pref==["__ASK__"]:
                             report["unanswered"].append({"type":"combo","label":lab[:160],"note":"AI-use question left for user"}); continue
-                        if pref and company and re.search(r"hear|learn about|find out|source",lab,re.I):
+                        if pref and company and re.search(r"hear|learn about|find out|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",lab,re.I):
                             cn=re.sub(r"(usa|inc|llc|corp)$","",company,flags=re.I).strip()   # the company's own careers page first, if listed
                             if re.search(r"indeed",str(CUR_JOB.get("src") or ""),re.I): pref=["Indeed","Indeed.com","Indeed Job Board","Job Board - Indeed","Job Board","Job Boards","Online Job Board","Job Posting","Other"]   # found on Indeed: say so
                             if re.search(r"\bdice\b",str(CUR_JOB.get("src") or ""),re.I): pref=["Dice","Dice.com","Job Board - Dice","Job Board","Job Boards","Online Job Board","Job Posting","Other"]   # found on Dice: say so
@@ -3341,7 +3415,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                     for k,v in extra.items():
                         if k.lower() in qlab.lower(): cands.append([v]); break
                     p1=pick(qlab,CHOICE_RULES); p2=pick(" ".join(o[1] for o in opts),CHOICE_RULES)
-                    if "wellfound" in (CUR_ATS or "").lower() and re.search(r"hear about|learn about|find out about|how did you (hear|find|learn)|source",qlab,re.I): cands.append(["Wellfound","AngelList","Wellfound (AngelList)"])   # applying through Wellfound: say so
+                    if "wellfound" in (CUR_ATS or "").lower() and re.search(r"hear about|learn about|find out about|how did you (hear|find|learn)|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",qlab,re.I): cands.append(["Wellfound","AngelList","Wellfound (AngelList)"])   # applying through Wellfound: say so
                     if p1 and p1!=["__ASK__"]: cands.append(p1)
                     if p2 and p2!=["__ASK__"] and p2 not in cands: cands.append(p2)
                     done=None
@@ -3466,29 +3540,20 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                             report["chosen"][(q or lab)[:60]]=", ".join(ticked)
                             if not ticked: report["unanswered"].append({"type":"checkbox","label":(q or lab)[:160],"note":"override matched no option","options":mem[:8]})
                             continue
-                        is_src=bool(re.search(r"hear about|learn about|find out about|source|referred|how did you find",q+" "+lab,re.I))
+                        ks=tick_set(q or lab,[b[1] for b in members])   # 2026-12-31: 'select all that apply': every option that is true for the applicant, nothing else
+                        if ks is not None:
+                            ticked=[]
+                            for k in ks:
+                                try: await tick(members[k][0]); ticked.append(members[k][1][:40])
+                                except Exception: pass
+                            if ticked: report["chosen"][(q or lab)[:60]]=", ".join(ticked)
+                            else: report["unanswered"].append({"type":"checkbox","label":(q or lab)[:160],"note":"select all that apply: none of the options is on file","options":[b[1] for b in members][:8]})
+                            continue
+                        is_src=bool(HEAR_Q.search(q+" "+lab) or re.search(r"how did you find",q+" "+lab,re.I))
                         want=pick(q or lab,CHOICE_RULES) or (["LinkedIn","Job Board","Online Job Board","Social Media","Other"] if is_src else None)
                         if not want or want==["__ASK__"]: continue   # no rule for this question: leave it for the applicant, never guess
-                        if want[0]=="__MULTI__":   # a rule listing every option true for the applicant (Oct 16 MariaDB): tick each one it names, nothing else
-                            mem=[b[1] for b in members]; ticked=[]
-                            for pv in want[1:]:
-                                bi=best_index(mem,str(pv))
-                                if bi is not None and mem[bi][:40] not in ticked:
-                                    try: await tick(members[bi][0]); ticked.append(mem[bi][:40])
-                                    except Exception: pass
-                            report["chosen"][(q or lab)[:60]]=", ".join(ticked)
-                            if not ticked: report["unanswered"].append({"type":"checkbox","label":(q or lab)[:160],"note":"multi rule matched no option","options":mem[:8]})
-                            continue
-                        if "wellfound" in report["ats"].lower() and re.search(r"hear|learn about|find out|source",q or lab,re.I): want=["Wellfound","AngelList","Wellfound (AngelList)","Other","Job board"]+want   # applying through Wellfound: say so, else Other
-                        if re.search(r"hear|learn about|find out|source",q or lab,re.I): members=[b for b in members if not HEAR_BAD.search(b[1])] or members   # never claim a referral, an event or a recruiter as the source (LinkedIn is the real source)
-                        if re.search(r"select all that apply|check all that apply|environments|best describes?|which (of the following )?(technolog|tools|languages|frameworks|services|platforms|types of|kinds of|practices|people-leadership|leadership)",q,re.I) and not re.search(r"hear|learn|source|where have you seen|personally done|ethnic|race|gender|disab|veteran|pronoun|sanction|citizenship|countr",q,re.I):
-                            # "which environments / technologies / practices (select all that apply)": tick every option true for the applicant
-                            ticked=[]
-                            for b in members:
-                                if (re.search(ENV_TRUE,b[1],re.I) or re.search(STACK_TRUE,b[1],re.I)) and not re.search(r"none of the above|not applicable|n/a|prefer not|^other\b",b[1],re.I):
-                                    try: await tick(b[0]); ticked.append(b[1][:40])
-                                    except Exception: pass
-                            if ticked: report["chosen"][(q or lab)[:60]]=", ".join(ticked); continue
+                        if "wellfound" in report["ats"].lower() and re.search(r"hear|learn about|find out|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",q or lab,re.I): want=["Wellfound","AngelList","Wellfound (AngelList)","Other","Job board"]+want   # applying through Wellfound: say so, else Other
+                        if re.search(r"hear|learn about|find out|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",q or lab,re.I): members=[b for b in members if not HEAR_BAD.search(b[1])] or members   # never claim a referral, an event or a recruiter as the source (LinkedIn is the real source)
                         choice=None
                         for pv in want:
                             bi=best_index([b[1] for b in members],pv)
