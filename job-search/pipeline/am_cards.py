@@ -30,7 +30,7 @@ now = time.gmtime(); N = sum(map(len, C.values())); day = lambda d: time.strftim
 def card(x, d, t):
     u = x.get("apply_url") or x["url"]; f = FILL.search(urlsplit(u).netloc) is not None
     return (f'<li id="{x["id"]}"><label class="done"><input type="checkbox" aria-label="Done"></label><div><h3><a href="{e(u)}" target="_blank" rel="noopener">{e(x["title"])}</a></h3>'
-            f'<p class="co">{e(x["company"])}</p><p class="facts"><span>{e(t["place"])}</span><span>{"Pay " if t["pay"].startswith("not") else ""}{e(t["pay"])}</span><span>{"Found" if t.get("found") else "Posted"} {day(d)}</span></p>'
+            f'<p class="co">{e(x["company"])}</p><p class="facts"><span>{e(t["place"])}</span><span>{"Pay " if t["pay"].startswith("not") else ""}{e(t["pay"])}</span><span>{"Found" if t.get("found") else "Posted"} {day(d)}{", our 7-day limit ends tonight" if d == CUT else ""}</span></p>'
             f'<p>{e(t["what"])}</p><p class="why"><b>Needs you:</b> {e(t["why"])}{" <span class=fill>Form filler works here</span>" if f else ""}</p></div></li>')
 B = "".join(f'<section><h2>{e(nm)} <span>{len(C[k])}</span></h2><ol>' + "".join(card(x, d, t) for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"]))) + "</ol></section>" for k, nm in G if C[k])
 Q = [[], [], [], []]
