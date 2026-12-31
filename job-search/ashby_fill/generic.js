@@ -308,7 +308,7 @@ function attrKey(el, q) {   // ... or by its autocomplete / name / id attributes
 
 // ---------------- rules (the exported tables, same order and matching as core.js / apply.py) ----------------
 function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...), undefined when no rule matches (core.js ruleFor: work authorization first, special hyphens, the employer's own name)
-  const v = L.ruleFor(label, kind);
+  const v = L.payFit(label, L.ruleFor(label, kind));
   return JOB.why && typeof v === 'string' && v === R.WHY_US ? JOB.why : v;
 }
 function pickText(q) {   // a rule's text answer: string, '' (the rule says leave it empty) or null (no rule / not set up yet)
@@ -454,6 +454,7 @@ function setupJob() {
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid/i.test(info.desc));
   const run = window.__AKF_AMRUN && window.__AKF_AMRUN.state(), it = run && run.items && run.items[run.i];   // the guided Apply Myself run knows the earlier applications at this employer
   L.setJobRules(it && Array.isArray(it.p) ? { prior: it.p, last: it.pd, talked: it.iv, same: it.s } : {});
+  JOB.pay = L.payTop(it && it.y) || L.payTop(L.postingPay());   // top of the posted range: from the list, else from the page
   JOB.why = info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : '';
   JOB.plan = {};
 }
@@ -599,7 +600,7 @@ function techOk(q, req) {   // a technical question with no rule: the applicant'
 }
 const DATE_PH = /^(mm|dd|yyyy|m|d)[\/.\- ](mm|dd|yyyy|m|d)[\/.\- ](mm|dd|yyyy|yy)$/i;
 function dateFor(q, fmt) {   // core.js answerDate: a start / availability date is two weeks out, a signature date is today
-  const plus = /start|available|availability|join|begin|notice/i.test(q) ? 14 : (/today|date of application|signature|sign/i.test(q) ? 0 : null);
+  const plus = /start|available|availability|join|begin|notice/i.test(q) ? L.startIn() : (/today|date of application|signature|sign/i.test(q) ? 0 : null);
   if (plus == null) return null;
   const d = new Date(Date.now() + plus * 86400000), mm = String(d.getMonth() + 1).padStart(2, '0'), dd = String(d.getDate()).padStart(2, '0'), yy = String(d.getFullYear());
   if (fmt === 'iso') return `${yy}-${mm}-${dd}`;
@@ -609,7 +610,7 @@ function dateFor(q, fmt) {   // core.js answerDate: a start / availability date 
 const PAY_WANTED = /\b(expected|desired|target|minimum|required)\b.{0,30}\b(salary|pay|compensation|rate|ctc|base)\b|\b(salary|pay|compensation|ctc)\b.{0,30}\b(expectations?|expected|desired|requirements?|required)\b/i;
 function fitText(q, v, max) {   // a field with a length limit: a shorter true answer or whole sentences; '' = left to the applicant. Never a cut-off phrase (2026-12-29: "I prefer" in an 8-character field)
   const first = list => list.find(s => s.length <= max) || '';
-  if (PAY_WANTED.test(q) && !/\b(current|present|existing|last|previous)\b/i.test(q)) return first(['$250,000 - $325,000', '$250,000', '250000', '250k']);
+  if (PAY_WANTED.test(q) && !/\b(current|present|existing|last|previous)\b/i.test(q)) { const p = JOB.pay && JOB.pay < 250000 ? JOB.pay : 250000; return first([L.payFit(q, '$250,000 - $325,000'), '$' + p.toLocaleString('en-US'), String(p), Math.floor(p / 1000) + 'k']); }
   if (/notice period|how soon|when (can|could) you (start|join)|start date|available to start|availability to start/i.test(q)) return first(['Immediately, or within 2 weeks', 'Within 2 weeks', 'Immediately', '2 weeks']);
   let end = -1;
   for (let i = 0; i < max && i < v.length; i++) if (/[.!?]/.test(v[i]) && (i + 1 === v.length || /\s/.test(v[i + 1]))) end = i;

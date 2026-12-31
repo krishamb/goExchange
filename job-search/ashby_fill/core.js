@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.14';
+const VERSION = '2026-12-31.15';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -77,10 +77,13 @@ const today = (plusDays = 0, yy = false) => {
   const mm = String(d.getMonth() + 1).padStart(2, '0'), dd = String(d.getDate()).padStart(2, '0');
   return `${mm}/${dd}/${yy ? String(d.getFullYear()).slice(2) : d.getFullYear()}`;
 };
+const startIn = () => { const w = new Date(Date.now() + 14 * 86400000).getDay(); return 14 + (w === 6 ? 2 : w === 0 ? 1 : 0); };   // the start date on forms: two weeks from today, never a weekend day
+const dateAs = (n, f) => { const d = new Date(Date.now() + n * 86400000), p = x => String(x).padStart(2, '0'), M = 'January February March April May June July August September October November December'.split(' '); return f.replace(/[mdyYB]/g, c => c === 'm' ? p(d.getMonth() + 1) : c === 'd' ? p(d.getDate()) : c === 'Y' ? d.getFullYear() : c === 'y' ? p(d.getFullYear() % 100) : M[d.getMonth()]); };
 function sub(v) {
   if (Array.isArray(v)) return v.map(sub);
   if (typeof v !== 'string') return v;
   const m = me();
+  if (v.includes('{{date:') || v.includes('{{start}}')) v = v.replace(/\{\{start\}\}/g, () => today(startIn())).replace(/\{\{date:(\d+):([^}]+)\}\}/g, (_, n, f) => dateAs(+n, f));
   return v.replace(/\{\{(email|phone|street|zip|today)\}\}/g, (_, k) => k === 'today' ? today(0, true) : (m[k] || '')).replace(/^\s*,\s*/, '').replace(/^\s*santa clara,[^0-9]*?,\s*(?=santa clara,)/i, '');   // no street saved: the city line starts without a stray comma
 }
 const P = new Proxy({}, { get: (_, k) => (['email', 'phone', 'street', 'zip'].includes(k) ? me()[k] || '' : R.PROFILE[k] || '') });
@@ -101,7 +104,7 @@ const NO_TECH = rx(...R.NO_TECH), TECH_WORK = rx(...R.TECH_WORK), TECH_ASKS = rx
 const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
 const STACK_TRUE = rx(R.STACK_TRUE, 'i'), ENV_TRUE = rx(R.ENV_TRUE, 'i'), OPTION_TRUE = rx(R.OPTION_TRUE, 'i');
 const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
-const JOB = { why: '', why2: '', whyFor: new Map(), listed: '', textRules: [], choiceRules: [], bay: false, ny: false };
+const JOB = { why: '', why2: '', whyFor: new Map(), listed: '', textRules: [], choiceRules: [], bay: false, ny: false, pay: 0 };
 // 2026-12-31: special hyphens ("non\u2011compete"), special spaces and invisible characters, as tools/apply.py _PLAIN: the rules only know "-" and " "
 const plain = s => (s || '').replace(/[\u2010-\u2013\u2212\uFE63\uFF0D]/g, '-').replace(/[\u00A0\u2002\u2003\u2007\u2009\u202F]/g, ' ').replace(/[\u00AD\u200B-\u200D\u2060\uFEFF]/g, '');
 // 2026-12-31: the employer's own name is no topic. Tested with the names of 7,300 followed boards: a name like Zip drew the zip code, Superpower a blank, Citizen the citizenship (about 130
@@ -169,7 +172,44 @@ function pick(label, kind) {
   const v = ruleFor(label, kind);
   if (v === undefined) return null;
   if (JOB.why && typeof v === 'string' && v === R.WHY_US) return fitAsk(label, whyText(kind === 'text' ? label : ''));
-  return fitAsk(label, sub(v));
+  return fitAsk(label, payFit(label, sub(v)));
+}
+// 2026-12-31: what the applicant wants to earn stays inside the pay range the job states (tools/apply.py pay_top, pay_fit, the same tests). JOB.pay = top of that range, 0 = not stated.
+const PAY_N = String.raw`(\d{1,3}(?:,\d{3})+|\d{5,6}|\d{2,3}(?:\.\d+)?)(?:\.\d\d)? ?([kK]\b)?`;
+const PAY_R = new RegExp(String.raw`(\$|\busd) ?` + PAY_N + String.raw`(?: ?usd\b)?(?: ?(?:/|per |a )(?:yr|year|annum)\b)? ?(?:-|to|and|through) ?(?:(?:us ?)?\$ ?|usd ?)?` + PAY_N + String.raw`|()\b` + PAY_N + String.raw`(?: ?usd\b)? ?(?:-|to) ?` + PAY_N + String.raw`(?= ?(?:usd|per year|annually|/ ?(?:yr|year))\b)`, 'gi');
+function payTop(text) {   // the highest yearly pay a text states as a range, 0 when it states none
+  const t = String(text || '').replace(/[\u2010-\u2015\u2212]/g, '-').slice(0, 80000).replace(/\s+/g, ' '); let best = 0;
+  for (const m of t.matchAll(PAY_R)) {
+    const [a, ak, b, bk] = m[1] !== undefined ? m.slice(2, 6) : m.slice(7, 11);
+    let lo = +a.replace(/,/g, ''), hi = +b.replace(/,/g, '');
+    if (ak || (bk && lo < 1000)) lo *= 1000;
+    if (bk || (ak && hi < 1000)) hi *= 1000;
+    if (lo >= 60000 && lo <= hi && hi <= 900000 && hi <= lo * 3) best = Math.max(best, Math.trunc(hi));
+  }
+  return best;
+}
+function postingPay() {   // the posting's own text without its form: the answer options of a pay question are no posted range
+  let h = '';
+  for (const s of document.querySelectorAll('script[type="application/ld+json"]')) { try { for (const x of [].concat(JSON.parse(s.textContent))) { if (!x) continue; h += ' ' + String(x.description || '').replace(/<[^>]+>/g, ' ').replace(/&(mdash|ndash|#821[12]);/g, '-').replace(/&(nbsp|#160);/g, ' '); const w = x.baseSalary && x.baseSalary.value; if (w && /year/i.test(w.unitText || '') && w.minValue && w.maxValue) h += ` $${w.minValue} - $${w.maxValue}`; } } catch (_) { /* not JSON */ } }
+  try { const b = document.body.cloneNode(true); b.querySelectorAll('form,select,fieldset,textarea,script,style,[role="listbox"],[role="radiogroup"],.ashby-application-form-container').forEach(x => x.remove()); h += ' ' + b.textContent.slice(0, 80000); } catch (_) { /* no body yet */ }
+  return h;
+}
+const money = n => '$' + n.toLocaleString('en-US');
+function payFit(q, v) {
+  const top = (/\be\.?g\b|example|format|such as/i.test(q || '') ? 0 : payTop(q)) || JOB.pay || 0;
+  if (!(top >= 60000 && top < 325000)) return v;
+  const lo = top >= 260000 ? 250000 : Math.min(top, 250000), hi = top >= 260000 ? top : lo, rng = hi > lo ? `${money(lo)} - ${money(hi)}` : money(hi);
+  if (typeof v === 'string') {
+    const s = v.trim(), mo = n => money(Math.floor(Math.floor(n / 12) / 100) * 100);
+    if (['200000', '250000', '325000'].includes(s) && /salary|compensation|\bpay\b|\bctc\b|remuneration|earn|\brate\b|\bbase\b/i.test(q || '')) return String(Math.min(+s, hi));
+    if (s.startsWith('$21,000 - $27,000 per month')) return `${mo(lo)}${hi > lo ? ' - ' + mo(hi) : ''} per month (about ${rng} per year)`;
+    return v.replace(/(USD ?)?\$?250,000 - \$?325,000/g, (_, u) => u ? 'USD ' + rng.replace(/\$/g, '') : rng);
+  }
+  if (Array.isArray(v) && v.some(x => typeof x === 'string' && x.startsWith('__PAY__'))) {
+    const over = x => { const b = numBand(x, true); return !!b && b[0] >= 1000 && b[0] > top; };
+    return [hi > lo ? `__PAY__${lo}-${hi}` : `__PAY__${hi - 5000}-${hi}`, ...v.filter(x => !x.startsWith('__PAY__') && !over(x))];
+  }
+  return v;
 }
 // options a work-authorization / citizenship question never takes (tools/apply.py sponsor_claim / status_claim, the same tests):
 // 'Yes, but I will need sponsorship', 'H-1B / OPT', 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder', 'not authorized to work'.
@@ -800,7 +840,7 @@ async function answerCheckboxes(e, q, rep) {
 }
 async function answerDate(e, q, input, rep) {
   if (input.value) return true;
-  const v = /start|available|availability|join|begin|notice/i.test(q) ? today(14) : (/today|date of application|signature|sign/i.test(q) ? today(0) : null);
+  const v = /start|available|availability|join|begin|notice/i.test(q) ? today(startIn()) : (/today|date of application|signature|sign/i.test(q) ? today(0) : null);
   if (!v) return false;
   setValue(input, v); input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); leave(input); await sleep(300);
   const ok = !!input.value; if (ok) rep.filled.push([q, v]);
@@ -967,6 +1007,7 @@ async function fillForm(opts = {}) {
   setPlace(info.desc.slice(0, 1500), [opts.loc, ldPlace()].filter(Boolean).join('; '));
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(info.desc.slice(0, 1500)) && /hybrid/i.test(info.desc));   // Bay Area on-site / hybrid and NY hybrid are fine (applicant's rules)
   setJobRules(opts);
+  JOB.pay = payTop(opts.loc) || payTop(postingPay());
   JOB.listed = opts.company || '';
   JOB.own = !!opts.why;   // texts written ahead of time for this very posting (item.w / item.w2 of a run page)
   JOB.why = opts.why || whyFor(info.company || opts.company, info.title, info.desc); JOB.why2 = opts.why2 || (JOB.own ? '' : sub(R.WHY_US)); JOB.whyFor = new Map();
@@ -1649,10 +1690,10 @@ async function boot() {
   if (curJobId() && (auto || window.__AKF) && (SITE === 'ashby' || /\/apply\/?$/.test(location.pathname))) { await sleep(1500); return run({ manual: true, submit: !!(window.__AKF && window.__AKF.auto) }); }
   ui(); status('Open an application, then click Fill.'); buttons([['Fill this application', () => run({ manual: true }), true], ...LOG_BTNS()]);
 }
-window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
+window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, payFit, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, payTop, postingPay, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

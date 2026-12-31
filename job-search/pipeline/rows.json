@@ -84419,5 +84419,17 @@
   "sent": [
    "2026-12-31T18:37:01Z"
   ]
+ },
+ {
+  "route": "bot_hold",
+  "ats": "greenhouse",
+  "company": "ICONIQ",
+  "title": "AI Engineer",
+  "url": "https://job-boards.greenhouse.io/iconiq/jobs/8516949",
+  "apply_url": "https://job-boards.greenhouse.io/iconiq/jobs/8516949",
+  "note": "Posted 2026-12-31 (greenhouse); hybrid, San Francisco or New York (hybrid); $175,000 - $200,000. Posted 2026-12-31 (greenhouse, employer); San Francisco or New York (hybrid); $175,000 - $200,000. Applied AI team of an investment firm: AI platform, agents, tool calling, retrieval, evaluation frameworks, monitoring; Python, Kubernetes, Terraform, AWS or Azure; MCP and financial-services experience preferred; 5+ years. Source: Greenhouse pass h1231g.",
+  "id": "d438e76f6467",
+  "added": "2026-12-31T18:53:44Z",
+  "sent": []
  }
 ]

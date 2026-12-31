@@ -37,7 +37,7 @@ Q = [[], [], [], []]
 for k, _ in G:
     for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"])):
         u = x.get("apply_url") or x["url"]; h_ = urlsplit(u).netloc.lower(); i = 0 if RUN1.search(h_) else 1 if RUN2.search(h_) else 2 if RUN3.search(h_) else 3 if RUN4.search(h_) else None
-        if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"], **gates.facts(x["company"], x["title"])})
+        if i is not None: Q[i].append({"id": x["id"], "c": x["company"], "t": x["title"], "u": u, "w": t["why"], "y": t["pay"], **gates.facts(x["company"], x["title"])})
 Q = Q[0] + Q[1] + Q[2] + Q[3]; QJ = json.dumps(Q).replace("</", "<\\/")
 nf = sum(1 for v in C.values() for _, _, x, _ in v if FILL.search(urlsplit(x.get("apply_url") or x["url"]).netloc))
 H = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Myself, {time.strftime("%b %-d", time.gmtime(time.time() - 8 * 3600))}</title><style>

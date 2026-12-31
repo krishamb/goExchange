@@ -896,7 +896,7 @@ async def fill_field(page, job, f):
         return await text_to(f"$250,000 - ${_pm:,}" if _pm >= 260000 else f"${min(_pm, 250000):,}")
     if 0 < _pm < 325000 and kind in ("listbox", "radio") and re.search(r"salary|compensation|\bpay\b", low) and re.search(r"desired|expect|requir|target", low) and "deferred" not in low \
        and not re.search(r"\bcurrent(ly)?\b|previous|most recent|\blast\b|disclos|acknowledg|align|comfortable|sponsor", low):   # 2026-12-31 Guidehouse: the same question as a menu of ranges ('$160,000 - $180,000' ...)
-        v = await choose([f"__PAY__250000-{_pm}" if _pm >= 260000 else f"__PAY__{max(180000, min(_pm, 250000) - 20000)}-{min(_pm, 250000)}"])
+        v = await choose([f"__PAY__250000-{_pm}" if _pm >= 260000 else f"__PAY__{min(_pm, 250000) - 5000}-{min(_pm, 250000)}"])
         if v: return v
     # ---- the fixed My Information fields
     if re.search(r"firstname$", fid, re.I) or re.search(r"^(given|first) name", low): return await text_to(FIRST)
@@ -1590,6 +1590,7 @@ async def run_one(ctx, item, s):
         except Exception: pass
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
+    G["set_pay"](item.get("pay_max"), item.get("pay"), item.get("loc"))   # pay answers stay inside the posted range (2026-12-31)
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):
             job.report["result"] = "NOT SUBMITTED: do-not-apply company"; return job.report
@@ -1621,6 +1622,7 @@ async def run_one(ctx, item, s):
         if _top and _top < _floor and not item.get("pay_ok"):
             job.report["result"] = f"NOT SUBMITTED: pay tops out at ${_top:,} (floor ${_floor:,})"; return job.report
         if _top and not item.get("pay_max"): item["pay_max"] = _top   # salary answers stay inside the posted range
+        G["set_pay"](item.get("pay_max"), item.get("pay"), item.get("loc"))
         if await page.locator(CAPTCHA).count():
             job.report["result"] = "NOT SUBMITTED: captcha/bot check on the job page (not bypassed)"; return job.report
         if await page.locator(f'{A("legalNoticeDeclineButton")}:visible').count():   # cookie banner: strictly necessary cookies only

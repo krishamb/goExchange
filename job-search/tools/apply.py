@@ -171,7 +171,7 @@ TEXT_RULES=[
  (r"years of (hands-on )?(experience )?(with )?(databricks|apache spark|spark)", "10"),   # applicant 2026-10-12
  (r"percentage of back ?-?end|back ?-?end .{0,20}vs\.? .{0,10}front ?-?end", "About 65% back-end, 35% front-end"),   # applicant 2026-10-12
  (r"(work|working) .{0,30}(us )?eastern time( zone)? hours|eastern time zone hours", "Yes. I am based in Pacific time (Santa Clara, CA) and can work full-time US Eastern hours."),   # applicant 2026-10-12
- (r"on what date can you start|date available for work|available start date|what date would you be available to (onboard|start|join)", "10/22/2026"),
+ (r"on what date can you start|date available for work|available start date|what date would you be available to (onboard|start|join)|^(?=.*(mm ?[/-] ?dd|dd ?[/-] ?mm ?[/-] ?yy|month/day))(?=.*\b(start|available|availability|join|begin)\b)", time.strftime("%m/%d/%Y", time.localtime(time.time()+86400*(14+{5:2,6:1}.get(time.localtime(time.time()+14*86400).tm_wday,0))))),   # two weeks from today, never a weekend day; until 2026-12-31 this was the fixed date 10/22/2026
  (r"describe your experience building or implementing ai-assisted analytics", "Yes. I built a multi-model evaluation platform with a 121-measure scorecard, a benchmarking UI and 3 MCP servers / 9 tools, and I design RAG and multi-agent workflows (LangChain, LangGraph, MCP, tool calling, model routing). I treat these the way I run financial platforms: data stays behind least-privilege, audited tool access with strong security controls; answers are grounded in retrieved sources and measured with evaluation suites before release, so accuracy and hallucination are tracked rather than assumed; and model choices, approvals and changes are recorded as decisions, with security, legal and compliance (GDPR/CCPA, secure SDLC) involved from the start."),   # 10-15 Cambium Learning (resume facts only)
  (r"specify details from your answer above|please specify .{0,30}\(?example: job board name", "Found the posting on the company's careers page; no employee referral."),   # 10-15 Samsung Research America: follow-up to the source question (found by our Greenhouse board sweep)
  (r"state your name and (the )?current date|your name and today.?s date", "Ambarish Krishnamurthy, "+time.strftime("%m/%d/%Y")),
@@ -496,7 +496,7 @@ CHOICE_RULES=[
  (r"^(?:have|did) you\b.{0,30}\b(?:founded|co-?founded|started) (?:a |an |any |your own |one or more )?(?:\w+ )?(?:compan(?:y|ies)|start-?ups?|business(?:es)?)\b|\bbeen a (?:co-?)?founder\b", ["Yes","yes"]),
  (r"\b(?:speak|fluent|fluency|proficien\w*|conversational)\b.{0,30}\b(?:spanish|french|german|mandarin|chinese|cantonese|japanese|korean|portuguese|italian|russian|arabic|hebrew|dutch|polish|turkish|vietnamese|tagalog|swedish|danish|norwegian)\b", ["No","no","None","Not at all","No proficiency"]),   # English, Tamil, Hindi
  (r"\bconsidered for (?:any )?(?:other|similar|future|additional|related|alternative) (?:\w+ )?(?:roles?|positions?|opportunit\w*|openings?|jobs?)\b", ["Yes","yes","I agree","I consent"]),
- (r"\b(?:salary|compensation|base|pay|rate|range)\b[^$]{0,70}\$ ?(?:[4-9]\d|1[0-7]\d)(?:,\d{3}|k)\b(?!.*\$? ?(?:1[89]\d|[2-9]\d\d)(?:,\d{3}|k)\b)", ["__ASK__"]),   # a pay range that ends below $180K is the applicant's decision
+ (r"\b(?:salary|compensation|base|pay|rate|range|budget)\b[^$]{0,70}\$ ?(?:[4-9]\d|1[0-7]\d)(?:,\d{3}|k)\b(?!.*\$? ?(?:1[89]\d|[2-9]\d\d)(?:,\d{3}|k)\b)", ["__ASK__"]),   # a pay range that ends below $180K is the applicant's decision
  # 2026-12-31: former employers of the applicant: Yes to "have you ever ..." and "are you a former ... employee", No to "are you currently employed by ..."
  (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion))(?=[\s\S]*\b(?:former|formerly|past|previous|previously|ever|before|prior)\b)[\s\S]*(?:\b(?:work(?:ed|ing)?|employ(?:ed|ee|ees|ment)|contractor|intern(?:ed)?)\b[\s\S]{0,80}(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion)|(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion)[\s\S]{0,40}\b(?:employees?|contractor|intern|teammate|associate|colleague)\b)", ["Former employee","Former Employee","Former","Yes, former employee","Yes - former employee","I am a former employee","Previously employed","Past employee","Yes","yes"]),
  (r"^(?![\s\S]*\b(?:relatives?|family|spouse|related to|friends?|know (?:any|some)one|household|cohabitants?|domestic partner|referr(?:ed|al)|accounts?|customers?|clients?|non-?compete|restrict\w*)\b)(?=[\s\S]*(?:yahoo|jp ?morgan|morgan stanley|bloomberg|\bcadence\b(?! (?:solutions|health|care|bank|education|aerospace|therapeutics))|\bankr\b|bank of america|merrill lynch|barclays|mantara|hold brothers|motocho|hyperion))[\s\S]*\b(?:currently|presently|current|present)\b[\s\S]*\b(?:work(?:ing)?|employed|employee)\b", ["No","no"]),
@@ -512,6 +512,7 @@ CHOICE_RULES=[
   (r"\b(certify|confirm|represent|warrant|agree|acknowledge)\b.{0,200}\b(will not|does not|do not|would not|shall not|won.?t) (violate|conflict|breach|be in (violation|conflict|breach))", ["Yes","yes","I certify","I confirm","I agree"]),
   (r"\belected official\b|\b(held|hold) (a |any )?(role|position|office) with a government|political(ly)? (office|exposed)", ["No","no","None","Not applicable","N/A"]),
   (r"^(?!.*\b(what|which|how much|current)\b)(?=.*(salary|compensation|\bpay\b|pay range|base range))(?=.*\b(align\w*|comfortable|within your|acceptable|in line|meets? your|match\w* your|work for you|proceed\w*|salary cap|can.?t exceed|cannot exceed)\b)", ["Yes","yes","I confirm","I agree","I understand","Yes, I understand","Aligned"]),
+  (r"^(?!.*\b(?:what|which|how much|current|describe)\b)(?=.*(?:\b(?:posted|listed|stated|advertised|target|salary|pay|compensation) range\b|\brange (?:of \$|listed\b|posted\b|stated\b)|\bbudget for this (?:role|position)\b))(?=.*\b(?:align\w*|within the|works? for you|acceptable|comfortable|in line|meets? your|match\w* your)\b)", ["Yes","yes","I confirm","I agree","I understand","Yes, I understand","Aligned"]),   # 2026-12-31: "Does the posted range of $175,000 - $200,000 align with your expectations?"; a range that ends below $180K is asked first (rule above)
   (r"^(?=.*\bhow many years\b)(?=.*\b(back-?end|software|python|java|c\+\+|server-side|distributed|programming)\b)", ["25+ years","25+","20+ years","20+","More than 20 years","20 or more","15+ years","15+","More than 15 years","15 or more","Over 15","15-20 years","15-20","12+","10+ years","10+","10 or more years","10 or more","More than 10 years","More than 10","Over 10","11+","9+","8+ years","8+","8 or more","More than 8 years","More than 8","7+ years","7+","More than 7 years","6+ years","6+","More than 6 years","5+ years","5+","More than 5 years","5 or more","5-10 years","5-10"]),
   (r"(which|what|how).{0,80}(describe|best describes|characteri[sz]e).{0,100}(use|using|usage|integration|experience|proficiency|comfort).{0,80}(ai (coding )?(agents?|tools?|assistants?)|generative ai|genai|ai-assisted)", ["Harness builder","I build my own","I actively integrate AI","I have redesigned my workflow","I design or automate workflows with AI","Agentic practitioner","Power user","Expert","Advanced","I use AI daily","I use them daily","Daily","I use them regularly","I regularly","Regularly","Regular assistant user"]),
   (r"primary.{0,40}cloud (platform|provider)|cloud (platform|provider).{0,60}(primary|most experience|strongest|primarily)", ["Primarily AWS","AWS","Amazon Web Services","AWS (Amazon Web Services)"]),
@@ -2142,6 +2143,43 @@ def fit_ask(q,v):
     fits=lambda i,e: i<n if kind=="s" else len(v[:e].split())<=n if kind=="w" else e<=n
     good=[e for i,e in enumerate(ends) if fits(i,e)]
     return v[:good[-1]].strip() if good else v
+# ---- 2026-12-31: what the applicant wants to earn stays inside the pay range the job states. Only the Workday bot did this: a dry run for a job at $175,000-$200,000 would have asked
+# for $250,000 - $325,000. The filler has the same functions (core.js payTop, payFit).
+JOB_PAY=0   # top of the posted range in dollars a year, set per job by set_pay(); 0 = not stated
+_PAY_N=r"(\d{1,3}(?:,\d{3})+|\d{5,6}|\d{2,3}(?:\.\d+)?)(?:\.\d\d)? ?([kK]\b)?"
+_PAY_R=re.compile(r"(\$|\busd) ?"+_PAY_N+r"(?: ?usd\b)?(?: ?(?:/|per |a )(?:yr|year|annum)\b)? ?(?:-|to|and|through) ?(?:(?:us ?)?\$ ?|usd ?)?"+_PAY_N+r"|()\b"+_PAY_N+r"(?: ?usd\b)? ?(?:-|to) ?"+_PAY_N+r"(?= ?(?:usd|per year|annually|/ ?(?:yr|year))\b)",re.I)
+def pay_top(text):
+    """The highest yearly pay a text states as a range ("$175,000-$200,000", "$160K - $210K", "$160-210K", "180,000 to 220,000 USD"); 0 when it states none."""
+    t=re.sub(r"\s+"," ",re.sub("[\u2010-\u2015\u2212]","-",str(text or ""))[:80000]); best=0
+    for m in _PAY_R.finditer(t):
+        g=m.groups(); a,ak,b,bk=g[1:5] if g[0] is not None else g[6:10]
+        lo,hi=float(a.replace(",","")),float(b.replace(",",""))
+        if ak or (bk and lo<1000): lo*=1000
+        if bk or (ak and hi<1000): hi*=1000
+        if 60000<=lo<=hi<=900000 and hi<=lo*3: best=max(best,int(hi))
+    return best
+def set_pay(*src):
+    """Every bot says before a form what the job pays at most: a number, the queue item's pay or place, or the posting's own text. The first one that states it counts."""
+    global JOB_PAY
+    JOB_PAY=0
+    for x in src:
+        n=int(float(x)) if re.fullmatch(r"\d{5,7}(?:\.0+)?",str(x or "").strip()) else pay_top(x)
+        if n: JOB_PAY=n; return
+def pay_fit(q,v):
+    """The standing pay answer ($250,000 - $325,000), lowered into the posted range when that range (or the one the question names) ends below it; every other answer stays as it is."""
+    top=(0 if re.search(r"\be\.?g\b|example|format|such as",q or "",re.I) else pay_top(q)) or JOB_PAY or 0
+    if not 60000<=top<325000: return v
+    lo,hi=(250000,top) if top>=260000 else (min(top,250000),)*2
+    rng=f"${lo:,} - ${hi:,}" if hi>lo else f"${hi:,}"
+    if isinstance(v,str):
+        s=v.strip()
+        if s in ("200000","250000","325000") and re.search(r"salary|compensation|\bpay\b|\bctc\b|remuneration|earn|\brate\b|\bbase\b",q or "",re.I): return str(min(int(s),hi))
+        if s.startswith("$21,000 - $27,000 per month"): return f"${lo//12//100*100:,}"+(f" - ${hi//12//100*100:,}" if hi>lo else "")+f" per month (about {rng} per year)"
+        return re.sub(r"(USD ?)?\$?250,000 - \$?325,000",lambda m: "USD "+rng.replace("$","") if m.group(1) else rng,v)
+    if isinstance(v,(list,tuple)) and any(isinstance(x,str) and x.startswith("__PAY__") for x in v):
+        over=lambda x: (lambda b: bool(b) and b[0]>=1000 and b[0]>top)(num_band(x,True))
+        return [f"__PAY__{lo}-{hi}" if hi>lo else f"__PAY__{hi-5000}-{hi}"]+[x for x in v if not x.startswith("__PAY__") and not over(x)]
+    return v
 def pick(label,rules):
     # 2026-12-31: a form wrote "non\u2011compete" with the non-breaking hyphen; no rule knew it and a general consent rule answered Yes to "do you have agreements that restrict you". Every
     # special hyphen counts as "-" and every special space as " ", and invisible characters are dropped, before the rules look at a question.
@@ -2155,7 +2193,7 @@ def pick(label,rules):
     if i<0: return None
     val=rules[i][1]
     if isinstance(val,str) and (val=="\x00WHY_US\x00" or (ANS.get("why_us") and val==ANS["why_us"])): return fit_ask(label,JOB_WHY or ANS.get("why_us")) or None   # company- and role-specific "why us"; 2026-12-04: only the why-us rules (sentinel) - with no answers.json every empty rule value (zip, name pronunciation) used to equal (ANS.get("why_us") or "\x00WHY_US\x00") and got this paragraph
-    return fit_ask(label,val)   # 2026-12-31: "in 2-3 sentences", "max 100 words"
+    return fit_ask(label,pay_fit(label,val))   # 2026-12-31: "in 2-3 sentences", "max 100 words"; pay inside the posted range
 def place_prefs(label):
     """The answer that depends on where this job's office is, for a question that names no place ("Do you live within commuting distance of our office?"); None for every other question."""
     for p,v in (PLACE_BAY if JOB_IN_BAY else PLACE_NY if JOB_IN_NY else []):
@@ -2279,6 +2317,7 @@ async def is_edu_date(h):
     except Exception: return False
 async def is_required(h):
     return await h.evaluate("(el)=>el.required||el.getAttribute('aria-required')==='true'||/\\*|✱|required/i.test((el.closest('label,fieldset,div')||{}).innerText||'')")
+PAY_TEXT_JS="""()=>{const b=document.body.cloneNode(true); b.querySelectorAll('form,select,fieldset,textarea,script,style,[role="listbox"],[role="radiogroup"]').forEach(x=>x.remove()); return b.textContent.slice(0,80000);}"""
 async def fill_text(page,h,val):
     try:   # a number-only box takes the leading figure ("$250,000 - $325,000" -> 250000); an answer without one stays out (2026-12-31)
         if (await h.get_attribute("type") or "")=="number" and not re.fullmatch(r"-?\d+(?:\.\d+)?",str(val).strip()):
@@ -3324,6 +3363,9 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                 _body=await page.evaluate("()=>document.body.innerText.slice(0,6000)")
                 JOB_WHY=CUR_JOB.get("why") or why_for(_co, jtitle or re.sub(r"\s*[|@\-–].*$","",_ptitle or ""), _body)
             except Exception: JOB_WHY=""
+            try: set_pay(CUR_JOB.get("pay_max"),CUR_JOB.get("pay"),CUR_JOB.get("loc"),await page.evaluate(PAY_TEXT_JS))
+            except Exception: set_pay(CUR_JOB.get("pay_max"),CUR_JOB.get("pay"),CUR_JOB.get("loc"))
+            if JOB_PAY: report["posted_pay_top"]=JOB_PAY
             # an "application password" printed in the posting (a did-you-read-it check): answer it from the posting itself
             try:
                 _pt=await page.evaluate("()=>document.body.innerText")
@@ -3522,7 +3564,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         if cur and cur not in ("-","–","—") and not re.search(r"^select|^choose|^please (select|choose)|--",cur,re.I): continue
                         pref=None
                         for k,v in extra.items():
-                            if k.lower() in lab.lower(): pref=[v]; break
+                            if k.lower() in lab.lower(): pref=list(v) if isinstance(v,(list,tuple)) else [v]; break
                         pref=pref or pick(lab,CHOICE_RULES)
                         if pref and pref[0]=="__MULTI__": pref=pref[1:]   # multi-select rule used on a single-choice menu: its options in order
                         if pref==["__ASK__"]:
@@ -3531,6 +3573,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                             cn=re.sub(r"(usa|inc|llc|corp)$","",company,flags=re.I).strip()   # the company's own careers page first, if listed
                             if re.search(r"indeed",str(CUR_JOB.get("src") or ""),re.I): pref=["Indeed","Indeed.com","Indeed Job Board","Job Board - Indeed","Job Board","Job Boards","Online Job Board","Job Posting","Other"]   # found on Indeed: say so
                             if re.search(r"\bdice\b",str(CUR_JOB.get("src") or ""),re.I): pref=["Dice","Dice.com","Job Board - Dice","Job Board","Job Boards","Online Job Board","Job Posting","Other"]   # found on Dice: say so
+                            if re.search(r"company-site|careers",str(CUR_JOB.get("src") or ""),re.I): pref=["Careers Website","Career Website","Careers Site","Career Site","Careers Page","Career Page","Company Website","Company Site","Corporate Website"]+pref   # found on the employer's own careers page
                             if "wellfound" in report["ats"].lower(): pref=["Wellfound","AngelList","Wellfound (AngelList)","Job board","Job Board","Online job board","Job posting"]+pref   # applying through Wellfound: say so
                         if not pref:
                             # unknown question: accept a decline/acknowledge option if the menu offers one, otherwise leave it for the user

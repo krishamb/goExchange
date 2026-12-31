@@ -49,8 +49,8 @@
   "at": "2026-11-29T12:44:47Z"
  },
  "apply.workable.com": {
-  "until": 1798703211.3310807,
-  "why": "429 'too many requests for resources that do not exist' after guessed account names, 2026-12-31 06:46Z: no guessed names here again"
+  "until": 1798746808.5891345,
+  "why": "429 on one employer's list 2026-12-31 18:53Z"
  },
  "www.trossenrobotics.com": {
   "until": 1796113067.8812106,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798742459.0450313,
+  "until": 1798744676.524087,
   "code": 429,
-  "at": "2026-12-31T18:35:54Z",
+  "at": "2026-12-31T19:12:52Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 eba72e9ef5d52e5c9659501b5baf75e8.cloudfront.net (CloudFront)",
+   "via": "1.1 d9c6aeb0a1d9add180b9aa704da07f56.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 201 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 126 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1850,9 +1850,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798728520.4386806,
+  "until": 1798746900.4411707,
   "code": 429,
-  "at": "2026-12-31T13:48:40Z"
+  "at": "2026-12-31T18:55:00Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,

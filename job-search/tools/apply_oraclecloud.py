@@ -1045,6 +1045,7 @@ async def run_one(br, item):
         except Exception: pass
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
+    G["set_pay"](item.get("pay_max"), item.get("pay"), item.get("loc"))   # pay answers stay inside the posted range (2026-12-31)
     ctx = page = None
     try:
         if NEVER_APPLY.search(job.tag + " " + item.get("company", "") + " " + job.url):

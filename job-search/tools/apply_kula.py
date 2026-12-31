@@ -263,7 +263,7 @@ def rules_value(label, table, q=None):
     i = G["best_rule"](label, rules, lambda pat: bool(EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq)))
     if i < 0: return None
     val = rules[i][1]
-    return G["fit_ask"](label, G["JOB_WHY"] or val if isinstance(val, str) and (val == "\x00WHY_US\x00" or val == G["ANS"].get("why_us")) else val)   # a length the question sets ("in 2-3 sentences") is kept (2026-12-31)
+    return G["fit_ask"](label, G["JOB_WHY"] or val if isinstance(val, str) and (val == "\x00WHY_US\x00" or val == G["ANS"].get("why_us")) else G["pay_fit"](label, val))   # a length the question sets ("in 2-3 sentences") is kept (2026-12-31)
 def choice_for(label, q=None):
     v = rules_value(label, "choice", q)
     if v is None:
@@ -1322,6 +1322,7 @@ async def run_one(br, item):
     G["JOB_TEXT_RULES"] = []
     G["JOB_CO"] = item.get("company") or ""; G["JOB_WHY"] = item.get("why") or ""   # the employer's own name is no topic; a "why" text written for this posting
     G["set_place"](item.get("where"), item.get("loc"))   # "I live nearby" only for the Bay Area, "I would relocate" only for New York
+    G["set_pay"](item.get("pay_max"), item.get("pay"), item.get("loc"))   # pay answers stay inside the posted range (2026-12-31)
     if prior_company_apps:
         try: _pc, _pt, prior = prior_rules(job.tag, item.get("company"), item.get("title"))   # earlier applications: from the applications log and this machine's reports
         except Exception: _pc, _pt, prior = [], [], []
