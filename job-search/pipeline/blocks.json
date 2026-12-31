@@ -9,17 +9,10 @@
   "at_ts": 1798712097.9103444
  },
  "myworkdayjobs.com": {
-  "until": 1798713762.340634,
-  "code": "429",
-  "at": "2026-12-31T09:42:42Z",
-  "host": "cadence.wd1.myworkdayjobs.com",
-  "note": "wd_loop.py: 0 employers this turn",
-  "said": {
-   "cf-mitigated": "challenge",
-   "server": "cloudflare",
-   "cf-ray": "a72855f1eb181098-ORD",
-   "page": "body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: 'Roboto', sans-serif; color: #333333; } .graphicsContainer { background-color: #0b77e3; } .wdayLogo, .signOutGraphic { dis"
-  }
+  "until": 1798718154.48736,
+  "code": 429,
+  "at": "2026-12-31T10:55:54Z",
+  "note": "single posting request"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,

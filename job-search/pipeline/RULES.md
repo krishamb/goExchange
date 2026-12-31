@@ -3032,3 +3032,14 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   fintechweekly.com. ctojobs.com is for sale. No job page (404): Tech:NYC, NY Tech Alliance, Blockworks, Digital Chamber, US Digital Response, Tech Talent Project, FinTech Sandbox.
 - 2026-12-31 ~10:30Z: dejobs.py (National Labor Exchange) searches 24 phrases more ("vp of engineering", "head of technology", "chief information officer", "senior engineering manager", "lead architect" ...). A test of 40
   extra phrases over the last 7 days brought 508 more postings, 110 fitting titles, 8 kept, one not seen before (a staffing firm): the other lanes had them already. PSEG's Principal IT Enterprise Architect takes only its own staff.
+- 2026-12-31 ~11:00Z (official search interfaces): Dice and ZipRecruiter publish search interfaces for AI assistants, open to any client and without a sign-in: https://mcp.dice.com/mcp (dice.com/mcp-server) and
+  https://api.ziprecruiter.com/mcp (api.ziprecruiter.com/mcp/docs). `mcpjobs.py dice|zip <tag> <days>` searches them with the applicant's own criteria. This is NOT a way around their terms: the websites www.dice.com and
+  www.ziprecruiter.com stay closed to scripts (never_hosts.py); only these two addresses are used, under their own rules:
+    Dice: search only, never apply through it; get_job_details only for a posting already picked (tools: dicejob); when results are shown to the applicant, say that they were found with an AI-powered search and must be
+    checked with the employer. ZipRecruiter: five results a call, paging by offset 0-5 = two pages (its documentation; the first run on 2026-12-31 went up to five pages deep for 32 titles before I read that, then it was
+    stopped and limited to two); never show the listing key; the salary "is_estimated" is ZipRecruiter's guess and is not used. ZipRecruiter's interface can also apply, but only for a job seeker who signed in: the
+    applicant's decision, not used.
+  A refusal pauses the interface for an hour; a passing gateway error (500 / 502 / 504) is tried again at most three times.
+  Their "posted" day is the day on that site: 14 of the first 57 kept ZipRecruiter roles were months old at the employer. `mjmatch.py` compares every find with the employers' own postings of the week (own_index.json).
+  First result: 493 + ~600 postings of the week, one new role that fits; the rest was already judged, over the company limit, old, or from staffing firms. Indeed has such an interface too, but only with the applicant's sign-in.
+- 2026-12-31: www.corporatetools.com's terms forbid robots (read after its job list had been opened once in the same command: check first, fetch in a SECOND command). It is in terms_no.json now.
