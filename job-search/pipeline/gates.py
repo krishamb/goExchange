@@ -362,7 +362,8 @@ def allow(company, title, url="", extra=(), strict=False):
     k1, k2 = norm(company), key(company)
     global VARIANTS_OF; VARIANTS_OF = {norm(v) for v in name_variants(company)}
     blob = " ".join([company or "", title or "", url or ""])
-    if NEVER.search(blob) or EXTRA_NEVER.search(blob): return False, "never-apply list"
+    who = (company or "") if CONSULTING.search(company or "") else blob   # 2026-12-31: a consulting firm's title may name a partner or client ("Principal, Technology Consulting, Anthropic" at EPAM, dropped for days); the list is about employers
+    if NEVER.search(who) or EXTRA_NEVER.search(who): return False, "never-apply list"
     if re.fullmatch(r"\s*cohere(\s*(ai|inc\.?|technologies|labs))?\s*", company or "", re.I): return False, "never-apply list"   # 2026-12-17: Cohere (AI lab) stays blocked even when a title starts with "Health"; Cohere Health is allowed (applicant)
     if UNPAID.search(blob): return False, "unpaid / deferred-pay employer"
     if CONSULTING.search(company or "") and not CONSULT_OK.search(title or ""): return False, "consulting firm: only leadership / architect / AI titles"

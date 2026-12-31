@@ -2982,3 +2982,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   companies that would pass (scripts `$SC/oneoff/tpm.py`, `presales.py`). Both rules stay.
 - 2026-12-31 06:35Z (me): harvest.py's ENG now also takes leadership titles with a bare "Digital" (Director / Head / VP / Senior Manager / Partner / Principal, Digital ...),
   except marketing, media, commerce, sales, design and similar. A fitting consulting role had only shown up in the list of dropped Greenhouse titles.
+- 2026-12-31 07:00Z (me): gates.allow() no longer applies the never-apply list to the TITLE (or address) of a consulting firm's posting, only to its name: "Principal,
+  Technology Consulting, Anthropic" at EPAM had been dropped for five days because of the partner's name in the title. Other companies: unchanged.
+  Offline check to run once a day after the full pass: `$SC/oneoff/consult.py` (leadership titles at consulting firms in all raw files, whatever the title rule said).
+- careers.epam.com (robots.txt read 2026-12-31): job pages and the sitemap (lastmod per vacancy; page JSON-LD has datePosted and the country) are open, /en/application and /api
+  are closed to bots, so EPAM roles go on the Apply Myself list. www.epam.com's robots.txt answers 403: not read.
