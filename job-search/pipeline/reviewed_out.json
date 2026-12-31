@@ -9206,8 +9206,8 @@
  "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748383": {
   "company": "Digital Envoy",
   "title": "Forward Deployed Engineer (Solutions Architect), StillPoint Analytics",
-  "why": "done 2026-12-28",
-  "at": "2026-12-28T21:48Z"
+  "why": "employer's own day 2026-12-21, outside the 7 days",
+  "at": "2026-12-31T20:35:28Z"
  },
  "https://jobs.ashbyhq.com/axion/09aeab39-0fa0-4b43-af57-63403579ee49": {
   "company": "axion",
@@ -12578,8 +12578,8 @@
  "https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009": {
   "company": "Fervo Energy",
   "title": "Software Engineer, Enterprise Applications",
-  "why": "internal applications",
-  "at": "2026-12-29T03:31:27Z"
+  "why": "title without a level (applicant's level rule); form ends with a typed signature",
+  "at": "2026-12-31T20:35:28Z"
  },
  "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015458": {
   "company": "Emerson",
@@ -13062,10 +13062,10 @@
   "at": "2026-12-29T03:51:37Z"
  },
  "https://jobs.ashbyhq.com/knoetic/ce576788-2e91-4593-af66-cdf39ae25ca9": {
-  "company": "CPOHQ",
+  "company": "Knoetic",
   "title": "Senior Applied AI Engineer, New AI Products (IC)",
-  "why": "fully on site in New York under $400K",
-  "at": "2026-12-29T03:51:37Z"
+  "why": "labelled on-site in New York, under the $400K line",
+  "at": "2026-12-31T20:35:28Z"
  },
  "https://job-boards.greenhouse.io/onxmaps/jobs/4737767006": {
   "company": "onX",
@@ -15542,10 +15542,10 @@
   "at": "2026-12-30"
  },
  "https://jobs.ashbyhq.com/Compound%20Jobs/6c15f451-640c-4439-a8eb-f6640e90dcef": {
-  "company": "Compound",
+  "company": "Compound Jobs",
   "title": "Member of Technical Staff",
-  "why": "five days a week in the office, front-end",
-  "at": "2026-12-30"
+  "why": "front-end product role, 2 years asked",
+  "at": "2026-12-31T20:35:28Z"
  },
  "https://careers.intandem.com/": {
   "company": "In Tandem (OurFamilyWizard)",
@@ -17690,10 +17690,10 @@
   "at": "2026-12-30T21:07:36Z"
  },
  "https://jobs.ashbyhq.com/kaizenlabs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c": {
-  "company": "Kaizen",
+  "company": "Kaizen Labs",
   "title": "Software Engineer, Applied AI",
-  "why": "wants 2 to 5 years of experience",
-  "at": "2026-12-30T21:55:41Z"
+  "why": "2+ years asked, no level in the title",
+  "at": "2026-12-31T20:35:28Z"
  },
  "https://jobs.lever.co/idt/a9b63794-22e7-4671-aaf5-87e014f4f98e": {
   "company": "IDT",
@@ -19746,5 +19746,47 @@
   "title": "Engineering Lead",
   "why": "recruiter board left out by the applicant (True Talent)",
   "at": "2026-12-31T19:52:40Z"
+ },
+ "https://jobs.womenforhire.com/job/usa/daly-city-ca/director-information-technology-380930/": {
+  "company": "Institute on Aging",
+  "title": "Director, Information Technology",
+  "why": "corporate IT and health-record systems, on site, reports to the CTO",
+  "at": "2026-12-31T20:19:00Z"
+ },
+ "https://www.adzuna.com/details/6020364452?utm_medium=api&utm_source=4e215b00": {
+  "company": "Baker Tilly Advisory Group, LP",
+  "title": "Head of AI Design",
+  "why": "company limit",
+  "at": "2026-12-31T20:19:00Z"
+ },
+ "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/Senior-Managing-Director--Risk-Advisory-": {
+  "company": "Ankura",
+  "title": "Senior Managing Director, Risk Advisory, Forensics Data & Analytics",
+  "why": "forensic accounting consulting",
+  "at": "2026-12-31T20:19:00Z"
+ },
+ "https://citi.eightfold.ai/careers/job/859039773488": {
+  "company": "Citi",
+  "title": "AI Solutions Engineering Lead (Forecasting Platform), Director",
+  "why": "company limit; Tampa",
+  "at": "2026-12-31T20:19:00Z"
+ },
+ "https://akka.pinpointhq.com/en/postings/459a64f0-8773-4ba1-91ce-af673d032155": {
+  "company": "Akka",
+  "title": "Forward Deployed Engineer (N. America)",
+  "why": "open since 2026-09-04 (the employer's own page)",
+  "at": "2026-12-31T20:35:28Z"
+ },
+ "https://carto.pinpointhq.com/en/postings/0f0c36c8-0aaf-4060-9765-4ef8a538c2e9": {
+  "company": "CARTO",
+  "title": "Forward Deployed Engineer",
+  "why": "pre-sales role; 5+ years of geospatial customer work asked",
+  "at": "2026-12-31T20:35:28Z"
+ },
+ "https://jobs.gem.com/vantaca/am9icG9zdDpTeLBkZsp9SBko-G96eVcf": {
+  "company": "Vantaca",
+  "title": "Forward Deployed Engineer",
+  "why": "2+ years asked, no level in the title",
+  "at": "2026-12-31T20:35:28Z"
  }
 }
