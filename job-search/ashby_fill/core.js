@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.15';
+const VERSION = '2026-12-31.16';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -410,7 +410,9 @@ function hover(el) {   // the pointer arriving over it first, as a real mouse do
     try { const E = t.startsWith('pointer') && typeof PointerEvent === 'function' ? PointerEvent : MouseEvent; el.dispatchEvent(new E(t, { bubbles: !/enter$/.test(t), cancelable: true, button: 0 })); } catch (e) {}
   }
 }
+const MARK = /__[A-Z]{3,}__/;   // a rule's internal token (__ASK__, __PAY__...) is never typed into a form, whatever the rules return
 function setValue(el, v) {
+  if (MARK.test(String(v))) return;
   const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
   const desc = Object.getOwnPropertyDescriptor(proto, 'value');
   touch(el); edited(el);
@@ -678,6 +680,7 @@ async function answerText(e, q, input, rep) {
       }
     }
   }
+  if (v === '__ASK__') { if (!cur.trim() && isRequired(e)) rep.ask.push(q); return !!cur.trim(); }   // '__ASK__' = the applicant's own answer: named for them, the box stays as it is (2026-12-31: versions .9 to .15 typed the marker itself into the box)
   if (v == null || v === '') return !!cur.trim();
   if (cur.trim() && input.tagName === 'TEXTAREA' && !/cover letter/i.test(q)) return true;
   if (input.type === 'number') { v = numberFrom(q, v); if (!v) { if (isRequired(e) && !cur.trim()) rep.ask.push(q); return !!cur.trim(); } }
@@ -963,7 +966,7 @@ async function answerEntry(e, rep) {   // one question: this job's own answer fi
       else if (/resume|\bcv\b|curriculum/i.test(q) && !hasResume(file)) { const rf = resumeFor(JOB.title); if (rf && await attach(file, rf, e)) rep.filled.push([q, rf.name]); }
       return;
     }
-    if (OFFICE3_Q.test(q + ' ' + descOf(e)) && !JOB.okOffice) rep.office.push(q);
+    if (OFFICE3_Q.test(q + ' ' + descOf(e)) && !JOB.okOffice && !BAY_RX.test(q)) rep.office.push(q);
     if (e.querySelector('.ashby-application-form-input-yesno')) { await answerYesNo(e, q, rep); return; }
     const date = e.querySelector('.ashby-application-form-input-date, input[placeholder*="date" i]');
     if (date) { await answerDate(e, q, date, rep); return; }
@@ -1693,7 +1696,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, payFit, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, payTop, postingPay, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, BAY_RX, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

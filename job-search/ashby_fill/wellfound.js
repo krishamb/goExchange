@@ -303,6 +303,7 @@ function modalNow() {   // the apply form: a dialog with a note box, a Send butt
 }
 async function waitFor(fn, ms) { const end = Date.now() + ms; while (Date.now() < end) { const v = fn(); if (v) return v; await sleep(400); } return fn(); }
 function setText(el, v) {
+  if (/__[A-Z]{3,}__/.test(String(v))) return;   // never an internal token
   const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
   try { el.focus(); } catch (e) {}
   Object.getOwnPropertyDescriptor(proto, 'value').set.call(el, v);

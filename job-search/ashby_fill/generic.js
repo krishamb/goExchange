@@ -51,6 +51,49 @@ function byId(el, id) {
   if (!id) return null;
   try { const r = el.getRootNode ? el.getRootNode() : document; return (r && r.getElementById && r.getElementById(id)) || document.getElementById(id); } catch (e) { return null; }
 }
+// Web components (SmartRecruiters spl-*, ADP sdf-*): a control sits alone in the shadow root of its component; its question is an attribute of the component, a second component beside it or text outside.
+// Until 2026-12-31 only the control's own shadow root was searched: such questions stayed open and were not even listed as open.
+const CTL = 'input:not([type="hidden"]), select, textarea', TICK = /^(radio|checkbox)$/;
+function hostOf(el) { try { const r = el && el.getRootNode && el.getRootNode(); return r && r !== document && r.host ? r.host : null; } catch (e) { return null; } }
+function within(p) {   // every control under an element: its own shadow root and those of the components below it included
+  const out = [], walk = (r, n) => { for (const e of r.querySelectorAll('*')) { if (e.matches(CTL)) out.push(e); if (e.shadowRoot && n < 5) walk(e.shadowRoot, n + 1); } };
+  try { if (p && p.shadowRoot) walk(p.shadowRoot, 0); if (p) walk(p, 0); } catch (e) {}
+  return out;
+}
+function inside(h) { return h && h.shadowRoot ? within(h) : []; }
+const seen_ = x => shown(x) || TICK.test(x.type || '');   // styled radios and boxes are often invisible themselves
+function deepText(h) {   // the words a component without controls shows
+  const out = [], walk = (r, n) => { for (const k of r.children) if (!/^(style|script|link|template|svg|button)$/i.test(k.tagName)) out.push(strip(k)); for (const e of r.querySelectorAll('*')) if (e.shadowRoot && n < 3) walk(e.shadowRoot, n + 1); };
+  try { walk(h.shadowRoot, 0); } catch (e) {}
+  return clean(out.join(' '));
+}
+function hostLabel(el, mine) {   // what the component calls the control (or the group of radios) it holds; '' when it holds other questions too
+  const own = mine || [el], tick = TICK.test(el.type || ''), textual = x => !TICK.test(x.type || '') && x.type !== 'file' && x.tagName !== 'SELECT' && x.getAttribute('role') !== 'combobox';
+  for (let h = hostOf(el), i = 0; h && i < 4; h = hostOf(h), i++) {
+    if (inside(h).some(x => !own.includes(x) && seen_(x) && (tick || !textual(el) || textual(x)))) return '';   // (a phone field may hold a country menu as well)
+    let t = ariaText(h, 'aria-labelledby');
+    if (!t && h.id) { try { const l = h.getRootNode().querySelector('label[for="' + CSS.escape(h.id) + '"]'); if (l) t = strip(l); } catch (e) {} }
+    if (!t) { const l = h.closest('label'); if (l) t = strip(l); }
+    for (const a of ['label', 'aria-label', 'data-label', 'label-text', 'heading']) if (!t) t = clean(h.getAttribute(a) || '');
+    if (!t && tick && own.length === 1) { t = strip(h); if (t.length > 300) t = ''; }   // <radio-button>Yes</radio-button>
+    if (t && !WEAK.test(t)) return t;
+  }
+  return '';
+}
+function outerText(el, mine) {   // nothing named inside: the text before the component, outwards; only for the first control a component holds
+  const own = mine || [el];
+  for (let h = hostOf(el), i = 0; h && i < 4; h = hostOf(h), i++) {
+    const f = inside(h).find(seen_); if (f && !own.includes(f)) return '';
+    const t = prevText(h); if (t) return t;
+  }
+  return '';
+}
+function soloHost(el) { let s = null; for (let h = hostOf(el), i = 0; h && i < 5; h = hostOf(h), i++) { if (inside(h).length !== 1) break; s = h; } return s; }   // the outermost component that holds just this control
+function radioBox(h) {   // radios that sit one by one in components: the element around all of them
+  const g = h.closest('fieldset, [role="radiogroup"], [role="group"]'); if (g && within(g).filter(x => x.type === 'radio').length > 1) return g;
+  for (let p = h.parentElement, i = 0; p && i < 4; p = p.parentElement, i++) { const w = within(p); if (w.length > 1) return w.every(x => x.type === 'radio') ? p : null; }
+  return null;
+}
 function shown(el) {
   if (!el || el.nodeType !== 1 || !el.isConnected) return false;
   if (!(el.offsetParent || el.getClientRects().length)) return false;
@@ -76,7 +119,8 @@ function offLimits(el) {
     if (el.closest('[data-automation-id="beecatcher"]')) return true;   // Workday's bot trap ("for robots only")
   } catch (e) {}
   const s = ((el.id || '') + ' ' + (el.getAttribute('name') || '') + ' ' + (typeof el.className === 'string' ? el.className : '') + ' ' + (el.getAttribute('autocomplete') || '')).toLowerCase();
-  return /captcha|turnstile|honeypot|hpcsaf|requiredinput|iti__search|g-recaptcha|select2-search|chosen-search|bs-searchbox|choices__input--cloned|[_-]hp\b|\bhp[_-]/.test(s);
+  if (/captcha|turnstile|honeypot|hpcsaf|requiredinput|iti__search|g-recaptcha|select2-search|chosen-search|bs-searchbox|choices__input--cloned|[_-]hp\b|\bhp[_-]/.test(s)) return true;
+  const h = hostOf(el); return !!h && offLimits(h);   // the same for the component around it (a site search inside the page's header)
 }
 // never click these: anything that sends, submits, moves to the next step, signs in or leaves the page
 const STOP_TEXT = /\b(submit|apply|send|next|continue|proceed|save|finish|complete|review|confirm( and)? submit|sign ?in|log ?in|sign ?up|register|create (an )?account|delete|remove|withdraw|upload|attach|import|autofill|back)\b/i;
@@ -85,7 +129,8 @@ function canClick(el) {
   const b = el.closest('button, a[href], input[type="submit"], input[type="image"], input[type="reset"], input[type="button"], [role="button"], [role="link"]');
   if (!b) return true;
   if (b.tagName === 'INPUT') return false;
-  const t = clean(b.innerText || b.getAttribute('aria-label') || b.getAttribute('title') || '');
+  let t = clean(b.innerText || b.getAttribute('aria-label') || b.getAttribute('title') || '');
+  { const h = hostOf(b); if (h && h.shadowRoot.querySelectorAll('button, [role="button"]').length === 1) { const w = clean((h.innerText || '') + ' ' + (h.getAttribute('label') || '') + ' ' + (h.getAttribute('aria-label') || '')); if (w.length <= 60) t = clean(t + ' ' + w); if (/^submit$/i.test(h.getAttribute('type') || '')) return false; } }   // a button component: its words are on the component
   if (STOP_TEXT.test(t) && !b.matches('[aria-haspopup], [role="option"], [role="combobox"]')) return false;
   if (b.tagName === 'BUTTON') return !((b.type || 'submit') === 'submit' && b.form) && b.type !== 'reset';
   if (b.tagName === 'A') return /^\s*(#|javascript:)/i.test(b.getAttribute('href') || '');
@@ -108,9 +153,11 @@ const KEYCODE = { Enter: 13, Escape: 27, ArrowDown: 40, ArrowUp: 38, Tab: 9 };
 function key(el, k) { for (const t of ['keydown', 'keyup']) { try { el.dispatchEvent(new KeyboardEvent(t, { key: k, code: k, keyCode: KEYCODE[k] || 0, which: KEYCODE[k] || 0, bubbles: true, cancelable: true, composed: true })); } catch (e) {} } }
 let lastFocused = null;   // the last element the filler itself focused (blurred again at the end of a run)
 function focusIt(el) { try { el.focus({ preventScroll: true }); lastFocused = el; } catch (e) {} }
+const MARK = /__[A-Z]{3,}__/;   // a rule's internal token is never typed into a form, whatever the rules return
 function setText(el, v, keepFocus) {   // the native setter + input / change (+ blur): React, Angular and Vue all take it
   const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
   const d = Object.getOwnPropertyDescriptor(proto, 'value');
+  if (MARK.test(String(v))) return;
   focusIt(el);
   if (d && d.set) d.set.call(el, v); else el.value = v;
   el.dispatchEvent(new Event('input', { bubbles: true, composed: true }));
@@ -152,7 +199,8 @@ function labelOf(el) {   // the control's own label: aria-labelledby, <label>, a
   if (!/^(radio|checkbox)$/.test(el.type || el.getAttribute('role') || '')) {   // Zoho Recruit names a field on its own wrapper (a label without "for" stands beside it): "First Name" next to the salutation menu and "Mobile" next to the country code had stayed blank
     const z = el.closest && el.closest('[cx-prop-label]'), zl = z && clean(z.getAttribute('cx-prop-label') || ''); if (zl) return zl;
   }
-  return clean(el.getAttribute('aria-label') || '');
+  const al = clean(el.getAttribute('aria-label') || '');
+  return al && !WEAK.test(al) ? al : (hostOf(el) && hostLabel(el)) || al;
 }
 function sectionBox(g, mine) {   // a fieldset / group that holds other questions too: its legend is a heading of the form, not this control's question (2026-12-29, Pinpoint: "3.Questions" over every yes / no question, "1.Personal Details ... Apply with LinkedIn" over the address boxes, which got the LinkedIn address)
   const m0 = mine[0], other = [...g.querySelectorAll('input:not([type="hidden"]), select, textarea')].filter(x => !mine.includes(x) && shown(x));
@@ -189,7 +237,9 @@ function prevText(el, stopAtControl = true) {   // the nearest text before the c
   let n, steps = 0;
   while ((n = w.previousNode()) && steps++ < 300) {
     if (n.nodeType === 1) {
-      if (stopAtControl && n !== el && !n.contains(el) && n.matches('input:not([type="hidden"]), select, textarea') && shown(n)) return '';
+      if (n === el || n.contains(el)) continue;
+      if (stopAtControl && n.matches(CTL) && shown(n)) return '';
+      if (n.shadowRoot) { const w = inside(n); if (w.some(seen_)) { if (stopAtControl) return ''; } else { const d = deepText(n); if (d && d.length <= 400 && !WEAK.test(d)) return d; } }
       continue;
     }
     const s = clean(n.nodeValue); if (!s) continue;
@@ -217,12 +267,21 @@ function questionOf_(el) {
   let q = labelOf(el);
   if (!q || WEAK.test(q)) q = groupLabel(el) || q;
   if (!q || WEAK.test(q)) { const t = prevText(el); if (t && !WEAK.test(t)) q = t; }
-  if (!q || WEAK.test(q)) { const ph = clean(el.getAttribute('placeholder') || ''); if (ph && !WEAK.test(ph)) q = ph; }
+  const ph = clean(el.getAttribute('placeholder') || '');
+  if ((!q || WEAK.test(q)) && hostOf(el) && !(ph && labelKey(ph))) { const t = outerText(el); if (t && !WEAK.test(t)) q = t; }
+  if (!q || WEAK.test(q)) { if (ph && !WEAK.test(ph)) q = ph; }
   if (!q || WEAK.test(q)) q = clean(el.getAttribute('title') || '') || humanize(el.getAttribute('name') || el.id || '');
   return tidy(WEAK.test(q) ? '' : q);
 }
 function requiredOf(el, extra) {
   if (el.required || el.getAttribute('aria-required') === 'true') return true;
+  if (hostOf(el)) {   // on the component, or an asterisk in the words that stand for its label
+    for (let h = hostOf(el), i = 0; h && i < 4; h = hostOf(h), i++) {
+      if (inside(h).filter(shown).length > 1 && !TICK.test(el.type || '')) break;
+      if ((h.hasAttribute('required') && h.getAttribute('required') !== 'false') || h.getAttribute('aria-required') === 'true') return true;
+    }
+    if (/[*✱]/.test(hostLabel(el) || outerText(el))) return true;
+  }
   const zo = el.closest && el.closest('[cx-prop-label]');   // Zoho Recruit: the asterisk stands on the row, far above the control
   if (zo) { const row = zo.closest('.crc-form-row'); return !!(row && /[*✱]/.test(row.textContent || '')) && !/^salutation\b/i.test(zo.getAttribute('cx-prop-label') || ''); }
   const g = el.closest && el.closest('[aria-required="true"], fieldset[required]'); if (g) return true;
@@ -313,6 +372,7 @@ function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...
 }
 function pickText(q) {   // a rule's text answer: string, '' (the rule says leave it empty) or null (no rule / not set up yet)
   const v = pickRule(q, 'text');
+  if (v === '__ASK__') return v;   // the applicant's own answer; textAnswer() and the menus leave it open
   if (v === undefined || v === null || typeof v !== 'string') return null;
   if (v === '') return '';
   const m = L.me() || {};
@@ -353,7 +413,7 @@ function mask(texts, q) {   // options the applicant's rules never pick (apply.p
   });
 }
 function officeAsk(q, rep) {   // office days outside the Bay Area / NY hybrid are the applicant's call (core.js OFFICE3_Q): left for them
-  if (!L.OFFICE3_Q.test(q) || JOB.okOffice) return false;
+  if (!L.OFFICE3_Q.test(q) || JOB.okOffice || L.BAY_RX.test(q)) return false;   // a Bay Area office named in the question itself is fine as well (five days a week stay with the applicant: answer rules)
   rep.ask.push('Office days (your call): ' + q.slice(0, 60)); return true;
 }
 function choicePrefs(el, q, rep) {   // the preference list for a menu / radio / checkbox question, null when no rule answers it
@@ -449,10 +509,10 @@ function jobInfo_() {
 function setupJob() {
   const info = jobInfo();
   JOB.company = info.company; JOB.title = info.title; JOB.desc = info.desc; JOB.noAi = L.noAiAsked(L.postingText());
-  const head = document.title + ' ' + info.desc.slice(0, 4000);
-  L.setPlace(head, L.ldPlace());
-  JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid/i.test(info.desc));
   const run = window.__AKF_AMRUN && window.__AKF_AMRUN.state(), it = run && run.items && run.items[run.i];   // the guided Apply Myself run knows the earlier applications at this employer
+  const listed = (it && it.z) || '', head = document.title + ' ' + listed + ' ' + info.desc.slice(0, 4000);   // ... and the place from the list: many form pages do not name it
+  L.setPlace(head, [listed, L.ldPlace()].filter(Boolean).join('; '));
+  JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid|office days/i.test(listed + ' ' + info.desc));
   L.setJobRules(it && Array.isArray(it.p) ? { prior: it.p, last: it.pd, talked: it.iv, same: it.s } : {});
   JOB.pay = L.payTop(it && it.y) || L.payTop(L.postingPay());   // top of the posted range: from the list, else from the page
   JOB.why = info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : '';
@@ -530,8 +590,9 @@ function groups(fields) {   // radios / checkboxes -> one entry per question
     if (!/^(radio|checkbox|aradio|acheck)$/.test(f.kind)) continue;
     const el = f.el, nm = el.getAttribute('name') || '';
     const box = el.closest('fieldset, [role="radiogroup"], [role="group"]');
-    let k;
-    if (nm && /radio/.test(f.kind)) k = [el.form || el.getRootNode(), 'n', nm];
+    let k; const solo = el.type === 'radio' && hostOf(el) ? soloHost(el) : null, rb = solo && radioBox(solo);
+    if (rb) k = [rb, 'c', ''];   // one component per radio
+    else if (nm && /radio/.test(f.kind)) k = [el.form || el.getRootNode(), 'n', nm];
     else if (nm && f.kind === 'checkbox') {
       const scope = el.form || el.getRootNode();
       let same = 0; try { same = scope.querySelectorAll('input[type="checkbox"][name="' + CSS.escape(nm) + '"]').length; } catch (e) {}
@@ -549,17 +610,25 @@ function groups(fields) {   // radios / checkboxes -> one entry per question
 function groupQuestion(g) {
   const m = g.members, first = m[0];
   let opts = m.map(optionLabel);
-  let q = forLabel(m) || groupLabel(first, m);
+  const apart = m.length > 1 && m.some(x => hostOf(x) !== hostOf(first));   // radios in components of their own
+  let q = apart ? '' : forLabel(m) || groupLabel(first, m) || (hostOf(first) ? hostLabel(first, m) : '');
+  const mem = apart ? m.map(x => soloHost(x) || hostOf(x) || x) : m;
+  if (apart) {
+    let b = mem[0].parentElement; while (b && !mem.every(x => b.contains(x))) b = b.parentElement;
+    for (let p = b, i = 0; p && i < 3 && !q; p = p.parentElement, i++) { const lg = p.querySelector('legend'); q = (p.tagName === 'FIELDSET' && lg ? strip(lg) : '') || ariaText(p, 'aria-labelledby') || clean(p.getAttribute('label') || p.getAttribute('aria-label') || ''); }
+    if (!q && b && hostOf(b)) q = hostLabel(b, m);
+  }
   if (!q && m.length === 1) { q = optionLabel(first); const pre = prevText(first.closest('label') || first); if (pre && pre !== q && pre.length < 400) q = pre; }
   if (!q) {
-    let box = first.parentElement;
-    while (box && !m.every(x => box.contains(x))) box = box.parentElement;
+    let box = mem[0].parentElement;
+    while (box && !mem.every(x => box.contains(x))) box = box.parentElement;
     for (let p = box, i = 0; p && i < 5 && !q; p = p.parentElement, i++) {
       let t = strip(p); for (const o of opts) if (o) t = t.split(o).join(' ');
       t = clean(t); if (/^(\W|yes\b|no\b|true\b|false\b)*$/i.test(t)) t = '';   // only the options' own words
       if (t.length >= 3 && t.length <= 400) q = t; else if (t.length > 400) break;
     }
-    if (!q) q = prevText(first.closest('label') || first, false);
+    if (!q) q = apart ? prevText(mem[0], false) : prevText(first.closest('label') || first, false);
+    if (!q && hostOf(first)) q = apart ? '' : outerText(first, m);
   }
   const lead = clean(q).toLowerCase().replace(/[\s*?:.]+$/, '');   // "Do you have ...? yes" / "Do you have ...? no": the option is the last word
   if (m.length > 1 && lead.length > 8 && opts.every(o => o.toLowerCase().startsWith(lead) && o.length > lead.length + 1)) opts = opts.map(o => clean(o.slice(lead.length).replace(/^[\s*?:.\-\u2013]+/, '')) || o);
@@ -584,7 +653,8 @@ function textAnswer(el, q, req, rep) {
   let v = null;
   if (isArea && /cover letter/i.test(q)) v = L.coverText(JOB.company || 'your team', JOB.title || 'this', JOB.desc);
   if (v == null) { v = pickText(q); if (v === '') return null; }
-  if (v == null) { const ph = clean(el.getAttribute('placeholder') || ''); if (ph && !WEAK.test(ph) && ph !== q) { v = pickText(ph); if (v === '') return null; } }
+  if (v === '__ASK__') { if (req) rep.ask.push(q); return null; }   // '__ASK__' = the applicant's own answer: named for them, the box stays as it is (2026-12-31: versions .9 to .15 typed the marker itself into the box)
+  if (v == null) { const ph = clean(el.getAttribute('placeholder') || ''); if (ph && !WEAK.test(ph) && ph !== q) { v = pickText(ph); if (v === '' || v === '__ASK__') return null; } }
   if (v == null && !isArea) { const k2 = attrKey(el, q); if (k2) v = profileValue(k2) || null; }
   if (v == null && isArea && techOk(q, req)) { v = L.techAnswer(q); if (v && v !== R.TECH_DEFAULT) rep.tech.push(q); else v = null; }
   return v;
