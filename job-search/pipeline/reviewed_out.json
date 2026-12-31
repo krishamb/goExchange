@@ -13628,8 +13628,8 @@
  "https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6": {
   "company": "Pangram Labs",
   "title": "Senior DevOps Engineer",
-  "why": "pure DevOps role reporting to a senior engineer (4+ years); the employer asks for answers without AI",
-  "at": "2026-12-29T12:53:00Z"
+  "why": "DevOps role reporting to a senior engineer; asks for answers without AI",
+  "at": "2026-12-31T20:41:03Z"
  },
  "https://job-boards.greenhouse.io/idme/jobs/8207631003": {
   "company": "ID.me",
@@ -18964,8 +18964,8 @@
  "https://situsamc.wd1.myworkdayjobs.com/en-US/SitusAMC/job/Remote/Lead-Site-Reliability-Engineer---Gen-AI-Team---Remote_JR03283": {
   "company": "SitusAMC",
   "title": "Lead Site Reliability Engineer - Gen AI Team - Remote",
-  "why": "looked at 2026-12-31: security, reliability, sales, governance, hardware, IT services or too junior",
-  "at": "2026-12-31T11:40:12Z"
+  "why": "employer's own day 2026-12-07; AWS operations role",
+  "at": "2026-12-31T20:54:31Z"
  },
  "https://situsamc.wd1.myworkdayjobs.com/en-US/SitusAMC/job/Remote/Associate--AI-Operations-Administrator_JR03323": {
   "company": "SitusAMC",
@@ -19788,5 +19788,101 @@
   "title": "Forward Deployed Engineer",
   "why": "2+ years asked, no level in the title",
   "at": "2026-12-31T20:35:28Z"
+ },
+ "https://4dayweek.io/job/staff-software-engineer-backend-at-reach-security-d4cfe564": {
+  "company": "Reach Security",
+  "title": "Staff Software Engineer (Backend)",
+  "why": "employer's own day 2026-05-13",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://4dayweek.io/job/senior-staff-software-engineer-data-platform-at-reach-security": {
+  "company": "Reach Security",
+  "title": "Senior Staff Software Engineer (Data Platform)",
+  "why": "employer's own day 2026-05-13",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://4dayweek.io/job/senior-staff-software-engineer-integrations-at-reach-security": {
+  "company": "Reach Security",
+  "title": "Senior Staff Software Engineer (Integrations)",
+  "why": "employer's own day 2026-07-15",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://job-boards.greenhouse.io/openmined/jobs/4485586009": {
+  "company": "OpenMined",
+  "title": "Staff Software Engineer",
+  "why": "open since 2026-11-07",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://job-boards.greenhouse.io/openmined/jobs/4478647009": {
+  "company": "OpenMined",
+  "title": "Senior/Staff Software Engineer - Tech Lead",
+  "why": "open since 2026-11-04",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://jobs.ashbyhq.com/tetrix/c6f8bd29-a379-4bda-a828-5beb1ff739a2": {
+  "company": "Tetrix",
+  "title": "Staff Backend Engineer",
+  "why": "open since 2026-08-24",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://jobs.ashbyhq.com/traversal/70ca47a2-e1f9-4809-b725-18757e6e38ee": {
+  "company": "Traversal",
+  "title": "Principal Engineer, Data Platform",
+  "why": "open since 2026-11-18",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://jobs.ashbyhq.com/middesk/a352d80e-5640-4853-9bea-28d56fb7dee2": {
+  "company": "Middesk",
+  "title": "Director of Product Management",
+  "why": "open since 2026-07-13",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://careers.godaddy/jobs?gh_jid=8008794003": {
+  "company": "GoDaddy",
+  "title": "Senior Software Engineer (Backend) - ML and Experimentation",
+  "why": "not open to people in California, Seattle or New York",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://dejobs.org/san-francisco/agentic-applications-architect/F779C2113E044A09937D138E35CFF4F3/job/": {
+  "company": "Cognizant",
+  "title": "Agentic Applications Architect",
+  "why": "identity-governance architect, pay up to $139,500",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://careers.elevancehealth.com/engineer-lead-forward-deployment-engineer/job/E010F06F653EF3FC004004690D24DF33": {
+  "company": "Elevance Health",
+  "title": "Engineer Lead - Forward Deployment Engineer",
+  "why": "must live near Atlanta, Indianapolis or Mason",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://www.metacareers.com/profile/job_details/1724264749229109/": {
+  "company": "Meta",
+  "title": "Software Engineering Manager",
+  "why": "labor-certification notice",
+  "at": "2026-12-31T20:41:03Z"
+ },
+ "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215482": {
+  "company": "DTCC",
+  "title": "Private Market Solutions Product Management Associate Director",
+  "why": "supporting product role in alternative investments; no engineering",
+  "at": "2026-12-31T20:42:50Z"
+ },
+ "https://himalayas.app/companies/chess-com/jobs/senior-manager-trust-safety-engineering": {
+  "company": "Chess.com",
+  "title": "Senior Manager, Trust & Safety Engineering",
+  "why": "first seen 2026-12-23, outside the 7 days; needs trust-and-safety engineering leadership",
+  "at": "2026-12-31T20:42:50Z"
+ },
+ "https://remotefirstjobs.com/companies/upgrade/jobs/principal-devsecops-engineer": {
+  "company": "Upgrade",
+  "title": "Principal DevSecOps Engineer",
+  "why": "security team role",
+  "at": "2026-12-31T20:42:50Z"
+ },
+ "https://remotefirstjobs.com/companies/stellar-health/jobs/director-technical-implementations-909184": {
+  "company": "Stellar Health",
+  "title": "Director, Technical Implementations",
+  "why": "10+ years of healthcare data integration asked; analysts, not engineers",
+  "at": "2026-12-31T20:42:50Z"
  }
 }

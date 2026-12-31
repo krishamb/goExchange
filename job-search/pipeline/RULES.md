@@ -3110,3 +3110,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   from the day of the form, never a weekend day; dates in the exported rules are worked out on the day the filler is used ({{start}}, {{date:14:B Y}}). (3) "Does the posted range align with your
   expectations?" without the word salary, and "our budget for this role is ...", are answered Yes from $180K up, asked below. (4) Greenhouse queue items found on the employer's own board carry
   "src": "company-site": the source question then takes the employer's careers page when the form offers it. (5) evening_page.py follows a role that was put up again under a new number.
+- 2026-12-31 20:45Z public developer forums (the applicant asked on 2026-12-13 for communities): only discuss.pytorch.org has a job section (one or two posts a
+  month); the forums of Rust, LangChain, dbt and Ethereum Magicians have none; community.temporal.io, discuss.ray.io forbid automated access in their terms and
+  discuss.kubernetes.io refuses. Not worth a daily reader. Slack and Discord channels need an account and stay closed.
+- 2026-12-31 20:36Z second look at this week's hand-made rejections (1,228 roles that had passed the automatic rules, plus the lead-level titles on the soft
+  lists): a listed salary excludes, a guess about the salary does not; "reliability" in the title is no reason when the text asks for software engineering, AI
+  agents and large systems (one role taken up). `$SC/oneoff/textfit.py` lists fresh postings whose TEXT fits although the title rules dropped them.
+- 2026-12-31 20:57Z when Workday has refused the look-up of a posting, that same posting is not read through an open job index instead (the permission
+  check denied it as unauthorized access). Wait for the pause to end; the application bot reads the posting's day and pay itself and stops when the listed pay is
+  under the line for that title.

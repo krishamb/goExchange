@@ -84443,5 +84443,17 @@
   "id": "a6411e3ccc5f",
   "added": "2026-12-31T19:30:48Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "smartrecruiters",
+  "company": "Freshworks",
+  "title": "Lead Software Engineer - Site Reliability",
+  "url": "https://jobs.smartrecruiters.com/Freshworks/744000169163329",
+  "apply_url": "https://jobs.smartrecruiters.com/Freshworks/744000169163329",
+  "note": "Posted 2026-12-28 (smartrecruiters); hybrid, San Mateo, CA; $153,000 - $189,000. Posted 2026-12-28 (employer's own page); San Mateo, CA, hybrid (Tue-Thu in the office); $153,000 - $189,000. Lead engineer for reliability of the company's products (Java / Python / Go, Kubernetes, large-scale Linux, disaster recovery, cost control); asks for hands-on work with AI agents, MCP and Claude Code; US citizenship required (FedRAMP). Source: soft titles 1231.",
+  "id": "099229ad1dbe",
+  "added": "2026-12-31T20:37:38Z",
+  "sent": []
  }
 ]
