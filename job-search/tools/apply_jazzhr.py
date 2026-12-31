@@ -250,7 +250,7 @@ def rules_value(label, table, q=None):
     rules = (G["JOB_CHOICE_RULES"] + CHOICE_RULES) if table == "choice" else (G["JOB_TEXT_RULES"] + TEXT_RULES)
     l = (label or "").lower(); qq = q or label or ""
     for pat, val in rules:
-        if re.search(pat, l) or (re.search(r"[A-Z]", pat) and re.search(pat, label)):
+        if re.search(pat, l) or (re.search(r"[A-Z]", re.sub(r"\\.", "", pat)) and re.search(pat, label)):
             if EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq): continue
             return val
     return None

@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.13';
+const VERSION = '2026-12-31.14';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -81,12 +81,12 @@ function sub(v) {
   if (Array.isArray(v)) return v.map(sub);
   if (typeof v !== 'string') return v;
   const m = me();
-  return v.replace(/\{\{(email|phone|street|zip|today)\}\}/g, (_, k) => k === 'today' ? today(0, true) : (m[k] || '')).replace(/^\s*,\s*/, '');   // no street saved: the city line starts without a stray comma
+  return v.replace(/\{\{(email|phone|street|zip|today)\}\}/g, (_, k) => k === 'today' ? today(0, true) : (m[k] || '')).replace(/^\s*,\s*/, '').replace(/^\s*santa clara,[^0-9]*?,\s*(?=santa clara,)/i, '');   // no street saved: the city line starts without a stray comma
 }
 const P = new Proxy({}, { get: (_, k) => (['email', 'phone', 'street', 'zip'].includes(k) ? me()[k] || '' : R.PROFILE[k] || '') });
 
 // ---------------- rules (same order and matching as apply.py's pick) ----------------
-const compile = rules => rules.map(([p, v]) => [new RegExp(p), /[A-Z]/.test(p), v]);
+const compile = rules => rules.map(([p, v]) => [new RegExp(p), /[A-Z]/.test(p.replace(/\\./g, '')), v]);
 const TEXT = compile(R.TEXT_RULES), CHOICE = compile(R.CHOICE_RULES);
 // work authorization FIRST (applicant 2026-12-18 ~10:05 PM PT: U.S. citizen, authorized to work in the US for any employer, no
 // sponsorship of any kind now or in the future, status "U.S. Citizen"): tools/apply.py's WORKAUTH_TEXT / WORKAUTH_CHOICE, which

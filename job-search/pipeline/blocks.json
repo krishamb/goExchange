@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798738132.6657996,
+  "until": 1798740460.4041643,
   "code": 429,
-  "at": "2026-12-31T17:23:49Z",
+  "at": "2026-12-31T18:02:37Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 d6254a24654996f3a847bc68bc45dd9a.cloudfront.net (CloudFront)",
+   "via": "1.1 04cfc0fd58c6f7eab88ddd556032bc4e.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 76 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 73 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5314,9 +5314,9 @@
   "note": "sites.py"
  },
  "careers.tripadvisor.com": {
-  "until": 1798664372.2428522,
+  "until": 1798743599.3100314,
   "code": 429,
-  "at": "2026-12-30T19:59:32Z",
+  "at": "2026-12-31T17:59:59Z",
   "note": "sites.py"
  },
  "careers.lyten.com": {
