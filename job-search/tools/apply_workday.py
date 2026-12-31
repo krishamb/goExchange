@@ -883,6 +883,10 @@ async def fill_field(page, job, f):
     _pm = int(float(job.item.get("pay_max") or 0))
     if 0 < _pm < 325000 and kind in ("text", "textarea") and re.search(r"salary|compensation|\bpay\b|hourly rate|earnings", low) and "deferred" not in low and (re.search(r"desired|expect|requir|target", low) or (re.search(r"minimum|range|what", low) and not re.search(r"\bcurrent(ly)?\b|previous|most recent|\blast\b", low))):   # TD's label says "Compensation Expectations ... not your current ..."
         return await text_to(f"$250,000 - ${_pm:,}" if _pm >= 260000 else f"${min(_pm, 250000):,}")
+    if 0 < _pm < 325000 and kind in ("listbox", "radio") and re.search(r"salary|compensation|\bpay\b", low) and re.search(r"desired|expect|requir|target", low) and "deferred" not in low \
+       and not re.search(r"\bcurrent(ly)?\b|previous|most recent|\blast\b|disclos|acknowledg|align|comfortable|sponsor", low):   # 2026-12-31 Guidehouse: the same question as a menu of ranges ('$160,000 - $180,000' ...)
+        v = await choose([f"__PAY__250000-{_pm}" if _pm >= 260000 else f"__PAY__{max(180000, min(_pm, 250000) - 20000)}-{min(_pm, 250000)}"])
+        if v: return v
     # ---- the fixed My Information fields
     if re.search(r"firstname$", fid, re.I) or re.search(r"^(given|first) name", low): return await text_to(FIRST)
     if re.search(r"lastname$", fid, re.I) or re.search(r"^(family|last) name|^surname", low): return await text_to(LAST)

@@ -1051,6 +1051,7 @@ CHOICE_RULES=[
  (r"confirm your current work authori[sz]ation status", ["Yes, I am authorized to work in the country in which this job is listed","Yes, I am authorized","Yes"]),   # DT: US citizen, no sponsorship
  (r"hands-on experience running ai or machine learning( \(ml\))? workloads in production", ["I have run model serving or inference workloads in production."]),   # resume: Yahoo Finance LLM inference / TFX models in production (agent runtimes in production not claimed)
  (r"experience with ai agent development frameworks or agent runtime platforms", ["I have built prototypes."]),   # resume: native agent loop + LangGraph/CrewAI/AutoGen evaluation; production agents not claimed
+ (r"^(?!\s*if (yes|so)\b).{0,140}\bdisciplinary (hearing|proceeding|action)s?(\(s\))?.{0,220}\b(professional|licen[cs]es?|licensure|certifications?)\b", ["No","no"]),   # 2026-12-31 Guidehouse: hearings about a professional license (CPA, JD, RN): the applicant holds none
  (r"pending or completed disciplinary action|disciplinary action against you|subject to any internal investigation|ongoing employee relations( \[er\])? review", ["No","no"]),   # same compliance default as the rule below (Pearson, Nuveen)
  (r"willing to disclose .{0,80}political contributions|sec rule 206\(4\)-5", ["Yes","yes"]),   # Nuveen: willing to disclose post-offer as the SEC pay-to-play rule requires
  (r"internet speed of at least \d+\s*mbps", ["Yes","yes"]),   # Ensemble: home office broadband (as the 'minimum Mbps' rule below)
