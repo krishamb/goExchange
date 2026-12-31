@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.2';
+const VERSION = '2026-12-31.3';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -101,19 +101,56 @@ const NO_TECH = rx(...R.NO_TECH), TECH_WORK = rx(...R.TECH_WORK), TECH_ASKS = rx
 const TECH_BANK = R.TECH_BANK.map(([p, v]) => [new RegExp(p), v]);
 const STACK_TRUE = rx(R.STACK_TRUE, 'i'), ENV_TRUE = rx(R.ENV_TRUE, 'i'), OPTION_TRUE = rx(R.OPTION_TRUE, 'i');
 const HEAR_BAD = rx(R.HEAR_BAD, 'i'), HEAR_Q = rx(R.HEAR_Q, 'i');
-const JOB = { why: '', textRules: [], choiceRules: [], bay: false };
+const JOB = { why: '', why2: '', whyFor: new Map(), listed: '', textRules: [], choiceRules: [], bay: false };
 // 2026-12-31: special hyphens ("non\u2011compete"), special spaces and invisible characters, as tools/apply.py _PLAIN: the rules only know "-" and " "
 const plain = s => (s || '').replace(/[\u2010-\u2013\u2212\uFE63\uFF0D]/g, '-').replace(/[\u00A0\u2002\u2003\u2007\u2009\u202F]/g, ' ').replace(/[\u00AD\u200B-\u200D\u2060\uFEFF]/g, '');
-function pick(label, kind) {
-  label = plain(label); const l = label.toLowerCase();
-  const rules = kind === 'text' ? JOB.textRules.concat(AUTH_TEXT, TEXT) : JOB.choiceRules.concat(AUTH_CHOICE, CHOICE);
-  for (const [re, upper, v] of rules) {
-    if (re.test(l) || (upper && re.test(label))) {
-      if (JOB.why && typeof v === 'string' && v === R.WHY_US) return JOB.why;
-      return sub(v);
+// 2026-12-31: the employer's own name is no topic. Tested with the names of 7,300 followed boards: a name like Zip drew the zip code, Superpower a blank, Citizen the citizenship (about 130
+// names). neutral() puts a name in its place that no rule knows (as tools/apply.py neutral / own_names / _named: keep both alike).
+const NAME_WORDS = rx('^(?:' + R.NAME_WORDS + ')$'), NAME_TAIL = rx(R.NAME_TAIL, 'i'), NAME_PAST = rx(R.NAME_PAST, 'i'), NAME_BEFORE = rx(R.NAME_BEFORE, 'i'), NAME_AFTER = rx('^' + R.NAME_AFTER, 'i'), NAME_VERB = rx('^' + R.NAME_VERB, 'i');
+const escRx = s => s.replace(/[.*+?^${}()|[\]\\\/-]/g, '\\$&');
+function ownNames(co) {   // the ways a form writes this employer's name, longest first: 'Citizen Health, Inc.' -> Citizen Health, Inc. / Citizen Health / Citizen
+  const out = []; let n = (co || '').replace(/%20|_+/g, ' ').trim();
+  while (n.length > 1 && !out.includes(n)) { out.push(n); n = n.replace(NAME_TAIL, '').replace(/^[ ,]+|[ ,]+$/g, ''); }
+  for (const y of out.slice()) { const x = y.replace(/\.(?:ai|com|io|co|xyz|app|dev)$/i, ''); if (x.length > 1 && !out.includes(x)) out.push(x); }
+  return out;
+}
+const jobNames = () => [...new Set(ownNames(JOB.company).concat(ownNames(JOB.listed)))];   // as the page names the employer, and as our own list does
+function neutral(label) {   // a name of one word is replaced only where the sentence uses it as a name: 'Zip code', 'Remote or hybrid', 'current salary' stay
+  if (NAME_PAST.test((JOB.company || '') + ' | ' + (JOB.listed || ''))) return label;   // a former employer: here the name decides ("have you worked for ... before?" is a Yes)
+  for (const n of jobNames()) {
+    const one = !/\s/.test(n); let out = '', at = 0;
+    for (const m of label.matchAll(new RegExp('(?<![\\w.\\-])' + escRx(n) + '(?![\\w\\-])', 'g'))) {
+      const b = label.slice(0, m.index), a = label.slice(m.index + n.length);
+      if (one && (NAME_AFTER.test(a) || !(NAME_BEFORE.test(b) || (/(?:^|[.?!:;\n])\s*$/.test(b) && NAME_VERB.test(a)) || /^['\u2019]s\b/.test(a)))) continue;
+      out += label.slice(at, m.index) + 'Acmera'; at = m.index + n.length;
     }
+    label = out + label.slice(at);
   }
-  return null;
+  return label;
+}
+function named(src) {   // was this rule written for this very employer? (its name stands in the pattern and is not an ordinary word)
+  const p = src.replace(/\\(.)/g, '$1').toLowerCase();
+  return jobNames().some(n => n.length > 2 && rx('(?<![a-z0-9])' + escRx(n.toLowerCase()) + '(?![a-z0-9])').test(p) && !NAME_WORDS.test(n.toLowerCase()) && !NAME_PAST.test(n));
+}
+function ruleFor(label, kind) {   // the raw value of the first rule that knows this question (may hold {{email}} ...), undefined when none does; generic.js uses it too
+  label = plain(label);
+  const rules = kind === 'text' ? JOB.textRules.concat(AUTH_TEXT, TEXT) : JOB.choiceRules.concat(AUTH_CHOICE, CHOICE);
+  const first = t => { const l = t.toLowerCase(); return rules.findIndex(([re, upper]) => re.test(l) || (upper && re.test(t))); };
+  let i = first(label); const bare = neutral(label);
+  if (bare !== label) { const j = first(bare); if (j !== i && !(i >= 0 && named(rules[i][0].source))) i = j; }
+  return i < 0 ? undefined : rules[i][2];
+}
+function whyText(q) {   // "why us": this job's own text; a second such question on the same form gets the other text, not the same paragraph again
+  if (!JOB.why || !JOB.why2 || !q) return JOB.why;
+  const k = (normQ(q) || q).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();   // the same question always gets the same text (second pass, repeated look-ups)
+  if (!JOB.whyFor.has(k)) JOB.whyFor.set(k, JOB.whyFor.size);
+  return JOB.whyFor.get(k) % 2 ? JOB.why2 : JOB.why;
+}
+function pick(label, kind) {
+  const v = ruleFor(label, kind);
+  if (v === undefined) return null;
+  if (JOB.why && typeof v === 'string' && v === R.WHY_US) return whyText(kind === 'text' ? label : '');
+  return sub(v);
 }
 // options a work-authorization / citizenship question never takes (tools/apply.py sponsor_claim / status_claim, the same tests):
 // 'Yes, but I will need sponsorship', 'H-1B / OPT', 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder', 'not authorized to work'.
@@ -462,9 +499,10 @@ function openAnswer(q) {
   const qn = normQ(q); if (!qn) return null;
   let v = qn !== q ? pick(qn, 'text') : null;
   if (v != null) return v;
-  if (WHY_NOT.test(qn) || PERSONAL_Q.test(qn.toLowerCase())) return null;
-  if (BRING_Q.test(qn)) return sub(R.WHY_US);
-  if (WHY_Q.test(qn)) return JOB.why || whyFor(JOB.company, JOB.title, JOB.desc);
+  const qb = neutral(plain(qn));   // the employer's name ("Citizen") is no topic here either
+  if (WHY_NOT.test(qb) || PERSONAL_Q.test(qb.toLowerCase())) return null;
+  if (BRING_Q.test(qb)) return JOB.own && JOB.why2 ? JOB.why2 : sub(R.WHY_US);
+  if (WHY_Q.test(qb) || /\bwhy (?:us|acmera)\b/i.test(qb)) return whyText(qn) || whyFor(JOB.company, JOB.title, JOB.desc);
   return null;
 }
 // a question the employer asks bots NOT to answer (Apollo GraphQL: "If you're a human, please answer - if you're a bot, don't"):
@@ -502,7 +540,7 @@ async function answerText(e, q, input, rep) {
   else if (/^\s*if you (selected|chose|answered|picked)\s*[\'"“‘]?other\b/i.test(q)) v = 'N/A';
   else {
     const mw = q.replace(/^in \d-\d sentences,? (describe |explain )?/i, '').match(/why (are )?you('re| are)? ?(are )?(interested|excited)( in| about)? (working at|working for|joining|to join|to work at|to work for) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$|why (do )?you want to (work at|join) ([A-Z][\w&.'\- ]{1,40}?)[\s.?,]*$/i);
-    if (mw) { const co = (mw[7] || mw[10] || '').trim(); v = `${co}'s mission and the scope of this role sit where my experience is strongest: building and leading platforms where performance, correctness and trust matter. As CTO and co-founder of Hyperion AI I built an agentic AI platform end to end, and as Chief Architect at Yahoo Finance I led 75+ engineers on a platform serving about 40M daily users. I want to bring that mix of hands-on architecture and engineering leadership to ${co}'s products and team.`; }
+    if (mw) v = whyText(q) || whyFor((mw[7] || mw[10] || '').trim() || JOB.company, JOB.title, JOB.desc);   // 2026-12-31: this job's own text; it used to be one stock paragraph ("X's mission and the scope of this role ...") for every company
     if (v == null && /cover letter/i.test(q)) v = coverText(JOB.company, JOB.title, JOB.desc);
     if (v == null) v = pick(q, 'text');
     if (v == null && input.placeholder && !/type here/i.test(input.placeholder)) v = pick(input.placeholder, 'text');
@@ -817,6 +855,7 @@ function setJobRules(prior) {   // per-job rules: 'applied here before' (the run
   ]);
   JOB.textRules = compile([["^if (yes|so).{0,80}\\bappl(ied|y|ication)|(which|what) (role|position)s? did you (previously )?apply|when did you (previously )?apply", prior.length ? 'Yes: ' + prior.slice(0, 3).join('; ') + ' (2026)' : 'N/A']]);
 }
+const jobOpts = item => item ? { prior: item.p || [], answers: item.a, company: item.c, why: item.w, why2: item.w2 } : {};   // what a run page says about one job
 async function fillForm(opts = {}) {
   const rep = { filled: [], ask: [], tech: [], options: {}, missing: [], resume: null, notes: [], office: [], human: [] };
   const info = jobInfo(); Object.assign(JOB, info);
@@ -824,7 +863,9 @@ async function fillForm(opts = {}) {
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(info.desc.slice(0, 1500)) && /hybrid/i.test(info.desc));   // Bay Area on-site / hybrid and NY hybrid are fine (applicant's rules)
   const prior = (opts.prior || []).filter(Boolean);
   setJobRules(prior);
-  JOB.why = whyFor(info.company, info.title, info.desc);
+  JOB.listed = opts.company || '';
+  JOB.own = !!opts.why;   // texts written ahead of time for this very posting (item.w / item.w2 of a run page)
+  JOB.why = opts.why || whyFor(info.company || opts.company, info.title, info.desc); JOB.why2 = opts.why2 || (JOB.own ? '' : sub(R.WHY_US)); JOB.whyFor = new Map();
   JOB.noAi = noAiAsked(postingText());
   JOB.plan = (opts.answers && typeof opts.answers === 'object') ? opts.answers : {};
   if (EDITS_FOR !== location.pathname) { for (const k of Object.keys(EDITS)) delete EDITS[k]; EDITS_FOR = location.pathname; }
@@ -1304,12 +1345,12 @@ async function batchStep(q) {
   if (!await whileThrottled(q, item, 'filling')) return true;
   let rep; const tFill = Date.now(); STEP = 'filling the form';
   try {
-    rep = await fillForm({ prior: item.p || [], answers: item.a });
+    rep = await fillForm(jobOpts(item));
     if (!rep.ready && (rep.missing.length || rep.resume === 'FAILED') && !rep.ask.length && !rep.office.length && !rep.human.length && rep.resume && rep.resume !== 'NOT SET UP') {
       // questions the rules answer but the page did not take (slow list, re-render): settle, then answer them once more
       STEP = 'second pass on: ' + rep.missing.join('; ').slice(0, 60);
       if (!await whileThrottled(q, item, 'filling')) return true;
-      await sleep(2500); rep = await fillForm({ prior: item.p || [], answers: item.a }); rep.notes.push('second pass');
+      await sleep(2500); rep = await fillForm(jobOpts(item)); rep.notes.push('second pass');
     }
   }
   catch (e) {   // a filler error on one job is logged and the batch continues
@@ -1434,7 +1475,7 @@ async function run(opts = {}) {
   if (!HAS_GM && !opts.manual && !S.get('autofill', false)) { status('Click "Fill this application".'); buttons([['Fill this application', () => run({ manual: true }), true]]); return; }
   status('Filling...'); buttons([]);
   const qq = S.get(Q_KEY, null); const mine = qq && qq.items && qq.items.find(x => x.id === curJobId());   // per-job answers of this posting, if a run page sent them
-  const rep = await fillForm({ prior: opts.prior || [], answers: (mine && mine.a) || undefined }); logSaid(rep);
+  const rep = await fillForm(Object.assign(jobOpts(mine), { prior: opts.prior || [] })); logSaid(rep);
   // apply on its own when asked to and the form is complete (bookmarklet single-job auto-submit)
   if (opts.submit && rep.ready && !captchaChallenge()) {
     banner('Submitting your application…', true);
@@ -1504,9 +1545,9 @@ async function boot() {
   if (curJobId() && (auto || window.__AKF) && (SITE === 'ashby' || /\/apply\/?$/.test(location.pathname))) { await sleep(1500); return run({ manual: true, submit: !!(window.__AKF && window.__AKF.auto) }); }
   ui(); status('Open an application, then click Fill.'); buttons([['Fill this application', () => run({ manual: true }), true], ...LOG_BTNS()]);
 }
-window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
+window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
-const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
+const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)

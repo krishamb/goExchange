@@ -307,16 +307,9 @@ function attrKey(el, q) {   // ... or by its autocomplete / name / id attributes
 }
 
 // ---------------- rules (the exported tables, same order and matching as core.js / apply.py) ----------------
-function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...), undefined when no rule matches
-  const l = (label || '').toLowerCase();
-  const rules = kind === 'text' ? JOB.textRules.concat(L.AUTH_TEXT || [], L.TEXT) : JOB.choiceRules.concat(L.AUTH_CHOICE || [], L.CHOICE);   // work authorization first (core.js AUTH_*, 2026-12-18)
-  for (const [re, upper, v] of rules) {
-    if (re.test(l) || (upper && re.test(label))) {
-      if (JOB.why && typeof v === 'string' && v === R.WHY_US) return JOB.why;
-      return v;
-    }
-  }
-  return undefined;
+function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...), undefined when no rule matches (core.js ruleFor: work authorization first, special hyphens, the employer's own name)
+  const v = L.ruleFor(label, kind);
+  return JOB.why && typeof v === 'string' && v === R.WHY_US ? JOB.why : v;
 }
 function pickText(q) {   // a rule's text answer: string, '' (the rule says leave it empty) or null (no rule / not set up yet)
   const v = pickRule(q, 'text');
