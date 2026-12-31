@@ -3003,3 +3003,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   (mcloud.py), Plante Moran and Publicis Sapient (sites_hosts.txt; Publicis Sapient's job pages carry their posting day, newest one Dec 10), Grid Dynamics and Sia (owntitles_pages.json: no dates
   on their pages, so a role counts from the day it first appears). Already covered: Crowe, Chartis, Bounteous, Concord. Workday-only: Huron, Kearney, Exadel. Evergreen, undated lists: Thoughtworks.
   Refused or closed: GlobalLogic, Encora, BearingPoint, GFT. No openings shown on the page itself: Credera, Synechron, Lab49, Delta Capita, ZS, Launch, Iris. None of them had a fitting role of this week.
+- 2026-12-31 ~07:55Z: the companies named in the applicant's pasted lists were compared with all sources (the transcript still holds 384 of the names; most messages are quoted with the middle cut
+  out). 257 were covered by name, 13 more under another board name. Checked on their own careers pages: 39 US ones. Added: Alice and MIND (comeet_boards.json), Noma Security (owntitles_pages.json),
+  Bold Penguin (cc_paylocity.json). The rest is abroad, a venture fund, outside the field, on a closed system (Rippling, YC) or shows no openings. Nothing fitting of this week.
