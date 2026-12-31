@@ -9667,9 +9667,9 @@
  },
  "https://careers.paramount.com/job/New-York-Senior-Software-Engineer-NY-10036/1446490000/": {
   "company": "Paramount",
-  "title": "Senior Software Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
+  "title": "Senior Software Engineer - AI Tooling & Quality Engineering Platforms",
+  "why": "re-dated to 2026-12-27; its job number was given out about 2026-10-30 (sfdate.py), outside the 7-day window; otherwise a fit (San Francisco named in the text, up to $186,000)",
+  "at": "2026-12-31T21:29:04Z"
  },
  "https://ats.rippling.com/tylsemi/jobs/7eb84677-694c-40f7-979a-af6483cecfc6": {
   "company": "TYLsemi",
@@ -9782,12 +9782,6 @@
  "https://jobs.smartrecruiters.com/cityofnewyork/3743990017624066": {
   "company": "City of New York",
   "title": "Sw - Staff Engineer",
-  "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
-  "at": "2026-12-28T22:24:39Z"
- },
- "https://careers.celestica.com/job/San-Jose-Senior-Staff-Engineer%2C-Software-CA-95101/1452721033/": {
-  "company": "Celestica",
-  "title": "Senior Staff Engineer, Software",
   "why": "read in the full-week list 2026-12-28 22:25Z: place, level, field or requirements don't fit",
   "at": "2026-12-28T22:24:39Z"
  },
@@ -19884,5 +19878,11 @@
   "title": "Director, Technical Implementations",
   "why": "10+ years of healthcare data integration asked; analysts, not engineers",
   "at": "2026-12-31T20:42:50Z"
+ },
+ "https://careers.celestica.com/job/San-Jose-Senior-Staff-Engineer%2C-Software-CA-95101/1452721033/": {
+  "company": "Celestica",
+  "title": "Senior Staff Engineer, Software",
+  "why": "re-dated to 2026-12-26; its job number was given out about 2026-10-30 (sfdate.py), outside the 7-day window",
+  "at": "2026-12-31T21:29:04Z"
  }
 }

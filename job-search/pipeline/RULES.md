@@ -3123,3 +3123,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   checks the do-not-read list, the host's robots.txt and the pauses before the one request, and pauses the host for an hour
   after a refusal. Reason: at 21:25Z one page of Jobgether, a listed site, was opened with a bare curl (it answered 403, nothing
   was read, not repeated). Agents use the same helper.
+- 2026-12-31 21:29Z: before a role on a SuccessFactors, Radancy or SmartRecruiters site goes on a list, ask `python3 sfdate.py <address>` for
+  the day its number was given out. These sites refresh the date on the page: two San Jose / San Francisco roles dated
+  December 26 and 27 carried numbers from about October 30. Batch reasons such as "place, level, field ... don't fit" must
+  name the real one, so that a second look does not start from nothing.
