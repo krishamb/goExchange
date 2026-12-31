@@ -1795,8 +1795,19 @@ _Q_OFFRESUME=r"^(?!.*\b(?:certificat|licen[cs]e|education|employment|qualificati
 _A_OFFRESUME="My resume doesn't mention that I speak English, Tamil and Hindi. I have led engineering teams across the United States, the United Kingdom and India, so clear communication across places and cultures matters to me."
 _Q_FAVPLACE=r"favou?rite (?:local )?(?:restaurants?|places? to eat)\b"
 _A_FAVPLACE="I don't have a single favorite. I enjoy trying good local places around the San Francisco Bay Area."
+# 2026-12-31 (product roles: "tell us about a technical product you owned: the users and problem, the decisions, how you measured success, what changed after launch"): the
+# evaluation platform of both resumes (users, decisions and measures are the resumes' own; no usage or revenue figures, none are on file)
+_Q_PRODUCT=r"^(?!.*\b(?:consumer|mobile|b2c|e-?commerce|marketplace|hardware|physical|our product|this product|end[- ]to[- ]end)\b)(?=.*\bproducts? (?:(?:that|which) )?you(?:.?ve| have)? (?:personally |recently |previously )?(?:owned|managed|led|shipped|launched|built|worked on)\b)(?=.*\b(?:users?|problems?|decisions?|success|measur\w+|metrics?|after launch|outcomes?|trade-?offs?)\b)"
+_A_PRODUCT="Hyperion AI's model-and-agent evaluation platform, which I owned as CTO and built hands-on. Users and problem: engineers and reviewers had to choose open-weight models and agent designs for financial workflows, and one-off tests could not be compared. Decisions: the same versioned workloads for every run; correctness gates first, so a fast wrong answer does not count; a 121-measure scorecard with 13 comparability checks, informed by MLPerf Inference and BFCL; live agent timelines, saved-run comparisons and downloadable evidence; tools behind role-based allowlists, schema validation, execution budgets and approval gates. How I measured success: correct tool calls and results first, then time to first token, time per output token and throughput on repeatable runs. What changed: model and platform decisions rested on that evidence, and the findings, together with partners' feedback, became our engineering priorities."
+_Q_EVALCHANGE=r"\b(?:evaluations?|evals?|failure analys[ie]s|error analys[ie]s)\b.{0,80}\b(?:changed?|influenced?|shaped?|shifted|drove|informed?|altered)\b.{0,60}\b(?:products?|roadmap|priorit\w+|decisions?|direction)\b"
+_A_EVALCHANGE="At Hyperion AI evaluation was the gate for platform decisions. Every model and agent run went through the same versioned workloads, correctness gates, 121 measures and 13 comparability checks, with traces we could replay when a run failed. The findings, together with partners' feedback, were translated into engineering priorities: which open models to serve, and keeping our own independently measurable agent loop while we evaluated LangGraph, CrewAI and AutoGen next to it."
+_Q_EVALEXP=r"^(?!.*\b(?:years?|how many|how long)\b)(?=.*\b(?:experience|background|worked|built|familiar\w*)\b).*\b(?:evals\b|(?:llm|ai|agent|model|ml)[- ]?evals?\b|(?:llm|ai|agent|model) evaluations?\b|evaluation (?:suites?|frameworks?|harness\w*|pipelines?|platforms?|systems?)|evaluating (?:llms?|agents?|models?|ai\b))"
+_A_EVALEXP="At Hyperion AI I built a Python/llama.cpp model-and-agent evaluation platform: benchmark jobs, saved-run comparisons, live agent timelines and a 121-measure scorecard with 13 comparability checks, informed by MLPerf Inference and BFCL. Correctness gates come first, so a fast wrong answer does not count, and every run leaves a trace that can be replayed. I compared Qwen, gpt-oss and Llama models on it."
 FRONT_TEXT=[
  (_Q_OFFRESUME, _A_OFFRESUME),
+ (_Q_PRODUCT, _A_PRODUCT),
+ (_Q_EVALCHANGE, _A_EVALCHANGE),
+ (_Q_EVALEXP, _A_EVALEXP),
  (_Q_FAVPLACE, _A_FAVPLACE),
  (_Q_MOVEOUT, ""),
  (_Q_SOCIAL, "LinkedIn"),
