@@ -3143,3 +3143,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   on 2026-12-30) were read once more: 33,274 postings, 3,580 of this week, one kept and out (8+ years of product management). Repeat
   once a week: `HARVEST_BOARDS=<{"ashby":[...],"lever":[...]}> python3 harvest.py <tag> 7 ashby,lever`, about 23 minutes, never beside
   the hourly sweep (same hosts).
+- 2026-12-31 22:45Z: the employer boards behind this week's index postings (4,841 postings) compared with the lists the readers use: the only
+  relevant board missing was an Ashby one whose name has nothing to do with the employer (Alembic = "teera", all roles months old; added).
+  The rest are staffing, defense, hospitality or health-care boards. Taleo, Cornerstone, BrassRing and PageUp postings appear in none of the ten
+  indexes, and the web search does not list their pages: employers there are only seen through the National Labor Exchange.
