@@ -262,7 +262,7 @@ def rules_value(label, table, q=None):
     i = G["best_rule"](label, rules, lambda pat: bool(EMPLOY_RULE.search(pat) and EMPLOY_MISFIRE.search(qq)))
     if i < 0: return None
     val = rules[i][1]
-    return G["JOB_WHY"] or val if isinstance(val, str) and (val == "\x00WHY_US\x00" or val == G["ANS"].get("why_us")) else val
+    return G["fit_ask"](label, G["JOB_WHY"] or val if isinstance(val, str) and (val == "\x00WHY_US\x00" or val == G["ANS"].get("why_us")) else val)   # a length the question sets ("in 2-3 sentences") is kept (2026-12-31)
 def choice_for(label, q=None):
     v = rules_value(label, "choice", q)
     if v is None:

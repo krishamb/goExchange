@@ -630,7 +630,7 @@ async function doText(f, rep) {
   let v = DATE_PH.test(ph) ? dateFor(q, ph) : null;
   if (v == null) v = textAnswer(el, q, f.req, rep);
   if (v == null || v === '') return 'left';
-  let val = String(v);
+  let val = L.fitAsk(q, String(v));
   const type = (el.getAttribute('type') || 'text').toLowerCase();
   if (type === 'number' || (el.closest && el.closest('crux-number-component, crux-integer-component, crux-bigint-component, crux-decimal-component, crux-currency-component'))) { val = L.numberFrom(q, val); if (!val) { if (f.req) rep.ask.push(q); return 'left'; } }
   if (type === 'email' && !/@/.test(val)) return 'left';

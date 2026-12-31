@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.7';
+const VERSION = '2026-12-31.8';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -146,11 +146,30 @@ function whyText(q) {   // "why us": this job's own text; a second such question
   if (!JOB.whyFor.has(k)) JOB.whyFor.set(k, JOB.whyFor.size);
   return JOB.whyFor.get(k) % 2 ? JOB.why2 : JOB.why;
 }
+// a length the question itself sets ("in 2-3 sentences", "max 100 words"): the answer ends after a whole sentence within it (tools/apply.py asked_len / fit_ask, the same tests)
+const LEN_NUM = { one: 1, a: 1, single: 1, two: 2, three: 3, four: 4, five: 5, six: 6, 'a couple of': 2, 'a couple': 2, 'a few': 4, few: 4 };
+function askedLen(q) {
+  const l = plain(q || '').toLowerCase();
+  for (const [src, kind] of [[R.LEN_S, 's'], [R.LEN_W, 'w']]) for (const m of l.matchAll(rx(src, 'g'))) {
+    if (/(?:at least|minimum(?: of)?|min\.?(?: of)?|more than|over)\s*$/.test(l.slice(0, m.index)) || /^\s*(?:minimum|or more|at least|\+)/.test(l.slice(m.index + m[0].length))) continue;
+    const n = Math.max(...m.slice(1, 3).filter(Boolean).map(x => LEN_NUM[x] || +x));
+    return [kind === 'w' && m[3].startsWith('char') ? 'c' : kind, n];
+  }
+  return null;
+}
+function fitAsk(q, v) {
+  if (typeof v !== 'string' || v.length <= 140) return v;
+  const a = askedLen(q); if (!a) return v;
+  const [kind, n] = a, ends = [];
+  for (const m of v.matchAll(rx(R.SENT_END, 'g'))) { const e = m.index + m[0].length; if (!rx(R.SENT_ABBR, 'i').test(v.slice(0, e).replace(/["')\]]+$/, ''))) ends.push(e); }
+  const good = ends.filter((e, i) => kind === 's' ? i < n : kind === 'w' ? v.slice(0, e).split(/\s+/).filter(Boolean).length <= n : e <= n);
+  return good.length ? v.slice(0, good[good.length - 1]).trim() : v;
+}
 function pick(label, kind) {
   const v = ruleFor(label, kind);
   if (v === undefined) return null;
-  if (JOB.why && typeof v === 'string' && v === R.WHY_US) return whyText(kind === 'text' ? label : '');
-  return sub(v);
+  if (JOB.why && typeof v === 'string' && v === R.WHY_US) return fitAsk(label, whyText(kind === 'text' ? label : ''));
+  return fitAsk(label, sub(v));
 }
 // options a work-authorization / citizenship question never takes (tools/apply.py sponsor_claim / status_claim, the same tests):
 // 'Yes, but I will need sponsorship', 'H-1B / OPT', 'Permanent Resident', 'Non-U.S. citizen', 'Visa holder', 'not authorized to work'.
@@ -609,6 +628,7 @@ async function answerText(e, q, input, rep) {
     if (v == null && /cover letter/i.test(q)) v = coverText(JOB.company, JOB.title, JOB.desc);
     if (v == null) v = pick(q, 'text');
     if (v == null && input.placeholder && !/type here/i.test(input.placeholder)) v = pick(input.placeholder, 'text');
+    if (v == null && !cur.trim() && JOB.own && /\bwhat do you (?:already )?know about (?:us\b|our (?:company|product|mission|platform|business)|[A-Z])/.test(q)) v = whyText(q);   // only the text written for this job says what the company does
     if (v == null && !cur.trim()) v = openAnswer(q);   // 2026-12-13: why / tell me / describe in other wordings
     if (v == null && !cur.trim()) {
       const req = isRequired(e);
@@ -620,6 +640,7 @@ async function answerText(e, q, input, rep) {
   if (v == null || v === '') return !!cur.trim();
   if (cur.trim() && input.tagName === 'TEXTAREA' && !/cover letter/i.test(q)) return true;
   if (input.type === 'number') { v = numberFrom(q, v); if (!v) { if (isRequired(e) && !cur.trim()) rep.ask.push(q); return !!cur.trim(); } }
+  if (typeof v === 'string') v = fitAsk(q + ' ' + descOf(e), v);   // "in 2-3 sentences", "max 100 words"
   if (JOB.noAi && String(v).length > 140) { if (isRequired(e) && !cur.trim()) rep.ask.push(OWN_WORDS + q); return !!cur.trim(); }   // this employer asks for answers written without AI
   if (cur !== v) setValue(input, v);
   leave(input);
@@ -1625,7 +1646,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail
