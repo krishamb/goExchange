@@ -440,6 +440,7 @@ const OPTIONAL_FLUFF = /^middle name|pronunciation|favou?rite|like (most|best) a
 
 // ---------------- the job (company / title, for the rules' "why us" answer) ----------------
 function slugCompany() {
+  if (HOST === 'jobs.workable.com') { const m = location.pathname.match(/\/view\/[^/]+\/.*-at-([a-z0-9-]+)\/?$/i); return m ? m[1].replace(/-+/g, ' ').replace(/\b[a-z]/g, c => c.toUpperCase()) : ''; }   // .../view/<id>/<title>-in-<place>-at-<employer>
   const seg = location.pathname.split('/').filter(Boolean), nice = s => { const t = decodeURIComponent(s).replace(/[-_+]+/g, ' ').replace(/\s+\d+$/, '').trim(); return t === t.toLowerCase() ? t.replace(/\b[a-z]/g, c => c.toUpperCase()) : t; };
   if (/greenhouse\.io$|smartrecruiters\.com$|workable\.com$|rippling\.com$|jobs\.gem\.com$|jobvite\.com$|comeet\.com$/.test(HOST)) {
     const s = seg.find(x => !/^(j|jobs?|embed|job_app|oneclick-ui|company|careers|publication|apply|en|en-us)$/i.test(x));
@@ -576,7 +577,13 @@ function collect(rs) {
   return out;
 }
 const isOn = el => !!(el.checked || el.getAttribute('aria-checked') === 'true');
+function ownPart(inp) {   // an option that names itself "<question> <YES>" (aria-labelledby = the group's label plus its own): its own part only. A question of more than 500 characters pushed the YES / NO out of the text (2026-12-31, Workable)
+  const ids = (inp.getAttribute('aria-labelledby') || '').split(/\s+/).filter(Boolean), g = ids.length > 1 && inp.closest && inp.closest('[role="radiogroup"], fieldset, [role="group"]');
+  const q = g ? (g.getAttribute('aria-labelledby') || '').split(/\s+/).filter(Boolean) : [], mine = ids.filter(i => !q.includes(i));
+  return q.length && mine.length && mine.length < ids.length ? clean(mine.map(id => byId(inp, id)).filter(Boolean).map(strip).join(' ')) : '';
+}
 function optionLabel(inp) {   // the text of one radio / checkbox option
+  const own = ownPart(inp); if (own) return tidy(own);
   if (inp.tagName !== 'INPUT') return tidy(labelOf(inp) || strip(inp));
   let t = labelOf(inp);
   if (!t && inp.nextElementSibling && !inp.nextElementSibling.querySelector('input')) t = strip(inp.nextElementSibling);

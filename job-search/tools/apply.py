@@ -510,7 +510,7 @@ CHOICE_RULES=[
   (r"highest (scope|level of (responsibility|leadership|seniority))|(scope|level) .{0,40}held in your career", ["Director of Engineering (hands-on)","Director of Engineering","Senior Director","VP","Vice President","Director","Executive","C-level","Head of"]),
   (r"^(?=.*(san francisco|bay area|san jose|santa clara|palo alto|mountain view|sunnyvale|menlo park|redwood city))(?=.*\b(hybrid|in[- ]?(the )?office|on-?site)\b)(?=.*(which (of the following|statement|option)|best describes|describes your))", ["I currently live within commuting distance","I live within commuting distance","I am within commuting distance","I am local","I currently live","I live in the","Yes, I live","Yes, I am local","Yes","yes"]),   # Restaurant365: 2 days a week at one of several offices, the Bay Area among them
   # ---- 2026-12-28 guard rules from 555 real questions on 90 public Lever forms (first match wins)
-  (r"^(?!.*\b(have you ever|were you ever|ever been|ever failed|failed|refus\w*|anything|prevent\w*|concerns?|issues?|problems?|reasons? why|would (appear|show|come up)|disqualif\w*)\b)(?=.*(background (check|screen\w*|investigation|verification)|criminal (history |record )?(check|verification|background)|drug (test|screen)\w*))(?=.*\b(willing|agree|consent|okay|ok|comfortable|able|confident|acceptable|submit|undergo|complete|pass|authori[sz]e|understand|acknowledge|subject to)\b)", ["Yes","yes","I agree","I consent","I understand","I acknowledge","Agree","Acknowledge"]),
+  (r"^(?!.*\b(have you ever|were you ever|ever been|ever failed|failed|refus\w*|anything|prevent\w*|concerns?|issues?|problems?|reasons? why|would (appear|show|come up)|disqualif\w*)\b)(?=.*(background (check|screen\w*|investigation|verification)|criminal (history |record )?(check|verification|background)|drug (test|screen)\w*|background\b[^.?]{0,40}\bscreen\w*|pre-?employment (?:[\w-]+ )?(?:screen|check|test)\w*|\b(?:exclusions?|sanctions?)(?: list)? (?:screen|check)\w*))(?=.*\b(willing|agree|consent|okay|ok|comfortable|able|confident|acceptable|submit|undergo|complete|pass|authori[sz]e|understand|acknowledge|subject to)\b)", ["Yes","yes","I agree","I consent","I understand","I acknowledge","Agree","Acknowledge"]),
   (r"\b(certify|confirm|represent|warrant|agree|acknowledge)\b.{0,200}\b(will not|does not|do not|would not|shall not|won.?t) (violate|conflict|breach|be in (violation|conflict|breach))", ["Yes","yes","I certify","I confirm","I agree"]),
   (r"\belected official\b|\b(held|hold) (a |any )?(role|position|office) with a government|political(ly)? (office|exposed)", ["No","no","None","Not applicable","N/A"]),
   (r"^(?!.*\b(what|which|how much|current)\b)(?=.*(salary|compensation|\bpay\b|pay range|base range))(?=.*\b(align\w*|comfortable|within your|within (?:our|the|this|that)(?: [\w-]+){0,4} (?:range|budget|band)|acceptable|in line|meets? your|match\w* your|work for you|proceed\w*|salary cap|can.?t exceed|cannot exceed)\b)", ["Yes","yes","I confirm","I agree","I understand","Yes, I understand","Aligned"]),
@@ -2041,6 +2041,35 @@ _Q_WHEREQ=r"^"+_NOPLACE+r"(?=.*\b(?:describes?|indicate|select)\b.{0,30}\b(?:you
 PLACE_BAY=[[r"^"+_NOPLACE+r"if (?:you are |you're |you do |you don't )?(?:not )?\b.{0,60}\b(?:local|liv\w+|locat\w+|resid\w+|based|near)\b.{0,80}\b(?:relocat\w*|mov(?:e|ing))\b",["N/A","Not applicable","I already live","Already local","I am local","No","no"]],[_NEARQ,_A_LOCAL],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_LOCAL],[_Q_WHEREQ,_A_LOCAL[:-2]+_HOME]]   # the role's office is in the Bay Area and the question names no place (the filler gets the same two lists)
 PLACE_NY=[[_NEARQ,_A_MOVE+["No","no"]],[r"^"+_NOPLACE+_Q_LIVEORMOVE[1:],_A_MOVE+["Yes","yes"]],[_Q_WHEREQ,_A_MOVE+_HOME]]   # ... in New York
 _SKILLP=r"(?:python|golang|rust|c\+\+|java|sql|kubernetes|docker|aws|gcp|linux|kafka|postgres\w*|terraform|system design|distributed systems|micro-?services|llms?|solidity|blockchain|algorithms)(?![\w+-])"
+# 2026-12-31: questions asked the other way round ("Is there anything that would prevent you from passing a background check?", "Do you object to ...?", "Are you unwilling to ...?") got the consent
+# rules' "Yes" far below. Now: No where the straight question is a Yes, and the applicant's own answer everywhere else. A failed or refused test is a personal fact that is not on file.
+_STOPS=r"(?:prevent\w*|preclud\w*|prohibit\w*|stop(?:s|ping)?|keep(?:s|ing)?|hinder\w*|interfer\w*|limit(?:s|ing)?|restrict(?:s|ing)?|imped\w*|inhibit\w*|disqualif\w*|unable|not (?:be )?(?:able|eligible|willing|pass|perform|contact|start|work|meet|fulfil\w*)|can ?not|can['\u2019]t|couldn['\u2019]t|wouldn['\u2019]t|won['\u2019]t|shouldn['\u2019]t|should not|would not|could not|come up|show up|appear|surface)"
+_NEGQ=(r"(?:\b(?:is|are|was|were) there (?:any(?:thing|one)?|something|a reason)\b[^?.]{0,90}\b"+_STOPS+r"\b"
+       r"|\b(?:would|will|could|might|does|may) (?:anything|any (?:part|aspect|information|issue|reason)s?)\b[^?.]{0,90}\b"+_STOPS+r"\b"
+       r"|\b(?:aware|know) of any(?:thing)?\b[^?.]{0,90}\b"+_STOPS+r"\b"
+       r"|\b(?:do|would|did|will) you (?:have|foresee|anticipate|see|know of|expect) (?:any|an?|some)\b(?:(?!\b(?:experience|knowledge|examples?|familiar\w*|questions?)\b)[^?.]){0,30}\b(?:objections?|concerns?|reservations?|problems?|issues?|hesitations?|difficult(?:y|ies)|obstacles?)\b"
+       r"|\b(?:do|would) you (?:object|oppose|decline|refuse)\b"
+       r"|\bare you (?:unable|unwilling|opposed)\b)")
+_SCREEN=r"(?:\b(?:background|drug|criminal|reference|pre-?employment|credit|education|employment|exclusions?|sanctions?)\b[^?.]{0,40}\b(?:checks?|screen\w*|tests?|verifications?|investigations?)\b)"
+_NEGOK=(r"(?:"+_SCREEN+r"|\b(?:perform\w*|carry out|fulfil\w*|meet\w*)\b[^?.]{0,60}\b(?:functions?|duties|requirements?|responsibilities|tasks)\b"
+        r"|\b(?:start(?:ing)?|begin(?:ning)?)\b[^?.]{0,30}\b(?:immediately|within|by|on|date|work|this (?:role|job|position)|employment|in \d|30|60)\b"
+        r"|\b(?:privacy|terms|polic(?:y|ies)|personal data|data processing|processing of)\b|\b(?:agreements?|non-?compet\w*|non-?solicit\w*|covenants?|contractual|obligations?)\b"
+        r"|\bwork\w*(?: legally)? in the (?:us|u\.s\.|usa|united states)\b|\bwork authori[sz]ation\b"
+        r"|\b(?:pacific|eastern|central|mountain|est|pst|et|pt|us|u\.s\.) (?:standard )?(?:time|hours|business hours|time ?zones?)\b)")
+_NEGTRIP=r"^(?!.*\b(?:describe|explain why|tell us)\b)(?!.*\b(?:3[1-9]|[4-9]\d|100) ?(?:%|percent))(?!.*\b(?:extensive\w*|frequent\w*|constant\w*|heavy|international\w*)\b)(?=.*"+_NEGQ+r")(?=.*\btravel\w*)"   # up to a quarter of the time is fine
+NEG_CHOICE=[
+ (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", ["__ASK__"]),
+ (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")(?=.*"+_NEGOK+r")", ["No","no","None","Nothing","No, nothing","N/A","Not applicable"]),
+ (_NEGTRIP, ["No","no","None"]),
+ (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")", ["__ASK__"]),
+]
+NEG_TEXT=[
+ (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", "__ASK__"),
+ (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")(?=.*"+_NEGOK+r")", "No."),
+ (_NEGTRIP, "No."),
+ (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")", "__ASK__"),
+]
+FRONT_TEXT[:0]=NEG_TEXT
 FRONT_MC=[
  (_Q_HOMEORMOVE, _A_LOCAL),
  (_Q_LIVEORMOVE, _A_MOVE+["Yes","yes"]),
@@ -2062,6 +2091,7 @@ FRONT_MC=[
 ]
 FRONT_CHOICE=[
  (_Q_MOVEOUT, ["__ASK__"]),
+ *NEG_CHOICE,
  # 2026-12-31: working conditions beyond a normal week, unpaid trials and recording an interview are the applicant's to decide (a six-day week and "996" got a Yes)
  (r"\b(?:6|six|7|seven)[- ]days?\b.{0,30}\b(?:week|in[- ]person|on-?site|office)\b|\b9-?9-?6\b|\b[5-9]\d ?(?:\+|(?:-|\u2013|to) ?\d\d)? ?hours?\b.{0,20}\bweek|\bunpaid (?:\w+ )?trial|^(?:will|do|would|may|can|did) you (?:\w+ ){0,2}(?:record|transcribe)\b.{0,60}\binterviews?\b", ["__ASK__"]),
  (r"\b(?:work[- ]?trials?|trial (?:week|day|project|work))\b|^(?:are|would|will|can) you\b.{0,40}\btake-?home\b", ["Yes","yes"]),

@@ -17392,8 +17392,8 @@
  "https://www.monks.com/careers/6299179004/job?gh_jid=6299179004": {
   "company": "Monks",
   "title": "Director - Data Science & Measurement",
-  "why": "marketing agency, media-measurement analytics",
-  "at": "2026-12-30T19:03:38Z"
+  "why": "marketing measurement at an agency",
+  "at": "2027-01-01T04:00:47Z"
  },
  "https://otsuka-us.dejobs.org/albany-ny/senior-director-data-and-ai-engineer/7D0A8036007149A0AFF83674597914F6/job/": {
   "company": "Otsuka America Pharmaceutical",
@@ -20142,5 +20142,59 @@
   "title": "Director of Analytics",
   "why": "auto insurance experience required; data science lead",
   "at": "2027-01-01T03:26:06Z"
+ },
+ "https://search.jobs.barclays/job/whippany/sr-full-stack-delphi-odyssey/13015/105302512272": {
+  "company": "Barclays",
+  "title": "Sr Full Stack-Delphi Odyssey",
+  "why": "bank IC role in Whippany",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://search.jobs.barclays/job/whippany/senior-lead-developer/13015/105302505808": {
+  "company": "Barclays",
+  "title": "Senior Lead Developer",
+  "why": "bank IC role in Whippany",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://jobs.apple.com/en-us/details/200702332": {
+  "company": "Apple",
+  "title": "Graphics Software Engineer - Personas, Vision Products Software",
+  "why": "graphics for headsets",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://ats.rippling.com/eridu-ai/jobs/113efae8-028b-44a3-a901-5c46f8f1b102": {
+  "company": "Eridu Corporation",
+  "title": "Technical Chief of Staff",
+  "why": "chief of staff; networking hardware",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://www.governmentjobs.com/careers/nmwd/jobs/5591649/senior-engineer/apply": {
+  "company": "North Marin Water District",
+  "title": "Senior Engineer",
+  "why": "civil engineering",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://careers.db.com/professionals/search-roles/#/professional/job/76418": {
+  "company": "Deutsche Bank",
+  "title": "Java Engineer - Fixed Income Pricing and Analytics - Vice President",
+  "why": "bank VP IC title in New York",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://careers.db.com/professionals/search-roles/#/professional/job/744": {
+  "company": "Deutsche Bank",
+  "title": "Lead Full Stack Engineer \u2013 Dealer-to-Client eTrading - Vice President",
+  "why": "bank VP IC title in New York",
+  "at": "2027-01-01T03:38:36Z"
+ },
+ "https://dejobs.org/long-island-city/product-manager-creative-technology-content-automation/1FF4AFDEABAB473ABA3F77373DDD67AA/job/": {
+  "company": "The Estee Lauder Companies",
+  "title": "Product Manager, Creative Technology & Content Automation",
+  "why": "pay tops out at 172,600; coordination role",
+  "at": "2027-01-01T03:46:56Z"
+ },
+ "https://himalayas.app/companies/bausch-health/jobs/senior-product-manager-product-lifecycle-management-bothell-wa-us": {
+  "company": "Bausch Health",
+  "title": "Senior Product Manager, Product Lifecycle Management (Bothell, WA, US)",
+  "why": "medical devices; Bothell",
+  "at": "2027-01-01T03:55:22Z"
  }
 }

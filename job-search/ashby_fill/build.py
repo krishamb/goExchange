@@ -47,7 +47,7 @@ gmailcode = open(os.path.join(HERE, "gmailcode.js")).read()   # Greenhouse secur
 amrun = open(os.path.join(HERE, "amrun.js")).read()   # the Apply Myself run (2026-12-28): the applicant submits, the next job opens by itself
 # generic.js (fill only) runs on these ATS domains; frames are allowed so embedded forms (iCIMS, Greenhouse embeds) fill too -
 # core.js still runs Ashby / Lever in the top window only
-GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://*.bamboohr.com/*",
+GENERIC_MATCH = ["https://jobs.smartrecruiters.com/*", "https://*.icims.com/*", "https://apply.workable.com/*", "https://jobs.workable.com/*", "https://*.bamboohr.com/*",
     "https://ats.rippling.com/*", "https://jobs.gem.com/*", "https://*.successfactors.com/*", "https://*.successfactors.eu/*",
     "https://*.sapsf.com/*", "https://*.sapsf.eu/*", "https://*.pinpointhq.com/*", "https://workforcenow.adp.com/*", "https://myjobs.adp.com/*",
     "https://*.teamtailor.com/*", "https://*.zohorecruit.com/*", "https://*.zohorecruit.eu/*", "https://*.zohorecruit.in/*", "https://app.dover.com/*", "https://*.ultipro.com/*",

@@ -9,9 +9,9 @@
   "at_ts": 1798772536.2067163
  },
  "myworkdayjobs.com": {
-  "until": 1798777574.2849045,
+  "until": 1798781203.4096751,
   "code": 429,
-  "at": "2027-01-01T03:26:14Z",
+  "at": "2027-01-01T04:26:43Z",
   "note": "single look-up"
  },
  "www.linkedin.com": {
@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798751799.0473735
+  "at_ts": 1798775260.5271316
  },
  "li_last": {
   "t": 1798534246.2874696
@@ -39,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798660284.9703863,
+  "until": 1798778863.8340178,
   "code": 403,
-  "at": "2026-12-30T18:51:24Z"
+  "at": "2027-01-01T03:47:43Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798774244.390503,
+  "until": 1798777778.9234,
   "code": 429,
-  "at": "2027-01-01T03:25:41Z",
+  "at": "2027-01-01T04:24:34Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 70f78eda72685453e9375dc8e418c8da.cloudfront.net (CloudFront)",
+   "via": "1.1 0208df0904ff347186aafe29968da21e.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 125 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 127 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5314,9 +5314,9 @@
   "note": "sites.py"
  },
  "careers.tripadvisor.com": {
-  "until": 1798743599.3100314,
+  "until": 1798777739.18501,
   "code": 429,
-  "at": "2026-12-31T17:59:59Z",
+  "at": "2027-01-01T03:28:59Z",
   "note": "sites.py"
  },
  "careers.lyten.com": {
