@@ -3165,3 +3165,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   ZipRecruiter roles had been dropped unseen on Dec 31; nearly all were known from the employers' own boards. They are kept now with the reason "only a US state or no place named: read the
   posting" - a role tied to one state is still out. Tests: /tmp/claude-0/s/909031606041/scratchpad/oneoff/loctest.py. (3) New daily check textfit.py: fresh postings whose text fits although the title rules dropped them.
 - KinderCare's, Mappa's terms forbid automated reading; www.apriori.com refuses (403): their roles only through e-mail alerts or the applicant.
+- 2026-12-31 01:11Z **mkqueue.py** (new, for days with many new postings): `python3 mkqueue.py <tag> <file with posting addresses>` looks the postings up in the saved raw files and writes ready batches for the
+  Greenhouse / Workday / Oracle / Breezy bots, candidates for the one-click page and a list for systems without a bot, with the requirement part of every posting to read first. It sends nothing; the own "why" text, the true
+  posting day, old Workday accounts and the office wording of New York roles are still checked by hand, and every batch still gets its dry run.
