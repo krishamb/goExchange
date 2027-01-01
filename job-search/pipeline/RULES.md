@@ -3177,3 +3177,13 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   you seeking?") had a rule only for some wordings, so those menus stayed empty. New last rule of CHOICE_RULES (`_Q_PAYWANT`): the band that holds the standing pay answer, inside the posted range. Current / previous pay, hourly
   rates, bonus / equity questions and "is this range acceptable" are not touched by it. "within our range" counts as such an acceptance question (Yes). Note for later rules: `export_rules.py` only reads apply.py up to the line that
   starts with `TEXT_RULES[len(WORKAUTH_TEXT):`; a rule appended after that line reaches the bots but not the filler.
+- 2027-01-01 ~02:50Z: what the evening of Dec 31 PT taught.
+  * **Repeat the open job indexes in the evening (`openidx.py`)**: the 01:56Z read brought about a dozen postings that were not there at 13:25Z, several of them published the same day. Himalayas and RemoShift
+    re-date old postings: settle the day on the employer's own hiring site before a role is used (two of the finds were not open there any more, or months old).
+  * **Breezy forms can have several steps** ("Continue"): `apply_breezy.py` goes through them and stops when a step leaves a required question open. Some privacy notices are drawn by JavaScript: open them in a browser to
+    read them BEFORE the consent box is ticked and the form is sent, in a command of its own.
+  * **Teamtailor forms with choice questions**: `apply_teamtailor.py` now takes the option's own text from the item's `answers`. Lists ("Select an option") are menu buttons over hidden radio buttons: only a real click on the
+    menu entry fills the page's check field, a click on the hidden radio button does not. After Submit the site goes on to a voluntary equal-opportunity survey (left blank); the confirmation comes by e-mail.
+  * **Zoho Recruit forms end with a picture code** ("Type below image text"): fill in nothing from here, put the role on the Apply Myself list.
+  * **Workday: a new account that is refused at sign-in and gets no verification mail** after the second run (the bot's resend step) usually means that an older account with that address exists: no further sign-in,
+    no password reset; Apply Myself with "Forgot password".

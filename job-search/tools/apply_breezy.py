@@ -993,6 +993,24 @@ async def fill_form(page, job):
             missing.append(dict(f, why="a Work History / Education entry field (Breezy's sub-form): fill it by hand"))
     return missing
 
+SECTION_JS = "()=>{const e=[...document.querySelectorAll('[data-section]')].find(x=>x.getClientRects().length&&!x.closest('.ng-hide')); return e?e.getAttribute('data-section'):''}"
+async def next_section(page, job):
+    """2026-12-31: some Breezy forms come in steps (contact details, the employer's own questions, equal-opportunity page, privacy notice, submission) with Back / Continue buttons.
+    Press Continue once; True when another step is on the page, False when there is no further step or the form refuses to go on (its error lines go into the report)."""
+    btn = page.locator('button[ng-click="nextSection()"]:visible').first
+    if not await btn.count(): return False
+    was = await page.evaluate(SECTION_JS)
+    await btn.click(timeout=5000)
+    for _ in range(30):
+        await page.wait_for_timeout(300)
+        now = await page.evaluate(SECTION_JS)
+        if now and now != was:
+            job.report.setdefault("steps", []).append(now); await page.wait_for_timeout(700); return True
+        if await challenge(page): break
+    job.report["errors"] += [e[:200] for e in (await page.evaluate(FORM_ERRORS_JS))[:6]] or [f"Continue did not leave the step {was!r}"]
+    job.miss({"label": f"step {was!r} (Continue did not go on)", "kind": "step"})
+    return False
+
 async def upload_resume(page, job):
     """'Upload Resume' -> the file chooser; Breezy uploads the file (POST app.breezy.hr/api/portal/<company>/upload: storage
     only, no application) and may parse it into Experience Summary / Work History / Education."""
@@ -1236,7 +1254,9 @@ async def run_one(br, item):
         await upload_resume(page, job)
         missing = await fill_form(page, job)
         for f in missing: job.miss(f, why=f.get("why"))
-        sub = await page.evaluate(SUBFORM_JS)
+        sub = await page.evaluate(SUBFORM_JS)   # before the next step hides the first one
+        while not job.report["unanswered"] and await next_section(page, job):
+            for f in await fill_form(page, job): job.miss(f, why=f.get("why"))
         job.report["experience_on_form"] = {k: v for k, v in sub.items() if k in ("Work History", "Education", "summary_filled")}
         for k, what in (("Work History", "company and title"), ("Education", "school and field of study")):
             s = sub.get(k) or {}
