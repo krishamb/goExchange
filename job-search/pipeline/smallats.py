@@ -126,7 +126,7 @@ def place_may_fit(p):
     if place_unsure(p): return True
     if NS["BAY_SURE"].search(s) or NS["BAY"].search(s) or NYNJ.search(s): return True
     if p["wp"] in ("remote", "") and not (NS["NONUS"].search(s) and not NS["USOK"].search(s) and not NS["US_CITY"].search(s)): return True
-    return bool(re.search(r"remote|anywhere", s, re.I)) and not NS["NONUS"].search(s)
+    return bool(re.search(r"remote|anywhere|\bvirtual\b|\bwork(?:ing)?[\s-]*(?:at|from)[\s-]*home\b|\bhome[\s-]based\b|\btele-?(?:commut|work)\w*|\bnationwide\b|\bwfh\b|\bany (?:us |u\.s\. )?(?:city|state|location)\b", s, re.I)) and not NS["NONUS"].search(s)
 
 def jsonld(page):
     for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page or "", re.S):

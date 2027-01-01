@@ -97,7 +97,7 @@ try:
             st["new"] += 1
             if not ns["ENG"].search(ti) or ns["NO"].search(ti) or ns["JUNIOR"].search(ti) or ns["JUNIOR_LV"].search(ti) or not (ns["LEVEL"].search(ti) or ns["AI_TITLE"].search(ti)): continue
             pl = place.replace("-", " ")
-            if place and (ns["NONUS"].search(pl) or (ns["ELSE"].search(place) and not re.search(r"(?i)remote|virtual|locations|-CA-|-NY-|-NJ-", "-" + place + "-"))): continue
+            if place and (ns["NONUS"].search(pl) or (ns["ELSE"].search(place) and not re.search(r"(?i)remote|virtual|locations|work-?(?:at|from)-?home|home-based|tele-?(?:commut|work)|nationwide|-CA-|-NY-|-NJ-", "-" + place + "-"))): continue
             if place and not ns["OKPL"].search(place): continue
             if rid0 in dup or u in have or not g.allow(co, ti)[0]: continue
             dup.add(rid0); have.add(u); st["hits"] += 1; HIT.append({"company": co, "title": ti, "place": pl, "url": u, "how": how, "at": round(time.time())}); print(f"  + {how} | {co[:28]} | {ti[:80]} | {pl[:40]} | {u}", flush=True)

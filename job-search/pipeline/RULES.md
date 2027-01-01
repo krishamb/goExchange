@@ -3258,3 +3258,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 21:07Z WHICH UNFOLLOWED BOARDS ARE WORTH FOLLOWING: $SC/oneoff/unkfit.py (offline; first write newslugs_<day>.json from own_index.json) lists boards outside boards.json that had a fitting
   title and place in the last 60 days. 48 came up, most of them abroad, federal or agencies; 11 Greenhouse boards (thetradedesk, edelmanfinancialenginesllc, indiciumai, world4822stri986des = WorldStrides,
   getnet, documocareers, donorbox, verve, keplergroup, faropoint, hsogroupbv) and RyzLabs (Lever) are followed from now on. Run it after the weekly read of the directory boards.
+- 2027-01-01 21:26Z OTHER WORDS FOR REMOTE: loc_ok and eight readers knew only "remote / virtual / anywhere / distributed" (some also "work from home"). "Work At Home-Connecticut" (CVS Health), "Home Based",
+  "Telecommute", "Telework", "WFH", "Nationwide", "Any city, WI" counted as on-site elsewhere, "Virtual - California" as outside the US, "Multiple / All Locations" as on-site. Now remote, or "several
+  places, none named: read the posting". NOT included: "Home Office" (at retailers and insurers it means the headquarters). Of everything read since Dec 25 only 12 technology titles were hidden; all
+  judged, none fits. Tests: $SC/oneoff/remwords.py (38 wordings), loctest.py (63 places), $SC/oneoff/wfhweek.py <cut unix> (what would be hidden now).

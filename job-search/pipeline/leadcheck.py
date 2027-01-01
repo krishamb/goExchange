@@ -15,7 +15,7 @@ src=open("harvest.py").read(); ns={"re":re}
 for nm in ("BAY","BAY_SURE","US_CITY","USOK","EAST","NONUS"):
     m=re.search(r"^%s = re\.compile\(.*\)$"%nm,src,re.M)
     if m: exec(m.group(0),ns)
-PL=re.compile(r"remote|united states|\busa?\b|anywhere|new york|nyc|manhattan|brooklyn|jersey|california|san |palo alto|menlo|mountain view|sunnyvale|santa clara|cupertino|redwood|oakland|berkeley|fremont|bay area",re.I)
+PL=re.compile(r"remote|virtual|work (?:at|from) home|home.based|tele-?(?:commut|work)|nationwide|united states|\busa?\b|anywhere|new york|nyc|manhattan|brooklyn|jersey|california|san |palo alto|menlo|mountain view|sunnyvale|santa clara|cupertino|redwood|oakland|berkeley|fremont|bay area",re.I)
 BAD=re.compile(r"canada|toronto|vancouver|montreal|ontario|london|united kingdom|\buk\b|germany|berlin|france|paris|india|bengal|hyderabad|pune|mumbai|singapore|australia|sydney|israel|tel aviv|brazil|mexico|spain|madrid|ireland|dublin|poland|emea|apac|latam|europe|philippines|japan|china|hong kong|dubai|uae|los angeles|san diego|irvine|san antonio|santa monica|costa mesa|carlsbad|sacramento",re.I)
 ro=json.load(open("reviewed_out.json")); done={(g.key(v.get("company") or ""),g.norm(v.get("title") or "")) for v in ro.values() if isinstance(v,dict)}
 done|={(g.key(x.get("company") or ""),g.norm(x.get("title") or "")) for x in R.load()}; urls=set(ro)

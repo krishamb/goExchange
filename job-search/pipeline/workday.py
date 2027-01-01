@@ -63,7 +63,7 @@ def age_days(s):
     m = re.search(r"(\d+)\+?\s*days?", s)
     return int(m.group(1)) + (1 if "+" in s else 0) if m else 99
 US_STATE_CODES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split())
-REMOTE = re.compile(r"\b(remote|virtual|telecommut\w*|work from home|wfh|anywhere in the (us|united states))\b", re.I)
+REMOTE = re.compile(r"\b(remote|virtual|telecommut\w*|telework\w*|home[- ]based|work (?:from|at) home|wfh|anywhere in the (us|united states))\b", re.I)
 NOT_REMOTE = re.compile(r"\b(not (a )?remote|no remote|non-remote|hybrid|on-?site|in[- ]office|in the office \d|\d days (a|per) week in)\b", re.I)
 # 2026-12-22: a remote label the posting text contradicts (hybrid / on-site wording, #LI-Hybrid) is not remote (same check as oracle.py)
 CONTRA = re.compile(r"#LI-(?:hybrid|onsite)\b|\b(?:this|the) (?:position|role|job) is (?:a )?(?:hybrid|on-?site|in[- ]office)\b(?!\s*(?:or|/|and)\s*(?:fully )?remote)|requirement to be (?:on-?site|in (?:the )?office)|required to (?:work|be) (?:on-?site|in (?:the )?office) (?:at least )?(?:\d|one|two|three|four|five)", re.I)

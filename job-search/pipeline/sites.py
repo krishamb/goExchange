@@ -143,7 +143,7 @@ def page(u, b, h):
             if m: ts = when(f"{m.group(3)}-{'janfebmaraprmayjunjulaugsepoctnovdec'.index(m.group(2).lower()) // 3 + 1:02d}-{int(m.group(1)):02d}") if m.group(2).lower() in "jan feb mar apr may jun jul aug sep oct nov dec".split() else 0
     if '"multi_location"' in _pj:   # Phenom: every place of the job (2027-01-01; the page's data block may name only the first, a brand-new job has no block at all)
         _a = _pj[_pj.find('"multi_location"'):][:12000]; _a = _a[_a.find("["):]; _a = _a[:(_a.find("}]") + 2) if _a[1:2] == "{" else (_a.find("]") + 1)]
-        locs = list(dict.fromkeys([l for l in locs if l] + (re.findall(r'"location"\s*:\s*"([^"]{3,90})"', _a) or re.findall(r'"([^"]{3,90})"', _a))))[:12]
+        locs = list(dict.fromkeys([l for l in locs if l] + [unjson(l).replace("\u00a0", " ") or l for l in (re.findall(r'"location"\s*:\s*"([^"]{3,90})"', _a) or re.findall(r'"([^"]{3,90})"', _a))]))[:12]
     if not [l for l in locs if l]:
         m = re.search(r"([A-Z][A-Za-z.' -]{2,38}, (?:" + STATES + r"))\s+Job ID", tx) or re.search(r"<title>[^<|]*?,\s*([^,<|]{2,40},\s*(?:United States of America|United States|USA))\s*[|<]", b)
         if m: locs = [re.sub(r"\s+", " ", m.group(1)).strip()]
@@ -151,7 +151,7 @@ def page(u, b, h):
     ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""
     org = (j.get("hiringOrganization") or {}); org = org.get("name") if isinstance(org, dict) else org; et = j.get("employmentType"); et = " ".join(et) if isinstance(et, list) else str(et or "")
-    return title, org, ts, locs, pay, jd, ap, et, j.get("jobLocationType") == "TELECOMMUTE" or bool(re.search(r"\b(remote|virtual)\b", " ".join(locs) + " " + title, re.I))
+    return title, org, ts, locs, pay, jd, ap, et, j.get("jobLocationType") == "TELECOMMUTE" or bool(re.search(r"\b(remote|virtual)\b|\bwork(?:ing)?[\s-]*(?:at|from)[\s-]*home\b|\bhome[\s-]based\b|\btele-?(?:commut|work)\w*|\bnationwide\b|\bwfh\b|\bany (?:us |u\.s\. )?(?:city|state|location)\b", " ".join(locs) + " " + title, re.I))
 FEED = {}
 def feed(b, h):
     """SuccessFactors job feed: <item><title>Title (Place)</title><description>…</description><link>…</link>…<g:location>City, ST, US</g:location>"""

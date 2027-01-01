@@ -89,7 +89,7 @@ def adp_open(u):
 def place_ok(j):
     t = f"{j['loc']} {j['title']}"
     if ns["NONUS"].search(j["loc"]) and not re.search(r"(?i)united states|\busa?\b", j["loc"]): return ""
-    if j["remote"] or re.search(r"(?i)remote|work from home|anywhere|nationwide|virtual", t): return "remote"
+    if j["remote"] or re.search(r"(?i)remote|work (?:from|at) home|home[- ]based|tele-?(?:commut|work)|\bwfh\b|anywhere|nationwide|virtual", t): return "remote"
     if ns["BAY"].search(j["loc"]) and re.search(r"(?i)\bCA\b|california|bay area", j["loc"]): return "bay"
     if re.search(r"(?i)new york|\bnyc\b|manhattan|brooklyn", j["loc"]): return "ny"
     return "nj" if re.search(r"\bNJ\b|New Jersey", j["loc"]) else ""
