@@ -1928,7 +1928,10 @@ _Q_EVALCHANGE=r"\b(?:evaluations?|evals?|failure analys[ie]s|error analys[ie]s)\
 _A_EVALCHANGE="At Hyperion AI evaluation was the gate for platform decisions. Every model and agent run went through the same versioned workloads, correctness gates, 121 measures and 13 comparability checks, with traces we could replay when a run failed. The findings, together with partners' feedback, were translated into engineering priorities: which open models to serve, and keeping our own independently measurable agent loop while we evaluated LangGraph, CrewAI and AutoGen next to it."
 _Q_EVALEXP=r"^(?!.*\b(?:years?|how many|how long)\b)(?=.*\b(?:experience|background|worked|built|familiar\w*)\b).*\b(?:evals\b|(?:llm|ai|agent|model|ml)[- ]?evals?\b|(?:llm|ai|agent|model) evaluations?\b|evaluation (?:suites?|frameworks?|harness\w*|pipelines?|platforms?|systems?)|evaluating (?:llms?|agents?|models?|ai\b))"
 _A_EVALEXP="At Hyperion AI I built a Python/llama.cpp model-and-agent evaluation platform: benchmark jobs, saved-run comparisons, live agent timelines and a 121-measure scorecard with 13 comparability checks, informed by MLPerf Inference and BFCL. Correctness gates come first, so a fast wrong answer does not count, and every run leaves a trace that can be replayed. I compared Qwen, gpt-oss and Llama models on it."
+_Q_MSG=(r"^\W*(?:(?:add|write|leave|include|send|type)(?: us)?(?: a| an| your)? )?(?:your |a )?(?:short |brief |quick |personal |optional )?(?:message|note)(?: (?:to|for) (?:the |our |your )?(?:(?:hiring|recruiting|recruitment|talent|people)(?: acquisition)? )?(?:teams?|managers?|recruiters?|company))?\W*(?:\(?optional\)?)?\W*$"
+ r"|\b(?:message|note) (?:to|for) (?:the |our |your )?(?:hiring|recruiting|recruitment|talent)(?: acquisition)? (?:teams?|managers?)\b|\blet (?:the company|us|the hiring team) know about your interest\b")   # 2027-01-01: the message box of SmartRecruiters and others stayed empty
 FRONT_TEXT=[
+ (_Q_MSG, (ANS.get("why_us") or "\x00WHY_US\x00")),
  (_Q_OFFRESUME, _A_OFFRESUME),
  (_Q_PRODUCT, _A_PRODUCT),
  (_Q_EVALCHANGE, _A_EVALCHANGE),

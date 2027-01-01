@@ -24,6 +24,7 @@ function parse(b) {
       .map(x => ({ id: String(x.id).slice(0, 40), c: String(x.c || '').slice(0, 80), t: String(x.t || '').slice(0, 140), u: String(x.u), w: String(x.w || '').slice(0, 220),
         ...(x.y ? { y: String(x.y).slice(0, 80) } : {}),
         ...(x.z ? { z: String(x.z).slice(0, 80) } : {}),
+        ...(x.v ? { v: String(x.v).slice(0, 1500) } : {}), ...(x.v2 ? { v2: String(x.v2).slice(0, 1500) } : {}),
         ...(Array.isArray(x.p) ? { p: x.p.slice(0, 4).map(t => String(t).slice(0, 80)), pd: String(x.pd || '').slice(0, 10), iv: !!x.iv, s: !!x.s } : {}) }));
     return items.length ? { run: Date.now().toString(36), items, i: 0, res: {}, at: Date.now() } : null;
   } catch (e) { return null; }

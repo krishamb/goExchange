@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2027-01-01.4';
+const VERSION = '2027-01-01.5';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -145,6 +145,7 @@ function ruleFor(label, kind) {   // the raw value of the first rule that knows 
 }
 function whyText(q) {   // "why us": this job's own text; a second such question on the same form gets the other text, not the same paragraph again
   if (!JOB.why || !JOB.why2 || !q) return JOB.why;
+  if (/\b(?:message|note)\b/i.test(q) && !/\bwhy\b/i.test(q)) return JOB.why2;   // a message to the hiring team: what I bring; "why us" keeps its own text
   const k = (normQ(q) || q).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();   // the same question always gets the same text (second pass, repeated look-ups)
   if (!JOB.whyFor.has(k)) JOB.whyFor.set(k, JOB.whyFor.size);
   return JOB.whyFor.get(k) % 2 ? JOB.why2 : JOB.why;
@@ -1708,7 +1709,7 @@ async function boot() {
 }
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, payFit, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, payTop, postingPay, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
-const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
+const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, whyText, coverText, category, today, notify, banner, JOB, compile, setJobRules,
   TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, BAY_RX, sponsorClaim, statusClaim, PERSONAL_Q, COMMIT, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, ESIGN, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)

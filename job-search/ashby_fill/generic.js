@@ -368,7 +368,7 @@ function attrKey(el, q) {   // ... or by its autocomplete / name / id attributes
 // ---------------- rules (the exported tables, same order and matching as core.js / apply.py) ----------------
 function pickRule(label, kind) {   // the raw rule value (may hold {{email}} ...), undefined when no rule matches (core.js ruleFor: work authorization first, special hyphens, the employer's own name)
   const v = L.payFit(label, L.ruleFor(label, kind));
-  return JOB.why && typeof v === 'string' && v === R.WHY_US ? JOB.why : v;
+  return JOB.why && typeof v === 'string' && v === R.WHY_US ? L.whyText(kind === 'text' ? label : '') : v;
 }
 function pickText(q) {   // a rule's text answer: string, '' (the rule says leave it empty) or null (no rule / not set up yet)
   const v = pickRule(q, 'text');
@@ -516,7 +516,8 @@ function setupJob() {
   JOB.okOffice = JOB.bay || (/New York|NYC|Manhattan|Brooklyn/.test(head) && /hybrid|office days/i.test(listed + ' ' + info.desc));
   L.setJobRules(it && Array.isArray(it.p) ? { prior: it.p, last: it.pd, talked: it.iv, same: it.s } : {});
   JOB.pay = L.payTop(it && it.y) || L.payTop(L.postingPay());   // top of the posted range: from the list, else from the page
-  JOB.why = info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : '';
+  JOB.own = !!(it && it.v);   // 2027-01-01: texts written for this very role, from the Apply Myself page (item.v / item.v2)
+  JOB.why = (it && it.v) || (info.company && info.title ? L.whyFor(info.company, info.title, info.desc) : ''); JOB.why2 = (it && it.v2) || ''; JOB.whyFor = new Map();
   JOB.plan = {};
 }
 
