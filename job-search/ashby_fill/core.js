@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2027-01-01.2';
+const VERSION = '2027-01-01.3';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -238,6 +238,7 @@ function placeBad(t, q) {
   return RELOC_CLAIM.test(t) && !ny && !BAY_LBL.test(l) && OTHERP.test(l + ' ' + t);
 }
 // 2026-12-31 (apply.py mask_hear, the same test): "Outside the United States" is never picked for a question about where the applicant is now
+const ARB = rx(R.ARB, 'i');   // 2027-01-01: binding arbitration and waivers of legal rights are never accepted for the applicant
 const ESIGN = rx(R.ESIGN, 'i');   // 2027-01-01: a box the form itself calls a signature: the applicant's own
 const OUT_US = rx(R.OUT_US, 'i'), OUT_Q = rx(R.OUT_Q, 'i'), NOW_Q = rx(R.NOW_Q, 'i'), AWAY = rx(R.AWAY, 'i'), HERE = rx(R.HERE, 'i');
 const outBad = (t, q) => !!t && ((OUT_US.test(t) && OUT_Q.test(q || '')) || (AWAY.test(t) && NOW_Q.test(q || '') && !HERE.test(t) && !CLAIM_NEG.test(t)));   // nor another state, city or country ("US - Texas" begins with "US")
@@ -252,7 +253,7 @@ function yesBands(texts, q) {   // 'Yes, 5+ years' / 'Yes, 1-4 years' / 'No': th
   if (yb.length < 2 || !yb.some(([t]) => /\b(?:years?|yrs?)\b/i.test(t))) return new Set();
   const n = yearsKnown(q); return new Set(yb.filter(([, b]) => n === null || !(b[0] <= n + 0.5 && n + 0.5 <= b[1])).map(x => x[0]));
 }
-const authMask = (texts, q) => { const wrong = yesBands(texts, q); return texts.map(t => authBad(t, q) || placeBad(t, q) || outBad(t, q) || wrong.has(t) ? '' : t); };
+const authMask = (texts, q) => { const wrong = yesBands(texts, q); return texts.map(t => authBad(t, q) || placeBad(t, q) || outBad(t, q) || wrong.has(t) || (t && (ARB.test(t) || ESIGN.test(t)) && !CLAIM_NEG.test(t)) ? '' : t); };   // 2027-01-01: nor "I agree to the arbitration agreement" or a signature in a list of boxes
 const EXP_Q = /^(?:do|have|are) you\b.{0,80}\b(?:experienced?|worked|expertise|background|proficien\w*|familiar\w*|used|hands-on)\b/i;
 function yearsPref(q, texts) {   // "Do you have experience with C++?" over a list of ranges (None / 1-5 years / 10+ years): the band of the years on file
   if (!EXP_Q.test(q) || texts.filter(t => t && numBand(t)).length < 2) return null;
@@ -821,6 +822,7 @@ async function answerCheckboxes(e, q, rep) {
   if (boxes.length === 1) {
     const t = labs[0] || q;
     if (PERSONAL_CERT.test(t)) { rep.ask.push(t); return false; }
+    if (ARB.test(t) || ARB.test(q + ' ' + descOf(e))) { rep.ask.push('Your decision (arbitration or a waiver of legal rights): ' + (t || q).slice(0, 80)); return false; }
     if (ESIGN.test(t) || ESIGN.test(q + ' ' + descOf(e))) { rep.ask.push('Your signature: ' + (t || q).slice(0, 90)); return false; }   // 2027-01-01: the form calls this box a signature
     if (!isRequired(e) && /marketing|newsletter|future (job )?opportunit|talent (community|pool)|keep me|stay in touch|text message|\bsms\b|job alerts/i.test(t + ' ' + q)) return false;
     if (DISCLOSE.test(t) && !ACK.test(q)) return false;
@@ -902,6 +904,7 @@ async function answerPlanned(e, q, v, rep) {
   const boxes = [...e.querySelectorAll('input[type="checkbox"]')].filter(b => !b.closest('.ashby-application-form-input-yesno'));
   if (boxes.length === 1) {
     const t = labelOf(boxes[0]) || q;
+    if (ARB.test(t) || ARB.test(q + ' ' + descOf(e))) { rep.ask.push('Your decision (arbitration or a waiver of legal rights): ' + q.slice(0, 80)); return false; }
     if (ESIGN.test(t) || ESIGN.test(q)) { rep.ask.push('Your signature: ' + q.slice(0, 90)); return false; }
     if (PERSONAL_CERT.test(t) || PERSONAL_CERT.test(q)) { rep.ask.push(q); return false; }   // never certify that no AI was used
     const isLabel = bestIndex([t, q].map(clean), vals) >= 0;   // the planned value is the box's own text ('I have read and agree to the terms above.')

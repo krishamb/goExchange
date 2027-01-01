@@ -696,6 +696,8 @@ def decide(job, f):
         return {"act": "leave", "why": "human-verification question: never answered by the bot (answer it by hand)"}
     if (AI_CERT.search(gtxt) and not AI_CONSENT.search(gtxt)) or AI_CERT_STRONG.search(gtxt):
         return {"act": "leave", "why": "AI-use / 'I completed this application myself' certification: always the applicant's"}
+    if re.search(G["_Q_ARB"], gtxt, re.I):   # 2027-01-01: never accepted for the applicant
+        return {"act": "leave", "why": "arbitration or a waiver of legal rights: the applicant's own decision"}
     if kind not in ("text", "textarea") and re.search(G["_Q_ESIGN"], gtxt, re.I):   # 2027-01-01: a box / choice the form itself calls a signature
         return {"act": "leave", "why": "the form calls this a signature: the applicant's own (never ticked by the bot)"}
     # 2026-11-09: e-signatures (a signature field, or a name typed under a certification / agreement) are the applicant's own legal act

@@ -2080,7 +2080,10 @@ _Q_ESIGN=(r"^(?!\s*(?:do|have|what|which|how|describe|tell|list|select (?:the|al
           r"|\b(?:electronically|digitally) sign(?:ing|ed)?\b"
           r"|\bdo not e-?sign until\b)")
 _Q_OWN5=r"^(?=.*\b(?:own|owns|owned|ownership|controlling interest|control interest)\b)(?=.*\b(?:5 ?%|five per ?cent|percent|interest|stake)\b)(?=.*\b(?:medicare|medicaid|health ?care (?:provider|program|entity|business|facility)|federal (?:or state )?(?:funded )?health)\b)(?=.*\b(?:family|household|spouse|relatives?|you)\b)"   # 2027-01-01: "do any of your family members have ... ownership or control interest of 5% or more in any entity doing business under Medicaid, Medicare": not on file (it got the No meant for relatives at the employer)
+_ARB=r"(?:\barbitrat\w*|\bclass[- ]action waiver|\bwaiv\w*[^.]{0,80}\b(?:jury|class[- ]action|collective action|right to (?:a )?(?:trial|sue))|\bjury[- ]trial waiver|\bfinal and binding\b[^.]{0,80}\b(?:resolution|decision|determination|award|procedure)|\bbinding (?:dispute|grievance|resolution|alternative dispute))"
+_Q_ARB=r"^(?!\W*(?:have you (?:ever )?(?:been|had|served|worked|filed|participated)|do you have (?:any )?(?:\w+ ){0,3}experience|how (?:many|much)|years of|are you (?:currently )?(?:a party|involved|named)|were you|has any|describe|tell us)\b)[\s\S]*?"+_ARB   # 2027-01-01: "I agree to the Mutual Arbitration Agreement" got the general consent answer Yes; binding arbitration and waivers of legal rights are never accepted for the applicant
 NEG_CHOICE=[
+ (_Q_ARB, ["__ASK__"]),
  (_Q_ESIGN, ["__ASK__"]),
  (_Q_OWN5, ["__ASK__"]),
  (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", ["__ASK__"]),
@@ -2089,6 +2092,7 @@ NEG_CHOICE=[
  (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")", ["__ASK__"]),
 ]
 NEG_TEXT=[
+ (_Q_ARB, "__ASK__"),
  (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", "__ASK__"),
  (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")(?=.*"+_NEGOK+r")", "No."),
  (_NEGTRIP, "No."),
@@ -2560,6 +2564,31 @@ async def body_text(page):
         except Exception:
             if i==2: raise
             await page.wait_for_timeout(2500)
+# ---- signatures: closed unless the applicant allowed them (JOBS_DIR/sign_permission.json {"granted_at": ..., "words": their own words}; the other bots read the same file)
+def _sign_ok():
+    try: d=json.load(open(os.path.join(JOBS_DIR,"sign_permission.json"))); return bool(d.get("granted_at") and d.get("words"))
+    except Exception: return False
+SIGN_OK=_sign_ok()
+SIGN_YES=["I agree","Yes, I agree","Yes","Agree","I consent","I accept","Accept","I acknowledge","Acknowledge","yes"]
+SIGN_Q=re.compile(r"^applicant.?s statement (&|and) acknowledge?ment|i certify that the foregoing answers are true and correct.{0,120}signature|certification above and understand and agree to its terms\.? please type your name|by typing my name below|type your (full )?(legal )?name to (sign|attest)|typing your (full )?(legal )?name .{0,40}(signature|attest)|^(e-?|electronic |digital )?signature\b(?!,? (project|achievement|work|accomplishment|style|skill|strength|product|move|lead))|your (electronic |digital )?signature\b(?! (project|achievement|work|accomplishment|style|skill|strength|product|move|lead))|enter your (full )?(legal )?name to signify",re.I)
+_SIGN_NEVER=re.compile(r"\b(text|sms) messag\w*|\bsms\b|personally (completed|filled|prepared|written|wrote|answered)|\b(did not|didn.t|have not|haven.t|never) (use|used|utilize|utilized)\b.{0,40}(\bai\b|artificial intelligence|generative|chatgpt)|(without|no) (the )?(use|help|assistance) of (any )?(ai\b|artificial intelligence|generative|chatgpt|automated tools)|my own (independent )?work|non-?disclosure|confidentiality agreement|\bnda\b",re.I)
+def sign_allowed(t):
+    """May this statement be signed? Only with the permission on file, and never arbitration, waivers of legal rights, text messages, an NDA or a statement about who wrote the application."""
+    t=re.sub(r"\s+"," ",t or "").strip()
+    return bool(SIGN_OK and t and not re.search(_ARB,t,re.I) and not _SIGN_NEVER.search(t))
+async def block_text(h):
+    """The whole question a field belongs to, with its description."""
+    try: return await h.evaluate("(el)=>{const b=el.closest('.field-wrapper,.application-question,.custom-question,.field,fieldset,[class*=question]')||el.parentElement; return b?(b.innerText||'').slice(0,12000):'';}")
+    except Exception: return ""
+async def may_sign(h,lab,report):
+    if not SIGN_OK or not (re.search(_Q_ESIGN,lab or "",re.I) or SIGN_Q.search(lab or "")): return False
+    t=re.sub(r"\s+"," ",(await block_text(h))+" "+(lab or ""))
+    if not sign_allowed(t): report.setdefault("sign_refused",[]).append(t[:300]); return False
+    report.setdefault("signed",[]).append(t[:3000]); return True
+def sign_name(lab):
+    import datetime as _dt
+    from zoneinfo import ZoneInfo
+    return P["name"]+(_dt.datetime.now(ZoneInfo("America/Los_Angeles")).strftime(", %m/%d/%Y") if re.search(r"\bdate\b",lab or "",re.I) else "")
 OPT_SEL='[role="option"]:visible:not(.iti__country), [class*="select__option"]:visible, [class*="Select__option"]:visible'
 async def visible_options(page):
     o=page.locator(OPT_SEL)   # 2026-12-31: all options in one call; it read 60, so 'United States' in a list of 200 countries was never seen
@@ -2699,6 +2728,7 @@ def mask_hear(texts,label):
     out=[]
     for t in texts:
         if t in wrong: t=""
+        if t and re.search(_ARB,t,re.I) and not CLAIM_NEG.search(t): t=""   # 2027-01-01: 'I agree to the arbitration agreement' in a list of boxes
         if t and HEAR_Q.search(label or "") and HEAR_BAD.search(t): t=""
         elif t and LOC_Q.search(label or "") and re.search(r"santa clara",t,re.I) and not re.search(r"california|\bca\b|united states|\busa?\b",t,re.I): t=""
         elif t and AWAY.search(t) and NOW_Q.search(label or "") and not HERE.search(t) and not CLAIM_NEG.search(t): t=""   # 2026-12-31: 'US - Texas' begins with 'US' and stood before 'US - Other'
@@ -3259,7 +3289,7 @@ async def run():
                 summary.append(r); print(json.dumps(r),flush=True); continue
             ctx=await b.new_context(user_agent=UA,viewport={"width":1280,"height":(860 if ASSIST else 2000)},locale="en-US",timezone_id="America/Los_Angeles")
             ctx.set_default_timeout(8000)
-            CUR_JOB["src"]=job.get("src"); CUR_JOB["where"]=job.get("where"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume")); CUR_JOB["no_cover"]=bool(job.get("no_cover"))
+            CUR_JOB["src"]=job.get("src"); CUR_JOB["where"]=job.get("where"); CUR_JOB["resume"]=job.get("resume"); CUR_JOB["pitch"]=job.get("pitch"); CUR_JOB["why"]=job.get("why"); CUR_JOB["arb_ok"]=job.get("arb_ok"); CUR_JOB["manual_resume"]=bool(job.get("manual_resume")); CUR_JOB["no_cover"]=bool(job.get("no_cover"))
             r=await run_one(ctx,job["ats"],job["url"],job["tag"],(job.get("answers") or {}),job.get("company"),job.get("title"))
             if not r.get("submitted") and any(("uploadFile" in (e or "")) or ("Resume/CV is required" in (e or "")) for e in (r.get("errors") or [])):
                 # Greenhouse's uploader sometimes fails to initialise: load the whole form again once
@@ -3549,6 +3579,10 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         if mw:
                             co=(mw.group(7) or mw.group(10) or "").strip()   # group 10 = company in "why do you want to work at X" (group 11 does not exist)
                             val=JOB_WHY or why_for(co, jtitle or "this role", "")   # 2026-12-31: this job's own text; it used to be one stock paragraph ("X's mission and the scope of this role ...") for every company
+                    if val is None and SIGN_Q.search(key) and await is_required(h) and await may_sign(h,key,report): val=sign_name(key)   # only with the applicant's permission on file
+                    if val is None and (SIGN_Q.search(key) or re.search(r"\binitials\b",key,re.I)):   # 2027-01-01: a required "Electronic signature" box got the general background paragraph: a signature is never filled with anything else
+                        if not (await h.input_value()).strip() and await is_required(h): report["unanswered"].append({"type":"text","label":key[:160],"name":name,"note":"signature: left for the applicant"})
+                        continue
                     if val is None: val=pick(key,TEXT_RULES)
                     if val=="Company careers page" and "wellfound" in (ats or "").lower(): val="Wellfound"   # applying through Wellfound: say so
                     if re.search(r"cover letter",lab,re.I) and cl_text: val=cl_text
@@ -3609,7 +3643,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         if k.lower() in (name+" "+lab).lower(): pref=[v]; break
                     pref=pref or pick(lab,CHOICE_RULES)
                     if pref and pref[0]=="__MULTI__": pref=pref[1:]   # multi-select rule used on a single-choice menu: its options in order
-                    if pref==["__ASK__"]: pref=None
+                    if pref==["__ASK__"]: pref=SIGN_YES if await may_sign(h,lab,report) else None
                     if pref:
                         got=await choose_select(page,h,pref,lab); report["chosen"][lab[:60]]=got
                         if not got and await is_required(h): report["unanswered"].append({"type":"select","label":lab[:160],"options":(await h.evaluate("(s)=>[...s.options].map(o=>o.text.trim())"))[:12]})
@@ -3645,6 +3679,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                             if k.lower() in lab.lower(): pref=list(v) if isinstance(v,(list,tuple)) else [v]; break
                         pref=pref or pick(lab,CHOICE_RULES)
                         if pref and pref[0]=="__MULTI__": pref=pref[1:]   # multi-select rule used on a single-choice menu: its options in order
+                        if pref==["__ASK__"] and await may_sign(h,lab,report): pref=SIGN_YES
                         if pref==["__ASK__"]:
                             report["unanswered"].append({"type":"combo","label":lab[:160],"note":"AI-use question left for user"}); continue
                         if pref and company and re.search(r"hear|learn about|find out|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",lab,re.I):
@@ -3682,6 +3717,7 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         if k.lower() in qlab.lower(): cands.append([v]); break
                     p1=pick(qlab,CHOICE_RULES); p2=pick(" ".join(o[1] for o in opts),CHOICE_RULES)
                     if "wellfound" in (CUR_ATS or "").lower() and re.search(r"hear about|learn about|find out about|how did you (hear|find|learn)|(?<!open[- ])(?<!data )\bsource\b(?! (?:code|control|of (?:truth|funds|income)))",qlab,re.I): cands.append(["Wellfound","AngelList","Wellfound (AngelList)"])   # applying through Wellfound: say so
+                    if p1==["__ASK__"] and await may_sign(hs[0],qlab,report): p1=SIGN_YES
                     if p1 and p1!=["__ASK__"]: cands.append(p1)
                     if p2 and p2!=["__ASK__"] and p2 not in cands: cands.append(p2)
                     done=None
@@ -3781,7 +3817,10 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         report["chosen"][lab[:60]]="left unticked (disclosure)"; continue
                     if re.search(r"i understand.{0,100}((5|five) days?|fully on-?site|100% (in[- ]?office|on-?site)|every (week)?day in (the )?office)",lab,re.I):   # a strict 5-day/fully-onsite acknowledgment: never tick (outside the applicant's hybrid-only rule)
                         report["chosen"][lab[:60]]="left unticked (strict 5-day onsite)"; continue
+                    if re.search(_Q_ARB,lab,re.I) or re.search(_Q_ARB,q or "",re.I) or re.search(_ARB,await block_text(h),re.I):   # 2027-01-01: never accepted for the applicant
+                        report["unanswered"].append({"type":"checkbox","label":lab[:160],"keep":True,"note":"arbitration or a waiver of legal rights: left for the applicant"}); continue
                     if re.search(_Q_ESIGN,lab,re.I) or re.search(_Q_ESIGN,q or "",re.I):   # 2027-01-01: the form calls this box a signature: the applicant's own
+                        if await may_sign(h,(q or "")+" "+lab,report): await tick(h); report["chosen"][lab[:60]]="signed"; continue   # only with the applicant's permission on file
                         report["unanswered"].append({"type":"checkbox","label":lab[:160],"note":"signature box: left for the applicant"}); continue
                     if re.search(r"agree|acknowledge|consent|certify|confirm|\battest\b|\bauthorize\b|privacy|terms|policy|accurate|true|currently work|current (role|position|job)|i still work|to present|^accept\*?$|i accept|\bi understand\b"
                                  r"|tools assist our recruit|do not replace human judgment|(use of |uses? |may use )ai (tools )?(in|during|for|to assist) (the |our |its )?(hiring|recruit|application|screening)|ai (tools|technolog(y|ies)) (may be|are|is) used",lab,re.I):   # employer's AI-in-hiring process acknowledgment (Lever): accepted, like its dropdown form; "I understand ... N days a week in office" (Bay hybrid, <=4 days) accepted
@@ -3847,6 +3886,11 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                 except Exception: pass
                 uu.append(u)
             report["unanswered"]=uu
+            if not CUR_JOB.get("arb_ok"):   # 2027-01-01: the whole form once more: arbitration or a waiver anywhere in it stops the application until it has been read (queue key arb_ok releases it)
+                try: _ft=re.sub(r"\s+"," ",await page.evaluate("()=>{const f=document.querySelector('#application-form,#application_form,form[id*=application],form[class*=application],form'); return f?(f.innerText||''):'';}"))
+                except Exception: _ft=""
+                _am=re.search(_ARB,_ft,re.I)
+                if _am: report["arbitration_text"]=_ft[max(0,_am.start()-300):_am.end()+300]; report["unanswered"].append({"type":"terms","label":"the form mentions arbitration or a waiver of legal rights: "+_ft[max(0,_am.start()-60):_am.end()+60]})
             await page.wait_for_timeout(800)
             await page.screenshot(path=f"{OUT}/{tag}_filled.png",full_page=True)
             cap=await page.evaluate("()=>!!document.querySelector('iframe[src*=hcaptcha], iframe[src*=recaptcha], [data-sitekey]')")
