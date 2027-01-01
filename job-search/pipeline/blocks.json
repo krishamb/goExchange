@@ -6,7 +6,7 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798801683.789641
+  "at_ts": 1798813083.3606446
  },
  "myworkdayjobs.com": {
   "until": 1798814743.5009105,
@@ -775,10 +775,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.tempus.com": {
-  "until": 1797973875.4204023,
+  "until": 1798816655.6444678,
   "code": 429,
-  "at": "2026-12-22T20:11:15Z",
-  "note": "builtin lane 20261222: 429 on https://www.tempus.com/robots.txt (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 429"
  },
  "www.r1rcm.com": {
   "until": 1797833612.3833141,
@@ -814,10 +814,10 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "www.modmed.com": {
-  "until": 1797890510.8584788,
+  "until": 1798816655.6444385,
   "code": 403,
-  "at": "2026-12-21T21:01:50Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.modmed.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
  },
  "newfold.com": {
   "until": 1797890395.5340028,
@@ -1130,10 +1130,10 @@
   "note": "remote lane 20261216e: 403 on https://getoutpatient.com/careers (one-hour pause)"
  },
  "www.dataminr.com": {
-  "until": 1797453831.0597377,
+  "until": 1798816655.644461,
   "code": 403,
-  "at": "2026-12-16T19:43:51Z",
-  "note": "nyc lane 20261216e: 403 on https://www.dataminr.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
  },
  "genius.com": {
   "until": 1797453852.3040535,
@@ -1238,10 +1238,10 @@
   "note": "remote lane 20261216e: 403 on https://www.finicity.com/careers (one-hour pause)"
  },
  "www.clio.com": {
-  "until": 1797454493.6991355,
+  "until": 1798816655.644459,
   "code": 403,
-  "at": "2026-12-16T19:54:53Z",
-  "note": "remote lane 20261216e: 403 on https://www.clio.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
  },
  "www.sirion.ai": {
   "until": 1797454494.0457366,
@@ -2448,10 +2448,10 @@
   "note": "refused the d5 lane agent 20261221c (careers page https://lombard.finance/careers)"
  },
  "www.costargroup.com": {
-  "until": 1797889957.2792747,
+  "until": 1798816655.6444252,
   "code": 403,
-  "at": "2026-12-21T20:52:37Z",
-  "note": "d2 lane 20261221c: 403 on https://www.costargroup.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
  },
  "www.ncino.com": {
   "until": 1797889958.349002,
@@ -3120,10 +3120,10 @@
   "note": "d2 lane 20261221c: 403 on https://angieslist.com/ (one-hour pause)"
  },
  "www.bitsight.com": {
-  "until": 1797890358.2833085,
+  "until": 1798816655.6444557,
   "code": 403,
-  "at": "2026-12-21T20:59:18Z",
-  "note": "g2 discovery lane 20261221c: 403 on https://www.bitsight.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
  },
  "adept.ai": {
   "until": 1797890358.5296857,
@@ -3948,10 +3948,10 @@
   "note": "d1 lane 20261221c YC site scan: 429 on https://www.trella.app/ (one-hour pause)"
  },
  "www.goto.com": {
-  "until": 1797890952.437169,
+  "until": 1798816655.6444342,
   "code": 403,
-  "at": "2026-12-21T21:09:12Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.goto.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
  },
  "rohlik.cz": {
   "until": 1797890954.3254776,
@@ -4573,16 +4573,16 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://careers.newyorklife.com/api/apply/v2/jobs?domain=newyorklife.com&start=0&num=10&query=director&sort_by=new (one-hour pause)"
  },
  "www.transamerica.com": {
-  "until": 1797891664.5066035,
+  "until": 1798816655.6444502,
   "code": 403,
-  "at": "2026-12-21T21:21:04Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.transamerica.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
  },
  "www.sunlife.com": {
-  "until": 1797891670.1715345,
+  "until": 1798816655.6444488,
   "code": 403,
-  "at": "2026-12-21T21:21:10Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.sunlife.com/careers (one-hour pause)"
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
  },
  "notbet.com": {
   "until": 1797891681.7925496,
@@ -5702,5 +5702,143 @@
   "code": 403,
   "at": "2026-12-31T09:39:49Z",
   "note": "sites.py"
+ },
+ "www.carmax.com": {
+  "until": 1798816655.6444035,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.choicehotels.com": {
+  "until": 1798816655.6444173,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.cna.com": {
+  "until": 1798816655.6444213,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.coinflip.tech": {
+  "until": 1798816655.6444235,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.crateandbarrel.com": {
+  "until": 1798816655.6444273,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.entrust.com": {
+  "until": 1798816655.6444287,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.evolent.com": {
+  "until": 1798816655.6444304,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.fenwick.com": {
+  "until": 1798816655.6444316,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.flagstar.com": {
+  "until": 1798816655.6444328,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.huntington.com": {
+  "until": 1798816655.644436,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.medline.com": {
+  "until": 1798816655.6444373,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.motorolasolutions.com": {
+  "until": 1798816655.6444402,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.newfold.com": {
+  "until": 1798816655.6444416,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.nab.com": {
+  "until": 1798816655.6444428,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.rocketcompanies.com": {
+  "until": 1798816655.6444457,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.sedgwick.com": {
+  "until": 1798816655.6444473,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.virtusa.com": {
+  "until": 1798816655.6444528,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 403"
+ },
+ "www.chathamfinancial.com": {
+  "until": 1798816655.6444576,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
+ },
+ "www.fadv.com": {
+  "until": 1798816655.644462,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
+ },
+ "www.wbd.com": {
+  "until": 1798816655.6444635,
+  "code": 403,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 403"
+ },
+ "www.livenationentertainment.com": {
+  "until": 1798816655.6444654,
+  "code": 429,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 429"
+ },
+ "www.pixar.com": {
+  "until": 1798816655.6444697,
+  "code": 429,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: home 429"
+ },
+ "www.collectors.com": {
+  "until": 1798816655.6444716,
+  "code": 503,
+  "at": "2027-01-01T14:17:35Z",
+  "note": "home page look-up for a careers link: robots 503"
  }
 }
