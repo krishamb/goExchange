@@ -703,6 +703,9 @@ async def fill_all(page, job):
         fs = await fields(page)
         todo = [f for f in fs if (f["label"], f["block"], f["kind"]) not in tried]
         if not todo: break
+        # 2027-01-01: a stored profile can name another city, and the ZIP list offers only that city's codes: first city, state and county, then the ZIP code
+        _plc = lambda f: f["kind"] == "select" and re.fullmatch(r"(city|town|city/town|county|state|state/province|province|region)", (f["label"] or "").strip(), re.I); _zip = lambda f: f["kind"] == "select" and re.match(r"(zip|postal)", (f["label"] or "").strip(), re.I)
+        if any(_plc(f) and re.match(r"(city|town)", (f["label"] or "").strip(), re.I) and f["val"] and not re.match(r"\s*santa clara", f["val"], re.I) for f in todo): todo.sort(key=lambda f: 1 if _zip(f) else 0)
         for f in todo:
             k = (f["label"], f["block"], f["kind"])
             if f["kind"] == "unknown": continue   # not rendered yet (a dependent list still loading): read again next round
@@ -713,7 +716,7 @@ async def fill_all(page, job):
         await page.wait_for_timeout(800)
     # 2026-12-30 Fortinet: the address lists depend on each other, choosing the city emptied the ZIP code again: answer once more what was answered and is empty now
     for _ in range(2):
-        again = [f for f in await fields(page) if f["req"] and not f["val"] and tried.get((f["label"], f["block"], f["kind"]))]
+        again = [f for f in await fields(page) if f["req"] and not f["val"] and (tried.get((f["label"], f["block"], f["kind"])) or (f["kind"] == "select" and re.match(r"(zip|postal)", (f["label"] or "").strip(), re.I)))]   # a ZIP list that had no match is asked again once the city stands
         if not again: break
         for f in again:
             try: await answer_field(page, job, f)
@@ -1249,6 +1252,18 @@ async def run_one(br, item):
             await page.screenshot(path=f"{OUT}/{job.tag}_{ATS}_error.png", full_page=True)
             job.report["result"] = "NOT SUBMITTED: the application form did not open"; job.report["errors"].append(re.sub(r"\s+", " ", await text(page))[:300]); return job.report
         await page.wait_for_timeout(2500)
+        # 2027-01-01: a draft opens at the section where it stopped: go back to the first one, so that the contact data and the resume are checked in every run
+        for _ in range(7):
+            m_ = re.search(r"/section/(\d+)", page.url); tile = page.locator(".quick-apply-flow-summary__block-tile").first   # the last section links every block by a tile
+            back = tile if await tile.count() and await tile.is_visible() else page.locator("button, a").filter(has_text=re.compile(r"^\s*back\s*$", re.I)).first
+            if not m_ or int(m_[1]) <= 1 or not await back.count() or not await back.is_visible(): break
+            was = page.url
+            try: await back.scroll_into_view_if_needed(timeout=3000); await back.click(timeout=5000)
+            except Exception: break
+            for _w in range(12):
+                await page.wait_for_timeout(700)
+                if page.url != was: break
+            await page.wait_for_timeout(1800); job.report.setdefault("notes", []).append("went back to " + "/".join(page.url.split("/")[-4:])[:40])
         # ---- the form (one page, or pages joined by Next)
         for pg in range(8):
             await dismiss_cookies(page)
