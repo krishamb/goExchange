@@ -3187,3 +3187,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * **Zoho Recruit forms end with a picture code** ("Type below image text"): fill in nothing from here, put the role on the Apply Myself list.
   * **Workday: a new account that is refused at sign-in and gets no verification mail** after the second run (the bot's resend step) usually means that an older account with that address exists: no further sign-in,
     no password reset; Apply Myself with "Forgot password".
+  * **jobs.workable.com has its own guest form** ("Apply now", no account; terms of 2023-09-21 say nothing about helpers), but its script loads the same Turnstile check as apply.workable.com (feature flag
+    `wjb_acp_turnstile_captcha_enabled`): Workable roles stay on the Apply Myself list, by either address. Its posting data carry `created` = the employer's own day (good for dating), its form shows the screening questions.
+  * **`textfit.py` is worth a run every evening**: it found a VP role for AI whose title alone ("VP Data Science") the title rules leave out.
+- 2027-01-01 ~03:30Z **`leadcheck.py [days] [all]` cross-checks the title and place filters** (offline, a minute; after `mjmatch.py index`): every technology leadership title of the week in own_index.json that was never
+  listed, judged or applied to; remembers what it has shown. First run: 264 titles, none fits (company limit, recruiters' re-posts, places outside the scope, hotel "chief engineers"), so the filters hide no leadership role at present.
+  * `micro1.ai` is on the never list (its terms for candidates forbid crawling and automated scripts). Assurant's careers site is open (robots.txt allows everything; its sitemap lists all openings with their numbers).
