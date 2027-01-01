@@ -307,5 +307,23 @@
   "domain": "libertymutual.com",
   "company": "Liberty Mutual",
   "added": "2026-12-29"
+ },
+ {
+  "host": "jobs.kraftheinz.com",
+  "domain": "kraftheinz.com",
+  "company": "Kraft Heinz",
+  "added": "2027-01-01"
+ },
+ {
+  "host": "mlp.eightfold.ai",
+  "domain": "mlp.com",
+  "company": "Millennium Management",
+  "added": "2027-01-01"
+ },
+ {
+  "host": "careers.dexcom.com",
+  "domain": "dexcom.com",
+  "company": "Dexcom",
+  "added": "2027-01-01"
  }
 ]

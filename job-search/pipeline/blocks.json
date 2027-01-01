@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798831966.2095175,
+  "until": 1798833698.605089,
   "code": 429,
-  "at": "2027-01-01T19:27:40Z",
+  "at": "2027-01-01T19:56:33Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 70f78eda72685453e9375dc8e418c8da.cloudfront.net (CloudFront)",
+   "via": "1.1 6718f6a936d89967e07ddd4e6d2bf424.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 119 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 22 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -178,10 +178,10 @@
   "note": "refused the bi-direct lane agent (employer-posting lookups for the Built In queue)"
  },
  "www.litera.com": {
-  "until": 1796500503.1416137,
+  "until": 1798836559.6936038,
   "code": 403,
-  "at": "2026-12-04T19:55:03Z",
-  "note": "refused a board_probe.py lookup (applicant-named list)"
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
  },
  "startup.jobs": {
   "until": 1801035999.7967777,
@@ -2454,10 +2454,10 @@
   "note": "home page look-up for a careers link: robots 403"
  },
  "www.ncino.com": {
-  "until": 1797889958.349002,
+  "until": 1798836559.6935987,
   "code": 429,
-  "at": "2026-12-21T20:52:38Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 429 on https://www.ncino.com/careers (one-hour pause)"
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
  },
  "get.popmenu.com": {
   "until": 1797889958.819054,
@@ -2838,10 +2838,10 @@
   "note": "g4 lane 1221c: 403 on https://www.coursehero.com/careers"
  },
  "www.wonder.com": {
-  "until": 1797890135.5357344,
+  "until": 1798836559.693627,
   "code": 403,
-  "at": "2026-12-21T20:55:35Z",
-  "note": "d2 lane 20261221c: 403 on https://www.wonder.com/careers (one-hour pause)"
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
  },
  "miniswap.gg": {
   "until": 1797890115.201636,
@@ -3930,10 +3930,10 @@
   "note": "d2 lane 20261221c: 429 on https://personio.com/ (one-hour pause)"
  },
  "www.mcafee.com": {
-  "until": 1797890939.266321,
+  "until": 1798836559.6936185,
   "code": 403,
-  "at": "2026-12-21T21:08:59Z",
-  "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.mcafee.com/careers (one-hour pause)"
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
  },
  "newfront.com": {
   "until": 1797890942.9242752,
@@ -5846,5 +5846,95 @@
   "code": 503,
   "at": "2027-01-01T18:12:11Z",
   "note": "ttrec.py: refused, one-hour pause"
+ },
+ "porchgroup.com": {
+  "until": 1798836559.6935737,
+  "code": 429,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.rand.org": {
+  "until": 1798836559.69359,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "atpco.net": {
+  "until": 1798836559.6935945,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.chevron.com": {
+  "until": 1798836559.6935964,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.gaf.com": {
+  "until": 1798836559.6936018,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.njm.com": {
+  "until": 1798836559.6936061,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.altera.com": {
+  "until": 1798836559.693608,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.3m.com": {
+  "until": 1798836559.6936095,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.att.com": {
+  "until": 1798836559.6936111,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.bd.com": {
+  "until": 1798836559.693613,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.dickssportinggoods.com": {
+  "until": 1798836559.693615,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.henryschein.com": {
+  "until": 1798836559.6936166,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.mjhlifesciences.com": {
+  "until": 1798836559.6936207,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.swift.com": {
+  "until": 1798836559.6936233,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
+ },
+ "www.tjx.com": {
+  "until": 1798836559.6936255,
+  "code": 403,
+  "at": "2027-01-01T19:49:19Z",
+  "note": "home page or robots file look-up for a careers link"
  }
 }

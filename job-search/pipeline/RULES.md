@@ -3240,3 +3240,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   day of the page template (a director role of Dec 31 was read as Oct 5 and thrown out). Now the job's own "postedDate" / "dateCreated" comes first, the template's day never
   counts on such pages. `SITES_PH_AGAIN=1 python3 sites.py <tag> 7 leveled @<hosts>` opens the changed pages once more: 982 pages on 103 sites, 606 opened, 119 of them from this
   week, one fits. careers.magellanhealth.com added to sites_hosts.txt.
+- 2027-01-01 20:00Z EMPLOYERS' OWN CAREERS SITES, SECOND ROUND: 276 more Workday employers, banks, insurers and local employers looked up by the careers link on their home page (robots
+  files first). Added to sites_hosts.txt (daily): greystar, catalina, caresource, osaic, waystar, wgu, iconplc, mars, inspirebrands, rgare, davita, trimble, munichre, brighthouse,
+  kaiserpermanentejobs; to eightfold_sites.json: Kraft Heinz, Millennium, Dexcom; new small reader dbjobs.py (Deutsche Bank's public job search, leadership titles only). About 85 of
+  them list their openings only on Workday. Closed by their terms: Invitation Homes, Insmed, Jabil, Cox, Sentry, Symbotic, Travelers. careers.travelers.com: its job map was fetched once in the
+  same command as the terms check, before I had read that the terms forbid it; nothing was kept. Check and first fetch stay in SEPARATE commands.
