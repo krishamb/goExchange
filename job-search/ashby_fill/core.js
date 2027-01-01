@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2027-01-01.3';
+const VERSION = '2027-01-01.4';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -239,6 +239,7 @@ function placeBad(t, q) {
 }
 // 2026-12-31 (apply.py mask_hear, the same test): "Outside the United States" is never picked for a question about where the applicant is now
 const ARB = rx(R.ARB, 'i');   // 2027-01-01: binding arbitration and waivers of legal rights are never accepted for the applicant
+const COMMIT = rx(R.COMMIT, 'i');   // a candidate NDA, paying money back, a minimum stay, biometric data, likeness, monitoring
 const ESIGN = rx(R.ESIGN, 'i');   // 2027-01-01: a box the form itself calls a signature: the applicant's own
 const OUT_US = rx(R.OUT_US, 'i'), OUT_Q = rx(R.OUT_Q, 'i'), NOW_Q = rx(R.NOW_Q, 'i'), AWAY = rx(R.AWAY, 'i'), HERE = rx(R.HERE, 'i');
 const outBad = (t, q) => !!t && ((OUT_US.test(t) && OUT_Q.test(q || '')) || (AWAY.test(t) && NOW_Q.test(q || '') && !HERE.test(t) && !CLAIM_NEG.test(t)));   // nor another state, city or country ("US - Texas" begins with "US")
@@ -823,6 +824,7 @@ async function answerCheckboxes(e, q, rep) {
     const t = labs[0] || q;
     if (PERSONAL_CERT.test(t)) { rep.ask.push(t); return false; }
     if (ARB.test(t) || ARB.test(q + ' ' + descOf(e))) { rep.ask.push('Your decision (arbitration or a waiver of legal rights): ' + (t || q).slice(0, 80)); return false; }
+    if (COMMIT.test(t) || COMMIT.test(q + ' ' + t)) { rep.ask.push('Your decision: ' + (t || q).slice(0, 100)); return false; }
     if (ESIGN.test(t) || ESIGN.test(q + ' ' + descOf(e))) { rep.ask.push('Your signature: ' + (t || q).slice(0, 90)); return false; }   // 2027-01-01: the form calls this box a signature
     if (!isRequired(e) && /marketing|newsletter|future (job )?opportunit|talent (community|pool)|keep me|stay in touch|text message|\bsms\b|job alerts/i.test(t + ' ' + q)) return false;
     if (DISCLOSE.test(t) && !ACK.test(q)) return false;
@@ -905,6 +907,7 @@ async function answerPlanned(e, q, v, rep) {
   if (boxes.length === 1) {
     const t = labelOf(boxes[0]) || q;
     if (ARB.test(t) || ARB.test(q + ' ' + descOf(e))) { rep.ask.push('Your decision (arbitration or a waiver of legal rights): ' + q.slice(0, 80)); return false; }
+    if (COMMIT.test(t) || COMMIT.test(q + ' ' + t)) { rep.ask.push('Your decision: ' + (q || t).slice(0, 100)); return false; }
     if (ESIGN.test(t) || ESIGN.test(q)) { rep.ask.push('Your signature: ' + q.slice(0, 90)); return false; }
     if (PERSONAL_CERT.test(t) || PERSONAL_CERT.test(q)) { rep.ask.push(q); return false; }   // never certify that no AI was used
     const isLabel = bestIndex([t, q].map(clean), vals) >= 0;   // the planned value is the box's own text ('I have read and agree to the terms above.')
@@ -1706,7 +1709,7 @@ async function boot() {
 window.__AKF_LOADED = { run, fillForm, submitForm, ashbyBox, resultNow, pageBefore, resultsText, logSaid, logCSV, pick, ruleFor, payFit, neutral, JOB, techAnswer, bestIndex, ensureSaved, savesNow, unsaved, touchAll, payTop, postingPay, edits: EDITS, version: VERSION };
 // helpers for generic.js (every ATS that is not Ashby or Lever): the same rules, storage and matching as above
 const LIB = { R, S, me, P, sub, noAiAsked, postingText, OWN_WORDS, said, logSaid, pick, ruleFor, techAnswer, bestIndex, match, clean, esc, sleep, waitFor, visible, hover, press, touch, leave, setValue, b64ToFile, resumeFor, whyFor, coverText, category, today, notify, banner, JOB, compile, setJobRules,
-  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, BAY_RX, sponsorClaim, statusClaim, PERSONAL_Q, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, ESIGN, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
+  TEXT, CHOICE, AUTH_TEXT, AUTH_CHOICE, authBad, authMask, setPlace, ldPlace, BAY_RX, sponsorClaim, statusClaim, PERSONAL_Q, COMMIT, TECH_Q, HEAR_BAD, HEAR_Q, OPTION_TRUE, STACK_TRUE, ENV_TRUE, tickSet, fitAsk, payFit, payTop, postingPay, startIn, AI_TEXT, AI_USE, AI_YES, BOT_ASK, DISCLOSE, ACK, ESIGN, PERSONAL_CERT, BAY_OFFICE, OFFICE3_Q, HAS_GM, W, VERSION, numberFrom };
 if (!window.__AKF_TEST) {
   if (/(^|\.)builtin\.com$/.test(location.hostname)) { if (typeof AKF_BUILTIN === 'function') { try { AKF_BUILTIN(LIB); } catch (e) { try { console.warn('builtin run:', e); } catch (x) {} } } }   // the Built In Click Run (builtin.js)
   else if (location.hostname === 'mail.google.com') { if (typeof AKF_GMAILCODE === 'function') { try { AKF_GMAILCODE(LIB); } catch (e) { try { console.warn('gmail code:', e); } catch (x) {} } } }   // Greenhouse security codes (gmailcode.js); nothing else runs on Gmail

@@ -2080,10 +2080,21 @@ _Q_ESIGN=(r"^(?!\s*(?:do|have|what|which|how|describe|tell|list|select (?:the|al
           r"|\b(?:electronically|digitally) sign(?:ing|ed)?\b"
           r"|\bdo not e-?sign until\b)")
 _Q_OWN5=r"^(?=.*\b(?:own|owns|owned|ownership|controlling interest|control interest)\b)(?=.*\b(?:5 ?%|five per ?cent|percent|interest|stake)\b)(?=.*\b(?:medicare|medicaid|health ?care (?:provider|program|entity|business|facility)|federal (?:or state )?(?:funded )?health)\b)(?=.*\b(?:family|household|spouse|relatives?|you)\b)"   # 2027-01-01: "do any of your family members have ... ownership or control interest of 5% or more in any entity doing business under Medicaid, Medicare": not on file (it got the No meant for relatives at the employer)
-_ARB=r"(?:\barbitrat\w*|\bclass[- ]action waiver|\bwaiv\w*[^.]{0,80}\b(?:jury|class[- ]action|collective action|right to (?:a )?(?:trial|sue))|\bjury[- ]trial waiver|\bfinal and binding\b[^.]{0,80}\b(?:resolution|decision|determination|award|procedure)|\bbinding (?:dispute|grievance|resolution|alternative dispute))"
+_ARB=r"(?:\barbitrat\w*|\bclass[- ]action waiver|\bwaiv\w*[^.]{0,80}\b(?:jury|class[- ]action|collective action|right to (?:a )?(?:trial|sue))|\bjury[- ]trial waiver|\bfinal and binding\b[^.]{0,80}\b(?:resolution|decision|determination|award|procedure)|\bbinding (?:dispute|grievance|resolution|alternative dispute)|\bstatute of limitations\b|\b(?:claims?|actions?|lawsuits?|suits?)\b[^.]{0,120}\b(?:filed|brought|commenced|made|started)\b[^.]{0,30}\b(?:within|no (?:later|more) than)\b[^.]{0,40}\b(?:days|months)\b)"
 _Q_ARB=r"^(?!\W*(?:have you (?:ever )?(?:been|had|served|worked|filed|participated)|do you have (?:any )?(?:\w+ ){0,3}experience|how (?:many|much)|years of|are you (?:currently )?(?:a party|involved|named)|were you|has any|describe|tell us)\b)[\s\S]*?"+_ARB   # 2027-01-01: "I agree to the Mutual Arbitration Agreement" got the general consent answer Yes; binding arbitration and waivers of legal rights are never accepted for the applicant
+_AGREEW=r"(?=.*\b(?:agree\w*|consent\w*|willing|accept\w*|authori[sz]e\w*|sign\w*|permission|permit|allow|commit\w*|prepared|comfortable|acknowledge\w*|ok(?:ay)?)\b)"
+_Q_COMMIT=(r"^(?!\W*(?:have you (?:ever )?|do you (?:currently )?have|are you (?:currently )?(?:bound|subject|under|a party|party)|i understand (?:that )?i (?:may|will) be required)\b)"+_AGREEW+r"(?=.*(?:"
+ r"\b(?:ndas?|non-?disclosure(?: agreement)?|confidentiality agreement)\b.{0,90}\b(?:interviews?|before|prior to|candidates?|applicants?|hiring process|recruit\w*|assessment|below|above|attached|following)\b"
+ r"|\b(?:interviews?|before|prior to|candidates?|applicants?|hiring process|below|above|attached|following)\b.{0,90}\b(?:ndas?|non-?disclosure|confidentiality agreement)\b"
+ r"|\b(?:repay\w*|pay back|claw-?back|repayment)\b.{0,80}\b(?:bonus|training|relocation|tuition|costs?|agreement|leave|company)\b"
+ r"|\b(?:one|two|three|four|five|\d+)[- ](?:years?|months?) (?:commitment|minimum stay|minimum term)\b|\bcommit\w* to (?:stay\w*|remain\w*)\b"
+ r"|\bbiometric\w*|\b(?:use (?:of )?)?(?:my|your) (?:likeness|image|photo(?:graph)?|voice)\b.{0,60}\b(?:marketing|promot\w*|advertis\w*|social media|publicity)\b"
+ r"|\btime[- ]tracking software\b|\b(?:keystroke|keyboard|screen|webcam|mouse)[- ](?:monitor\w*|record\w*|captur\w*|logg\w*|track\w*)\b))")   # 2027-01-01: a candidate NDA, paying money back, a minimum stay, biometric data, one's likeness in marketing and screen monitoring got the general consent answer Yes: the applicant's to decide (the usual agreements on hire, screenings and process consents stay Yes)
+_Q_NDAEVER=r"^(?!.*\b(?:experience\w*|draft\w*|review\w*|negotiat\w*|willing|would|agree\w* to|comfortable)\b)\W*(?:have you (?:ever |previously |already )?|are you (?:currently |now |presently )?|do you (?:currently |now )?have|did you (?:ever )?)\b.{0,100}\b(?:ndas?|non-?disclosure|confidentiality (?:agreements?|obligations?))\b"   # applicant 2026-12-16: never entered into a non-disclosure, non-solicit or non-compete agreement
 NEG_CHOICE=[
  (_Q_ARB, ["__ASK__"]),
+ (_Q_COMMIT, ["__ASK__"]),
+ (_Q_NDAEVER, ["No","no","None"]),
  (_Q_ESIGN, ["__ASK__"]),
  (_Q_OWN5, ["__ASK__"]),
  (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", ["__ASK__"]),
@@ -2093,6 +2104,8 @@ NEG_CHOICE=[
 ]
 NEG_TEXT=[
  (_Q_ARB, "__ASK__"),
+ (_Q_COMMIT, "__ASK__"),
+ (_Q_NDAEVER, "No"),
  (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", "__ASK__"),
  (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")(?=.*"+_NEGOK+r")", "No."),
  (_NEGTRIP, "No."),
@@ -3819,6 +3832,8 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         report["chosen"][lab[:60]]="left unticked (strict 5-day onsite)"; continue
                     if re.search(_Q_ARB,lab,re.I) or re.search(_Q_ARB,q or "",re.I) or re.search(_ARB,await block_text(h),re.I):   # 2027-01-01: never accepted for the applicant
                         report["unanswered"].append({"type":"checkbox","label":lab[:160],"keep":True,"note":"arbitration or a waiver of legal rights: left for the applicant"}); continue
+                    if re.search(_Q_COMMIT,lab,re.I) or re.search(_Q_COMMIT,((q or "")+" "+lab).strip(),re.I):
+                        report["unanswered"].append({"type":"checkbox","label":lab[:160],"keep":True,"note":"a commitment only the applicant can make (NDA, repayment, minimum stay, biometric data, likeness, monitoring)"}); continue
                     if re.search(_Q_ESIGN,lab,re.I) or re.search(_Q_ESIGN,q or "",re.I):   # 2027-01-01: the form calls this box a signature: the applicant's own
                         if await may_sign(h,(q or "")+" "+lab,report): await tick(h); report["chosen"][lab[:60]]="signed"; continue   # only with the applicant's permission on file
                         report["unanswered"].append({"type":"checkbox","label":lab[:160],"note":"signature box: left for the applicant"}); continue
