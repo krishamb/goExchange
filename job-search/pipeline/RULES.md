@@ -3157,3 +3157,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-31 23:38Z: **tags of the new year**: sweep tags carry month and day (1231r, from January 1 0101a). The clean-up of the hourly raw files
   (about 480 MB each) and four readers looked for "a1*" / "h1*" and would have missed the January files: disk full within a day or two and every Lever board
   read each hour. Patterns are now a[0-9]* / h[0-9]*. Readers of dates without a year (findweb3.py, wellfound.js) already step back a year.
+- 2026-12-31 00:43Z: **places the filter did not know.** (1) About 40 Bay Area towns (San Ramon, Belmont, Redwood Shores, San Bruno, Brisbane, Alameda, Concord, Stanford,
+  Daly City, Millbrae, San Leandro, Novato ...) counted as "outside the Bay Area" when they stood alone; the same for "NY", "NY Office", Queens, Long Island City, Bronx. Now in BAY
+  (harvest.py, harvest_teamwords.py; names that exist elsewhere need "CA" / "California" next to them), BAY_OPT_RX / NYNJ_RX (gates.py), the bots and the filler (2026.12.31.19): a job there gets
+  the answers of a San Francisco / New York job. Cost this week: one leadership role whose job number belongs to October. (2) The last line of loc_ok() called every remote
+  role "outside the US" when its place was not recognised: "Remote, Location not specified", "Remote, Oregon" (ZipRecruiter names any state), "TEXAS - VIRTUAL", "Remote Worker". About 100
+  ZipRecruiter roles had been dropped unseen on Dec 31; nearly all were known from the employers' own boards. They are kept now with the reason "only a US state or no place named: read the
+  posting" - a role tied to one state is still out. Tests: /tmp/claude-0/s/909031606041/scratchpad/oneoff/loctest.py. (3) New daily check textfit.py: fresh postings whose text fits although the title rules dropped them.
+- KinderCare's, Mappa's terms forbid automated reading; www.apriori.com refuses (403): their roles only through e-mail alerts or the applicant.

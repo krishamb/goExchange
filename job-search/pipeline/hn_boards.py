@@ -25,7 +25,7 @@ tree = get_json(f"https://hn.algolia.com/api/v1/items/{sid}", timeout=120)
 print(f"thread {sid}: {tree.get('title')} | top-level posts {len(tree.get('children') or [])}")
 
 BAY = re.compile(r"san francisco|\bsf\b|bay area|palo alto|mountain view|menlo park|san jose|oakland|berkeley(?!\s*heights)|redwood city|"
-                 r"sunnyvale|santa clara|san mateo|south san francisco|cupertino|foster city|burlingame|emeryville|los altos|fremont|san carlos|"
+                 r"sunnyvale|santa clara|san mateo|south san francisco|cupertino|foster city|burlingame|emeryville|los altos|fremont|san carlos|san bruno|san ramon|redwood shores|pleasanton|"
                  r"belmont|millbrae|san bruno|milpitas", re.I)
 REMOTE = re.compile(r"\bremote\b", re.I)
 REMOTE_NON_US = re.compile(r"remote\s*\(?\s*(eu|europe|uk|emea|apac|india|latam|canada|germany|france|spain|poland|brazil|australia)\b[^)|]*(only)?", re.I)

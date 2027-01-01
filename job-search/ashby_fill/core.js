@@ -22,7 +22,7 @@ let IN_FRAME = false; try { IN_FRAME = window.top !== window.self; } catch (e) {
 if (CORE_SITE && IN_FRAME) return;   // Ashby / Lever: the top window only, as before (embedded iCIMS / Greenhouse forms need frames)
 if (window.__AKF_LOADED) { try { window.__AKF_LOADED.run({ manual: true }); } catch (e) {} return; }
 const R = AKF_RULES;
-const VERSION = '2026-12-31.18';
+const VERSION = '2026-12-31.19';
 const SITE = /(^|\.)jobs\.lever\.co$/.test(location.hostname) ? 'lever' : 'ashby';
 // Timers run in a Web Worker: Chrome throttles a background tab's own timers (to once a minute after 5 minutes hidden),
 // a worker's timers keep their pace, so a run in a background tab / behind other windows keeps going at full speed.
@@ -984,7 +984,7 @@ async function answerEntry(e, rep) {   // one question: this job's own answer fi
     else { const sel = e.querySelector('select'); if (sel) await answerSelect(e, q, sel, rep); }
   } catch (err) { rep.notes.push(q.slice(0, 50) + ': ' + (err && err.message || err)); }
 }
-const BAY_RX = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley(?! Heights)|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward/, NY_RX = /New York|\bNYC\b|Manhattan|Brooklyn|New Jersey|Jersey City|Hoboken/;
+const BAY_RX = /San Francisco|Bay Area|Palo Alto|Menlo Park|Mountain View|Sunnyvale|San Jose|Santa Clara|Redwood City|San Mateo|Oakland|Berkeley(?! Heights)|Cupertino|Foster City|Burlingame|Fremont|Milpitas|Emeryville|Los Gatos|Campbell|Pleasanton|San Ramon|Walnut Creek|Hayward|San Leandro|San Bruno|Millbrae|Daly City|Castro Valley|Redwood Shores|Moffett Field|Half Moon Bay|Mill Valley|Sausalito|Petaluma|Novato|Livermore|Union City|San Rafael|Los Altos|San Carlos|(?:Belmont|Brisbane|Alameda|Concord|Stanford|Danville|Lafayette|Richmond|Saratoga|Newark|Dublin),? (?:CA\b|Calif)/, NY_RX = /New York|\bNYC\b|Manhattan|Brooklyn|New Jersey|Jersey City|Hoboken|\bNY (?:Office|HQ|Metro)|Long Island City|(?:Queens|Bronx|Staten Island),? NY\b/;
 function ldPlace() {   // the office as the page's own JobPosting data names it
   const out = [];
   for (const s of document.querySelectorAll('script[type="application/ld+json"]')) { try { for (const x of [].concat(JSON.parse(s.textContent))) { if (!x) continue; for (const l of [].concat(x.jobLocation || [])) { const a = (l && l.address) || {}; out.push([l && l.name, a.addressLocality, a.addressRegion].filter(y => typeof y === 'string').join(', ')); } } } catch (_) { /* not JSON */ } }
