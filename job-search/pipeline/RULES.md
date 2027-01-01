@@ -3255,3 +3255,6 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   It may be written only after their clear yes, with their words copied. Even then never signed: binding arbitration, jury / class-action waivers, consent to text messages, statements about
   who wrote the application or that no AI was used. The statement goes to the report (terms_text, terms_links) and is read before the run. Offline tests: $SC/oneoff/sign_test.py oraclecloud,
   $SC/oneoff/sign_test_wd.py (off: every signature stays open; on: signed; the four exceptions stay open in both).
+- 2027-01-01 21:07Z WHICH UNFOLLOWED BOARDS ARE WORTH FOLLOWING: $SC/oneoff/unkfit.py (offline; first write newslugs_<day>.json from own_index.json) lists boards outside boards.json that had a fitting
+  title and place in the last 60 days. 48 came up, most of them abroad, federal or agencies; 11 Greenhouse boards (thetradedesk, edelmanfinancialenginesllc, indiciumai, world4822stri986des = WorldStrides,
+  getnet, documocareers, donorbox, verve, keplergroup, faropoint, hsogroupbv) and RyzLabs (Lever) are followed from now on. Run it after the weekly read of the directory boards.
