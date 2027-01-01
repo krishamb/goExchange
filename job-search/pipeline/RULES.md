@@ -3250,3 +3250,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   job data ("jobDetail"). 124 sites re-read: 216 postings of the week, no new fit. Test with saved pages: $SC/oneoff/page_test.py. run_daily.sh has the lane db (Deutsche Bank).
 - 2027-01-01 20:46Z MORE INDEX TITLES: a third set of 60 titles (directors of software development / enterprise architecture / integration / automation, VP wordings, AI transformation / governance /
   strategy, staff titles) was searched once through the open job indexes (OI_PHR): 25 fresh postings known already, 14 unknown, none fits. Worth one run a week, not daily.
+- 2027-01-01 20:57Z SIGNING SWITCH, OFF: the Oracle and Workday bots can now sign an application (type the applicant's name, tick a box the form calls a signature), but only when the private
+  file JOBS_DIR/sign_permission.json holds the applicant's own yes ("granted_at", "words"). The applicant was asked on 2027-01-01 and has not answered: the file does not exist, nothing is signed.
+  It may be written only after their clear yes, with their words copied. Even then never signed: binding arbitration, jury / class-action waivers, consent to text messages, statements about
+  who wrote the application or that no AI was used. The statement goes to the report (terms_text, terms_links) and is read before the run. Offline tests: $SC/oneoff/sign_test.py oraclecloud,
+  $SC/oneoff/sign_test_wd.py (off: every signature stays open; on: signed; the four exceptions stay open in both).

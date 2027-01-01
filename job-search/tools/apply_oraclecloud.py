@@ -354,6 +354,14 @@ class Job:
 
 ESIG = re.compile(r"^(full name|legal full name|full legal name|signature|e-?signature|electronic signature|your (full |legal )?name|signed name|type your (full )?name.*)\s*\*?$", re.I)   # 2026-11-09
 ESIG_BLOCK = re.compile(r"e-?signature|electronic signature|signature", re.I)
+def _sign_ok():
+    """The applicant's own permission to sign applications for them: JOBS_DIR/sign_permission.json {"granted_at": ..., "words": their own words}. The file is written only after the applicant
+    said yes (asked 2027-01-01; no answer yet). Without it every signature stays with the applicant. Arbitration, jury / class-action waivers, consent to text messages and statements
+    about who wrote the application are never signed, with or without it."""
+    try: d = json.load(open(os.path.join(JOBS_DIR, "sign_permission.json"))); return bool(d.get("granted_at") and d.get("words"))
+    except Exception: return False
+SIGN_OK = _sign_ok()
+TERMS_NEVER = re.compile(r"\barbitrat\w*|\bfinal and binding\b[^.]{0,80}\b(resolution|decision|determination|award|procedure)|\bbinding (dispute|grievance|resolution|alternative dispute)|waiv\w*[^.]{0,80}\b(jury|class[- ]action|collective action|right to (a )?(trial|sue))|jury[- ]trial waiver|class[- ]action waiver|\b(consent|agree|opt[- ]?in)\w*\b[^.]{0,200}\b((text|sms) messag\w*|sms)\b|\b((text|sms) messag\w*|sms)\b[^.]{0,200}\b(consent|agree|opt[- ]?in)", re.I)   # the same list as in apply_workday.py
 def contact_value(f):
     """The fixed contact / address / signature fields, by label (None: not one of them)."""
     low = (f["label"] or "").lower().strip()
@@ -392,9 +400,29 @@ async def answer_field(page, job, f):
     # 2026-11-09: an e-signature (the 'E-Signature' block's Full Name, or any signature field) signs the agreement printed
     # above it - at Sherwin-Williams an employment agreement with arbitration and class-action waivers. It is the
     # applicant's own legal act: never typed by the filler; a value left in the draft is cleared so the applicant signs it.
+    if kind not in ("text", "textarea") and SIGN_OK and re.search(G["_Q_ESIGN"], q, re.I) and not TERMS_NEVER.search(q):   # only with the applicant's permission on file
+        job.report.setdefault("terms_text", q[:6000]); v = None; ya = ["Yes", "I agree", "I accept", "Agree", "Accept", "I acknowledge"]
+        if kind == "checkbox" and not f["multi"]: v = "checked" if await set_checkbox(page, row, 0, True) else None
+        elif kind == "pills": v, _ = await pills_choose(page, row, ya, label)
+        elif kind == "select": v, _ = await cx_choose(page, row, ya, label, queries=ya[:1])
+        elif kind == "radio":
+            k = rank(f["opts"], ya, label)
+            if k is not None and await set_checkbox(page, row, k, True, kind="radio"): v = f["opts"][k]
+        if v: job.report.setdefault("signed", []).append(key[:150]); return keep(v)
     if kind not in ("text", "textarea") and re.search(G["_Q_ESIGN"], q, re.I):   # 2027-01-01: a box / choice the form itself calls a signature
         job.report.setdefault("left_for_applicant", []).append("e-signature: " + key[:150]); job.report["esignature"] = True
         return None
+    if SIGN_OK and kind == "text" and ESIG.search(low.strip()):   # only with the applicant's permission on file; the whole statement is read and kept in the report (terms_text)
+        # the part behind "Show More" is in the page already, only folded: read it from the page, never press that button (it has no type and could send the form)
+        try: _es = await page.evaluate("() => { const b = [...document.querySelectorAll('.apply-flow-esign')]; return [b.map(e => e.textContent).join(' '), b.flatMap(e => [...e.querySelectorAll('a[href]')].map(a => a.href))]; }")
+        except Exception: _es = ["", []]
+        try: _body = re.sub(r"\s+", " ", (_es[0] or "") + " " + await page.inner_text("body")) if (_es[0] or "").strip() else ""
+        except Exception: _body = ""
+        job.report["terms_text"] = re.sub(r"\s+", " ", _es[0] or "")[:9000]; job.report["terms_links"] = _es[1][:10]   # the linked documents are read by hand before the run
+        if _body and not TERMS_NEVER.search(_body) and not AI_CERT_STRONG.search(_body):
+            if (cur and norm(cur) == norm(P["name"])) or await fill_text(page, row.locator("input.input-row__control, input").first, P["name"]):
+                job.report.setdefault("signed", []).append(key[:150]); return keep(P["name"])
+        else: job.report.setdefault("sign_refused", []).append((TERMS_NEVER.search(_body) or AI_CERT_STRONG.search(_body) or re.match("", "")).group(0)[:80] or "no text read")
     if kind in ("text", "textarea") and (ESIG.search(low.strip()) or ESIG_BLOCK.search(f.get("block") or "")):
         job.report.setdefault("left_for_applicant", []).append("e-signature: " + key[:150])
         job.report["esignature"] = True

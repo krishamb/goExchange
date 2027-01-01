@@ -808,6 +808,13 @@ async def date_field(page, box, lab):
 
 TYPED_SIGN_Q = re.compile(r"by typing (my|your) (full |legal )?name|typ(e|ing) (in )?(your|my) (full |legal )?name (as|to) (an? |your |my )?(acknowledg|confirm|consent|agree|attest|accept)|typ(e|ing) (in )?(your|my) (full |legal )?name (below|here|in the (box|field)|as (your|my|an?) (electronic |e-)?signature|to sign)|name (typed )?(below|here) (serves|acts|constitutes|will serve) as (my|your|an?) (electronic |e-|legal )?signature|\belectronic signature\b|\be-?signature\b", re.I)   # 2026-12-18 (ModMed); 2026-12-19 (simPRO): "(Please type your full name as acknowledgement)"
 TERMS_NEVER = re.compile(r"\barbitrat\w*|\bfinal and binding\b[^.]{0,80}\b(resolution|decision|determination|award|procedure)|\bbinding (dispute|grievance|resolution|alternative dispute)|waiv\w*[^.]{0,80}\b(jury|class[- ]action|collective action|right to (a )?(trial|sue))|jury[- ]trial waiver|class[- ]action waiver|\b(consent|agree|opt[- ]?in)\w*\b[^.]{0,200}\b((text|sms) messag\w*|sms)\b|\b((text|sms) messag\w*|sms)\b[^.]{0,200}\b(consent|agree|opt[- ]?in)", re.I)   # 2026-12-29: also "final and binding resolution through the ... dispute resolution procedure"; 2026-12-28
+def _sign_ok():
+    """The applicant's own permission to sign applications for them: JOBS_DIR/sign_permission.json {"granted_at": ..., "words": their own words}. The file is written only after the applicant
+    said yes (asked 2027-01-01; no answer yet). Without it every signature stays with the applicant. Arbitration, jury / class-action waivers, consent to text messages and statements
+    about who wrote the application are never signed, with or without it."""
+    try: d = json.load(open(os.path.join(JOBS_DIR, "sign_permission.json"))); return bool(d.get("granted_at") and d.get("words"))
+    except Exception: return False
+SIGN_OK = _sign_ok()
 SIGN_BOX = re.compile(r"checking the box is equivalent to a handwritten signature|same authority as my original signature|equivalent to (my|a) (handwritten|written) signature|^\s*confirm consent\s*\*?\s*$", re.I)   # Crowe (Oct 17): a bare "Confirm Consent" box under the page's Terms and Conditions (accuracy, references, I-9, EEO)
 NO_AI_CERT = re.compile(r"personally (completed|filled|prepared|written|wrote)|\b(did not|didn.t|have not|haven.t|never) (use|used|utilize|utilized)\b.{0,40}(\bai\b|artificial intelligence|generative|chatgpt)|(without|no) (the )?(use|help|assistance) of (any )?(ai\b|artificial intelligence|generative|chatgpt|automated tools)|my own (independent )?work|not (to )?(use|used) (any )?(ai\b|artificial intelligence|generative)", re.I)   # a no-AI / personally-completed certification is never signed by the bot
 DISC = re.compile(r"non-?compete|non-?solicit|financial interest|conflict of interest|relatives?\b|related to|family member|government official|convicted|felony|i am (currently )?subject to|i (currently )?hold|yes, i (have|had) (a |an )?(disabilit|relative|family|conflict|financial|non-?compete|criminal|conviction)|^\s*i have a disability", re.I)   # 'Yes, I have read the Terms' is an acknowledgement, not a disclosure
@@ -1029,6 +1036,9 @@ async def fill_field(page, job, f):
             # authorization, at-will): tick it only when nothing on the page certifies a personally completed / no-AI application
             try: body = await page.inner_text("body")
             except Exception: body = ""
+            if SIGN_OK and body and not TERMS_NEVER.search(body) and not NO_AI_CERT.search(body):   # only with the applicant's permission on file
+                job.report["terms_text"] = re.sub(r"\s+", " ", body)[:9000]; job.report.setdefault("signed", []).append(t[:150])
+                return keep(t) if await set_check(cb, True) else None
             # 2026-11-09: an e-signature box is the applicant's own legal act: never ticked by the filler (left and reported)
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> signature box left for the applicant"); job.report["esignature"] = True; return None
         if DISC.search(t) or not (ACK.search(t) or ACK.search(lab) or ACK_TC.search(t) or ACK_TC.search(lab) or re.search(r"acceptTermsAndAgreements", str(fid or ""), re.I)): return cur or None   # 2026-12-16: BlackRock labels Workday's terms box just "Yes" (id acceptTermsAndAgreements)
@@ -1041,7 +1051,8 @@ async def fill_field(page, job, f):
         # tick a box under binding arbitration, a jury-trial / class-action waiver or a consent to text messages: the applicant's call
         job.report["terms_text"] = re.sub(r"\s+", " ", _body)[:9000]
         _w = TERMS_NEVER.search(_body); _s = re.search(G["_Q_ESIGN"], _body, re.I)
-        if _s and not _w:   # 2027-01-01: the terms themselves call this box a signature ("By my eSignature below, I certify ..."): the applicant's own legal act
+        if _s and not _w and SIGN_OK and not NO_AI_CERT.search(_body): job.report.setdefault("signed", []).append(t[:150])   # only with the applicant's permission on file
+        elif _s and not _w:   # 2027-01-01: the terms themselves call this box a signature ("By my eSignature below, I certify ..."): the applicant's own legal act
             job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> the terms call this box a signature ('{_s.group(0)[-110:].strip()}'): left for the applicant"); job.report["esignature"] = True; return None
         if _w: job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> the terms contain '{_w.group(0)[:60]}': left for the applicant"); job.report["terms_waiver"] = True; return None
         if ATTEST.search(_body):
@@ -1053,6 +1064,12 @@ async def fill_field(page, job, f):
     if kind in ("text", "textarea") and TYPED_SIGN_Q.search(key or ""):
         # 2026-12-18 ModMed: "*** BY TYPING MY FULL NAME BELOW, I hereby acknowledge ..." is a typed-name e-signature: the
         # applicant signs it themselves (RULES.md: never sign e-signatures). A value left by an earlier draft is cleared.
+        if SIGN_OK:   # only with the applicant's permission on file
+            try: _body = await page.inner_text("body")
+            except Exception: _body = ""
+            if _body and not TERMS_NEVER.search(_body) and not NO_AI_CERT.search(_body):
+                job.report["terms_text"] = re.sub(r"\s+", " ", _body)[:9000]
+                if await fill(page, box.locator("textarea, input").first, P["name"]): job.report.setdefault("signed", []).append(key[:150]); return keep(P["name"])
         if cur:
             try: await fill(page, box.locator("textarea, input").first, "")
             except Exception: pass
