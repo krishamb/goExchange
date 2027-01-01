@@ -2057,7 +2057,22 @@ _NEGOK=(r"(?:"+_SCREEN+r"|\b(?:perform\w*|carry out|fulfil\w*|meet\w*)\b[^?.]{0,
         r"|\bwork\w*(?: legally)? in the (?:us|u\.s\.|usa|united states)\b|\bwork authori[sz]ation\b"
         r"|\b(?:pacific|eastern|central|mountain|est|pst|et|pt|us|u\.s\.) (?:standard )?(?:time|hours|business hours|time ?zones?)\b)")
 _NEGTRIP=r"^(?!.*\b(?:describe|explain why|tell us)\b)(?!.*\b(?:3[1-9]|[4-9]\d|100) ?(?:%|percent))(?!.*\b(?:extensive\w*|frequent\w*|constant\w*|heavy|international\w*)\b)(?=.*"+_NEGQ+r")(?=.*\btravel\w*)"   # up to a quarter of the time is fine
+# 2027-01-01: a box or answer that the form itself calls a signature ("By my eSignature below, I certify ...", "selecting yes below is equivalent
+# to a handwritten signature", "Do you agree to sign this application electronically?") is the applicant's own legal act: left open and named, by the
+# bots and by the filler. Certification boxes without such words stay ticked (applicant 2026-12-16). The Workday bot also reads the terms above a box.
+_Q_ESIGN=(r"^(?!\s*(?:do|have|what|which|how|describe|tell|list|select (?:the|all|any)|please (?:describe|tell|list|select))\b[^?]{0,120}\b(?:experience|familiar\w*|tools?|platforms?|products?|vendors?)\b)[\s\S]*?(?:"
+          r"\b(?:by|with) (?:my|this|your) (?:electronic |digital |typed |e-?)?signature\b"
+          r"|\bmy (?:electronic |digital |e-?)?signature (?:is|below|on|above|here|indicates?|confirms?|certif\w+|constitutes?|acknowledges?)\b"
+          r"|\b(?:applicant|candidate)(?:['\u2019]?s)? (?:electronic |digital |e-?)?signature\b"
+          r"|\b(?:check|click|select|tick|mark|submit|answer|choos)\w*\b[^?]{0,160}\b(?:electronically sign\w*|e-?sign(?:ing|ed|ature)?|(?:as |my |your |an? |the )+(?:electronic |digital |legal |valid |handwritten |written |original )*signature)\b"
+          r"|\b(?:constitut\w+|serv(?:es?|ing) as|acts? as|considered|deemed|equivalent (?:to|of)|same (?:legal )?(?:force|effect|weight|validity|authority)[\w ]{0,20}(?:as|of))\b[^?]{0,60}\bsignature\b"
+          r"|\b(?:sign|signing) (?:(?:this|the|my|your) )?(?:job |employment )?(?:application |form |document |statement |certification |acknowledge?ment )?electronically\b"
+          r"|\b(?:electronically|digitally) sign(?:ing|ed)?\b"
+          r"|\bdo not e-?sign until\b)")
+_Q_OWN5=r"^(?=.*\b(?:own|owns|owned|ownership|controlling interest|control interest)\b)(?=.*\b(?:5 ?%|five per ?cent|percent|interest|stake)\b)(?=.*\b(?:medicare|medicaid|health ?care (?:provider|program|entity|business|facility)|federal (?:or state )?(?:funded )?health)\b)(?=.*\b(?:family|household|spouse|relatives?|you)\b)"   # 2027-01-01: "do any of your family members have ... ownership or control interest of 5% or more in any entity doing business under Medicaid, Medicare": not on file (it got the No meant for relatives at the employer)
 NEG_CHOICE=[
+ (_Q_ESIGN, ["__ASK__"]),
+ (_Q_OWN5, ["__ASK__"]),
  (r"\b(?:ever|previously|have you)\b[^?.]{0,40}\b(?:failed|refused|tested positive)\b[^?.]{0,80}\b(?:drug|alcohol|background|polygraph|screen\w*|tests?|checks?)\b", ["__ASK__"]),
  (r"^(?!.*\b(?:describe|explain why|tell us)\b)(?=.*"+_NEGQ+r")(?=.*"+_NEGOK+r")", ["No","no","None","Nothing","No, nothing","N/A","Not applicable"]),
  (_NEGTRIP, ["No","no","None"]),
@@ -3756,6 +3771,8 @@ async def run_one(ctx,ats,url,tag,extra,company=None,jtitle=None):
                         report["chosen"][lab[:60]]="left unticked (disclosure)"; continue
                     if re.search(r"i understand.{0,100}((5|five) days?|fully on-?site|100% (in[- ]?office|on-?site)|every (week)?day in (the )?office)",lab,re.I):   # a strict 5-day/fully-onsite acknowledgment: never tick (outside the applicant's hybrid-only rule)
                         report["chosen"][lab[:60]]="left unticked (strict 5-day onsite)"; continue
+                    if re.search(_Q_ESIGN,lab,re.I) or re.search(_Q_ESIGN,q or "",re.I):   # 2027-01-01: the form calls this box a signature: the applicant's own
+                        report["unanswered"].append({"type":"checkbox","label":lab[:160],"note":"signature box: left for the applicant"}); continue
                     if re.search(r"agree|acknowledge|consent|certify|confirm|\battest\b|\bauthorize\b|privacy|terms|policy|accurate|true|currently work|current (role|position|job)|i still work|to present|^accept\*?$|i accept|\bi understand\b"
                                  r"|tools assist our recruit|do not replace human judgment|(use of |uses? |may use )ai (tools )?(in|during|for|to assist) (the |our |its )?(hiring|recruit|application|screening)|ai (tools|technolog(y|ies)) (may be|are|is) used",lab,re.I):   # employer's AI-in-hiring process acknowledgment (Lever): accepted, like its dropdown form; "I understand ... N days a week in office" (Bay hybrid, <=4 days) accepted
                         await tick(h); report["chosen"][lab[:60]]="checked"; continue

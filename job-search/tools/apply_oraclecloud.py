@@ -392,6 +392,9 @@ async def answer_field(page, job, f):
     # 2026-11-09: an e-signature (the 'E-Signature' block's Full Name, or any signature field) signs the agreement printed
     # above it - at Sherwin-Williams an employment agreement with arbitration and class-action waivers. It is the
     # applicant's own legal act: never typed by the filler; a value left in the draft is cleared so the applicant signs it.
+    if kind not in ("text", "textarea") and re.search(G["_Q_ESIGN"], q, re.I):   # 2027-01-01: a box / choice the form itself calls a signature
+        job.report.setdefault("left_for_applicant", []).append("e-signature: " + key[:150]); job.report["esignature"] = True
+        return None
     if kind in ("text", "textarea") and (ESIG.search(low.strip()) or ESIG_BLOCK.search(f.get("block") or "")):
         job.report.setdefault("left_for_applicant", []).append("e-signature: " + key[:150])
         job.report["esignature"] = True

@@ -1040,7 +1040,9 @@ async def fill_field(page, job, f):
         # 2026-12-28 (News Corp "I knowingly and voluntarily accept the above"): keep the terms' own words for the review, and never
         # tick a box under binding arbitration, a jury-trial / class-action waiver or a consent to text messages: the applicant's call
         job.report["terms_text"] = re.sub(r"\s+", " ", _body)[:9000]
-        _w = TERMS_NEVER.search(_body)
+        _w = TERMS_NEVER.search(_body); _s = re.search(G["_Q_ESIGN"], _body, re.I)
+        if _s and not _w:   # 2027-01-01: the terms themselves call this box a signature ("By my eSignature below, I certify ..."): the applicant's own legal act
+            job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> the terms call this box a signature ('{_s.group(0)[-110:].strip()}'): left for the applicant"); job.report["esignature"] = True; return None
         if _w: job.report.setdefault("rule_conflicts", []).append(f"{t[:120]} -> the terms contain '{_w.group(0)[:60]}': left for the applicant"); job.report["terms_waiver"] = True; return None
         if ATTEST.search(_body):
             if CERT_OK:   # applicant 2026-12-16: "Tick certification boxes"; terms that also ask consent to AI review are fine (applicant 2026-10-29/30: consents to employer AI screening, "I consent to AI Interviews, no problem", never opt out)

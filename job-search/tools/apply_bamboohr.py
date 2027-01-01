@@ -735,6 +735,8 @@ def decide(job, f):
         return {"act": "leave", "why": "human-verification question: never answered by the bot (answer it by hand)"}
     if (AI_CERT.search(gtxt) and not AI_CONSENT.search(gtxt)) or AI_CERT_STRONG.search(gtxt):
         return {"act": "leave", "why": "AI-use / 'I completed this application myself' certification: always the applicant's"}
+    if kind not in ("text", "textarea") and re.search(G["_Q_ESIGN"], gtxt, re.I):   # 2027-01-01: a box / choice the form itself calls a signature
+        return {"act": "leave", "why": "the form calls this a signature: the applicant's own (never ticked by the bot)"}
     _sctx = (f.get("head") or "") + " " + (f.get("ctx") or "")[-600:]
     if kind not in ("checkbox", "radio", "select") and (re.fullmatch(r"(e-?|electronic |digital )?signature|signed name|type your (full )?name.*|(applicant'?s? )?initials|your initials|initial here", low)
             or (re.fullmatch(r"(full |legal |your |your full |full legal |legal full )?name", low) and re.search(r"signature|e-?sign|certif|attest|by typing", _sctx, re.I))):

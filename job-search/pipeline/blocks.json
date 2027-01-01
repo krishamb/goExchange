@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798827299.2415159,
+  "until": 1798831966.2095175,
   "code": 429,
-  "at": "2027-01-01T18:09:54Z",
+  "at": "2027-01-01T19:27:40Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 762f5279d442a3e543b4f8a72db812e0.cloudfront.net (CloudFront)",
+   "via": "1.1 70f78eda72685453e9375dc8e418c8da.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 14 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 119 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -1850,9 +1850,9 @@
   "note": "g5 discovery lane 20261221c (ff.py): 403 on https://www.webull.com/careers (one-hour pause)"
  },
  "ejwl.fa.us2.oraclecloud.com": {
-  "until": 1798761793.9124944,
+  "until": 1798830891.0829184,
   "code": 429,
-  "at": "2026-12-31T23:03:13Z"
+  "at": "2027-01-01T18:14:51Z"
  },
  "www.slang.ai": {
   "until": 1797821470.8544648,
@@ -5840,5 +5840,11 @@
   "code": 503,
   "at": "2027-01-01T14:17:35Z",
   "note": "home page look-up for a careers link: robots 503"
+ },
+ "gain.recruitee.com": {
+  "until": 1798830731.5282283,
+  "code": 503,
+  "at": "2027-01-01T18:12:11Z",
+  "note": "ttrec.py: refused, one-hour pause"
  }
 }

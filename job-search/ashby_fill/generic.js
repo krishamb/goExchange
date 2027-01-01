@@ -927,6 +927,7 @@ async function doChecks(g, rep) {
     if (NO_AI_CERT.test(both) || L.PERSONAL_CERT.test(both)) { rep.ask.push(t.slice(0, 90)); return 'left'; }
     if (/not a robot|i am (a )?human|captcha/i.test(both)) return 'left';
     if (TERMS_NEVER.test(both)) { if (g.req) rep.ask.push('Your decision (arbitration, a waiver or text messages): ' + t.slice(0, 70)); return 'left'; }
+    if (L.ESIGN.test(both)) { rep.ask.push('Your signature: ' + t.slice(0, 70)); return 'left'; }
     if (!g.req && /marketing|newsletter|future (job )?(opportunit|vacanc|roles?|positions?|openings?)|other (roles|positions|vacancies|openings|opportunities)|talent (community|pool|network)|keep me|stay in touch|text message|\bsms\b|job alerts|subscribe|promotional|similar (jobs|roles|positions)|visible (in|inside|on|to) linkedin|linkedin recruiter/i.test(both)) return 'left';
     if (/i understand.{0,100}((5|five) days?|fully on-?site|100% (in[- ]?office|on-?site)|every (week)?day in (the )?office)/i.test(both)) return 'left';
     if (officeAsk(both, rep)) return 'left';
@@ -1208,7 +1209,7 @@ async function wdOne(f, rep) {
       if (L.ACK.test(all) || /acceptterms/i.test(id)) {
         const w = clean(document.body.innerText).match(TERMS_NEVER);
         if (w) { rep.ask.push('Terms with "' + w[0].slice(0, 40) + '": read them, then tick the box yourself'); return 'left'; }
-        if (/equivalent to (my|a) (handwritten|written) signature|same authority as my original signature/i.test(all)) { rep.ask.push('Signature box: ' + all.slice(0, 60)); return 'left'; }
+        if (/equivalent to (my|a) (handwritten|written) signature|same authority as my original signature/i.test(all) || L.ESIGN.test(all) || L.ESIGN.test(clean(document.body.innerText))) { rep.ask.push('Signature box (the terms call it your signature): read them, then tick it yourself: ' + all.slice(0, 60)); return 'left'; }
         if (/acceptterms/i.test(id) && !NO_AI_CERT.test(all)) { if (!await tick(members[0])) return 'fail'; rep.filled.push([q, 'checked']); return 'filled'; }
       }
     }

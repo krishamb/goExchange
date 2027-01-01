@@ -3223,3 +3223,16 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 15:15Z ADS THAT EXIST ONLY ON ZIPRECRUITER: look for the employer's own site before naming them. Three leadership ads of this week (two CTO, one
   Head of Product) had no matching opening on the employers' own sites (one site says "no job openings", one job link is broken, one lists no jobs):
   not passed on. An employer's careers page that links its roles to LinkedIn can be dated by the LinkedIn job number (numbers around 4,500,000,000 = Dec 8-14, 2026).
+
+- 2027-01-01 19:28Z SIGNATURE BOXES: the Workday bot had filled a form whose terms end with "DO NOT E-SIGN UNTIL YOU HAVE READ THE ABOVE STATEMENT. By my eSignature
+  below, I certify ..." over a plain "Yes, I have read and consent to the terms and conditions" box. The review caught it, nothing was sent, but the guard had only looked
+  at the box's own label. The shared rules also answered "Do you agree to sign this application electronically?" and "selecting yes below is equivalent to a handwritten
+  signature" with Yes. New `_Q_ESIGN` in tools/apply.py (front of the choice rules): left open and named for the applicant, in all bots and the filler (2027.01.01.1);
+  on Workday the bot and the filler also read the terms above the box. Plain certification boxes stay ticked (applicant 2026-12-16). Saved texts of earlier forms
+  were searched: 31 reports of sent applications, none with such words in what was saved (only 4 of them kept the full terms text). If the applicant allows signing,
+  this rule changes together with the guards for typed names.
+- 2027-01-01 19:28Z "Do any of your family members have ... ownership or control interest of 5% or more in any entity doing business under Medicaid, Medicare ...":
+  not on file (it got the No meant for relatives at the employer) -> `_Q_OWN5`, left to the applicant until they have said it once.
+- 2027-01-01 19:28Z GATES FIRST: run gates.py on company and title before looking for a posting's own page, its day or its pay.
+- 2027-01-01 19:28Z Sources: careers.magellanhealth.com is a Phenom site (open except */apply), its "dateCreated" is the real posting day; hosts on tal.net (Oleeo) close
+  to ClaudeBot one by one: never_hosts.py reads each robots.txt.
