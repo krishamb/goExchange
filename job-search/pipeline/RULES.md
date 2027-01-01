@@ -3193,3 +3193,10 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 ~03:30Z **`leadcheck.py [days] [all]` cross-checks the title and place filters** (offline, a minute; after `mjmatch.py index`): every technology leadership title of the week in own_index.json that was never
   listed, judged or applied to; remembers what it has shown. First run: 264 titles, none fits (company limit, recruiters' re-posts, places outside the scope, hotel "chief engineers"), so the filters hide no leadership role at present.
   * `micro1.ai` is on the never list (its terms for candidates forbid crawling and automated scripts). Assurant's careers site is open (robots.txt allows everything; its sitemap lists all openings with their numbers).
+- 2027-01-01 ~04:50Z **Filler .21 and bots: questions asked the other way round.** "Is there anything that would prevent you from passing a background check?", "Do you object to ...?", "Do you have any concerns about ...?",
+  "Are you unable or unwilling to ...?" used to fall through to the consent rules' "Yes" (16 of 36 test questions wrong). Now `NEG_CHOICE` / `NEG_TEXT` stand first among the front rules in tools/apply.py: **No** where the straight
+  question is a standing Yes (screenings, essential functions, start date, terms / privacy, agreements, work in the US, time zones, travel up to 30%), **the applicant's own answer** everywhere else, and always for "ever failed / refused a
+  drug test or background check" (not on file). None of the 2,058 answers in the bot reports since Dec 25 was to such a question. Test list: `$SC/oneoff/polar.json` with `polar.py` (bots) and `askjs.py` (filler).
+  * Workable names each option "<question> YES"; with a question over 500 characters the YES / NO was cut off: `ownPart()` in generic.js keeps the option's own part.
+  * The filler runs on **jobs.workable.com** too (guest form behind "Apply now"); the card must say "Press Apply now first". Turnstile stays with the applicant.
+  * The one-click page shows the real hour of publication (Ashby's `publishedAt`) instead of counting from midnight UTC.
