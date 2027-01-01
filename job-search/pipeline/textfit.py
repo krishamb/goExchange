@@ -1,6 +1,6 @@
 """textfit.py [hours=26] [--all]: fresh postings whose TEXT fits the resumes (two or more of its topics) although the title rules dropped them, each shown once.
-Reads the newest hourly raw file and every other raw file of the last <hours>; offline. From pipeline/ with GATES_NO_CAP=1. Found Freshworks' lead role on 2026-12-31
-("Site Reliability" in the title, AI agents and software engineering in the text). --all also lists what was shown before."""
+Reads the newest hourly raw file and every other raw file of the last <hours>; offline. From pipeline/ with GATES_NO_CAP=1. Written on 2026-12-31 after a
+fitting lead role was found behind "Site Reliability" in the title (AI agents and software engineering in the text). --all also lists what was shown before."""
 import json,glob,os,re,sys,time
 sys.path.insert(0,"."); import gates as g, rows as X
 from zoneinfo import ZoneInfo

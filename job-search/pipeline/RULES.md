@@ -3168,3 +3168,12 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2026-12-31 01:11Z **mkqueue.py** (new, for days with many new postings): `python3 mkqueue.py <tag> <file with posting addresses>` looks the postings up in the saved raw files and writes ready batches for the
   Greenhouse / Workday / Oracle / Breezy bots, candidates for the one-click page and a list for systems without a bot, with the requirement part of every posting to read first. It sends nothing; the own "why" text, the true
   posting day, old Workday accounts and the office wording of New York roles are still checked by hand, and every batch still gets its dry run.
+- 2026-12-31 01:33Z **Openings the employer itself put up again.** The applicant's words: "Only Jobs that are 7 days old" and "new within past 7 days and not repeated roles which we have already covered". Until now every opening with an old
+  job number was left out, also when the employer's own page says "Posted Yesterday"; that part was my addition. From now on such a re-posted opening counts as new when (1) the employer's OWN page shows a day inside the window, (2) the site does not
+  re-date everything (NTT Data, The Trade Desk, Priceline, Baylor, Bitdeer do), (3) it was never applied to, listed or judged before, and (4) everything else fits. Say "opened earlier, put up again on <day>" when it is named to the applicant. An
+  aggregator's new date on an old posting still counts for nothing. Checked over this week's left-out roles: one candidate.
+
+- 2026-12-31 ~01:55Z Jan 1 (filler 2026.12.31.20 and all bots): the pay question as a MENU ("Desired salary", "What are your salary requirements?", "What is your expected (monthly) compensation?", "What salary range are
+  you seeking?") had a rule only for some wordings, so those menus stayed empty. New last rule of CHOICE_RULES (`_Q_PAYWANT`): the band that holds the standing pay answer, inside the posted range. Current / previous pay, hourly
+  rates, bonus / equity questions and "is this range acceptable" are not touched by it. "within our range" counts as such an acceptance question (Yes). Note for later rules: `export_rules.py` only reads apply.py up to the line that
+  starts with `TEXT_RULES[len(WORKAUTH_TEXT):`; a rule appended after that line reaches the bots but not the filler.
