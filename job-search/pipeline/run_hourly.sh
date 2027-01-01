@@ -14,6 +14,7 @@ ls -t $H/a[0-9]*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 ls -t $H/h[0-9]*_raw.json 2>/dev/null | tail -n +3 | xargs -r rm -f
 grep -HE "^exit [1-9]|^[A-Za-z]*Error" $H/a$T.log $H/feeds_fd$T.log $H/own_w$T.log 2>/dev/null | sed "s#^.*/##; s/^/FAILED: /" | cut -c1-300   # 2026-12-30: a sweep that stops at the start must be seen at once
 python3 newkept.py $H/a$T.json $H/feeds_fd$T.json 2>&1 | cut -c1-300
+SHOW=OLD,FRESH,co-known python3 mjmatch.py $H/feeds_fd$T.json 2>&1 | tail -8 | cut -c1-240   # 2027-01-01: feeds put old roles up with today's date; OLD = the employer's own board shows an earlier day
 python3 softnew.py $H/a${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 grep -E "^(ownpages|   )" $H/own_w$T.log 2>/dev/null | cut -c1-220   # new job numbers on those pages: check the posting's own date (probe: job-boards.greenhouse.io/embed/job_app?for=<board>&token=<number>)
 python3 unjudged.py 2>&1 | cut -c1-300   # every flagged role must end up in rows.json or reviewed_out.json

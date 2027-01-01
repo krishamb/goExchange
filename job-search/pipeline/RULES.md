@@ -3200,3 +3200,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   * Workable names each option "<question> YES"; with a question over 500 characters the YES / NO was cut off: `ownPart()` in generic.js keeps the option's own part.
   * The filler runs on **jobs.workable.com** too (guest form behind "Apply now"); the card must say "Press Apply now first". Turnstile stays with the applicant.
   * The one-click page shows the real hour of publication (Ashby's `publishedAt`) instead of counting from midnight UTC.
+- 2027-01-01 ~08:10Z run_hourly.sh now compares the feed roles (Jobicy, Himalayas, We Work Remotely, Working Nomads) with the employers' own boards (mjmatch.py): "OLD … own 11-23" = the employer posted it on that day, the feed only
+  shows it as new; no need to read those. First case: two remote AI / product roles that Jobicy dated Jan 1 were from November and June. A Workday look-up answering **422** means a wrong tenant or site name (host `x-y` can be tenant `x_y`), not a refusal.
