@@ -6,6 +6,7 @@ import html, json, os, re, sys, time
 from urllib.parse import urlsplit
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import rows as R, gates
 SC = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad"; DAYS = float(sys.argv[1]) if len(sys.argv) > 1 else 7
+FIN = json.load(open(SC + "/f/finished_apps.json")) if os.path.exists(SC + "/f/finished_apps.json") else {}   # {row id: what is left}: applications a bot filled in to the last page, only the applicant's signature is missing (private); shown first and whatever their age
 SKIP = set(filter(None, os.environ.get("AM_SKIP", "").split(",")))   # row ids left off (e.g. a role the bot is trying right now)
 VER = re.search(r"const VERSION = '([^']+)'", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ashby_fill", "core.js")).read()).group(1).replace("-", ".")   # the published filler
 CUT = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600 - DAYS * 86400)); T = json.load(open(SC + "/am_text.json")) if os.path.exists(SC + "/am_text.json") else {}; e = html.escape
@@ -14,25 +15,27 @@ RUN1 = re.compile(r"^jobs\.smartrecruiters\.com$|\.icims\.com$|^(apply|jobs)\.wo
 RUN2 = re.compile(r"murata\.com$|westinghousenuclear\.com$|newyorklife\.com$")   # the page's Apply button leads to such a site: at the end of the run
 RUN3 = re.compile(r"\.myworkday(jobs|site)\.com$")   # Workday wants an account at each company, so these come last (filler from 2026.12.29.9)
 RUN4 = re.compile(r"^(mycareer\.verizon|careers\.roberthalf)\.com$")   # their Apply button leads to Workday
-G = [("L", "Leadership"), ("A", "Architects, principal and staff engineers"), ("P", "Product managers"), ("S", "Senior engineers")]
+G = [("F", "Finished, only your signature is missing"), ("L", "Leadership"), ("A", "Architects, principal and staff engineers"), ("P", "Product managers"), ("S", "Senior engineers")]
 def group(t): return "P" if re.search(r"(?i)product (manager|owner)", t) and not re.search(r"(?i)director|head|vp|vice president|chief", t) else "L" if re.search(r"(?i)director|head\b|vp\b|vice president|chief|\bcto\b|manager|president", t) else "A" if re.search(r"(?i)architect|principal|staff|lead|distinguished|technical staff", t) else "S"
 C = {k: [] for k, _ in G}
 for x in R.load():
     if x.get("route") != "apply_myself" or x.get("dropped") or x["id"] in SKIP: continue
     d = R.posted(x)[0]
-    if not d or d < CUT or R.applied(x): continue
+    if R.applied(x) or ((not d or d < CUT) and x["id"] not in FIN): continue
     t = T.get(x["id"]); n = re.sub(r"\s+", " ", x.get("note") or "")
     if not t:
         m = re.search(r"\$\s?\d{2,3},\d{3}(?:\s*(?:-|–|to)\s*\$?\s?\d{2,3},\d{3})?", n); parts = [p.strip() for p in n.split(";")]
         t = dict(group=group(x["title"]), place=re.sub(r"\s*\(.*", "", x.get("location") or (parts[1].split(". ")[0] if len(parts) > 1 else "see the posting"))[:70], pay=m.group(0).replace(" - ", " – ") if m else "not stated", what=(n.split(". ")[1][:220] + ".") if ". " in n else "", why="The bot can't send this one.", found=False, n=500 + R.rank(x["title"]))
+    if x["id"] in FIN: t = {**t, "group": "F", "why": FIN[x["id"]], "n": list(FIN).index(x["id"])}
     C[t["group"]].append((t["n"], d, x, t))
+FNOTE = '<p class="note">The bot took these to the last page, so each needs only a few minutes. Or write "yes, sign them" in the chat and the bot signs and sends them. Some are older than 7 days; they were new when the bot started them.</p>'
 now = time.gmtime(); N = sum(map(len, C.values())); day = lambda d: time.strftime("%b %-d", time.strptime(d, "%Y-%m-%d"))
 def card(x, d, t):
     u = x.get("apply_url") or x["url"]; f = FILL.search(urlsplit(u).netloc) is not None
     return (f'<li id="{x["id"]}"><label class="done"><input type="checkbox" aria-label="Done"></label><div><h3><a href="{e(u)}" target="_blank" rel="noopener">{e(x["title"])}</a></h3>'
             f'<p class="co">{e(x["company"])}</p><p class="facts"><span>{e(t["place"])}</span><span>{"Pay " if t["pay"].startswith("not") else ""}{e(t["pay"])}</span><span>{"Found" if t.get("found") else "Posted"} {day(d)}{", our 7-day limit ends tonight" if d == CUT else ""}</span></p>'
             f'<p>{e(t["what"])}</p><p class="why"><b>Needs you:</b> {e(t["why"])}{" <span class=fill>Form filler works here</span>" if f else ""}</p></div></li>')
-B = "".join(f'<section><h2>{e(nm)} <span>{len(C[k])}</span></h2><ol>' + "".join(card(x, d, t) for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"]))) + "</ol></section>" for k, nm in G if C[k])
+B = "".join(f'<section><h2>{e(nm)} <span>{len(C[k])}</span></h2>{FNOTE if k == "F" else ""}<ol>' + "".join(card(x, d, t) for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"]))) + "</ol></section>" for k, nm in G if C[k])
 Q = [[], [], [], []]
 for k, _ in G:
     for _, d, x, t in sorted(C[k], key=lambda a: (a[0], a[2]["company"])):
@@ -48,7 +51,7 @@ main{{max-width:760px;margin:0 auto;padding:28px 16px 60px}}h1{{font-size:1.7rem
 h2{{font-size:1.15rem;margin:36px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink)}}h2 span{{color:var(--soft);font-weight:400}}
 ol{{list-style:none;margin:0;padding:0}}li{{display:grid;grid-template-columns:32px 1fr;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 14px 12px 8px;margin:0 0 10px}}
 li>div{{min-width:0;overflow-wrap:anywhere}}li p{{margin:4px 0 0}}h3{{font-size:1.05rem;line-height:1.3;margin:0}}a{{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}}a:focus-visible,input:focus-visible{{outline:3px solid var(--acc);outline-offset:2px}}
-.co{{font-weight:600}}.facts{{color:var(--soft);font-variant-numeric:tabular-nums}}.facts span+span::before{{content:" · "}}.why{{color:var(--soft)}}.why b{{color:var(--ink);font-weight:600}}
+.co{{font-weight:600}}.facts{{color:var(--soft);font-variant-numeric:tabular-nums}}.facts span+span::before{{content:" · "}}.why,.note{{color:var(--soft)}}.note{{margin:0 0 10px}}.why b{{color:var(--ink);font-weight:600}}
 .fill{{display:inline-block;background:var(--tag);color:var(--acc);border-radius:4px;padding:0 6px;font-size:.85rem}}.done{{padding-top:2px;text-align:center}}.done input{{width:18px;height:18px;accent-color:var(--acc)}}
 .run{{margin:16px 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:8px}}.run p{{margin:8px 0 0}}.run button{{font:600 1rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px 18px;border:0;border-radius:8px;background:var(--acc);color:var(--card);cursor:pointer}}.run button:focus-visible{{outline:3px solid var(--ink);outline-offset:2px}}li.off{{opacity:.45}}#left{{color:var(--ink);font-weight:600}}</style></head><body><main><header><h1>Apply Myself: {N} roles</h1>
 <p>Posted or found since {day(CUT)}, checked {time.strftime("%b %-d, %-I:%M %p", time.gmtime(time.time() - 8 * 3600))} PT. The strongest are first in each group.</p>

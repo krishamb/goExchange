@@ -25,7 +25,7 @@
   "at": "pause carried over from the old pipeline"
  },
  "himalayas.app_last": {
-  "at_ts": 1798822833.4643848
+  "at_ts": 1798844738.555832
  },
  "li_last": {
   "t": 1798534246.2874696
@@ -39,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798826436.72067,
+  "until": 1798848341.8006687,
   "code": 403,
-  "at": "2027-01-01T17:00:36Z"
+  "at": "2027-01-01T23:05:41Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798843613.5124972,
+  "until": 1798845982.8733284,
   "code": 429,
-  "at": "2027-01-01T22:41:49Z",
+  "at": "2027-01-01T23:16:22Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 d00cb503b8007a39957751dcef3d0ff6.cloudfront.net (CloudFront)",
+   "via": "1.1 d9c6aeb0a1d9add180b9aa704da07f56.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 218 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 4 boards this round, next try after 10 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
