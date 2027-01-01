@@ -6,13 +6,13 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798790402.5211034
+  "at_ts": 1798801683.789641
  },
  "myworkdayjobs.com": {
-  "until": 1798797782.2560413,
+  "until": 1798814743.5009105,
   "code": 429,
-  "at": "2027-01-01T09:03:02Z",
-  "note": "single look-up"
+  "at": "2027-01-01T13:45:43Z",
+  "note": "single posting request"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798798777.0212107,
-  "code": 429,
-  "at": "2027-01-01T10:14:34Z",
+  "until": 1798813233.3640852,
+  "code": 406,
+  "at": "2027-01-01T14:00:33Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 1fe1dd7758d801f67950c659006be104.cloudfront.net (CloudFront)",
-   "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
+   "via": "1.1 d6254a24654996f3a847bc68bc45dd9a.cloudfront.net (CloudFront)",
+   "page": ""
   },
-  "note": "gh_loop.py: 60 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 0 boards this round, next try after 20 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
