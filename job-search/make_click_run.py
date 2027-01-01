@@ -133,7 +133,7 @@ def _hdr(j, prev):
     n = sum(1 for x in rows if (("M" if x.get("maybe") else x.get("group")) == cur))
     return f'<tr class="grp"><td colspan="6">{H.escape(g)} — {n}</td></tr>'
 tr = "\n".join(_hdr(j, rows[i-1] if i else None) +
-    f'<tr><td><input type="checkbox" data-k="{H.escape(j.get("tag") or j["url"])}"></td><td class="a">{age(j)}</td>'
+    f'<tr><td><input type="checkbox" data-k="{H.escape(j.get("tag") or j["url"])}"></td><td class="a">{"" if j.get("net") else age(j)}</td>'
     f'<td class="c">{H.escape(j["company"])}</td><td>{H.escape(j["title"])}</td>'
     f'<td class="l">{H.escape((j.get("loc") or "")[:40])}</td>'
     f'<td><a class="go1" href="{H.escape(one_href(j))}" target="_blank" rel="opener" data-k="{H.escape(j.get("tag") or j["url"])}">Apply from here ▸</a><span class="res"></span></td></tr>'
@@ -145,8 +145,9 @@ FILLER_V = re.search(r"@version\s+(\S+)", _us).group(1); FILLER_URL = re.search(
 ITEMS_JS = json.dumps([dict({"k": (j.get("tag") or j["url"]), "u": appurl(j["url"]), "t": (j.get("title") or "")[:70], "c": (j.get("company") or "")[:40]}, **({"a": j["a"]} if j.get("a") else {}), **({"w": j["why"]} if j.get("why") else {}), **({"w2": j["why2"]} if j.get("why2") else {}), **({"l": j["loc"][:90]} if j.get("loc") else {}), **({"again": True} if j.get("again") else {}), **earlier(j)) for j in rows], ensure_ascii=False).replace("</", "<\\/")   # a: per-job answers (filler v.12+)
 _nA = sum(1 for j in rows if "ashbyhq.com" in j["url"]); _nL = len(rows) - _nA
 _pz = f"{PACE[0]//1000} to {PACE[1]//1000}"
+_nN = sum(1 for j in rows if j.get("net"))   # talent networks (one sign-up, no single job behind it): counted apart
 _nR = sum(1 for j in rows if j.get("again"))   # second tries (the first application very probably never arrived) are named as such, never counted as "never applied"
-HEAD = f"{len(rows)} open roles, {len(rows) - _nR} new and {_nR} second tries" if _nR else f"{len(rows)} live, never-applied roles"
+HEAD = f"{len(rows)} forms: {len(rows) - _nR - _nN} new roles, {_nN} talent network sign-up{'s' if _nN > 1 else ''} and {_nR} second tries" if _nN else f"{len(rows)} open roles, {len(rows) - _nR} new and {_nR} second tries" if _nR else f"{len(rows)} live, never-applied roles"
 ASHBY_BOX = (f'<p><b>{"First the" if _nL else "The"} {_nA} Ashby role{"s" if _nA > 1 else ""}:</b> the filler fills in each form. Read it over, then press <b>Submit Application</b> yourself. The next form opens as soon as Ashby has accepted it.<br>'
              '<span class="l">Why you press it: Ashby checks that a person sends the application, and since November no application the filler sent there by itself has had an answer.</span></p>') if _nA else ""
 LEVER_BOX = (f'<p><b>{"Then the" if _nA else "The"} {_nL} Lever role{"s" if _nL > 1 else ""}:</b> the filler sends these by itself, with a pause of {_pz} seconds before each. If a captcha appears, tick it and press Submit.</p>') if _nL else ""

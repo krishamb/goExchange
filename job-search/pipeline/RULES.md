@@ -3205,3 +3205,5 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 ~09:35Z **Interview processes checked against the applicant's own mail** (33 open ones plus three others): most had gone quiet, six had ended. The ended ones are on the private list `interviews_ended.json`, so those companies may be applied to again
   (same-role and two-per-company rules still hold); companies the applicant excluded by name stay excluded. A private page with short follow-up texts is built by `$SC/tools/followups_page.py`; the applicant sends them, Gmail stays read-only here.
   Repeat the check about once a month or when the applicant asks.
+- 2027-01-01 ~10:20Z **Talent networks of investors** (one sign-up that the fund shows to its startups; not a single job, so the 7-day rule does not apply): at most two leadership forms per fund, once, in their own section of the one-click page
+  ("Talent network …", item key `net`), never counted as new roles; the list is private (`$SC/f/talent_networks.json`, mark `sent` after sending). The applicant presses Submit or ticks it away. Earlier reviews had dropped such postings as "unnamed portfolio company".
