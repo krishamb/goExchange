@@ -20514,5 +20514,83 @@
   "title": "Vice-President of Data Analysis",
   "why": "not on the company's own careers site (Jan 1)",
   "at": "2027-01-01T19:32:19Z"
+ },
+ "https://himalayas.app/companies/exodigo/jobs/director-of-engineering-7149038312": {
+  "company": "Exodigo",
+  "title": "Director of Engineering",
+  "why": "civil engineering (utility relocation design, PE licence), not software",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://jobs.ashbyhq.com/EliseAI/7aef2fab-63a6-4029-adad-c3418da06f08": {
+  "company": "EliseAI",
+  "title": "Founding Senior Product Manager | Healthcare",
+  "why": "New York, five office days a week",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/mutual-of-omaha/jobs/is-area-director-technology-partner-api-enablement-workplace-solutions": {
+  "company": "Mutual Of Omaha",
+  "title": "IS Area Director - Technology Partner API Enablement Workplace Solutions",
+  "why": "the employer's own page says posted 16 days ago (JR100352)",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/mutual-of-omaha/jobs/director-delivery-enablement-platforms-workplace-solutions": {
+  "company": "Mutual Of Omaha",
+  "title": "Director, Delivery Enablement Platforms \u2013 Workplace Solutions",
+  "why": "posted 2026-12-16 on the employer's site (JR100351), older than the window",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/momentive-software/jobs/principal-product-manager": {
+  "company": "Momentive Software",
+  "title": "Principal Product Manager",
+  "why": "asks 7+ years of product management",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/strategic-education-inc/jobs/sr-product-manager-sophia-learning": {
+  "company": "Strategic Education, Inc.",
+  "title": "Sr. Product Manager, Sophia Learning",
+  "why": "asks 6+ years of product management",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://4dayweek.io/job/backend-engineer-iot-platform-at-fellow-683a44fa": {
+  "company": "Fellow",
+  "title": "Backend Engineer, IoT Platform",
+  "why": "needs hands-on ownership of a connected-device fleet (IoT provisioning, OTA)",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://jobs.gxo.com/job/Remote-Principal-Solutions-Architect-NC-99999/1400460400/": {
+  "company": "GXO Logistics",
+  "title": "Principal Solutions Architect",
+  "why": "the job number was created in June 2026",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/aquila-software-group/jobs/manager-engineering-and-infrastructure": {
+  "company": "Aquila Software Group",
+  "title": "Manager, Engineering and Infrastructure",
+  "why": "own hiring page (Trakstar) is closed to tools, posting day not provable; only the applicant can look",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://remoshift.com/job/azure-databricks-senior-architect-6d81ac52": {
+  "company": "Tiger Analytics",
+  "title": "Azure Databricks Senior Architect",
+  "why": "IT services / consulting",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/wearegap/jobs/staff-data-engineer-databricks": {
+  "company": "Growth Acceleration Partners",
+  "title": "Staff Data Engineer (Databricks)",
+  "why": "IT services, staffing for clients",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://4dayweek.io/job/ai-engineer-forward-deployed-copilot-and-azure-ai-foundry-at-collectiv-a6d9d627": {
+  "company": "Collectiv",
+  "title": "AI Engineer, Forward Deployed (Copilot and Azure AI Foundry)",
+  "why": "consulting, no level, no pay; Copilot Studio / Power Platform work",
+  "at": "2027-01-01T20:32:14Z"
+ },
+ "https://himalayas.app/companies/mojotech/jobs/principal-consultant-software-engineering": {
+  "company": "MojoTech",
+  "title": "Principal Consultant, Software Engineering",
+  "why": "consulting agency",
+  "at": "2027-01-01T20:32:14Z"
  }
 }
