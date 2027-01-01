@@ -100,7 +100,7 @@
 {
 "ats": "recruitee",
 "site": "intralot.recruitee.com",
-"company": "BALLY’S INTRALOT SA",
+"company": "BALLY\u2019S INTRALOT SA",
 "us_jobs": 11,
 "robots_at": "2026-12-28"
 },
@@ -1613,7 +1613,7 @@
 {
 "ats": "teamtailor",
 "site": "unspun.na.teamtailor.com",
-"company": "unspun™",
+"company": "unspun\u2122",
 "us_jobs": 1,
 "robots_at": "2026-12-28"
 },
@@ -1648,7 +1648,7 @@
 {
 "ats": "teamtailor",
 "site": "alberblanc.teamtailor.com",
-"company": "Àlber Blanc",
+"company": "\u00c0lber Blanc",
 "us_jobs": 0,
 "robots_at": "2026-12-28"
 },
