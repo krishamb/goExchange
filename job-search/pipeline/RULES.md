@@ -3236,3 +3236,7 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 19:28Z GATES FIRST: run gates.py on company and title before looking for a posting's own page, its day or its pay.
 - 2027-01-01 19:28Z Sources: careers.magellanhealth.com is a Phenom site (open except */apply), its "dateCreated" is the real posting day; hosts on tal.net (Oleeo) close
   to ClaudeBot one by one: never_hosts.py reads each robots.txt.
+- 2027-01-01 19:40Z SITES.PY LOST THE NEWEST JOBS ON PHENOM SITES: a brand-new job there has no standard data block for the first days, and the reader then took "datePublished", the
+  day of the page template (a director role of Dec 31 was read as Oct 5 and thrown out). Now the job's own "postedDate" / "dateCreated" comes first, the template's day never
+  counts on such pages. `SITES_PH_AGAIN=1 python3 sites.py <tag> 7 leveled @<hosts>` opens the changed pages once more: 982 pages on 103 sites, 606 opened, 119 of them from this
+  week, one fits. careers.magellanhealth.com added to sites_hosts.txt.

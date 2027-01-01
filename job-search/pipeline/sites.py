@@ -121,7 +121,10 @@ def page(u, b, h):
         if isinstance(a, dict): c = a.get("addressCountry"); locs.append(", ".join(str(x) for x in (a.get("addressLocality"), a.get("addressRegion"), c.get("name") if isinstance(c, dict) else c) if x))
         elif isinstance(a, str): locs.append(a)
     if not locs: locs = [x for x in (mt("streetAddress"), mt("address"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
-    ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1]); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
+    # 2027-01-01: "datePublished" can be the day of the PAGE TEMPLATE (Phenom sites without a job-data block): every job posted after it got that day and was thrown out
+    # as old (a director role of Dec 31 was read as Oct 5). Phenom's own "postedDate" / "dateCreated" of the job comes first now.
+    _pj = b[max(0, b.find('"jobDetail"')):] if '"jobDetail"' in b else ""; _ph = when((re.search(r'"(?:postedDate|dateCreated)"\s*:\s*"(20\d\d-\d\d-\d\d)', _pj) or [0, ""])[1])
+    ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or _ph or (0 if "phApp" in b else when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1])); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
     # the date field is often only the last refresh (2026-12-28: AutoNation Dec 21 / really Dec 11, Bread Financial Dec 25 / Dec 15, Mimecast Dec 28 / 17 days ago, NBA Dec 28 / Dec 18):
     # Phenom sites keep the true posting day in "postedDate", others show the application system's "Posted 17 Days Ago" once on the page. The older one counts.
     rel = {m.group(0).lower() for m in re.finditer(r"(?i)\bposted\s*:?\s*(?:on\s*)?(?:today|yesterday|\d+\+?\s*(?:hour|day|week|month)s?\s+ago)", tx)}
@@ -170,10 +173,12 @@ def site(h):
             L = [html.unescape(x) for x in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</loc>", b)]
             if "<sitemapindex" in b[:3000]: J = [x for x in L if re.search(r"job", x, re.I)] or L; todo += [x for x in J if x not in done]; continue
             for x in L: urls[x] = 1
+            if AGAIN: LM.update((html.unescape(a.strip()), when(c)) for a, c in re.findall(r"(?s)<url>\s*<loc>([^<]+)</loc>(?:(?!</url>).)*?<lastmod>([^<]+)</lastmod>", b))
         L = []; NT = []; st["map"] = len(urls)
         for u in urls:
             f = FEED.get(h, {}).get(u); k = (f[0], f[1], True) if f else parts(u)
             st["jobs"] += bool(k)   # 2026-12-29: a site with a map but 0 job pages is a silent gap (its list is loaded another way)
+            if AGAIN and k and u not in raw and PHENOM.match(u) and 0 < seen.get(u, 0) < CUT and (LM.get(u) or 9e9) >= CUT: seen.pop(u); st["again"] = st.get("again", 0) + 1
             if not k or u in raw or (u in seen and seen[u] < CUT) or (u in seen and seen[u] == 0): continue
             t, pl, us = k
             if t == "?":                                                                                                              # the address carries no title: opened only where the site has few such jobs
@@ -202,6 +207,8 @@ def site(h):
     except Exception as e: why = f"error {type(e).__name__}: {str(e)[:80]}"
     OPEN.pop(h, None); save(); return h, st, why
 OPEN = {}; BLIND = []
+# 2027-01-01: SITES_PH_AGAIN=1 opens once more the Phenom pages dated before the window although their map says they changed in it (their date came from the page template)
+AGAIN = bool(os.environ.get("SITES_PH_AGAIN")); LM = {}; PHENOM = re.compile(r"^https?://[^/]+/(?:[a-z]{2}|global|[a-z]{2}-[a-z]{2})/[a-z]{2}/job/[^/]+/[^/]+", re.I)
 HP = f"{OUTD}/sites_hosts_read.json"; HREAD = json.load(open(HP)) if os.path.exists(HP) else {}; HNEW = {}   # host -> [start of its last complete read, mode]
 def beat():
     while True: time.sleep(60); print(f"  ... {time.strftime('%H:%M:%SZ', time.gmtime())} {len(raw)} postings kept | reading: " + ", ".join(f"{h} {a}/{b}" for h, (a, b) in sorted(OPEN.items(), key=lambda t: -t[1][1])[:9]), flush=True); save()
