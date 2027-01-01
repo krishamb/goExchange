@@ -3,7 +3,7 @@
 Greenhouse's public board service gives readers without an employer key one shared allowance ("Rate limit exceeded"); it is used up by others too. 22 rounds measured from Dec 28 to 30: a round got 0 to 132 boards
 and the wait before it made no difference (3 boards after five hours, 132 after one hour). So: one request every GH_GAP seconds (6; the first loop used 12), stop at the first refusal, wait 5 minutes, then 10, 20, 40, 60 as long as a round
 gets fewer than 5 boards; back to 5 minutes once a round got 5 or more. Never with an employer key, never through the board pages, embeds or site maps instead.
-GH_POOL=<json list of [board, name]>: read boards outside boards.json instead, each at most once a week (a directory's leads whose titles did not fit weeks ago).
+GH_POOL=<json list of [board, name]>: read boards outside boards.json instead, each at most once a week (a directory's leads whose titles did not fit weeks ago); GH_POOL_DAYS=<days> reads them more often, the longest unread first.
 Before every round the boards are ranked (private gh_when.py + gh_rank.py: chance of a fit x hours since the last read; companies at the application limit are left out).
 A Greenhouse application goes first: don't start this while the bot is sending one that was refused by the same limit."""
 import json, os, subprocess, sys, time
@@ -23,7 +23,7 @@ for c in "abcdefghijklmnopqrstuvwxyz":
     if time.time() > END - 90: break
     sh([sys.executable, SC + "/tools/gh_when.py"]); tag = pre + c; t0 = time.time(); bf = {}
     if POOL:
-        at = json.load(open(OUTD + "/gh_read_at.json")); P = [x[0] for x in json.load(open(POOL)) if t0 - at.get(x[0].lower(), 0) > 6.5 * 86400][:int(N)]; L = ",".join(P); r = f"pool {os.path.basename(POOL)}: {len(P)} boards for this round"
+        at = json.load(open(OUTD + "/gh_read_at.json")); P = sorted((x[0] for x in json.load(open(POOL)) if t0 - at.get(x[0].lower(), 0) > float(os.environ.get("GH_POOL_DAYS") or 6.5) * 86400), key=lambda b: at.get(b.lower(), 0))[:int(N)]; L = ",".join(P); r = f"pool {os.path.basename(POOL)}: {len(P)} boards for this round"
         if not P: print("pool finished"); break
         json.dump({"greenhouse": P}, open(OUTD + "/gh_pool_boards.json", "w")); bf = {"HARVEST_BOARDS": OUTD + "/gh_pool_boards.json"}
     else: r = sh([sys.executable, SC + "/tools/gh_rank.py", N]); L = open(SC + "/gh_first.txt").read().strip()
