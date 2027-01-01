@@ -48,7 +48,7 @@ import gates as g
 src = open("harvest.py").read(); NS = {"re": re, "html": html}
 for k in ("ENG", "LEVEL", "NO", "JUNIOR", "BAY", "NONUS"): exec(re.search(rf"^{k} = re\.compile\(.*$", src, re.M).group(0), NS)
 W = [x for x in A.values() if x["age"] <= days]; K = [x for x in W if NS["ENG"].search(x["title"]) and not NS["NO"].search(x["title"]) and not NS["JUNIOR"].search(x["title"])]
-OK = re.compile(r"san francisco|bay area|palo alto|mountain view|san jose|santa clara|sunnyvale|redwood|san mateo|menlo|cupertino|fremont|oakland|berkeley|south san|burlingame|foster city|new york|nyc|remote|united states|\busa?\b|anywhere", re.I)
+OK = re.compile(r"san francisco|bay area|palo alto|mountain view|san jose|santa clara|sunnyvale|redwood|san mateo|menlo|cupertino|fremont|oakland|berkeley|south san|burlingame|foster city|san (?:bruno|carlos|ramon|leandro|rafael)|emeryville|pleasanton|milpitas|los (?:altos|gatos)|campbell|walnut creek|alameda|belmont|brisbane|daly city|millbrae|stanford|hayward|livermore|new york|nyc|\bny\b|brooklyn|manhattan|queens|long island city|jersey|remote|united states|\busa?\b|anywhere", re.I)
 K = [x for x in K if OK.search(x["loc"]) or not x["loc"]]
 RO = {k.split("?")[0].rstrip("/") for k in json.load(open("reviewed_out.json"))}; LS = {(g.key(x.get("company") or ""), g.norm(x.get("title") or "")) for x in json.load(open("rows.json"))}
 N, C = [], collections.Counter()
