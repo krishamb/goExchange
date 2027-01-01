@@ -3215,3 +3215,11 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-01 ~14:30Z **Large employers that hire through Workday: does their own site list the openings?** 241 checked from their public home pages (`$SC/probe/wdemp/`): 182 show a careers link, 169 were new to the sources; robots files and terms read before any careers
   page was opened (38 forbid automated reading: terms_no.json). Of the 109 opened once in a browser, 90 send visitors straight to Workday and list nothing themselves; three could be added (careers.bose.com, jobs.onemainfinancial.com, careers.nike.com).
   So their new roles can only be seen through the open job indexes, e-mail alerts or a single look-up: don't repeat this search. **In the January surge (from Jan 4) run the index search deeper: OI_PAGES=4, 2 days, both title sets, morning and evening.**
+- 2027-01-01 15:15Z OLDER OPENINGS (count only; the 7-day rule stays until the applicant says otherwise): `harvest.py <tag> 31 all` with HARVEST_FROM on a
+  saved hourly raw file, plus a raw file made from own_index.json for the systems without saved texts, then everything already applied to, listed or judged
+  is taken out. Result for Dec 1-24: 208 titles pass the filters, about 25 really fit after reading the texts (most at companies whose boards were only added
+  on Dec 28-31). December's own unsent rows were counted as well: most Oracle roles stopped only at the typed-name signature and 41 of 46 are still open;
+  most Workday roles stopped at a lost password or at a question that only the applicant can answer. Shortlist: private file, ready for a yes.
+- 2027-01-01 15:15Z ADS THAT EXIST ONLY ON ZIPRECRUITER: look for the employer's own site before naming them. Three leadership ads of this week (two CTO, one
+  Head of Product) had no matching opening on the employers' own sites (one site says "no job openings", one job link is broken, one lists no jobs):
+  not passed on. An employer's careers page that links its roles to LinkedIn can be dated by the LinkedIn job number (numbers around 4,500,000,000 = Dec 8-14, 2026).
