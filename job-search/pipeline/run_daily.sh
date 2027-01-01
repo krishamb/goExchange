@@ -35,6 +35,7 @@ run gem  GEM_GAP=1.2 python3 gem.py $T 7 &
 run ts   TS_GAP=1.2 python3 topstartups.py $T 7 &
 run ld   python3 boards_ld.py $T 7 &
 run de   python3 desites.py $T 7 &
+run db   python3 dbjobs.py $T 7 &      # Deutsche Bank's own job search (Director / Managing Director titles only)
 run e8   E8_GAP=9 python3 e8map.py $T 7 &
 run own  python3 owntitles.py $T 6 &
 run re   python3 remexec.py $T 7 &
@@ -61,7 +62,7 @@ for x in rfj faj tgf iso; do   # aggregators: screened offline with the usual ti
 done
 for f in $H/d_*_$T.log; do echo "== $(basename $f .log): $(grep -v '^  ' $f | tail -2 | tr '\n' ' ' | cut -c1-300)"; done
 for f in $H/d_*_$T.log; do l=$(tail -n 1 $f); case "$l" in "exit 0") ;; exit*) echo "FAILED lane $(basename $f .log): $l | $(grep -E 'Error|error' $f | tail -1 | cut -c1-160)";; esac; done   # 2026-12-30: the remote-executive lane had crashed twice unnoticed
-F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T e8m_$T mc_$T ni_$T rfjs$T fajs$T tgfs$T isos$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
+F=""; for f in djs_$T jts_$T wks_$T cc_paylocity_p$T cc_bamboohr_b$T cc_jobscore_j$T orc_cc$T jazz_$T jbs_bd$T ap_$T cc_adp_a$T srs_$T gem_$T ld_$T de_$T db_$T e8m_$T mc_$T ni_$T rfjs$T fajs$T tgfs$T isos$T; do [ -s $H/$f.json ] && F="$F $H/$f.json"; done
 [ -n "$F" ] && python3 newkept.py $F 2>&1 | cut -c1-300
 python3 softnew.py $H/*_${T}_soft.json $H/*${T}_soft.json 2>/dev/null | cut -c1-300   # titles dropped only for a soft word: look at them by hand
 [ -s $H/sites_${T}_raw.json ] && bash ../tools/sites_screen.sh $T sites$T 2>&1 | cut -c1-300   # career sites: places and dates corrected first

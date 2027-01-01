@@ -3245,3 +3245,8 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   kaiserpermanentejobs; to eightfold_sites.json: Kraft Heinz, Millennium, Dexcom; new small reader dbjobs.py (Deutsche Bank's public job search, leadership titles only). About 85 of
   them list their openings only on Workday. Closed by their terms: Invitation Homes, Insmed, Jabil, Cox, Sentry, Symbotic, Travelers. careers.travelers.com: its job map was fetched once in the
   same command as the terms check, before I had read that the terms forbid it; nothing was kept. Check and first fetch stay in SEPARATE commands.
+- 2027-01-01 20:46Z SITES.PY READS NEW PHENOM PAGES PROPERLY NOW: on a job's first days these pages have no data block, so the title came from the first heading ("Overview", "Job
+  Description Summary"), the text was only the hidden sentence "the job ... has been filled", and only the first place was kept. Title, text and all places now come from the page's own
+  job data ("jobDetail"). 124 sites re-read: 216 postings of the week, no new fit. Test with saved pages: $SC/oneoff/page_test.py. run_daily.sh has the lane db (Deutsche Bank).
+- 2027-01-01 20:46Z MORE INDEX TITLES: a third set of 60 titles (directors of software development / enterprise architecture / integration / automation, VP wordings, AI transformation / governance /
+  strategy, staff titles) was searched once through the open job indexes (OI_PHR): 25 fresh postings known already, 14 unknown, none fits. Worth one run a week, not daily.

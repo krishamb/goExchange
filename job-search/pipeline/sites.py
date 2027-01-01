@@ -47,6 +47,9 @@ def when(s):
             try: return datetime.datetime.strptime(t, f).replace(tzinfo=datetime.timezone.utc).timestamp()
             except ValueError: pass
     m = re.match(r"(\d{4})-(\d{1,2})-(\d{1,2})", s); return datetime.datetime(*map(int, m.groups()), tzinfo=datetime.timezone.utc).timestamp() if m else 0
+def unjson(s):
+    try: return json.loads('"' + s + '"') if s else ""
+    except ValueError: return ""
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(re.sub(r"(?s)<(script|style).*?</\1>", " ", s or ""))))).strip()
 ST2 = "A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY]"
 ST4 = "Alab|Alas|Ariz|Arka|Cali|Colo|Conn|Dela|Dist|Flor|Geor|Hawa|Idah|Illi|Indi|Iowa|Kans|Kent|Loui|Mary|Mass|Mich|Minn|Miss|Mont|Nebr|Neva|Nort|Ohio|Okla|Oreg|Penn|Rhod|Sout|Tenn|Texa|Utah|Verm|Virg|Wash|West|Wisc|Wyom"
@@ -123,8 +126,9 @@ def page(u, b, h):
     if not locs: locs = [x for x in (mt("streetAddress"), mt("address"), (re.search(r'(?s)class="jobGeoLocation"[^>]*>(.*?)<', b) or [0, ""])[1].strip()) if x][:3]
     # 2027-01-01: "datePublished" can be the day of the PAGE TEMPLATE (Phenom sites without a job-data block): every job posted after it got that day and was thrown out
     # as old (a director role of Dec 31 was read as Oct 5). Phenom's own "postedDate" / "dateCreated" of the job comes first now.
-    _pj = b[max(0, b.find('"jobDetail"')):] if '"jobDetail"' in b else ""; _ph = when((re.search(r'"(?:postedDate|dateCreated)"\s*:\s*"(20\d\d-\d\d-\d\d)', _pj) or [0, ""])[1])
-    ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or _ph or (0 if "phApp" in b else when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1])); jd = strip(j.get("description") or "") or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
+    _pj = b[max(0, b.find('"jobDetail"')):] if '"jobDetail"' in b else ""; _js = lambda k: unjson((re.search(r'"%s"\s*:\s*"((?:[^"\\]|\\.)*)"' % k, _pj) or [0, ""])[1])   # the job's own title and text (2027-01-01: new Phenom pages have no data block; h1 was "Overview", the text only "has been filled")
+    _ph = when((re.search(r'"(?:postedDate|dateCreated)"\s*:\s*"(20\d\d-\d\d-\d\d)', _pj) or [0, ""])[1])
+    ts = when(j.get("datePosted") or mt("datePosted")) or ago(tx) or _ph or (0 if "phApp" in b else when((re.search(r'"datePublished"\s*:\s*"(20\d\d-\d\d-\d\d)', b) or [0, ""])[1])); jd = strip(j.get("description") or "") or strip(_js("description")) or strip((re.search(r'(?s)itemprop="description"[^>]*>(.*)', b) or [0, ""])[1])[:16000] or tx[:16000]
     # the date field is often only the last refresh (2026-12-28: AutoNation Dec 21 / really Dec 11, Bread Financial Dec 25 / Dec 15, Mimecast Dec 28 / 17 days ago, NBA Dec 28 / Dec 18):
     # Phenom sites keep the true posting day in "postedDate", others show the application system's "Posted 17 Days Ago" once on the page. The older one counts.
     rel = {m.group(0).lower() for m in re.finditer(r"(?i)\bposted\s*:?\s*(?:on\s*)?(?:today|yesterday|\d+\+?\s*(?:hour|day|week|month)s?\s+ago)", tx)}
@@ -137,10 +141,13 @@ def page(u, b, h):
         if not ts:   # BMC (Avature): "Date Published 21-Dec-2026"
             m = re.search(r"(?i)\bdate (?:published|posted|opened)\W{0,3}(\d{1,2})[- ]([a-z]{3})[a-z]*[- ,]+(20\d\d)", tx)
             if m: ts = when(f"{m.group(3)}-{'janfebmaraprmayjunjulaugsepoctnovdec'.index(m.group(2).lower()) // 3 + 1:02d}-{int(m.group(1)):02d}") if m.group(2).lower() in "jan feb mar apr may jun jul aug sep oct nov dec".split() else 0
+    if '"multi_location"' in _pj:   # Phenom: every place of the job (2027-01-01; the page's data block may name only the first, a brand-new job has no block at all)
+        _a = _pj[_pj.find('"multi_location"'):][:12000]; _a = _a[_a.find("["):]; _a = _a[:(_a.find("}]") + 2) if _a[1:2] == "{" else (_a.find("]") + 1)]
+        locs = list(dict.fromkeys([l for l in locs if l] + (re.findall(r'"location"\s*:\s*"([^"]{3,90})"', _a) or re.findall(r'"([^"]{3,90})"', _a))))[:12]
     if not [l for l in locs if l]:
         m = re.search(r"([A-Z][A-Za-z.' -]{2,38}, (?:" + STATES + r"))\s+Job ID", tx) or re.search(r"<title>[^<|]*?,\s*([^,<|]{2,40},\s*(?:United States of America|United States|USA))\s*[|<]", b)
         if m: locs = [re.sub(r"\s+", " ", m.group(1)).strip()]
-    title = html.unescape(str(j.get("title") or "")) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
+    title = html.unescape(str(j.get("title") or "")) or strip(unjson((re.search(r'"title"\s*:\s*"((?:[^"\\]|\\.)*)"\s*,\s*"jobSeqNo"', _pj) or [0, ""])[1])) or strip((re.search(r'(?s)itemprop="title"[^>]*>(.*?)<', b) or [0, ""])[1]) or strip((re.search(r"(?s)<h1[^>]*>(.*?)</h1>", b) or [0, ""])[1])
     ap = next((html.unescape(x) for x in re.findall(r'(?:href="|"applyUrl"\s*:\s*"|data-apply-url=")(https?:[^"]+)"', b) if re.search(r"myworkdayjobs|oraclecloud|icims|smartrecruiters|greenhouse|lever\.co|ashbyhq|avature|brassring|taleo", x)), u).replace("\\/", "/").replace("\\u002F", "/")
     bs = j.get("baseSalary") or {}; v = bs.get("value") if isinstance(bs, dict) else {}; pay = f"${float(v['minValue']):,.0f} - ${float(v['maxValue']):,.0f}" if isinstance(v, dict) and str(v.get("minValue") or "").replace(".", "").isdigit() and str(v.get("maxValue") or "").replace(".", "").isdigit() else ""
     org = (j.get("hiringOrganization") or {}); org = org.get("name") if isinstance(org, dict) else org; et = j.get("employmentType"); et = " ".join(et) if isinstance(et, list) else str(et or "")
