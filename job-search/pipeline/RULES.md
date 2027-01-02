@@ -3287,3 +3287,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
 - 2027-01-02 04:30Z (me): **An employer that writes "all roles at <company> require you to be onsite ... 5 days per week" in any posting means every opening.** One of its postings left the sentence out and had been
   on last night's one-click page; it is off now (applicant 2026-12-22: no five office days). harvest.py collects such employers per sweep (ALL5, ALL5_B) and treats all their on-site roles as five-day roles.
   Before sending a one-click page: `python3 -I allroles5.py <queue.json>` reads the other postings of every company on it (the second tries do not pass through harvest.py) and prints company-wide five-day sentences.
+- 2027-01-02 05:36Z (me): Google job-alert mails (notify-noreply@google.com) cost ~9K tokens when opened in full (the HTML comes along): read the subject and snippet, open one only when the alert's subject fits.
