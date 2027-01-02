@@ -84631,5 +84631,20 @@
   "location": "Mountain View, CA",
   "workplace": "hybrid, 3 days",
   "pay": "$188,000 - $304,200"
+ },
+ {
+  "route": "apply_myself",
+  "ats": "workday",
+  "company": "Prudential Financial",
+  "title": "Director, Technical Delivery & Transformation",
+  "url": "https://pru.wd5.myworkdayjobs.com/Careers?q=Director%2C%20Technical%20Delivery%20%26%20Transformation",
+  "apply_url": "https://pru.wd5.myworkdayjobs.com/Careers?q=Director%2C%20Technical%20Delivery%20%26%20Transformation",
+  "note": "Posted 2027-01-01 (wallstreetcareers.com; the employer's own day is not checked, its Workday site refused two look-ups at 00:58Z and 01:59Z on 2027-01-02); remote in the US, team in Newark, NJ; $147,100 - $220,700. Group insurance claims technology: production operations, reliability, moving DB2 and .NET systems to AWS, AI-enabled operations. 12+ years in engineering or technology operations leadership asked. No earlier application, no account mail found.",
+  "id": "8e9559d1a493",
+  "added": "2027-01-02T01:59:55Z",
+  "posted": "2027-01-01",
+  "location": "Remote US (Newark, NJ)",
+  "workplace": "remote",
+  "pay": "$147,100 - $220,700"
  }
 ]
