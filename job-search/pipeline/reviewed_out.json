@@ -21558,5 +21558,23 @@
   "title": "Senior Manager, AI Pricing",
   "why": "re-dated, on the lists in mid-December",
   "at": "2027-01-02T04:48:33Z"
+ },
+ "https://jobs.ashbyhq.com/lucidcomputing/2ca2fd07-cb94-49aa-bb4e-186f724c8ce4": {
+  "company": "Lucid Computing",
+  "title": "Member of Technical Staff, ML Performance Engineer",
+  "why": "GPU kernel work (CUDA, Triton) is the core; only one slot left at this company, used for the platform role",
+  "at": "2027-01-02T08:10:30Z"
+ },
+ "https://jobs.ashbyhq.com/lucidcomputing/0c1b5938-a9cb-4184-86fd-2e5dd52d960e": {
+  "company": "Lucid Computing",
+  "title": "Head of Solutions",
+  "why": "regular trips to Europe, team sits in Europe, hardware-security research lead; one slot left at this company, used for the platform role",
+  "at": "2027-01-02T08:10:30Z"
+ },
+ "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4588": {
+  "company": "Akamai",
+  "title": "Senior Software Engineer - Linux Performance",
+  "why": "kernel and virtualization engineering",
+  "at": "2027-01-02T08:10:30Z"
  }
 }
