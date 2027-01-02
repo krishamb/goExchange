@@ -47,7 +47,7 @@ run sf   python3 searchfirms.py &     # executive-search firms' public lists
 run fw   python3 findweb3.py $T 7 &      # findweb3.com: crypto roles, nine list pages
 run mj_d MCP_GAP=2 python3 mcpjobs.py dice $T 3 &    # Dice's and ZipRecruiter's official search for AI assistants (mcpjobs.py): the last three days are enough every day; then mjmatch.py
 run mj_z MCP_GAP=2 python3 mcpjobs.py zip $T 3 &
-run oi OI_PAGES=2 python3 openidx.py $T 3 &    # eight open job indexes with an interface for AI assistants (openidx.py): they also show Workday, SmartRecruiters, ADP … roles
+{ run oi OI_PAGES=4 python3 openidx.py $T 3; run oi_b OI_MORE=1 OI_PAGES=4 python3 openidx.py ${T}m 3; } &    # both title sets, four pages each (2027-01-02: two pages had missed a fitting role); eight open job indexes with an interface for AI assistants (openidx.py): they also show Workday, SmartRecruiters, ADP … roles
 run ni   python3 niche.py $T 7 &         # hashtagweb3.com (crypto / fintech, open to agents) and Health Tech Nerds' Slack jobs: one file each
 run aij  python3 aijobsai.py $T &        # aijobs.ai: names of hiring AI companies (leads without employer links)
 run adpmy python3 adpmy.py $T 7 &        # employers' own career sites on ADP My Jobs (about 25 minutes, in a browser; the bot can apply there by itself)
@@ -71,7 +71,7 @@ grep '^  + ' $H/d_re_$T.log 2>/dev/null | cut -c1-230   # remote executive roles
 grep -hE 'NEW |^soft [0-9-]' $H/d_th_$T.log 2>/dev/null | cut -c1-260   # TOPHEADS: look up the employer's own posting first
 grep -h '^  + ' $H/d_fw_$T.log $H/d_aij_$T.log $H/d_adpmy_$T.log 2>/dev/null | cut -c1-260   # new roles from findweb3.com, aijobs.ai and ADP My Jobs
 timeout 300 python3 repost.py 4 2>/dev/null | grep -E '^(KEPT|soft) ' | cut -c1-260   # never-sent roles from our lists that were posted anew this week under another link
-if ls $H/mj_dice_$T.json $H/mj_zip_$T.json $H/oi_$T.json 2>/dev/null | grep -q .; then python3 mjmatch.py index; python3 mjmatch.py $H/mj_dice_$T.json $H/mj_zip_$T.json $H/oi_$T.json 2>&1 | cut -c1-300; fi   # settle the true first day at the employer before listing or applying
+if ls $H/mj_dice_$T.json $H/mj_zip_$T.json $H/oi_$T.json $H/oi_${T}m.json 2>/dev/null | grep -q .; then python3 mjmatch.py index; python3 mjmatch.py $H/mj_dice_$T.json $H/mj_zip_$T.json $H/oi_$T.json $H/oi_${T}m.json 2>&1 | cut -c1-300; fi   # settle the true first day at the employer before listing or applying
 grep -h '^  slack |' $H/d_ni_$T.log 2>/dev/null | cut -c1-260   # roles posted only in the Health Tech Nerds Slack: the applicant would have to answer there
 grep -hE '^(CLOSED|CHANGED)' $H/d_rw_$T.log 2>/dev/null | cut -c1-260   # sources whose robots.txt changed
 grep -h 'NEW ' $H/d_av_$T.log $H/d_sf_$T.log 2>/dev/null | cut -c1-260   # read the posting: place, pay, first day
