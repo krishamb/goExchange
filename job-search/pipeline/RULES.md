@@ -3281,4 +3281,4 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   with/for <employer> as a full-time / part-time employee, intern, vendor, contractor ...?" is a former-employer question: No, except for the employers on the resume. Filler 2027.01.01.6 has both.
 - 2027-01-02 02:50Z (me): **A generic title hides new openings at large employers:** the gate "same role already queued / listed" drops "Principal Software Engineer", "Senior Software Engineer" and the like when
   an older row with that title exists, whatever the team. `python3 repost.py 7` lists them; it now leaves out job boards that re-date postings. Read its KEPT lines at every check-in and look at each address
-  that is not in rows.json. Greenhouse's school list has no University of Madras ("Other" is right).
+  that is not in rows.json. (02:55Z: it compares similar titles now, as the gate does, and also shows titles applied to before at companies under the limit; 7 days of saved postings read: nothing else was hidden.) Greenhouse's school list has no University of Madras ("Other" is right).
