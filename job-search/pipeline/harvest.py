@@ -490,6 +490,9 @@ def place_from_text(j):
         if BAY_SURE.search(s_) or (BAY.search(s_) and re.search(r"\bCA\b|California", s_)) or PLACE_OK.search(s_): return s_[:80]
     if re.search(r"(?i)\bremote\b\s*[(,–-]?\s*\(?(?:us|u\.s\.|usa|united states)\b(?: only)?", x[:600]): return "Remote - US"
     return ""
+# 2027-01-02: an employer that writes "all roles at <company> require you to be onsite in San Francisco 5 days per week" means every opening; one of its postings left the sentence out and got on the one-click page
+ALL5 = re.compile(r"(?i)\ball (?:of our |our )?(?:open )?(?:roles|positions|jobs)\b(?: (?:at|with) [^.!?•]{2,40}?)? (?:require|are|must be)\b[^.!?•]{0,70}(?:on-?site|in[- ]office|in[- ]person|in the office)[^.!?•]{0,60}\b(?:5|five) (?:full )?days?\b")
+ALL5_B = {(j["ats"], j["board"]) for j in jobs if re.search(r"(?i)all (?:of our |our )?(?:open )?(?:roles|positions|jobs)", j.get("jd") or "") and ALL5.search(re.sub(r"\s+", " ", txt(j.get("jd") or "")))}
 keep, seen = [], set()
 for j in jobs:
     if not j["ts"] or j["ts"] < (min(CUT, CUT_DAY) if j["ts"] % 86400 == 0 or os.environ.get("HARVEST_FROM") else CUT): W("older than window"); continue   # HARVEST_FROM: other sites' dates, day by day
@@ -528,7 +531,7 @@ for j in jobs:
         _wp = "hybrid"   # applicant 2026-12-16 ~11:50 PM PT: "If a Leadership Role is in NY, it is okay" - New York leadership roles count on-site too (HARVEST_NY_ONSITE=1 extends it to every title)
     ok, lw = loc_ok(j["locs"], j["remote"], _wp)
     if not ok: W("location: " + lw); continue
-    if not re.search(r"remote", lw) and STRICT5.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or ""))))):
+    if not re.search(r"remote", lw) and ((j["ats"], j["board"]) in ALL5_B or STRICT5.search(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(j.get("jd") or "")))))):
         W("location: on site 5 days a week (NY / NJ / Bay Area)"); continue
     _r23 = g.onsite_out(t, " / ".join(j["locs"] or []), j["wp"] or "", txt(j.get("jd") or ""), pay_max(j["pay"]))   # applicant 2026-12-23: NJ on-site out; NY/NJ fully on-site needs $400K+; strictly on-site executive roles out
     if _r23: W("location: " + _r23); continue
