@@ -3276,3 +3276,9 @@ the cover letter PDF, answers.json, wf_creds.json (email-code reader / Workday s
   page shows the new number and a day inside the window, nothing applied for that role, room under the company limit. Say on the card that an earlier opening with this title was listed. A new DATE on
   the same number (4dayweek, RemoShift, Himalayas, Phenom maps, Ashby boards that re-publish everything, EliseAI on January 1) is still not a new opening. Microsoft's careers site lets people in only
   with a Microsoft, LinkedIn, Google or Facebook sign-in: Apply Myself. `never_hosts.py <address>` now also prints NOSWEEP for sites whose terms forbid automated reading (terms_no.json).
+- 2027-01-02 02:50Z (me): **Employment block on forms (Greenhouse and alike): Hyperion AI, January 2023 to June 2026, box "Current role" / "I currently work here" stays empty.** Until now the bot chose
+  September as the end month and ticked the box (only the first real form with such a block since the new machine showed it; none of the 18 earlier saved reports contains one). "Have you ever worked
+  with/for <employer> as a full-time / part-time employee, intern, vendor, contractor ...?" is a former-employer question: No, except for the employers on the resume. Filler 2027.01.01.6 has both.
+- 2027-01-02 02:50Z (me): **A generic title hides new openings at large employers:** the gate "same role already queued / listed" drops "Principal Software Engineer", "Senior Software Engineer" and the like when
+  an older row with that title exists, whatever the team. `python3 repost.py 7` lists them; it now leaves out job boards that re-date postings. Read its KEPT lines at every check-in and look at each address
+  that is not in rows.json. Greenhouse's school list has no University of Madras ("Other" is right).

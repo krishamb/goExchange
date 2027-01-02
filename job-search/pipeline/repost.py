@@ -11,7 +11,7 @@ norm = lambda t: re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip(); num = la
 for x in rows:
     if x.get("title"): idx[(g.key(x.get("company") or ""), norm(x["title"]))].append(x)
 have = {num(u) for x in rows for u in (x.get("url"), x.get("apply_url")) if u}; rv = json.load(open("reviewed_out.json")); seen = set(); pick = {}; kc = {}
-AGG = re.compile(r"jobgether|himalayas|remotefirst|fastaijobs|tangerine|kariaa|web3\.career|teal|builtin|linkedin|indeed|themuse|dice\.com|remoterocketship|adzuna|jobicy|weworkremotely|workingnomads|getro|topstartups|aijobs|datahub|productjobs|dailyremote")
+AGG = re.compile(r"jobgether|himalayas|remotefirst|fastaijobs|tangerine|kariaa|web3\.career|teal|builtin|linkedin|indeed|themuse|dice\.com|remoterocketship|adzuna|jobicy|weworkremotely|workingnomads|getro|topstartups|aijobs|datahub|productjobs|dailyremote|remoshift|4dayweek|startup\.jobs|ziprecruiter|sixfigurework|destava|newopenjob|resumebooster|rezifi|topheads|remoteexecutivejobs|wallstreetcareers|startupjobs\.nyc|ladders|findweb3")   # re-dated lists: no new number there
 for f in sorted(glob.glob(SC + "*raw*.json"), key=os.path.getmtime, reverse=True):
     if time.time() - os.path.getmtime(f) > DAYS * 86400: continue
     try: d = json.load(open(f))
