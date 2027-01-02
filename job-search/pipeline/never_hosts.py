@@ -100,4 +100,4 @@ def closed(url):
     return ""
 if __name__ == "__main__":
     for a in sys.argv[1:]:
-        w = never(a) or (closed(a) if urlsplit(a if "//" in a else "//" + a).path not in ("", "/") else ""); print("NEVER " if w else "ok    ", a, w)
+        w = never(a) or (closed(a) if urlsplit(a if "//" in a else "//" + a).path not in ("", "/") else ""); t = "" if w else swept(urlsplit(a if "//" in a else "//" + a).netloc); print("NEVER " if w else "NOSWEEP" if t else "ok    ", a, w or (t and t + ": no sweeps, only one posting opened to read it or apply"))

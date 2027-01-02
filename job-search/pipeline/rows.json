@@ -84616,5 +84616,20 @@
   "id": "79b89a8242d3",
   "added": "2027-01-02T00:08:17Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "microsoft careers (eightfold)",
+  "company": "Microsoft",
+  "title": "Principal Forward Deployed Engineer",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557139025",
+  "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557139025",
+  "note": "Posted 2026-12-28 (Microsoft's own page, job 200071401, a new opening; an older one with the same title was 200070588 of 2026-12-09); Mountain View, CA (also Hillsboro, Redmond); 3 days a week in the office; travel under 25%; $188,000 - $304,200 in the Bay Area. Sign-in only with a Microsoft, LinkedIn, Google or Facebook account, no guest form and no email code (checked 2027-01-02).",
+  "id": "964cbc6b73ee",
+  "added": "2027-01-02T01:35:17Z",
+  "posted": "2026-12-28",
+  "location": "Mountain View, CA",
+  "workplace": "hybrid, 3 days",
+  "pay": "$188,000 - $304,200"
  }
 ]

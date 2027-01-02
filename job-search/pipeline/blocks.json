@@ -6,13 +6,13 @@
   "at_ts": 1798511703.6546426
  },
  "jobicy.com_last": {
-  "at_ts": 1798841343.0333345
+  "at_ts": 1798852471.979255
  },
  "myworkdayjobs.com": {
-  "until": 1798814743.5009105,
+  "until": 1798855139.9464364,
   "code": 429,
-  "at": "2027-01-01T13:45:43Z",
-  "note": "single posting request"
+  "at": "2027-01-02T00:58:59Z",
+  "note": "single look-up"
  },
  "www.linkedin.com": {
   "until": 1798451176.9906292,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798849195.134104,
+  "until": 1798852726.1341376,
   "code": 429,
-  "at": "2027-01-02T00:14:46Z",
+  "at": "2027-01-02T01:13:44Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 04432df2ee9cb19307fe00809ad686a8.cloudfront.net (CloudFront)",
+   "via": "1.1 d9c6aeb0a1d9add180b9aa704da07f56.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 124 boards this round, next try after 5 min"
+  "note": "gh_loop.py: 30 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5948,5 +5948,11 @@
   "code": 406,
   "at": "2027-01-02T00:17:48Z",
   "note": "sites.py"
+ },
+ "aikidosecurity.recruitee.com": {
+  "until": 1798853507.6226685,
+  "code": 503,
+  "at": "2027-01-02T00:31:47Z",
+  "note": "ttrec.py: refused, one-hour pause"
  }
 }
