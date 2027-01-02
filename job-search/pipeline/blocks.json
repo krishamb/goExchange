@@ -39,9 +39,9 @@
   ]
  },
  "himalayas.app": {
-  "until": 1798848341.8006687,
-  "code": 403,
-  "at": "2027-01-01T23:05:41Z"
+  "until": 1798851617.0428052,
+  "why": "429 on one search request 2027-01-02; an hour's pause",
+  "set": "2027-01-02T00:00:17Z"
  },
  "jobs.ycventures.com": {
   "until": 1796042687.8380244,
@@ -65,16 +65,16 @@
   "cleared": "2026-12-14T20:27Z applicant: do not pause anything"
  },
  "boards-api.greenhouse.io": {
-  "until": 1798845982.8733284,
+  "until": 1798849195.134104,
   "code": 429,
-  "at": "2027-01-01T23:16:22Z",
+  "at": "2027-01-02T00:14:46Z",
   "said": {
    "server": "istio-envoy",
    "x-cache": "Error from cloudfront",
-   "via": "1.1 d9c6aeb0a1d9add180b9aa704da07f56.cloudfront.net (CloudFront)",
+   "via": "1.1 04432df2ee9cb19307fe00809ad686a8.cloudfront.net (CloudFront)",
    "page": "{\"error\":\"Rate limit exceeded. To avoid this, include a job board API key in the Authorization header.\"}"
   },
-  "note": "gh_loop.py: 4 boards this round, next try after 10 min"
+  "note": "gh_loop.py: 124 boards this round, next try after 5 min"
  },
  "www.genesys.com": {
   "until": 1796158320,
@@ -5314,9 +5314,9 @@
   "note": "sites.py"
  },
  "careers.tripadvisor.com": {
-  "until": 1798777739.18501,
+  "until": 1798852662.848566,
   "code": 429,
-  "at": "2027-01-01T03:28:59Z",
+  "at": "2027-01-02T00:17:42Z",
   "note": "sites.py"
  },
  "careers.lyten.com": {
@@ -5936,5 +5936,17 @@
   "code": 403,
   "at": "2027-01-01T19:49:19Z",
   "note": "home page or robots file look-up for a careers link"
+ },
+ "jobs.lenovo.com": {
+  "until": 1798852657.9150436,
+  "code": 406,
+  "at": "2027-01-02T00:17:37Z",
+  "note": "sites.py"
+ },
+ "careers.lululemon.com": {
+  "until": 1798852668.1998446,
+  "code": 406,
+  "at": "2027-01-02T00:17:48Z",
+  "note": "sites.py"
  }
 }

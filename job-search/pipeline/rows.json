@@ -84568,5 +84568,53 @@
   "id": "4460be2a84cc",
   "added": "2027-01-01T19:12:14Z",
   "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "rippling",
+  "company": "Sparq",
+  "title": "Principal AI Solution Architect",
+  "url": "https://ats.rippling.com/sparq/jobs",
+  "apply_url": "https://ats.rippling.com/sparq/jobs",
+  "note": "Posted 2026-12-30 (rippling); remote, Remote, anywhere in the US; pay not stated. Posted 2026-12-30 (ZipRecruiter, seen twice; also on Himalayas); Remote US; pay not stated. Architecture of agents with Claude APIs, MCP, approval gates, audit logs; product engineering consultancy with an Anthropic partnership. The employer's Rippling page is closed to the bot. Source: oi_0101d.",
+  "id": "74c6841f69c7",
+  "added": "2027-01-02T00:00:39Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "ClaimsHero",
+  "title": "Staff Software Engineer (Applied AI)",
+  "url": "https://www.ziprecruiter.com/jobs-search?search=ClaimsHero+Staff+Software+Engineer+Applied+AI&location=Remote",
+  "apply_url": "https://www.ziprecruiter.com/jobs-search?search=ClaimsHero+Staff+Software+Engineer+Applied+AI&location=Remote",
+  "note": "Posted 2026-12-31 (other); remote, Remote US; $200,000 - $290,000. Posted 2026-12-31 (ZipRecruiter's official search: 1 day old on Jan 1); Remote US; $200,000 - $290,000. The employer's own site forbids automated reading, so the full posting was not read. A second opening there: Staff Software Engineer (Product), same pay. Source: mj_zip_0101b.",
+  "id": "be362b1b5fb5",
+  "added": "2027-01-02T00:08:05Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Podqi",
+  "title": "Software Engineer",
+  "url": "https://jobs.generalcatalyst.com/companies/podqi/jobs/104281387-software-engineer",
+  "apply_url": "https://jobs.generalcatalyst.com/companies/podqi/jobs/104281387-software-engineer",
+  "note": "Posted 2026-12-29 (other); San Francisco, CA; $220,000 - $310,000. Posted 2026-12-29 (investor's job board, per web search); San Francisco; $220,000 - $310,000 plus equity. 5+ years, Python and FastAPI; AI that finds and removes product piracy. The employer's own site forbids automated reading, so the full posting was not read. Source: mj_zip_0101b.",
+  "id": "aeedd7ce8afb",
+  "added": "2027-01-02T00:08:05Z",
+  "sent": []
+ },
+ {
+  "route": "apply_myself",
+  "ats": "other",
+  "company": "Domify AI",
+  "title": "Director of Engineering",
+  "url": "https://www.ziprecruiter.com/Jobs/Domify-AI/-in-New-York,NY",
+  "apply_url": "https://www.ziprecruiter.com/Jobs/Domify-AI/-in-New-York,NY",
+  "note": "Posted 2027-01-01 (other); New York, NY; pay not stated. Posted 2027-01-01 (ZipRecruiter's official search); New York; pay not stated. AI for compliance oversight in wealth management; the employer's own site has no job page, so the full posting was not read. Source: mj_zip_0101b.",
+  "id": "79b89a8242d3",
+  "added": "2027-01-02T00:08:17Z",
+  "sent": []
  }
 ]
