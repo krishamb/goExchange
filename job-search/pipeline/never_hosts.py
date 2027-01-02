@@ -39,6 +39,7 @@ FIXED.update({"www.applicantpro.com": "robots.txt (2026-12-30): closed to Claude
 FIXED.update({h: "terms (2027-01-01): forbid automated agents / crawling" for h in ("www.kindercare.com", "kindercare.com", "careers.kindercare.com", "mappa.ai", "www.mappa.ai")} | {"www.apriori.com": "refuses (403), 2027-01-01", "apriori.com": "refuses (403), 2027-01-01"})
 FIXED.update({h: "terms (read 2027-01-01): no scraping or automatic collection" for h in ("www.remotedxb.com", "remotedxb.com")} | {h: "refuses (403), 2027-01-01" for h in ("trojan.com", "www.trojan.com", "trojan.app", "www.trojan.app")})
 FIXED.update({"micro1.ai": "candidate terms (read 2027-01-01): no crawling, scraping or automated scripts"})
+FIXED.update({"www.ziprecruiter.com": "its website refuses scripts (403); only its interface for AI assistants is open (api.ziprecruiter.com/mcp)"})   # 2027-01-02: one page was tried by a check script
 SWEEP = {"careers.hibob.com": "HiBob's terms forbid systematic collection", "jobs.jobvite.com": "Jobvite's terms forbid scraping", "app.jobvite.com": "Jobvite's terms forbid scraping", "app.dover.com": "Dover's terms forbid robots"}   # one posting, to apply to it, is fine
 try: SWEEP.update(__import__("json").load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "terms_no.json"))))   # employers' own career sites (termscheck.py): no sweeps; opening one posting to apply to it is fine
 except OSError: pass
