@@ -84681,5 +84681,16 @@
   "id": "16cef0fbcab6",
   "added": "2027-01-02T08:10:30Z",
   "sent": []
+ },
+ {
+  "route": "bot_hold",
+  "ats": "workday",
+  "company": "Alignment Health",
+  "title": "Sr. Technical Architect",
+  "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Sr-Technical-Architect_R2927",
+  "apply_url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Sr-Technical-Architect_R2927",
+  "note": "Posted 2026-12-28 (workday); Remote, Remote, anywhere in the U.S.; $149,882 - $224,823. Posted 2026-12-28 (employer's Workday page); fully remote, anywhere in the U.S.; $149,882 - $224,823. Architecture for clinical applications, data, integrations and platform: resilience and recovery, Azure, Databricks, APIs and events, AI-led engineering process; individual contributor. Source: job indexes 0102o.",
+  "id": "c85cf8486620",
+  "added": "2027-01-02T09:11:43Z"
  }
 ]

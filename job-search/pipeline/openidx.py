@@ -16,7 +16,7 @@ Rows are screened offline by harvest.py; then mjmatch.py says which ones the emp
 Output: <scratchpad>/harvest/oi_<tag>_raw.json, oi_<tag>.json (kept)."""
 import concurrent.futures as cf, datetime, html, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import never_hosts as N; OUTD = "/tmp/claude-0/-home-user-goExchange/8d20ffb7-2488-5f8f-a666-35334b9e3ba6/scratchpad/harvest/"; BLK = os.path.join(HERE, "blocks.json")
-tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; GAP = float(os.environ.get("OI_GAP") or 1.5); PAGES = int(os.environ.get("OI_PAGES") or 3)
+tag = sys.argv[1]; DAYS = float(sys.argv[2]) if len(sys.argv) > 2 else 7; GAP = float(os.environ.get("OI_GAP") or 1.5); PAGES = int(os.environ.get("OI_PAGES") or 3); START = int(os.environ.get("OI_START") or 0)   # OI_START=4 goes on where a run with OI_PAGES=4 stopped
 URL = {"oj": "https://newopenjob.com/mcp", "rz": "https://api.rezifi.com/mcp", "ds": "https://destava.com/mcp", "rb": "https://bwhdazbotpblihdxcmho.supabase.co/functions/v1/agent-mcp",
        "sf": "https://sixfigurework.com/mcp", "rs": "https://remoshift.com/mcp", "wk": "https://jobs.workable.com/mcp", "hm": "https://mcp.himalayas.app/mcp", "sj": "https://api.startup.jobs/mcp", "fd": "https://4dayweek.io/api/mcp"}
 WHICH = sys.argv[3].split(",") if len(sys.argv) > 3 else list(URL)
@@ -72,7 +72,10 @@ class Client:
 money = lambda a, b: f"${int(a):,} - ${int(b or a):,}" if a else ""
 def row(ats, c, t, u, day, loc, remote=False, wp="", pay="", jd="", own=""): return dict(ats=ats, board=ats, company=txt(c), title=txt(t), url=own or u, ts=ts(day), locs=[loc or ""] if not remote else ["Remote, " + (loc or "US")], remote=remote, wp="Remote" if remote else wp, emp="", pay=pay, jd=txt(jd)[:3000], seen_at=u)
 def oj(c, put):
-    if os.environ.get("OI_MORE") or os.environ.get("OI_PHR"): Q = [dict(query=q) for q in LEAD]
+    if os.environ.get("OI_DEEP"):   # the index's own categories and levels instead of title phrases: remote US, then the Bay Area's and New York's cities (2027-01-02: a phrase search had missed a fitting "Sr. Technical Architect")
+        LV = ("senior", "staff", "principal", "lead", "manager", "director", "executive"); RL = ("software-engineering", "ai-ml", "data", "devops", "product")
+        Q = [dict(role=r, level=l, workplace="remote", type="full-time") for r in RL for l in LV] + [dict(query=c_, role=r, level=l, type="full-time") for c_ in ("San Francisco", "New York") for r in RL for l in LV] + [dict(query=c_, role=r, type="full-time") for c_ in ("San Jose", "Palo Alto", "Mountain View", "Sunnyvale", "Santa Clara", "Redwood City", "San Mateo", "Menlo Park", "Oakland", "Jersey City") for r in RL]
+    elif os.environ.get("OI_MORE") or os.environ.get("OI_PHR"): Q = [dict(query=q) for q in LEAD]
     else: Q = [dict(role=r, level=l) for r in ("software-engineering", "ai-ml", "data", "devops", "product") for l in ("director", "executive", "principal", "staff", "manager", "lead")] + [dict(query=q) for q in ("architect", "forward deployed", "chief technology officer", "chief information officer", "head of engineering", "digital assets", "blockchain", "member of technical staff", "vp technology")]
     for a in Q:
         for p in range(1, 6 if a.get("level") in ("director", "executive", "principal") else PAGES + 1):
@@ -84,7 +87,7 @@ def oj(c, put):
 def rz(c, put):
     for q in LEAD + IC:
         for extra in (dict(remote=True), dict(query=q + " in San Francisco Bay Area"), dict(query=q + " in New York")):
-            for p in range(1, PAGES + 1):
+            for p in range(START + 1, PAGES + 1):
                 d = c.search(**{"query": q, "country": "US", "posted_within_days": max(1, int(DAYS)), "min_pay": 180000, "pay_currency": "USD", "limit": 20, "page": p, **extra}); J = d.get("jobs") or next((v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict)), [])
                 if d.get("closest"): break   # nothing meets the whole search; these are only near matches
                 for j in J:
@@ -94,14 +97,14 @@ def rz(c, put):
 def ds(c, put):
     for q in LEAD + IC:
         for loc, rem in ((None, True), ("San Francisco Bay Area", None), ("New York", None)):
-            for off in range(0, 20 * PAGES, 20):
+            for off in range(20 * START, min(101, 20 * PAGES), 20):
                 d = c.search(query=q, location=loc or "United States", remote=rem, fresh_days=max(1, int(DAYS)), limit=20, offset=off); J = d.get("jobs") or d.get("results") or next((v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict)), [])
                 for j in J: put(row("ds", j.get("company"), j.get("title"), j.get("apply_url") or "", j.get("first_seen") or "", j.get("location"), bool(j.get("remote")), "", j.get("pay") if isinstance(j.get("pay"), str) else "", j.get("snippet") or "", j.get("apply_url") or ""))
                 if d.get("next_offset") is None or len(J) < 20: break
 def rb(c, put):
     for q in LEAD + IC:
         for a in (dict(remote=True, country="US"), dict(location="San Francisco Bay Area"), dict(location="NYC")):
-            for off in range(0, 10 * PAGES, 10):
+            for off in range(10 * START, min(201, 10 * PAGES), 10):
                 d = c.search(query=q, maxAgeDays=max(1, int(DAYS)), salaryMin=180000, includeUnstatedPay=True, excludeAgencies=True, sort="newest", limit=10, offset=off, **a); J = d.get("jobs") or []
                 for j in J: put(row("rb", j.get("company"), j.get("title"), "rb:" + str(j.get("id") or ""), j.get("postedAt") or "", j.get("location"), bool(j.get("remote")), (j.get("workMode") or "").capitalize(), money(j.get("salaryMinAnnual"), j.get("salaryMaxAnnual")), "", j.get("applyUrl") or ""))
                 if not d.get("hasMore") or len(J) < 10: break
@@ -137,7 +140,7 @@ def wk(c, put):   # its rows carry no day; day_range keeps them inside the week,
                 if not tok: break
 def hm(c, put):
     for q in LEAD + IC:
-        for p in range(1, PAGES + 1):
+        for p in range(START + 1, PAGES + 1):
             t = str(c.search(keyword=q, country="United States", type="full-time", salary_min=180000, salary_required=False, hide_ai_training=True, sort="recent", page=p).get("text") or ""); B = [b for b in re.split(r"\n---\n", t) if "\U0001F680" in b]; old = 0
             for b in B:
                 g = lambda rx: (re.search(rx, b) or [None, ""])[1].strip(); day = g(r"Posted (\d{4}-\d\d-\d\d)"); old += ts(day) < time.time() - (DAYS + 1) * 86400; pay = [int(x.replace(",", "")) for x in re.findall(r"\$?(\d{2,3},\d{3})", g(r"\U0001F4B5([^\n]*)"))]
